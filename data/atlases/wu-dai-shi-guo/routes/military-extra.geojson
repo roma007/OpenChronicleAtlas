@@ -48,9 +48,8 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [112.55, 37.87],
-          [113.12, 36.19],
-          [116.47, 35.90],
+          [115.15, 36.28],
+          [116.00, 35.80],
           [114.34, 34.80]
         ]
       },
@@ -60,8 +59,8 @@
         "endDate": "0923-11-30",
         "order": 3,
         "segmentType": "advance",
-        "name": { "zh": "后唐奇袭汴州：太原→郓州→汴州", "en": "Later Tang dash to Bianzhou: Taiyuan → Yunzhou → Bianzhou" },
-        "description": { "zh": "李存勖自太原南下，经郓州奇袭汴州，后梁亡。", "en": "Li Cunxu marched south via Yunzhou and took Bianzhou by surprise, ending Later Liang." },
+        "name": { "zh": "后唐奇袭汴州：魏州→郓州→汴州", "en": "Later Tang raid on Bianzhou: Weizhou → Yunzhou → Bianzhou" },
+        "description": { "zh": "923 年十月李存勖自魏州长驱袭郓州，直捣汴州，后梁亡。", "en": "In late 923 Li Cunxu drove from Weizhou via Yunzhou straight to Bianzhou, ending Later Liang." },
         "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
       }
     },
@@ -91,19 +90,19 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [112.55, 37.87],
-          [113.12, 36.19],
-          [113.85, 34.30]
+          [115.15, 36.28],
+          [115.40, 35.90],
+          [115.20, 35.60]
         ]
       },
       "properties": {
         "entityId": "tang",
-        "startDate": "0923-04-01",
-        "endDate": "0923-05-31",
+        "startDate": "0918-12-01",
+        "endDate": "0918-12-31",
         "order": 4,
         "segmentType": "advance",
-        "name": { "zh": "后唐南下胡柳陂：太原→潞州→胡柳陂", "en": "Later Tang to Hulangpi: Taiyuan → Luzhou → Hulangpi" },
-        "description": { "zh": "李存勖自太原南下，与后梁军战于胡柳陂。", "en": "Li Cunxu marched south and fought the Later Liang army at Hulangpi." },
+        "name": { "zh": "晋军南下胡柳陂：魏州→濮州→胡柳陂", "en": "Jin south to Huliu Slope: Weizhou → Puzhou → Huliu" },
+        "description": { "zh": "918 年十二月李存勖自魏州南下，绕梁军行台营直指汴州，至胡柳陂被追及。", "en": "In late 918 Li Cunxu marched south from Weizhou toward Bianzhou and was caught at Huliu Slope." },
         "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
       }
     },
@@ -112,19 +111,19 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [114.34, 34.80],
-          [113.85, 34.30],
-          [113.85, 34.03]
+          [115.40, 35.80],
+          [115.20, 35.60],
+          [115.03, 35.71]
         ]
       },
       "properties": {
         "entityId": "liang",
-        "startDate": "0923-04-01",
-        "endDate": "0923-05-31",
+        "startDate": "0918-12-01",
+        "endDate": "0918-12-31",
         "order": 3,
         "segmentType": "defense",
-        "name": { "zh": "后梁胡柳陂防线：汴州—胡柳陂—许州", "en": "Later Liang line at Hulangpi: Bianzhou–Hulangpi–Xuzhou" },
-        "description": { "zh": "后梁军在汴州以南迎击晋军。", "en": "Later Liang forces met the Jin army south of Bianzhou." },
+        "name": { "zh": "后梁行台—胡柳陂防线", "en": "Liang Xingtai–Huliu line" },
+        "description": { "zh": "梁军贺瓌部自行台村尾追晋军至胡柳陂，结阵数十里。", "en": "Liang forces under He Gui pursued Jin to Huliu Slope and formed a long battle line." },
         "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
       }
     },
@@ -747,6 +746,148 @@
         "segmentType": "detachment",
         "name": { "zh": "赵匡胤奇袭清流关：寿州→清流关", "en": "Zhao Kuangyin storms Qingliu Pass: Shouzhou → Qingliuguan" },
         "description": { "zh": "后周殿前都虞候赵匡胤自寿州东进，夜袭清流关，斩南唐大将皇甫晖。", "en": "Zhao Kuangyin marched east from Shouzhou and stormed Qingliu Pass by night, killing Southern Tang general Huangfu Hui." },
+        "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [116.83, 43.37],
+          [116.40, 39.90],
+          [112.55, 37.87]
+        ]
+      },
+      "properties": {
+        "entityId": "liao",
+        "startDate": "0936-09-01",
+        "endDate": "0936-11-28",
+        "order": 8,
+        "segmentType": "advance",
+        "name": { "zh": "辽太宗援晋：临潢→幽州→晋阳", "en": "Liao relief of Jin: Linhuang → Youzhou → Jinyang" },
+        "description": { "zh": "936 年辽太宗亲率骑兵南下援石敬瑭，至晋阳册封其为晋帝。", "en": "In 936 the Liao emperor led cavalry south to aid Shi Jingtang and enthroned him at Jinyang." },
+        "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [112.55, 37.87],
+          [112.45, 34.62]
+        ]
+      },
+      "properties": {
+        "entityId": "jin",
+        "startDate": "0936-11-28",
+        "endDate": "0937-01-11",
+        "order": 3,
+        "segmentType": "advance",
+        "name": { "zh": "后晋南下入洛阳：晋阳→洛阳", "en": "Later Jin south to Luoyang: Jinyang → Luoyang" },
+        "description": { "zh": "石敬瑭即位后率军南下，闰十一月入洛阳，后唐末帝自焚。", "en": "After enthronement Shi Jingtang marched south and entered Luoyang; the Later Tang emperor burned himself." },
+        "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [113.00, 34.80],
+          [112.45, 34.62]
+        ]
+      },
+      "properties": {
+        "entityId": "tang",
+        "startDate": "0936-11-01",
+        "endDate": "0937-01-11",
+        "order": 5,
+        "segmentType": "defense",
+        "name": { "zh": "后唐洛阳防御：虎牢—洛阳", "en": "Later Tang Luoyang defense: Hulao → Luoyang" },
+        "description": { "zh": "后唐末帝据洛阳自守，联军至，登玄武楼自焚。", "en": "The Later Tang emperor held Luoyang; when the allied army arrived he burned himself on Xuanwu Tower." },
+        "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [115.15, 36.28],
+          [114.50, 35.50],
+          [114.34, 34.80]
+        ]
+      },
+      "properties": {
+        "entityId": "zhou",
+        "startDate": "0950-12-01",
+        "endDate": "0951-02-13",
+        "order": 12,
+        "segmentType": "advance",
+        "name": { "zh": "郭威起兵南下：邺都→滑州→汴州", "en": "Guo Wei south: Yedu → Huazhou → Bianzhou" },
+        "description": { "zh": "950 年十一月郭威自邺都起兵，十二月入汴，隐帝被杀。", "en": "Guo Wei rose at Yedu in late 950 and entered Bianzhou in the twelfth month." },
+        "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.42, 35.04],
+          [114.34, 34.80]
+        ]
+      },
+      "properties": {
+        "entityId": "han",
+        "startDate": "0950-12-01",
+        "endDate": "0951-02-13",
+        "order": 1,
+        "segmentType": "defense",
+        "name": { "zh": "后汉汴州防御：封丘—汴州", "en": "Later Han Bianzhou defense: Fengqiu → Bianzhou" },
+        "description": { "zh": "隐帝遣军拒郭威于封丘、汴州北郊，兵败被杀。", "en": "Emperor Yin sent troops to block Guo Wei at Fengqiu and the northern suburbs; they were defeated." },
+        "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.34, 34.80],
+          [114.50, 34.95]
+        ]
+      },
+      "properties": {
+        "entityId": "zhou",
+        "startDate": "0960-02-01",
+        "endDate": "0960-02-03",
+        "order": 13,
+        "segmentType": "advance",
+        "name": { "zh": "后周禁军北上御辽：汴州→陈桥驿", "en": "Later Zhou army north: Bianzhou → Chenqiao" },
+        "description": { "zh": "960 年正月赵匡胤率禁军北上御辽，宿陈桥驿。", "en": "In early 960 Zhao Kuangyin led the palace army north against Liao and camped at Chenqiao." },
+        "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.50, 34.95],
+          [114.34, 34.80]
+        ]
+      },
+      "properties": {
+        "entityId": "song",
+        "startDate": "0960-02-03",
+        "endDate": "0960-02-04",
+        "order": 8,
+        "segmentType": "advance",
+        "name": { "zh": "陈桥兵变回师：陈桥驿→汴州", "en": "Chenqiao mutiny return: Chenqiao → Bianzhou" },
+        "description": { "zh": "陈桥兵变后赵匡胤回师汴州，受禅建宋。", "en": "After the Chenqiao mutiny Zhao Kuangyin returned to Bianzhou and founded Song." },
         "extensions": { "precision": "schematic", "note": "依史实地名与进军方向连点示意，非实测路线。" }
       }
     }

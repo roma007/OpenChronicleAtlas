@@ -88,7 +88,7 @@
       "zh": "后唐灭后梁",
       "en": "Later Tang destroys Later Liang"
     },
-    "date": "0923-10-19",
+    "date": "0923-11-19",
     "location": {
       "lng": 114.34,
       "lat": 34.8,
@@ -168,11 +168,11 @@
     },
     "date": "0936-11-28",
     "location": {
-      "lng": 114.34,
-      "lat": 34.8,
+      "lng": 112.55,
+      "lat": 37.87,
       "place": {
-        "zh": "河南汴州",
-        "en": "Bianzhou, Henan"
+        "zh": "山西晋阳",
+        "en": "Jinyang, Shanxi"
       }
     },
     "entityIds": [
@@ -182,8 +182,8 @@
     ],
     "category": "政治",
     "summary": {
-      "zh": "后唐河东节度使石敬瑭以燕云十六州割让辽（契丹），借兵灭后唐，自立为帝，建后晋，都汴州。",
-      "en": "Shi Jingtang, Hedong military commissioner of Later Tang, ceded the Sixteen Prefectures of Yan-Yun to the Liao and enlisted Khitan aid to overthrow Later Tang; founded Later Jin at Bianzhou."
+      "zh": "后唐河东节度使石敬瑭以燕云十六州许辽，借契丹兵反唐；936 年十一月受辽册封，即位于晋阳柳林，国号晋，史称后晋。",
+      "en": "Shi Jingtang promised the Sixteen Prefectures to the Khitan, rebelled with their aid, and was enthroned at Liulin near Jinyang in late 936 as emperor of Jin."
     },
     "sources": [
       {
@@ -295,7 +295,7 @@
       "zh": "辽入汴州",
       "en": "Liao enters Bianzhou"
     },
-    "date": "0947-02-11",
+    "date": "0947-01-10",
     "location": {
       "lng": 114.34,
       "lat": 34.8,
@@ -310,8 +310,8 @@
     ],
     "category": "军事",
     "summary": {
-      "zh": "辽太宗耶律德光率军南下灭后晋，一度占据汴州，改国号为辽（936 年已从契丹改辽）。中原大乱。",
-      "en": "Liao Emperor Taizong Yelü Deguang invaded, destroyed Later Jin, and briefly occupied Bianzhou."
+      "zh": "辽太宗耶律德光率军南下，947 年正月入汴州，俘后晋出帝，后晋亡；二月改国号大辽。中原大乱。",
+      "en": "Yelü Deguang entered Bianzhou in the first month of 947, captured the Later Jin emperor and ended Later Jin; in the second month he renamed the dynasty Great Liao."
     },
     "sources": [
       {
@@ -340,13 +340,13 @@
       "zh": "刘知远建后汉",
       "en": "Liu Zhiyuan founds the Later Han"
     },
-    "date": "0947-03-01",
+    "date": "0947-02-15",
     "location": {
-      "lng": 114.34,
-      "lat": 34.8,
+      "lng": 112.55,
+      "lat": 37.87,
       "place": {
-        "zh": "河南汴州",
-        "en": "Bianzhou, Henan"
+        "zh": "山西太原",
+        "en": "Taiyuan, Shanxi"
       }
     },
     "entityIds": [
@@ -354,8 +354,8 @@
     ],
     "category": "政治",
     "summary": {
-      "zh": "辽军北撤后，后晋河东节度使刘知远入汴州称帝，建后汉，五代中最短的王朝。",
-      "en": "After Liao forces withdrew north, Later Jin's Hedong commissioner Liu Zhiyuan entered Bianzhou and crowned himself founding emperor of Later Han."
+      "zh": "契丹灭后晋后，河东节度使刘知远于 947-02-15 在太原称帝，建后汉（沿用天福年号）；六月入汴州。五代中最短的王朝。",
+      "en": "After the Khitan destroyed Later Jin, Liu Zhiyuan proclaimed himself emperor at Taiyuan on 947-02-15, founding Later Han; he entered Bianzhou in the sixth month."
     },
     "sources": [
       {
@@ -681,20 +681,20 @@
       "zh": "陈桥兵变",
       "en": "Chenqiao Mutiny"
     },
-    "date": "0960-02-04",
+    "date": "0960-02-03",
     "location": {
-      "lng": 113.85,
-      "lat": 34.78,
+      "lng": 114.5,
+      "lat": 34.95,
       "place": {
         "zh": "河南陈桥驿",
-        "en": "Chenqiao, Henan"
+        "en": "Chenqiao Post, Henan"
       }
     },
     "entityIds": [
       "zhou",
       "song"
     ],
-    "category": "政治",
+    "category": "军事",
     "summary": {
       "zh": "后周殿前都点检赵匡胤北上抵御辽兵，途经陈桥驿，被部下黄袍加身，回师汴州，建北宋，后周恭帝禅让。",
       "en": "Zhao Kuangyin, commander of Later Zhou's imperial guard, was proclaimed emperor by his troops at Chenqiao on the way north; he returned to Bianzhou and founded the Northern Song."
@@ -718,9 +718,8 @@
       }
     ],
     "importance": 3,
-    "extensions": {
-      "routeEvent": false
-    }
+    "extensions": {},
+    "endDate": "0960-02-04"
   },
   {
     "id": "song-feigned-invasion-963",
@@ -2115,17 +2114,17 @@
   {
     "id": "tang-gulang-hu",
     "name": {
-      "zh": "后唐灭后梁·胡柳陂之战",
-      "en": "Battle of Huliu Slope"
+      "zh": "晋梁胡柳陂之战",
+      "en": "Battle of Huliu Slope (Jin vs Later Liang)"
     },
     "atlasId": "wu-dai-shi-guo",
-    "date": "0923-05-01",
+    "date": "0918-12-23",
     "location": {
-      "lng": 113.85,
-      "lat": 34.3,
+      "lng": 115.2,
+      "lat": 35.6,
       "place": {
-        "zh": "河南胡柳陂",
-        "en": "Huliu Slope, Henan"
+        "zh": "河南濮阳胡柳陂",
+        "en": "Huliu Slope, Puyang, Henan"
       }
     },
     "entityIds": [
@@ -2134,8 +2133,8 @@
     ],
     "category": "军事",
     "summary": {
-      "zh": "李存勖与后梁军激战胡柳陂，虽胜但损失惨重，是灭梁前的关键一战。",
-      "en": "Li Cunxu defeated Later Liang at Huliu Slope, a costly but decisive victory."
+      "zh": "贞明四年（918）十二月，晋王李存勖自魏州南下，绕过梁军行台营直指汴州，至胡柳陂被梁军追及；晋军先败后胜，周德威战死，双方伤亡惨重，晋军无力攻汴而还魏州。",
+      "en": "In the twelfth month of 918 Li Cunxu marched south from Weizhou toward Bianzhou and was caught by Liang forces at Huliu Slope; Jin won at great cost, Zhou Dewei fell, and Jin withdrew to Weizhou."
     },
     "sources": [
       {
@@ -2148,7 +2147,8 @@
         "author": "欧阳修",
         "year": 1053
       }
-    ]
+    ],
+    "endDate": "0918-12-25"
   },
   {
     "id": "qian-shu-wangyan-corruption",
@@ -3419,28 +3419,27 @@
   {
     "id": "tang-xitai-936",
     "name": {
-      "zh": "石敬瑭反后唐·潞王自焚",
-      "en": "Shi Jingtang rebels; Later Tang falls"
+      "zh": "石敬瑭入洛阳·后唐末帝自焚",
+      "en": "Shi Jingtang enters Luoyang; Later Tang falls"
     },
     "atlasId": "wu-dai-shi-guo",
-    "date": "0936-11-01",
+    "date": "0937-01-11",
     "location": {
-      "lng": 114.34,
-      "lat": 34.8,
+      "lng": 112.45,
+      "lat": 34.62,
       "place": {
-        "zh": "河南汴州",
-        "en": "Bianzhou, Henan"
+        "zh": "河南洛阳",
+        "en": "Luoyang, Henan"
       }
     },
     "entityIds": [
       "tang",
-      "jin",
-      "liao"
+      "jin"
     ],
     "category": "军事",
     "summary": {
-      "zh": "石敬瑭结辽反唐，后唐末帝李从珂自焚，后唐亡。",
-      "en": "Shi Jingtang allied with Liao to overthrow Later Tang."
+      "zh": "石敬瑭借辽兵反唐，936 年十一月即位于晋阳；闰十一月（937-01-11）联军入洛阳，后唐末帝李从珂携传国玺登玄武楼自焚，后唐亡。",
+      "en": "Shi Jingtang rebelled with Khitan aid and was enthroned at Jinyang in late 936; in the intercalary eleventh month (937-01-11) the allied army entered Luoyang and Li Congke burned himself on Xuanwu Tower, ending Later Tang."
     },
     "sources": [
       {
@@ -3454,9 +3453,7 @@
         "year": 1344
       }
     ],
-    "extensions": {
-      "routeEvent": false
-    }
+    "extensions": {}
   },
   {
     "id": "liang-sunluo-907",
@@ -3793,5 +3790,253 @@
     "extensions": {
       "routeEvent": false
     }
+  },
+  {
+    "id": "tang-founded-923",
+    "atlasId": "wu-dai-shi-guo",
+    "name": {
+      "zh": "李存勖称帝建后唐",
+      "en": "Li Cunxu proclaims Later Tang"
+    },
+    "date": "0923-04-25",
+    "location": {
+      "lng": 115.15,
+      "lat": 36.28,
+      "place": {
+        "zh": "河北魏州",
+        "en": "Weizhou, Hebei"
+      }
+    },
+    "entityIds": [
+      "tang"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "同光元年（923）四月，晋王李存勖于魏州称帝，国号大唐，改元同光，史称后唐；十月灭后梁。",
+      "en": "In the fourth month of 923 Li Cunxu proclaimed himself emperor at Weizhou, founding Later Tang; he destroyed Later Liang in the tenth month."
+    },
+    "sources": [
+      {
+        "title": "《旧五代史·唐书·庄宗纪》",
+        "author": "薛居正等",
+        "year": 974
+      },
+      {
+        "title": "《资治通鉴》",
+        "author": "司马光",
+        "year": 1084,
+        "note": "卷二百七十二，同光元年四月"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "wu-yue-qianliu-death-932",
+    "atlasId": "wu-dai-shi-guo",
+    "name": {
+      "zh": "钱镠卒·钱元瓘继位",
+      "en": "Qian Liu dies; Qian Yuanguan succeeds"
+    },
+    "date": "0932-05-06",
+    "location": {
+      "lng": 120.15,
+      "lat": 30.27,
+      "place": {
+        "zh": "浙江杭州",
+        "en": "Hangzhou, Zhejiang"
+      }
+    },
+    "entityIds": [
+      "wu-yue"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "长兴三年（932）三月钱镠卒，遗命群臣择贤而立；众推钱元瓘，五月继位，继续奉中原正朔。",
+      "en": "Qian Liu died in the third month of 932; the court chose Qian Yuanguan, who succeeded in the fifth month and kept allegiance to the Central Plains."
+    },
+    "sources": [
+      {
+        "title": "《资治通鉴》",
+        "author": "司马光",
+        "year": 1084,
+        "note": "卷二百七十七，长兴三年三月"
+      },
+      {
+        "title": "《十国春秋·吴越·武肃王世家》",
+        "author": "吴任臣",
+        "year": 1669
+      }
+    ],
+    "extensions": {
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "wu-yue-yuanguan-death-941",
+    "atlasId": "wu-dai-shi-guo",
+    "name": {
+      "zh": "钱元瓘卒·钱弘佐继位（章德安诛戴恽）",
+      "en": "Qian Yuanguan dies; Qian Hongzuo succeeds"
+    },
+    "date": "0941-09-17",
+    "location": {
+      "lng": 120.15,
+      "lat": 30.27,
+      "place": {
+        "zh": "浙江杭州",
+        "en": "Hangzhou, Zhejiang"
+      }
+    },
+    "entityIds": [
+      "wu-yue"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "天福六年（941）八月钱元瓘因宫火受惊卒；内都监章德安秘不发丧，伏甲杀谋立钱弘侑的内牙指挥使戴恽，奉遗命立第六子钱弘佐（时年十四）。",
+      "en": "Qian Yuanguan died in the eighth month of 941 after a palace fire; Zhang Dean concealed the death, killed Dai Yun who plotted to enthrone Qian Hongyou, and installed the fourteen-year-old Qian Hongzuo."
+    },
+    "sources": [
+      {
+        "title": "《资治通鉴》",
+        "author": "司马光",
+        "year": 1084,
+        "note": "卷二百八十二，天福六年八月"
+      },
+      {
+        "title": "《十国春秋·吴越·忠献王世家》",
+        "author": "吴任臣",
+        "year": 1669
+      }
+    ],
+    "extensions": {
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "wu-yue-hongzuo-death-947",
+    "atlasId": "wu-dai-shi-guo",
+    "name": {
+      "zh": "钱弘佐卒·钱弘倧继位",
+      "en": "Qian Hongzuo dies; Qian Hongzong succeeds"
+    },
+    "date": "0947-06-22",
+    "location": {
+      "lng": 120.15,
+      "lat": 30.27,
+      "place": {
+        "zh": "浙江杭州",
+        "en": "Hangzhou, Zhejiang"
+      }
+    },
+    "entityIds": [
+      "wu-yue"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "天福十二年（947）六月钱弘佐卒（年十八），遗命弟钱弘倧继位；七月即位于杭州。",
+      "en": "Qian Hongzuo died in the sixth month of 947 aged eighteen; his brother Qian Hongzong succeeded in the seventh month."
+    },
+    "sources": [
+      {
+        "title": "《资治通鉴》",
+        "author": "司马光",
+        "year": 1084,
+        "note": "卷二百八十七，天福十二年六月"
+      },
+      {
+        "title": "《十国春秋·吴越·忠逊王世家》",
+        "author": "吴任臣",
+        "year": 1669
+      }
+    ],
+    "extensions": {
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "wu-yue-hujinsi-coup-948",
+    "atlasId": "wu-dai-shi-guo",
+    "name": {
+      "zh": "胡进思废钱弘倧·立钱弘俶",
+      "en": "Hu Jinsi deposes Qian Hongzong, installs Qian Hongchu"
+    },
+    "date": "0948-02-12",
+    "location": {
+      "lng": 120.15,
+      "lat": 30.27,
+      "place": {
+        "zh": "浙江杭州",
+        "en": "Hangzhou, Zhejiang"
+      }
+    },
+    "entityIds": [
+      "wu-yue"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "天福十二年十二月三十（948-02-12），内牙统军使胡进思趁钱弘倧夜宴将吏，率亲兵入宫发动政变，软禁弘倧，迎立其弟钱弘俶（钱俶）。",
+      "en": "On 948-02-12 Hu Jinsi led guards into the palace during a night banquet, deposed and confined Qian Hongzong, and installed his brother Qian Hongchu (Qian Chu)."
+    },
+    "sources": [
+      {
+        "title": "《资治通鉴》",
+        "author": "司马光",
+        "year": 1084,
+        "note": "卷二百八十七，天福十二年十二月"
+      },
+      {
+        "title": "《十国春秋·吴越·忠懿王世家》",
+        "author": "吴任臣",
+        "year": 1669
+      }
+    ],
+    "extensions": {
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "zhou-guowei-rebellion-950",
+    "atlasId": "wu-dai-shi-guo",
+    "name": {
+      "zh": "郭威起兵·南下入汴",
+      "en": "Guo Wei rebels and marches on Bianzhou"
+    },
+    "date": "0950-12-01",
+    "endDate": "0951-02-13",
+    "location": {
+      "lng": 114.34,
+      "lat": 34.8,
+      "place": {
+        "zh": "河南汴州",
+        "en": "Bianzhou, Henan"
+      }
+    },
+    "entityIds": [
+      "zhou",
+      "han"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "乾祐三年（950）十一月隐帝诛郭威家眷，郭威自邺都起兵南下；十二月入汴，隐帝被杀，郭威监国，次年正月称帝建后周。",
+      "en": "After Emperor Yin executed Guo Wei's family in late 950, Guo Wei rose at Yedu and marched south, entered Bianzhou in the twelfth month, and took the throne in early 951."
+    },
+    "sources": [
+      {
+        "title": "《旧五代史·周书·太祖纪》",
+        "author": "薛居正等",
+        "year": 974
+      },
+      {
+        "title": "《资治通鉴》",
+        "author": "司马光",
+        "year": 1084,
+        "note": "卷二百八十九，乾祐三年十一月—广顺元年正月"
+      }
+    ],
+    "importance": 3,
+    "extensions": {}
   }
 ]
