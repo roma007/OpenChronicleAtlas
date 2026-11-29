@@ -198,6 +198,8 @@ const zh = {
   'route.nearStart': '起点附近事件',
   'route.nearEnd': '终点附近事件',
   'detail.rendering': '正在渲染详情…',
+  'detail.poem': '诗词原文',
+  'detail.poemSource': '底本',
   'event.previous': '上一事件',
   'event.next': '下一事件',
 
@@ -458,6 +460,8 @@ const en: Record<keyof typeof zh, string> = {
   'route.nearStart': 'Events near start',
   'route.nearEnd': 'Events near end',
   'detail.rendering': 'Rendering details…',
+  'detail.poem': 'Poem',
+  'detail.poemSource': 'Source text',
   'event.previous': 'Previous event',
   'event.next': 'Next event',
 

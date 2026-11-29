@@ -51,18 +51,43 @@
     left: 50%;
     bottom: 100%;
     transform: translateX(-50%);
-    max-width: 180px;
+    display: flex;
+    align-items: baseline;
+    max-width: 220px;
     padding: 2px 7px;
     border-radius: 9999px;
-    background: rgba(243, 234, 217, 0.72);
-    color: rgba(58, 47, 38, 0.62);
+    background: rgba(243, 234, 217, 0.78);
+    color: rgba(58, 47, 38, 0.72);
     font-size: 11px;
     line-height: 1.35;
     white-space: nowrap;
     overflow: hidden;
-    text-overflow: ellipsis;
     box-shadow: 0 1px 4px rgba(35, 28, 21, 0.18);
     pointer-events: none;
+  }
+
+  /** 主体名与圆点同色，一眼看出这个事件是谁的；不随事件名一起被省略号截掉 */
+  .atlas-marker__entity {
+    flex: none;
+    font-weight: 700;
+    color: var(--marker-color, #8c2f24);
+  }
+
+  .atlas-marker__entity::after {
+    content: "·";
+    margin: 0 4px;
+    font-weight: 400;
+    opacity: 0.55;
+  }
+
+  .atlas-marker__entity:empty::after {
+    content: none;
+  }
+
+  .atlas-marker__name {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .atlas-marker:hover .atlas-marker__dot,
@@ -90,6 +115,11 @@
     color: #f3ead9;
     font-weight: 600;
     box-shadow: 0 2px 8px rgba(35, 28, 21, 0.35);
+  }
+
+  /* 朱红底上主体名换成赭石色，避免与各主体的深色圆点撞在一起看不清 */
+  .atlas-marker--active .atlas-marker__entity {
+    color: #f0c987;
   }
 
   .atlas-strongpoint {

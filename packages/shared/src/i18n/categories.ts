@@ -22,6 +22,13 @@ const CATEGORY_LABELS: Record<string, CategoryLabel> = {
   人物: { zh: '人物', en: 'People' },
   宗教: { zh: '宗教', en: 'Religion' },
   求法: { zh: '求法', en: 'Pilgrimage' },
+  出生: { zh: '出生', en: 'Birth' },
+  科举: { zh: '科举', en: 'Examination' },
+  仕宦: { zh: '仕宦', en: 'Official career' },
+  贬谪: { zh: '贬谪', en: 'Exile' },
+  游历: { zh: '游历', en: 'Travel' },
+  创作: { zh: '创作', en: 'Writing' },
+  逝世: { zh: '逝世', en: 'Death' },
 };
 
 export function categoryLabel(category: string, locale: Locale): string {

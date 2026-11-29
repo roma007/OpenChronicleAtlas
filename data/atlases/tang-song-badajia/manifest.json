@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "tang-song-badajia",
+  "title": {
+    "zh": "唐宋八大家",
+    "en": "The Eight Great Prose Masters of Tang and Song"
+  },
+  "subtitle": {
+    "zh": "768—1112",
+    "en": "768–1112"
+  },
+  "timeRange": {
+    "start": "0768-01-01",
+    "end": "1112-10-25"
+  },
+  "cover": "assets/cover-598b33a2.jpg",
+  "description": {
+    "zh": "本专题以韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩八位散文家为线索，标注其出生、科举、仕宦、贬谪、行旅、创作与逝世的地点与时间。八家生活于唐中叶至北宋末年，历时三百四十余年，行迹遍及长安、洛阳、汴京、滁州、永州、柳州、黄州、惠州、儋州等地。\n\n> 生卒年月据正史本传与年谱，公历日期为通行换算；部分生年或生日存异说，已在事件正文注明。诗文系年多取通行说法，标“待考”者不作定论。路线为示意简化，仅表示城市之间的行旅方向，不代表实际道路。",
+    "en": "This atlas follows eight prose masters—Han Yu, Liu Zongyuan, Ouyang Xiu, Su Xun, Su Shi, Su Zhe, Wang Anshi, and Zeng Gong—marking where and when they were born, sat examinations, served, were banished, travelled, wrote, and died. Their lives span more than three centuries, from the mid-Tang to the end of the Northern Song, and their paths reach Chang'an, Luoyang, Bianjing, Chuzhou, Yongzhou, Liuzhou, Huangzhou, Huizhou, and Danzhou.\n\n> Birth and death dates follow the dynastic histories and standard chronologies; Gregorian equivalents are conventional. Disputed birthplaces or dates are noted in the event texts. Most literary works are dated by conventional scholarship, and items marked \"uncertain\" are not treated as settled. Routes are schematic and show only the direction of travel between cities, not actual roads."
+  },
+  "defaultView": {
+    "center": [
+      112,
+      30.5
+    ],
+    "zoom": 3.2
+  },
+  "routes": [
+    "routes/journey.geojson"
+  ],
+  "events": [
+    "events/events.json"
+  ],
+  "entities": [
+    {
+      "id": "hanyu",
+      "name": {
+        "zh": "韩愈",
+        "en": "Han Yu"
+      },
+      "color": "#7b341e",
+      "order": 1,
+      "description": {
+        "zh": "唐代文学家、思想家，古文运动倡导者，世称韩昌黎、韩文公。",
+        "en": "Tang writer and thinker, leader of the Classical Prose Movement, known as Han Changli."
+      }
+    },
+    {
+      "id": "liuzongyuan",
+      "name": {
+        "zh": "柳宗元",
+        "en": "Liu Zongyuan"
+      },
+      "color": "#2c5282",
+      "order": 2,
+      "description": {
+        "zh": "唐代文学家、思想家，与韩愈并称“韩柳”，世称柳河东。",
+        "en": "Tang writer and thinker, paired with Han Yu as \"Han and Liu\", known as Liu of Hedong."
+      }
+    },
+    {
+      "id": "ouyangxiu",
+      "name": {
+        "zh": "欧阳修",
+        "en": "Ouyang Xiu"
+      },
+      "color": "#2f6b5e",
+      "order": 3,
+      "description": {
+        "zh": "北宋文学家、史学家，古文运动领袖，号醉翁、六一居士。",
+        "en": "Northern Song writer and historian, leader of the Classical Prose Movement, styled Old Drunkard and the Six-Ones Recluse."
+      }
+    },
+    {
+      "id": "suxun",
+      "name": {
+        "zh": "苏洵",
+        "en": "Su Xun"
+      },
+      "color": "#8a6d1f",
+      "order": 4,
+      "description": {
+        "zh": "北宋散文家，与二子苏轼、苏辙合称“三苏”，号老泉。",
+        "en": "Northern Song prose writer, one of the \"Three Su\" with his sons Shi and Zhe, styled Old Spring."
+      }
+    },
+    {
+      "id": "sushi",
+      "name": {
+        "zh": "苏轼",
+        "en": "Su Shi"
+      },
+      "color": "#9b2c2c",
+      "order": 5,
+      "description": {
+        "zh": "北宋文学家、书画家，号东坡居士，诗词文书画皆卓然成家。",
+        "en": "Northern Song writer, calligrapher, and painter, styled the Recluse of the Eastern Slope, accomplished in poetry, prose, calligraphy, and painting."
+      }
+    },
+    {
+      "id": "suzhe",
+      "name": {
+        "zh": "苏辙",
+        "en": "Su Zhe"
+      },
+      "color": "#6b46c1",
+      "order": 6,
+      "description": {
+        "zh": "北宋散文家、政治家，苏轼之弟，晚号颍滨遗老。",
+        "en": "Northern Song prose writer and statesman, younger brother of Su Shi, late styled the Old Man of Ying Riverside."
+      }
+    },
+    {
+      "id": "wanganshi",
+      "name": {
+        "zh": "王安石",
+        "en": "Wang Anshi"
+      },
+      "color": "#b7791f",
+      "order": 7,
+      "description": {
+        "zh": "北宋政治家、文学家，主持熙宁变法，世称王荆公。",
+        "en": "Northern Song statesman and writer, architect of the Xining Reforms, known as Duke Jing of Wang."
+      }
+    },
+    {
+      "id": "zenggong",
+      "name": {
+        "zh": "曾巩",
+        "en": "Zeng Gong"
+      },
+      "color": "#4a5568",
+      "order": 8,
+      "description": {
+        "zh": "北宋散文家、史学家，世称南丰先生。",
+        "en": "Northern Song prose writer and historian, known as Mr. Nanfeng."
+      }
+    }
+  ],
+  "tags": [
+    "中国历史",
+    "唐宋八大家",
+    "唐代",
+    "宋代",
+    "文学",
+    "散文",
+    "诗词"
+  ],
+  "license": "CC-BY-4.0（据正史与文集编年，路线为示意）",
+  "updatedAt": "2026-11-29",
+  "coverText": {
+    "enTitle": "EIGHT MASTERS OF TANG AND SONG",
+    "years": "768—1112",
+    "keywords": "长安 · 汴京 · 黄州 · 儋州",
+    "keywordsEn": "Chang'an · Bianjing · Huangzhou · Danzhou"
+  },
+  "extensions": {
+    "datePrecision": "year",
+    "notes": [
+      {
+        "zh": "八家生卒与仕历据《旧唐书》《新唐书》《宋史》本传及年谱；诗文系年多取通行说法，存疑处已在正文注明。",
+        "en": "Lives follow the Old and New Tang Histories and the Song History; literary works are dated by conventional scholarship, with uncertainties noted in the texts."
+      },
+      {
+        "zh": "路线为示意简化，连接各人主要行旅城市，不代表实际驿路；同年内月份为排序所需，正文以年为准。",
+        "en": "Routes are schematic links between the main cities of each life; months within a year are for ordering only, and the texts give the year."
+      }
+    ]
+  }
+}

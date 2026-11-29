@@ -108,6 +108,39 @@ export function EventSheet() {
             </View>
           ) : null}
 
+          {event.poem ? (
+            <View style={styles.poem} accessibilityLabel={t('detail.poem')}>
+              <View style={styles.poemHeader}>
+                <Text style={styles.poemTitle}>
+                  {resolveLocalized(event.poem.title, locale) || t('detail.poem')}
+                </Text>
+                {event.poem.form ? (
+                  <Text style={styles.poemForm}>{resolveLocalized(event.poem.form, locale)}</Text>
+                ) : null}
+              </View>
+
+              {event.poem.stanzas.map((stanza, stanzaIndex) => (
+                <View key={stanzaIndex} style={styles.poemStanza}>
+                  {stanza.map((line, lineIndex) => (
+                    <Text key={lineIndex} style={styles.poemLine}>
+                      {resolveLocalized(line, locale)}
+                    </Text>
+                  ))}
+                </View>
+              ))}
+
+              {event.poem.note ? (
+                <Text style={styles.poemNote}>{resolveLocalized(event.poem.note, locale)}</Text>
+              ) : null}
+
+              {event.poem.source ? (
+                <Text style={styles.poemSource}>
+                  {t('detail.poemSource')} · {event.poem.source}
+                </Text>
+              ) : null}
+            </View>
+          ) : null}
+
           {event.images?.map((image) => {
             const source = resolveDataImage(image.src, dataset.manifest.id);
             if (!source) return null;
@@ -218,6 +251,37 @@ const styles = StyleSheet.create({
     color: colors.ink,
   },
   markdown: { marginTop: spacing.md },
+  poem: {
+    marginTop: spacing.lg,
+    borderWidth: 1,
+    borderColor: colors.ink + '12',
+    backgroundColor: colors.ink + '06',
+    borderRadius: radii.md,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.md,
+  },
+  poemHeader: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'baseline',
+    justifyContent: 'space-between',
+    gap: spacing.sm,
+  },
+  poemTitle: { fontSize: 16, fontWeight: '600', color: colors.ink },
+  poemForm: { fontSize: 11, color: colors.inkSoft, opacity: 0.65 },
+  poemStanza: { marginTop: spacing.sm },
+  poemLine: { fontSize: 14, lineHeight: 26, textAlign: 'center', color: colors.ink },
+  poemNote: {
+    marginTop: spacing.md,
+    borderTopWidth: 1,
+    borderTopColor: colors.ink + '12',
+    paddingTop: spacing.sm,
+    fontSize: 11,
+    lineHeight: 18,
+    color: colors.inkSoft,
+    opacity: 0.8,
+  },
+  poemSource: { marginTop: 4, fontSize: 10, color: colors.inkSoft, opacity: 0.55 },
   imageBlock: { marginTop: spacing.md, gap: 4 },
   image: { width: '100%', aspectRatio: 16 / 9, borderRadius: 8, backgroundColor: colors.parchmentDeep },
   imagePlaceholder: { fontSize: 13, color: colors.inkSoft },

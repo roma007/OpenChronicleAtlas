@@ -319,6 +319,15 @@ export function AtlasMap() {
     [visibleEvents, currentTime],
   );
 
+  /** 地图上方的当前事件标签：主体名在前，避免只靠圆点颜色认主体。 */
+  const latestLabel = useMemo(() => {
+    if (!latest) return '';
+    const entity = dataset?.entitiesById.get(latest.entityIds[0] ?? '');
+    const entityName = entity ? resolveLocalized(entity.name, locale) : '';
+    const name = resolveLocalized(latest.name, locale);
+    return entityName ? `${entityName} · ${name}` : name;
+  }, [dataset, latest, locale]);
+
   const routeShapes = useMemo(() => {
     if (!dataset) return [];
     return dataset.routes
@@ -689,7 +698,7 @@ export function AtlasMap() {
       {latest ? (
         <View style={styles.currentBadge} pointerEvents="none">
           <Text style={styles.currentName} numberOfLines={1}>
-            {resolveLocalized(latest.name)}
+            {latestLabel}
           </Text>
           <Text style={styles.currentDate}>{latest.date}</Text>
         </View>

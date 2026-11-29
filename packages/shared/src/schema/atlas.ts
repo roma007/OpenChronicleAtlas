@@ -252,6 +252,16 @@ export const eventSchema = z
       .optional(),
     relatedIds: z.array(z.string()).optional(),
     importance: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
+    poem: z
+      .object({
+        title: localizedStringSchema.optional(),
+        form: localizedStringSchema.optional(),
+        stanzas: z.array(z.array(localizedStringSchema).min(1)).min(1),
+        note: localizedStringSchema.optional(),
+        source: z.string().optional(),
+      })
+      .passthrough()
+      .optional(),
     extensions: z.record(z.unknown()).optional(),
   })
   .passthrough();

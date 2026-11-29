@@ -11,6 +11,12 @@ const TAG_LABELS: Record<string, { zh: string; en: string }> = {
   佛教: { zh: '佛教', en: 'Buddhism' },
   抗日战争: { zh: '抗日战争', en: 'War of Resistance' },
   第二次世界大战: { zh: '第二次世界大战', en: 'World War II' },
+  唐宋八大家: { zh: '唐宋八大家', en: 'Eight Great Prose Masters' },
+  唐代: { zh: '唐代', en: 'Tang dynasty' },
+  宋代: { zh: '宋代', en: 'Song dynasty' },
+  文学: { zh: '文学', en: 'Literature' },
+  散文: { zh: '散文', en: 'Prose' },
+  诗词: { zh: '诗词', en: 'Poetry' },
 };
 
 export function tagLabel(tag: string, locale: Locale): string {
