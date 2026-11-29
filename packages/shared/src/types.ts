@@ -215,6 +215,20 @@ export interface AtlasSource {
   note?: string;
 }
 
+/** 事件所涉诗词原文；按阕/联分组，空行由分组自然产生。 */
+export interface AtlasPoem {
+  /** 诗题或词题，可与事件名不同（如事件名用简称）。 */
+  title?: LocalizedString;
+  /** 体裁，如「七言绝句」「词·念奴娇」。 */
+  form?: LocalizedString;
+  /** 正文，每个内层数组为一阕/一联。 */
+  stanzas: LocalizedString[][];
+  /** 序、异文或创作背景。 */
+  note?: LocalizedString;
+  /** 底本出处。 */
+  source?: string;
+}
+
 export interface AtlasEvent {
   id: string;
   atlasId: string;
@@ -237,6 +251,8 @@ export interface AtlasEvent {
   sources?: AtlasSource[];
   relatedIds?: string[];
   importance?: 1 | 2 | 3;
+  /** 事件所涉诗词原文（仅诗词类事件）。 */
+  poem?: AtlasPoem;
   extensions?: Record<string, unknown>;
 }
 

@@ -198,6 +198,48 @@ export function EventDetailPanel() {
         </div>
       ) : null}
 
+      {event.poem ? (
+        <section
+          aria-label={t('detail.poem')}
+          className="mt-5 rounded-xl border border-ink/10 bg-ink/[0.03] px-4 py-4"
+        >
+          <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+            <h3 className="font-serif text-base font-semibold tracking-wide text-ink">
+              {resolveLocalized(event.poem.title, locale) || t('detail.poem')}
+            </h3>
+            {event.poem.form ? (
+              <span className="text-[11px] tracking-wider text-ink-soft/60">
+                {resolveLocalized(event.poem.form, locale)}
+              </span>
+            ) : null}
+          </div>
+
+          <div className="mt-3 space-y-2 font-serif text-sm leading-7 text-ink">
+            {event.poem.stanzas.map((stanza, stanzaIndex) => (
+              <div key={stanzaIndex} className="space-y-0.5">
+                {stanza.map((line, lineIndex) => (
+                  <p key={lineIndex} className="text-center">
+                    {resolveLocalized(line, locale)}
+                  </p>
+                ))}
+              </div>
+            ))}
+          </div>
+
+          {event.poem.note ? (
+            <p className="mt-3 border-t border-ink/10 pt-2 text-[11px] leading-5 text-ink-soft/70">
+              {resolveLocalized(event.poem.note, locale)}
+            </p>
+          ) : null}
+
+          {event.poem.source ? (
+            <p className="mt-1 text-[10px] text-ink-soft/50">
+              {t('detail.poemSource')} · {event.poem.source}
+            </p>
+          ) : null}
+        </section>
+      ) : null}
+
       {event.images && event.images.length > 0 ? (
         <div className="mt-5 grid gap-2">
           {event.images.map((image) => (

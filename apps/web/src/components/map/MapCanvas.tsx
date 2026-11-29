@@ -34,9 +34,8 @@ import { useI18n } from '../../hooks/useI18n';
 import { RouteTooltip } from './RouteTooltip';
 
 const INITIAL_CENTER: [number, number] = [106.5, 32];
-const BUBBLE_DURATION_MS = 4000;
 const BUBBLE_MIN_GAP_MS = 1200;
-/** 拖动时间轴时的事件气泡：跟手更新，不需要播放时那么长的间隔 */
+/** 拖动时间轴时的事件信息条：跟手更新，不需要播放时那么长的间隔 */
 const SCRUB_BUBBLE_MIN_GAP_MS = 120;
 const KM_PER_DEG_LAT = 110.57;
 const KM_PER_DEG_LNG_AT_EQUATOR = 111.32;
@@ -102,7 +101,9 @@ interface MarkerEntry {
   events: AtlasEvent[];
   marker: any;
   element: HTMLButtonElement;
-  labelEl: HTMLSpanElement;
+  /** 标签里的主体名（如「韩愈」），与事件名分开展示，避免只靠圆点颜色认主体 */
+  entityEl: HTMLSpanElement;
+  nameEl: HTMLSpanElement;
   /** 当前呈现的事件 id，用于避免播放时每帧重设位置与文案 */
   displayedId: string | null;
   /** 是否为最新的高亮事件，用于抬高层级避免标题被其他事件遮挡 */
@@ -169,13 +170,18 @@ function applyEventMarkerState(
     const entity = entityId ? entitiesById.get(entityId) : undefined;
     const point = wgs84ToGcj02(event.location.lng, event.location.lat);
     const name = resolveLocalized(event.name, locale);
+    const entityName = entity ? resolveLocalized(entity.name, locale) : '';
 
     entry.displayedId = event.id;
     entry.marker.show();
     entry.marker.setPosition([point.lng, point.lat]);
     entry.element.style.setProperty('--marker-color', entity?.color ?? '#8c2f24');
-    entry.labelEl.textContent = name;
-    entry.element.setAttribute('aria-label', t('map.eventLabel', { name }));
+    entry.entityEl.textContent = entityName;
+    entry.nameEl.textContent = name;
+    entry.element.setAttribute(
+      'aria-label',
+      t('map.eventLabel', { name: entityName ? `${entityName} · ${name}` : name }),
+    );
   }
 
   const active = event.id === latestId;
@@ -457,7 +463,6 @@ export function MapCanvas() {
   const routeHighlightRef = useRef<{ halo: any; line: any } | null>(null);
   const lastProgressRef = useRef<Map<string, number>>(new Map());
   const fittedAtlasIdRef = useRef<string | null>(null);
-  const bubbleTimerRef = useRef<number | null>(null);
   const lastBubbleRef = useRef<{ id: string; at: number } | null>(null);
   const arrivalStateRef = useRef<ArrivalState>({ timers: [], active: 0, lastAt: -Infinity });
   const zoomScaleRef = useRef(1);
@@ -485,10 +490,6 @@ export function MapCanvas() {
   const { locale, t } = useI18n();
 
   const clearBubble = () => {
-    if (bubbleTimerRef.current !== null) {
-      window.clearTimeout(bubbleTimerRef.current);
-      bubbleTimerRef.current = null;
-    }
     useAtlasStore.getState().setBubbleEvent(null);
   };
 
@@ -540,7 +541,6 @@ export function MapCanvas() {
 
     return () => {
       cancelled = true;
-      if (bubbleTimerRef.current !== null) window.clearTimeout(bubbleTimerRef.current);
       for (const timer of arrivalStateRef.current.timers) window.clearTimeout(timer);
       arrivalStateRef.current = { timers: [], active: 0, lastAt: -Infinity };
       map?.destroy();
@@ -1186,7 +1186,8 @@ export function MapCanvas() {
       element.type = 'button';
       element.className = 'atlas-marker';
       element.innerHTML =
-        '<span class="atlas-marker__label"></span><span class="atlas-marker__dot"></span>';
+        '<span class="atlas-marker__label"><span class="atlas-marker__entity"></span>' +
+        '<span class="atlas-marker__name"></span></span><span class="atlas-marker__dot"></span>';
 
       element.addEventListener('click', (clickEvent) => {
         clickEvent.stopPropagation();
@@ -1209,7 +1210,8 @@ export function MapCanvas() {
         events: group.events,
         marker,
         element,
-        labelEl: element.querySelector<HTMLSpanElement>('.atlas-marker__label')!,
+        entityEl: element.querySelector<HTMLSpanElement>('.atlas-marker__entity')!,
+        nameEl: element.querySelector<HTMLSpanElement>('.atlas-marker__name')!,
         displayedId: null,
         active: false,
       };
@@ -1410,7 +1412,8 @@ export function MapCanvas() {
     }
   }, [currentTime, dataset, activeEntityIds, filters, ready, showTerritories, showAdminBoundaries, showRegionLabels, selectedRoute, locale, zoom, playing, scrubbing, t]);
 
-  // 播放、拖动或时间跳转跨过事件时弹出气泡（固定 UI，避免 InfoWindow 被视口裁切）
+  // 播放、拖动或时间跳转跨过事件时显示信息条（时间轴下方的固定 UI，避免 InfoWindow 被视口裁切）。
+  // 显示后不设定时器收起：时间停在事件上就一直保留，跨到下一个事件时更新，离开事件区间或查看详情时清除。
   useEffect(() => {
     const setBubbleEvent = useAtlasStore.getState().setBubbleEvent;
 
@@ -1432,14 +1435,7 @@ export function MapCanvas() {
 
     const previous = lastBubbleRef.current;
     const showing = useAtlasStore.getState().bubbleEventId;
-    if (previous?.id === latest.id && showing === latest.id) {
-      // 暂停时让气泡常驻，不再按播放节奏自动消失
-      if (!playing && bubbleTimerRef.current !== null) {
-        window.clearTimeout(bubbleTimerRef.current);
-        bubbleTimerRef.current = null;
-      }
-      return;
-    }
+    if (previous?.id === latest.id && showing === latest.id) return;
 
     const now = Date.now();
     const gap = scrubbing ? SCRUB_BUBBLE_MIN_GAP_MS : BUBBLE_MIN_GAP_MS;
@@ -1447,19 +1443,7 @@ export function MapCanvas() {
 
     lastBubbleRef.current = { id: latest.id, at: now };
     setBubbleEvent(latest.id);
-
-    if (bubbleTimerRef.current !== null) {
-      window.clearTimeout(bubbleTimerRef.current);
-      bubbleTimerRef.current = null;
-    }
-    // 播放时按节奏 4s 收起；暂停/拖动时保留，直到时间离开该节点或手动关闭
-    if (playing) {
-      bubbleTimerRef.current = window.setTimeout(() => {
-        useAtlasStore.getState().setBubbleEvent(null);
-        bubbleTimerRef.current = null;
-      }, BUBBLE_DURATION_MS);
-    }
-  }, [currentTime, playing, scrubbing, dataset, activeEntityIds, filters, ready]);
+  }, [currentTime, scrubbing, dataset, activeEntityIds, filters, ready]);
 
   // 选中事件后定位（深链带 view 时优先恢复视野）
   useEffect(() => {

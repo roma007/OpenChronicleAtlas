@@ -13,7 +13,7 @@ import {
   toDateString,
   wgs84ToGcj02,
 } from '@atlas/shared';
-import type { AtlasEvent } from '@atlas/shared';
+import type { AtlasEvent, DatePrecision } from '@atlas/shared';
 import type { KeyboardEvent as ReactKeyboardEvent, PointerEvent as ReactPointerEvent } from 'react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { usePlayback } from '../../hooks/usePlayback';
@@ -21,8 +21,6 @@ import { useI18n } from '../../hooks/useI18n';
 import { useAtlasStore, type PlaybackSpeed } from '../../stores/useAtlasStore';
 
 const SPEEDS: PlaybackSpeed[] = [0.5, 1, 2, 4];
-/** 上一/下一事件跳转时，气泡停留时长 */
-const BUBBLE_DURATION_MS = 4000;
 
 export function Timeline() {
   const dataset = useAtlasStore((state) => state.dataset);
@@ -41,14 +39,22 @@ export function Timeline() {
   const setCurrentTime = useAtlasStore((state) => state.setCurrentTime);
   const setScrubbing = useAtlasStore((state) => state.setScrubbing);
   const setBubbleEvent = useAtlasStore((state) => state.setBubbleEvent);
+  const bubbleEventId = useAtlasStore((state) => state.bubbleEventId);
   const requestView = useAtlasStore((state) => state.requestView);
 
   usePlayback();
   const { locale, t, dateLocale } = useI18n();
 
+  /** 时间轴上的事件标签：主体名在前。圆点只靠颜色区分主体，标签必须自己说清是谁的事件。 */
+  const eventLabel = (event: AtlasEvent) => {
+    const entity = dataset?.entitiesById.get(event.entityIds[0] ?? '');
+    const entityName = entity ? resolveLocalized(entity.name, locale) : '';
+    const name = resolveLocalized(event.name, locale);
+    return entityName ? `${entityName} · ${name}` : name;
+  };
+
   const trackRef = useRef<HTMLDivElement>(null);
   const draggingRef = useRef(false);
-  const bubbleTimerRef = useRef<number | null>(null);
   const [trackWidth, setTrackWidth] = useState(0);
 
   useEffect(() => {
@@ -67,7 +73,6 @@ export function Timeline() {
   useEffect(
     () => () => {
       useAtlasStore.getState().setScrubbing(false);
-      if (bubbleTimerRef.current !== null) window.clearTimeout(bubbleTimerRef.current);
     },
     [],
   );
@@ -116,6 +121,8 @@ export function Timeline() {
     return latestEventAt(activeEvents, currentTime);
   }, [dataset, activeEntityIds, currentTime]);
 
+  const bubbleEvent = bubbleEventId ? dataset?.eventsById.get(bubbleEventId) : undefined;
+
   const eventNodes = useMemo(() => {
     if (!dataset || !timeline) return [];
     return applyEventFilters(dataset.events, filters)
@@ -151,18 +158,12 @@ export function Timeline() {
     if (!event) return;
     pause();
     setCurrentTime(eventStart(event));
-    // 关闭可能已打开的详情栏，改为气泡提示当前节点
+    // 关闭可能已打开的详情栏，改为在进度栏下方显示当前事件信息条
     selectEvent(null);
     const point = wgs84ToGcj02(event.location.lng, event.location.lat);
     const zoom = Math.max(useAtlasStore.getState().mapView?.zoom ?? 6, 6);
     requestView({ lng: point.lng, lat: point.lat, zoom });
     setBubbleEvent(event.id);
-
-    if (bubbleTimerRef.current !== null) window.clearTimeout(bubbleTimerRef.current);
-    bubbleTimerRef.current = window.setTimeout(() => {
-      useAtlasStore.getState().setBubbleEvent(null);
-      bubbleTimerRef.current = null;
-    }, BUBBLE_DURATION_MS);
   };
 
   const markers = useMemo(() => {
@@ -182,6 +183,13 @@ export function Timeline() {
   const startYear = new Date(timeline.start).getUTCFullYear();
   const endYear = new Date(timeline.end).getUTCFullYear();
   const yearValue = new Date(currentTime).getUTCFullYear();
+
+  const bubbleEntity = bubbleEvent
+    ? dataset.entitiesById.get(bubbleEvent.entityIds[0] ?? '')
+    : undefined;
+  const bubbleEntityName = bubbleEntity ? resolveLocalized(bubbleEntity.name, locale) : '';
+  const bubblePrecision =
+    (bubbleEvent?.extensions?.datePrecision as DatePrecision | undefined) ?? datePrecision;
 
   const seekFromClientX = (clientX: number) => {
     const element = trackRef.current;
@@ -297,7 +305,7 @@ export function Timeline() {
               aria-label={t('event.previous')}
               title={
                 previousEvent
-                  ? `${t('event.previous')}：${resolveLocalized(previousEvent.name, locale)}`
+                  ? `${t('event.previous')}：${eventLabel(previousEvent)}`
                   : t('event.previous')
               }
               disabled={!previousEvent}
@@ -311,7 +319,7 @@ export function Timeline() {
               aria-label={t('event.next')}
               title={
                 nextEvent
-                  ? `${t('event.next')}：${resolveLocalized(nextEvent.name, locale)}`
+                  ? `${t('event.next')}：${eventLabel(nextEvent)}`
                   : t('event.next')
               }
               disabled={!nextEvent}
@@ -331,9 +339,9 @@ export function Timeline() {
               >
                 {formatDate(viewport?.start ?? timeline.start, dateLocale, datePrecision)}
               </span>
-              {/* 节点名改由地图气泡提示，这里只保留读屏播报，避免重复 */}
+              {/* 事件名改由进度栏下方的信息条提示，这里只保留读屏播报，避免重复 */}
               <span className="sr-only" aria-live="polite" aria-atomic="true">
-                {currentEvent ? resolveLocalized(currentEvent.name, locale) : ''}
+                {currentEvent ? eventLabel(currentEvent) : ''}
               </span>
               <span
                 className={`absolute left-full top-0 hidden -translate-x-1/2 whitespace-nowrap tabular-nums text-ink-soft/60 transition-opacity sm:block ${
@@ -383,13 +391,13 @@ export function Timeline() {
                   <button
                     key={marker.event.id}
                     type="button"
-                    aria-label={`${resolveLocalized(marker.event.name, locale)}，${formatDate(
+                    aria-label={`${eventLabel(marker.event)}，${formatDate(
                       eventStart(marker.event),
                       dateLocale,
                       datePrecision,
                     )}`}
                     aria-current={active ? 'true' : undefined}
-                    title={resolveLocalized(marker.event.name, locale)}
+                    title={eventLabel(marker.event)}
                     onClick={() => {
                       pause();
                       setCurrentTime(eventStart(marker.event));
@@ -475,57 +483,101 @@ export function Timeline() {
           </div>
         </div>
 
-        <div className="mt-1 flex items-center justify-between gap-2">
-          <div className="flex items-center gap-1 sm:hidden">
-            {SPEEDS.map((value) => (
-              <button
-                key={value}
-                type="button"
-                aria-pressed={speed === value}
-                onClick={() => setSpeed(value)}
-                className={`rounded-full px-2 py-1 text-[10px] tabular-nums transition ${
-                  speed === value
-                    ? 'bg-cinnabar text-parchment'
-                    : 'text-ink-soft hover:bg-ink/5'
-                }`}
-              >
-                {value}x
-              </button>
-            ))}
+        <div className="mt-2 grid grid-cols-2 items-center gap-x-3">
+          <div className="flex min-w-0 items-center justify-end">
+            {bubbleEvent ? (
+              <div className="min-w-0 max-w-full text-right">
+                <p className="truncate font-serif text-sm font-semibold text-ink">
+                  {resolveLocalized(bubbleEvent.name, locale)}
+                </p>
+                <p className="mt-0.5 flex items-center justify-end gap-1.5 text-[10px] tabular-nums text-ink-soft/70">
+                  {bubbleEntityName ? (
+                    <span
+                      className="inline-flex shrink-0 items-center gap-1 font-semibold"
+                      style={{ color: bubbleEntity?.color }}
+                    >
+                      <span
+                        aria-hidden
+                        className="h-1.5 w-1.5 rounded-full"
+                        style={{ backgroundColor: bubbleEntity?.color }}
+                      />
+                      {bubbleEntityName}
+                    </span>
+                  ) : null}
+                  <span className="truncate">
+                    {formatDate(eventStart(bubbleEvent), dateLocale, bubblePrecision)}
+                  </span>
+                </p>
+              </div>
+            ) : null}
           </div>
 
-          {datePrecision === 'year' ? (
-            <input
-              type="number"
-              aria-label={t('timeline.jumpToYear')}
-              min={startYear}
-              max={endYear}
-              value={yearValue}
-              onChange={(event) => {
-                const year = Number(event.target.value);
-                if (!Number.isFinite(year)) return;
-                pause();
-                setCurrentTime(
-                  Date.UTC(
-                    Math.min(endYear, Math.max(startYear, Math.trunc(year))),
-                    0,
-                    1,
-                  ),
-                );
-              }}
-              className="ml-auto hidden w-20 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft focus:border-cinnabar/50 focus:outline-none md:block"
-            />
-          ) : (
-            <input
-              type="date"
-              aria-label={t('timeline.jumpToDate')}
-              min={toDateString(timeline.start)}
-              max={toDateString(timeline.end)}
-              value={dateValue}
-              onChange={(event) => handleDateChange(event.target.value)}
-              className="ml-auto hidden rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft focus:border-cinnabar/50 focus:outline-none md:block"
-            />
-          )}
+          <div className="flex min-w-0 items-center gap-2">
+            {bubbleEvent ? (
+              <button
+                type="button"
+                onClick={() => {
+                  pause();
+                  selectEvent(bubbleEvent.id);
+                  setBubbleEvent(null);
+                }}
+                className="shrink-0 rounded-full bg-cinnabar px-3 py-1 text-[11px] text-parchment transition hover:bg-cinnabar/90"
+              >
+                {t('common.viewDetails')}
+              </button>
+            ) : null}
+
+            {datePrecision === 'year' ? (
+              <input
+                type="number"
+                aria-label={t('timeline.jumpToYear')}
+                min={startYear}
+                max={endYear}
+                value={yearValue}
+                onChange={(event) => {
+                  const year = Number(event.target.value);
+                  if (!Number.isFinite(year)) return;
+                  pause();
+                  setCurrentTime(
+                    Date.UTC(
+                      Math.min(endYear, Math.max(startYear, Math.trunc(year))),
+                      0,
+                      1,
+                    ),
+                  );
+                }}
+                className="ml-auto hidden w-20 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft focus:border-cinnabar/50 focus:outline-none md:block"
+              />
+            ) : (
+              <input
+                type="date"
+                aria-label={t('timeline.jumpToDate')}
+                min={toDateString(timeline.start)}
+                max={toDateString(timeline.end)}
+                value={dateValue}
+                onChange={(event) => handleDateChange(event.target.value)}
+                className="ml-auto hidden rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft focus:border-cinnabar/50 focus:outline-none md:block"
+              />
+            )}
+          </div>
+        </div>
+
+        <div className="mt-1 flex items-center gap-1 sm:hidden">
+          {SPEEDS.map((value) => (
+            <button
+              key={value}
+              type="button"
+              aria-pressed={speed === value}
+              onClick={() => setSpeed(value)}
+              className={`rounded-full px-2 py-1 text-[10px] tabular-nums transition ${
+                speed === value
+                  ? 'bg-cinnabar text-parchment'
+                  : 'text-ink-soft hover:bg-ink/5'
+              }`}
+            >
+              {value}x
+            </button>
+          ))}
         </div>
       </div>
     </section>
