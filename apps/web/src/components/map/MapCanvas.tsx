@@ -13,6 +13,7 @@ import {
   applyEventFilters,
   buildRouteGeometry,
   clusterEvents,
+  eventStart,
   latestEventAt,
   matchesRegionFilter,
   isRegionDescendant,
@@ -21,15 +22,20 @@ import {
   regionAncestors,
   regionShortName,
   resolveLocalized,
+  routeLabelPoint,
+  routeProgress,
   routeStyleForSegmentType,
+  sampleRouteAt,
   segmentTypeLabel,
   territoryVisualStyle,
+  trailPath,
   wgs84ToGcj02,
 } from '@atlas/shared';
 import { useEffect, useRef, useState } from 'react';
 import { amapStyleId, loadAMap } from '../../map/amap';
-import { routeProgress, sampleRouteAt } from '../../map/route-visuals';
-import { useAtlasStore } from '../../stores/useAtlasStore';
+import { RouteEffectLayer } from '../../map/webgl-effects';
+import { MapAngleControl } from './MapAngleControl';
+import { useAtlasStore, type OrbitSpeed } from '../../stores/useAtlasStore';
 import { useI18n } from '../../hooks/useI18n';
 import { RouteTooltip } from './RouteTooltip';
 
@@ -37,8 +43,6 @@ const INITIAL_CENTER: [number, number] = [106.5, 32];
 const BUBBLE_MIN_GAP_MS = 1200;
 /** 拖动时间轴时的事件信息条：跟手更新，不需要播放时那么长的间隔 */
 const SCRUB_BUBBLE_MIN_GAP_MS = 120;
-const KM_PER_DEG_LAT = 110.57;
-const KM_PER_DEG_LNG_AT_EQUATOR = 111.32;
 const DEFENSE_TICK_INTERVAL_M = 24000;
 const DEFENSE_TICK_MIN_ZOOM = 6;
 const ROUTE_LABEL_MIN_ZOOM = 6;
@@ -46,7 +50,6 @@ const ROUTE_LABEL_PROGRESS = 0.45;
 const ROUTE_HEAD_MIN_ZOOM = 5;
 const ROUTE_LABEL_PADDING_PX = 3;
 /** 线头尾迹长度（米），只画在活跃路线的线头后方 */
-const ROUTE_TRAIL_LENGTH_M = 14000;
 /** 抵达涟漪持续时间 */
 const ROUTE_ARRIVAL_MS = 1500;
 /** 拖动时间轴时限制涟漪密度：同时最多几圈、两圈之间至少隔多久 */
@@ -56,6 +59,38 @@ const ARRIVAL_MIN_GAP_MS = 90;
 const ROUTE_GHOST_MIN_ZOOM = 5;
 /** 到达该缩放级别后按精确坐标拆分圆点，不同地点各有自己的点 */
 const MARKER_SPLIT_ZOOM = 12;
+/**
+ * 当前事件所属线路整体抬高的层级偏移。
+ * 普通路线最高是番号牌 120、事件圆点 130，抬高 150 后线路落在 192–220，
+ * 压过所有普通标注；当前事件圆点再用 400 压在线路之上。
+ */
+const ACTIVE_ROUTE_Z_BOOST = 150;
+const ACTIVE_EVENT_Z = 400;
+/**
+ * 流光最低缩放。再远时线路已缩成细线，粒子会互相叠成噪声。
+ */
+const FLOW_MIN_ZOOM = 4.5;
+/** 巡游速度（度/秒）；跟随同时开启时再乘 0.5，避免晕 */
+const ORBIT_DEG_PER_SECOND: Record<OrbitSpeed, number> = {
+  slow: 1.5,
+  medium: 3,
+  fast: 5,
+};
+/** 事件标签分级：重要事件在低缩放也保留，普通事件只在放大或悬停时出现 */
+const EVENT_LABEL_ZOOM: Record<number, number> = { 3: 5, 2: 7, 1: 9 };
+const EVENT_LABEL_MAX_WIDTH = 220;
+/**
+ * 发生在固定地点、没有行进箭头的事件类别：即使同主体路线正好经过，
+ * 也不把标签拖到线头上。其余类别（行军、渡口、战斗、会师等）按路线跟随。
+ */
+const FIXED_EVENT_CATEGORIES = new Set([
+  '会议',
+  '重要会议',
+  '政权',
+  '根据地',
+  '建制',
+  '牺牲',
+]);
 
 interface LineEntry {
   feature: AtlasRouteFeature;
@@ -80,6 +115,10 @@ interface LineEntry {
   baseWeight: number;
   baseOpacity: number;
   dimmed: boolean;
+  /** 播放时非当前事件主体的线路：整体压暗，突出当前行动 */
+  muted: boolean;
+  /** 是否为当前事件所属线路（层级整体抬高） */
+  active: boolean;
 }
 
 interface RouteTipState {
@@ -104,10 +143,19 @@ interface MarkerEntry {
   /** 标签里的主体名（如「韩愈」），与事件名分开展示，避免只靠圆点颜色认主体 */
   entityEl: HTMLSpanElement;
   nameEl: HTMLSpanElement;
+  countEl: HTMLSpanElement;
   /** 当前呈现的事件 id，用于避免播放时每帧重设位置与文案 */
   displayedId: string | null;
   /** 是否为最新的高亮事件，用于抬高层级避免标题被其他事件遮挡 */
   active: boolean;
+  /** 当前事件的等级：3 为关键事件，低缩放也保留标签 */
+  importance: number;
+  /** 已换算到 GCJ-02 的落点，用于标签避让 */
+  point: [number, number];
+  /** 该聚合点发生过的历史事件数 */
+  count: number;
+  entityText: string;
+  nameText: string;
 }
 
 interface MarkerGroup {
@@ -161,6 +209,7 @@ function applyEventMarkerState(
   const event = latestEventAt(entry.events, time);
   if (!event) {
     entry.displayedId = null;
+    entry.element.classList.remove('atlas-marker--active', 'atlas-marker--labeled');
     entry.marker.hide();
     return;
   }
@@ -171,26 +220,252 @@ function applyEventMarkerState(
     const point = wgs84ToGcj02(event.location.lng, event.location.lat);
     const name = resolveLocalized(event.name, locale);
     const entityName = entity ? resolveLocalized(entity.name, locale) : '';
+    const color = entity?.color ?? '#8c2f24';
+    const count = entry.events.filter((item) => eventStart(item) <= time).length;
 
     entry.displayedId = event.id;
+    entry.point = [point.lng, point.lat];
+    entry.importance = event.importance ?? 1;
+    entry.entityText = entityName;
+    entry.nameText = name;
+    entry.count = count;
     entry.marker.show();
     entry.marker.setPosition([point.lng, point.lat]);
-    entry.element.style.setProperty('--marker-color', entity?.color ?? '#8c2f24');
+    entry.element.style.setProperty('--marker-color', color);
+    applyLabelPalette(entry.element, color);
+    entry.element.dataset.importance = String(entry.importance);
     entry.entityEl.textContent = entityName;
     entry.nameEl.textContent = name;
+    entry.countEl.textContent = count > 99 ? '99+' : count > 2 ? String(count) : '';
+    entry.element.classList.toggle('atlas-marker--cluster', count > 2);
     entry.element.setAttribute(
       'aria-label',
       t('map.eventLabel', { name: entityName ? `${entityName} · ${name}` : name }),
     );
+
+    // 新事件出现时给一个极轻的落点动效；播放中每秒都可能换点，不叠加动画
+    if (!prefersReducedMotion()) {
+      entry.element.classList.remove('atlas-marker--enter');
+      void entry.element.offsetWidth;
+      entry.element.classList.add('atlas-marker--enter');
+    }
   }
 
   const active = event.id === latestId;
   if (entry.active !== active) {
     entry.active = active;
     // 高亮事件的标题必须压在其它圆点与标题之上，避免被遮挡
-    entry.marker.setzIndex(active ? 130 : 100);
+    entry.marker.setzIndex(active ? ACTIVE_EVENT_Z : 100);
   }
   entry.element.classList.toggle('atlas-marker--active', active);
+  entry.element.classList.toggle('atlas-marker--key', entry.importance >= 3);
+}
+
+/**
+ * 事件/番号标签的纸色跟随主体色：
+ * 非当前事件用主体色 14% 的浅染底，当前事件用主体色实底；
+ * 再按主体色亮度选择深墨或纸白文字，浅色主体（如陕北红军的粉红）也能读清。
+ */
+interface LabelPalette {
+  /** 非当前事件的浅染底色 */
+  tint: string;
+  /** 浅染底的描边 */
+  border: string;
+  /** 非当前事件的主体名颜色（浅色主体会压深） */
+  accent: string;
+  /** 当前事件的实底颜色 */
+  solid: string;
+  /** 实底上的主文字颜色 */
+  onSolid: string;
+  /** 实底上的主体名颜色 */
+  onSolidSub: string;
+}
+
+const PAPER_RGB: [number, number, number] = [250, 246, 238];
+const INK_RGB: [number, number, number] = [43, 36, 29];
+
+function hexToRgb(value: string): [number, number, number] {
+  const hex = value.trim().replace('#', '');
+  if (hex.length === 3) {
+    return [
+      parseInt(hex[0]! + hex[0]!, 16),
+      parseInt(hex[1]! + hex[1]!, 16),
+      parseInt(hex[2]! + hex[2]!, 16),
+    ];
+  }
+  if (hex.length >= 6) {
+    return [
+      parseInt(hex.slice(0, 2), 16),
+      parseInt(hex.slice(2, 4), 16),
+      parseInt(hex.slice(4, 6), 16),
+    ];
+  }
+  return [140, 47, 36];
+}
+
+function mixRgb(
+  a: [number, number, number],
+  b: [number, number, number],
+  ratio: number,
+): [number, number, number] {
+  return [
+    Math.round(a[0] + (b[0] - a[0]) * ratio),
+    Math.round(a[1] + (b[1] - a[1]) * ratio),
+    Math.round(a[2] + (b[2] - a[2]) * ratio),
+  ];
+}
+
+function rgbaCss(rgb: [number, number, number], alpha = 1): string {
+  return `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${alpha})`;
+}
+
+function relativeLuminance([r, g, b]: [number, number, number]): number {
+  const channel = (value: number) => {
+    const v = value / 255;
+    return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4;
+  };
+  return 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b);
+}
+
+function labelPalette(color: string): LabelPalette {
+  const rgb = hexToRgb(color);
+  const light = relativeLuminance(rgb) > 0.2;
+  return {
+    tint: rgbaCss(mixRgb(rgb, PAPER_RGB, 0.86), 0.96),
+    border: rgbaCss(rgb, 0.5),
+    accent: light ? rgbaCss(mixRgb(rgb, INK_RGB, 0.55)) : rgbaCss(rgb),
+    solid: rgbaCss(rgb),
+    onSolid: light ? '#2b241d' : '#faf6ee',
+    onSolidSub: light
+      ? rgbaCss(mixRgb(rgb, INK_RGB, 0.45), 0.9)
+      : rgbaCss(mixRgb(rgb, [255, 255, 255], 0.55), 0.95),
+  };
+}
+
+function applyLabelPalette(element: HTMLElement, color: string): void {
+  const palette = labelPalette(color);
+  element.style.setProperty('--label-bg', palette.tint);
+  element.style.setProperty('--label-border', palette.border);
+  element.style.setProperty('--label-accent', palette.accent);
+  element.style.setProperty('--label-solid', palette.solid);
+  element.style.setProperty('--label-on-solid', palette.onSolid);
+  element.style.setProperty('--label-on-solid-sub', palette.onSolidSub);
+}
+
+/**
+ * 找出「这个事件对应的路线段」：
+ * 1. 优先日期区间包含事件日期的同主体路线；
+ * 2. 其次取事件之前最近开始的一段；
+ * 3. 再次取事件之后最先开始的一段。
+ * 防线没有行进箭头，不参与；尚未走到（progress 为 0）的路线也不参与。
+ */
+function routeForEvent(
+  event: AtlasEvent,
+  entries: Iterable<LineEntry>,
+): LineEntry | undefined {
+  if (event.extensions?.routeEvent === false) return undefined;
+  if (FIXED_EVENT_CATEGORIES.has(event.category)) return undefined;
+
+  const time = eventStart(event);
+  let best: LineEntry | undefined;
+  let bestScore = Number.POSITIVE_INFINITY;
+
+  for (const entry of entries) {
+    const properties = entry.feature.properties;
+    if (properties.segmentType === 'defense') continue;
+    if (!event.entityIds.includes(properties.entityId)) continue;
+    if (entry.progress <= 0) continue;
+
+    const start = parseDateString(properties.startDate);
+    const end = parseDateString(properties.endDate);
+    const inRange = time >= start && time <= end;
+    const distance = inRange ? 0 : time >= start ? time - start : start - time;
+    const rank = inRange ? 0 : time >= start ? 1 : 2;
+    // 多主体事件（如会师）优先跟事件的第一主体，避免跟到另一方
+    const entityRank = properties.entityId === event.entityIds[0] ? 0 : 1;
+    const score = entityRank * 1e11 + rank * 1e12 + distance;
+
+    if (score < bestScore) {
+      best = entry;
+      bestScore = score;
+    }
+  }
+
+  return best;
+}
+
+/**
+ * 事件标签跟随路线箭头：取该事件对应路线在当前时间的线头位置。
+ * 路线尚未开始、或找不到对应路线时，保持在事件原始坐标。
+ */
+function eventFollowPoint(
+  event: AtlasEvent,
+  entries: Iterable<LineEntry>,
+): { point: [number, number]; route: LineEntry } | null {
+  const route = routeForEvent(event, entries);
+  if (!route) return null;
+
+  const distance = route.geometry.totalLength * Math.min(1, route.progress);
+  const sample = sampleRouteAt(route.geometry, distance);
+  if (!sample) return null;
+
+  const point = wgs84ToGcj02(sample.point[0], sample.point[1]);
+  return { point: [point.lng, point.lat], route };
+}
+
+/**
+ * 事件标签的显示规则：只让「当前事件」和「关键事件」常驻，
+ * 其余在放大到一定级别后才出现，悬停时由 CSS 兜底。
+ * 这样全国视角不再被几十条小药丸盖住，线路与地形重新成为主角。
+ */
+function updateEventLabelVisibility(
+  entry: MarkerEntry,
+  zoom: number,
+  playing: boolean,
+  activeId: string | undefined,
+  map: any,
+  AMap: any,
+  placedRects: ScreenRect[],
+): ScreenRect | null {
+  const active = entry.displayedId !== null && entry.displayedId === activeId;
+  const threshold = EVENT_LABEL_ZOOM[entry.importance] ?? 99;
+  const wanted = active || (!playing && zoom >= threshold);
+
+  if (!wanted) {
+    entry.element.classList.remove('atlas-marker--labeled');
+    return null;
+  }
+
+  const containerPoint = map.lngLatToContainer(
+    new AMap.LngLat(entry.point[0], entry.point[1]),
+  );
+  const text = entry.entityText ? `${entry.entityText} · ${entry.nameText}` : entry.nameText;
+  const rect = estimateEventLabelRect(text, containerPoint.x, containerPoint.y);
+
+  if (!active && placedRects.some((placed) => rectsOverlap(placed, rect))) {
+    entry.element.classList.remove('atlas-marker--labeled');
+    return null;
+  }
+
+  entry.element.classList.add('atlas-marker--labeled');
+  return rect;
+}
+
+/**
+ * 当前事件所属线路前置：线、未尽之路、尾迹、番号牌、线头、齿线、据点一起抬高，
+ * 避免被其它事件圆点、番号牌或地区标注盖住。
+ */
+function applyLineZIndex(entry: LineEntry, active: boolean): void {
+  if (entry.active === active) return;
+  entry.active = active;
+  const boost = active ? ACTIVE_ROUTE_Z_BOOST : 0;
+  entry.line.setOptions({ zIndex: 50 + boost });
+  entry.ghost?.setOptions({ zIndex: 42 + boost });
+  entry.trail?.setOptions({ zIndex: 56 + boost });
+  entry.label?.setOptions({ zIndex: 120 + boost });
+  entry.head?.marker.setzIndex(58 + boost);
+  for (const tick of entry.ticks) tick.marker.setzIndex(52 + boost);
+  for (const point of entry.strongpoints) point.marker.setzIndex(90 + boost);
 }
 
 interface TerritoryVisibilityState {
@@ -334,39 +609,12 @@ function applyRegionLabelVisibility(
   }
 }
 
-/** 以公里为单位在局部平面上偏移一个经纬度点 */
-function offsetPoint(
-  point: [number, number],
-  eastKm: number,
-  northKm: number,
-): [number, number] {
-  const latRad = (point[1] * Math.PI) / 180;
-  const lngScale = Math.max(0.2, Math.cos(latRad));
-  return [
-    point[0] + eastKm / (KM_PER_DEG_LNG_AT_EQUATOR * lngScale),
-    point[1] + northKm / KM_PER_DEG_LAT,
-  ];
-}
-
 /** 取路线某里程处的点、法线方向与行进方向（角度制，0=正北，顺时针） */
 function sampleRoute(
   geometry: RouteGeometry,
   distance: number,
 ): ReturnType<typeof sampleRouteAt> {
   return sampleRouteAt(geometry, distance);
-}
-
-/** 线头后方一小段尾迹：按等弧长采样，保证折线均匀 */
-function trailPath(geometry: RouteGeometry, progress: number): [number, number][] {
-  const end = geometry.totalLength * progress;
-  const start = Math.max(0, end - ROUTE_TRAIL_LENGTH_M);
-  const steps = 10;
-  const points: [number, number][] = [];
-  for (let index = 0; index <= steps; index += 1) {
-    const sample = sampleRoute(geometry, start + ((end - start) * index) / steps);
-    if (sample) points.push(toGcjPoint(sample.point));
-  }
-  return points;
 }
 
 /** 抵达终点时放一圈扩散涟漪，1.5s 后自动移除；拖动时间轴时按密度限流 */
@@ -444,12 +692,34 @@ function rectsOverlap(a: ScreenRect, b: ScreenRect): boolean {
   );
 }
 
-/** 番号牌缺省落点：路线中点向法线方向偏移，避免压住线本身 */
-function defaultLabelPoint(geometry: RouteGeometry): [number, number] {
-  const sample = sampleRoute(geometry, geometry.totalLength * 0.5);
-  if (!sample) return geometry.coordinates[0]!;
-  const [normalEast, normalNorth] = sample.normal;
-  return offsetPoint(sample.point, normalEast * 7, normalNorth * 7);
+/**
+ * 事件标签是圆点上方的两行小笺：主体一行、事件名一行。
+ * 宽度按最长一行估算并夹到 CSS 的最大宽度，高度按实际行高留足。
+ */
+function estimateEventLabelRect(text: string, x: number, y: number): ScreenRect {
+  let wide = 0;
+  let narrow = 0;
+  for (const char of text) {
+    if (/[\u2e80-\u9fff\uf900-\ufaff]/.test(char)) wide += 1;
+    else narrow += 1;
+  }
+  const width = Math.min(EVENT_LABEL_MAX_WIDTH, Math.max(64, wide * 12 + narrow * 6.4 + 20));
+  const height = 30;
+  return {
+    left: x - width / 2,
+    right: x + width / 2,
+    // 标签在圆点上方，底边留 10px 给圆点与标签之间的箭头
+    top: y - height - 14,
+    bottom: y - 14,
+  };
+}
+
+let reducedMotionQuery: MediaQueryList | null = null;
+
+function prefersReducedMotion(): boolean {
+  if (typeof window === 'undefined' || !window.matchMedia) return false;
+  reducedMotionQuery ??= window.matchMedia('(prefers-reduced-motion: reduce)');
+  return reducedMotionQuery.matches;
 }
 
 export function MapCanvas() {
@@ -461,6 +731,11 @@ export function MapCanvas() {
   const territoryEntriesRef = useRef<Map<string, TerritoryEntry>>(new Map());
   const regionLabelEntriesRef = useRef<Map<string, RegionLabelEntry>>(new Map());
   const routeHighlightRef = useRef<{ halo: any; line: any } | null>(null);
+  const effectLayerRef = useRef<RouteEffectLayer | null>(null);
+  const followPointRef = useRef<[number, number] | null>(null);
+  const lastCinematicEventRef = useRef<string | null>(null);
+  const cinematicHoldUntilRef = useRef(0);
+  const lastViewSyncRef = useRef(0);
   const lastProgressRef = useRef<Map<string, number>>(new Map());
   const fittedAtlasIdRef = useRef<string | null>(null);
   const lastBubbleRef = useRef<{ id: string; at: number } | null>(null);
@@ -483,6 +758,11 @@ export function MapCanvas() {
   const showTerritories = useAtlasStore((state) => state.showTerritories);
   const showAdminBoundaries = useAtlasStore((state) => state.showAdminBoundaries);
   const showRegionLabels = useAtlasStore((state) => state.showRegionLabels);
+  const basemap = useAtlasStore((state) => state.basemap);
+  const mapAngle = useAtlasStore((state) => state.mapAngle);
+  const cinematicFollow = useAtlasStore((state) => state.cinematicFollow);
+  const cinematicOrbit = useAtlasStore((state) => state.cinematicOrbit);
+  const cinematicOrbitSpeed = useAtlasStore((state) => state.cinematicOrbitSpeed);
   const viewRequest = useAtlasStore((state) => state.viewRequest);
   const regionFocus = useAtlasStore((state) => state.regionFocus);
   const routeFocus = useAtlasStore((state) => state.routeFocus);
@@ -495,7 +775,10 @@ export function MapCanvas() {
 
   useEffect(() => {
     let cancelled = false;
+    let readyFrame = 0;
     let map: any;
+    const satellite = basemap === 'satellite';
+    const savedView = useAtlasStore.getState().mapView;
 
     loadAMap()
       .then((AMap) => {
@@ -503,11 +786,17 @@ export function MapCanvas() {
 
         amapRef.current = AMap;
         map = new AMap.Map(containerRef.current, {
-          viewMode: '2D',
-          zoom: 4,
-          center: INITIAL_CENTER,
-          mapStyle: amapStyleId(),
-          showLabel: true,
+          viewMode: '3D',
+          pitch: mapAngle.pitch,
+          rotation: mapAngle.rotation,
+          pitchEnable: true,
+          rotateEnable: true,
+          skyColor: '#171310',
+          zoom: savedView?.zoom ?? 4,
+          center: savedView ? [savedView.lng, savedView.lat] : INITIAL_CENTER,
+          layers: satellite ? [new AMap.TileLayer.Satellite()] : undefined,
+          mapStyle: satellite ? undefined : amapStyleId(),
+          showLabel: !satellite,
         });
         map.addControl(new AMap.Scale());
         map.on('click', () => {
@@ -517,23 +806,48 @@ export function MapCanvas() {
         });
 
         const syncView = () => {
+          const now = performance.now();
+          const state = useAtlasStore.getState();
+          const anyCinematic = state.cinematicFollow || state.cinematicOrbit;
+          // 镜头模式下中心/旋转每帧都在变，降频同步 store，避免整页跟着重渲染
+          if (anyCinematic && now - lastViewSyncRef.current < 400) return;
+          lastViewSyncRef.current = now;
           const center = map.getCenter();
           const nextZoom = map.getZoom();
           setZoom(nextZoom);
+          useAtlasStore.getState().setMapAngle({
+            pitch: map.getPitch(),
+            rotation: map.getRotation(),
+          });
+          const angle = useAtlasStore.getState().mapAngle;
           useAtlasStore.getState().setMapView({
             lng: center.getLng(),
             lat: center.getLat(),
             zoom: nextZoom,
+            pitch: angle.pitch,
+            rotation: angle.rotation,
           });
         };
         map.on('moveend', syncView);
         map.on('zoomend', syncView);
+        map.on('pitchend', syncView);
+        map.on('rotateend', syncView);
 
         mapRef.current = map;
+        setZoom(map.getZoom());
+        syncView();
+        // 切换底图时沿用当前视野，不再重新 fitView
+        const currentDataset = useAtlasStore.getState().dataset;
+        fittedAtlasIdRef.current =
+          savedView && currentDataset ? currentDataset.manifest.id : null;
         if (import.meta.env.DEV) {
           (window as unknown as { __atlasMap?: any }).__atlasMap = map;
         }
-        setReady(true);
+        // 下一帧再置 ready：确保切换底图时先经历一次 ready=false，
+        // 否则 React 会把 false/true 合并，重建覆盖物的 effect 不会重跑。
+        readyFrame = window.requestAnimationFrame(() => {
+          if (!cancelled) setReady(true);
+        });
       })
       .catch((loadError: Error) => {
         if (!cancelled) setError(loadError.message);
@@ -541,6 +855,7 @@ export function MapCanvas() {
 
     return () => {
       cancelled = true;
+      window.cancelAnimationFrame(readyFrame);
       for (const timer of arrivalStateRef.current.timers) window.clearTimeout(timer);
       arrivalStateRef.current = { timers: [], active: 0, lastAt: -Infinity };
       map?.destroy();
@@ -555,7 +870,7 @@ export function MapCanvas() {
       fittedAtlasIdRef.current = null;
       setReady(false);
     };
-  }, []);
+  }, [basemap]);
 
   // 建立/重建时代疆域遮罩：多边形置于路线与标记之下
   useEffect(() => {
@@ -611,6 +926,8 @@ export function MapCanvas() {
 
       const labelSource = feature.properties.label ?? feature.properties.name ?? entity.name;
       const labelPoint = feature.properties.labelPoint ?? ringCenter(parts[0] ?? []);
+      const territoryLabelColor = territoryStyle.neutralStroke ? '#6b7280' : entity.color;
+      const territoryPalette = labelPalette(territoryLabelColor);
       const label = new AMap.Text({
         text: resolveLocalized(labelSource, locale),
         position: toGcjPoint(labelPoint),
@@ -622,9 +939,9 @@ export function MapCanvas() {
           'font-family': '"Songti SC", "STSong", serif',
           'font-weight': '600',
           'font-style': territoryStyle.italic ? 'italic' : 'normal',
-          color: territoryStyle.neutralStroke ? '#6b7280' : entity.color,
-          'background-color': 'rgba(247, 241, 229, 0.78)',
-          border: `1px solid ${territoryStyle.neutralStroke ? '#6b7280' : entity.color}55`,
+          color: territoryPalette.accent,
+          'background-color': territoryPalette.tint,
+          border: `1px solid ${territoryPalette.border}`,
           'border-radius': '999px',
           padding: '1px 6px',
           'white-space': 'nowrap',
@@ -827,6 +1144,7 @@ export function MapCanvas() {
       }
 
       const geometry = buildRouteGeometry(route);
+      const key = `${route.properties.entityId}:${route.properties.order}:${route.properties.startDate}`;
       const style = routeStyleForSegmentType(route.properties.segmentType);
       const isDefense = route.properties.segmentType === 'defense';
       const isKmt = route.properties.entityId.startsWith('kmt-');
@@ -853,6 +1171,11 @@ export function MapCanvas() {
         lineJoin: 'round',
         lineCap: 'round',
         showDir: !useDefenseSymbol,
+        dirColor: '#f7f1e5',
+        // 纸色描边让线在密集路网与疆域面上仍然清楚，像地图册里的套色印刷
+        isOutline: true,
+        outlineColor: '#f7f1e5',
+        borderWeight: 0.7,
         zIndex: 50,
       });
       line.hide();
@@ -895,9 +1218,10 @@ export function MapCanvas() {
       let labelPoint: [number, number] | null = null;
       let labelText = '';
       if (route.properties.label) {
-        const rawPoint = route.properties.labelPoint ?? defaultLabelPoint(geometry);
+        const rawPoint = route.properties.labelPoint ?? routeLabelPoint(geometry);
         labelPoint = toGcjPoint(rawPoint);
         labelText = resolveLocalized(route.properties.label, locale);
+        const routePalette = labelPalette(entity.color);
         label = new AMap.Text({
           text: labelText,
           position: labelPoint,
@@ -909,9 +1233,9 @@ export function MapCanvas() {
             'font-size': '11px',
             'font-family': '"Songti SC", "STSong", serif',
             'font-weight': '600',
-            color: entity.color,
-            'background-color': 'rgba(247, 241, 229, 0.9)',
-            border: `1px solid ${entity.color}66`,
+            color: routePalette.accent,
+            'background-color': routePalette.tint,
+            border: `1px solid ${routePalette.border}`,
             'border-radius': '999px',
             padding: '1px 6px',
             'white-space': 'nowrap',
@@ -960,7 +1284,8 @@ export function MapCanvas() {
         line.setOptions({
           strokeWeight: weight * zoomScaleRef.current,
           strokeOpacity: opacity,
-          zIndex: 50,
+          zIndex:
+            50 + (lineEntriesRef.current.get(key)?.active ? ACTIVE_ROUTE_Z_BOOST : 0),
         });
         if (map.getContainer) map.getContainer().style.cursor = '';
       };
@@ -968,7 +1293,8 @@ export function MapCanvas() {
         line.setOptions({
           strokeWeight: weight * zoomScaleRef.current + 2.5,
           strokeOpacity: Math.min(1, opacity + 0.15),
-          zIndex: 62,
+          zIndex:
+            62 + (lineEntriesRef.current.get(key)?.active ? ACTIVE_ROUTE_Z_BOOST : 0),
         });
         if (map.getContainer) map.getContainer().style.cursor = 'pointer';
         const pointer = event?.originEvent as MouseEvent | undefined;
@@ -1047,7 +1373,6 @@ export function MapCanvas() {
         }
       }
 
-      const key = `${route.properties.entityId}:${route.properties.order}:${route.properties.startDate}`;
       lineEntriesRef.current.set(key, {
         feature: route,
         geometry,
@@ -1066,6 +1391,8 @@ export function MapCanvas() {
         baseWeight: weight,
         baseOpacity: opacity,
         dimmed: false,
+        muted: false,
+        active: false,
       });
       lines.push(line);
     }
@@ -1187,7 +1514,8 @@ export function MapCanvas() {
       element.className = 'atlas-marker';
       element.innerHTML =
         '<span class="atlas-marker__label"><span class="atlas-marker__entity"></span>' +
-        '<span class="atlas-marker__name"></span></span><span class="atlas-marker__dot"></span>';
+        '<span class="atlas-marker__name"></span></span>' +
+        '<span class="atlas-marker__dot"><span class="atlas-marker__count"></span></span>';
 
       element.addEventListener('click', (clickEvent) => {
         clickEvent.stopPropagation();
@@ -1202,7 +1530,7 @@ export function MapCanvas() {
       const marker = new AMap.Marker({
         position: [point.lng, point.lat],
         content: element,
-        anchor: 'bottom-center',
+        anchor: 'center',
         zIndex: 100,
       });
 
@@ -1212,8 +1540,14 @@ export function MapCanvas() {
         element,
         entityEl: element.querySelector<HTMLSpanElement>('.atlas-marker__entity')!,
         nameEl: element.querySelector<HTMLSpanElement>('.atlas-marker__name')!,
+        countEl: element.querySelector<HTMLSpanElement>('.atlas-marker__count')!,
         displayedId: null,
         active: false,
+        importance: 1,
+        point: [point.lng, point.lat],
+        count: 0,
+        entityText: '',
+        nameText: '',
       };
       applyEventMarkerState(entry, currentTime, latest?.id, dataset.entitiesById, locale, t);
       map.add(marker);
@@ -1226,6 +1560,13 @@ export function MapCanvas() {
     const map = mapRef.current;
     const AMap = amapRef.current;
     if (!dataset || !ready || !map || !AMap) return;
+
+    const activeEvents = applyEventFilters(dataset.events, filters).filter((event) =>
+      event.entityIds.some((entityId) => activeEntityIds.has(entityId)),
+    );
+    const latest = latestEventAt(activeEvents, currentTime);
+    const focusEntityIds = new Set(latest?.entityIds ?? []);
+    const focusing = Boolean(latest) && (playing || scrubbing);
 
     for (const [key, entry] of lineEntriesRef.current) {
       const rawProgress = routeProgress(entry.feature, currentTime);
@@ -1284,7 +1625,7 @@ export function MapCanvas() {
         const trailVisible =
           zoom >= ROUTE_HEAD_MIN_ZOOM && progress > 0.01 && progress < 0.999;
         if (trailVisible) {
-          entry.trail.setPath(trailPath(entry.geometry, progress));
+          entry.trail.setPath(trailPath(entry.geometry, progress).map(toGcjPoint));
           entry.trail.show();
         } else {
           entry.trail.hide();
@@ -1312,13 +1653,20 @@ export function MapCanvas() {
         tick.marker[visible ? 'show' : 'hide']();
       }
 
-      // 聚焦当前：播放或拖动时间轴时，压暗已经走完的路线
+      // 聚焦当前：播放或拖动时间轴时，压暗已经走完的路线；
+      // 同时把非当前事件主体的线路整体退到背景，让当前行动线浮出来
       const shouldDim = (playing || scrubbing) && progress >= 0.999;
-      if (shouldDim !== entry.dimmed) {
+      const shouldMute =
+        focusing && !focusEntityIds.has(entry.feature.properties.entityId);
+      if (shouldDim !== entry.dimmed || shouldMute !== entry.muted) {
         entry.line.setOptions({
-          strokeOpacity: entry.baseOpacity * (shouldDim ? 0.32 : 1),
+          strokeOpacity:
+            entry.baseOpacity *
+            (shouldDim ? 0.32 : 1) *
+            (shouldMute ? 0.35 : 1),
         });
         entry.dimmed = shouldDim;
+        entry.muted = shouldMute;
       }
 
       // 据点：起点在路线出现后显示，终点在路线走完后显示
@@ -1364,12 +1712,80 @@ export function MapCanvas() {
       { showRegionLabels, zoom },
     );
 
-    // 番号牌：先按时间与缩放筛选，再做屏幕空间避让，重叠时保留优先级高的
+    // 事件圆点：先更新当前时间的事件与标签层级，再做屏幕避让。
+    // 播放中只保留当前事件的标签，地图回到「线路为主、文字为辅」。
+    for (const entry of markerEntriesRef.current.values()) {
+      applyEventMarkerState(entry, currentTime, latest?.id, dataset.entitiesById, locale, t);
+      const displayed = entry.displayedId
+        ? dataset.eventsById.get(entry.displayedId)
+        : undefined;
+      const muted =
+        focusing &&
+        displayed !== undefined &&
+        !displayed.entityIds.some((entityId) => focusEntityIds.has(entityId));
+      entry.element.classList.toggle('atlas-marker--muted', muted);
+    }
+
+    // 当前事件的标签跟着它自己的路线箭头走：线头到哪里，标签到哪里。
+    // 没有路线、路线还没开始，或事件只是政治会议时，仍停在事件坐标。
+    let followedRoute: LineEntry | undefined;
+    const activeMarker = Array.from(markerEntriesRef.current.values()).find(
+      (entry) => entry.active && entry.displayedId !== null,
+    );
+    if (activeMarker?.displayedId) {
+      const activeEvent = dataset.eventsById.get(activeMarker.displayedId);
+      if (activeEvent) {
+        const follow = eventFollowPoint(activeEvent, lineEntriesRef.current.values());
+        if (follow) {
+          activeMarker.marker.setPosition(follow.point);
+          activeMarker.point = follow.point;
+          followedRoute = follow.route;
+        }
+      }
+    }
+    // 标签本身已经带着圆点和脉冲，同一条路线不再重复显示线头小点
+    if (followedRoute?.head) followedRoute.head.marker.hide();
+
+    followPointRef.current = activeMarker?.point ?? null;
+    if (latest && latest.id !== lastCinematicEventRef.current) {
+      // 关键事件到站时镜头短暂停一下，再继续跟线头
+      if ((latest.importance ?? 1) >= 3) {
+        cinematicHoldUntilRef.current = performance.now() + 1300;
+      }
+      lastCinematicEventRef.current = latest.id;
+    }
+
+    const eventLabelRects: ScreenRect[] = [];
+    const markerCandidates = Array.from(markerEntriesRef.current.values())
+      .filter((entry) => entry.displayedId !== null)
+      .sort((a, b) => {
+        const rank = (entry: MarkerEntry) =>
+          (entry.active ? 100 : 0) + entry.importance * 10;
+        return rank(b) - rank(a);
+      });
+    for (const entry of markerCandidates) {
+      const rect = updateEventLabelVisibility(
+        entry,
+        zoom,
+        playing || scrubbing,
+        latest?.id,
+        map,
+        AMap,
+        eventLabelRects,
+      );
+      if (rect) eventLabelRects.push(rect);
+    }
+
+    // 番号牌：先按时间与缩放筛选，再做屏幕空间避让，重叠时保留优先级高的。
+    // 事件标签已经占据的位置优先让开，避免番号牌压住事件名。
     const labelCandidates = Array.from(lineEntriesRef.current.values())
       .filter((entry) => entry.label !== null)
-      .sort((a, b) => a.labelPriority - b.labelPriority);
+      // 当前事件线路的番号牌优先落位，避免被其它标签挤掉
+      .sort((a, b) =>
+        a.active === b.active ? a.labelPriority - b.labelPriority : a.active ? -1 : 1,
+      );
 
-    const placedRects: ScreenRect[] = [];
+    const placedRects: ScreenRect[] = [...eventLabelRects];
     for (const entry of labelCandidates) {
       const label = entry.label;
       const point = entry.labelPoint;
@@ -1402,17 +1818,156 @@ export function MapCanvas() {
       zoom,
     });
 
-    const activeEvents = applyEventFilters(dataset.events, filters).filter((event) =>
-      event.entityIds.some((entityId) => activeEntityIds.has(entityId)),
-    );
-    const latest = latestEventAt(activeEvents, currentTime);
+    // 当前事件所属线路前置：线、番号牌、线头、据点一起抬高，避免被遮挡
+    const activeEventEntityIds = new Set(latest?.entityIds ?? []);
+    for (const entry of lineEntriesRef.current.values()) {
+      applyLineZIndex(entry, activeEventEntityIds.has(entry.feature.properties.entityId));
+    }
 
-    for (const entry of markerEntriesRef.current.values()) {
-      applyEventMarkerState(entry, currentTime, latest?.id, dataset.entitiesById, locale, t);
+    // 选中高亮跟随线路层级：当前事件线路被抬高时，高亮也一起抬高
+    if (routeHighlightRef.current && selectedRoute) {
+      const selectedEntry = Array.from(lineEntriesRef.current.values()).find(
+        (entry) =>
+          entry.feature.properties.entityId === selectedRoute.entityId &&
+          entry.feature.properties.order === selectedRoute.order,
+      );
+      const boost = selectedEntry?.active ? ACTIVE_ROUTE_Z_BOOST : 0;
+      routeHighlightRef.current.halo.setOptions({ zIndex: 78 + boost });
+      routeHighlightRef.current.line.setOptions({ zIndex: 79 + boost });
     }
   }, [currentTime, dataset, activeEntityIds, filters, ready, showTerritories, showAdminBoundaries, showRegionLabels, selectedRoute, locale, zoom, playing, scrubbing, t]);
 
-  // 播放、拖动或时间跳转跨过事件时显示信息条（时间轴下方的固定 UI，避免 InfoWindow 被视口裁切）。
+  // 进入「跟随路线」时至少抬到 50°，让行进方向有纵深感；退出时恢复原视角
+  useEffect(() => {
+    if (!ready || !cinematicFollow) return;
+    const map = mapRef.current;
+    if (!map) return;
+    if (map.getPitch() < 32) map.setPitch(50, true);
+  }, [cinematicFollow, ready]);
+
+  // 镜头循环：跟随与巡游独立执行，可以同一帧同时移动中心和旋转
+  useEffect(() => {
+    if (!ready || (!cinematicFollow && !cinematicOrbit)) return;
+    let frame = 0;
+    let last = 0;
+
+    const tick = (now: number) => {
+      frame = window.requestAnimationFrame(tick);
+      if (now - last < 40) return;
+      const delta = last === 0 ? 40 : now - last;
+      last = now;
+
+      const map = mapRef.current;
+      if (!map) return;
+
+      // 跟随模式下关键事件到站时，两个动作一起暂停，给用户看清事件
+      if (cinematicFollow && now < cinematicHoldUntilRef.current) return;
+
+      if (cinematicOrbit && !prefersReducedMotion()) {
+        const base = ORBIT_DEG_PER_SECOND[cinematicOrbitSpeed] ?? ORBIT_DEG_PER_SECOND.medium;
+        const factor = cinematicFollow ? 0.5 : 1;
+        const step = base * factor * (delta / 1000);
+        map.setRotation((map.getRotation() + step) % 360, true);
+      }
+
+      if (!cinematicFollow) return;
+      const state = useAtlasStore.getState();
+      if (!state.playing && !state.scrubbing) return;
+
+      const target = followPointRef.current;
+      if (!target) return;
+      const center = map.getCenter();
+      const lng = center.getLng() + (target[0] - center.getLng()) * 0.18;
+      const lat = center.getLat() + (target[1] - center.getLat()) * 0.18;
+      map.setCenter([lng, lat], true);
+    };
+
+    frame = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(frame);
+  }, [cinematicFollow, cinematicOrbit, cinematicOrbitSpeed, ready]);
+
+  // 用户一拖地图就退出镜头，避免镜头和手势抢控制权；不恢复旧视角
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || (!cinematicFollow && !cinematicOrbit)) return;
+    const stop = () => useAtlasStore.getState().stopCinematic();
+    map.on('dragstart', stop);
+    map.on('touchstart', stop);
+    return () => {
+      map.off('dragstart', stop);
+      map.off('touchstart', stop);
+    };
+  }, [cinematicFollow, cinematicOrbit, ready, basemap]);
+
+  // WebGL 特效层：只叠加流光，不接管底图与交互。
+  // 挂在高德容器内，z-index 夹在矢量图层（0）与事件标记（120）之间。
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    const layer = new RouteEffectLayer(map);
+    effectLayerRef.current = layer;
+    return () => {
+      layer.destroy();
+      effectLayerRef.current = null;
+    };
+  }, [ready]);
+
+  // 逐帧挑选当前事件所在、正在推进的线路，交给特效层画拖尾与光点。
+  // 与播放器解耦：暂停在某个事件上时，流光仍会沿已走线路缓慢循环。
+  useEffect(() => {
+    if (!ready) return;
+    let frame = 0;
+    let last = 0;
+
+    const tick = (now: number) => {
+      frame = window.requestAnimationFrame(tick);
+      if (now - last < 40) return;
+      last = now;
+
+      const layer = effectLayerRef.current;
+      const map = mapRef.current;
+      if (!layer || !map) return;
+      if (prefersReducedMotion() || map.getZoom() < FLOW_MIN_ZOOM) {
+        layer.clear();
+        return;
+      }
+
+      const state = useAtlasStore.getState();
+      const dataset = state.dataset;
+      if (!dataset) {
+        layer.clear();
+        return;
+      }
+
+      const activeEvents = applyEventFilters(dataset.events, state.filters).filter((event) =>
+        event.entityIds.some((entityId) => state.activeEntityIds.has(entityId)),
+      );
+      const latest = latestEventAt(activeEvents, state.currentTime);
+      if (!latest) {
+        layer.clear();
+        return;
+      }
+
+      const route = routeForEvent(latest, lineEntriesRef.current.values());
+      if (!route) {
+        layer.clear();
+        return;
+      }
+
+      layer.render([
+        {
+          path: partialPathAt(route.geometry, route.progress),
+          color:
+            dataset.entitiesById.get(route.feature.properties.entityId)?.color ?? '#8c2f24',
+        },
+      ]);
+    };
+
+    frame = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(frame);
+  }, [ready]);
+
+
   // 显示后不设定时器收起：时间停在事件上就一直保留，跨到下一个事件时更新，离开事件区间或查看详情时清除。
   useEffect(() => {
     const setBubbleEvent = useAtlasStore.getState().setBubbleEvent;
@@ -1471,6 +2026,12 @@ export function MapCanvas() {
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !viewRequest) return;
+    const current = useAtlasStore.getState().mapAngle;
+    const pitch = viewRequest.view.pitch ?? current.pitch;
+    const rotation = viewRequest.view.rotation ?? current.rotation;
+    map.setPitch(pitch, true);
+    map.setRotation(rotation, true);
+    useAtlasStore.getState().setMapAngle({ pitch, rotation });
     map.setZoomAndCenter(
       viewRequest.view.zoom,
       [viewRequest.view.lng, viewRequest.view.lat],
@@ -1581,8 +2142,16 @@ export function MapCanvas() {
   }, [routeFocus, dataset, ready]);
 
   return (
-    <div className="absolute inset-0">
-      <div ref={containerRef} className="h-full w-full" aria-label={t('map.title')} />
+    <div className={`absolute inset-0 ${basemap === 'satellite' ? 'bg-ink' : ''}`}>
+      <div
+        ref={containerRef}
+        className={`h-full w-full ${basemap === 'satellite' ? 'bg-ink' : ''}`}
+        aria-label={t('map.title')}
+      />
+
+      {basemap === 'satellite' ? <div className="atlas-satellite-tint" aria-hidden /> : null}
+
+      {ready ? <MapAngleControl map={mapRef.current} /> : null}
 
       {routeTip ? <RouteTooltip {...routeTip} /> : null}
       {regionTip ? <RouteTooltip {...regionTip} /> : null}

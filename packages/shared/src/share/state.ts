@@ -6,6 +6,10 @@ export interface ShareView {
   lng: number;
   lat: number;
   zoom: number;
+  /** 地图俯仰角，0 = 俯视；缺省表示不指定 */
+  pitch?: number;
+  /** 地图顺时针旋转角，0 = 正北；缺省表示不指定 */
+  rotation?: number;
 }
 
 export interface ShareState {
@@ -43,8 +47,14 @@ export function encodeShareState(state: ShareState): URLSearchParams {
   if (state.from) params.set('from', state.from);
   if (state.to) params.set('to', state.to);
   if (state.view) {
-    const { lng, lat, zoom } = state.view;
+    const { lng, lat, zoom, pitch, rotation } = state.view;
     params.set('view', `${lng.toFixed(6)},${lat.toFixed(6)},${zoom.toFixed(2)}`);
+    if (pitch !== undefined && Number.isFinite(pitch)) {
+      params.set('pitch', String(Math.round(pitch)));
+    }
+    if (rotation !== undefined && Number.isFinite(rotation)) {
+      params.set('rot', String(Math.round(rotation * 10) / 10));
+    }
   }
 
   return params;
@@ -54,6 +64,8 @@ export function decodeShareState(params: URLSearchParams): ShareState | null {
   const timeRaw = params.get('t');
   const eventRaw = params.get('event');
   const viewRaw = params.get('view');
+  const pitchRaw = params.get('pitch');
+  const rotationRaw = params.get('rot');
   const langRaw = params.get('lang');
   const entitiesRaw = params.get('entities');
   const categoriesRaw = params.get('categories');
@@ -140,6 +152,17 @@ export function decodeShareState(params: URLSearchParams): ShareState | null {
       ) {
         view = { lng: lng!, lat: lat!, zoom: zoom! };
       }
+    }
+  }
+
+  if (view) {
+    const pitch = pitchRaw === null ? Number.NaN : Number(pitchRaw);
+    if (Number.isFinite(pitch) && pitch >= 0 && pitch <= 65) {
+      view.pitch = Math.round(pitch);
+    }
+    const rotation = rotationRaw === null ? Number.NaN : Number(rotationRaw);
+    if (Number.isFinite(rotation) && Math.abs(rotation) <= 720) {
+      view.rotation = Math.round((((rotation % 360) + 360) % 360) * 10) / 10;
     }
   }
 

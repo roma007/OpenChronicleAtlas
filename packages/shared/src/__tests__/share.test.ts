@@ -53,6 +53,32 @@ describe('share state', () => {
     expect(decodeShareState(new URLSearchParams({ route: 'central-red-army:-1' }))).toBeNull();
   });
 
+  it('编码与解码视角角度', () => {
+    const params = encodeShareState({
+      view: { lng: 106.92, lat: 27.72, zoom: 7, pitch: 45, rotation: 342 },
+    });
+    expect(params.get('pitch')).toBe('45');
+    expect(params.get('rot')).toBe('342');
+    const decoded = decodeShareState(params);
+    expect(decoded?.view?.pitch).toBe(45);
+    expect(decoded?.view?.rotation).toBe(342);
+  });
+
+  it('旧链接与非法角度', () => {
+    const legacy = decodeShareState(new URLSearchParams({ view: '106.92,27.72,7' }));
+    expect(legacy?.view).toEqual({ lng: 106.92, lat: 27.72, zoom: 7 });
+
+    const invalid = decodeShareState(
+      new URLSearchParams({ view: '106.92,27.72,7', pitch: '999', rot: 'abc' }),
+    );
+    expect(invalid?.view).toEqual({ lng: 106.92, lat: 27.72, zoom: 7 });
+
+    const negative = decodeShareState(
+      new URLSearchParams({ view: '106.92,27.72,7', pitch: '30', rot: '-18' }),
+    );
+    expect(negative?.view?.rotation).toBe(342);
+  });
+
   it('忽略非法日期/事件/视野', () => {
     const params = new URLSearchParams({
       t: '1935-02-30',

@@ -22,78 +22,158 @@
   .atlas-marker {
     position: relative;
     display: block;
-    width: 20px;
-    height: 20px;
+    width: 26px;
+    height: 26px;
     padding: 0;
     border: 0;
     background: transparent;
     cursor: pointer;
-    transform: translateY(-3px);
+    transform: translateY(-2px);
+    transition: opacity 200ms ease;
   }
 
   .atlas-marker__dot {
-    display: block;
-    width: 14px;
-    height: 14px;
-    margin: 3px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 9px;
+    height: 9px;
+    margin: -4.5px 0 0 -4.5px;
     border-radius: 9999px;
-    border: 2px solid #f3ead9;
+    border: 1.5px solid rgba(250, 246, 238, 0.96);
     background: var(--marker-color, #8c2f24);
-    box-shadow: 0 2px 8px rgba(35, 28, 21, 0.45);
+    box-shadow:
+      0 0 0 2px rgba(250, 246, 238, 0.55),
+      0 2px 6px rgba(35, 28, 21, 0.4);
     pointer-events: none;
     transition:
-      transform 120ms ease,
-      box-shadow 120ms ease;
+      transform 140ms ease,
+      box-shadow 140ms ease,
+      background 140ms ease;
+  }
+
+  /* 关键事件多一圈同色细环，像舆图上的朱印，不必靠文字也能看出分量 */
+  .atlas-marker--key .atlas-marker__dot::after {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border: 1px solid var(--marker-color, #8c2f24);
+    border-radius: 9999px;
+    opacity: 0.45;
+  }
+
+  /* 聚合点：纸色圆牌 + 发生过的件数，低缩放时只报数不铺文字 */
+  .atlas-marker--cluster .atlas-marker__dot {
+    width: 21px;
+    height: 21px;
+    margin: -10.5px 0 0 -10.5px;
+    background: var(--label-bg, rgba(250, 246, 238, 0.94));
+    border-color: var(--marker-color, #8c2f24);
+    color: var(--label-accent, var(--marker-color, #8c2f24));
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    box-shadow:
+      0 0 0 2px rgba(250, 246, 238, 0.7),
+      0 2px 8px rgba(35, 28, 21, 0.25);
+  }
+
+  .atlas-marker__count {
+    display: none;
+  }
+
+  .atlas-marker--cluster .atlas-marker__count {
+    display: block;
   }
 
   .atlas-marker__label {
     position: absolute;
     left: 50%;
-    bottom: 100%;
-    transform: translateX(-50%);
+    bottom: calc(100% - 2px);
+    transform: translate(-50%, 6px);
     display: flex;
-    align-items: baseline;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1px;
     max-width: 220px;
-    padding: 2px 7px;
-    border-radius: 9999px;
-    background: rgba(243, 234, 217, 0.78);
-    color: rgba(58, 47, 38, 0.72);
-    font-size: 11px;
-    line-height: 1.35;
+    padding: 4px 9px 5px;
+    border-radius: 5px;
+    border: 1px solid var(--label-border, rgba(140, 47, 36, 0.18));
+    background: var(--label-bg, rgba(250, 246, 238, 0.95));
+    box-shadow:
+      0 6px 18px rgba(35, 28, 21, 0.16),
+      0 1px 0 rgba(255, 255, 255, 0.65) inset;
+    color: #3a2f26;
+    font-size: 11.5px;
+    line-height: 1.3;
     white-space: nowrap;
-    overflow: hidden;
-    box-shadow: 0 1px 4px rgba(35, 28, 21, 0.18);
+    opacity: 0;
     pointer-events: none;
+    transition:
+      opacity 160ms ease,
+      transform 160ms ease;
   }
 
-  /** 主体名与圆点同色，一眼看出这个事件是谁的；不随事件名一起被省略号截掉 */
+  /* 标签下方的小尖角，指向圆点；用两层伪元素做出纸片的厚度 */
+  .atlas-marker__label::before,
+  .atlas-marker__label::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    border: 5px solid transparent;
+    transform: translateX(-50%);
+  }
+
+  .atlas-marker__label::before {
+    border-top-color: var(--label-border, rgba(140, 47, 36, 0.2));
+    margin-top: 1px;
+  }
+
+  .atlas-marker__label::after {
+    border-top-color: var(--label-bg, rgba(250, 246, 238, 0.96));
+  }
+
   .atlas-marker__entity {
-    flex: none;
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--label-accent, var(--marker-color, #8c2f24));
+    font-size: 9px;
     font-weight: 700;
-    color: var(--marker-color, #8c2f24);
+    letter-spacing: 0.06em;
+    line-height: 1.2;
   }
 
-  .atlas-marker__entity::after {
-    content: "·";
-    margin: 0 4px;
-    font-weight: 400;
-    opacity: 0.55;
-  }
-
-  .atlas-marker__entity:empty::after {
-    content: none;
+  .atlas-marker__entity:empty {
+    display: none;
   }
 
   .atlas-marker__name {
-    min-width: 0;
+    max-width: 202px;
     overflow: hidden;
     text-overflow: ellipsis;
+    font-weight: 600;
+  }
+
+  /* 常驻标签只给当前事件与关键事件；其余靠悬停、键盘聚焦临时展开 */
+  .atlas-marker--labeled .atlas-marker__label,
+  .atlas-marker:hover .atlas-marker__label,
+  .atlas-marker:focus-visible .atlas-marker__label {
+    opacity: 1;
+    transform: translate(-50%, 0);
   }
 
   .atlas-marker:hover .atlas-marker__dot,
   .atlas-marker:focus-visible .atlas-marker__dot {
-    transform: scale(1.3);
-    box-shadow: 0 4px 14px rgba(35, 28, 21, 0.55);
+    transform: scale(1.35);
+    box-shadow:
+      0 0 0 3px rgba(250, 246, 238, 0.75),
+      0 4px 14px rgba(35, 28, 21, 0.5);
   }
 
   .atlas-marker:focus-visible {
@@ -102,24 +182,67 @@
     border-radius: 9999px;
   }
 
+  /* 播放时非当前主体的圆点退到背景，视线只跟着当前行动 */
+  .atlas-marker--muted {
+    opacity: 0.26;
+  }
+
+  .atlas-marker--muted:hover,
+  .atlas-marker--muted:focus-visible {
+    opacity: 0.85;
+  }
+
   .atlas-marker--active .atlas-marker__dot {
-    transform: scale(1.45);
+    transform: scale(1.5);
     box-shadow:
-      0 0 0 6px rgba(140, 47, 36, 0.18),
+      0 0 0 4px rgba(250, 246, 238, 0.75),
+      0 0 0 10px rgba(140, 47, 36, 0.14),
       0 4px 14px rgba(35, 28, 21, 0.5);
-    animation: atlas-pulse 1.8s ease-out infinite;
+    animation: atlas-pulse 2.2s ease-out infinite;
+  }
+
+  /* 当前事件落在聚合点上时只显示一个实心点：数字交给下方事件条，不再抢视线 */
+  .atlas-marker--active.atlas-marker--cluster .atlas-marker__dot {
+    width: 15px;
+    height: 15px;
+    margin: -7.5px 0 0 -7.5px;
+    background: var(--marker-color, #8c2f24);
+    border-color: rgba(250, 246, 238, 0.96);
+    color: transparent;
+  }
+
+  .atlas-marker--active.atlas-marker--cluster .atlas-marker__count {
+    display: none;
   }
 
   .atlas-marker--active .atlas-marker__label {
-    background: #8c2f24;
-    color: #f3ead9;
-    font-weight: 600;
-    box-shadow: 0 2px 8px rgba(35, 28, 21, 0.35);
+    border-color: var(--label-solid, #8c2f24);
+    background: var(--label-solid, #8c2f24);
+    color: var(--label-on-solid, #f7f1e5);
+    box-shadow: 0 8px 22px rgba(35, 28, 21, 0.32);
   }
 
-  /* 朱红底上主体名换成赭石色，避免与各主体的深色圆点撞在一起看不清 */
+  .atlas-marker--active .atlas-marker__label::before {
+    border-top-color: var(--label-solid, #8c2f24);
+  }
+
+  .atlas-marker--active .atlas-marker__label::after {
+    border-top-color: var(--label-solid, #8c2f24);
+  }
+
+  /* 实底上的主体名用主体色的浅色版，既跟随主体又保证对比 */
   .atlas-marker--active .atlas-marker__entity {
-    color: #f0c987;
+    color: var(--label-on-solid-sub, #f0c987);
+  }
+
+  .atlas-marker--active .atlas-marker__name {
+    color: var(--label-on-solid, #f7f1e5);
+    font-weight: 600;
+  }
+
+  /* 新事件落点：从圆点位置轻轻放大出现，不打断播放 */
+  .atlas-marker--enter {
+    animation: atlas-marker-in 460ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 
   .atlas-strongpoint {
@@ -176,6 +299,7 @@
     animation: atlas-head-ping 1.7s ease-out infinite;
   }
 
+  /* 流光头部由 WebGL 特效层绘制，这里不再保留 DOM 光点 */
   .atlas-arrival {
     display: block;
     width: 10px;
@@ -190,23 +314,53 @@
     scrollbar-width: thin;
     scrollbar-color: rgba(140, 47, 36, 0.4) transparent;
   }
+
+  /* 卫星底图压暗并加一层暖色暗角，靠近 map-motion-studio 的“山野暖橙” */
+  .atlas-satellite-tint {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+    background:
+      radial-gradient(120% 85% at 50% 0%, rgba(24, 17, 12, 0.08), rgba(10, 8, 6, 0.34)),
+      linear-gradient(180deg, rgba(20, 14, 10, 0.08), rgba(20, 14, 10, 0.26));
+    mix-blend-mode: multiply;
+  }
 }
 
 @keyframes atlas-pulse {
   0% {
     box-shadow:
-      0 0 0 0 rgba(140, 47, 36, 0.35),
+      0 0 0 4px rgba(250, 246, 238, 0.75),
+      0 0 0 6px rgba(140, 47, 36, 0.3),
       0 4px 14px rgba(35, 28, 21, 0.5);
   }
   70% {
     box-shadow:
-      0 0 0 12px rgba(140, 47, 36, 0),
+      0 0 0 4px rgba(250, 246, 238, 0.75),
+      0 0 0 16px rgba(140, 47, 36, 0),
       0 4px 14px rgba(35, 28, 21, 0.5);
   }
   100% {
     box-shadow:
-      0 0 0 0 rgba(140, 47, 36, 0),
+      0 0 0 4px rgba(250, 246, 238, 0.75),
+      0 0 0 6px rgba(140, 47, 36, 0),
       0 4px 14px rgba(35, 28, 21, 0.5);
+  }
+}
+
+@keyframes atlas-marker-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-2px) scale(0.4);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.12);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1);
   }
 }
 
@@ -238,6 +392,10 @@
 
 @media (prefers-reduced-motion: reduce) {
   .atlas-marker--active .atlas-marker__dot {
+    animation: none;
+  }
+
+  .atlas-marker--enter {
     animation: none;
   }
 

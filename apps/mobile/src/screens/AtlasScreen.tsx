@@ -3,12 +3,13 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useEffect, useRef, useState } from 'react';
 import {
   ActivityIndicator,
-  Pressable,
   StyleSheet,
   Text,
   View,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { AnimatedPressable } from '../components/common/AnimatedPressable';
+import { Reveal } from '../components/common/Reveal';
 import { EventSheet } from '../components/detail/EventSheet';
 import { RouteSheet } from '../components/detail/RouteSheet';
 import { FilterSheet } from '../components/filter/FilterSheet';
@@ -41,6 +42,7 @@ export function AtlasScreen({ route, navigation }: Props) {
   const setShowAdminBoundaries = useAtlasStore((state) => state.setShowAdminBoundaries);
   const setShowTerritories = useAtlasStore((state) => state.setShowTerritories);
   const setFilters = useAtlasStore((state) => state.setFilters);
+  const requestView = useAtlasStore((state) => state.requestView);
   const { locale, t } = useI18n();
 
   const appliedRef = useRef(false);
@@ -93,6 +95,7 @@ export function AtlasScreen({ route, navigation }: Props) {
     ) {
       selectRoute(share.route);
     }
+    if (share?.view) requestView(share.view);
   }, [
     dataset,
     initialTime,
@@ -107,6 +110,8 @@ export function AtlasScreen({ route, navigation }: Props) {
     selectRoute,
     setShowRegionLabels,
     setShowAdminBoundaries,
+    setShowTerritories,
+    requestView,
   ]);
 
   const manifest = dataset && dataset.manifest.id === atlasId ? dataset.manifest : null;
@@ -115,14 +120,17 @@ export function AtlasScreen({ route, navigation }: Props) {
     <View style={styles.root}>
       <AtlasMap />
 
-      <View style={[styles.header, { paddingTop: insets.top + 8 }]}>
+      <Reveal
+        style={[styles.header, { paddingTop: insets.top + 8 }]}
+        offset={-8}
+      >
         <View style={styles.headerRow}>
-          <Pressable style={styles.pill} onPress={() => navigation.goBack()}>
+          <AnimatedPressable style={styles.pill} onPress={() => navigation.goBack()}>
             <Text style={styles.pillText}>{t('nav.backToAtlases')}</Text>
-          </Pressable>
-          <Pressable style={styles.pill} onPress={() => navigation.navigate('Search')}>
+          </AnimatedPressable>
+          <AnimatedPressable style={styles.pill} onPress={() => navigation.navigate('Search')}>
             <Text style={styles.pillText}>{t('nav.search')}</Text>
-          </Pressable>
+          </AnimatedPressable>
 
           <View style={styles.titleBlock}>
             <Text style={styles.title} numberOfLines={1}>
@@ -139,11 +147,11 @@ export function AtlasScreen({ route, navigation }: Props) {
           </View>
 
           <LanguageToggle />
-          <Pressable style={styles.pill} onPress={() => setFilterOpen(true)}>
+          <AnimatedPressable style={styles.pill} onPress={() => setFilterOpen(true)}>
             <Text style={styles.pillText}>{t('atlas.filters')}</Text>
-          </Pressable>
+          </AnimatedPressable>
         </View>
-      </View>
+      </Reveal>
 
       <Timeline />
       <EventSheet />
@@ -162,9 +170,9 @@ export function AtlasScreen({ route, navigation }: Props) {
           <View style={styles.errorBox}>
             <Text style={styles.errorTitle}>{t('atlas.errorTitle')}</Text>
             <Text style={styles.errorText}>{error}</Text>
-            <Pressable style={styles.retry} onPress={() => void loadAtlas(atlasId)}>
+            <AnimatedPressable style={styles.retry} onPress={() => void loadAtlas(atlasId)}>
               <Text style={styles.retryText}>{t('nav.retry')}</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
         </View>
       ) : null}

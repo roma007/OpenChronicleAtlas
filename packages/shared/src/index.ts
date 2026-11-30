@@ -12,6 +12,7 @@ export * from './territory-style';
 export * from './geo/coordinate';
 export * from './geo/cluster';
 export * from './geo/nearby';
+export * from './map/angle';
 export * from './search/types';
 export * from './search/index';
 export * from './search/query';

@@ -8,11 +8,12 @@ import {
   regionPath,
   resolveLocalized,
 } from '@atlas/shared';
-import { Image, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Image, Modal, Platform, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { resolveDataImage } from '../../data/client';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 import { colors, radii, spacing } from '../../theme';
+import { AnimatedPressable } from '../common/AnimatedPressable';
 import { Markdown } from '../common/Markdown';
 import { useI18n } from '../../hooks/useI18n';
 
@@ -65,9 +66,9 @@ export function EventSheet() {
         <View style={styles.header}>
           <Text style={styles.category}>{categoryLabel(event.category, locale)}</Text>
           <View style={styles.actions}>
-            <Pressable style={styles.close} onPress={() => selectEvent(null)}>
+            <AnimatedPressable style={styles.close} onPress={() => selectEvent(null)}>
               <Text style={styles.closeText}>✕</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
         </View>
 
@@ -159,9 +160,9 @@ export function EventSheet() {
               <Text style={styles.sectionTitle}>{t('common.relatedEvents')}</Text>
               <View style={styles.relatedRow}>
                 {related.map((item) => (
-                  <Pressable key={item.id} style={styles.related} onPress={() => selectEvent(item.id)}>
+                  <AnimatedPressable key={item.id} style={styles.related} onPress={() => selectEvent(item.id)}>
                     <Text style={styles.relatedText}>{resolveLocalized(item.name, locale)}</Text>
-                  </Pressable>
+                  </AnimatedPressable>
                 ))}
               </View>
             </View>
@@ -182,7 +183,7 @@ export function EventSheet() {
           ) : null}
 
           <View style={styles.navRow}>
-            <Pressable
+            <AnimatedPressable
               style={[styles.navButton, !neighbors.previous && styles.navButtonDisabled]}
               disabled={!neighbors.previous}
               onPress={() => goToEvent(neighbors.previous)}
@@ -190,8 +191,8 @@ export function EventSheet() {
               accessibilityLabel={t('event.previous')}
             >
               <Text style={styles.navText}>← {t('event.previous')}</Text>
-            </Pressable>
-            <Pressable
+            </AnimatedPressable>
+            <AnimatedPressable
               style={[styles.navButton, !neighbors.next && styles.navButtonDisabled]}
               disabled={!neighbors.next}
               onPress={() => goToEvent(neighbors.next)}
@@ -199,7 +200,7 @@ export function EventSheet() {
               accessibilityLabel={t('event.next')}
             >
               <Text style={styles.navText}>{t('event.next')} →</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
         </ScrollView>
       </SafeAreaView>

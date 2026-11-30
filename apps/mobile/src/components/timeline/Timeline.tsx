@@ -17,13 +17,14 @@ import {
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   PanResponder,
-  Pressable,
   StyleSheet,
   Text,
   TextInput,
   View,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { AnimatedPressable } from '../common/AnimatedPressable';
+import { Reveal } from '../common/Reveal';
 import { usePlayback } from '../../hooks/usePlayback';
 import { useI18n } from '../../hooks/useI18n';
 import { useAtlasStore, type PlaybackSpeed } from '../../stores/useAtlasStore';
@@ -157,20 +158,23 @@ export function Timeline() {
   if (!dataset || !timeline) return null;
 
   return (
-    <View style={[styles.container, { paddingBottom: Math.max(insets.bottom, 12) }]}>
+    <Reveal
+      style={[styles.container, { paddingBottom: Math.max(insets.bottom, 12) }]}
+      offset={16}
+    >
       <View style={styles.panel}>
         <View style={styles.topRow}>
-          <Pressable
+          <AnimatedPressable
             style={styles.playButton}
             onPress={togglePlay}
             accessibilityRole="button"
             accessibilityLabel={playing ? t('timeline.pause') : t('timeline.play')}
           >
             <Text style={styles.playIcon}>{playing ? '❚❚' : '▶'}</Text>
-          </Pressable>
+          </AnimatedPressable>
 
           <View style={styles.eventNav}>
-            <Pressable
+            <AnimatedPressable
               onPress={() => jumpToEvent(previousEvent)}
               disabled={!previousEvent}
               style={[styles.navButton, !previousEvent && styles.navButtonDisabled]}
@@ -181,8 +185,8 @@ export function Timeline() {
               }
             >
               <Text style={styles.navButtonText}>‹</Text>
-            </Pressable>
-            <Pressable
+            </AnimatedPressable>
+            <AnimatedPressable
               onPress={() => jumpToEvent(nextEvent)}
               disabled={!nextEvent}
               style={[styles.navButton, !nextEvent && styles.navButtonDisabled]}
@@ -191,19 +195,12 @@ export function Timeline() {
               accessibilityHint={nextEvent ? resolveLocalized(nextEvent.name, locale) : undefined}
             >
               <Text style={styles.navButtonText}>›</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
 
           <View style={styles.main}>
             <View style={styles.labelRow}>
               <Text style={styles.dateLabel}>{formatDate(currentTime, dateLocale)}</Text>
-              <Text
-                style={styles.eventLabel}
-                numberOfLines={1}
-                accessibilityLiveRegion="polite"
-              >
-                {currentEvent ? resolveLocalized(currentEvent.name, locale) : t('timeline.hint')}
-              </Text>
             </View>
 
             <View style={styles.markerLane}>
@@ -234,7 +231,7 @@ export function Timeline() {
                 const active = marker.event.id === currentEvent?.id;
                 const past = eventStart(marker.event) <= currentTime;
                 return (
-                  <Pressable
+                  <AnimatedPressable
                     key={marker.event.id}
                     onPress={() => {
                       pause();
@@ -304,7 +301,7 @@ export function Timeline() {
 
           <View style={styles.speeds}>
             {SPEEDS.map((value) => (
-              <Pressable
+              <AnimatedPressable
                 key={value}
                 onPress={() => setSpeed(value)}
                 style={[styles.speedButton, speed === value && styles.speedButtonActive]}
@@ -316,12 +313,12 @@ export function Timeline() {
                 >
                   {value}x
                 </Text>
-              </Pressable>
+              </AnimatedPressable>
             ))}
           </View>
         </View>
       </View>
-    </View>
+    </Reveal>
   );
 }
 
@@ -366,7 +363,6 @@ const styles = StyleSheet.create({
   main: { flex: 1 },
   labelRow: { flexDirection: 'row', justifyContent: 'space-between', gap: spacing.sm },
   dateLabel: { fontSize: 11, color: colors.ink, fontWeight: '600' },
-  eventLabel: { flex: 1, textAlign: 'right', fontSize: 10, color: colors.inkSoft },
   markerLane: { height: 14, marginTop: 2 },
   markerBar: {
     position: 'absolute',

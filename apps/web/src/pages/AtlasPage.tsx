@@ -11,6 +11,7 @@ import { RouteDetailPanel } from '../components/detail/RouteDetailPanel';
 import { Legend } from '../components/layout/Legend';
 import { Timeline } from '../components/timeline/Timeline';
 import { MapCanvas } from '../components/map/MapCanvas';
+import { BasemapToggle } from '../components/map/BasemapToggle';
 import { useAtlasStore } from '../stores/useAtlasStore';
 import { LanguageToggle } from '../components/layout/LanguageToggle';
 import { useI18n } from '../hooks/useI18n';
@@ -33,6 +34,7 @@ export function AtlasPage() {
   const setShowAdminBoundaries = useAtlasStore((state) => state.setShowAdminBoundaries);
   const setShowTerritories = useAtlasStore((state) => state.setShowTerritories);
   const setFilters = useAtlasStore((state) => state.setFilters);
+  const basemap = useAtlasStore((state) => state.basemap);
   const { locale, t } = useI18n();
 
   const appliedShareRef = useRef(false);
@@ -133,6 +135,7 @@ export function AtlasPage() {
           </div>
 
           <div className="flex shrink-0 items-center gap-3">
+            <BasemapToggle />
             <LanguageToggle />
             <button
               type="button"
@@ -142,7 +145,11 @@ export function AtlasPage() {
               {t('atlas.filters')}
             </button>
             <div className="hidden text-right text-[11px] leading-5 text-ink-soft/60 md:block">
-              {t('atlas.mapAttribution')}
+              {t(
+                basemap === 'satellite'
+                  ? 'atlas.mapAttribution.satellite'
+                  : 'atlas.mapAttribution',
+              )}
               <br />
               {t('atlas.draft')}
             </div>

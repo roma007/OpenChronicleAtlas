@@ -11,7 +11,6 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   ActivityIndicator,
   FlatList,
-  Pressable,
   ScrollView,
   StyleSheet,
   Text,
@@ -22,6 +21,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import type { RootStackParamList } from '../navigation/types';
 import { useAtlasStore } from '../stores/useAtlasStore';
 import { colors, radii, spacing } from '../theme';
+import { AnimatedPressable } from '../components/common/AnimatedPressable';
 import { LanguageToggle } from '../components/common/LanguageToggle';
 import { useI18n } from '../hooks/useI18n';
 
@@ -116,9 +116,9 @@ export function SearchScreen({ navigation, route }: Props) {
     <SafeAreaView style={styles.safe} edges={['top', 'left', 'right']}>
       <View style={styles.header}>
         <View style={styles.topRow}>
-          <Pressable style={styles.back} onPress={() => navigation.goBack()}>
+          <AnimatedPressable style={styles.back} onPress={() => navigation.goBack()}>
             <Text style={styles.backText}>{t('nav.backToAtlases')}</Text>
-          </Pressable>
+          </AnimatedPressable>
           <LanguageToggle />
         </View>
         <Text style={styles.title}>{t('search.title')}</Text>
@@ -128,7 +128,7 @@ export function SearchScreen({ navigation, route }: Props) {
             <Text style={styles.regionChipText}>
               {t('search.regionFilter', { label: regionLabel })}
             </Text>
-            <Pressable
+            <AnimatedPressable
               onPress={() => {
                 setRegionIds([]);
                 setRegionLabel('');
@@ -136,7 +136,7 @@ export function SearchScreen({ navigation, route }: Props) {
               accessibilityLabel={t('search.clearRegion')}
             >
               <Text style={styles.regionChipClose}>✕</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
         ) : null}
 
@@ -151,14 +151,14 @@ export function SearchScreen({ navigation, route }: Props) {
         />
 
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips}>
-          <Pressable
+          <AnimatedPressable
             onPress={() => setAtlasFilter('')}
             style={[styles.chip, !atlasFilter && styles.chipActive]}
           >
             <Text style={[styles.chipText, !atlasFilter && styles.chipTextActive]}>{t('search.allAtlases')}</Text>
-          </Pressable>
+          </AnimatedPressable>
           {atlases.map((atlas) => (
-            <Pressable
+            <AnimatedPressable
               key={atlas.id}
               onPress={() => setAtlasFilter(atlas.id)}
               style={[styles.chip, atlasFilter === atlas.id && styles.chipActive]}
@@ -168,21 +168,21 @@ export function SearchScreen({ navigation, route }: Props) {
               >
                 {atlas.title}
               </Text>
-            </Pressable>
+            </AnimatedPressable>
           ))}
         </ScrollView>
 
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips}>
-          <Pressable
+          <AnimatedPressable
             onPress={() => setCategory('')}
             style={[styles.chip, !category && styles.chipActive]}
           >
             <Text style={[styles.chipText, !category && styles.chipTextActive]}>
               {t('search.allCategories')}
             </Text>
-          </Pressable>
+          </AnimatedPressable>
           {categories.map((item) => (
-            <Pressable
+            <AnimatedPressable
               key={item}
               onPress={() => setCategory(item)}
               style={[styles.chip, category === item && styles.chipActive]}
@@ -190,7 +190,7 @@ export function SearchScreen({ navigation, route }: Props) {
               <Text style={[styles.chipText, category === item && styles.chipTextActive]}>
                 {categoryLabel(item, locale)}
               </Text>
-            </Pressable>
+            </AnimatedPressable>
           ))}
         </ScrollView>
 
@@ -211,9 +211,9 @@ export function SearchScreen({ navigation, route }: Props) {
             style={styles.dateInput}
             keyboardType="numbers-and-punctuation"
           />
-          <Pressable onPress={resetFilters} style={styles.reset}>
+          <AnimatedPressable onPress={resetFilters} style={styles.reset}>
             <Text style={styles.resetText}>{t('search.resetFilters')}</Text>
-          </Pressable>
+          </AnimatedPressable>
         </View>
       </View>
 
@@ -223,9 +223,9 @@ export function SearchScreen({ navigation, route }: Props) {
         <View style={styles.emptyBox}>
           <Text style={styles.emptyTitle}>{t('search.errorTitle')}</Text>
           <Text style={styles.emptyText}>{error}</Text>
-          <Pressable style={styles.retry} onPress={() => void loadSearchData()}>
+          <AnimatedPressable style={styles.retry} onPress={() => void loadSearchData()}>
             <Text style={styles.retryText}>{t('nav.retry')}</Text>
-          </Pressable>
+          </AnimatedPressable>
         </View>
       ) : !debounced ? (
         <View style={styles.emptyBox}>
@@ -251,7 +251,7 @@ export function SearchScreen({ navigation, route }: Props) {
             </View>
           }
           renderItem={({ item }) => (
-            <Pressable style={styles.result} onPress={() => openHit(item)}>
+            <AnimatedPressable style={styles.result} onPress={() => openHit(item)}>
               <View style={styles.resultTitleRow}>
                 <Text style={styles.resultTitle}>{resolveLocalized(item.event.name, locale)}</Text>
                 <Text style={styles.resultDate}>{item.event.date.replace(/^0+/, '')}</Text>
@@ -265,7 +265,7 @@ export function SearchScreen({ navigation, route }: Props) {
                   ? ` · ${resolveLocalized(item.event.location.place, locale)}`
                   : ''}
               </Text>
-            </Pressable>
+            </AnimatedPressable>
           )}
         />
       )}

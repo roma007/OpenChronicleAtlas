@@ -13,7 +13,8 @@ import {
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useNavigation } from '@react-navigation/native';
 import { useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
+import { ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
+import { AnimatedPressable } from '../common/AnimatedPressable';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 import { colors, radii, spacing } from '../../theme';
 import { useI18n } from '../../hooks/useI18n';
@@ -214,7 +215,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
         <Text style={styles.title}>{t('legend.regions')}</Text>
         {filters.regionIds.length > 0 ? (
           <View style={styles.headerActions}>
-            <Pressable
+            <AnimatedPressable
               onPress={() => {
                 const url = buildShareUrl(SITE_URL, dataset.manifest.id, {
                   regions: filters.regionIds,
@@ -235,8 +236,8 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
               style={styles.clear}
             >
               <Text style={styles.clearText}>{t('legend.copyRegionLink')}</Text>
-            </Pressable>
-            <Pressable
+            </AnimatedPressable>
+            <AnimatedPressable
               onPress={() => {
                 const first = dataset.regionsById.get(filters.regionIds[0]!);
                 const firstLabel = first ? regionName(first, locale) : '';
@@ -254,13 +255,13 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
               style={styles.clear}
             >
               <Text style={styles.clearText}>{t('legend.searchRegionButton')}</Text>
-            </Pressable>
-            <Pressable onPress={() => focusRegion(filters.regionIds[0]!)} style={styles.clear}>
+            </AnimatedPressable>
+            <AnimatedPressable onPress={() => focusRegion(filters.regionIds[0]!)} style={styles.clear}>
               <Text style={styles.clearText}>{t('legend.focusRegion')}</Text>
-            </Pressable>
-            <Pressable onPress={() => setRegions([])} style={styles.clear}>
+            </AnimatedPressable>
+            <AnimatedPressable onPress={() => setRegions([])} style={styles.clear}>
               <Text style={styles.clearText}>{t('legend.clearRegions')}</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
         ) : null}
       </View>
@@ -271,7 +272,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
           const partial = !active && expandedFirst.has(region.id);
           const count = eventCounts.get(region.id) ?? 0;
           return (
-            <Pressable
+            <AnimatedPressable
               key={region.id}
               onPress={() => toggleRegion(region.id)}
               style={[styles.chip, active && styles.chipActive, partial && styles.chipPartial]}
@@ -281,7 +282,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
               <Text style={[styles.chipText, (active || partial) && styles.chipTextActive]}>
                 {regionName(region, locale)} {count}
               </Text>
-            </Pressable>
+            </AnimatedPressable>
           );
         })}
       </View>
@@ -305,7 +306,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                   return (
                     <View key={county.id}>
                       <View style={styles.countyRow}>
-                        <Pressable
+                        <AnimatedPressable
                           onPress={() =>
                             setExpandedCounties((previous) => {
                               const next = new Set(previous);
@@ -320,8 +321,8 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                           style={styles.chevron}
                         >
                           <Text style={styles.chevronText}>{expanded ? '▾' : '▸'}</Text>
-                        </Pressable>
-                        <Pressable
+                        </AnimatedPressable>
+                        <AnimatedPressable
                           onPress={() => toggleRegion(county.id)}
                           style={[styles.row, styles.rowFlex, active && styles.rowActive]}
                           accessibilityRole="button"
@@ -332,14 +333,14 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                             {regionName(county, locale)}
                           </Text>
                           <Text style={styles.count}>{countLabel(county)}</Text>
-                        </Pressable>
+                        </AnimatedPressable>
                       </View>
                       {expanded ? (
                         places.length > 0 ? (
                           places.map((place) => {
                             const placeActive = selected.has(place.id);
                             return (
-                              <Pressable
+                              <AnimatedPressable
                                 key={place.id}
                                 onPress={() => toggleRegion(place.id)}
                                 style={[styles.placeRow, placeActive && styles.rowActive]}
@@ -358,7 +359,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                                   </Text>
                                 ) : null}
                                 <Text style={styles.count}>{countLabel(place)}</Text>
-                              </Pressable>
+                              </AnimatedPressable>
                             );
                           })
                         ) : (
@@ -371,7 +372,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                 {group.directPlaces.map((place) => {
                   const active = selected.has(place.id);
                   return (
-                    <Pressable
+                    <AnimatedPressable
                       key={place.id}
                       onPress={() => toggleRegion(place.id)}
                       style={[styles.placeRow, active && styles.rowActive]}
@@ -387,7 +388,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                         </Text>
                       ) : null}
                       <Text style={styles.count}>{countLabel(place)}</Text>
-                    </Pressable>
+                    </AnimatedPressable>
                   );
                 })}
               </View>
@@ -397,7 +398,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
           <Text style={styles.hint}>{t('legend.regionHint')}</Text>
 
           <View style={styles.eventsBlock}>
-            <Pressable
+            <AnimatedPressable
               onPress={() => setShowEvents((value) => !value)}
               style={styles.eventsToggle}
             >
@@ -405,14 +406,14 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                 {t('legend.regionEvents')} · {regionEvents.length}
               </Text>
               <Text style={styles.eventsChevron}>{showEvents ? '▾' : '▸'}</Text>
-            </Pressable>
+            </AnimatedPressable>
             {showEvents ? (
               <View style={styles.eventsList}>
                 {visibleRegionEvents.map((event) => {
                   const color =
                     dataset.entitiesById.get(event.entityIds[0] ?? '')?.color ?? colors.cinnabar;
                   return (
-                    <Pressable
+                    <AnimatedPressable
                       key={event.id}
                       onPress={() => {
                         pause();
@@ -427,7 +428,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                       <Text style={styles.eventName} numberOfLines={1}>
                         {resolveLocalized(event.name, locale)}
                       </Text>
-                    </Pressable>
+                    </AnimatedPressable>
                   );
                 })}
                 {regionEvents.length === 0 ? (
@@ -436,16 +437,16 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
               </View>
             ) : null}
             {showEvents && regionEvents.length > 12 ? (
-              <Pressable onPress={() => setShowAllEvents((value) => !value)}>
+              <AnimatedPressable onPress={() => setShowAllEvents((value) => !value)}>
                 <Text style={styles.eventsMore}>
                   {t(showAllEvents ? 'legend.showLessRegionEvents' : 'legend.showAllRegionEvents')}
                 </Text>
-              </Pressable>
+              </AnimatedPressable>
             ) : null}
           </View>
 
           <View style={styles.eventsBlock}>
-            <Pressable
+            <AnimatedPressable
               onPress={() => setShowRoutes((value) => !value)}
               style={styles.eventsToggle}
             >
@@ -453,7 +454,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                 {t('legend.regionRoutes')} · {regionRoutes.length}
               </Text>
               <Text style={styles.eventsChevron}>{showRoutes ? '▾' : '▸'}</Text>
-            </Pressable>
+            </AnimatedPressable>
             {showRoutes ? (
               <View style={styles.eventsList}>
                 {visibleRegionRoutes.map((route) => {
@@ -463,7 +464,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                     resolveLocalized(entity?.name, locale) ||
                     route.properties.entityId;
                   return (
-                    <Pressable
+                    <AnimatedPressable
                       key={`${route.properties.entityId}:${route.properties.order}`}
                       onPress={() => {
                         pause();
@@ -488,7 +489,7 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
                       <Text style={styles.routeType} numberOfLines={1}>
                         {segmentTypeLabel(route.properties.segmentType, locale)}
                       </Text>
-                    </Pressable>
+                    </AnimatedPressable>
                   );
                 })}
                 {regionRoutes.length === 0 ? (
@@ -497,11 +498,11 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
               </View>
             ) : null}
             {showRoutes && regionRoutes.length > 12 ? (
-              <Pressable onPress={() => setShowAllRoutes((value) => !value)}>
+              <AnimatedPressable onPress={() => setShowAllRoutes((value) => !value)}>
                 <Text style={styles.eventsMore}>
                   {t(showAllRoutes ? 'legend.showLessRegionRoutes' : 'legend.showAllRegionRoutes')}
                 </Text>
-              </Pressable>
+              </AnimatedPressable>
             ) : null}
           </View>
         </View>

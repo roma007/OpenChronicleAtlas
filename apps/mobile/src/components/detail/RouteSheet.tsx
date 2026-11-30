@@ -1,8 +1,9 @@
 import { eventsNearPoint, parseDateString, resolveLocalized, segmentTypeLabel } from '@atlas/shared';
-import { Modal, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Modal, Platform, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 import { colors, radii, spacing } from '../../theme';
+import { AnimatedPressable } from '../common/AnimatedPressable';
 import { useI18n } from '../../hooks/useI18n';
 
 export function RouteSheet() {
@@ -78,9 +79,9 @@ export function RouteSheet() {
           <Text style={styles.category}>
             {segmentTypeLabel(route.properties.segmentType, locale)}
           </Text>
-          <Pressable style={styles.close} onPress={() => selectRoute(null)}>
+          <AnimatedPressable style={styles.close} onPress={() => selectRoute(null)}>
             <Text style={styles.closeText}>✕</Text>
-          </Pressable>
+          </AnimatedPressable>
         </View>
 
         <ScrollView contentContainerStyle={styles.content}>
@@ -109,7 +110,7 @@ export function RouteSheet() {
               <Text style={styles.nearbyTitle}>{t('route.regions')}</Text>
               <View style={styles.nearbyRow}>
                 {routeRegions.slice(0, 14).map((region) => (
-                  <Pressable
+                  <AnimatedPressable
                     key={region.id}
                     style={styles.nearbyChip}
                     onPress={() => {
@@ -121,7 +122,7 @@ export function RouteSheet() {
                     <Text style={styles.nearbyText} numberOfLines={1}>
                       {resolveLocalized(region.name, locale)}
                     </Text>
-                  </Pressable>
+                  </AnimatedPressable>
                 ))}
                 {routeRegions.length > 14 ? (
                   <Text style={styles.moreRegions}>
@@ -137,7 +138,7 @@ export function RouteSheet() {
               <Text style={styles.nearbyTitle}>{t('route.nearStart')}</Text>
               <View style={styles.nearbyRow}>
                 {startEvents.map(({ event, distanceKm }) => (
-                  <Pressable
+                  <AnimatedPressable
                     key={event.id}
                     style={styles.nearbyChip}
                     onPress={() => {
@@ -149,7 +150,7 @@ export function RouteSheet() {
                     <Text style={styles.nearbyText} numberOfLines={1}>
                       {resolveLocalized(event.name, locale)} · {distanceKm.toFixed(0)}km
                     </Text>
-                  </Pressable>
+                  </AnimatedPressable>
                 ))}
               </View>
             </View>
@@ -160,7 +161,7 @@ export function RouteSheet() {
               <Text style={styles.nearbyTitle}>{t('route.nearEnd')}</Text>
               <View style={styles.nearbyRow}>
                 {endEvents.map(({ event, distanceKm }) => (
-                  <Pressable
+                  <AnimatedPressable
                     key={event.id}
                     style={styles.nearbyChip}
                     onPress={() => {
@@ -172,22 +173,22 @@ export function RouteSheet() {
                     <Text style={styles.nearbyText} numberOfLines={1}>
                       {resolveLocalized(event.name, locale)} · {distanceKm.toFixed(0)}km
                     </Text>
-                  </Pressable>
+                  </AnimatedPressable>
                 ))}
               </View>
             </View>
           ) : null}
 
           <View style={styles.actions}>
-            <Pressable
+            <AnimatedPressable
               style={styles.primary}
               onPress={() => focusRoute(route.properties.entityId, route.properties.order)}
             >
               <Text style={styles.primaryText}>{t('route.focus')}</Text>
-            </Pressable>
-            <Pressable style={styles.secondary} onPress={() => selectRoute(null)}>
+            </AnimatedPressable>
+            <AnimatedPressable style={styles.secondary} onPress={() => selectRoute(null)}>
               <Text style={styles.secondaryText}>{t('detail.close')}</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
         </ScrollView>
       </SafeAreaView>
