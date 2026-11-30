@@ -10,15 +10,22 @@ import type {
 } from '@atlas/shared';
 import {
   EMPTY_FILTERS,
+  clampPitch,
   clampToTimeline,
   datasetDateRange,
   createTimeline,
+  defaultAngleFor,
   isDataVersionNewer,
   isRegionDescendant,
   normalizeLocale,
   normalizeRegionSelection,
+  normalizeRotation,
+  parseStoredAngles,
   ratioToTime,
+  serializeAngles,
   stepDays as addDays,
+  type MapAngle,
+  type MapAngles,
 } from '@atlas/shared';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { create } from 'zustand';
@@ -35,6 +42,30 @@ import {
 } from '../data/cache';
 
 export type PlaybackSpeed = 0.5 | 1 | 2 | 4;
+export type BasemapMode = 'standard' | 'satellite';
+export type OrbitSpeed = 'slow' | 'medium' | 'fast';
+
+interface ViewRequest {
+  view: ShareView;
+  nonce: number;
+}
+
+const DEFAULT_ANGLES: MapAngles = {
+  standard: defaultAngleFor('standard'),
+  satellite: defaultAngleFor('satellite'),
+};
+
+const MAP_PREFS_KEY = 'atlas-map-prefs';
+
+function persistMapPreferences(basemap: BasemapMode, mapAngles: MapAngles): void {
+  void AsyncStorage.setItem(
+    MAP_PREFS_KEY,
+    JSON.stringify({
+      basemap,
+      angles: JSON.parse(serializeAngles(mapAngles)) as MapAngles,
+    }),
+  ).catch(() => {});
+}
 
 interface MobileAtlasState {
   index: AtlasSummary[] | null;
@@ -57,6 +88,15 @@ interface MobileAtlasState {
   locale: Locale;
   fromCache: boolean;
   mapView: ShareView | null;
+  viewRequest: ViewRequest | null;
+  /** 底图：高德标准矢量 / 高德卫星影像 */
+  basemap: BasemapMode;
+  mapAngle: MapAngle;
+  mapAngles: MapAngles;
+  cinematicFollow: boolean;
+  cinematicOrbit: boolean;
+  cinematicOrbitSpeed: OrbitSpeed;
+  cinematicReturnView: ShareView | null;
   regionFocus: { regionId: string; nonce: number } | null;
   routeFocus: { entityId: string; order: number; nonce: number } | null;
   selectedRoute: { entityId: string; order: number } | null;
@@ -96,6 +136,15 @@ interface MobileAtlasState {
   togglePlay(): void;
   setSpeed(speed: PlaybackSpeed): void;
   setMapView(view: ShareView): void;
+  requestView(view: ShareView): void;
+  setBasemap(mode: BasemapMode): void;
+  setMapAngle(angle: Partial<MapAngle>, persist?: boolean): void;
+  hydrateMapPreferences(): Promise<void>;
+  setCinematicFollow(enabled: boolean): void;
+  setCinematicOrbit(enabled: boolean): void;
+  setCinematicOrbitSpeed(speed: OrbitSpeed): void;
+  closeCinematic(): void;
+  stopCinematic(): void;
   focusRegion(regionId: string): void;
   focusRoute(entityId: string, order: number): void;
   selectRoute(route: { entityId: string; order: number } | null): void;
@@ -147,6 +196,14 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
   locale: 'zh',
   fromCache: false,
   mapView: null,
+  viewRequest: null,
+  basemap: 'standard',
+  mapAngle: DEFAULT_ANGLES.standard,
+  mapAngles: DEFAULT_ANGLES,
+  cinematicFollow: false,
+  cinematicOrbit: false,
+  cinematicOrbitSpeed: 'medium',
+  cinematicReturnView: null,
   regionFocus: null,
   routeFocus: null,
   selectedRoute: null,
@@ -186,6 +243,7 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
       timeline: null,
       filters: EMPTY_FILTERS,
       mapView: null,
+      viewRequest: null,
       regionFocus: null,
       routeFocus: null,
       selectedRoute: null,
@@ -193,6 +251,9 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
       showTerritories: true,
       showAdminBoundaries: true,
       showRegionLabels: true,
+      cinematicFollow: false,
+      cinematicOrbit: false,
+      cinematicReturnView: null,
     });
     resetCacheHit();
     try {
@@ -394,6 +455,144 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
     set({ mapView: view });
   },
 
+  requestView(view) {
+    const angle = get().mapAngle;
+    const merged: ShareView = {
+      ...view,
+      pitch: view.pitch ?? angle.pitch,
+      rotation: view.rotation ?? angle.rotation,
+    };
+    set({
+      viewRequest: { view: merged, nonce: (get().viewRequest?.nonce ?? 0) + 1 },
+      mapView: merged,
+    });
+  },
+
+  setBasemap(mode) {
+    const currentMode = get().basemap;
+    if (currentMode === mode) return;
+    const mapAngles: MapAngles = {
+      ...get().mapAngles,
+      [currentMode]: get().mapAngle,
+    };
+    const mapAngle = mapAngles[mode] ?? defaultAngleFor(mode);
+    mapAngles[mode] = mapAngle;
+    const mapView = get().mapView;
+    set({
+      basemap: mode,
+      mapAngles,
+      mapAngle,
+      cinematicFollow: false,
+      cinematicOrbit: false,
+      cinematicReturnView: null,
+      ...(mapView
+        ? { mapView: { ...mapView, pitch: mapAngle.pitch, rotation: mapAngle.rotation } }
+        : {}),
+    });
+    persistMapPreferences(mode, mapAngles);
+  },
+
+  setMapAngle(angle, persist = true) {
+    const current = get().mapAngle;
+    const next: MapAngle = {
+      pitch: clampPitch(angle.pitch ?? current.pitch),
+      rotation: normalizeRotation(angle.rotation ?? current.rotation),
+    };
+    if (next.pitch === current.pitch && next.rotation === current.rotation) return;
+    const mode = get().basemap;
+    const mapAngles: MapAngles = { ...get().mapAngles, [mode]: next };
+    const mapView = get().mapView;
+    set({
+      mapAngle: next,
+      mapAngles,
+      ...(mapView
+        ? { mapView: { ...mapView, pitch: next.pitch, rotation: next.rotation } }
+        : {}),
+    });
+    if (persist) persistMapPreferences(mode, mapAngles);
+  },
+
+  async hydrateMapPreferences() {
+    try {
+      const raw = await AsyncStorage.getItem(MAP_PREFS_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw) as {
+        basemap?: BasemapMode;
+        angles?: unknown;
+      } | null;
+      const basemap = parsed?.basemap === 'satellite' ? 'satellite' : 'standard';
+      const angles =
+        parseStoredAngles(JSON.stringify(parsed?.angles ?? null)) ?? DEFAULT_ANGLES;
+      set({
+        basemap,
+        mapAngles: angles,
+        mapAngle: angles[basemap],
+      });
+    } catch {
+      // 读取失败时保持默认
+    }
+  },
+
+  setCinematicFollow(enabled) {
+    const current = get();
+    if (enabled === current.cinematicFollow) return;
+
+    if (!enabled && !current.cinematicOrbit) {
+      const returnView = current.cinematicReturnView;
+      set({ cinematicFollow: false, cinematicOrbit: false, cinematicReturnView: null });
+      if (returnView) get().requestView(returnView);
+      return;
+    }
+
+    const anyActive = current.cinematicFollow || current.cinematicOrbit;
+    if (!anyActive && enabled) {
+      set({ cinematicFollow: true, cinematicReturnView: current.mapView });
+      return;
+    }
+
+    set({ cinematicFollow: enabled });
+  },
+
+  setCinematicOrbit(enabled) {
+    const current = get();
+    if (enabled === current.cinematicOrbit) return;
+
+    if (!enabled && !current.cinematicFollow) {
+      const returnView = current.cinematicReturnView;
+      set({ cinematicFollow: false, cinematicOrbit: false, cinematicReturnView: null });
+      if (returnView) get().requestView(returnView);
+      return;
+    }
+
+    const anyActive = current.cinematicFollow || current.cinematicOrbit;
+    if (!anyActive && enabled) {
+      set({ cinematicOrbit: true, cinematicReturnView: current.mapView });
+      return;
+    }
+
+    set({ cinematicOrbit: enabled });
+  },
+
+  setCinematicOrbitSpeed(speed) {
+    set({ cinematicOrbitSpeed: speed });
+  },
+
+  closeCinematic() {
+    const current = get();
+    if (!current.cinematicFollow && !current.cinematicOrbit) {
+      if (current.cinematicReturnView) set({ cinematicReturnView: null });
+      return;
+    }
+    const returnView = current.cinematicReturnView;
+    set({ cinematicFollow: false, cinematicOrbit: false, cinematicReturnView: null });
+    if (returnView) get().requestView(returnView);
+  },
+
+  stopCinematic() {
+    if (!get().cinematicFollow && !get().cinematicOrbit) return;
+    set({ cinematicFollow: false, cinematicOrbit: false, cinematicReturnView: null });
+  },
+
   focusRegion(regionId) {
     set({ regionFocus: { regionId, nonce: (get().regionFocus?.nonce ?? 0) + 1 } });
   },
@@ -414,11 +613,14 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
     if (!current) return;
     try {
       const latest = await fetchLatestDataVersion();
+      // 请求成功说明网络恢复，离线横幅随之收起
+      set({ fromCache: false });
       if (latest && isDataVersionNewer(current, latest)) {
         set({ dataUpdateAvailable: true });
       }
     } catch {
-      // 网络失败时保持现状，下次再检查
+      // 网络失败时提示处于离线状态，下次检查再恢复
+      set({ fromCache: true });
     }
   },
 

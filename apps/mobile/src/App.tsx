@@ -17,6 +17,9 @@ import {
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { PrivacyPolicyModal } from './components/common/PrivacyPolicyModal';
+import { AnimatedPressable } from './components/common/AnimatedPressable';
+import { ErrorBoundary } from './components/system/ErrorBoundary';
+import { StatusOverlay } from './components/system/StatusOverlay';
 import { AtlasScreen } from './screens/AtlasScreen';
 import { GalleryScreen } from './screens/GalleryScreen';
 import { SearchScreen } from './screens/SearchScreen';
@@ -60,10 +63,14 @@ export default function App() {
   const [privacyOpen, setPrivacyOpen] = useState(false);
   const { t } = useI18n();
   const hydrateLocale = useAtlasStore((state) => state.hydrateLocale);
+  const hydrateMapPreferences = useAtlasStore(
+    (state) => state.hydrateMapPreferences,
+  );
 
   useEffect(() => {
     void hydrateLocale();
-  }, [hydrateLocale]);
+    void hydrateMapPreferences();
+  }, [hydrateLocale, hydrateMapPreferences]);
 
   useEffect(() => {
     try {
@@ -102,9 +109,16 @@ export default function App() {
     setPrivacyReady(true);
   };
 
+  const resetToGallery = () => {
+    if (navigationRef.isReady()) {
+      navigationRef.resetRoot({ index: 0, routes: [{ name: 'Gallery' }] });
+    }
+  };
+
   if (!privacyReady) {
     return (
       <SafeAreaProvider>
+        <ErrorBoundary onReset={resetToGallery}>
         <SafeAreaView style={styles.safe}>
           <ScrollView contentContainerStyle={styles.privacyContent}>
             <View style={styles.privacyHeader}>
@@ -124,13 +138,14 @@ export default function App() {
             <Pressable onPress={() => setPrivacyOpen(true)}>
               <Text style={styles.link}>{t('consent.ourPolicy')}</Text>
             </Pressable>
-            <Pressable style={styles.primaryButton} onPress={agreePrivacy}>
+            <AnimatedPressable style={styles.primaryButton} onPress={agreePrivacy}>
               <Text style={styles.primaryButtonText}>{t('consent.agree')}</Text>
-            </Pressable>
+            </AnimatedPressable>
             <Text style={styles.note}>{t('consent.rejectNote')}</Text>
           </ScrollView>
         </SafeAreaView>
         <PrivacyPolicyModal visible={privacyOpen} onClose={() => setPrivacyOpen(false)} />
+        </ErrorBoundary>
       </SafeAreaProvider>
     );
   }
@@ -138,13 +153,16 @@ export default function App() {
   return (
     <SafeAreaProvider>
       <StatusBar style="dark" />
-      <NavigationContainer ref={navigationRef}>
-        <Stack.Navigator screenOptions={{ headerShown: false }}>
-          <Stack.Screen name="Gallery" component={GalleryScreen} />
-          <Stack.Screen name="Atlas" component={AtlasScreen} />
-          <Stack.Screen name="Search" component={SearchScreen} />
-        </Stack.Navigator>
-      </NavigationContainer>
+      <ErrorBoundary onReset={resetToGallery}>
+        <NavigationContainer ref={navigationRef}>
+          <Stack.Navigator screenOptions={{ headerShown: false }}>
+            <Stack.Screen name="Gallery" component={GalleryScreen} />
+            <Stack.Screen name="Atlas" component={AtlasScreen} />
+            <Stack.Screen name="Search" component={SearchScreen} />
+          </Stack.Navigator>
+        </NavigationContainer>
+        <StatusOverlay />
+      </ErrorBoundary>
     </SafeAreaProvider>
   );
 }

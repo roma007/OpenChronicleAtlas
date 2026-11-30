@@ -1,13 +1,14 @@
-import { Pressable, StyleSheet, Text } from 'react-native';
+import { StyleSheet, Text } from 'react-native';
 import { useI18n } from '../../hooks/useI18n';
 import { colors, radii, spacing } from '../../theme';
+import { AnimatedPressable } from './AnimatedPressable';
 
 export function LanguageToggle() {
   const { locale, setLocale, t } = useI18n();
   const next = locale === 'zh' ? 'en' : 'zh';
 
   return (
-    <Pressable
+    <AnimatedPressable
       onPress={() => setLocale(next)}
       accessibilityRole="button"
       accessibilityLabel={t('language.toggle')}
@@ -16,7 +17,7 @@ export function LanguageToggle() {
       <Text style={[styles.text, locale === 'zh' && styles.active]}>中文</Text>
       <Text style={styles.separator}>/</Text>
       <Text style={[styles.text, locale === 'en' && styles.active]}>EN</Text>
-    </Pressable>
+    </AnimatedPressable>
   );
 }
 

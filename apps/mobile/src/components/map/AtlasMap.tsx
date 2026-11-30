@@ -1,4 +1,4 @@
-import type { AtlasRegion } from '@atlas/shared';
+import type { AtlasRegion, RouteGeometry } from '@atlas/shared';
 import {
   applyEventFilters,
   buildRouteGeometry,
@@ -6,41 +6,247 @@ import {
   eventStart,
   latestEventAt,
   matchesRegionFilter,
+  offsetPoint,
   partialPathAt,
   parseDateString,
   regionAncestors,
   regionShortName,
   resolveLocalized,
+  routeLabelPoint,
+  routeProgress,
   routeStyleForSegmentType,
+  sampleRouteAt,
   territoryVisualStyle,
+  trailPath,
   wgs84ToGcj02,
+  type AtlasEvent,
 } from '@atlas/shared';
-import { MapView, Marker, Polygon, Polyline, type MapViewRef } from 'expo-gaode-map';
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Circle, MapType, MapView, Marker, Polygon, Polyline, type MapViewRef } from 'expo-gaode-map';
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
 import { useAtlasStore } from '../../stores/useAtlasStore';
-import { colors, radii } from '../../theme';
+import { colors, labelPalette, metersPerPixel, radii, withAlpha } from '../../theme';
+import { AnimatedPressable } from '../common/AnimatedPressable';
 import { useI18n } from '../../hooks/useI18n';
+import { useReducedMotion } from '../../hooks/useReducedMotion';
+import { MapSettingsSheet } from './MapSettingsSheet';
+import {
+  ActivePulse,
+  ArrivalRipples,
+  RouteFlow,
+  RouteHeadPings,
+  type ArrivalRippleSpec,
+  type MapPoint,
+} from './MapEffects';
+
+const ROUTE_HEAD_MIN_ZOOM = 5;
+const ROUTE_GHOST_MIN_ZOOM = 5;
+const ROUTE_LABEL_MIN_ZOOM = 6;
+const ROUTE_LABEL_PROGRESS = 0.45;
+const DEFENSE_TICK_INTERVAL_M = 24_000;
+const DEFENSE_TICK_MIN_ZOOM = 6;
+const ARRIVAL_MAX_ACTIVE = 6;
+const ARRIVAL_MIN_GAP_MS = 90;
+const ROUTE_LABEL_PADDING_PX = 3;
+const MARKER_SPLIT_ZOOM = 12;
+const EVENT_LABEL_ZOOM: Record<number, number> = { 3: 5, 2: 7, 1: 9 };
+const FIXED_EVENT_CATEGORIES = new Set([
+  '会议',
+  '重要会议',
+  '政权',
+  '根据地',
+  '建制',
+  '牺牲',
+]);
+const ORBIT_DEG_PER_SECOND: Record<'slow' | 'medium' | 'fast', number> = {
+  slow: 1.5,
+  medium: 3,
+  fast: 5,
+};
+/**
+ * 事件标签是「两行纸笺 + 圆点」的整体，锚点必须落在圆点中心。
+ * 高度：标签 36（主体 12 + 事件名 15 + 内边距 8 + 间距 1）+ 间距 2 + 圆点槽 24。
+ */
+const EVENT_MARKER_LABEL_HEIGHT = 36;
+const EVENT_DOT_SLOT = 24;
+const EVENT_MARKER_HEIGHT = EVENT_MARKER_LABEL_HEIGHT + 2 + EVENT_DOT_SLOT;
+const EVENT_DOT_CENTER_FROM_TOP = EVENT_MARKER_LABEL_HEIGHT + 2 + EVENT_DOT_SLOT / 2;
+/**
+ * 当前事件所属线路整体抬高的层级偏移。
+ * 普通路线最高是番号牌 120、事件圆点 130，抬高 150 后线路落在 192–220，
+ * 压过所有普通标注；当前事件圆点再用 400 压在线路之上。
+ */
+const ACTIVE_ROUTE_Z_BOOST = 150;
+const ACTIVE_EVENT_Z = 400;
 
 function toGcj(lng: number, lat: number) {
   const point = wgs84ToGcj02(lng, lat);
   return { latitude: point.lat, longitude: point.lng };
 }
 
-/** 实体的十六进制色 + 透明度转成 rgba，高德多边形只认一个 fillColor。 */
-function withAlpha(hex: string, alpha: number) {
-  const match = /^#([0-9a-f]{6})$/i.exec(hex.trim());
-  if (!match) return hex;
-  const value = Number.parseInt(match[1]!, 16);
-  return `rgba(${(value >> 16) & 255},${(value >> 8) & 255},${value & 255},${alpha})`;
+function toGcjPoint(coordinate: [number, number]): MapPoint {
+  return toGcj(coordinate[0], coordinate[1]);
+}
+
+/** 屏幕上的矩形，用于番号牌避让（与 Web 端同一套估算方式）。 */
+interface ScreenRect {
+  left: number;
+  right: number;
+  top: number;
+  bottom: number;
+}
+
+function estimateLabelRect(text: string, x: number, y: number): ScreenRect {
+  let wide = 0;
+  let narrow = 0;
+  for (const char of text) {
+    if (/[\u2e80-\u9fff\uf900-\ufaff]/.test(char)) wide += 1;
+    else narrow += 1;
+  }
+  const width = wide * 11 + narrow * 6.2 + 14;
+  const height = 18;
+  return {
+    left: x - width / 2,
+    right: x + width / 2,
+    top: y - height / 2,
+    bottom: y + height / 2,
+  };
+}
+
+function rectsOverlap(a: ScreenRect, b: ScreenRect): boolean {
+  return !(
+    a.right + ROUTE_LABEL_PADDING_PX < b.left ||
+    a.left - ROUTE_LABEL_PADDING_PX > b.right ||
+    a.bottom + ROUTE_LABEL_PADDING_PX < b.top ||
+    a.top - ROUTE_LABEL_PADDING_PX > b.bottom
+  );
+}
+
+interface RouteShape {
+  key: string;
+  entityId: string;
+  order: number;
+  geometry: RouteGeometry;
+  /** 路线起止时间（毫秒），用于把事件匹配到对应路线段 */
+  startDate: number;
+  endDate: number;
+  /** 是否属于当前事件（当前事件的线路必须压在所有普通图层之上） */
+  active: boolean;
+  points: MapPoint[];
+  /** 未尽之路：整条路线的淡墨虚线 */
+  ghostPoints: MapPoint[];
+  /** 线头后方的光晕尾迹 */
+  trailPoints: MapPoint[];
+  /** 线头位置，路线走完或缩放过小时为 null */
+  headPoint: MapPoint | null;
+  color: string;
+  strokeWidth: number;
+  opacity: number;
+  dotted: boolean;
+  progress: number;
+  label: {
+    key: string;
+    point: MapPoint;
+    text: string;
+    priority: number;
+    color: string;
+    active: boolean;
+  } | null;
+  ticks: Array<{ key: string; points: [MapPoint, MapPoint]; progress: number }>;
+  strongpoints: Array<{ key: string; point: MapPoint; progress: number }>;
+}
+
+interface EventMarkerGroup {
+  key: string;
+  events: AtlasEvent[];
+  center: [number, number];
+}
+
+/** 多边形外环的顶点平均值，作为疆域名的缺省落点。 */
+function ringCenter(rings: [number, number][][]): [number, number] {
+  const ring = rings[0] ?? [];
+  if (ring.length === 0) return [0, 0];
+  let lng = 0;
+  let lat = 0;
+  for (const [x, y] of ring) {
+    lng += x;
+    lat += y;
+  }
+  return [lng / ring.length, lat / ring.length];
+}
+
+/** Web 墨卡托投影：把 GCJ-02 坐标换算到当前相机的屏幕位置。 */
+function projectToScreen(
+  point: MapPoint,
+  center: { lng: number; lat: number; zoom: number },
+  size: { width: number; height: number },
+): { x: number; y: number } {
+  const scale = 256 * 2 ** center.zoom;
+  const worldX = (lng: number) => ((lng + 180) / 360) * scale;
+  const worldY = (lat: number) => {
+    const sin = Math.sin((lat * Math.PI) / 180);
+    return (0.5 - Math.log((1 + sin) / (1 - sin)) / (4 * Math.PI)) * scale;
+  };
+  return {
+    x: worldX(point.longitude) - worldX(center.lng) + size.width / 2,
+    y: worldY(point.latitude) - worldY(center.lat) + size.height / 2,
+  };
+}
+
+/** 与 Web 端相同的「事件 → 路线段」匹配：同主体、日期覆盖优先，其次最近开始。 */
+function routeForEvent(
+  event: AtlasEvent,
+  shapes: RouteShape[],
+): RouteShape | undefined {
+  if (event.extensions?.routeEvent === false) return undefined;
+  if (FIXED_EVENT_CATEGORIES.has(event.category)) return undefined;
+
+  const time = eventStart(event);
+  let best: RouteShape | undefined;
+  let bestScore = Number.POSITIVE_INFINITY;
+
+  for (const shape of shapes) {
+    if (shape.progress <= 0) continue;
+    if (!event.entityIds.includes(shape.entityId)) continue;
+    const inRange = time >= shape.startDate && time <= shape.endDate;
+    const distance = inRange
+      ? 0
+      : time >= shape.startDate
+        ? time - shape.startDate
+        : shape.startDate - time;
+    const rank = inRange ? 0 : time >= shape.startDate ? 1 : 2;
+    const entityRank = shape.entityId === event.entityIds[0] ? 0 : 1;
+    const score = entityRank * 1e11 + rank * 1e12 + distance;
+    if (score < bestScore) {
+      best = shape;
+      bestScore = score;
+    }
+  }
+  return best;
+}
+
+function eventFollowPoint(
+  event: AtlasEvent,
+  shapes: RouteShape[],
+): { point: MapPoint; shape: RouteShape } | null {
+  const shape = routeForEvent(event, shapes);
+  if (!shape) return null;
+  const sample = sampleRouteAt(
+    shape.geometry,
+    shape.geometry.totalLength * Math.min(1, shape.progress),
+  );
+  if (!sample) return null;
+  return { point: toGcjPoint(sample.point), shape };
 }
 
 export function AtlasMap() {
   const mapRef = useRef<MapViewRef>(null);
   const [mapReady, setMapReady] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
 
   const dataset = useAtlasStore((state) => state.dataset);
   const currentTime = useAtlasStore((state) => state.currentTime);
+  const playing = useAtlasStore((state) => state.playing);
   const activeEntityIds = useAtlasStore((state) => state.activeEntityIds);
   const filters = useAtlasStore((state) => state.filters);
   const selectedEventId = useAtlasStore((state) => state.selectedEventId);
@@ -48,6 +254,14 @@ export function AtlasMap() {
   const pause = useAtlasStore((state) => state.pause);
   const setMapView = useAtlasStore((state) => state.setMapView);
   const mapView = useAtlasStore((state) => state.mapView);
+  const viewRequest = useAtlasStore((state) => state.viewRequest);
+  const basemap = useAtlasStore((state) => state.basemap);
+  const mapAngle = useAtlasStore((state) => state.mapAngle);
+  const setMapAngle = useAtlasStore((state) => state.setMapAngle);
+  const cinematicFollow = useAtlasStore((state) => state.cinematicFollow);
+  const cinematicOrbit = useAtlasStore((state) => state.cinematicOrbit);
+  const cinematicOrbitSpeed = useAtlasStore((state) => state.cinematicOrbitSpeed);
+  const stopCinematic = useAtlasStore((state) => state.stopCinematic);
   const showTerritories = useAtlasStore((state) => state.showTerritories);
   const showAdminBoundaries = useAtlasStore((state) => state.showAdminBoundaries);
   const showRegionLabels = useAtlasStore((state) => state.showRegionLabels);
@@ -56,8 +270,10 @@ export function AtlasMap() {
   const selectedRoute = useAtlasStore((state) => state.selectedRoute);
   const selectRoute = useAtlasStore((state) => state.selectRoute);
   const toggleRegion = useAtlasStore((state) => state.toggleRegion);
-  const { locale } = useI18n();
+  const { locale, t } = useI18n();
+  const reducedMotion = useReducedMotion();
   const zoom = mapView?.zoom ?? dataset?.manifest.defaultView.zoom ?? 4;
+  const cinematicActive = cinematicFollow || cinematicOrbit;
 
   const geometries = useMemo(() => {
     if (!dataset) return new Map();
@@ -131,6 +347,50 @@ export function AtlasMap() {
     }
     return result;
   }, [dataset, showTerritories, activeEntityIds, currentTime]);
+
+  // 疆域国名：与 Web 端一致，取 label / name / 实体名，按实体色与政权状态排版。
+  const territoryLabels = useMemo(() => {
+    if (!dataset || !showTerritories) return [];
+    const entitiesWithData = new Set([
+      ...dataset.routes.map((route) => route.properties.entityId),
+      ...dataset.events.flatMap((event) => event.entityIds),
+    ]);
+    const result: Array<{
+      key: string;
+      point: MapPoint;
+      text: string;
+      color: string;
+      italic: boolean;
+    }> = [];
+    for (const [index, feature] of dataset.territories.entries()) {
+      if (feature.properties.extensions?.kind === 'admin-boundary') continue;
+      const entityId = feature.properties.entityId;
+      if (entitiesWithData.has(entityId) && !activeEntityIds.has(entityId)) continue;
+      const start = parseDateString(feature.properties.startDate);
+      const end = parseDateString(feature.properties.endDate);
+      if (currentTime < start || currentTime > end) continue;
+      const rawMinZoom = feature.properties.extensions?.minLabelZoom;
+      const minLabelZoom = typeof rawMinZoom === 'number' ? rawMinZoom : 0;
+      if (zoom < minLabelZoom) continue;
+      const entity = dataset.entitiesById.get(entityId);
+      if (!entity) continue;
+      const style = territoryVisualStyle(feature, feature.properties.opacity ?? 0.16);
+      const parts =
+        feature.geometry.type === 'Polygon'
+          ? [feature.geometry.coordinates]
+          : feature.geometry.coordinates;
+      const labelPoint = feature.properties.labelPoint ?? ringCenter(parts[0] ?? []);
+      const labelSource = feature.properties.label ?? feature.properties.name ?? entity.name;
+      result.push({
+        key: `territory-label:${entityId}:${index}`,
+        point: toGcjPoint(labelPoint),
+        text: resolveLocalized(labelSource, locale),
+        color: style.neutralStroke ? '#6b7280' : entity.color,
+        italic: style.italic,
+      });
+    }
+    return result;
+  }, [dataset, showTerritories, activeEntityIds, currentTime, zoom, locale]);
 
   const adminPolygons = useMemo(() => {
     if (!dataset || !showAdminBoundaries) return [];
@@ -309,27 +569,45 @@ export function AtlasMap() {
     );
   }, [dataset, filters, activeEntityIds]);
 
-  const clusters = useMemo(
-    () => clusterEvents(filteredEvents, zoom),
-    [filteredEvents, zoom],
-  );
+  // 与 Web 一致：低缩放按网格聚成一个点；缩放到 12 级后按精确坐标拆分，
+  // 让同一片区内的不同地点各自拥有自己的圆点与事件标签。
+  const markerGroups = useMemo<EventMarkerGroup[]>(() => {
+    const clusters = clusterEvents(filteredEvents, zoom);
+    if (zoom < MARKER_SPLIT_ZOOM) {
+      return clusters.map((cluster) => ({
+        key: cluster.id,
+        events: cluster.events,
+        center: cluster.center,
+      }));
+    }
+    return clusters.flatMap((cluster) => {
+      const buckets = new Map<string, AtlasEvent[]>();
+      for (const event of cluster.events) {
+        const bucketKey = `${Math.round(event.location.lng * 1000)}:${Math.round(
+          event.location.lat * 1000,
+        )}`;
+        const bucket = buckets.get(bucketKey);
+        if (bucket) bucket.push(event);
+        else buckets.set(bucketKey, [event]);
+      }
+      return [...buckets.entries()].map(([bucketKey, events]) => ({
+        key: `${cluster.id}:${bucketKey}`,
+        events,
+        center: [events[0]!.location.lng, events[0]!.location.lat] as [number, number],
+      }));
+    });
+  }, [filteredEvents, zoom]);
 
   const latest = useMemo(
     () => latestEventAt(visibleEvents, currentTime),
     [visibleEvents, currentTime],
   );
 
-  /** 地图上方的当前事件标签：主体名在前，避免只靠圆点颜色认主体。 */
-  const latestLabel = useMemo(() => {
-    if (!latest) return '';
-    const entity = dataset?.entitiesById.get(latest.entityIds[0] ?? '');
-    const entityName = entity ? resolveLocalized(entity.name, locale) : '';
-    const name = resolveLocalized(latest.name, locale);
-    return entityName ? `${entityName} · ${name}` : name;
-  }, [dataset, latest, locale]);
-
-  const routeShapes = useMemo(() => {
+  const routeShapes = useMemo<RouteShape[]>(() => {
     if (!dataset) return [];
+    // 与 Web 端一致：低缩放收细、近景加粗
+    const zoomScale = zoom <= 5 ? 0.78 : zoom >= 9 ? 1.45 : 1;
+
     return dataset.routes
       .filter((route) => {
         const entity = dataset.entitiesById.get(route.properties.entityId);
@@ -345,52 +623,449 @@ export function AtlasMap() {
         }
         return true;
       })
-      .map((route, index) => {
+      .map<RouteShape | null>((route, index) => {
         const key = `${route.properties.entityId}:${route.properties.order}:${index}`;
         const geometry = geometries.get(key);
-        const start = new Date(`${route.properties.startDate}T00:00:00Z`).getTime();
-        const end = new Date(`${route.properties.endDate}T00:00:00Z`).getTime();
-        const rawProgress =
-          route.properties.extensions?.static === true
-            ? currentTime >= start
-              ? 1
-              : -1
-            : end === start
-              ? currentTime >= end
-                ? 1
-                : -1
-              : (currentTime - start) / (end - start);
-        // 起点当天也显示一小段，避免路线在出发日完全消失
-        const progress = rawProgress === 0 ? 0.001 : Math.min(1, rawProgress);
-        const points =
-          geometry && progress > 0
-            ? partialPathAt(geometry, progress).map(([lng, lat]) => toGcj(lng, lat))
-            : [];
+        if (!geometry) return null;
+
+        const rawProgress = routeProgress(route, currentTime);
+        if (rawProgress < 0) return null;
+        // 起点当天也显示一小段，避免路线在出发日完全消失（与 Web 端一致）
+        const progress = rawProgress === 0 ? 0.001 : rawProgress;
+
         const entity = dataset.entitiesById.get(route.properties.entityId);
+        const color = entity?.color ?? colors.cinnabar;
+        // 当前事件的线路：同一实体且当前时间已开始绘制。抬高层级压过其它图层。
+        const active = Boolean(latest?.entityIds.includes(route.properties.entityId));
         const style = routeStyleForSegmentType(route.properties.segmentType);
+        const isDefense = route.properties.segmentType === 'defense';
+        const isKmt = route.properties.entityId.startsWith('kmt-');
+        const useDefenseSymbol = isDefense && Boolean(route.properties.label);
+        const weight = isKmt
+          ? isDefense
+            ? style.weight
+            : Math.max(2, style.weight - 1)
+          : style.weight;
+        const baseOpacity = isKmt
+          ? Math.min(style.opacity, isDefense ? 0.65 : 0.6)
+          : style.opacity;
+        // 播放时压暗已经走完的路线；非当前事件主体的线路整体退到背景
+        const focused = Boolean(latest?.entityIds.includes(route.properties.entityId));
+        const muted = Boolean(playing && latest && !focused);
+        const opacity =
+          baseOpacity *
+          (playing && progress >= 0.999 ? 0.32 : 1) *
+          (muted ? 0.35 : 1);
+
+        const points = partialPathAt(geometry, progress).map(toGcjPoint);
+        if (points.length < 2) return null;
+
+        const ghostPoints =
+          progress < 0.999 && zoom >= ROUTE_GHOST_MIN_ZOOM
+            ? geometry.coordinates.map(toGcjPoint)
+            : [];
+        const trailPoints =
+          !isDefense && zoom >= ROUTE_HEAD_MIN_ZOOM && progress > 0.01 && progress < 0.999
+            ? trailPath(geometry, progress).map(toGcjPoint)
+            : [];
+        const headSample =
+          !isDefense && zoom >= ROUTE_HEAD_MIN_ZOOM && progress > 0.01 && progress < 0.999
+            ? sampleRouteAt(geometry, geometry.totalLength * progress)
+            : null;
+
+        const label = route.properties.label
+          ? {
+              key: `route-label:${key}`,
+              point: toGcjPoint(route.properties.labelPoint ?? routeLabelPoint(geometry)),
+              text: resolveLocalized(route.properties.label, locale),
+              // 当前事件的番号牌优先落位，且不会被其它标签挤掉
+              priority: (active ? -10_000 : 0) + (useDefenseSymbol ? 0 : 1000) + route.properties.order,
+              color,
+              active,
+            }
+          : null;
+
+        const ticks: RouteShape['ticks'] = [];
+        if (
+          useDefenseSymbol &&
+          geometry.totalLength >= 30_000 &&
+          zoom >= DEFENSE_TICK_MIN_ZOOM
+        ) {
+          for (
+            let distance = DEFENSE_TICK_INTERVAL_M / 2;
+            distance < geometry.totalLength;
+            distance += DEFENSE_TICK_INTERVAL_M
+          ) {
+            const sample = sampleRouteAt(geometry, distance);
+            if (!sample) continue;
+            // 齿线在屏幕上保持 12px 宽，按当前缩放换算成地面距离
+            const halfKm = (6 * metersPerPixel(sample.point[1], zoom)) / 1000;
+            const [normalEast, normalNorth] = sample.normal;
+            ticks.push({
+              key: `tick:${key}:${Math.round(distance)}`,
+              progress: distance / geometry.totalLength,
+              points: [
+                toGcjPoint(
+                  offsetPoint(sample.point, normalEast * halfKm, normalNorth * halfKm),
+                ),
+                toGcjPoint(
+                  offsetPoint(sample.point, -normalEast * halfKm, -normalNorth * halfKm),
+                ),
+              ],
+            });
+          }
+        }
+
+        const strongpoints: RouteShape['strongpoints'] = [];
+        if (useDefenseSymbol) {
+          const first = geometry.coordinates[0];
+          const last = geometry.coordinates.at(-1);
+          if (first) {
+            strongpoints.push({ key: `strong:${key}:start`, point: toGcjPoint(first), progress: 0 });
+          }
+          if (last) {
+            strongpoints.push({ key: `strong:${key}:end`, point: toGcjPoint(last), progress: 1 });
+          }
+        }
+
         return {
           key,
           entityId: route.properties.entityId,
           order: route.properties.order,
+          geometry,
+          startDate: parseDateString(route.properties.startDate),
+          endDate: parseDateString(route.properties.endDate),
+          active,
           points,
-          color: entity?.color ?? colors.cinnabar,
-          strokeWidth: style.weight,
-          dotted: style.dash !== 'solid',
+          ghostPoints,
+          trailPoints,
+          headPoint: headSample ? toGcjPoint(headSample.point) : null,
+          color,
+          strokeWidth: weight * zoomScale,
+          opacity,
+          dotted: !useDefenseSymbol && style.dash !== 'solid',
+          progress,
+          label,
+          ticks,
+          strongpoints,
         };
       })
-      .filter((shape) => shape.points.length >= 2);
-  }, [dataset, activeEntityIds, geometries, currentTime, filters.regionIds, locale, zoom]);
+      .filter((shape): shape is RouteShape => shape !== null);
+  }, [
+    dataset,
+    activeEntityIds,
+    geometries,
+    currentTime,
+    filters.regionIds,
+    locale,
+    zoom,
+    playing,
+    latest,
+  ]);
 
-  const selectedRoutePoints = useMemo(() => {
-    if (!dataset || !selectedRoute) return [];
-    const route = dataset.routes.find(
-      (item) =>
-        item.properties.entityId === selectedRoute.entityId &&
-        item.properties.order === selectedRoute.order,
+  const selectedShape = useMemo(
+    () =>
+      selectedRoute
+        ? routeShapes.find(
+            (shape) =>
+              shape.entityId === selectedRoute.entityId &&
+              shape.order === selectedRoute.order,
+          )
+        : undefined,
+    [routeShapes, selectedRoute],
+  );
+
+  const followedRoute = useMemo(() => {
+    if (!latest) return null;
+    return eventFollowPoint(latest, routeShapes);
+  }, [latest, routeShapes]);
+
+  const headRings = useMemo(
+    () =>
+      routeShapes
+        .filter(
+          (shape) => shape.headPoint && shape.key !== followedRoute?.shape.key,
+        )
+        .map((shape) => ({
+          key: `head:${shape.key}`,
+          point: shape.headPoint!,
+          color: shape.color,
+          zIndex: shape.active ? 57 + ACTIVE_ROUTE_Z_BOOST : 57,
+        })),
+    [routeShapes, followedRoute],
+  );
+
+  const activePoint = useMemo<MapPoint | null>(() => {
+    if (!latest) return null;
+    if (followedRoute) return followedRoute.point;
+    const group = markerGroups.find((item) =>
+      item.events.some((event) => event.id === latest.id),
     );
-    if (!route) return [];
-    return route.geometry.coordinates.map(([lng, lat]) => toGcj(lng, lat));
-  }, [dataset, selectedRoute]);
+    if (!group) return null;
+    return toGcj(group.center[0], group.center[1]);
+  }, [markerGroups, latest, followedRoute]);
+
+  const activeColor = useMemo(() => {
+    const entityId = latest?.entityIds[0];
+    const entity = entityId ? dataset?.entitiesById.get(entityId) : undefined;
+    return entity?.color ?? colors.cinnabar;
+  }, [dataset, latest]);
+
+  // 设置面板/本地缓存恢复角度后，把地图相机同步过去
+  useEffect(() => {
+    activePointRef.current = activePoint;
+  }, [activePoint]);
+
+  useEffect(() => {
+    if (!mapReady) return;
+    const current = cameraRef.current;
+    if (
+      Math.abs(current.bearing - mapAngle.rotation) < 0.1 &&
+      Math.abs(current.tilt - mapAngle.pitch) < 0.1
+    ) {
+      return;
+    }
+    cameraRef.current = {
+      bearing: mapAngle.rotation,
+      tilt: mapAngle.pitch,
+    };
+    void mapRef.current?.moveCamera(
+      { bearing: mapAngle.rotation, tilt: mapAngle.pitch },
+      0,
+    );
+  }, [mapReady, mapAngle.pitch, mapAngle.rotation]);
+
+
+  // 关键事件到站时，跟随/巡游一起暂停一会儿
+  useEffect(() => {
+    if (!latest) {
+      lastCinematicEventRef.current = null;
+      return;
+    }
+    if (latest.id === lastCinematicEventRef.current) return;
+    if ((latest.importance ?? 1) >= 3) {
+      cinematicHoldUntilRef.current = Date.now() + 1_300;
+    }
+    lastCinematicEventRef.current = latest.id;
+  }, [latest]);
+
+  // 进入跟随时至少抬到 50°，让行进方向有纵深感
+  useEffect(() => {
+    if (!mapReady || !cinematicFollow) return;
+    if (cameraRef.current.tilt < 32) {
+      cameraRef.current.tilt = 50;
+      setMapAngle({
+        pitch: 50,
+        rotation: cameraRef.current.bearing,
+      });
+      void mapRef.current?.moveCamera(
+        { tilt: 50, bearing: cameraRef.current.bearing },
+        0,
+      );
+    }
+  }, [cinematicFollow, mapReady, setMapAngle]);
+
+  // 镜头循环：移动端用 100ms 定时器调用原生 moveCamera，避免 RN 每帧重渲染
+  useEffect(() => {
+    if (!mapReady || (!cinematicFollow && !cinematicOrbit)) return;
+    let cancelled = false;
+    let last = Date.now();
+
+    const tick = () => {
+      if (cancelled) return;
+      const now = Date.now();
+      const delta = Math.max(0.04, (now - last) / 1000);
+      last = now;
+
+      if (cinematicFollow && now < cinematicHoldUntilRef.current) return;
+
+      const state = useAtlasStore.getState();
+      const bearing = cameraRef.current.bearing;
+
+      if (cinematicOrbit && !reducedMotion) {
+        const base = ORBIT_DEG_PER_SECOND[cinematicOrbitSpeed];
+        const factor = cinematicFollow ? 0.5 : 1;
+        cameraRef.current.bearing = (bearing + base * factor * delta) % 360;
+      }
+
+      if (cinematicFollow && !state.playing) {
+        // 暂停时只保留巡游，不移动中心
+      } else if (cinematicFollow) {
+        const target = activePointRef.current;
+        if (target) {
+          if (cameraBusyRef.current) return;
+          cameraBusyRef.current = true;
+          void mapRef.current
+            ?.moveCamera(
+              {
+                target,
+                bearing: cameraRef.current.bearing,
+                tilt: cameraRef.current.tilt,
+              },
+              0,
+            )
+            .finally(() => {
+              cameraBusyRef.current = false;
+            });
+          return;
+        }
+      }
+
+      if (cinematicOrbit && !reducedMotion) {
+        if (cameraBusyRef.current) return;
+        cameraBusyRef.current = true;
+        void mapRef.current
+          ?.moveCamera(
+            {
+              bearing: cameraRef.current.bearing,
+              tilt: cameraRef.current.tilt,
+            },
+            0,
+          )
+          .finally(() => {
+            cameraBusyRef.current = false;
+          });
+      }
+    };
+
+    const timer = setInterval(tick, 100);
+    return () => {
+      cancelled = true;
+      clearInterval(timer);
+    };
+  }, [
+    mapReady,
+    cinematicFollow,
+    cinematicOrbit,
+    cinematicOrbitSpeed,
+    reducedMotion,
+  ]);
+
+  const [mapSize, setMapSize] = useState({ width: 0, height: 0 });
+  const viewAppliedRef = useRef(false);
+  const cameraRef = useRef({
+    bearing: mapAngle.rotation,
+    tilt: mapAngle.pitch,
+  });
+  const activePointRef = useRef<MapPoint | null>(null);
+  const cinematicHoldUntilRef = useRef(0);
+  const lastCinematicEventRef = useRef<string | null>(null);
+  const cameraBusyRef = useRef(false);
+  const lastViewSyncRef = useRef(0);
+  const onMapLayout = useCallback((event: LayoutChangeEvent) => {
+    const { width, height } = event.nativeEvent.layout;
+    setMapSize((prev) =>
+      prev.width === width && prev.height === height ? prev : { width, height },
+    );
+  }, []);
+
+  const camera = useMemo(() => {
+    if (mapView) return { lng: mapView.lng, lat: mapView.lat, zoom: mapView.zoom };
+    if (!dataset) return null;
+    return {
+      lng: dataset.manifest.defaultView.center[0],
+      lat: dataset.manifest.defaultView.center[1],
+      zoom: dataset.manifest.defaultView.zoom,
+    };
+  }, [mapView, dataset]);
+
+  /** 番号牌：按缩放与进度筛选后做屏幕空间避让，重叠时保留优先级高的。 */
+  const visibleRouteLabels = useMemo(() => {
+    const candidates = routeShapes
+      .filter(
+        (shape) =>
+          shape.label &&
+          zoom >= ROUTE_LABEL_MIN_ZOOM &&
+          shape.progress >= ROUTE_LABEL_PROGRESS,
+      )
+      .sort((a, b) => a.label!.priority - b.label!.priority);
+
+    if (!camera || mapSize.width <= 0 || mapSize.height <= 0) {
+      return candidates.map((shape) => shape.label!);
+    }
+
+    const placed: ScreenRect[] = [];
+    const result: Array<NonNullable<RouteShape['label']>> = [];
+    for (const shape of candidates) {
+      const label = shape.label!;
+      const { x, y } = projectToScreen(label.point, camera, mapSize);
+      const rect = estimateLabelRect(label.text, x, y);
+      if (placed.some((item) => rectsOverlap(item, rect))) continue;
+      placed.push(rect);
+      result.push(label);
+    }
+    return result;
+  }, [routeShapes, zoom, camera, mapSize]);
+
+  /** 地区标注：已按优先级排序，再做屏幕空间避让与视口外裁剪。 */
+  const visibleRegionLabels = useMemo(() => {
+    if (regionLabels.length === 0) return [];
+    if (!camera || mapSize.width <= 0 || mapSize.height <= 0) return regionLabels;
+
+    const placed: ScreenRect[] = [];
+    const result: typeof regionLabels = [];
+    for (const region of regionLabels) {
+      const { x, y } = projectToScreen(region.point, camera, mapSize);
+      if (
+        x < -80 ||
+        x > mapSize.width + 80 ||
+        y < -40 ||
+        y > mapSize.height + 40
+      ) {
+        continue;
+      }
+      const rect = estimateLabelRect(region.text, x, y);
+      if (placed.some((item) => rectsOverlap(item, rect))) continue;
+      placed.push(rect);
+      result.push(region);
+    }
+    return result;
+  }, [regionLabels, camera, mapSize]);
+
+  const [arrivals, setArrivals] = useState<ArrivalRippleSpec[]>([]);
+  const lastProgressRef = useRef<Map<string, number>>(new Map());
+  const lastArrivalAtRef = useRef(-Infinity);
+
+  useEffect(() => {
+    lastProgressRef.current.clear();
+    lastArrivalAtRef.current = -Infinity;
+    setArrivals([]);
+  }, [dataset]);
+
+  // 路线走完时放一圈抵达涟漪；拖动时间轴时按密度限流，与 Web 端一致
+  useEffect(() => {
+    if (!dataset) return;
+    const now = Date.now();
+    const spawned: ArrivalRippleSpec[] = [];
+    for (const route of dataset.routes) {
+      const key = `${route.properties.entityId}:${route.properties.order}:${route.properties.startDate}`;
+      const progress = routeProgress(route, currentTime);
+      const previous = lastProgressRef.current.get(key) ?? -1;
+      if (previous > 0 && previous < 0.999 && progress >= 0.999) {
+        if (now - lastArrivalAtRef.current >= ARRIVAL_MIN_GAP_MS) {
+          const end = route.geometry.coordinates.at(-1);
+          const entity = dataset.entitiesById.get(route.properties.entityId);
+          if (end) {
+            spawned.push({
+              id: `${key}:${now}`,
+              point: toGcjPoint(end),
+              color: entity?.color ?? colors.cinnabar,
+              createdAt: now,
+            });
+            lastArrivalAtRef.current = now;
+          }
+        }
+      }
+      lastProgressRef.current.set(key, progress);
+    }
+    if (spawned.length > 0) {
+      setArrivals((prev) => [...prev, ...spawned].slice(-ARRIVAL_MAX_ACTIVE));
+    }
+  }, [currentTime, dataset]);
+
+  const removeArrival = useCallback((id: string) => {
+    setArrivals((prev) => prev.filter((item) => item.id !== id));
+  }, []);
 
   const allPoints = useMemo(() => {
     if (!dataset) return [];
@@ -401,8 +1076,13 @@ export function AtlasMap() {
   }, [dataset]);
 
   useEffect(() => {
+    viewAppliedRef.current = false;
+  }, [dataset, selectedEventId]);
+
+  useEffect(() => {
     if (!mapReady || !dataset) return;
     const timer = setTimeout(() => {
+      if (viewAppliedRef.current) return;
       if (selectedEventId) {
         const event = dataset.eventsById.get(selectedEventId);
         if (event) {
@@ -422,6 +1102,29 @@ export function AtlasMap() {
     }, 350);
     return () => clearTimeout(timer);
   }, [mapReady, dataset, selectedEventId, allPoints]);
+
+  // 深链/分享恢复视野：中心、缩放、俯仰、旋转一起应用
+  useEffect(() => {
+    if (!mapReady || !viewRequest) return;
+    viewAppliedRef.current = true;
+    const angle = useAtlasStore.getState().mapAngle;
+    const pitch = viewRequest.view.pitch ?? angle.pitch;
+    const rotation = viewRequest.view.rotation ?? angle.rotation;
+    void mapRef.current
+      ?.moveCamera(
+        {
+          target: {
+            latitude: viewRequest.view.lat,
+            longitude: viewRequest.view.lng,
+          },
+          zoom: viewRequest.view.zoom,
+          bearing: rotation,
+          tilt: pitch,
+        },
+        0,
+      )
+      .finally(() => useAtlasStore.setState({ viewRequest: null }));
+  }, [mapReady, viewRequest]);
 
   useEffect(() => {
     if (!mapReady || !dataset || !regionFocus) return;
@@ -497,33 +1200,59 @@ export function AtlasMap() {
   const styleId = process.env.EXPO_PUBLIC_AMAP_STYLE_ID;
 
   return (
-    <View style={StyleSheet.absoluteFill}>
+    <View style={StyleSheet.absoluteFill} onLayout={onMapLayout}>
       <MapView
         ref={mapRef}
         style={StyleSheet.absoluteFill}
         initialCameraPosition={{
           target: initial,
           zoom: dataset.manifest.defaultView.zoom,
+          bearing: mapAngle.rotation,
+          tilt: mapAngle.pitch,
         }}
+        mapType={basemap === 'satellite' ? MapType.Satellite : MapType.Standard}
         scaleControlsEnabled
         compassEnabled={false}
         zoomControlsEnabled={false}
         labelsEnabled
         buildingsEnabled={false}
+        scrollGesturesEnabled={!cinematicActive}
+        zoomGesturesEnabled={!cinematicActive}
+        rotateGesturesEnabled={!cinematicActive}
+        tiltGesturesEnabled={!cinematicActive}
         customMapStyle={styleId ? { styleId } : undefined}
         onLoad={() => setMapReady(true)}
         onMapPress={() => {
+          stopCinematic();
           selectEvent(null);
           selectRoute(null);
         }}
         onCameraIdle={(event) => {
           const camera = event.nativeEvent.cameraPosition;
           if (!camera.target) return;
+          cameraRef.current = {
+            bearing: camera.bearing ?? cameraRef.current.bearing,
+            tilt: camera.tilt ?? cameraRef.current.tilt,
+          };
+          const now = Date.now();
+          const state = useAtlasStore.getState();
+          const anyCinematic = state.cinematicFollow || state.cinematicOrbit;
+          if (anyCinematic && now - lastViewSyncRef.current < 400) return;
+          lastViewSyncRef.current = now;
           setMapView({
             lng: camera.target.longitude,
             lat: camera.target.latitude,
             zoom: camera.zoom ?? dataset.manifest.defaultView.zoom,
+            pitch: camera.tilt ?? mapAngle.pitch,
+            rotation: camera.bearing ?? mapAngle.rotation,
           });
+          setMapAngle(
+            {
+              pitch: camera.tilt ?? mapAngle.pitch,
+              rotation: camera.bearing ?? mapAngle.rotation,
+            },
+            !anyCinematic,
+          );
         }}
       >
         {territoryPolygons.map((polygon) => (
@@ -550,6 +1279,37 @@ export function AtlasMap() {
             />
           ))}
 
+        {territoryLabels.map((label) => {
+          const palette = labelPalette(label.color);
+          return (
+            <Marker
+              key={label.key}
+              position={label.point}
+              cacheKey={`${label.key}:${label.text}`}
+              zIndex={20}
+            >
+              <View
+                style={[
+                  styles.territoryLabel,
+                  { backgroundColor: palette.tint, borderColor: palette.border },
+                ]}
+              >
+                <Text
+                  style={[
+                    styles.territoryLabelText,
+                    {
+                      color: palette.accent,
+                      fontStyle: label.italic ? 'italic' : 'normal',
+                    },
+                  ]}
+                >
+                  {label.text}
+                </Text>
+              </View>
+            </Marker>
+          );
+        })}
+
         {adminPolygons.map((polygon) => (
           <Polygon
             key={polygon.key}
@@ -561,36 +1321,159 @@ export function AtlasMap() {
           />
         ))}
 
-        {routeShapes.map((shape) => (
-          <Polyline
-            key={shape.key}
-            points={shape.points}
-            strokeColor={shape.color}
-            strokeWidth={shape.strokeWidth}
-            dotted={shape.dotted}
-            zIndex={50}
-            onPolylinePress={() =>
-              selectRoute({ entityId: shape.entityId, order: shape.order })
+        {routeShapes.map((shape) => {
+          // 当前事件的线路整体抬高，避免被路线番号牌、其它事件圆点遮挡
+          const z = (base: number) => base + (shape.active ? ACTIVE_ROUTE_Z_BOOST : 0);
+          return (
+            <Fragment key={shape.key}>
+              {/* 未尽之路：整条路线先铺一层淡墨虚线，已走部分由实线盖上去 */}
+              {shape.ghostPoints.length >= 2 ? (
+                <Polyline
+                  points={shape.ghostPoints}
+                  strokeColor={withAlpha(shape.color, 0.2)}
+                  strokeWidth={Math.max(1.5, shape.strokeWidth * 0.55)}
+                  dotted
+                  zIndex={z(42)}
+                />
+              ) : null}
+
+              {shape.active ? (
+                <Polyline
+                  points={shape.points}
+                  strokeColor={colors.parchment}
+                  strokeWidth={shape.strokeWidth + 2.5}
+                  zIndex={z(49)}
+                />
+              ) : null}
+
+              {followedRoute?.shape.key === shape.key ? (
+                <Polyline
+                  points={shape.points}
+                  strokeColor={withAlpha(shape.color, 0.16)}
+                  strokeWidth={shape.strokeWidth + 6}
+                  zIndex={z(55)}
+                />
+              ) : null}
+
+              <Polyline
+                points={shape.points}
+                strokeColor={withAlpha(shape.color, shape.opacity)}
+                strokeWidth={shape.strokeWidth}
+                dotted={shape.dotted}
+                zIndex={z(50)}
+                onPolylinePress={() =>
+                  selectRoute({ entityId: shape.entityId, order: shape.order })
+                }
+              />
+
+              {/* 线头尾迹：一段逐渐收窄的光晕，跟着推进位置走 */}
+              {shape.trailPoints.length >= 2 ? (
+                <Polyline
+                  points={shape.trailPoints}
+                  strokeColor={withAlpha(shape.color, 0.28)}
+                  strokeWidth={shape.strokeWidth + 4}
+                  zIndex={z(56)}
+                />
+              ) : null}
+
+              {/* 线头：笔尖光点，扩散环由 RouteHeadPings 统一驱动 */}
+              {shape.headPoint ? (
+                <Circle
+                  center={shape.headPoint}
+                  radius={3.5 * metersPerPixel(shape.headPoint.latitude, zoom)}
+                  strokeWidth={1.5}
+                  strokeColor={colors.parchment}
+                  fillColor={shape.color}
+                  zIndex={z(58)}
+                />
+              ) : null}
+
+              {/* 防御齿线：只显示已经被时间轴“画到”的部分 */}
+              {shape.ticks
+                .filter((tick) => tick.progress <= shape.progress + 0.001)
+                .map((tick) => (
+                  <Polyline
+                    key={tick.key}
+                    points={tick.points}
+                    strokeColor={shape.color}
+                    strokeWidth={1.4}
+                    zIndex={z(52)}
+                  />
+                ))}
+
+              {/* 据点：起点在路线出现后显示，终点在路线走完后显示 */}
+              {shape.strongpoints
+                .filter((point) =>
+                  point.progress === 0 ? shape.progress > 0 : shape.progress >= 0.999,
+                )
+                .map((point) => (
+                  <Marker
+                    key={point.key}
+                    position={point.point}
+                    cacheKey={point.key}
+                    zIndex={z(90)}
+                  >
+                    <View style={[styles.strongpoint, { backgroundColor: shape.color }]} />
+                  </Marker>
+                ))}
+            </Fragment>
+          );
+        })}
+
+        <RouteHeadPings rings={headRings} zoom={zoom} />
+
+        {followedRoute ? (
+          <RouteFlow
+            geometry={followedRoute.shape.geometry}
+            progress={followedRoute.shape.progress}
+            color={followedRoute.shape.color}
+            zoom={zoom}
+            enabled={!reducedMotion}
+            zIndex={
+              followedRoute.shape.active ? 60 + ACTIVE_ROUTE_Z_BOOST : 60
             }
           />
-        ))}
+        ) : null}
 
-        {selectedRoutePoints.length >= 2 ? (
+        {selectedShape && selectedShape.points.length >= 2 ? (
           <>
             <Polyline
-              points={selectedRoutePoints}
+              points={selectedShape.points}
               strokeColor="#f3ead9"
               strokeWidth={9}
-              zIndex={78}
+              zIndex={selectedShape.active ? 240 : 78}
             />
             <Polyline
-              points={selectedRoutePoints}
+              points={selectedShape.points}
               strokeColor="#8c2f24"
               strokeWidth={4.5}
-              zIndex={79}
+              zIndex={selectedShape.active ? 241 : 79}
             />
           </>
         ) : null}
+
+        {visibleRouteLabels.map((label) => {
+          const palette = labelPalette(label.color);
+          return (
+            <Marker
+              key={label.key}
+              position={label.point}
+              cacheKey={`${label.key}:${label.text}`}
+              zIndex={label.active ? 120 + ACTIVE_ROUTE_Z_BOOST : 120}
+            >
+              <View
+                style={[
+                  styles.routeLabel,
+                  { backgroundColor: palette.tint, borderColor: palette.border },
+                ]}
+              >
+                <Text style={[styles.routeLabelText, { color: palette.accent }]}>
+                  {label.text}
+                </Text>
+              </View>
+            </Marker>
+          );
+        })}
 
         {provinceLabels.map((province) => (
           <Marker
@@ -606,7 +1489,7 @@ export function AtlasMap() {
           </Marker>
         ))}
 
-        {regionLabels.map((region) => (
+        {visibleRegionLabels.map((region) => (
           <Marker
             key={`region:${region.id}`}
             position={region.point}
@@ -636,110 +1519,286 @@ export function AtlasMap() {
           </Marker>
         ))}
 
-        {clusters.map((cluster) => {
-          const visible = cluster.events.filter((event) => eventStart(event) <= currentTime);
+        <ActivePulse point={activePoint} color={activeColor} zoom={zoom} />
+        <ArrivalRipples ripples={arrivals} zoom={zoom} onDone={removeArrival} />
+
+        {markerGroups.map((group) => {
+          const visible = group.events.filter((event) => eventStart(event) <= currentTime);
           if (visible.length === 0) return null;
 
-          const isCluster = visible.length > 1;
-          let lng = 0;
-          let lat = 0;
-          for (const event of visible) {
-            lng += event.location.lng;
-            lat += event.location.lat;
-          }
-          const center: [number, number] = isCluster
-            ? [lng / visible.length, lat / visible.length]
-            : [visible[0]!.location.lng, visible[0]!.location.lat];
+          // 与 Web 一致：同一圆点只显示当前时间最新的事件，旧事件被覆盖。
+          const latestVisible = latestEventAt(visible, currentTime);
+          if (!latestVisible) return null;
+
+          const center = group.center;
           const point = toGcj(center[0], center[1]);
-          const entity = dataset.entitiesById.get(visible[0]!.entityIds[0] ?? '');
-          const active = visible.some((event) => event.id === latest?.id);
+          const entity = dataset.entitiesById.get(latestVisible.entityIds[0] ?? '');
+          const markerColor = entity?.color ?? colors.cinnabar;
+          const active = latestVisible.id === latest?.id;
+          const followed = active ? followedRoute : null;
+          const markerPoint = followed ? followed.point : point;
+          const entityName = entity ? resolveLocalized(entity.name, locale) : '';
+          const eventName = resolveLocalized(latestVisible.name, locale);
+          const importance = latestVisible.importance ?? 1;
+          const threshold = EVENT_LABEL_ZOOM[importance] ?? 99;
+          const showLabel = active || (!playing && zoom >= threshold);
+          const count = visible.length;
+          const cluster = count > 2;
+          const muted = Boolean(
+            playing &&
+              latest &&
+              !latestVisible.entityIds.some((id) => latest.entityIds.includes(id)),
+          );
+          const palette = labelPalette(markerColor);
+          const markerHeight = showLabel ? EVENT_MARKER_HEIGHT : EVENT_DOT_SLOT;
+          const dotCenter = showLabel ? EVENT_DOT_CENTER_FROM_TOP : EVENT_DOT_SLOT / 2;
 
           return (
             <Marker
-              key={cluster.id}
-              position={point}
-              cacheKey={`${cluster.id}:${visible.length}:${active ? 1 : 0}`}
+              key={group.key}
+              position={markerPoint}
+              // 锚点落在圆点中心：圆点与涟漪同心，标签向上展开。
+              anchor={{ x: 0.5, y: dotCenter / markerHeight }}
+              centerOffset={{ x: 0, y: markerHeight / 2 - dotCenter }}
+              cacheKey={`${group.key}:${latestVisible.id}:${active ? 1 : 0}:${showLabel ? 1 : 0}:${count}:${Math.round(markerPoint.latitude * 1000)}:${Math.round(markerPoint.longitude * 1000)}`}
+              zIndex={active ? ACTIVE_EVENT_Z : 100}
               onMarkerPress={() => {
-                if (visible.length === 1) {
-                  pause();
-                  selectEvent(visible[0]!.id);
-                  return;
-                }
-                void mapRef.current?.moveCamera(
-                  { target: point, zoom: Math.min(zoom + 2, 12) },
-                  300,
-                );
+                pause();
+                selectEvent(latestVisible.id);
               }}
             >
-              {isCluster ? (
-                <View
-                  style={[
-                    styles.cluster,
-                    { backgroundColor: entity?.color ?? colors.cinnabar },
-                    active && styles.clusterActive,
-                  ]}
-                >
-                  <Text style={styles.clusterText}>{visible.length}</Text>
+              <View style={[styles.eventMarker, muted && styles.eventMarkerMuted]}>
+                {showLabel ? (
+                  <View
+                    style={[
+                      styles.eventLabel,
+                      active
+                        ? { backgroundColor: palette.solid, borderColor: palette.solid }
+                        : { backgroundColor: palette.tint, borderColor: palette.border },
+                    ]}
+                  >
+                    {entityName ? (
+                      <Text
+                        style={[
+                          styles.eventLabelEntity,
+                          { color: active ? palette.onSolidSub : palette.accent },
+                        ]}
+                        numberOfLines={1}
+                        ellipsizeMode="tail"
+                      >
+                        {entityName}
+                      </Text>
+                    ) : null}
+                    <Text
+                      style={[
+                        styles.eventLabelText,
+                        { color: active ? palette.onSolid : colors.ink },
+                      ]}
+                      numberOfLines={1}
+                      ellipsizeMode="tail"
+                    >
+                      {eventName}
+                    </Text>
+                  </View>
+                ) : null}
+                <View style={styles.dotSlot}>
+                  <View
+                    style={[
+                      styles.dot,
+                      cluster && !active ? styles.dotCluster : null,
+                      cluster && !active
+                        ? { backgroundColor: palette.tint, borderColor: markerColor }
+                        : { backgroundColor: markerColor },
+                      active ? styles.dotActive : null,
+                      active && cluster
+                        ? { backgroundColor: markerColor, borderColor: colors.parchment }
+                        : null,
+                    ]}
+                  >
+                    {cluster && !active ? (
+                      <Text style={[styles.dotCount, { color: palette.accent }]}>
+                        {count > 99 ? '99+' : count}
+                      </Text>
+                    ) : null}
+                  </View>
                 </View>
-              ) : (
-                <View
-                  style={[
-                    styles.dot,
-                    { backgroundColor: entity?.color ?? colors.cinnabar },
-                    active && styles.dotActive,
-                  ]}
-                />
-              )}
+              </View>
             </Marker>
           );
         })}
       </MapView>
 
-      {latest ? (
-        <View style={styles.currentBadge} pointerEvents="none">
-          <Text style={styles.currentName} numberOfLines={1}>
-            {latestLabel}
+      <AnimatedPressable
+        style={styles.mapSettingsButton}
+        onPress={() => setSettingsOpen(true)}
+      >
+        <View style={styles.mapSettingsDotRow}>
+          <View style={styles.mapSettingsCompass}>
+            <Text
+              style={[
+                styles.mapSettingsCompassArrow,
+                { transform: [{ rotate: `${mapAngle.rotation}deg` }] },
+              ]}
+            >
+              ▲
+            </Text>
+          </View>
+          <Text style={styles.mapSettingsText}>{t('map.view')}</Text>
+          <Text style={styles.mapSettingsValue}>
+            {Math.round(mapAngle.pitch)}°
           </Text>
-          <Text style={styles.currentDate}>{latest.date}</Text>
+          {cinematicFollow || cinematicOrbit ? (
+            <View style={styles.mapSettingsActiveDot} />
+          ) : null}
         </View>
+      </AnimatedPressable>
+
+      {cinematicFollow || cinematicOrbit ? (
+        <AnimatedPressable style={styles.cinematicExit} onPress={stopCinematic}>
+          <Text style={styles.cinematicExitText}>{t('map.camera.exit')}</Text>
+        </AnimatedPressable>
       ) : null}
+
+      <MapSettingsSheet
+        visible={settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        mapRef={mapRef}
+      />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
+  mapSettingsButton: {
+    position: 'absolute',
+    right: 14,
+    bottom: 232,
+    borderRadius: radii.pill,
+    borderWidth: 1,
+    borderColor: colors.ink + '22',
+    backgroundColor: colors.parchment + 'F2',
+    paddingHorizontal: 12,
+    paddingVertical: 7,
+    shadowColor: colors.ink,
+    shadowOpacity: 0.16,
+    shadowRadius: 6,
+    shadowOffset: { width: 0, height: 2 },
+    elevation: 4,
+  },
+  mapSettingsDotRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+  },
+  mapSettingsText: { fontSize: 11, color: colors.inkSoft },
+  mapSettingsCompass: {
+    width: 20,
+    height: 20,
+    borderRadius: 10,
+    borderWidth: 1,
+    borderColor: colors.ink + '22',
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: colors.parchment,
+  },
+  mapSettingsCompassArrow: {
+    fontSize: 10,
+    lineHeight: 12,
+    color: colors.cinnabar,
+  },
+  mapSettingsValue: {
+    fontSize: 11,
+    color: colors.ink,
+    fontWeight: '600',
+    fontVariant: ['tabular-nums'],
+  },
+  mapSettingsActiveDot: {
+    width: 6,
+    height: 6,
+    borderRadius: 3,
+    backgroundColor: colors.cinnabar,
+  },
+  cinematicExit: {
+    position: 'absolute',
+    right: 14,
+    bottom: 276,
+    borderRadius: radii.pill,
+    backgroundColor: colors.cinnabar,
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    shadowColor: colors.ink,
+    shadowOpacity: 0.2,
+    shadowRadius: 6,
+    shadowOffset: { width: 0, height: 2 },
+    elevation: 4,
+  },
+  cinematicExitText: {
+    fontSize: 11,
+    color: colors.parchment,
+    fontWeight: '600',
+  },
+  eventMarker: { alignItems: 'center', gap: 2 },
+  eventMarkerMuted: { opacity: 0.26 },
+  eventLabel: {
+    maxWidth: 220,
+    borderRadius: 5,
+    borderWidth: 1,
+    paddingHorizontal: 9,
+    paddingVertical: 4,
+    gap: 1,
+    alignItems: 'flex-start',
+    shadowColor: colors.ink,
+    shadowOpacity: 0.18,
+    shadowRadius: 6,
+    shadowOffset: { width: 0, height: 3 },
+    elevation: 3,
+  },
+  eventLabelEntity: {
+    maxWidth: 200,
+    fontSize: 9,
+    lineHeight: 12,
+    fontWeight: '700',
+    letterSpacing: 0.5,
+  },
+  eventLabelText: {
+    maxWidth: 202,
+    fontSize: 11.5,
+    lineHeight: 15,
+    fontWeight: '600',
+  },
+  // 固定尺寸的槽位：激活时放大圆点也不会被 Marker 的截图边界裁掉
+  dotSlot: {
+    width: EVENT_DOT_SLOT,
+    height: EVENT_DOT_SLOT,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
   dot: {
-    width: 16,
-    height: 16,
-    borderRadius: 8,
-    borderWidth: 2,
+    width: 10,
+    height: 10,
+    borderRadius: 5,
+    borderWidth: 1.5,
     borderColor: colors.parchment,
   },
   dotActive: {
-    width: 22,
-    height: 22,
-    borderRadius: 11,
-    borderWidth: 3,
-    borderColor: colors.ochre,
-  },
-  cluster: {
-    minWidth: 30,
-    height: 30,
-    borderRadius: 15,
-    paddingHorizontal: 6,
-    alignItems: 'center',
-    justifyContent: 'center',
+    width: 15,
+    height: 15,
+    borderRadius: 7.5,
     borderWidth: 2,
     borderColor: colors.parchment,
   },
-  clusterActive: {
-    borderWidth: 3,
-    borderColor: colors.ochre,
+  dotCluster: {
+    width: 21,
+    height: 21,
+    borderRadius: 10.5,
+    borderWidth: 1.5,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
-  clusterText: {
-    color: colors.parchment,
-    fontSize: 11,
+  dotCount: {
+    fontSize: 10,
     fontWeight: '700',
+    lineHeight: 12,
   },
   provinceLabel: {
     backgroundColor: colors.parchment + 'E6',
@@ -775,25 +1834,27 @@ const styles = StyleSheet.create({
   regionLabelTextPlace: { color: colors.moss, fontSize: 8 },
   regionLabelTextApprox: { color: colors.ochre },
   regionLabelTextSelected: { color: colors.cinnabar, fontWeight: '700' },
-  currentBadge: {
-    position: 'absolute',
-    left: 16,
-    right: 16,
-    top: 96,
-    alignItems: 'center',
+  strongpoint: {
+    width: 9,
+    height: 9,
+    borderRadius: 1,
+    borderWidth: 2,
+    borderColor: colors.parchment,
   },
-  currentName: {
-    backgroundColor: colors.parchment + 'EE',
-    color: colors.ink,
-    fontSize: 12,
-    paddingHorizontal: 12,
-    paddingVertical: 4,
+  territoryLabel: {
+    backgroundColor: 'rgba(247,241,229,0.78)',
     borderRadius: radii.pill,
-    overflow: 'hidden',
+    borderWidth: 1,
+    paddingHorizontal: 6,
+    paddingVertical: 1,
   },
-  currentDate: {
-    marginTop: 2,
-    fontSize: 10,
-    color: colors.inkSoft,
+  territoryLabelText: { fontSize: 12, fontWeight: '600' },
+  routeLabel: {
+    backgroundColor: colors.parchment + 'E6',
+    borderRadius: radii.pill,
+    borderWidth: 1,
+    paddingHorizontal: 6,
+    paddingVertical: 1,
   },
+  routeLabelText: { fontSize: 10, fontWeight: '700' },
 });

@@ -1,9 +1,10 @@
 import * as Linking from 'expo-linking';
-import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Modal, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import appJson from '../../../app.json';
 import { useI18n } from '../../hooks/useI18n';
 import { colors, radii, spacing } from '../../theme';
+import { AnimatedPressable } from './AnimatedPressable';
 
 interface Props {
   visible: boolean;
@@ -24,9 +25,9 @@ export function AboutModal({ visible, onClose }: Props) {
         <ScrollView contentContainerStyle={styles.content}>
           <View style={styles.header}>
             <Text style={styles.kicker}>OPENCHRONICLE ATLAS</Text>
-            <Pressable onPress={onClose}>
+            <AnimatedPressable onPress={onClose}>
               <Text style={styles.link}>{t('about.back')}</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
 
           <Text style={styles.title}>{t('about.title')}</Text>
@@ -46,24 +47,24 @@ export function AboutModal({ visible, onClose }: Props) {
           <View style={styles.section}>
             <Text style={styles.sectionTitle}>{t('about.regionsTitle')}</Text>
             <Text style={styles.paragraph}>{t('about.regionsBody')}</Text>
-            <Pressable onPress={() => void Linking.openURL(ATTRIBUTION_URL)}>
+            <AnimatedPressable onPress={() => void Linking.openURL(ATTRIBUTION_URL)}>
               <Text style={styles.link}>{t('about.regionsAttribution')}</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
 
           <View style={styles.section}>
             <Text style={styles.sectionTitle}>{t('about.sources')}</Text>
-            <Pressable onPress={() => void Linking.openURL(ATTRIBUTION_URL)}>
+            <AnimatedPressable onPress={() => void Linking.openURL(ATTRIBUTION_URL)}>
               <Text style={styles.link}>{t('about.aiMore')}</Text>
-            </Pressable>
-            <Pressable onPress={() => void Linking.openURL(REPO_URL)}>
+            </AnimatedPressable>
+            <AnimatedPressable onPress={() => void Linking.openURL(REPO_URL)}>
               <Text style={styles.link}>{t('about.repo')}</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
 
-          <Pressable style={styles.button} onPress={onClose}>
+          <AnimatedPressable style={styles.button} onPress={onClose}>
             <Text style={styles.buttonText}>{t('about.back')}</Text>
-          </Pressable>
+          </AnimatedPressable>
         </ScrollView>
       </SafeAreaView>
     </Modal>

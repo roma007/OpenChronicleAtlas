@@ -11,7 +11,6 @@ import { useEffect, useState } from 'react';
 import {
   Modal,
   Platform,
-  Pressable,
   ScrollView,
   StyleSheet,
   Text,
@@ -19,6 +18,7 @@ import {
   View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { AnimatedPressable } from '../common/AnimatedPressable';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 import { colors, radii, spacing } from '../../theme';
 import { useI18n } from '../../hooks/useI18n';
@@ -99,9 +99,9 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
       <SafeAreaView style={styles.safe} edges={['top', 'left', 'right', 'bottom']}>
         <View style={styles.header}>
           <Text style={styles.title}>{t('atlas.filters')}</Text>
-          <Pressable style={styles.close} onPress={onClose}>
+          <AnimatedPressable style={styles.close} onPress={onClose}>
             <Text style={styles.closeText}>✕</Text>
-          </Pressable>
+          </AnimatedPressable>
         </View>
 
         <ScrollView contentContainerStyle={styles.content}>
@@ -112,7 +112,7 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
           {entities.map((entity) => {
             const active = activeEntityIds.has(entity.id);
             return (
-              <Pressable
+              <AnimatedPressable
                 key={entity.id}
                 style={styles.entityRow}
                 onPress={() => toggleEntity(entity.id)}
@@ -129,7 +129,7 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
                   {resolveLocalized(entity.name, locale)}
                 </Text>
                 <Text style={styles.check}>{active ? '✓' : ''}</Text>
-              </Pressable>
+              </AnimatedPressable>
             );
           })}
 
@@ -152,7 +152,7 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
           {dataset.territories.some(
             (feature) => feature.properties.extensions?.kind !== 'admin-boundary',
           ) ? (
-            <Pressable
+            <AnimatedPressable
               style={styles.adminToggle}
               onPress={toggleTerritories}
               accessibilityRole="button"
@@ -161,13 +161,13 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
               <Text style={[styles.adminToggleText, showTerritories && styles.adminToggleActive]}>
                 {t('legend.territories')} · {t(showTerritories ? 'legend.on' : 'legend.off')}
               </Text>
-            </Pressable>
+            </AnimatedPressable>
           ) : null}
 
           {dataset.territories.some(
             (feature) => feature.properties.extensions?.kind === 'admin-boundary',
           ) ? (
-            <Pressable
+            <AnimatedPressable
               style={styles.adminToggle}
               onPress={toggleAdminBoundaries}
               accessibilityRole="button"
@@ -176,11 +176,11 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
               <Text style={[styles.adminToggleText, showAdminBoundaries && styles.adminToggleActive]}>
                 {t('legend.adminBoundaries')} · {t(showAdminBoundaries ? 'legend.on' : 'legend.off')}
               </Text>
-            </Pressable>
+            </AnimatedPressable>
           ) : null}
 
           {dataset.regions.length > 0 ? (
-            <Pressable
+            <AnimatedPressable
               style={styles.adminToggle}
               onPress={toggleRegionLabels}
               accessibilityRole="button"
@@ -189,7 +189,7 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
               <Text style={[styles.adminToggleText, showRegionLabels && styles.adminToggleActive]}>
                 {t('legend.regionLabels')} · {t(showRegionLabels ? 'legend.on' : 'legend.off')}
               </Text>
-            </Pressable>
+            </AnimatedPressable>
           ) : null}
           {showRegionLabels ? (
             <Text style={styles.labelHint}>{t('legend.regionLabelHint')}</Text>
@@ -230,7 +230,7 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
             {categories.map((category) => {
               const active = filters.categories.includes(category);
               return (
-                <Pressable
+                <AnimatedPressable
                   key={category}
                   style={[styles.chip, active && styles.chipActive]}
                   onPress={() => toggleCategory(category)}
@@ -240,7 +240,7 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
                   <Text style={[styles.chipText, active && styles.chipTextActive]}>
                     {categoryLabel(category, locale)}
                   </Text>
-                </Pressable>
+                </AnimatedPressable>
               );
             })}
           </View>
@@ -271,7 +271,7 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
 
           <Text style={styles.hint}>{t('legend.hint')}</Text>
 
-          <Pressable
+          <AnimatedPressable
             style={styles.reset}
             onPress={() => {
               resetFilters();
@@ -280,7 +280,7 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
             }}
           >
             <Text style={styles.resetText}>{t('legend.reset')}</Text>
-          </Pressable>
+          </AnimatedPressable>
         </ScrollView>
       </SafeAreaView>
     </Modal>

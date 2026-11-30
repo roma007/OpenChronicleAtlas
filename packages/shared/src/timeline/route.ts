@@ -1,7 +1,10 @@
-import type { AtlasRouteFeature } from '../types';
+import { parseDateString } from '../time/date';
+import type { AtlasRouteFeature, AtlasTime } from '../types';
 import type { RouteGeometry } from './types';
 
 const EARTH_RADIUS = 6_371_000;
+const KM_PER_DEG_LAT = 110.57;
+const KM_PER_DEG_LNG_AT_EQUATOR = 111.32;
 
 function toRadians(value: number): number {
   return (value * Math.PI) / 180;
@@ -68,4 +71,114 @@ export function partialPathAt(
   ];
 
   return [...geometry.coordinates.slice(0, index), point];
+}
+
+/**
+ * 路线在当前时间下的进度：负数表示尚未出发；1 表示走完。
+ * 常驻线（苏区内部机动线等）在起始日整段显示。
+ */
+export function routeProgress(feature: AtlasRouteFeature, currentTime: AtlasTime): number {
+  const start = parseDateString(feature.properties.startDate);
+  const end = parseDateString(feature.properties.endDate);
+  if (feature.properties.extensions?.static === true) {
+    if (feature.properties.extensions?.staticUntilEnd === true) {
+      return currentTime >= start && currentTime <= end ? 1 : -1;
+    }
+    return currentTime >= start ? 1 : -1;
+  }
+  if (end === start) {
+    return currentTime >= end ? 1 : -1;
+  }
+  const raw = (currentTime - start) / (end - start);
+  return raw < 0 ? -1 : Math.min(1, raw);
+}
+
+export interface RouteSample {
+  point: [number, number];
+  /** 法线方向（东、北分量），用于防御齿线等垂直符号 */
+  normal: [number, number];
+  /** 行进方向，0 = 正北，顺时针，角度制 */
+  bearing: number;
+}
+
+/** 按弧长取路线上的点、法线与行进方向 */
+export function sampleRouteAt(
+  geometry: RouteGeometry,
+  distance: number,
+): RouteSample | null {
+  const { coordinates, cumulative, totalLength } = geometry;
+  if (coordinates.length < 2 || totalLength === 0) return null;
+
+  const target = Math.min(Math.max(distance, 0), totalLength);
+  let low = 1;
+  let high = cumulative.length - 1;
+  while (low < high) {
+    const mid = Math.floor((low + high) / 2);
+    if (cumulative[mid]! < target) low = mid + 1;
+    else high = mid;
+  }
+
+  const index = Math.max(1, low);
+  const start = coordinates[index - 1]!;
+  const end = coordinates[index]!;
+  const segmentStart = cumulative[index - 1]!;
+  const segmentLength = cumulative[index]! - segmentStart;
+  const ratio = segmentLength === 0 ? 0 : (target - segmentStart) / segmentLength;
+  const point: [number, number] = [
+    start[0] + (end[0] - start[0]) * ratio,
+    start[1] + (end[1] - start[1]) * ratio,
+  ];
+
+  // 用局部平面估算切向，与 Web 端路线符号保持一致
+  const latRad = (point[1] * Math.PI) / 180;
+  const east = (end[0] - start[0]) * KM_PER_DEG_LNG_AT_EQUATOR * Math.cos(latRad);
+  const north = (end[1] - start[1]) * KM_PER_DEG_LAT;
+  const length = Math.hypot(east, north) || 1;
+  const tangentEast = east / length;
+  const tangentNorth = north / length;
+
+  return {
+    point,
+    normal: [-tangentNorth, tangentEast],
+    bearing: (Math.atan2(tangentEast, tangentNorth) * 180) / Math.PI,
+  };
+}
+
+/** 以公里为单位在局部平面上偏移一个经纬度点 */
+export function offsetPoint(
+  point: [number, number],
+  eastKm: number,
+  northKm: number,
+): [number, number] {
+  const latRad = (point[1] * Math.PI) / 180;
+  const lngScale = Math.max(0.2, Math.cos(latRad));
+  return [
+    point[0] + eastKm / (KM_PER_DEG_LNG_AT_EQUATOR * lngScale),
+    point[1] + northKm / KM_PER_DEG_LAT,
+  ];
+}
+
+/** 线头后方一小段尾迹：按等弧长采样，保证折线均匀 */
+export function trailPath(
+  geometry: RouteGeometry,
+  progress: number,
+  lengthM = 14_000,
+): [number, number][] {
+  const end = geometry.totalLength * Math.min(1, Math.max(0, progress));
+  const start = Math.max(0, end - lengthM);
+  const steps = 10;
+  const points: [number, number][] = [];
+  for (let index = 0; index <= steps; index += 1) {
+    const sample = sampleRouteAt(geometry, start + ((end - start) * index) / steps);
+    if (sample) points.push(sample.point);
+  }
+  return points;
+}
+
+/** 番号牌缺省落点：路线中点向法线方向偏移，避免压住线本身 */
+export function routeLabelPoint(geometry: RouteGeometry): [number, number] {
+  const sample = sampleRouteAt(geometry, geometry.totalLength * 0.5);
+  if (!sample) return geometry.coordinates[0]!;
+  const [normalEast, normalNorth] = sample.normal;
+  return offsetPoint(sample.point, normalEast * 7, normalNorth * 7);
 }

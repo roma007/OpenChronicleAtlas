@@ -42,15 +42,14 @@ export const fetchAtlas = (atlasId: string) =>
 export const fetchSearchIndex = () =>
   loadSearchIndex(`${DATA_BASE}/search-index.json`, { dataSource });
 
-/** 拉取远端最新 dataVersion，用于和本地缓存版本对比提示用户更新。 */
+/**
+ * 拉取远端最新 dataVersion，用于和本地缓存版本对比提示用户更新。
+ * 网络异常时向上抛出，调用方据此判断在线/离线状态。
+ */
 export async function fetchLatestDataVersion(): Promise<string | undefined> {
   if (!REMOTE_BASE) return undefined;
-  try {
-    const response = await fetch(`${REMOTE_BASE}/index.json?t=${Date.now()}`);
-    if (!response.ok) return undefined;
-    const raw = (await response.json()) as { dataVersion?: string };
-    return raw.dataVersion;
-  } catch {
-    return undefined;
-  }
+  const response = await fetch(`${REMOTE_BASE}/index.json?t=${Date.now()}`);
+  if (!response.ok) return undefined;
+  const raw = (await response.json()) as { dataVersion?: string };
+  return raw.dataVersion;
 }

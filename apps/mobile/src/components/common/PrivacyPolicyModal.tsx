@@ -1,9 +1,10 @@
 import * as Linking from 'expo-linking';
-import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Modal, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { PRIVACY_SECTIONS } from '../../config';
 import { useI18n } from '../../hooks/useI18n';
 import { colors, radii, spacing } from '../../theme';
+import { AnimatedPressable } from './AnimatedPressable';
 
 interface Props {
   visible: boolean;
@@ -20,9 +21,9 @@ export function PrivacyPolicyModal({ visible, onClose }: Props) {
         <ScrollView contentContainerStyle={styles.content}>
           <View style={styles.header}>
             <Text style={styles.kicker}>OPENCHRONICLE ATLAS</Text>
-            <Pressable onPress={onClose}>
+            <AnimatedPressable onPress={onClose}>
               <Text style={styles.link}>{t('privacy.back')}</Text>
-            </Pressable>
+            </AnimatedPressable>
           </View>
           <Text style={styles.title}>{t('privacy.title')}</Text>
           <Text style={styles.note}>{t('privacy.updated')}</Text>
@@ -32,16 +33,16 @@ export function PrivacyPolicyModal({ visible, onClose }: Props) {
               <Text style={styles.paragraph}>{t(body)}</Text>
             </View>
           ))}
-          <Pressable
+          <AnimatedPressable
             onPress={() => {
               void Linking.openURL('https://lbs.amap.com/pages/privacy/');
             }}
           >
             <Text style={styles.link}>{t('privacy.amapPolicy')}</Text>
-          </Pressable>
-          <Pressable style={styles.button} onPress={onClose}>
+          </AnimatedPressable>
+          <AnimatedPressable style={styles.button} onPress={onClose}>
             <Text style={styles.buttonText}>{t('privacy.back')}</Text>
-          </Pressable>
+          </AnimatedPressable>
         </ScrollView>
       </SafeAreaView>
     </Modal>
