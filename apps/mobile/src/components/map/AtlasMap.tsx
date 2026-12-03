@@ -30,7 +30,6 @@ import { useI18n } from '../../hooks/useI18n';
 import { useReducedMotion } from '../../hooks/useReducedMotion';
 import { MapSettingsSheet } from './MapSettingsSheet';
 import {
-  ActivePulse,
   ArrivalRipples,
   type ArrivalRippleSpec,
   type MapPoint,
@@ -43,6 +42,9 @@ const ROUTE_HEAD_MIN_ZOOM = 0;
 const ROUTE_GHOST_MIN_ZOOM = 5;
 /** 线头小圆点最低缩放：和 Web 的 ROUTE_HEAD_MIN_ZOOM 对齐 */
 const HEAD_DOT_MIN_ZOOM = 5;
+/** 非当前事件路线的线头主体标签：比圆点晚一级出现，避免低 zoom 刷屏 */
+const HEAD_LABEL_MIN_ZOOM = 6;
+const HEAD_LABEL_MAX = 10;
 /** 跟随镜头固定在这个层级：既有城市感，又能让原生瓦片/覆盖物保持 60fps。 */
 const FOLLOW_ZOOM = 8;
 /**
@@ -889,6 +891,8 @@ export function AtlasMap() {
     return [best];
   }, [routeShapes, zoom, followedRoute, dataset, latest, mapView]);
 
+  const hasActiveTrail = glowRoutes.length > 0;
+
   // 所有进行中路线的线头小圆点：只做投影和画点，不新增原生覆盖物。
   // 当前事件路线由下面的金色线头/拖尾单独绘制，这里跳过避免双点。
   const routeHeads = useMemo<SkiaRouteHead[]>(() => {
@@ -915,6 +919,57 @@ export function AtlasMap() {
     return heads;
   }, [routeShapes, zoom, glowRoutes]);
 
+  // 非当前事件路线的线头主体标签：跟着线头走，不再固定在 routeLabelPoint。
+  const routeHeadLabels = useMemo<
+    Array<{
+      key: string;
+      point: MapPoint;
+      text: string;
+      color: string;
+      priority: number;
+    }>
+  >(() => {
+    if (zoom < HEAD_LABEL_MIN_ZOOM) return [];
+    const currentKey = glowRoutes[0]?.key;
+    const labels: Array<{
+      key: string;
+      point: MapPoint;
+      text: string;
+      color: string;
+      priority: number;
+    }> = [];
+    for (const shape of routeShapes) {
+      if (shape.defense || shape.staticRoute) continue;
+      if (shape.key === currentKey) continue;
+      if (shape.progress <= 0.01 || shape.progress >= 0.999) continue;
+      const entity = dataset?.entitiesById.get(shape.entityId);
+      const text =
+        shape.label?.text ??
+        (entity ? resolveLocalized(entity.name, locale) : '');
+      if (!text) continue;
+      const sample = sampleRouteAt(
+        shape.geometry,
+        shape.geometry.totalLength * shape.progress,
+      );
+      if (!sample) continue;
+      labels.push({
+        key: shape.key,
+        point: toGcjPoint(sample.point),
+        text,
+        color: shape.color,
+        priority: shape.label?.priority ?? 1000 + shape.order,
+      });
+    }
+    labels.sort((a, b) => a.priority - b.priority);
+    return labels.slice(0, HEAD_LABEL_MAX);
+  }, [routeShapes, zoom, glowRoutes, dataset, locale]);
+
+  // 有头部标签的路线不再显示原来的静态番号牌，避免同一路线两个标签。
+  const headLabelStaticKeys = useMemo(
+    () => new Set(routeHeadLabels.map((label) => `route-label:${label.key}`)),
+    [routeHeadLabels],
+  );
+
   const activePoint = useMemo<MapPoint | null>(() => {
     if (!latest) return null;
     if (followedRoute) return followedRoute.point;
@@ -924,12 +979,6 @@ export function AtlasMap() {
     if (!group) return null;
     return toGcj(group.center[0], group.center[1]);
   }, [markerGroups, latest, followedRoute]);
-
-  const activeColor = useMemo(() => {
-    const entityId = latest?.entityIds[0];
-    const entity = entityId ? dataset?.entitiesById.get(entityId) : undefined;
-    return entity?.color ?? colors.cinnabar;
-  }, [dataset, latest]);
 
   // 设置面板/本地缓存恢复角度后，把地图相机同步过去
   useEffect(() => {
@@ -1551,21 +1600,12 @@ export function AtlasMap() {
           const webRendered = glowRoutes[0]?.key === shape.key;
           return (
             <Fragment key={shape.key}>
-              {/* 未尽之路：整条路线先铺一层淡墨虚线，已走部分由实线盖上去 */}
-              {!webRendered && shape.ghostPoints.length >= 2 ? (
-                <Polyline
-                  points={shape.ghostPoints}
-                  strokeColor={withAlpha(shape.color, 0.2)}
-                  strokeWidth={Math.max(1.5, shape.strokeWidth * 0.55)}
-                  dotted
-                  zIndex={z(42)}
-                />
-              ) : null}
+              {/* 未尽之路不再画：只保留主体色已走线，避免浅色虚线 */}
 
               {!webRendered && shape.active ? (
                 <Polyline
                   points={shape.points}
-                  strokeColor={colors.parchment}
+                  strokeColor={withAlpha(shape.color, 0.2)}
                   strokeWidth={shape.strokeWidth + 2.5}
                   zIndex={z(49)}
                 />
@@ -1585,7 +1625,7 @@ export function AtlasMap() {
                   points={shape.points}
                   strokeColor={withAlpha(shape.color, shape.opacity)}
                   strokeWidth={shape.strokeWidth}
-                  dotted={shape.dotted}
+                  dotted={shape.active ? false : shape.dotted}
                   zIndex={z(50)}
                   onPolylinePress={() =>
                     selectRoute({ entityId: shape.entityId, order: shape.order })
@@ -1649,7 +1689,9 @@ export function AtlasMap() {
           </>
         ) : null}
 
-        {detailRouteLabels.map((label) => {
+        {detailRouteLabels
+          .filter((label) => !headLabelStaticKeys.has(label.key))
+          .map((label) => {
           const palette = labelPalette(label.color);
           return (
             <Marker
@@ -1665,6 +1707,34 @@ export function AtlasMap() {
                 ]}
               >
                 <Text style={[styles.routeLabelText, { color: palette.accent }]}>
+                  {label.text}
+                </Text>
+              </View>
+            </Marker>
+          );
+        })}
+
+        {routeHeadLabels.map((label) => {
+          const palette = labelPalette(label.color);
+          return (
+            <Marker
+              key={`route-head-label:${label.key}`}
+              position={label.point}
+              anchor={{ x: 0.5, y: 1 }}
+              centerOffset={{ x: 0, y: -8 }}
+              cacheKey={`route-head-label:${label.key}:${label.text}`}
+              zIndex={110}
+            >
+              <View
+                style={[
+                  styles.headLabel,
+                  { backgroundColor: palette.tint, borderColor: palette.border },
+                ]}
+              >
+                <Text
+                  style={[styles.headLabelText, { color: palette.accent }]}
+                  numberOfLines={1}
+                >
                   {label.text}
                 </Text>
               </View>
@@ -1716,12 +1786,6 @@ export function AtlasMap() {
           </Marker>
         ))}
 
-        <ActivePulse
-          point={activePoint}
-          color={activeColor}
-          zoom={zoom}
-          animated={playing}
-        />
         <ArrivalRipples ripples={arrivals} zoom={zoom} onDone={removeArrival} />
 
         {detailMarkerGroups.map((group) => {
@@ -1815,6 +1879,7 @@ export function AtlasMap() {
                       active && cluster
                         ? { backgroundColor: markerColor, borderColor: colors.parchment }
                         : null,
+                      active && hasActiveTrail ? { opacity: 0 } : null,
                     ]}
                   >
                     {cluster && !active ? (
@@ -2067,4 +2132,13 @@ const styles = StyleSheet.create({
     paddingVertical: 1,
   },
   routeLabelText: { fontSize: 10, fontWeight: '700' },
+  headLabel: {
+    backgroundColor: colors.parchment + 'E6',
+    borderRadius: radii.pill,
+    borderWidth: 1,
+    paddingHorizontal: 5,
+    paddingVertical: 1,
+    maxWidth: 110,
+  },
+  headLabelText: { fontSize: 9, fontWeight: '600' },
 });

@@ -31,6 +31,7 @@ import {
 } from 'react-native-reanimated';
 import { wgs84ToGcj02, type RouteGeometry } from '@atlas/shared';
 import { useAtlasStore } from '../../stores/useAtlasStore';
+import { withAlpha } from '../../theme';
 import {
   mercator,
   pointAtDistance,
@@ -79,7 +80,6 @@ const TRAIL_STEP = 4;
 const PROJECTION_MIN_GAP_MS = 90;
 
 const GOLD = '#ffcf6e';
-const GOLD_CORE = '#fff6d6';
 
 function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value));
@@ -135,6 +135,7 @@ function useParticle(
 export const RouteSkiaOverlay = forwardRef<RouteSkiaHandle, Props>(
   function RouteSkiaOverlay({ mapRef, mapSize, route, heads }, ref) {
     const currentTime = useAtlasStore((state) => state.currentTime);
+    const tint = route?.color ?? GOLD;
     const [homography, setHomography] = useState<Homography | null>(null);
     const inFlightRef = useRef(false);
     const pendingRef = useRef(false);
@@ -245,15 +246,21 @@ export const RouteSkiaOverlay = forwardRef<RouteSkiaHandle, Props>(
 
     // 沿线漂移的小光点：phase 在 UI 线程按 60fps 推进
     const phase = useSharedValue(0);
+    const pulse = useSharedValue(0);
     const onFrame = useCallback(
       (frame: FrameInfo) => {
         'worklet';
         const dt = frame.timeSincePreviousFrame ?? 16;
         phase.value = (phase.value + dt / 2800) % 1;
+        pulse.value = (pulse.value + dt / 2200) % 1;
       },
-      [phase],
+      [phase, pulse],
     );
     useFrameCallback(onFrame, true);
+
+    // 呼吸环：和拖尾头共用 headX/headY，避免原生 Circle/500ms 进度造成的错位
+    const pulseRadius = useDerivedValue(() => 10 + pulse.value * 12);
+    const pulseOpacity = useDerivedValue(() => 0.35 * (1 - pulse.value));
 
     // 拖尾 Path 也在 UI 线程重建，不再依赖 React 的 currentTime 节拍
     const trailPath = usePathValue((builder) => {
@@ -354,13 +361,13 @@ export const RouteSkiaOverlay = forwardRef<RouteSkiaHandle, Props>(
               strokeWidth={14}
               strokeCap="round"
               strokeJoin="round"
-              color="rgba(255,207,110,0.13)"
+              color={withAlpha(tint, 0.13)}
             >
               <BlurMask blur={8} style="normal" />
             </Path>
           ) : null}
 
-          {/* 其它进行中路线的线头小圆点（当前事件路线由金色线头单独绘制） */}
+          {/* 其它进行中路线的线头小圆点（当前事件路线由主体色线头单独绘制） */}
           {headPaths.map(({ color, halo, core, ring }) => (
             <Fragment key={color}>
               <Path path={halo} style="fill" color="#f3ead9" opacity={0.92} />
@@ -377,7 +384,7 @@ export const RouteSkiaOverlay = forwardRef<RouteSkiaHandle, Props>(
 
           {scene ? (
             <>
-              {/* 金色拖尾：从线头往回约 150px，透明度向前增强 */}
+              {/* 主体色拖尾：从线头往回约 150px，透明度向前增强 */}
               <Path
                 path={trailPath as unknown as SkPath}
                 style="stroke"
@@ -388,7 +395,7 @@ export const RouteSkiaOverlay = forwardRef<RouteSkiaHandle, Props>(
                 <LinearGradient
                   start={trailStartVec as unknown as SkPoint}
                   end={trailEndVec as unknown as SkPoint}
-                  colors={['rgba(255,207,110,0)', 'rgba(255,207,110,0.92)']}
+                  colors={[withAlpha(tint, 0), withAlpha(tint, 0.92)]}
                 />
                 <BlurMask blur={2.2} style="normal" />
               </Path>
@@ -398,32 +405,43 @@ export const RouteSkiaOverlay = forwardRef<RouteSkiaHandle, Props>(
                 cx={particle1.x}
                 cy={particle1.y}
                 r={2.4}
-                color="rgba(255,226,160,0.6)"
+                color={withAlpha(tint, 0.6)}
               />
               <Circle
                 cx={particle2.x}
                 cy={particle2.y}
                 r={2.4}
-                color="rgba(255,226,160,0.6)"
+                color={withAlpha(tint, 0.6)}
               />
               <Circle
                 cx={particle3.x}
                 cy={particle3.y}
                 r={2.4}
-                color="rgba(255,226,160,0.6)"
+                color={withAlpha(tint, 0.6)}
               />
 
-              {/* 线头：外层光晕 + 金色核心 + 近白高光 */}
+              {/* 呼吸环：圆心锁在拖尾头，半径/透明度在 UI 线程推进 */}
+              <Circle
+                cx={headX}
+                cy={headY}
+                r={pulseRadius}
+                style="stroke"
+                strokeWidth={2}
+                color={tint}
+                opacity={pulseOpacity}
+              />
+
+              {/* 线头：外层光晕 + 主体色核心 + 纸色高光 */}
               <Circle
                 cx={headX}
                 cy={headY}
                 r={11}
-                color="rgba(255,207,110,0.22)"
+                color={withAlpha(tint, 0.22)}
               >
                 <BlurMask blur={7} style="normal" />
               </Circle>
-              <Circle cx={headX} cy={headY} r={5} color={GOLD} />
-              <Circle cx={headX} cy={headY} r={2.6} color={GOLD_CORE} />
+              <Circle cx={headX} cy={headY} r={5} color={tint} />
+              <Circle cx={headX} cy={headY} r={2.6} color={tint} />
             </>
           ) : null}
         </Canvas>
