@@ -21,4 +21,9 @@ export const PRIVACY_SECTIONS = [
   ['privacy.s4.title', 'privacy.s4.body'],
   ['privacy.s5.title', 'privacy.s5.body'],
   ['privacy.s6.title', 'privacy.s6.body'],
+  ['privacy.s7.title', 'privacy.s7.body'],
+  ['privacy.s8.title', 'privacy.s8.body'],
+  ['privacy.s9.title', 'privacy.s9.body'],
+  ['privacy.s10.title', 'privacy.s10.body'],
+  ['privacy.s11.title', 'privacy.s11.body'],
 ] as const;

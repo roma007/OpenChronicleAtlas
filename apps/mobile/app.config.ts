@@ -4,12 +4,12 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
   name: '史迹',
   slug: config.slug ?? 'openchronicle-atlas',
-  version: '1.0.300',
+  version: '1.0.301',
   scheme: 'atlas',
   ios: {
     ...config.ios,
     supportsTablet: true,
-    buildNumber: '10300',
+    buildNumber: '10301',
     bundleIdentifier: 'com.openchronicle.atlas',
     appleTeamId: 'R2TCRBA6NZ',
     infoPlist: {
@@ -23,11 +23,16 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   android: {
     ...config.android,
     package: 'com.openchronicle.atlas',
-    versionCode: 10300,
+    versionCode: 10301,
     blockedPermissions: [
       'android.permission.ACCESS_FINE_LOCATION',
       'android.permission.ACCESS_COARSE_LOCATION',
       'android.permission.SYSTEM_ALERT_WINDOW',
+      // Expo Android 模板默认声明 VIBRATE，但应用没有任何震动功能，移除以免隐私政策/商店权限说明多一条。
+      'android.permission.VIBRATE',
+      // 仅高德离线地图组件引入；本应用未启用离线地图包，移除以免申请外部存储权限。
+      'android.permission.READ_EXTERNAL_STORAGE',
+      'android.permission.WRITE_EXTERNAL_STORAGE',
     ],
   },
   plugins: [

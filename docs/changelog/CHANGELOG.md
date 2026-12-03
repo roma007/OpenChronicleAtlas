@@ -3,6 +3,19 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.301] - 2026-12-03
+
+### Changed
+- **隐私政策同步官网新版**：`packages/shared/src/i18n/messages.ts` 的隐私章节由 6 节扩为
+  11 节，新增「服务器访问日志」「AI 生成内容」「未成年人」「数据保留与你的权利」「政策更新」；
+  高德主体改为北京高德图强科技有限公司，补充 SDK / JS API 区分、收集项（OAID/IDFA 等）
+  与 iOS Info.plist 定位用途说明；权限、分享链接参数、数据存储与第三方按官网新版改写。
+  App「隐私政策」、Web `/privacy` 与桌面端共用同一份文案，渲染同步扩展到 11 节。
+- **Android 移除未使用权限**：`VIBRATE`（Expo Android 模板默认）与
+  `READ_EXTERNAL_STORAGE` / `WRITE_EXTERNAL_STORAGE`（仅高德离线地图组件引入，未启用）
+  加入 `android.blockedPermissions`；隐私政策的权限说明随之只保留
+  `INTERNET` / `ACCESS_NETWORK_STATE` / `ACCESS_WIFI_STATE`。
+
 ## [v1.0.300] - 2026-12-03
 
 ### Changed

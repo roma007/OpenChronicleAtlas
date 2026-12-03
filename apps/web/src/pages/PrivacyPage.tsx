@@ -9,6 +9,11 @@ const SECTIONS = [
   { title: 'privacy.s4.title', body: 'privacy.s4.body' },
   { title: 'privacy.s5.title', body: 'privacy.s5.body' },
   { title: 'privacy.s6.title', body: 'privacy.s6.body' },
+  { title: 'privacy.s7.title', body: 'privacy.s7.body' },
+  { title: 'privacy.s8.title', body: 'privacy.s8.body' },
+  { title: 'privacy.s9.title', body: 'privacy.s9.body' },
+  { title: 'privacy.s10.title', body: 'privacy.s10.body' },
+  { title: 'privacy.s11.title', body: 'privacy.s11.body' },
 ] as const;
 
 export function PrivacyPage() {
@@ -54,7 +59,7 @@ export function PrivacyPage() {
                 </a>
               </p>
             ) : null}
-            {index === 5 ? (
+            {index === 10 ? (
               <p className="mt-2">
                 <a
                   className="text-cinnabar underline underline-offset-2"
