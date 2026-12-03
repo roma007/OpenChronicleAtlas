@@ -3,6 +3,21 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.303] - 2026-12-04
+
+### Changed
+- **全端移除离线浏览（无任何例外）**：
+  - **Web**：移除 `vite-plugin-pwa` / Workbox / Service Worker 注册，不再生成 PWA manifest 与缓存产物；
+    `apps/web/public/sw.js` 仅保留一次性 kill switch，接管旧注册、清空 Cache Storage 并注销，之后刷新即最新。
+  - **移动端**：删除 `CachedHttpDataSource` 与 AsyncStorage 专题缓存，数据每次联网读取；启动时清理旧版遗留的
+    `atlas-cache:v1:*` 键；移除「离线缓存」徽标、离线横幅与清除缓存入口，断网直接显示加载失败。
+  - **桌面端**：维持联网加载，不做本地缓存。
+- **隐私政策与文案**：第 6 节（中英）改为「三端均需联网、不提供离线浏览、不缓存专题内容」；
+  第 9 节只保留本机偏好；商店审核备注、部署文档、`AGENTS.md` 数据铁律同步。
+- **移除依赖**：`vite-plugin-pwa`、`workbox-window`；移除 `apps/mobile/src/data/cache.ts`、
+  `apps/web/src/hooks/useCacheInfo.ts`、`PwaUpdatePrompt`、移动端 `OfflineBanner`。
+- **新增** `docs/decisions/ADR-0014-全端移除离线浏览.md`，并标注 ADR-0013 的 Web/移动端部分已被扩展。
+
 ## [v1.0.302] - 2026-12-04
 
 ### Changed

@@ -15,7 +15,7 @@ const ATTRIBUTION_URL =
   'https://atlas.openapp.asia/data/atlases/ATTRIBUTION.md';
 const OFFICIAL_URL = 'https://www.openapp.asia/products/openchronicle-atlas/';
 
-/** App 内「关于」：版本、AI 生成内容说明与来源入口，离线可读。 */
+/** App 内「关于」：版本、AI 生成内容说明与来源入口，应用内可读。 */
 export function AboutModal({ visible, onClose }: Props) {
   const { t } = useI18n();
 

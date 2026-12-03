@@ -84,7 +84,7 @@ npx wrangler pages deploy apps/web/dist --project-name openchronicle-atlas
 ## 4. 移动端配置
 
 移动端自 v1.0.289 起为「仅远端数据」：运行时读取 `EXPO_PUBLIC_DATA_BASE_URL` 指向的
-`https://atlas.openapp.asia/data/atlases`，成功加载的文本数据缓存到 AsyncStorage，断网时回退缓存；
+`https://atlas.openapp.asia/data/atlases`；**不写本地缓存、不提供离线回退**，网络失败直接提示加载失败。
 不再内置 `data/atlases` 副本，`pnpm build:mobile-data` 仅作管道占位。
 
 ```bash
@@ -93,8 +93,8 @@ EXPO_PUBLIC_DATA_BASE_URL=https://atlas.openapp.asia/data/atlases
 EXPO_PUBLIC_PRIVACY_URL=https://atlas.openapp.asia/privacy
 ```
 
-- 首次加载、以及未打开过的专题需要联网；封面与地图瓦片不进入离线缓存。
-- 缓存可在专题列表底部清除；没有 TTL 与容量统计。
+- 每次打开专题都需要联网；断网时无法浏览。
+- 不在本机缓存专题文本、封面或地图瓦片；仅保存语言、底图、地图视角偏好。
 - 生产必须 HTTPS；Android 的 `usesCleartextTraffic` 仅用于开发。
 - iOS 真机/IPA 仍需 Apple Developer 账号。
 
@@ -104,9 +104,14 @@ EXPO_PUBLIC_PRIVACY_URL=https://atlas.openapp.asia/privacy
 `https://atlas.openapp.asia/data/atlases`（capability 只允许该域名），需要保持网络连接。
 断网时专题页显示加载失败与重试，不提供离线浏览。
 
+## 6. 网页版离线策略
+
+网页版不注册 Service Worker，不使用 PWA 缓存，也不缓存专题数据或图片；断网时无法浏览。
+`apps/web/public/sw.js` 仅是清理旧版 PWA 缓存的 kill switch，不提供任何离线能力。
+
 ---
 
-## 6. 常见问题
+## 7. 常见问题
 
 | 现象 | 原因 | 处理 |
 | --- | --- | --- |
@@ -115,7 +120,7 @@ EXPO_PUBLIC_PRIVACY_URL=https://atlas.openapp.asia/privacy
 | 中国大陆无法解析 `*.vercel.app` | DNS 污染/网络限制 | 绑定自定义域名，或使用 Cloudflare Pages / VPN |
 | 构建报 100MB 文件限制 | 上传了 APK/原生目录 | 保留 `.vercelignore`（已排除 apps/mobile、docs、dist、APK） |
 
-## 7. 校验清单
+## 8. 校验清单
 
 - [ ] `/data/atlases/index.json` 返回 200，包含两个专题。
 - [ ] 首页显示两张卡片。

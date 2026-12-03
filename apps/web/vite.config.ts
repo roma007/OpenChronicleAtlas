@@ -3,7 +3,6 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Plugin } from 'vite';
-import { VitePWA } from 'vite-plugin-pwa';
 
 const rootDir = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.resolve(rootDir, '../../data');
@@ -61,106 +60,8 @@ export default defineConfig(({ mode }) => {
   const isDesktop = mode === 'desktop';
 
   return {
-    plugins: [
-      react(),
-      atlasDataPlugin(isDesktop),
-      VitePWA({
-        disable: isDesktop,
-        registerType: 'prompt',
-        injectRegister: 'auto',
-        manifest: {
-          name: '史迹 · 时空地图',
-          short_name: '史迹',
-          description: '以地图与时间轴浏览历史专题的路线、事件与时空演变。',
-          lang: 'zh-CN',
-          theme_color: '#17120E',
-          background_color: '#17120E',
-          display: 'standalone',
-          start_url: '/',
-          icons: [
-            { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
-            { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
-            {
-              src: '/icons/icon-1024.png',
-              sizes: '1024x1024',
-              type: 'image/png',
-              purpose: 'any maskable',
-            },
-          ],
-        },
-        workbox: {
-          globPatterns: ['**/*.{js,css,html,svg,png,ico,webmanifest}'],
-          navigateFallback: '/index.html',
-          navigateFallbackDenylist: [/^\/data\//, /^\/api\//],
-          cleanupOutdatedCaches: true,
-          runtimeCaching: [
-            {
-              urlPattern: /\/data\/atlases\/.*\.(json|geojson)$/,
-              handler: 'StaleWhileRevalidate',
-              options: {
-                cacheName: 'atlas-data',
-                expiration: { maxEntries: 100, maxAgeSeconds: 60 * 60 * 24 * 7 },
-                cacheableResponse: { statuses: [0, 200] },
-              },
-            },
-            {
-              urlPattern: /\/data\/atlases\/.*\.(png|jpe?g|webp|svg)$/,
-              handler: 'CacheFirst',
-              options: {
-                cacheName: 'atlas-images',
-                expiration: { maxEntries: 60, maxAgeSeconds: 60 * 60 * 24 * 30 },
-                cacheableResponse: { statuses: [0, 200] },
-              },
-            },
-            {
-              urlPattern: /^https:\/\/webapi\.amap\.com\//,
-              handler: 'StaleWhileRevalidate',
-              options: {
-                cacheName: 'amap-js',
-                expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 30 },
-                cacheableResponse: { statuses: [0, 200] },
-              },
-            },
-            {
-              urlPattern: /^https:\/\/(webrd|webst)0[1-4]\.is\.autonavi\.com\//,
-              handler: 'CacheFirst',
-              options: {
-                cacheName: 'amap-tiles',
-                expiration: { maxEntries: 500, maxAgeSeconds: 60 * 60 * 24 * 30 },
-                cacheableResponse: { statuses: [0, 200] },
-              },
-            },
-            {
-              urlPattern: /^https:\/\/jsapi-data\d*\.amap\.com\//,
-              handler: 'CacheFirst',
-              options: {
-                cacheName: 'amap-tiles',
-                expiration: { maxEntries: 500, maxAgeSeconds: 60 * 60 * 24 * 30 },
-                cacheableResponse: { statuses: [0, 200] },
-              },
-            },
-            {
-              urlPattern: /^https:\/\/o\d*\.amap\.com\//,
-              handler: 'CacheFirst',
-              options: {
-                cacheName: 'amap-tiles',
-                expiration: { maxEntries: 200, maxAgeSeconds: 60 * 60 * 24 * 30 },
-                cacheableResponse: { statuses: [0, 200] },
-              },
-            },
-            {
-              urlPattern: /^https:\/\/jsapi-service\.amap\.com\//,
-              handler: 'StaleWhileRevalidate',
-              options: {
-                cacheName: 'amap-js',
-                expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 30 },
-                cacheableResponse: { statuses: [0, 200] },
-              },
-            },
-          ],
-        },
-      }),
-    ],
+    // 不使用 Service Worker / PWA 缓存：三端都不提供离线浏览。
+    plugins: [react(), atlasDataPlugin(isDesktop)],
     define: {
       __APP_VERSION__: JSON.stringify(pkg.version),
     },

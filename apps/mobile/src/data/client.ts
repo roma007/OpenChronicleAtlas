@@ -1,10 +1,9 @@
-import { loadAtlas, loadAtlasIndex, loadSearchIndex, type DataSource } from '@atlas/shared';
+import { HttpDataSource, loadAtlas, loadAtlasIndex, loadSearchIndex, type DataSource } from '@atlas/shared';
 import type { ImageSourcePropType } from 'react-native';
-import { CachedHttpDataSource } from './cache';
 
 /**
- * 数据策略：仅使用远端数据（atlas.openapp.asia）。
- * 网络成功时数据写入 AsyncStorage 缓存，离线时回退缓存。
+ * 数据策略：三端统一只读远端数据（atlas.openapp.asia）。
+ * 不写本地缓存、不提供离线回退；网络失败时直接提示加载失败。
  */
 const REMOTE_BASE = (process.env.EXPO_PUBLIC_DATA_BASE_URL ?? '').replace(/\/+$/, '');
 
@@ -15,7 +14,7 @@ if (!REMOTE_BASE) {
 
 export const DATA_BASE = REMOTE_BASE;
 
-const dataSource: DataSource = new CachedHttpDataSource();
+const dataSource: DataSource = new HttpDataSource();
 
 /**
  * 解析数据包内的图片路径：远端模式返回 HTTP URL。
@@ -43,8 +42,8 @@ export const fetchSearchIndex = () =>
   loadSearchIndex(`${DATA_BASE}/search-index.json`, { dataSource });
 
 /**
- * 拉取远端最新 dataVersion，用于和本地缓存版本对比提示用户更新。
- * 网络异常时向上抛出，调用方据此判断在线/离线状态。
+ * 拉取远端最新 dataVersion，用于和当前打开的专题版本对比提示用户更新。
+ * 网络异常时向上抛出，调用方忽略本次检查。
  */
 export async function fetchLatestDataVersion(): Promise<string | undefined> {
   if (!REMOTE_BASE) return undefined;
