@@ -21,8 +21,11 @@ const MIME: Record<string, string> = {
   '.webp': 'image/webp',
 };
 
-/** 开发时把 /data 映射到仓库根 data/；构建时拷贝到 dist/data。 */
-function atlasDataPlugin(): Plugin {
+/**
+ * 开发时把 /data 映射到仓库根 data/；Web 构建时拷贝到 dist/data。
+ * 桌面端不内置数据：运行时从 atlas.openapp.asia 加载，构建产物不拷贝 data。
+ */
+function atlasDataPlugin(isDesktop: boolean): Plugin {
   return {
     name: 'atlas-data',
     configureServer(server) {
@@ -46,7 +49,9 @@ function atlasDataPlugin(): Plugin {
     },
     closeBundle() {
       const out = path.resolve(rootDir, 'dist/data');
+      // 清掉上一次 Web 构建可能留下的副本；桌面端到此为止，不打包数据。
       fs.rmSync(out, { recursive: true, force: true });
+      if (isDesktop) return;
       fs.cpSync(dataDir, out, { recursive: true });
     },
   };
@@ -58,7 +63,7 @@ export default defineConfig(({ mode }) => {
   return {
     plugins: [
       react(),
-      atlasDataPlugin(),
+      atlasDataPlugin(isDesktop),
       VitePWA({
         disable: isDesktop,
         registerType: 'prompt',

@@ -23,7 +23,7 @@ import {
   stepDays as addDays,
 } from '@atlas/shared';
 import { create } from 'zustand';
-import { dataUrl, fetchAtlas, fetchAtlasIndex, fetchSearchIndex } from '../data/client';
+import { fetchAtlas, fetchAtlasIndex, fetchSearchIndex } from '../data/client';
 import {
   clampPitch,
   defaultAngleFor,
@@ -718,10 +718,9 @@ export const useAtlasStore = create<AtlasState>((set, get) => ({
     const current = get().dataVersion;
     if (!current) return;
     try {
-      const response = await fetch(dataUrl('index.json'), { cache: 'no-store' });
-      if (!response.ok) return;
-      const raw = (await response.json()) as { dataVersion?: string };
-      if (isDataVersionNewer(current, raw.dataVersion)) {
+      // 用数据源统一读取（桌面端走 Tauri HTTP 插件），避免直接 fetch 被同源策略拦截。
+      const latest = await fetchAtlasIndex();
+      if (isDataVersionNewer(current, latest.dataVersion)) {
         set({ dataUpdateAvailable: true });
       }
     } catch {

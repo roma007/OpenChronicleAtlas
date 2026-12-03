@@ -77,6 +77,7 @@
 
 `data/atlases/**` 是唯一数据源：Web、移动端与桌面端共享同一份数据，**禁止在客户端维护副本或独立数据库**。
 移动端自 2026-11-25 起只读远端 `https://atlas.openapp.asia/data/atlases`（AsyncStorage 缓存 + 离线回退），不再打包内置副本；`build:mobile-data` 仅作管道占位。
+桌面端自 2026-12-04 起同样只读该远端地址（Tauri HTTP 插件，仅允许 `atlas.openapp.asia`，不做本地缓存），桌面构建不再把 `data/` 拷进安装包；Web 仍随站点发布 `/data/atlases`，并保留 PWA 离线缓存。
 
 1. 任何数据变更（事件、路线、专题、封面、索引）后必须依次执行：
 
@@ -87,7 +88,7 @@
    ```
 
 2. `pnpm build:search-index` 生成的 `data/atlases/search-index.json`，以及它回写的 `data/atlases/index.json` 中 `dataVersion`，必须一并提交，禁止手改。
-3. 移动端已改为「仅远端数据」，不再生成 `apps/mobile/src/generated/atlasData.ts`；`pnpm build:mobile-data` 为空操作，仅保留管道位置。禁止在客户端新增数据副本。
+3. 移动端与桌面端均为「仅远端数据」：移动端不再生成 `apps/mobile/src/generated/atlasData.ts`，桌面构建不拷贝 `data/`；`pnpm build:mobile-data` 为空操作，仅保留管道位置。禁止在客户端新增数据副本。
 4. 修改专题内容必须同步该专题 `manifest.json` 的 `updatedAt`（`YYYY-MM-DD`，取实际改动日期），否则 `dataVersion` 与客户端数据更新提示不会变化。
 5. 封面使用 `1600×900` 位图（`png` 优先）；`.svg` 封面移动端 Image 不能直接渲染，界面会退化为字母占位。
 6. 提交前 `pnpm build:mobile-data --check` 必须输出 `✅ 移动端已切远端模式，无需校验内置数据映射`。

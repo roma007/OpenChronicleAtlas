@@ -83,25 +83,30 @@ npx wrangler pages deploy apps/web/dist --project-name openchronicle-atlas
 
 ## 4. 移动端配置
 
-移动端默认**离线内置** `data/atlases`（构建时由 `pnpm build:mobile-data` 生成静态映射），
-无需配置数据域名；地图瓦片仍由高德 SDK 联网加载。
-
-如需切换到远端数据（以后建好服务器）：
+移动端自 v1.0.289 起为「仅远端数据」：运行时读取 `EXPO_PUBLIC_DATA_BASE_URL` 指向的
+`https://atlas.openapp.asia/data/atlases`，成功加载的文本数据缓存到 AsyncStorage，断网时回退缓存；
+不再内置 `data/atlases` 副本，`pnpm build:mobile-data` 仅作管道占位。
 
 ```bash
-# apps/mobile/.env.local（可选）
-EXPO_PUBLIC_DATA_BASE_URL=https://<domain>/data/atlases
-EXPO_PUBLIC_PRIVACY_URL=https://<domain>/privacy
+# apps/mobile/.env.local（CI 用 Secrets）
+EXPO_PUBLIC_DATA_BASE_URL=https://atlas.openapp.asia/data/atlases
+EXPO_PUBLIC_PRIVACY_URL=https://atlas.openapp.asia/privacy
 ```
 
-- 配置 `EXPO_PUBLIC_DATA_BASE_URL` 后为「远端优先 + 内置回退」；不配置则完全使用内置数据。
-- 修改数据或环境变量后需要重新执行 `pnpm build:mobile-data`（`prebuild` 已自动执行）并重新构建。
+- 首次加载、以及未打开过的专题需要联网；封面与地图瓦片不进入离线缓存。
+- 缓存可在专题列表底部清除；没有 TTL 与容量统计。
 - 生产必须 HTTPS；Android 的 `usesCleartextTraffic` 仅用于开发。
 - iOS 真机/IPA 仍需 Apple Developer 账号。
 
+## 5. 桌面端配置
+
+桌面端不内置数据，构建不拷贝 `apps/web/dist/data`；运行时通过 Tauri HTTP 插件读取
+`https://atlas.openapp.asia/data/atlases`（capability 只允许该域名），需要保持网络连接。
+断网时专题页显示加载失败与重试，不提供离线浏览。
+
 ---
 
-## 5. 常见问题
+## 6. 常见问题
 
 | 现象 | 原因 | 处理 |
 | --- | --- | --- |
@@ -110,7 +115,7 @@ EXPO_PUBLIC_PRIVACY_URL=https://<domain>/privacy
 | 中国大陆无法解析 `*.vercel.app` | DNS 污染/网络限制 | 绑定自定义域名，或使用 Cloudflare Pages / VPN |
 | 构建报 100MB 文件限制 | 上传了 APK/原生目录 | 保留 `.vercelignore`（已排除 apps/mobile、docs、dist、APK） |
 
-## 6. 校验清单
+## 7. 校验清单
 
 - [ ] `/data/atlases/index.json` 返回 200，包含两个专题。
 - [ ] 首页显示两张卡片。

@@ -3,6 +3,24 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.302] - 2026-12-04
+
+### Changed
+- **桌面端去掉离线浏览**：桌面构建不再把 `data/atlases` 拷进 `dist/data`（安装包减少约 27MB），
+  运行时通过 `@tauri-apps/plugin-http` 从 `https://atlas.openapp.asia/data/atlases` 加载，
+  Tauri capability 仅允许该域名；断网时显示加载失败与重试。Web 端 `/data/atlases` 与 PWA 离线缓存不变。
+- **桌面端隐藏离线 UI**：不再渲染「已缓存内容仍可浏览」横幅与「离线缓存」管理面板；Web 端保留。
+- **数据版本检查统一走数据源**：`checkDataUpdate` 不再直接 `fetch`，桌面端同样经 Tauri HTTP 插件读取，避免被同源策略拦截。
+- **文案与隐私同步**：隐私政策第 6 节（中英）改为「网页版可离线浏览；移动端缓存已加载内容；
+  桌面端需保持网络连接」，隐私更新日期改为 2026-12-04；桌面端商店长描述去掉「内置 10 个专题数据包，可离线浏览」。
+- **文档**：`store-submission` 审核备注、`deployment` 移动/桌面配置、`AGENTS.md` 数据铁律、
+  桌面端 README 同步；新增 `docs/decisions/ADR-0013-桌面端改为联网加载数据.md`。
+
+### Added
+- 桌面端新增依赖 `@tauri-apps/plugin-http` / `tauri-plugin-http`（均固定 2.5.9），
+  权限范围限定 `https://atlas.openapp.asia/*`；`tauri` 随之由 2.12.5 升至 2.13.0，
+  `@tauri-apps/cli` 升至 2.13.0（插件依赖的 `tauri-plugin-fs` 要求 2.13）。
+
 ## [v1.0.301] - 2026-12-03
 
 ### Changed

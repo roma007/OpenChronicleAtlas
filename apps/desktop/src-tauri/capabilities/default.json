@@ -1,7 +1,14 @@
 {
   "$schema": "../gen/schemas/desktop-schema.json",
   "identifier": "default",
-  "description": "史迹桌面端默认权限：核心能力与系统浏览器打开外链",
+  "description": "史迹桌面端默认权限：核心能力、系统浏览器打开外链、从官网数据源读取专题数据",
   "windows": ["main"],
-  "permissions": ["core:default", "opener:default"]
+  "permissions": [
+    "core:default",
+    "opener:default",
+    {
+      "identifier": "http:default",
+      "allow": [{ "url": "https://atlas.openapp.asia/*" }]
+    }
+  ]
 }
