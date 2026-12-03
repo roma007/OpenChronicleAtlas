@@ -9,11 +9,14 @@ import { AtlasPage } from './pages/AtlasPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { SearchPage } from './pages/SearchPage';
 
+/** 桌面端不内置数据、无离线缓存，不显示「已缓存内容仍可浏览」横幅。 */
+const isDesktop = import.meta.env.MODE === 'desktop';
+
 export function App() {
   return (
     <>
       <SkipLink />
-      <OfflineBanner />
+      {isDesktop ? null : <OfflineBanner />}
       <PwaUpdatePrompt />
       <DataUpdatePrompt />
       <Routes>

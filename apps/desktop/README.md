@@ -47,5 +47,6 @@ pnpm --filter @atlas/desktop icon
 
 - 桌面端优先读取 `VITE_AMAP_DESKTOP_KEY` / `VITE_AMAP_DESKTOP_SECURITY_CODE`，未配置时回退 `VITE_AMAP_KEY`；
 - 上线前需在高德控制台确认桌面 Key 的来源限制与商用许可；
+- **不内置专题数据**：运行时通过 Tauri HTTP 插件从 `https://atlas.openapp.asia/data/atlases` 加载，需要联网；桌面构建不拷贝 `apps/web/dist/data`；
 - 桌面构建会关闭 PWA、改用 HashRouter；
 - 不包含自动更新与遥测。

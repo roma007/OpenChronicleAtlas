@@ -6,6 +6,8 @@ import { clearAppCaches, useCacheInfo } from '../hooks/useCacheInfo';
 import { useI18n } from '../hooks/useI18n';
 import { SITE_ICP, SITE_PSB } from '../config/site';
 
+const isDesktop = import.meta.env.MODE === 'desktop';
+
 function formatBytes(value: number | null): string | null {
   if (value === null) return null;
   if (value < 1024) return `${value} B`;
@@ -133,30 +135,32 @@ export function AboutPage() {
           </a>
         </section>
 
-        <section className="rounded-2xl border border-ink/10 bg-parchment p-5 shadow-sm">
-          <div className="flex items-center justify-between gap-3">
-            <h2 className="font-serif text-lg font-semibold text-ink">{t('about.cache')}</h2>
+        {isDesktop ? null : (
+          <section className="rounded-2xl border border-ink/10 bg-parchment p-5 shadow-sm">
+            <div className="flex items-center justify-between gap-3">
+              <h2 className="font-serif text-lg font-semibold text-ink">{t('about.cache')}</h2>
+              <button
+                type="button"
+                onClick={() => void refresh()}
+                className="rounded-full border border-ink/10 px-3 py-1 text-[11px] text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
+              >
+                {t('pwa.refresh')}
+              </button>
+            </div>
+            <p className="mt-2 text-xs text-ink-soft/70">
+              {t('about.cacheUsage', { size })} ·{' '}
+              {t('about.cacheEntries', { count: cacheEntries })}
+            </p>
             <button
               type="button"
-              onClick={() => void refresh()}
-              className="rounded-full border border-ink/10 px-3 py-1 text-[11px] text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
+              disabled={clearing}
+              onClick={() => void handleClear()}
+              className="mt-3 rounded-full border border-cinnabar/30 px-4 py-1.5 text-xs text-cinnabar transition hover:bg-cinnabar hover:text-parchment disabled:opacity-50"
             >
-              {t('pwa.refresh')}
+              {clearing ? t('about.cleared') : t('about.clearCache')}
             </button>
-          </div>
-          <p className="mt-2 text-xs text-ink-soft/70">
-            {t('about.cacheUsage', { size })} ·{' '}
-            {t('about.cacheEntries', { count: cacheEntries })}
-          </p>
-          <button
-            type="button"
-            disabled={clearing}
-            onClick={() => void handleClear()}
-            className="mt-3 rounded-full border border-cinnabar/30 px-4 py-1.5 text-xs text-cinnabar transition hover:bg-cinnabar hover:text-parchment disabled:opacity-50"
-          >
-            {clearing ? t('about.cleared') : t('about.clearCache')}
-          </button>
-        </section>
+          </section>
+        )}
 
         <section className="rounded-2xl border border-ink/10 bg-parchment p-5 shadow-sm">
           <h2 className="font-serif text-lg font-semibold text-ink">{t('about.repo')}</h2>

@@ -163,7 +163,8 @@ pnpm eas:submit:ios
 
 - 无定位权限；
 - 地图服务由高德提供；
-- 数据为离线内置，首次启动无需登录。
+- 专题数据从官方数据源加载并缓存，首次启动需要联网；
+- 无需登录。
 
 ### 2.2 macOS（Mac App Store）
 
@@ -205,7 +206,7 @@ xcrun altool --upload-app -f "史迹.pkg" -t macos \
 
 7. 在 App Store Connect 创建 macOS App 记录，等待构建处理后提交审核。
 
-**审核风险**：Mac App Store 指南 4.2（Minimum Functionality）可能质疑“网页套壳”。建议在审核备注中强调：10 个离线专题数据包、桌面大屏布局、系统浏览器外链、无账号依赖。后续可增加原生菜单、导出/打印、快捷键以增强桌面属性。
+**审核风险**：Mac App Store 指南 4.2（Minimum Functionality）可能质疑“网页套壳”。建议在审核备注中强调：10 个历史专题、桌面大屏布局、系统浏览器外链、无账号依赖。注意：桌面端已改为联网加载数据，不再以“内置离线数据包”作为卖点，4.2 风险相应上升；后续可增加原生菜单、导出/打印、快捷键增强桌面属性。
 
 **签名注意**：`src-tauri/entitlements.plist` 已启用 App Sandbox 与 `com.apple.security.network.client`；高德地图需要出网权限。
 
@@ -321,7 +322,7 @@ pnpm --filter @atlas/desktop bundle:win
 - [ ] 隐私政策包含高德披露，且 URL 可公开访问；
 - [ ] 高德 Key 已按平台绑定，未在前端暴露 `securityJsCode`（Web 建议走代理）；
 - [ ] 截图与真机/真桌面一致；
-- [ ] 审核备注写明无定位、无登录、无广告、数据离线。
+- [ ] 审核备注写明无定位、无登录、无广告；桌面端联网加载数据，移动端首次加载需联网。
 
 ## 6. 回滚
 

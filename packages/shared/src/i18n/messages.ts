@@ -247,7 +247,7 @@ const zh = {
   'language.toggle': '切换语言',
 
   'privacy.title': '隐私政策',
-  'privacy.updated': '更新日期：2026-12-03',
+  'privacy.updated': '更新日期：2026-12-04',
   'privacy.back': '← 返回',
   'privacy.s1.title': '1. 我们收集什么',
   'privacy.s1.body':
@@ -266,7 +266,7 @@ const zh = {
     '为保障服务安全、排查故障并满足备案要求，服务器会记录访问日志，可能包含 IP 地址、访问时间、请求地址与状态、来源页面（Referer）、浏览器/设备标识（User-Agent）及请求耗时。\n日志仅用于安全防护、故障排查与法定留存，不用于广告、用户画像或出售。当前保留期限约为 200 天，到期后按日志轮转策略删除。',
   'privacy.s6.title': '6. 数据存储与第三方',
   'privacy.s6.body':
-    '网页版与桌面端的专题数据随版本发布，可离线浏览；移动端的专题数据从 https://atlas.openapp.asia 加载并缓存到本机，首次加载需要联网，已加载内容可离线查看。地图瓦片由高德联网提供；WGS-84 到 GCJ-02 的坐标转换在本地完成。\n应用会在本机保存语言、底图、地图视角等偏好，以及已加载专题数据的缓存；Web 端还会使用浏览器缓存保存专题数据与图片。这些内容不会上传到我们的服务器，可在应用内清除缓存，卸载应用或清除浏览器数据也会删除。\n除高德地图 SDK / JS API 外，本应用不集成广告、统计或用户画像类第三方 SDK。除高德按其隐私政策独立处理外，我们不会出售、出租或向第三方提供你的个人信息。',
+    '网页版的专题数据随站点发布，可离线浏览；移动端与桌面端的专题数据从 https://atlas.openapp.asia 加载：移动端会把已加载内容缓存到本机，可离线查看；桌面端需要保持网络连接。地图瓦片由高德联网提供；WGS-84 到 GCJ-02 的坐标转换在本地完成。\n应用会在本机保存语言、底图、地图视角等偏好；移动端还会缓存已加载的专题数据，Web 端使用浏览器缓存保存专题数据与图片。这些内容不会上传到我们的服务器，可在应用内清除缓存，卸载应用或清除浏览器数据也会删除。\n除高德地图 SDK / JS API 外，本应用不集成广告、统计或用户画像类第三方 SDK。除高德按其隐私政策独立处理外，我们不会出售、出租或向第三方提供你的个人信息。',
   'privacy.s7.title': '7. AI 生成内容',
   'privacy.s7.body':
     '本应用不提供用户可触发的生成式 AI 功能。\n部分专题封面为 AI 生成的示意插画，不是史实图像；应用内保留生成标识与说明，封面仅用于专题入口展示。部分专题文本由 AI 辅助起草，并经人工校订。',
@@ -552,7 +552,7 @@ const en: Record<keyof typeof zh, string> = {
   'language.toggle': 'Switch language',
 
   'privacy.title': 'Privacy Policy',
-  'privacy.updated': 'Updated: 2026-12-03',
+  'privacy.updated': 'Updated: 2026-12-04',
   'privacy.back': '← Back',
   'privacy.s1.title': '1. What we collect',
   'privacy.s1.body':
@@ -571,7 +571,7 @@ const en: Record<keyof typeof zh, string> = {
     'To protect service security, troubleshoot failures, and meet filing requirements, the server records access logs that may include IP address, access time, request URL and status, referrer, browser/device identifier (User-Agent), and request duration.\nLogs are used only for security protection, troubleshooting, and legally required retention; they are not used for advertising, profiling, or sale. The current retention period is about 200 days, after which logs are deleted according to the rotation policy.',
   'privacy.s6.title': '6. Data storage and third parties',
   'privacy.s6.body':
-    'On web and desktop, atlas data is supplied with the release and can be browsed offline. On mobile, atlas data is loaded from https://atlas.openapp.asia and cached on the device; the first load requires a network connection, and loaded content can be read offline. Map tiles are provided by AMap over the network; WGS-84 to GCJ-02 coordinate conversion is performed locally.\nThe app stores language, basemap, and map view preferences, plus a cache of loaded atlas data on the device; the web version also uses browser storage for atlas data and images. This content is not uploaded to our servers and can be cleared in the app, by uninstalling the app, or by clearing browser data.\nApart from the AMap SDK / JS API, this app does not integrate advertising, analytics, or profiling SDKs. Except where AMap processes data independently under its privacy policy, we do not sell, rent, or provide your personal information to third parties.',
+    'On the web, atlas data is published with the site and can be browsed offline. On mobile and desktop, atlas data is loaded from https://atlas.openapp.asia: mobile caches loaded content on the device so it can be read offline, while the desktop app requires a network connection. Map tiles are provided by AMap over the network; WGS-84 to GCJ-02 coordinate conversion is performed locally.\nThe app stores language, basemap, and map view preferences on the device; mobile also caches loaded atlas data, and the web version uses browser storage for atlas data and images. This content is not uploaded to our servers and can be cleared in the app, by uninstalling the app, or by clearing browser data.\nApart from the AMap SDK / JS API, this app does not integrate advertising, analytics, or profiling SDKs. Except where AMap processes data independently under its privacy policy, we do not sell, rent, or provide your personal information to third parties.',
   'privacy.s7.title': '7. AI-generated content',
   'privacy.s7.body':
     'This app does not provide user-triggered generative AI features.\nSome atlas covers are AI-generated illustrative images, not historical photographs; generation labels and explanations are kept in the app, and the covers are used only for atlas entry display. Some atlas text is drafted with AI assistance and manually reviewed.',

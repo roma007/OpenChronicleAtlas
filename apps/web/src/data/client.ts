@@ -1,6 +1,12 @@
-import { loadAtlas, loadAtlasIndex, loadSearchIndex } from '@atlas/shared';
+import { loadAtlas, loadAtlasIndex, loadSearchIndex, type DataSource } from '@atlas/shared';
 
-const RAW_BASE = import.meta.env.VITE_DATA_BASE_URL ?? '/data/atlases';
+const isDesktop = import.meta.env.MODE === 'desktop';
+
+/** 桌面端不内置数据包，运行时直接从官网数据源加载。 */
+const DESKTOP_REMOTE_BASE = 'https://atlas.openapp.asia/data/atlases';
+
+const RAW_BASE =
+  import.meta.env.VITE_DATA_BASE_URL ?? (isDesktop ? DESKTOP_REMOTE_BASE : '/data/atlases');
 
 /** 数据包根路径，如 /data/atlases */
 export const DATA_BASE = RAW_BASE.replace(/\/+$/, '');
@@ -10,14 +16,34 @@ export function dataUrl(relativePath: string): string {
   return `${DATA_BASE}/${relativePath.replace(/^\/+/, '')}`;
 }
 
-export function fetchAtlasIndex() {
-  return loadAtlasIndex(`${dataUrl('index.json')}?v=${__APP_VERSION__}`);
+let desktopDataSource: Promise<DataSource> | null = null;
+
+/**
+ * Web 用默认 fetch（同源）；桌面端用 Tauri HTTP 插件绕开同源限制。
+ * 动态引入桌面模块，避免把 Tauri 依赖打进 Web 产物。
+ */
+function resolveDataSource(): Promise<DataSource | undefined> {
+  if (!isDesktop) return Promise.resolve(undefined);
+  desktopDataSource ??= import('./desktopSource').then(({ createDesktopDataSource }) =>
+    createDesktopDataSource(),
+  );
+  return desktopDataSource;
 }
 
-export function fetchAtlas(atlasId: string) {
-  return loadAtlas(dataUrl(`${atlasId}/manifest.json`));
+export async function fetchAtlasIndex() {
+  return loadAtlasIndex(`${dataUrl('index.json')}?v=${__APP_VERSION__}`, {
+    dataSource: await resolveDataSource(),
+  });
 }
 
-export function fetchSearchIndex() {
-  return loadSearchIndex(`${dataUrl('search-index.json')}?v=${__APP_VERSION__}`);
+export async function fetchAtlas(atlasId: string) {
+  return loadAtlas(dataUrl(`${atlasId}/manifest.json`), {
+    dataSource: await resolveDataSource(),
+  });
+}
+
+export async function fetchSearchIndex() {
+  return loadSearchIndex(`${dataUrl('search-index.json')}?v=${__APP_VERSION__}`, {
+    dataSource: await resolveDataSource(),
+  });
 }

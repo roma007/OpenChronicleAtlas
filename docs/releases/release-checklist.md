@@ -179,7 +179,7 @@
 - [x] `android:usesCleartextTraffic` 已为 `false`
 - [ ] `allowBackup` 策略确认（当前 true；如含敏感缓存需排除）
 - [ ] 高德 Key 不写入日志、不进入截图、不进入公开文档
-- [ ] 可选：如启用远端数据，`EXPO_PUBLIC_DATA_BASE_URL` 指向正式 HTTPS 域名；默认使用内置 `data/atlases`
+- [ ] `EXPO_PUBLIC_DATA_BASE_URL` 指向正式 HTTPS 域名（移动端仅远端数据，必填；无内置 `data/atlases` 回退）
 - [ ] 确认无 Expo Dev Client / Dev Menu / 调试依赖进入 release
 
 ### 3.4 真机验收
@@ -406,7 +406,8 @@
 - [ ] `pnpm --filter @atlas/desktop bundle:win` 或 GitHub Actions 通过，产出 `.msi` / `.exe`
 - [ ] macOS 包在 Apple Silicon 与 Intel（或 Rosetta）验证
 - [ ] Windows 包在干净 Windows 10/11 验证，WebView2 自动安装
-- [ ] 桌面端可加载高德地图、10 个专题与时间轴
+- [ ] 桌面端可加载高德地图、10 个专题与时间轴（数据经 Tauri HTTP 插件从 `atlas.openapp.asia` 加载）
+- [ ] 桌面安装包不含 `data/` 副本；断网时提示加载失败与重试
 - [ ] 外链由系统浏览器打开，不在 WebView 内跳走
 - [ ] Mac App Store：App ID `com.openchronicle.atlas.desktop`、证书、Provisioning Profile 就绪
 - [ ] Mac App Store：App Sandbox + 出网 entitlement 生效
