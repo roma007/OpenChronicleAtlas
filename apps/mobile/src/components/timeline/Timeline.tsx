@@ -36,7 +36,11 @@ export function Timeline() {
   const insets = useSafeAreaInsets();
   const dataset = useAtlasStore((state) => state.dataset);
   const timeline = useAtlasStore((state) => state.timeline);
-  const currentTime = useAtlasStore((state) => state.currentTime);
+  // 时间轴只需要显示到日期；跟随播放时按 200ms 节拍刷新即可，
+  // 避免整条事件刻度条跟着 30fps 重渲染、和地图抢 JS 线程。
+  const currentTime = useAtlasStore(
+    (state) => Math.floor(state.currentTime / 200) * 200,
+  );
   const playing = useAtlasStore((state) => state.playing);
   const speed = useAtlasStore((state) => state.speed);
   const activeEntityIds = useAtlasStore((state) => state.activeEntityIds);
@@ -150,6 +154,7 @@ export function Timeline() {
 
   const ratio = viewport ? timeToRatio(currentTime, viewport) : 0;
   const dateValue = toDateString(currentTime);
+  const visibleMarkers = markers;
 
   useEffect(() => {
     setDateDraft(dateValue);
@@ -204,7 +209,7 @@ export function Timeline() {
             </View>
 
             <View style={styles.markerLane}>
-              {markers
+              {visibleMarkers
                 .filter((marker) => marker.endRatio > marker.ratio)
                 .map((marker) => {
                   const active = marker.event.id === currentEvent?.id;
@@ -227,7 +232,7 @@ export function Timeline() {
                     />
                   );
                 })}
-              {markers.map((marker) => {
+              {visibleMarkers.map((marker) => {
                 const active = marker.event.id === currentEvent?.id;
                 const past = eventStart(marker.event) <= currentTime;
                 return (

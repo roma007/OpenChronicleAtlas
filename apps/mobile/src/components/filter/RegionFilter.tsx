@@ -34,7 +34,10 @@ export function RegionFilter({ onNavigate }: RegionFilterProps) {
   const setRegions = useAtlasStore((state) => state.setRegions);
   const focusRegion = useAtlasStore((state) => state.focusRegion);
   const focusRoute = useAtlasStore((state) => state.focusRoute);
-  const currentTime = useAtlasStore((state) => state.currentTime);
+  // 筛选面板只显示日期，按 1 秒节拍刷新，播放时不必逐帧重渲染
+  const currentTime = useAtlasStore(
+    (state) => Math.floor(state.currentTime / 1000) * 1000,
+  );
   const mapView = useAtlasStore((state) => state.mapView);
   const activeEntityIds = useAtlasStore((state) => state.activeEntityIds);
   const selectedEventId = useAtlasStore((state) => state.selectedEventId);

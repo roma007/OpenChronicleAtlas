@@ -47,11 +47,20 @@ function parseDeepLink(
       if (typeof value === 'string') params.set(key, value);
     }
     const share = decodeShareState(params) ?? undefined;
+    const playRaw = query.play;
+    const followRaw = query.follow;
+    const play =
+      typeof playRaw === 'string' && (playRaw === '1' || playRaw === 'true');
+    const follow =
+      typeof followRaw === 'string' &&
+      (followRaw === '1' || followRaw === 'true');
     return {
       atlasId: match[1]!,
       t: share?.time,
       event: share?.eventId,
       share,
+      ...(play ? { play: true } : {}),
+      ...(follow ? { follow: true } : {}),
     };
   } catch {
     return null;
