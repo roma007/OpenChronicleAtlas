@@ -1,0 +1,263 @@
+diff --git a/ios/overlays/PolylineView.swift b/ios/overlays/PolylineView.swift
+index 28f5f048c482a93b8a60dc81dfdefa66882b36c9..8f757e09e897eb158df0acf640499b0c84907711 100644
+--- a/ios/overlays/PolylineView.swift
++++ b/ios/overlays/PolylineView.swift
+@@ -23,6 +23,25 @@ class PolylineView: ExpoView {
+     var textureUrl: String?
+     /// 简化容差 (米)
+     var simplificationTolerance: Double = 0.0
++
++    /// 动画当前时间（毫秒）
++    var animationTime: Double = 0
++    /// 动画起始时间（毫秒）
++    var animationStart: Double = 0
++    /// 动画结束时间（毫秒）
++    var animationEnd: Double = 0
++    /// 是否正在播放
++    var animationPlaying: Bool = false
++    /// 时间轴毫秒 / 真实毫秒；由 animationTime 的连续差值自动估算
++    private var animationRate: Double = 0
++    private var localTime: Double = 0
++    private var lastTimestamp: CFTimeInterval = 0
++    private var lastPropTime: Double = 0
++    private var lastPropAt: CFTimeInterval = 0
++    private var routeCoordinates: [CLLocationCoordinate2D] = []
++    private var cumulativeDistances: [Double] = []
++    private var totalDistance: Double = 0
++    private var displayLink: CADisplayLink?
+     
+     /// 点击事件派发器
+     let onPolylinePress = EventDispatcher()
+@@ -41,6 +60,74 @@ class PolylineView: ExpoView {
+         
+         // 🔑 关键修复：PolylineView 不应该拦截触摸事件
+         self.isUserInteractionEnabled = false
++        self.displayLink = CADisplayLink(target: self, selector: #selector(step))
++        self.displayLink?.add(to: .main, forMode: .common)
++        self.displayLink?.isPaused = true
++    }
++
++    @objc private func step(_ link: CADisplayLink) {
++        let now = link.timestamp
++        if lastTimestamp == 0 { lastTimestamp = now }
++        let dt = max(0, now - lastTimestamp)
++        lastTimestamp = now
++        guard animationPlaying else { return }
++        if localTime == 0 { localTime = animationTime }
++        localTime += dt * 1000.0 * animationRate
++        let diff = animationTime - localTime
++        if abs(diff) > 5_000_000 {
++            localTime = animationTime
++        } else {
++            localTime += diff * 0.05
++        }
++        updateWalkedPolyline()
++    }
++
++    func setAnimationTime(_ value: Double) {
++        let now = CACurrentMediaTime()
++        if animationPlaying, lastPropAt > 0, now > lastPropAt {
++            let delta = value - lastPropTime
++            let dt = now - lastPropAt
++            if delta > 0, dt > 0 {
++                let measured = delta / (dt * 1000.0)
++                if measured.isFinite, measured > 0, measured < 1e12 {
++                    animationRate = animationRate > 0
++                        ? animationRate * 0.7 + measured * 0.3
++                        : measured
++                }
++            }
++        }
++        lastPropTime = value
++        lastPropAt = now
++        animationTime = value
++        if localTime == 0 || abs(value - localTime) > 86_400_000.0 * 730 {
++            localTime = value
++        }
++        if !animationPlaying { localTime = value }
++        if animationPlaying { displayLink?.isPaused = false }
++        updateWalkedPolyline()
++    }
++
++    func setAnimationPlaying(_ value: Bool) {
++        animationPlaying = value
++        lastTimestamp = 0
++        if value {
++            if localTime == 0 { localTime = animationTime }
++            displayLink?.isPaused = false
++        } else {
++            displayLink?.isPaused = true
++            localTime = animationTime
++            updateWalkedPolyline()
++        }
++    }
++
++    func setAnimationStart(_ value: Double) {
++        animationStart = value
++        updateWalkedPolyline()
++    }
++
++    func setAnimationEnd(_ value: Double) {
++        animationEnd = value
++        updateWalkedPolyline()
+     }
+     
+     /**
+@@ -107,10 +194,72 @@ class PolylineView: ExpoView {
+         
+         // 🔑 至少需要2个点才能绘制折线
+         guard coords.count >= 2 else { return }
+-        
++
++        routeCoordinates = coords
++        cumulativeDistances = [0]
++        totalDistance = 0
++        for index in 1..<coords.count {
++            let start = MAMapPointForCoordinate(coords[index - 1])
++            let end = MAMapPointForCoordinate(coords[index])
++            totalDistance += MAMetersBetweenMapPoints(start, end)
++            cumulativeDistances.append(totalDistance)
++        }
++
+         renderer = nil
+         polyline = MAPolyline(coordinates: &coords, count: UInt(coords.count))
+         mapView.add(polyline!)
++        updateWalkedPolyline()
++    }
++
++    /// 只更新同一条折线的坐标：高德实测这种方式可以 60fps，不会每帧 remove/add。
++    private func updateWalkedPolyline() {
++        guard let mapView = mapView, let polyline = polyline else { return }
++        guard routeCoordinates.count >= 2, cumulativeDistances.count == routeCoordinates.count else {
++            return
++        }
++        let span = animationEnd - animationStart
++        var progress = span > 0 ? (localTime - animationStart) / span : 1
++        progress = min(1, max(0, progress))
++        let target = totalDistance * progress
++
++        var walked: [CLLocationCoordinate2D] = []
++        var lastIndex = 0
++        for index in 1..<cumulativeDistances.count {
++            if cumulativeDistances[index] <= target {
++                walked.append(routeCoordinates[index - 1])
++                lastIndex = index
++            } else {
++                break
++            }
++        }
++        if walked.isEmpty {
++            walked.append(routeCoordinates[0])
++        }
++        if walked.count < 2, let first = routeCoordinates.first {
++            var hidden = [first, first]
++            polyline.setPolylineWithCoordinates(&hidden, count: 2)
++            mapView.setNeedsDisplay()
++            return
++        }
++        if lastIndex < routeCoordinates.count - 1 {
++            let segmentStart = cumulativeDistances[lastIndex]
++            let segmentEnd = cumulativeDistances[lastIndex + 1]
++            let ratio = max(0, min(1, (target - segmentStart) / max(1, segmentEnd - segmentStart)))
++            let start = routeCoordinates[lastIndex]
++            let end = routeCoordinates[lastIndex + 1]
++            walked.append(
++                CLLocationCoordinate2D(
++                    latitude: start.latitude + (end.latitude - start.latitude) * ratio,
++                    longitude: start.longitude + (end.longitude - start.longitude) * ratio
++                )
++            )
++        } else if let last = routeCoordinates.last {
++            walked.append(last)
++        }
++
++        guard walked.count >= 2 else { return }
++        polyline.setPolylineWithCoordinates(&walked, count: walked.count)
++        mapView.setNeedsDisplay()
+     }
+     
+     /**
+@@ -189,6 +338,7 @@ class PolylineView: ExpoView {
+      * @param points 点数组
+      */
+     func setPoints(_ points: [[String: Double]]) {
++        if self.points == points { return }
+         self.points = points
+         updatePolyline()
+     }
+@@ -198,6 +348,7 @@ class PolylineView: ExpoView {
+      * @param width 线宽值
+      */
+     func setStrokeWidth(_ width: Float) {
++        if strokeWidth == width { return }
+         strokeWidth = width
+         renderer = nil
+         forceRerender()
+@@ -208,6 +359,7 @@ class PolylineView: ExpoView {
+      * @param color 颜色值
+      */
+     func setStrokeColor(_ color: String?) {
++        if strokeColor == color { return }
+         strokeColor = color
+         renderer = nil
+         forceRerender()
+@@ -218,6 +370,7 @@ class PolylineView: ExpoView {
+      * @param url 图片 URL
+      */
+     func setTexture(_ url: String?) {
++        if textureUrl == url { return }
+         textureUrl = url
+         renderer = nil
+         forceRerender()
+@@ -232,6 +385,7 @@ class PolylineView: ExpoView {
+     }
+     
+     func setDotted(_ dotted: Bool) {
++        if isDotted == dotted { return }
+         isDotted = dotted
+         renderer = nil
+         forceRerender()
+@@ -247,6 +401,7 @@ class PolylineView: ExpoView {
+         
+         // 当 newSuperview 为 nil 时，表示视图正在从父视图移除
+         if newSuperview == nil {
++            displayLink?.isPaused = true
+             if let mapView = mapView, let polyline = polyline {
+                 mapView.remove(polyline)
+                 self.polyline = nil
+@@ -258,6 +413,8 @@ class PolylineView: ExpoView {
+      * 析构时移除折线（双重保险）
+      */
+     deinit {
++        displayLink?.invalidate()
++        displayLink = nil
+         if let mapView = mapView, let polyline = polyline {
+             mapView.remove(polyline)
+         }
+diff --git a/ios/overlays/PolylineViewModule.swift b/ios/overlays/PolylineViewModule.swift
+index eb3aa9c81597d8bde7de8aa29fe98fc84af18a03..14c0efa6d9b2306b1e5e823564ccce0a4868af5d 100644
+--- a/ios/overlays/PolylineViewModule.swift
++++ b/ios/overlays/PolylineViewModule.swift
+@@ -30,6 +30,22 @@ public class PolylineViewModule: Module {
+             Prop("simplificationTolerance") { (view: PolylineView, tolerance: Double) in
+                 view.setSimplificationTolerance(tolerance)
+             }
++
++            Prop("animationTime") { (view: PolylineView, value: Double) in
++                view.setAnimationTime(value)
++            }
++
++            Prop("animationStart") { (view: PolylineView, value: Double) in
++                view.setAnimationStart(value)
++            }
++
++            Prop("animationEnd") { (view: PolylineView, value: Double) in
++                view.setAnimationEnd(value)
++            }
++
++            Prop("animationPlaying") { (view: PolylineView, value: Bool) in
++                view.setAnimationPlaying(value)
++            }
+             
+             OnViewDidUpdateProps { (view: PolylineView) in
+                 // 属性更新完成后，如果还没连接地图，尝试连接

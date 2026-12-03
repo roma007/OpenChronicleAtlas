@@ -17,13 +17,12 @@ import {
   routeStyleForSegmentType,
   sampleRouteAt,
   territoryVisualStyle,
-  trailPath,
   wgs84ToGcj02,
   type AtlasEvent,
 } from '@atlas/shared';
-import { Circle, MapType, MapView, Marker, Polygon, Polyline, type MapViewRef } from 'expo-gaode-map';
+import { MapType, MapView, Marker, Polygon, Polyline, type MapViewRef } from 'expo-gaode-map';
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
+import { AppState, Platform, StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 import { colors, labelPalette, metersPerPixel, radii, withAlpha } from '../../theme';
 import { AnimatedPressable } from '../common/AnimatedPressable';
@@ -33,14 +32,25 @@ import { MapSettingsSheet } from './MapSettingsSheet';
 import {
   ActivePulse,
   ArrivalRipples,
-  RouteFlow,
-  RouteHeadPings,
   type ArrivalRippleSpec,
   type MapPoint,
 } from './MapEffects';
+import { AnimatedRoutePolyline } from './AnimatedRoutePolyline';
+import { ActiveRouteLayer } from './ActiveRouteLayer';
+import { RouteSkiaOverlay, type RouteSkiaHandle, type SkiaRouteHead } from './RouteSkiaOverlay';
 
-const ROUTE_HEAD_MIN_ZOOM = 5;
+const ROUTE_HEAD_MIN_ZOOM = 0;
 const ROUTE_GHOST_MIN_ZOOM = 5;
+/** 线头小圆点最低缩放：和 Web 的 ROUTE_HEAD_MIN_ZOOM 对齐 */
+const HEAD_DOT_MIN_ZOOM = 5;
+/** 跟随镜头固定在这个层级：既有城市感，又能让原生瓦片/覆盖物保持 60fps。 */
+const FOLLOW_ZOOM = 8;
+/**
+ * 地图主体的重算节拍。路线主体、标签、据点只在粗时间上更新，
+ * 避免整棵覆盖物树跟着 30fps 重渲染；当前线路由 iOS 原生 MAPolyline
+ * 原地更新坐标（Android 用 ActiveRouteLayer 降级）。
+ */
+const ROUTE_COARSE_MS = 500;
 const ROUTE_LABEL_MIN_ZOOM = 6;
 const ROUTE_LABEL_PROGRESS = 0.45;
 const DEFENSE_TICK_INTERVAL_M = 24_000;
@@ -130,15 +140,15 @@ interface RouteShape {
   /** 路线起止时间（毫秒），用于把事件匹配到对应路线段 */
   startDate: number;
   endDate: number;
-  /** 是否属于当前事件（当前事件的线路必须压在所有普通图层之上） */
+  /** 已属于当前事件（当前事件的线路必须压在所有普通图层之上） */
   active: boolean;
+  /** 常驻线（苏区内部机动线等）没有推进过程 */
+  staticRoute: boolean;
+  /** 防御线没有推进方向，不画线头小圆点（与 Web 一致） */
+  defense: boolean;
   points: MapPoint[];
   /** 未尽之路：整条路线的淡墨虚线 */
   ghostPoints: MapPoint[];
-  /** 线头后方的光晕尾迹 */
-  trailPoints: MapPoint[];
-  /** 线头位置，路线走完或缩放过小时为 null */
-  headPoint: MapPoint | null;
   color: string;
   strokeWidth: number;
   opacity: number;
@@ -241,11 +251,23 @@ function eventFollowPoint(
 
 export function AtlasMap() {
   const mapRef = useRef<MapViewRef>(null);
+  const skiaOverlayRef = useRef<RouteSkiaHandle>(null);
+  const routeShapeCacheRef = useRef(
+    new Map<string, { signature: string; shape: RouteShape }>(),
+  );
+  // 未走之路是整条路线的静态虚线，缓存转换后的坐标，避免每帧为所有路线重建
+  const ghostCacheRef = useRef(new Map<string, MapPoint[]>());
   const [mapReady, setMapReady] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   const dataset = useAtlasStore((state) => state.dataset);
-  const currentTime = useAtlasStore((state) => state.currentTime);
+  // 主体只在 500ms 的粗节拍上重算；当前线路由原生折线逐帧更新。
+  // 暂停/拖动时间轴时用真实时间，保证拖动立即响应。
+  const currentTime = useAtlasStore((state) =>
+    state.playing
+      ? Math.floor(state.currentTime / ROUTE_COARSE_MS) * ROUTE_COARSE_MS
+      : state.currentTime,
+  );
   const playing = useAtlasStore((state) => state.playing);
   const activeEntityIds = useAtlasStore((state) => state.activeEntityIds);
   const filters = useAtlasStore((state) => state.filters);
@@ -603,6 +625,11 @@ export function AtlasMap() {
     [visibleEvents, currentTime],
   );
 
+  useEffect(() => {
+    routeShapeCacheRef.current.clear();
+    ghostCacheRef.current.clear();
+  }, [dataset]);
+
   const routeShapes = useMemo<RouteShape[]>(() => {
     if (!dataset) return [];
     // 与 Web 端一致：低缩放收细、近景加粗
@@ -649,29 +676,43 @@ export function AtlasMap() {
         const baseOpacity = isKmt
           ? Math.min(style.opacity, isDefense ? 0.65 : 0.6)
           : style.opacity;
-        // 播放时压暗已经走完的路线；非当前事件主体的线路整体退到背景
+        // 播放时压暗已经走完的路线；非当前事件主体的线路整体退到背景；
+        // 正在推进的主体也压暗一档，让发光线头与「走过之后」形成明暗对比
         const focused = Boolean(latest?.entityIds.includes(route.properties.entityId));
         const muted = Boolean(playing && latest && !focused);
+        const tracing = Boolean(playing && active && progress > 0.001 && progress < 0.999);
         const opacity =
           baseOpacity *
           (playing && progress >= 0.999 ? 0.32 : 1) *
-          (muted ? 0.35 : 1);
+          (muted ? 0.35 : 1) *
+          (tracing ? 0.6 : 1);
+
+        const signature = [
+          dataset.manifest.id,
+          Math.round(progress * 1000),
+          active ? 1 : 0,
+          muted ? 1 : 0,
+          playing ? 1 : 0,
+          zoom,
+          locale,
+        ].join('|');
+        const cached = routeShapeCacheRef.current.get(key);
+        if (cached?.signature === signature) return cached.shape;
 
         const points = partialPathAt(geometry, progress).map(toGcjPoint);
         if (points.length < 2) return null;
 
-        const ghostPoints =
-          progress < 0.999 && zoom >= ROUTE_GHOST_MIN_ZOOM
-            ? geometry.coordinates.map(toGcjPoint)
-            : [];
-        const trailPoints =
-          !isDefense && zoom >= ROUTE_HEAD_MIN_ZOOM && progress > 0.01 && progress < 0.999
-            ? trailPath(geometry, progress).map(toGcjPoint)
-            : [];
-        const headSample =
-          !isDefense && zoom >= ROUTE_HEAD_MIN_ZOOM && progress > 0.01 && progress < 0.999
-            ? sampleRouteAt(geometry, geometry.totalLength * progress)
-            : null;
+        // 未尽之路是整条路线，坐标与时间无关，缓存起来避免每个节拍重复转换
+        let ghostPoints: MapPoint[] = [];
+        if (progress < 0.999 && zoom >= ROUTE_GHOST_MIN_ZOOM) {
+          const cachedGhost = ghostCacheRef.current.get(key);
+          if (cachedGhost) {
+            ghostPoints = cachedGhost;
+          } else {
+            ghostPoints = geometry.coordinates.map(toGcjPoint);
+            ghostCacheRef.current.set(key, ghostPoints);
+          }
+        }
 
         const label = route.properties.label
           ? {
@@ -728,7 +769,7 @@ export function AtlasMap() {
           }
         }
 
-        return {
+        const shape: RouteShape = {
           key,
           entityId: route.properties.entityId,
           order: route.properties.order,
@@ -736,10 +777,10 @@ export function AtlasMap() {
           startDate: parseDateString(route.properties.startDate),
           endDate: parseDateString(route.properties.endDate),
           active,
+          staticRoute: route.properties.extensions?.static === true,
+          defense: isDefense,
           points,
           ghostPoints,
-          trailPoints,
-          headPoint: headSample ? toGcjPoint(headSample.point) : null,
           color,
           strokeWidth: weight * zoomScale,
           opacity,
@@ -749,6 +790,8 @@ export function AtlasMap() {
           ticks,
           strongpoints,
         };
+        routeShapeCacheRef.current.set(key, { signature, shape });
+        return shape;
       })
       .filter((shape): shape is RouteShape => shape !== null);
   }, [
@@ -780,20 +823,97 @@ export function AtlasMap() {
     return eventFollowPoint(latest, routeShapes);
   }, [latest, routeShapes]);
 
-  const headRings = useMemo(
-    () =>
-      routeShapes
-        .filter(
-          (shape) => shape.headPoint && shape.key !== followedRoute?.shape.key,
-        )
-        .map((shape) => ({
-          key: `head:${shape.key}`,
-          point: shape.headPoint!,
-          color: shape.color,
-          zIndex: shape.active ? 57 + ACTIVE_ROUTE_Z_BOOST : 57,
-        })),
-    [routeShapes, followedRoute],
-  );
+  // 需要发光推进的线路：当前事件路线 → 主实体主线 → 当前事件主体 → 离事件/视野最近的
+  // 正在行进线路。事件优先，确保金色拖尾跟当前事件；固定事件才回退主实体主线。
+  const glowRoutes = useMemo<RouteShape[]>(() => {
+    if (zoom < ROUTE_HEAD_MIN_ZOOM) return [];
+    const candidates = routeShapes.filter(
+      (shape) =>
+        !shape.staticRoute &&
+        shape.progress > 0.001 &&
+        shape.progress < 0.999 &&
+        shape.endDate > shape.startDate,
+    );
+    if (candidates.length === 0) return [];
+    // 事件优先：当前事件有匹配路线时，金色拖尾/线头跟着事件走；
+    // 只有固定事件（会议/根据地等）没有事件路线时，才回退到主实体主线。
+    // 代价是主实体主线会在多支部队之间跳，这是明确接受的取舍。
+    if (followedRoute) {
+      const followed = candidates.find(
+        (shape) => shape.key === followedRoute.shape.key,
+      );
+      return followed ? [followed] : [];
+    }
+    const primaryEntityId = dataset?.manifest.entities?.[0]?.id;
+    if (primaryEntityId) {
+      const primaryRoutes = candidates.filter(
+        (shape) => shape.entityId === primaryEntityId,
+      );
+      if (primaryRoutes.length > 0) {
+        // 没有事件路线时，主实体同一时间可能有多段（主线 + 佯动）；取最长的一段。
+        return [
+          primaryRoutes.reduce((longest, shape) =>
+            shape.geometry.totalLength > longest.geometry.totalLength
+              ? shape
+              : longest,
+          ),
+        ];
+      }
+    }
+    const active = candidates.find((shape) => shape.active);
+    if (active) return [active];
+
+    const center =
+      latest?.location ??
+      (mapView ? { lng: mapView.lng, lat: mapView.lat } : null);
+    if (!center) return [candidates[0]!];
+
+    const cosLat = Math.cos((center.lat * Math.PI) / 180);
+    let best = candidates[0]!;
+    let bestDistance = Infinity;
+    for (const shape of candidates) {
+      const sample = sampleRouteAt(
+        shape.geometry,
+        shape.geometry.totalLength * shape.progress,
+      );
+      if (!sample) continue;
+      const distance = Math.hypot(
+        (sample.point[0] - center.lng) * cosLat,
+        sample.point[1] - center.lat,
+      );
+      if (distance < bestDistance) {
+        bestDistance = distance;
+        best = shape;
+      }
+    }
+    return [best];
+  }, [routeShapes, zoom, followedRoute, dataset, latest, mapView]);
+
+  // 所有进行中路线的线头小圆点：只做投影和画点，不新增原生覆盖物。
+  // 当前事件路线由下面的金色线头/拖尾单独绘制，这里跳过避免双点。
+  const routeHeads = useMemo<SkiaRouteHead[]>(() => {
+    if (zoom < HEAD_DOT_MIN_ZOOM) return [];
+    const currentKey = glowRoutes[0]?.key;
+    const heads: SkiaRouteHead[] = [];
+    for (const shape of routeShapes) {
+      if (shape.defense || shape.staticRoute) continue;
+      if (shape.key === currentKey) continue;
+      if (shape.progress <= 0.01 || shape.progress >= 0.999) continue;
+      const sample = sampleRouteAt(
+        shape.geometry,
+        shape.geometry.totalLength * shape.progress,
+      );
+      if (!sample) continue;
+      const point = toGcjPoint(sample.point);
+      heads.push({
+        key: shape.key,
+        lng: point.longitude,
+        lat: point.latitude,
+        color: shape.color,
+      });
+    }
+    return heads;
+  }, [routeShapes, zoom, glowRoutes]);
 
   const activePoint = useMemo<MapPoint | null>(() => {
     if (!latest) return null;
@@ -815,6 +935,12 @@ export function AtlasMap() {
   useEffect(() => {
     activePointRef.current = activePoint;
   }, [activePoint]);
+
+  // 跟随镜头用细时间单独算目标点：地图主体每 500ms 才重算一次，
+  // 但相机必须逐帧平滑推进，否则镜头会跟着主体一起「一节一节」。
+  useEffect(() => {
+    followRouteRef.current = followedRoute?.shape ?? null;
+  }, [followedRoute]);
 
   useEffect(() => {
     if (!mapReady) return;
@@ -865,14 +991,98 @@ export function AtlasMap() {
     }
   }, [cinematicFollow, mapReady, setMapAngle]);
 
-  // 镜头循环：移动端用 100ms 定时器调用原生 moveCamera，避免 RN 每帧重渲染
+  // 仅巡游：用一次长原生动画转 90°，结束后再续下一段。
+  // 高频 moveCamera 会受 JS→原生桥限制，实测 25fps 命令也只能得到约 8fps 的相机更新；
+  // 长动画交给 CoreAnimation 插值，桥调用降到每 18–60 秒一次。
   useEffect(() => {
-    if (!mapReady || (!cinematicFollow && !cinematicOrbit)) return;
+    if (!mapReady || !cinematicOrbit || cinematicFollow || reducedMotion) return;
+    let cancelled = false;
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    const speed = ORBIT_DEG_PER_SECOND[cinematicOrbitSpeed] ?? ORBIT_DEG_PER_SECOND.medium;
+    const chunk = 90;
+    const durationMs = Math.max(2_000, (chunk / speed) * 1000);
+    let nextBearing = cameraRef.current.bearing;
+
+    const run = () => {
+      if (cancelled) return;
+      const map = mapRef.current;
+      if (!map) return;
+      if (AppState.currentState !== 'active') {
+        timer = setTimeout(run, 1_000);
+        return;
+      }
+      const target = (nextBearing + chunk) % 360;
+      nextBearing = target;
+      cameraRef.current = { bearing: target, tilt: cameraRef.current.tilt };
+      void map.moveCamera(
+        { bearing: target, tilt: cameraRef.current.tilt },
+        durationMs,
+      );
+      timer = setTimeout(run, durationMs);
+    };
+
+    const start = async () => {
+      const map = mapRef.current;
+      if (!map) return;
+      try {
+        const camera = await map.getCameraPosition();
+        if (cancelled) return;
+        nextBearing = camera.bearing ?? cameraRef.current.bearing;
+        cameraRef.current = {
+          bearing: nextBearing,
+          tilt: camera.tilt ?? cameraRef.current.tilt,
+        };
+      } catch {
+        // 取不到相机时沿用当前记录
+      }
+      run();
+    };
+
+    void start();
+
+    return () => {
+      cancelled = true;
+      if (timer) clearTimeout(timer);
+      const map = mapRef.current;
+      if (map) {
+        void map
+          .getCameraPosition()
+          .then((camera) => {
+            cameraRef.current = {
+              bearing: camera.bearing ?? cameraRef.current.bearing,
+              tilt: camera.tilt ?? cameraRef.current.tilt,
+            };
+            void map.moveCamera(
+              {
+                bearing: cameraRef.current.bearing,
+                tilt: cameraRef.current.tilt,
+              },
+              0,
+            );
+          })
+          .catch(() => {});
+      }
+    };
+  }, [
+    mapReady,
+    cinematicOrbit,
+    cinematicFollow,
+    cinematicOrbitSpeed,
+    reducedMotion,
+  ]);
+
+  // 跟随循环：仅跟随 100ms；跟随+巡游改为 200ms 命令 + 260ms 原生补间，
+  // 避免 40ms 高频命令被桥合并成一顿一顿的相机跳步。
+  useEffect(() => {
+    if (!mapReady || !cinematicFollow) return;
     let cancelled = false;
     let last = Date.now();
+    const commandMs = cinematicOrbit ? 200 : 100;
+    const animationMs = commandMs + 60;
 
     const tick = () => {
       if (cancelled) return;
+      if (AppState.currentState !== 'active') return;
       const now = Date.now();
       const delta = Math.max(0.04, (now - last) / 1000);
       last = now;
@@ -891,44 +1101,43 @@ export function AtlasMap() {
       if (cinematicFollow && !state.playing) {
         // 暂停时只保留巡游，不移动中心
       } else if (cinematicFollow) {
-        const target = activePointRef.current;
+        let target = activePointRef.current;
+        const shape = followRouteRef.current;
+        if (shape) {
+          const span = shape.endDate - shape.startDate;
+          const fine =
+            shape.staticRoute || span <= 0
+              ? 1
+              : Math.min(1, Math.max(0, (state.currentTime - shape.startDate) / span));
+          const sample = sampleRouteAt(shape.geometry, shape.geometry.totalLength * fine);
+          if (sample) target = toGcjPoint(sample.point);
+        }
         if (target) {
-          if (cameraBusyRef.current) return;
-          cameraBusyRef.current = true;
-          void mapRef.current
-            ?.moveCamera(
-              {
-                target,
-                bearing: cameraRef.current.bearing,
-                tilt: cameraRef.current.tilt,
-              },
-              0,
-            )
-            .finally(() => {
-              cameraBusyRef.current = false;
-            });
+          void mapRef.current?.moveCamera(
+            {
+              target,
+              zoom: FOLLOW_ZOOM,
+              bearing: cameraRef.current.bearing,
+              tilt: cameraRef.current.tilt,
+            },
+            animationMs,
+          );
           return;
         }
       }
 
       if (cinematicOrbit && !reducedMotion) {
-        if (cameraBusyRef.current) return;
-        cameraBusyRef.current = true;
-        void mapRef.current
-          ?.moveCamera(
-            {
-              bearing: cameraRef.current.bearing,
-              tilt: cameraRef.current.tilt,
-            },
-            0,
-          )
-          .finally(() => {
-            cameraBusyRef.current = false;
-          });
+        void mapRef.current?.moveCamera(
+          {
+            bearing: cameraRef.current.bearing,
+            tilt: cameraRef.current.tilt,
+          },
+          animationMs,
+        );
       }
     };
 
-    const timer = setInterval(tick, 100);
+    const timer = setInterval(tick, commandMs);
     return () => {
       cancelled = true;
       clearInterval(timer);
@@ -948,9 +1157,9 @@ export function AtlasMap() {
     tilt: mapAngle.pitch,
   });
   const activePointRef = useRef<MapPoint | null>(null);
+  const followRouteRef = useRef<RouteShape | null>(null);
   const cinematicHoldUntilRef = useRef(0);
   const lastCinematicEventRef = useRef<string | null>(null);
-  const cameraBusyRef = useRef(false);
   const lastViewSyncRef = useRef(0);
   const onMapLayout = useCallback((event: LayoutChangeEvent) => {
     const { width, height } = event.nativeEvent.layout;
@@ -1193,6 +1402,16 @@ export function AtlasMap() {
 
   if (!dataset) return null;
 
+  // 播放时不再需要隐藏地图/时间轴细节：线路由原生 CADisplayLink 独立绘制，
+  // JS 线程即使被重渲染阻塞，也不会影响线路的 60fps。
+  const detailTerritoryPolygons = territoryPolygons;
+  const detailTerritoryLabels = territoryLabels;
+  const detailAdminPolygons = adminPolygons;
+  const detailProvinceLabels = provinceLabels;
+  const detailMarkerGroups = markerGroups;
+  const detailRouteLabels = visibleRouteLabels;
+  const detailRegionLabels = visibleRegionLabels;
+
   const initial = toGcj(
     dataset.manifest.defaultView.center[0],
     dataset.manifest.defaultView.center[1],
@@ -1222,12 +1441,15 @@ export function AtlasMap() {
         tiltGesturesEnabled={!cinematicActive}
         customMapStyle={styleId ? { styleId } : undefined}
         onLoad={() => setMapReady(true)}
+        onCameraMove={() => skiaOverlayRef.current?.requestProjection()}
+        cameraEventThrottleMs={80}
         onMapPress={() => {
           stopCinematic();
           selectEvent(null);
           selectRoute(null);
         }}
         onCameraIdle={(event) => {
+          skiaOverlayRef.current?.requestProjection();
           const camera = event.nativeEvent.cameraPosition;
           if (!camera.target) return;
           cameraRef.current = {
@@ -1255,7 +1477,7 @@ export function AtlasMap() {
           );
         }}
       >
-        {territoryPolygons.map((polygon) => (
+        {detailTerritoryPolygons.map((polygon) => (
           <Polygon
             key={polygon.key}
             points={polygon.points}
@@ -1279,7 +1501,7 @@ export function AtlasMap() {
             />
           ))}
 
-        {territoryLabels.map((label) => {
+        {detailTerritoryLabels.map((label) => {
           const palette = labelPalette(label.color);
           return (
             <Marker
@@ -1310,7 +1532,7 @@ export function AtlasMap() {
           );
         })}
 
-        {adminPolygons.map((polygon) => (
+        {detailAdminPolygons.map((polygon) => (
           <Polygon
             key={polygon.key}
             points={polygon.points}
@@ -1324,10 +1546,13 @@ export function AtlasMap() {
         {routeShapes.map((shape) => {
           // 当前事件的线路整体抬高，避免被路线番号牌、其它事件圆点遮挡
           const z = (base: number) => base + (shape.active ? ACTIVE_ROUTE_Z_BOOST : 0);
+          // 当前发光线路的「未走/已走/彗星」由 deck.gl 的 WebView 绘制，
+          // 原生这一层要隐藏，否则 500ms 粗节拍的线尾会露出来继续顿。
+          const webRendered = glowRoutes[0]?.key === shape.key;
           return (
             <Fragment key={shape.key}>
               {/* 未尽之路：整条路线先铺一层淡墨虚线，已走部分由实线盖上去 */}
-              {shape.ghostPoints.length >= 2 ? (
+              {!webRendered && shape.ghostPoints.length >= 2 ? (
                 <Polyline
                   points={shape.ghostPoints}
                   strokeColor={withAlpha(shape.color, 0.2)}
@@ -1337,7 +1562,7 @@ export function AtlasMap() {
                 />
               ) : null}
 
-              {shape.active ? (
+              {!webRendered && shape.active ? (
                 <Polyline
                   points={shape.points}
                   strokeColor={colors.parchment}
@@ -1346,7 +1571,7 @@ export function AtlasMap() {
                 />
               ) : null}
 
-              {followedRoute?.shape.key === shape.key ? (
+              {!webRendered && followedRoute?.shape.key === shape.key ? (
                 <Polyline
                   points={shape.points}
                   strokeColor={withAlpha(shape.color, 0.16)}
@@ -1355,36 +1580,16 @@ export function AtlasMap() {
                 />
               ) : null}
 
-              <Polyline
-                points={shape.points}
-                strokeColor={withAlpha(shape.color, shape.opacity)}
-                strokeWidth={shape.strokeWidth}
-                dotted={shape.dotted}
-                zIndex={z(50)}
-                onPolylinePress={() =>
-                  selectRoute({ entityId: shape.entityId, order: shape.order })
-                }
-              />
-
-              {/* 线头尾迹：一段逐渐收窄的光晕，跟着推进位置走 */}
-              {shape.trailPoints.length >= 2 ? (
+              {!webRendered ? (
                 <Polyline
-                  points={shape.trailPoints}
-                  strokeColor={withAlpha(shape.color, 0.28)}
-                  strokeWidth={shape.strokeWidth + 4}
-                  zIndex={z(56)}
-                />
-              ) : null}
-
-              {/* 线头：笔尖光点，扩散环由 RouteHeadPings 统一驱动 */}
-              {shape.headPoint ? (
-                <Circle
-                  center={shape.headPoint}
-                  radius={3.5 * metersPerPixel(shape.headPoint.latitude, zoom)}
-                  strokeWidth={1.5}
-                  strokeColor={colors.parchment}
-                  fillColor={shape.color}
-                  zIndex={z(58)}
+                  points={shape.points}
+                  strokeColor={withAlpha(shape.color, shape.opacity)}
+                  strokeWidth={shape.strokeWidth}
+                  dotted={shape.dotted}
+                  zIndex={z(50)}
+                  onPolylinePress={() =>
+                    selectRoute({ entityId: shape.entityId, order: shape.order })
+                  }
                 />
               ) : null}
 
@@ -1420,20 +1625,12 @@ export function AtlasMap() {
           );
         })}
 
-        <RouteHeadPings rings={headRings} zoom={zoom} />
-
-        {followedRoute ? (
-          <RouteFlow
-            geometry={followedRoute.shape.geometry}
-            progress={followedRoute.shape.progress}
-            color={followedRoute.shape.color}
-            zoom={zoom}
-            enabled={!reducedMotion}
-            zIndex={
-              followedRoute.shape.active ? 60 + ACTIVE_ROUTE_Z_BOOST : 60
-            }
-          />
-        ) : null}
+        {/* 当前线路：iOS 用原生 setPolylineWithCoordinates 逐帧更新；Android 降级 */}
+        {Platform.OS === 'ios' ? (
+          <AnimatedRoutePolyline route={glowRoutes[0] ?? null} />
+        ) : (
+          <ActiveRouteLayer route={glowRoutes[0] ?? null} zoom={zoom} />
+        )}
 
         {selectedShape && selectedShape.points.length >= 2 ? (
           <>
@@ -1452,7 +1649,7 @@ export function AtlasMap() {
           </>
         ) : null}
 
-        {visibleRouteLabels.map((label) => {
+        {detailRouteLabels.map((label) => {
           const palette = labelPalette(label.color);
           return (
             <Marker
@@ -1475,7 +1672,7 @@ export function AtlasMap() {
           );
         })}
 
-        {provinceLabels.map((province) => (
+        {detailProvinceLabels.map((province) => (
           <Marker
             key={province.key}
             position={province.point}
@@ -1489,7 +1686,7 @@ export function AtlasMap() {
           </Marker>
         ))}
 
-        {visibleRegionLabels.map((region) => (
+        {detailRegionLabels.map((region) => (
           <Marker
             key={`region:${region.id}`}
             position={region.point}
@@ -1519,10 +1716,15 @@ export function AtlasMap() {
           </Marker>
         ))}
 
-        <ActivePulse point={activePoint} color={activeColor} zoom={zoom} />
+        <ActivePulse
+          point={activePoint}
+          color={activeColor}
+          zoom={zoom}
+          animated={playing}
+        />
         <ArrivalRipples ripples={arrivals} zoom={zoom} onDone={removeArrival} />
 
-        {markerGroups.map((group) => {
+        {detailMarkerGroups.map((group) => {
           const visible = group.events.filter((event) => eventStart(event) <= currentTime);
           if (visible.length === 0) return null;
 
@@ -1560,7 +1762,7 @@ export function AtlasMap() {
               // 锚点落在圆点中心：圆点与涟漪同心，标签向上展开。
               anchor={{ x: 0.5, y: dotCenter / markerHeight }}
               centerOffset={{ x: 0, y: markerHeight / 2 - dotCenter }}
-              cacheKey={`${group.key}:${latestVisible.id}:${active ? 1 : 0}:${showLabel ? 1 : 0}:${count}:${Math.round(markerPoint.latitude * 1000)}:${Math.round(markerPoint.longitude * 1000)}`}
+              cacheKey={`${group.key}:${latestVisible.id}:${active ? 1 : 0}:${showLabel ? 1 : 0}:${count}`}
               zIndex={active ? ACTIVE_EVENT_Z : 100}
               onMarkerPress={() => {
                 pause();
@@ -1627,6 +1829,14 @@ export function AtlasMap() {
           );
         })}
       </MapView>
+
+      <RouteSkiaOverlay
+        ref={skiaOverlayRef}
+        mapRef={mapRef}
+        mapSize={mapSize}
+        route={glowRoutes[0] ?? null}
+        heads={routeHeads}
+      />
 
       <AnimatedPressable
         style={styles.mapSettingsButton}

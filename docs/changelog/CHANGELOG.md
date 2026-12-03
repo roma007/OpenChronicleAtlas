@@ -3,6 +3,138 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.298] - 2026-12-01
+
+### Fixed
+- **移动端地图发热**：暂停时 `RouteHeadPings`、`RouteFlow`、`ActivePulse` 仍在以 50ms
+  周期更新原生覆盖物，导致地图每秒重绘约 14–15 次。改为共享 100ms 地图时钟，
+  暂停时停止流光与线头扩散环、呼吸环改为静态；播放推进从 30fps 降到 10fps。
+- 路线形状按进度/主体/缩放缓存，已完成路线不再每帧重算；事件 Marker 的 `cacheKey`
+  去掉移动坐标，避免播放时反复重建；App 进入后台时停止镜头循环。
+- 实测暂停状态 React 提交从 69–76 次/5 秒降到 0，播放时约 25 次/5 秒。
+  诊断与修复记录见 `docs/plans/2026-11-30-mobile-map-animation-performance.md`。
+- **移动端巡游顺滑度**：实测 25fps 高频 `moveCamera` 仍只能得到约 8fps 的相机更新，
+  桥调用会被原生侧合并。巡游改为**一次 90° 原生长动画**（慢/中/快分别约 60/30/18 秒一段），
+  段与段之间直接续下一段，桥调用降到每段一次。
+  跟随+巡游组合改为 200ms 命令 + 260ms 原生补间，避免 40ms 高频跳步；
+  代价是段边界与组合模式仍需真机确认。
+
+### Changed
+- **iOS 地图改用 deck.gl TripsLayer 全屏 WebView**：直接复用
+  <https://deck.gl/examples/trips-layer/> 的线路效果——亮头 + 长尾 + `fadeTrail`
+  逐渐消失。整条路线交给 `TripsLayer`，由 WebView 内的
+  `requestAnimationFrame` 原生推进，RN 只每 200ms 注入一次目标时间。
+  - 新增 `DeckMap.tsx`（deck.gl 页面 + RN 桥）与 `AtlasMap.ios.tsx`
+    （iOS 解析为 DeckMap）；Android 继续使用原生高德 `AtlasMap.tsx`。
+  - 底图使用高德卫星栅格瓦片（GCJ-02，与前端转换后的路线坐标对齐），
+    并按 deck.gl 官方示例压暗，让金色线路更突出。
+  - deck.gl 的 UMD 源码作为本地资源打包（`assets/vendor/deckgl.min.deckjs`），
+    运行时写入缓存目录，用 `file://` 的 HTML + 独立 `.js` 加载，不依赖外部 CDN。
+    高德栅格瓦片是唯一的网络请求（国内可直连）。
+  - 不能把 deck.gl 直接内联进 HTML：源码里的 `<!--` 会触发 HTML 的
+    script-data 转义，导致脚本被吞掉；改为独立 `.js` 文件用 `<script src>` 加载。
+  - 新增依赖 `@expo/dom-webview`、`expo-asset`、`expo-file-system`。
+  - `metro.config.js` 的 `assetExts` 增加 `deckjs`。
+- **“怎么改都看不出变化”的两个真正原因**（已在本次修复）：
+  - `ROUTE_HEAD_MIN_ZOOM` 原为 5，而默认全国视角约 zoom 4，所有线路层从未启用；
+  - RN 向 WebView 注入 `setTime({...})` 时传的是对象，而页面内用
+    `JSON.parse(json)` 解析，异常被 `try/catch` 吞掉，导致时间永远是 0、
+    没有任何线路处于“行进中”。改为 `init/setTime` 同时接受对象与字符串。
+- 播放时线路完全在 WebView 内逐帧推进，不依赖 RN JS 线程；
+  时间轴 5Hz 重渲染不会再把线路拖到 3–20fps。
+- **需要重新编译 iOS dev client**（新增 `@expo/dom-webview` 原生依赖）。
+- **疆域填充与标签已用 deck.gl 补上**：
+  - `GeoJsonLayer` 画疆域面（含抗日战争的历史省界），`TextLayer` 画疆域名、
+    省名、县/市/地点名；按时间、缩放、主体筛选过滤，并按天/缩放/筛选缓存图层，
+    避免每帧重建。
+  - 疆域与地名坐标在前端统一转 GCJ-02，与高德卫星瓦片对齐。
+  - `TextLayer` 必须显式 `characterSet: 'auto'` 并用 `fontSettings.sdf: false`；
+    否则中文只画出纸笺底、没有文字（SDF 图集对 CJK 会出空白）。
+- **路线/事件按时间显示**：修正 deck.gl 路线层一开始就画出全部路线的问题。
+  现在与 Web/原生一致：未来路线隐藏；已出发的只画已走部分；未走完的整条路线
+  只在地图放大到 5 级后以淡墨虚线作「未尽之路」。事件圆点/标签也只显示
+  `date ≤ 当前时间` 的事件（首帧 `t=0` 曾把所有历史事件都画出来）。
+- **deck.gl 版本测试**：9.4.2（最新稳定）需要显式 `canvas` + 宽高才能在
+  WKWebView 里拿到尺寸；修复后可用，但模拟器播放帧率 **30–44fps**，低于
+  9.0.0-beta.10 的 **55–57fps**。结论：**版本不是瓶颈**，已退回 beta 版本。
+- **底图管线 A/B/C 受控实验（同一模拟器 / 同一 WKWebView）**：
+  - A1 MapLibre 完整 dark 矢量 + 996 条示例 trip + 纽约 zoom13/pitch45：**58fps**；
+  - A2 Carto 栅格 + 同一数据/视点：**57fps**；
+  - A3 MapLibre 完整 dark 矢量 + 长征 130 条 + 全国 zoom4：**7fps**；
+  - A4 高德栅格 + 同一数据/视点：**61fps**；
+  - A5 同 A3 但 zoom8/pitch45：**61fps**。
+  结论：**不是 WebView、数据或 deck.gl 版本**；唯一灾难是「全国视角 + 完整矢量样式」，
+  因为低 zoom 仍要排道路/双语标签/POI。
+- **A-minimal 试验与回退（iOS）**：新增 `assets/vendor/maplibre-gl.maplibre`,
+  `maplibre-gl.mcss`, `minimal-style.json`，试过
+  **MapLibre 极简深色矢量底图（WGS84）+ deck.gl `MapboxOverlay`**。
+  低 zoom 只保留陆地/水系/边界/省名，zoom≥10 才加道路，zoom≥13 才加 3D 建筑；
+  坐标改 WGS84；初版在 zoom8 山区只有 **33fps**，定位到大面积
+  `landcover=wood` 填充是元凶，去掉后同位置 **55fps**；跟随相机改为 25Hz 后
+  稳态约 **37–39fps**；全国约 53–59fps。
+  **最终未采用**：观感与交互仍不如原生高德，且跟随场景无法稳定 60fps。
+  DeckMap/MapLibre 代码与资源已移到临时备份，不随应用发布。
+- **iOS 恢复原生高德（最终方案）**：删除 `AtlasMap.ios.tsx` 的 DeckMap 覆盖，
+  iOS 重新使用 `AtlasMap.tsx`；`ios/Podfile.lock` 已包含
+  **ExpoGaodeMap 2.3.2 + AMap3DMap 11.2.000**，与 Android/Web 同一高德底图。
+  `App.tsx` 恢复直接使用 `ExpoGaodeMapModule` 的隐私流程。
+  注意：AMap iOS framework 是 device-only（`LC_VERSION_MIN_IPHONEOS`），
+  模拟器不能验证原生地图，必须在真机测试。
+- **iOS 原生线路**：`AtlasMap.tsx` 在 iOS 走 `AnimatedRoutePolyline`
+  （原生 `MAPolyline` + `animationTime`，内部 CADisplayLink 逐帧更新）；
+  Android 走 `ActiveRouteLayer` 降级。Web 端的金色拖尾/粒子仍由
+  `apps/web/src/map/webgl-effects.ts` 的 WebGL 点精灵绘制，原生端后续需要
+  Skia/原生自定义图层补齐。
+- **Skia 金色拖尾 POC（2026-12-03）**：新增
+  `apps/mobile/src/components/map/RouteSkiaOverlay.tsx` 与
+  `skia-projection.ts`，用高德 `getLatLng` 在 4 个屏幕采样点反推单应矩阵，
+  在原生地图上叠加金色柔光/拖尾/线头/3 个漂移粒子；真机 zoom8/pitch45 已对齐。
+  新增 `@shopify/react-native-skia@2.14.0` + `react-native-reanimated@4.7.1`
+  + `react-native-worklets@0.13.2`。拖尾 Path、线头、粒子均用 Reanimated
+  在 UI 线程驱动；实测全国 **59fps**、zoom8 **55–60fps**、跟随 zoom8
+  **57–60fps**。跟随高 zoom 曾掉到 **26fps**，已通过 `FOLLOW_ZOOM=8`
+  强制拉回；调试 FPS 读数已移除。新增深链 `play=1` / `follow=1`
+  便于测试与分享。
+- **金色拖尾改为事件优先（2026-12-03）**：`glowRoutes` 先取 `followedRoute`
+  （当前事件匹配路线），只有固定事件/无事件路线时才回退主实体主线。
+  金色拖尾/线头现在始终跟当前事件；代价是主线会在多支部队/多段之间跳，
+  这是明确接受的取舍。真机验证：
+  - 1934-11-20 当前事件「红二十五军长征出发」→ 金色拖尾在信阳—桐柏的
+    红二十五军路线（不再跑到中央红军）；
+  - 1935-06-10 当前事件「中央红军突破芦山、宝兴防线」→ 金色拖尾在
+    天全—宝兴的中央红军路线。
+- **所有路线线头小圆点（2026-12-03）**：Web 端每条进行中路线都有线头小圆点，
+  移动端此前只有当前事件路线的金色线头。现由 Skia overlay 批量绘制所有
+  进行中路线（zoom≥5、非防御线、进度 0.01–0.999）的线头点，按实体颜色合并
+  Path，不新增原生 View；当前事件路线仍保留金色线头/拖尾，不重复画小点。
+  真机 zoom6/8 已验证其它路线线头点出现。
+- **性能修复（重大）**：播放时不再按“模拟日期”重建全部图层。此前三国专题缓存每秒失效
+  **129–599 次**，导致疆域/已走路线/标签每帧重建；现在静态层按可见集合签名缓存、
+  已走路段 2.5Hz、当前事件纸笺 10Hz。模拟器实测从 **6–10fps 回到 55–57fps**。
+- **TripsLayer 改为一条图层承载所有进行中路线**：时间戳改成绝对时间轴毫秒，数据静态，
+  每帧只更新 `currentTime`；拖尾按屏幕约 140px 换算成 1–60 天的时间窗，接近官方示例
+  “多条线一起跑”的效果，同时避免每帧重传几何。
+- 跟随时镜头自动平滑拉到 **zoom 8、pitch 45°**，标签改用 `billboard` 保持正视。
+- 已走路线实线降到 30 透明度，未尽之路不再绘制，避免和彗星抢视觉。
+- **事件纸笺、番号牌、跟随镜头、底图切换**：
+  - 事件：当前事件始终显示两行纸笺（主体 + 事件名），激活点带圆环并跟随线头；
+    暂停时按重要度/缩放显示各主体最新一条事件，避免刷屏。
+  - 番号牌：`zoom ≥ 6` 且该段路线已走过 45% 时显示，当前线路优先；
+    长征等带 `label` 的路线生效。
+  - 跟随：新增「跟随」按钮，开启后播放时相机按细时间平滑跟随当前事件/线头，
+    按钮显示「跟随中」。
+  - 底图：新增「标准 / 影像」按钮，直接切换高德标准/卫星底图。
+
+### 验证
+- iOS 模拟器（iPhone Duo / iOS 27.2）实机 WebView 内 deck.gl TripsLayer
+  稳定 61fps，金色线路随播放推进并逐渐淡出。
+- 真机 iPhone XS Max 已验证：deck.gl 从本地打包资源加载，卫星底图、路线、
+  事件点与金色线头均正常渲染。
+- 模拟器已验证「三国」疆域填充（魏/汉/吴）与「抗日战争」省界、省名、
+  直辖市地名标签；「三国」事件纸笺与暂停标签、「长征」番号牌、跟随相机、
+  标准/影像底图切换。
+- `pnpm typecheck`、`pnpm lint` 通过。
+
 ## [v1.0.297] - 2026-11-30
 
 ### Changed

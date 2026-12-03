@@ -3,6 +3,8 @@ import { useEffect, useMemo } from 'react';
 import { useAtlasStore } from '../stores/useAtlasStore';
 
 const now = () => globalThis.performance?.now?.() ?? Date.now();
+/** 历史地图播放推进：33ms（约 30fps），保证路线线头连续；暂停时不会运行。 */
+const PLAYBACK_FRAME_MS = 33;
 
 export function usePlayback() {
   const playing = useAtlasStore((state) => state.playing);
@@ -24,32 +26,20 @@ export function usePlayback() {
   useEffect(() => {
     if (!playing || !timeline) return;
 
-    let frame = 0;
     let last = now();
-    let accumulated = 0;
-
-    const tick = () => {
+    const timer = setInterval(() => {
       const current = now();
-      accumulated += current - last;
+      const elapsed = current - last;
       last = current;
 
-      if (accumulated >= 33) {
-        const state = useAtlasStore.getState();
-        const step = advancePlayback(state.currentTime, accumulated, timeline, state.speed, {
-          anchors,
-        });
-        accumulated = 0;
-        state.setCurrentTime(step.time);
-        if (step.ended) {
-          state.pause();
-          return;
-        }
-      }
+      const state = useAtlasStore.getState();
+      const step = advancePlayback(state.currentTime, elapsed, timeline, state.speed, {
+        anchors,
+      });
+      state.setCurrentTime(step.time);
+      if (step.ended) state.pause();
+    }, PLAYBACK_FRAME_MS);
 
-      frame = requestAnimationFrame(tick);
-    };
-
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
+    return () => clearInterval(timer);
   }, [playing, speed, timeline, anchors]);
 }

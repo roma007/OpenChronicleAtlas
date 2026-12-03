@@ -24,7 +24,7 @@ import { useI18n } from '../hooks/useI18n';
 type Props = NativeStackScreenProps<RootStackParamList, 'Atlas'>;
 
 export function AtlasScreen({ route, navigation }: Props) {
-  const { atlasId, t: initialTime, event: eventId, share } = route.params;
+  const { atlasId, t: initialTime, event: eventId, share, play: autoPlay, follow: autoFollow } = route.params;
   const insets = useSafeAreaInsets();
 
   const dataset = useAtlasStore((state) => state.dataset);
@@ -34,6 +34,8 @@ export function AtlasScreen({ route, navigation }: Props) {
   const setCurrentTime = useAtlasStore((state) => state.setCurrentTime);
   const selectEvent = useAtlasStore((state) => state.selectEvent);
   const pause = useAtlasStore((state) => state.pause);
+  const play = useAtlasStore((state) => state.play);
+  const setCinematicFollow = useAtlasStore((state) => state.setCinematicFollow);
   const fromCache = useAtlasStore((state) => state.fromCache);
   const setLocale = useAtlasStore((state) => state.setLocale);
   const setActiveEntities = useAtlasStore((state) => state.setActiveEntities);
@@ -60,7 +62,9 @@ export function AtlasScreen({ route, navigation }: Props) {
     if (!dataset || appliedRef.current) return;
     appliedRef.current = true;
 
-    pause();
+    if (autoPlay) play();
+    else pause();
+    if (autoFollow) setCinematicFollow(true);
     if (share?.locale) setLocale(share.locale);
     if (share?.regionLabels !== undefined) setShowRegionLabels(share.regionLabels);
     if (share?.adminBoundaries !== undefined) setShowAdminBoundaries(share.adminBoundaries);
@@ -102,6 +106,10 @@ export function AtlasScreen({ route, navigation }: Props) {
     eventId,
     share,
     pause,
+    play,
+    setCinematicFollow,
+    autoPlay,
+    autoFollow,
     setLocale,
     setActiveEntities,
     setFilters,
