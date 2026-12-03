@@ -14,6 +14,8 @@ env:
   # 移动端只读远端数据；CI 没有 .env.local，必须在工作流里显式提供，
   # 否则打包出的 App 拿不到数据地址，首次启动即空白。
   EXPO_PUBLIC_DATA_BASE_URL: https://atlas.openapp.asia/data/atlases
+  # 分享链接与隐私外链的 Atlas Web 站点（官网是 www.openapp.asia，不是这个用途）。
+  EXPO_PUBLIC_SITE_URL: https://atlas.openapp.asia
 
 concurrency:
   group: installers-${{ github.ref }}

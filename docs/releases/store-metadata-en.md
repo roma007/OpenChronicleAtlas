@@ -112,7 +112,7 @@ Google Play 无关键词字段，依靠标题、短描述和长描述覆盖上�
 | Price | Free | 已确定 |
 | Privacy Policy URL（正式） | `https://<domain>/privacy` | ⛔ 域名未定 |
 | Privacy Policy URL（当前临时） | `https://open-chronicle-atlas-mengfeng007-7858.vercel.app/privacy` | 据 M19 记录已部署，**待复验**；`*.vercel.app` 在中国大陆可能不可达，不建议作为正式提审地址 |
-| Support URL | `https://github.com/roma007/OpenChronicleAtlas` | 可用 |
+| Support URL | `https://www.openapp.asia/products/openchronicle-atlas/` | 可用 |
 | Marketing URL（可选） | `https://<domain>/about` | ⛔ 域名未定 |
 | Copyright | `2026 OpenChronicle Atlas` | 待用户确认著作权主体 |
 | Age rating（建议） | Apple 4+ / Google Everyone（如问卷涉及战争/暴力描述，按实际上调） | 最终以内容分级问卷为准 |
@@ -154,7 +154,7 @@ Review note:
 > retained, each card is labelled “AI-generated illustration”, and the files carry a
 > `TC260:AIGC` implicit label in their metadata as required by GB 45438-2025. The covers are
 > used only as atlas entry artwork. Labelling policy:
-> https://github.com/roma007/OpenChronicleAtlas/blob/main/docs/guides/ai-content-labeling.md
+> https://www.openapp.asia/products/openchronicle-atlas/
 
 ---
 

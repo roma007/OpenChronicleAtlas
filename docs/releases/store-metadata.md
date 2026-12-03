@@ -17,7 +17,7 @@
 | 年龄分级 | 4+（无用户生成内容、无广告） |
 | 价格 | 免费 |
 | 隐私政策 URL | `https://<domain>/privacy` |
-| 支持 URL | `https://github.com/roma007/OpenChronicleAtlas` |
+| 支持 URL | `https://www.openapp.asia/products/openchronicle-atlas/` |
 
 ### 1.1 人工智能生成合成服务声明
 
@@ -34,7 +34,7 @@
 > 本应用不提供生成式 AI 服务。应用内 11 张专题封面为 AI 生成示意插画，不是史实图像；
 > 图片右下角保留「豆包 AI 生成」水印，专题卡片标注「AI 生成示意图」，文件元数据写入
 > GB 45438-2025 规定的 `TC260:AIGC` 隐式标识。封面仅用于专题入口展示。
-> 说明文档：https://github.com/roma007/OpenChronicleAtlas/blob/main/docs/guides/ai-content-labeling.md
+> 说明文档：https://www.openapp.asia/products/openchronicle-atlas/
 
 ## 2. 简介
 

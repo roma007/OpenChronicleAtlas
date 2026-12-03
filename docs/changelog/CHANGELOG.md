@@ -3,6 +3,20 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.300] - 2026-12-03
+
+### Changed
+- **去 GitHub、统一官网入口**（为项目转闭源做准备）：App「关于」的「项目仓库」改为
+  「官方网站」，指向 `https://www.openapp.asia/products/openchronicle-atlas/`；来源与许可改指向
+  `https://atlas.openapp.asia/data/atlases/ATTRIBUTION.md`；隐私第 6 节改为官网 + 邮箱联系；
+  Web 关于页移除 GitHub / Gitee，隐私页移除 GitHub Issues。App/Web 源码中已无
+  `github.com` / `gitee.com` 引用（第三方数据源署名除外）。
+- **站点地址去掉 Vercel 兜底**：`SITE_URL` 默认改为 `https://atlas.openapp.asia`
+  （分享落地页），CI 工作流补 `EXPO_PUBLIC_SITE_URL`，避免 CI 包回退到已弃用的 Vercel 地址。
+- **隐私文案与事实对齐**：第 5 节由「数据随应用内置」改为「从官方数据源加载并缓存到本机，
+  已浏览内容可离线查看」，`privacy.updated` 更新为 2026-12-03。
+- **商店材料去 GitHub**：`store-metadata*.md` 的支持 URL、AI 标识说明链接改为官网产品页。
+
 ## [v1.0.299] - 2026-12-03
 
 ### Fixed

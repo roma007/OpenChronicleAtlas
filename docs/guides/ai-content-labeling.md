@@ -100,7 +100,7 @@ pnpm validate:data
 > 本应用不提供生成式 AI 服务。应用内 11 张专题封面与 3 张事件配图为 AI 生成示意插画，
 > 已按《人工智能生成合成内容标识办法》与 GB 45438-2025 做显式标识（图片水印 + 界面角标）
 > 和隐式标识（XMP `TC260:AIGC`）。说明文档：
-> https://github.com/roma007/OpenChronicleAtlas/blob/main/docs/guides/ai-content-labeling.md
+> https://www.openapp.asia/products/openchronicle-atlas/
 
 ### 3.2 English
 
@@ -122,7 +122,7 @@ pnpm validate:data
 > This app does not provide generative AI services. Its 11 atlas covers are AI-generated
 > illustrative artwork, labelled explicitly (watermark and in-app badge) and implicitly
 > (XMP `TC260:AIGC`). Labelling policy:
-> https://github.com/roma007/OpenChronicleAtlas/blob/main/docs/guides/ai-content-labeling.md
+> https://www.openapp.asia/products/openchronicle-atlas/
 
 ## 4. 文本内容的 AI 参与说明
 
