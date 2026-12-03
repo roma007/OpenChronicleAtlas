@@ -235,37 +235,37 @@ const zh = {
   'privacy.back': '← 返回',
   'privacy.s1.title': '1. 我们收集什么',
   'privacy.s1.body':
-    '本应用不要求注册账号，不收集姓名、手机号、邮箱、通讯录、照片等个人身份信息。\n专题数据为静态历史资料，从官方数据源加载，不包含用户个人信息。',
+    '本应用不要求注册账号，不收集姓名、手机号、邮箱、通讯录、照片等个人身份信息。服务器访问日志可能包含 IP 地址，见第五节。\n专题数据为静态历史资料，不含用户个人信息。',
   'privacy.s2.title': '2. 高德地图 SDK 与 JS API',
   'privacy.s2.body':
-    '本应用使用高德地图 SDK（移动端）与高德地图 JS API（网页版、桌面端）提供地图展示服务。高德开放平台的运营主体为北京高德图强科技有限公司（以其最新隐私政策为准）。\n为提供地图渲染、服务鉴权、网络判断与故障诊断，高德可能收集设备品牌与型号、操作系统、应用名与版本、屏幕分辨率、运营商、传感器信息、设备信号强度、网络类型、Wi-Fi 状态与 IP 地址等信息；在开发者启用时，还可能收集 OAID（Android）或 IDFA（iOS）。高德是独立的个人信息处理者，具体规则见其隐私政策（https://lbs.amap.com/pages/privacy/）。\n本版本不申请系统定位权限，也不会主动调用定位接口。iOS 端因高德 SDK 链接系统定位库，Info.plist 保留了定位用途说明，但应用不会请求或使用定位权限。',
+    '本应用使用高德地图 SDK（移动端）与高德地图 JS API（网页版、桌面端）提供地图展示服务。高德开放平台的运营主体为北京高德图强科技有限公司（以其最新隐私政策为准）。\n为提供地图渲染、服务鉴权、网络判断、故障诊断与服务统计，高德可能收集设备品牌与型号、操作系统、应用名与版本、屏幕分辨率、运营商、传感器信息、设备信号强度、网络类型、Wi-Fi 状态与 IP 地址等信息；在开发者启用时，还可能收集 OAID（Android）或 IDFA（iOS）。高德是独立的个人信息处理者，具体处理规则见其隐私政策（https://lbs.amap.com/pages/privacy/）。\n本版本不申请系统定位权限，也不会主动调用定位接口。iOS 端因高德 SDK 链接系统定位库，Info.plist 保留了定位用途说明，但应用不会请求或使用定位权限。',
   'privacy.s3.title': '3. 权限说明',
   'privacy.s3.body':
-    'Android 端仅声明以下与功能直接相关的权限：\n• 网络访问（INTERNET）：加载专题数据、搜索索引与地图瓦片。\n• 网络状态 / Wi-Fi 状态（ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE）：判断网络可用性，供高德地图服务使用。\n\niOS 端不申请定位、通讯录、相册、麦克风、摄像头等权限。\n如未来启用「我的位置」，会在使用前单独征得你的同意，并更新本政策。',
+    'Android 端仅声明以下权限：\n• 网络访问（INTERNET）：加载专题数据、搜索索引与地图瓦片。\n• 网络状态 / Wi-Fi 状态（ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE）：判断网络可用性，供高德地图服务使用。\n\n本应用所有平台（Android、iOS、网页版与桌面端）均不申请定位、通讯录、相册、麦克风、摄像头等权限。',
   'privacy.s4.title': '4. 分享链接',
   'privacy.s4.body':
-    '分享链接可能包含专题、时间点、事件、语言、筛选条件、图层开关、路线与地图视野参数，不包含姓名、账号、设备标识等个人信息。\n链接由你主动分享。我们不进行广告或用户画像统计；服务器访问日志的处理见下一节。',
+    '分享链接可能包含专题、时间点、事件、语言、筛选条件、图层开关、路线与地图视野参数，不包含姓名、账号、设备标识等个人信息。\n我们不进行广告或用户画像统计；服务器访问日志见下一节。',
   'privacy.s5.title': '5. 服务器访问日志',
   'privacy.s5.body':
     '为保障服务安全、排查故障并满足备案要求，服务器会记录访问日志，可能包含 IP 地址、访问时间、请求地址与状态、来源页面（Referer）、浏览器/设备标识（User-Agent）及请求耗时。\n日志仅用于安全防护、故障排查与法定留存，不用于广告、用户画像或出售。当前保留期限约为 200 天，到期后按日志轮转策略删除。',
   'privacy.s6.title': '6. 数据存储与第三方',
   'privacy.s6.body':
-    '三端的专题数据均从 https://atlas.openapp.asia 加载，需要保持网络连接，不提供离线浏览，也不会在本机缓存专题内容。应用只在本机保存语言、底图、地图视角等偏好，这些内容不会上传到我们的服务器；卸载应用或清除浏览器数据会删除。地图瓦片由高德联网提供；WGS-84 到 GCJ-02 的坐标转换在本地完成。\n除高德地图 SDK / JS API 外，本应用不集成广告、统计或用户画像类第三方 SDK。除高德按其隐私政策独立处理外，我们不会出售、出租或向第三方提供你的个人信息。',
+    '三端的专题数据均从 https://atlas.openapp.asia 加载，需要保持网络连接，不提供离线浏览，也不会在本机缓存专题内容。应用只在本机保存语言、底图、地图视角等偏好，不缓存专题数据、封面或地图瓦片，这些内容不会上传到我们的服务器；卸载应用或清除浏览器数据会删除。地图瓦片由高德联网提供；WGS-84 到 GCJ-02 的坐标转换在本地完成。\n除高德地图 SDK / JS API 外，本应用不集成广告、统计或用户画像类第三方 SDK。除高德按其隐私政策独立处理，以及法律法规另有要求外，我们不会出售、出租或向第三方提供你的个人信息。',
   'privacy.s7.title': '7. AI 生成内容',
   'privacy.s7.body':
     '本应用不提供用户可触发的生成式 AI 功能。\n部分专题封面为 AI 生成的示意插画，不是史实图像；应用内保留生成标识与说明，封面仅用于专题入口展示。部分专题文本由 AI 辅助起草，并经人工校订。',
   'privacy.s8.title': '8. 未成年人',
   'privacy.s8.body':
-    '本应用为通用历史地图工具，不面向特定年龄群体收集信息，也不收集任何用户身份信息。',
+    '本应用不针对未成年人设计，不会有意收集未成年人的个人信息。',
   'privacy.s9.title': '9. 数据保留与你的权利',
   'privacy.s9.body':
-    '• 本机偏好：可通过卸载应用或清除浏览器数据删除。\n• 服务器访问日志：按上一节所述期限保留。\n你可以通过下方邮箱联系我们，请求查询、更正或删除与你相关的信息，或撤回授权。我们会在合理期限内处理。\n高德地图 SDK / JS API 处理的信息，请同时参照高德隐私政策向其提出请求。',
+    '• 本机偏好：通过卸载应用或清除浏览器数据删除；不提供应用内缓存清理入口。\n• 服务器访问日志：按上一节所述期限保留。\n你可以通过下方邮箱联系我们，请求查询、更正或删除与你相关的信息，或撤回同意。我们会在合理期限内处理。\n高德地图 SDK / JS API 处理的信息，请同时参照高德隐私政策向其提出请求。',
   'privacy.s10.title': '10. 政策更新',
   'privacy.s10.body':
-    '本政策更新时会同步修改本页顶部的更新日期。涉及收集范围变化的重大调整，会在应用内提示。',
+    '本政策更新时会同步修改本页顶部的更新日期；涉及收集范围变化的重大变更，会在本页与应用内隐私政策中说明。',
   'privacy.s11.title': '11. 联系我们',
   'privacy.s11.body':
-    '如对本政策有疑问，可发送邮件至 mengfeng007@hotmail.com，或访问官方网站 https://www.openapp.asia。',
+    '如对本政策有疑问，可访问官方网站 https://www.openapp.asia，或发送邮件至 mengfeng007@hotmail.com。',
   'privacy.amapPolicy': '高德地图开放平台隐私权政策',
 
   'consent.title': '隐私说明',
@@ -524,37 +524,37 @@ const en: Record<keyof typeof zh, string> = {
   'privacy.back': '← Back',
   'privacy.s1.title': '1. What we collect',
   'privacy.s1.body':
-    'This app does not require an account and does not collect names, phone numbers, email addresses, contacts, photos, or other personal identifiers.\nAtlas data consists of static historical materials loaded from the official data source; it contains no personal information.',
+    'This app does not require an account and does not collect names, phone numbers, email addresses, contacts, photos, or other personal identifiers. Server access logs may contain IP addresses; see section 5.\nAtlas data consists of static historical materials and contains no personal information.',
   'privacy.s2.title': '2. AMap SDK and JS API',
   'privacy.s2.body':
-    'This app uses the AMap SDK (mobile) and the AMap JS API (web and desktop) to provide map display. The operator of the AMap Open Platform is Beijing AutoNavi Tuxiang Technology Co., Ltd. (北京高德图强科技有限公司), subject to its latest privacy policy.\nTo provide map rendering, service authentication, network detection, and troubleshooting, AMap may collect device brand and model, operating system, app name and version, screen resolution, carrier, sensor information, signal strength, network type, Wi-Fi status, and IP address; when enabled by the developer, it may also collect OAID (Android) or IDFA (iOS). AMap is an independent personal information processor; see its privacy policy at https://lbs.amap.com/pages/privacy/.\nThis version does not request system location permission and does not call location APIs. On iOS, because the AMap SDK links the system location library, Info.plist retains a location purpose string, but the app never requests or uses location permission.',
+    'This app uses the AMap SDK (mobile) and the AMap JS API (web and desktop) to provide map display. The operator of the AMap Open Platform is Beijing AutoNavi Tuxiang Technology Co., Ltd. (北京高德图强科技有限公司), subject to its latest privacy policy.\nTo provide map rendering, service authentication, network detection, troubleshooting, and service statistics, AMap may collect device brand and model, operating system, app name and version, screen resolution, carrier, sensor information, signal strength, network type, Wi-Fi status, and IP address; when enabled by the developer, it may also collect OAID (Android) or IDFA (iOS). AMap is an independent personal information processor; see its privacy policy for the specific processing rules at https://lbs.amap.com/pages/privacy/.\nThis version does not request system location permission and does not call location APIs. On iOS, because the AMap SDK links the system location library, Info.plist retains a location purpose string, but the app never requests or uses location permission.',
   'privacy.s3.title': '3. Permissions',
   'privacy.s3.body':
-    'On Android, the app declares only the permissions directly required by its features:\n• Network access (INTERNET): loading atlas data, the search index, and map tiles.\n• Network / Wi-Fi state (ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE): checking network availability for AMap services.\n\nOn iOS, the app does not request location, contacts, photos, microphone, or camera permissions.\nIf “My location” is enabled in the future, we will ask for your consent separately and update this policy.',
+    'On Android, the app declares only the following permissions:\n• Network access (INTERNET): loading atlas data, the search index, and map tiles.\n• Network / Wi-Fi state (ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE): checking network availability for AMap services.\n\nNo platform (Android, iOS, web, or desktop) requests location, contacts, photos, microphone, or camera permissions.',
   'privacy.s4.title': '4. Shared links',
   'privacy.s4.body':
-    'Shared links may contain the atlas, time, event, language, filters, layer toggles, route, and map view parameters; they do not contain names, accounts, device identifiers, or other personal information.\nLinks are shared by you voluntarily. We do not perform advertising or profiling analytics; see the next section for server access logs.',
+    'Shared links may contain the atlas, time, event, language, filters, layer toggles, route, and map view parameters; they do not contain names, accounts, device identifiers, or other personal information.\nWe do not perform advertising or profiling analytics; see the next section for server access logs.',
   'privacy.s5.title': '5. Server access logs',
   'privacy.s5.body':
     'To protect service security, troubleshoot failures, and meet filing requirements, the server records access logs that may include IP address, access time, request URL and status, referrer, browser/device identifier (User-Agent), and request duration.\nLogs are used only for security protection, troubleshooting, and legally required retention; they are not used for advertising, profiling, or sale. The current retention period is about 200 days, after which logs are deleted according to the rotation policy.',
   'privacy.s6.title': '6. Data storage and third parties',
   'privacy.s6.body':
-    'The atlas data on all platforms is loaded from https://atlas.openapp.asia and requires a network connection. The app does not offer offline browsing and does not cache atlas content on the device. Only preferences such as language, basemap and map view are stored locally; this content is not uploaded to our servers and is deleted when you uninstall the app or clear browser data. Map tiles are provided by AMap over the network; WGS-84 to GCJ-02 coordinate conversion is performed locally.\nApart from the AMap SDK / JS API, this app does not integrate advertising, analytics, or profiling SDKs. Except where AMap processes data independently under its privacy policy, we do not sell, rent, or provide your personal information to third parties.',
+    'The atlas data on all platforms is loaded from https://atlas.openapp.asia and requires a network connection. The app does not offer offline browsing and does not cache atlas content on the device. Only preferences such as language, basemap and map view are stored locally, and atlas data, covers and map tiles are not cached; this content is not uploaded to our servers and is deleted when you uninstall the app or clear browser data. Map tiles are provided by AMap over the network; WGS-84 to GCJ-02 coordinate conversion is performed locally.\nApart from the AMap SDK / JS API, this app does not integrate advertising, analytics, or profiling SDKs. Except where AMap processes data independently under its privacy policy, or as required by laws and regulations, we do not sell, rent, or provide your personal information to third parties.',
   'privacy.s7.title': '7. AI-generated content',
   'privacy.s7.body':
     'This app does not provide user-triggered generative AI features.\nSome atlas covers are AI-generated illustrative images, not historical photographs; generation labels and explanations are kept in the app, and the covers are used only for atlas entry display. Some atlas text is drafted with AI assistance and manually reviewed.',
   'privacy.s8.title': '8. Minors',
   'privacy.s8.body':
-    'This app is a general-purpose historical map tool. It does not collect information from a specific age group, and it does not collect any user identity information.',
+    'This app is not designed for minors and does not intentionally collect personal information from minors.',
   'privacy.s9.title': '9. Retention and your rights',
   'privacy.s9.body':
-    '• Device preferences: deleted by uninstalling the app or clearing browser data.\n• Server access logs: retained for the period described in the previous section.\nYou may contact us at the email below to request access, correction, or deletion of information related to you, or to withdraw consent. We will handle requests within a reasonable period.\nFor information processed by the AMap SDK / JS API, please also direct requests to AMap under its privacy policy.',
+    '• Device preferences: deleted by uninstalling the app or clearing browser data; no in-app cache-clearing entry is provided.\n• Server access logs: retained for the period described in the previous section.\nYou may contact us at the email below to request access, correction, or deletion of information related to you, or to withdraw consent. We will handle requests within a reasonable period.\nFor information processed by the AMap SDK / JS API, please also direct requests to AMap under its privacy policy.',
   'privacy.s10.title': '10. Policy updates',
   'privacy.s10.body':
-    'When this policy is updated, the date at the top of this page is updated accordingly. Significant changes affecting the scope of collection will be announced in the app.',
+    'When this policy is updated, the date at the top of this page is updated accordingly. Significant changes affecting the scope of collection will be explained on this page and in the in-app privacy policy.',
   'privacy.s11.title': '11. Contact',
   'privacy.s11.body':
-    'If you have questions about this policy, email mengfeng007@hotmail.com or visit https://www.openapp.asia.',
+    'If you have questions about this policy, visit https://www.openapp.asia or email mengfeng007@hotmail.com.',
   'privacy.amapPolicy': 'AMap Open Platform Privacy Policy',
 
   'consent.title': 'Privacy notice',
