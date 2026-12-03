@@ -70,20 +70,20 @@ export function ActiveRouteLayer({
 
   return (
     <>
-      {/* 一条金色发光主体 + 线头光点：只占 2 个原生覆盖物，保证逐帧更新 */}
+      {/* 一条主体色发光主体 + 线头光点：只占 2 个原生覆盖物，保证逐帧更新 */}
       <Polyline
         points={points}
-        strokeColor={withAlpha('#ffcf6e', 0.92)}
+        strokeColor={withAlpha(route.color, 0.92)}
         strokeWidth={route.strokeWidth + 1.5}
-        dotted={route.dotted}
+        dotted={false}
         zIndex={50}
       />
       <Circle
         center={head}
         radius={6 * pixel}
         strokeWidth={2}
-        strokeColor="#fff3d6"
-        fillColor="#ffcf6e"
+        strokeColor={withAlpha(route.color, 0.95)}
+        fillColor={route.color}
         zIndex={58}
       />
     </>

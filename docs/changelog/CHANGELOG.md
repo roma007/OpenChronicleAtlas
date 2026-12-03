@@ -3,6 +3,30 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.299] - 2026-12-03
+
+### Fixed
+- **iOS 上架校验**：`expo-gaode-map` 在 iOS 侧硬依赖 `AMapLocation`，会链接 `CoreLocation`，
+  但 `Info.plist` 没有 `NSLocationWhenInUseUsageDescription`，上传 App Store Connect 会触发
+  `ITMS-90683`。已在 `apps/mobile/app.config.ts` 的 `infoPlist` 补上用途描述，
+  `expo prebuild` 后可保留；本机 `ios/app/Info.plist` 同步更新（该目录不入库）。
+- **CI 打出的移动端缺数据地址**：GitHub Actions 没有 `.env.local`，
+  `EXPO_PUBLIC_DATA_BASE_URL` 未注入，CI 产出的 IPA/AAB 首次启动拿不到
+  `https://atlas.openapp.asia/data/atlases`，界面会空白。已在
+  `.github/workflows/build-installers.yml` 顶层 `env` 显式写入该地址，iOS 与 Android job 共用；
+  `apps/mobile/eas.json` 的 `production` 构建也补了同一变量。
+
+### Changed
+- **移动端当前事件线统一主体色**：当前/active 路线不再画纸白色外框和未尽之路 ghost 虚线，
+  强制主体色实线；Skia 拖尾、线头、粒子、呼吸环都使用路线主体色；Android
+  `ActiveRouteLayer` 同步从金色改为主体色。
+- **呼吸环搬进 Skia**：圆心与拖尾头共用 `headX/headY` 和同一平滑进度，避免原生
+  `ActivePulse` 的 500ms 进度造成错位；原生 `ActivePulse` 与当前事件圆点隐藏，
+  事件纸笺仍保留原生 Marker（字体、纸色、点击不变）。
+- **非当前事件路线线头主体标签**：行进中路线（`zoom ≥ 6`、非防御/静态、排除当前事件线）
+  在线头显示纸笺主体/番号标签并跟随线头；有头部标签的路线隐藏原静态番号牌，
+  最多 10 个，避免同一路线两个标签。
+
 ## [v1.0.298] - 2026-12-01
 
 ### Fixed

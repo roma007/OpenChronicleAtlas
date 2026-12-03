@@ -53,20 +53,12 @@ export function AnimatedRoutePolyline({
 
   return (
     <>
-      {/* 未走之路：整条淡线 */}
-      <Polyline
-        points={points}
-        strokeColor={withAlpha(route.color, 0.16)}
-        strokeWidth={Math.max(1.5, route.strokeWidth * 0.55)}
-        dotted
-        zIndex={42}
-      />
-      {/* 已走主体：原生逐帧更新同一条折线 */}
+      {/* 已走主体：原生逐帧更新同一条折线；当前事件线只保留主体色实线 */}
       <AnimatedPolyline
         points={points}
         strokeColor={withAlpha(route.color, route.opacity)}
         strokeWidth={route.strokeWidth}
-        dotted={route.dotted}
+        dotted={false}
         animationTime={state.time}
         animationStart={route.startDate}
         animationEnd={route.endDate}
