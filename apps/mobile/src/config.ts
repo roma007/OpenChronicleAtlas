@@ -1,14 +1,13 @@
 /**
- * 线上 Web 站点地址（用于隐私政策等外链）。
+ * 线上 Web 站点地址（用于分享链接与隐私政策外链）。
  *
  * 说明：
- * - 专题数据已改为内置（见 src/data/client.ts），不再依赖该域名；
- * - 以后绑定正式域名时，设置 EXPO_PUBLIC_SITE_URL 或修改此处即可；
- * - Vercel 地址在中国大陆可能不可达，App 内隐私说明不依赖外部链接。
+ * - 专题数据走远端接口（见 src/data/client.ts），站点地址只用于分享落地页；
+ * - 官网是 https://www.openapp.asia，Atlas Web 应用是 https://atlas.openapp.asia；
+ * - 分享链接应落到 Atlas 页面，因此默认使用 atlas.openapp.asia，不要改成官网首页。
  */
 export const SITE_URL =
-  process.env.EXPO_PUBLIC_SITE_URL ??
-  'https://open-chronicle-atlas-mengfeng007-7858.vercel.app';
+  process.env.EXPO_PUBLIC_SITE_URL ?? 'https://atlas.openapp.asia';
 
 export const PRIVACY_URL = (
   process.env.EXPO_PUBLIC_PRIVACY_URL ?? `${SITE_URL}/privacy`

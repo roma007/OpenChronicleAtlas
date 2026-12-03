@@ -163,19 +163,11 @@ export function AboutPage() {
           <div className="mt-2 flex flex-wrap gap-3 text-xs">
             <a
               className="text-cinnabar underline underline-offset-2"
-              href="https://github.com/roma007/OpenChronicleAtlas"
+              href="https://www.openapp.asia/products/openchronicle-atlas/"
               target="_blank"
               rel="noreferrer noopener"
             >
-              GitHub
-            </a>
-            <a
-              className="text-cinnabar underline underline-offset-2"
-              href="https://gitee.com/roma007007/OpenChronicleAtlas"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              Gitee
+              www.openapp.asia
             </a>
             <Link className="text-cinnabar underline underline-offset-2" to="/privacy">
               {t('privacy.link')}

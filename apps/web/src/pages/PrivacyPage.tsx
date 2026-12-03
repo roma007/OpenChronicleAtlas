@@ -58,11 +58,11 @@ export function PrivacyPage() {
               <p className="mt-2">
                 <a
                   className="text-cinnabar underline underline-offset-2"
-                  href="https://github.com/roma007/OpenChronicleAtlas"
+                  href="https://www.openapp.asia/products/openchronicle-atlas/"
                   target="_blank"
                   rel="noreferrer noopener"
                 >
-                  GitHub Issues
+                  www.openapp.asia
                 </a>
               </p>
             ) : null}

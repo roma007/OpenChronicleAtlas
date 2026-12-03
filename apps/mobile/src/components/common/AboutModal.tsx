@@ -12,8 +12,8 @@ interface Props {
 }
 
 const ATTRIBUTION_URL =
-  'https://github.com/roma007/OpenChronicleAtlas/blob/main/data/atlases/ATTRIBUTION.md';
-const REPO_URL = 'https://github.com/roma007/OpenChronicleAtlas';
+  'https://atlas.openapp.asia/data/atlases/ATTRIBUTION.md';
+const OFFICIAL_URL = 'https://www.openapp.asia/products/openchronicle-atlas/';
 
 /** App 内「关于」：版本、AI 生成内容说明与来源入口，离线可读。 */
 export function AboutModal({ visible, onClose }: Props) {
@@ -57,7 +57,7 @@ export function AboutModal({ visible, onClose }: Props) {
             <AnimatedPressable onPress={() => void Linking.openURL(ATTRIBUTION_URL)}>
               <Text style={styles.link}>{t('about.aiMore')}</Text>
             </AnimatedPressable>
-            <AnimatedPressable onPress={() => void Linking.openURL(REPO_URL)}>
+            <AnimatedPressable onPress={() => void Linking.openURL(OFFICIAL_URL)}>
               <Text style={styles.link}>{t('about.repo')}</Text>
             </AnimatedPressable>
           </View>
