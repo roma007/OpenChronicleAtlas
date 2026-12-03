@@ -18,13 +18,6 @@ const zh = {
     '抗日战争专题按 1931—1945 年名义省区提供省 / 县市 / 地点筛选。省界为手工绘制示意（GPL-3.0，江山时序），县治与地点标注来自 GeoNames（CC BY 4.0）及人工校订；县界暂不绘制，县名点位不表示精确县治或边界。',
   'about.regionsAttribution': '查看地区与边界来源',
   'about.mapService': '地图服务',
-  'about.cache': '离线缓存',
-  'about.cacheUsage': '已用 {size}',
-  'about.cacheEntries': '{count} 个缓存',
-  'about.cacheUnknown': '未知',
-  'about.clearCache': '清除离线缓存',
-  'about.clearConfirm': '确定清除所有离线缓存？',
-  'about.cleared': '已清除，正在刷新…',
   'about.repo': '官方网站',
   'about.back': '返回',
   'about.aiTitle': '人工智能生成内容说明',
@@ -35,11 +28,7 @@ const zh = {
   'about.aiText':
     '专题文本由项目整理，部分由 AI 辅助起草，经人工校订；仍为示意初稿，待史料页码级校订。',
   'about.aiMore': '查看来源、许可与 AI 标识说明',
-  'pwa.updateAvailable': '新版本可用',
-  'pwa.refresh': '刷新',
-  'pwa.later': '稍后',
-  'offline.banner': '当前离线，已缓存内容仍可浏览。',
-  'offline.cacheBadge': '离线缓存',
+  'offline.banner': '当前离线，请连接网络后重试。',
   'dataUpdate.available': '数据已更新，刷新后查看最新内容。',
   'dataUpdate.refresh': '刷新',
   'errorBoundary.title': '页面出现异常',
@@ -49,11 +38,6 @@ const zh = {
   'errorBoundary.home': '返回专题',
   'a11y.skipToContent': '跳到主要内容',
   'a11y.eventDialog': '事件详情',
-  'cache.clear': '清除离线缓存',
-  'cache.clearConfirm': '确定清除已缓存的专题数据？',
-  'cache.clearHint': '清除后再次打开专题需要联网。',
-  'cache.cleared': '已清除',
-  'cache.cancel': '取消',
 
   'nav.backToAtlases': '← 专题',
   'nav.search': '搜索',
@@ -251,7 +235,7 @@ const zh = {
   'privacy.back': '← 返回',
   'privacy.s1.title': '1. 我们收集什么',
   'privacy.s1.body':
-    '本应用不要求注册账号，不收集姓名、手机号、邮箱、通讯录、照片等个人身份信息。\n专题数据为静态历史资料，随版本提供或从官方数据源加载，不包含用户个人信息。',
+    '本应用不要求注册账号，不收集姓名、手机号、邮箱、通讯录、照片等个人身份信息。\n专题数据为静态历史资料，从官方数据源加载，不包含用户个人信息。',
   'privacy.s2.title': '2. 高德地图 SDK 与 JS API',
   'privacy.s2.body':
     '本应用使用高德地图 SDK（移动端）与高德地图 JS API（网页版、桌面端）提供地图展示服务。高德开放平台的运营主体为北京高德图强科技有限公司（以其最新隐私政策为准）。\n为提供地图渲染、服务鉴权、网络判断与故障诊断，高德可能收集设备品牌与型号、操作系统、应用名与版本、屏幕分辨率、运营商、传感器信息、设备信号强度、网络类型、Wi-Fi 状态与 IP 地址等信息；在开发者启用时，还可能收集 OAID（Android）或 IDFA（iOS）。高德是独立的个人信息处理者，具体规则见其隐私政策（https://lbs.amap.com/pages/privacy/）。\n本版本不申请系统定位权限，也不会主动调用定位接口。iOS 端因高德 SDK 链接系统定位库，Info.plist 保留了定位用途说明，但应用不会请求或使用定位权限。',
@@ -266,7 +250,7 @@ const zh = {
     '为保障服务安全、排查故障并满足备案要求，服务器会记录访问日志，可能包含 IP 地址、访问时间、请求地址与状态、来源页面（Referer）、浏览器/设备标识（User-Agent）及请求耗时。\n日志仅用于安全防护、故障排查与法定留存，不用于广告、用户画像或出售。当前保留期限约为 200 天，到期后按日志轮转策略删除。',
   'privacy.s6.title': '6. 数据存储与第三方',
   'privacy.s6.body':
-    '网页版的专题数据随站点发布，可离线浏览；移动端与桌面端的专题数据从 https://atlas.openapp.asia 加载：移动端会把已加载内容缓存到本机，可离线查看；桌面端需要保持网络连接。地图瓦片由高德联网提供；WGS-84 到 GCJ-02 的坐标转换在本地完成。\n应用会在本机保存语言、底图、地图视角等偏好；移动端还会缓存已加载的专题数据，Web 端使用浏览器缓存保存专题数据与图片。这些内容不会上传到我们的服务器，可在应用内清除缓存，卸载应用或清除浏览器数据也会删除。\n除高德地图 SDK / JS API 外，本应用不集成广告、统计或用户画像类第三方 SDK。除高德按其隐私政策独立处理外，我们不会出售、出租或向第三方提供你的个人信息。',
+    '三端的专题数据均从 https://atlas.openapp.asia 加载，需要保持网络连接，不提供离线浏览，也不会在本机缓存专题内容。应用只在本机保存语言、底图、地图视角等偏好，这些内容不会上传到我们的服务器；卸载应用或清除浏览器数据会删除。地图瓦片由高德联网提供；WGS-84 到 GCJ-02 的坐标转换在本地完成。\n除高德地图 SDK / JS API 外，本应用不集成广告、统计或用户画像类第三方 SDK。除高德按其隐私政策独立处理外，我们不会出售、出租或向第三方提供你的个人信息。',
   'privacy.s7.title': '7. AI 生成内容',
   'privacy.s7.body':
     '本应用不提供用户可触发的生成式 AI 功能。\n部分专题封面为 AI 生成的示意插画，不是史实图像；应用内保留生成标识与说明，封面仅用于专题入口展示。部分专题文本由 AI 辅助起草，并经人工校订。',
@@ -275,7 +259,7 @@ const zh = {
     '本应用为通用历史地图工具，不面向特定年龄群体收集信息，也不收集任何用户身份信息。',
   'privacy.s9.title': '9. 数据保留与你的权利',
   'privacy.s9.body':
-    '• 本机缓存与偏好：可在应用内清除，或通过卸载应用、清除浏览器数据删除。\n• 服务器访问日志：按上一节所述期限保留。\n你可以通过下方邮箱联系我们，请求查询、更正或删除与你相关的信息，或撤回授权。我们会在合理期限内处理。\n高德地图 SDK / JS API 处理的信息，请同时参照高德隐私政策向其提出请求。',
+    '• 本机偏好：可通过卸载应用或清除浏览器数据删除。\n• 服务器访问日志：按上一节所述期限保留。\n你可以通过下方邮箱联系我们，请求查询、更正或删除与你相关的信息，或撤回授权。我们会在合理期限内处理。\n高德地图 SDK / JS API 处理的信息，请同时参照高德隐私政策向其提出请求。',
   'privacy.s10.title': '10. 政策更新',
   'privacy.s10.body':
     '本政策更新时会同步修改本页顶部的更新日期。涉及收集范围变化的重大调整，会在应用内提示。',
@@ -313,13 +297,6 @@ const en: Record<keyof typeof zh, string> = {
     'The War of Resistance atlas filters by nominal 1931–1945 provinces, counties/cities and places. Provincial outlines are hand-drawn and schematic (GPL-3.0, Jiangshan Atlas); county seats and place labels come from GeoNames (CC BY 4.0) and manual review. County boundaries are not drawn, and county labels are not precise seats or borders.',
   'about.regionsAttribution': 'Region and boundary sources',
   'about.mapService': 'Map service',
-  'about.cache': 'Offline cache',
-  'about.cacheUsage': '{size} used',
-  'about.cacheEntries': '{count} caches',
-  'about.cacheUnknown': 'Unknown',
-  'about.clearCache': 'Clear offline cache',
-  'about.clearConfirm': 'Clear all offline caches?',
-  'about.cleared': 'Cleared, reloading…',
   'about.repo': 'Official website',
   'about.back': 'Back',
   'about.aiTitle': 'AI-generated content',
@@ -330,11 +307,7 @@ const en: Record<keyof typeof zh, string> = {
   'about.aiText':
     'Atlas texts are compiled by the project. Some passages were drafted with AI assistance and then edited by a human. They remain illustrative drafts pending page-level historical review.',
   'about.aiMore': 'Sources, licences, and AI labelling',
-  'pwa.updateAvailable': 'A new version is available',
-  'pwa.refresh': 'Refresh',
-  'pwa.later': 'Later',
-  'offline.banner': 'You are offline. Cached content is still available.',
-  'offline.cacheBadge': 'Offline cache',
+  'offline.banner': 'You are offline. Connect to the network and try again.',
   'dataUpdate.available': 'New data is available. Refresh to see the latest content.',
   'dataUpdate.refresh': 'Refresh',
   'errorBoundary.title': 'Something went wrong',
@@ -344,11 +317,6 @@ const en: Record<keyof typeof zh, string> = {
   'errorBoundary.home': 'Back to atlases',
   'a11y.skipToContent': 'Skip to main content',
   'a11y.eventDialog': 'Event details',
-  'cache.clear': 'Clear offline cache',
-  'cache.clearConfirm': 'Clear cached atlas data?',
-  'cache.clearHint': 'You will need a network connection to reopen atlases after clearing.',
-  'cache.cleared': 'Cleared',
-  'cache.cancel': 'Cancel',
 
   'nav.backToAtlases': '← Atlases',
   'nav.search': 'Search',
@@ -556,7 +524,7 @@ const en: Record<keyof typeof zh, string> = {
   'privacy.back': '← Back',
   'privacy.s1.title': '1. What we collect',
   'privacy.s1.body':
-    'This app does not require an account and does not collect names, phone numbers, email addresses, contacts, photos, or other personal identifiers.\nAtlas data consists of static historical materials supplied with the release or loaded from the official data source; it contains no personal information.',
+    'This app does not require an account and does not collect names, phone numbers, email addresses, contacts, photos, or other personal identifiers.\nAtlas data consists of static historical materials loaded from the official data source; it contains no personal information.',
   'privacy.s2.title': '2. AMap SDK and JS API',
   'privacy.s2.body':
     'This app uses the AMap SDK (mobile) and the AMap JS API (web and desktop) to provide map display. The operator of the AMap Open Platform is Beijing AutoNavi Tuxiang Technology Co., Ltd. (北京高德图强科技有限公司), subject to its latest privacy policy.\nTo provide map rendering, service authentication, network detection, and troubleshooting, AMap may collect device brand and model, operating system, app name and version, screen resolution, carrier, sensor information, signal strength, network type, Wi-Fi status, and IP address; when enabled by the developer, it may also collect OAID (Android) or IDFA (iOS). AMap is an independent personal information processor; see its privacy policy at https://lbs.amap.com/pages/privacy/.\nThis version does not request system location permission and does not call location APIs. On iOS, because the AMap SDK links the system location library, Info.plist retains a location purpose string, but the app never requests or uses location permission.',
@@ -571,7 +539,7 @@ const en: Record<keyof typeof zh, string> = {
     'To protect service security, troubleshoot failures, and meet filing requirements, the server records access logs that may include IP address, access time, request URL and status, referrer, browser/device identifier (User-Agent), and request duration.\nLogs are used only for security protection, troubleshooting, and legally required retention; they are not used for advertising, profiling, or sale. The current retention period is about 200 days, after which logs are deleted according to the rotation policy.',
   'privacy.s6.title': '6. Data storage and third parties',
   'privacy.s6.body':
-    'On the web, atlas data is published with the site and can be browsed offline. On mobile and desktop, atlas data is loaded from https://atlas.openapp.asia: mobile caches loaded content on the device so it can be read offline, while the desktop app requires a network connection. Map tiles are provided by AMap over the network; WGS-84 to GCJ-02 coordinate conversion is performed locally.\nThe app stores language, basemap, and map view preferences on the device; mobile also caches loaded atlas data, and the web version uses browser storage for atlas data and images. This content is not uploaded to our servers and can be cleared in the app, by uninstalling the app, or by clearing browser data.\nApart from the AMap SDK / JS API, this app does not integrate advertising, analytics, or profiling SDKs. Except where AMap processes data independently under its privacy policy, we do not sell, rent, or provide your personal information to third parties.',
+    'The atlas data on all platforms is loaded from https://atlas.openapp.asia and requires a network connection. The app does not offer offline browsing and does not cache atlas content on the device. Only preferences such as language, basemap and map view are stored locally; this content is not uploaded to our servers and is deleted when you uninstall the app or clear browser data. Map tiles are provided by AMap over the network; WGS-84 to GCJ-02 coordinate conversion is performed locally.\nApart from the AMap SDK / JS API, this app does not integrate advertising, analytics, or profiling SDKs. Except where AMap processes data independently under its privacy policy, we do not sell, rent, or provide your personal information to third parties.',
   'privacy.s7.title': '7. AI-generated content',
   'privacy.s7.body':
     'This app does not provide user-triggered generative AI features.\nSome atlas covers are AI-generated illustrative images, not historical photographs; generation labels and explanations are kept in the app, and the covers are used only for atlas entry display. Some atlas text is drafted with AI assistance and manually reviewed.',
@@ -580,7 +548,7 @@ const en: Record<keyof typeof zh, string> = {
     'This app is a general-purpose historical map tool. It does not collect information from a specific age group, and it does not collect any user identity information.',
   'privacy.s9.title': '9. Retention and your rights',
   'privacy.s9.body':
-    '• Device cache and preferences: clear them in the app, or delete them by uninstalling the app or clearing browser data.\n• Server access logs: retained for the period described in the previous section.\nYou may contact us at the email below to request access, correction, or deletion of information related to you, or to withdraw consent. We will handle requests within a reasonable period.\nFor information processed by the AMap SDK / JS API, please also direct requests to AMap under its privacy policy.',
+    '• Device preferences: deleted by uninstalling the app or clearing browser data.\n• Server access logs: retained for the period described in the previous section.\nYou may contact us at the email below to request access, correction, or deletion of information related to you, or to withdraw consent. We will handle requests within a reasonable period.\nFor information processed by the AMap SDK / JS API, please also direct requests to AMap under its privacy policy.',
   'privacy.s10.title': '10. Policy updates',
   'privacy.s10.body':
     'When this policy is updated, the date at the top of this page is updated accordingly. Significant changes affecting the scope of collection will be announced in the app.',

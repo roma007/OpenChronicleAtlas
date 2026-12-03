@@ -29,6 +29,7 @@ import { useI18n } from './hooks/useI18n';
 import { useAtlasStore } from './stores/useAtlasStore';
 import type { RootStackParamList } from './navigation/types';
 import { decodeShareState, type ShareState } from '@atlas/shared';
+import { clearLegacyAtlasCache } from './data/cleanup';
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
 const navigationRef = createNavigationContainerRef<RootStackParamList>();
@@ -79,6 +80,7 @@ export default function App() {
   useEffect(() => {
     void hydrateLocale();
     void hydrateMapPreferences();
+    void clearLegacyAtlasCache();
   }, [hydrateLocale, hydrateMapPreferences]);
 
   useEffect(() => {

@@ -76,8 +76,8 @@
 ## 4. 数据铁律
 
 `data/atlases/**` 是唯一数据源：Web、移动端与桌面端共享同一份数据，**禁止在客户端维护副本或独立数据库**。
-移动端自 2026-11-25 起只读远端 `https://atlas.openapp.asia/data/atlases`（AsyncStorage 缓存 + 离线回退），不再打包内置副本；`build:mobile-data` 仅作管道占位。
-桌面端自 2026-12-04 起同样只读该远端地址（Tauri HTTP 插件，仅允许 `atlas.openapp.asia`，不做本地缓存），桌面构建不再把 `data/` 拷进安装包；Web 仍随站点发布 `/data/atlases`，并保留 PWA 离线缓存。
+三端自 2026-12-04 起**均不提供离线浏览、不在客户端缓存专题内容**：Web 从同域 `/data/atlases` 实时加载；移动端只读远端 `https://atlas.openapp.asia/data/atlases`；桌面端经 Tauri HTTP 插件只读同一地址（仅允许该域名）。
+移动端不再打包内置副本，桌面构建不再把 `data/` 拷进安装包；Web 仍随站点发布 `/data/atlases`，但已移除 PWA 与 Service Worker 缓存；`build:mobile-data` 仅作管道占位。
 
 1. 任何数据变更（事件、路线、专题、封面、索引）后必须依次执行：
 
@@ -88,7 +88,7 @@
    ```
 
 2. `pnpm build:search-index` 生成的 `data/atlases/search-index.json`，以及它回写的 `data/atlases/index.json` 中 `dataVersion`，必须一并提交，禁止手改。
-3. 移动端与桌面端均为「仅远端数据」：移动端不再生成 `apps/mobile/src/generated/atlasData.ts`，桌面构建不拷贝 `data/`；`pnpm build:mobile-data` 为空操作，仅保留管道位置。禁止在客户端新增数据副本。
+3. 三端均为「仅远端数据、无离线缓存」：移动端不再生成 `apps/mobile/src/generated/atlasData.ts`，桌面构建不拷贝 `data/`，Web 不注册 Service Worker；`pnpm build:mobile-data` 为空操作，仅保留管道位置。禁止在客户端新增数据副本或离线内容缓存。
 4. 修改专题内容必须同步该专题 `manifest.json` 的 `updatedAt`（`YYYY-MM-DD`，取实际改动日期），否则 `dataVersion` 与客户端数据更新提示不会变化。
 5. 封面使用 `1600×900` 位图（`png` 优先）；`.svg` 封面移动端 Image 不能直接渲染，界面会退化为字母占位。
 6. 提交前 `pnpm build:mobile-data --check` 必须输出 `✅ 移动端已切远端模式，无需校验内置数据映射`。
@@ -194,9 +194,8 @@ open http://quizgo-ecs:8081         # tailnet 调试口，无 TLS，仅供排障
   不要误判成配置错误，也不要「顺手补一条记录」。真要启用时：云解析加 A → `8.163.122.39` 即可，证书与 conf 都已就绪
 - 调试口只放行 `127.0.0.1` 与 `100.64.0.0/10`，安全组也未放行 8081
 - 深链（`/atlas/*`、`/search`）由 nginx 做 SPA 回退，可直接访问
-- **Service Worker 只在 https 下注册**（`http://100.65.110.80:8081` 不是 secure context）。
-  2026-11-24 已在正式站实测：SW `activated` 且正在控制页面，
-  `workbox-precache-v2` / `atlas-data` / `atlas-images` 三个缓存均已建立，控制台无报错
+- **网页版不使用 Service Worker**（2026-12-04 起）：PWA 与离线缓存已移除，`/sw.js` 仅保留一个清理旧版缓存的 kill switch；
+  `dist` 不再生成 workbox 产物，断网时专题数据加载失败
 
 ### Tailscale 还要不要（2026-11-24 复核结论：**要，且是刚需**）
 
@@ -412,7 +411,7 @@ curl -s https://atlas.openapp.asia/ | grep -c '粤ICP备2026058093号-2'        
 ```
 
 六条全过才算发布成功，`pnpm release` 第 7 步会逐条跑并打印。
-PWA 用户刷新即更新（`sw.js` 不缓存），无需额外操作。
+网页版不提供离线浏览：断网时专题数据加载失败；旧 PWA 用户首次打开新版会由 `/sw.js` 清空旧缓存并注销，之后刷新即最新。
 
 ### 7.4 回滚
 
@@ -428,7 +427,7 @@ ssh quizgo 'sudo rsync -a --delete /srv/atlas.prev/ /srv/atlas/'
 2. 不在服务器上构建、不直接修改 `/srv/atlas`
 3. 不把密钥、证书、`.env` 提交进仓库
 4. 数据与生成物必须同一次提交（见第 4 节）
-5. Service Worker 只在 https 生效；改 PWA 相关文件必须在 `https://atlas.openapp.asia` 上验证，调试口验证不算
+5. 网页版不注册 Service Worker；`/sw.js` 只用于清理旧版 PWA 缓存，改动后必须在 `https://atlas.openapp.asia` 验证旧缓存被清空且页面正常加载（调试口验证不算）
 
 ## 8. 与 OpenQuizGo 的跨项目协作
 

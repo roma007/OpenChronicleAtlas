@@ -246,7 +246,7 @@
 - [ ] 产物包含 `data/atlases/index.json` 与 10 个专题
 - [ ] SPA rewrites 正常（`/search`、`/privacy`、`/atlas/*` 直接访问不 404）
 - [ ] `/data/*` 缓存头生效；HTML 不长期缓存
-- [ ] PWA manifest、图标、主题色正确；离线策略符合预期
+- [ ] 网页版不注册 Service Worker、不缓存专题数据；`/sw.js` 仅用于清理旧版 PWA 缓存
 - [ ] Source map 策略确认（生产不公开敏感源码/密钥）
 
 ### 4.3 线上冒烟

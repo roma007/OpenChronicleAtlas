@@ -44,7 +44,7 @@
 
 | Artifact | 内容 | 条件 |
 | --- | --- | --- |
-| `atlas-web` | Web/PWA 静态包 zip | 始终 |
+| `atlas-web` | Web 静态包 zip | 始终 |
 | `atlas-macos-arm64` / `atlas-macos-x64` | `.dmg` + `.app.tar.gz` | 始终 |
 | `atlas-windows` | NSIS `.exe` | 始终 |
 | `atlas-android-debug` | 可安装的 debug APK | 始终 |
@@ -163,7 +163,7 @@ pnpm eas:submit:ios
 
 - 无定位权限；
 - 地图服务由高德提供；
-- 专题数据从官方数据源加载并缓存，首次启动需要联网；
+- 专题数据从官方数据源加载，首次启动需要联网，不提供离线缓存；
 - 无需登录。
 
 ### 2.2 macOS（Mac App Store）

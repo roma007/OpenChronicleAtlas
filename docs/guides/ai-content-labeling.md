@@ -37,7 +37,7 @@
 | Web 专题卡片 | 左下角「AI 生成示意图」角标 | `apps/web/src/components/atlas/AtlasCard.tsx` |
 | 移动端专题卡片 | 左下角「AI 生成示意图」角标 | `apps/mobile/src/screens/GalleryScreen.tsx` |
 | Web 关于页 | 「人工智能生成内容说明」一节 | `apps/web/src/pages/AboutPage.tsx` |
-| 移动端「关于」 | 同上的离线说明与来源入口 | `apps/mobile/src/components/common/AboutModal.tsx` |
+| 移动端「关于」 | 同上的应用内说明与来源入口 | `apps/mobile/src/components/common/AboutModal.tsx` |
 
 ### 2.2 隐式标识
 

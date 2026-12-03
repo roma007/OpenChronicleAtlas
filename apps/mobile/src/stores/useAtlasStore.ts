@@ -35,11 +35,6 @@ import {
   fetchLatestDataVersion,
   fetchSearchIndex,
 } from '../data/client';
-import {
-  clearAtlasCache,
-  consumeCacheHit,
-  resetCacheHit,
-} from '../data/cache';
 
 export type PlaybackSpeed = 0.5 | 1 | 2 | 4;
 export type BasemapMode = 'standard' | 'satellite';
@@ -86,7 +81,6 @@ interface MobileAtlasState {
   showAdminBoundaries: boolean;
   showRegionLabels: boolean;
   locale: Locale;
-  fromCache: boolean;
   mapView: ShareView | null;
   viewRequest: ViewRequest | null;
   /** 底图：高德标准矢量 / 高德卫星影像 */
@@ -116,7 +110,6 @@ interface MobileAtlasState {
   setActiveEntities(ids: string[]): void;
   setLocale(locale: Locale): void;
   hydrateLocale(): Promise<void>;
-  clearCache(): Promise<void>;
   setFilters(filters: AtlasFilters): void;
   toggleCategory(category: string): void;
   toggleRegion(regionId: string): void;
@@ -194,7 +187,6 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
   showAdminBoundaries: true,
   showRegionLabels: true,
   locale: 'zh',
-  fromCache: false,
   mapView: null,
   viewRequest: null,
   basemap: 'standard',
@@ -218,14 +210,12 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
   async loadIndex() {
     if (get().loading || get().index) return;
     set({ loading: true, error: null });
-    resetCacheHit();
     try {
       const index = await fetchAtlasIndex();
       set({
         index: index.atlases,
         dataVersion: index.dataVersion ?? null,
         loading: false,
-        fromCache: consumeCacheHit(),
       });
     } catch (error) {
       set({ error: (error as Error).message, loading: false });
@@ -247,7 +237,6 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
       regionFocus: null,
       routeFocus: null,
       selectedRoute: null,
-      fromCache: false,
       showTerritories: true,
       showAdminBoundaries: true,
       showRegionLabels: true,
@@ -255,7 +244,6 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
       cinematicOrbit: false,
       cinematicReturnView: null,
     });
-    resetCacheHit();
     try {
       const dataset = await fetchAtlas(atlasId);
       const activeEntityIds = new Set(
@@ -269,7 +257,6 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
         timeline,
         currentTime: timeline.start,
         playing: false,
-        fromCache: consumeCacheHit(),
       });
     } catch (error) {
       set({ error: (error as Error).message, loading: false });
@@ -328,11 +315,6 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
     } catch {
       // 读取失败时保持默认中文
     }
-  },
-
-  async clearCache() {
-    await clearAtlasCache();
-    set({ fromCache: false });
   },
 
   setFilters(filters) {
@@ -613,26 +595,21 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
     if (!current) return;
     try {
       const latest = await fetchLatestDataVersion();
-      // 请求成功说明网络恢复，离线横幅随之收起
-      set({ fromCache: false });
       if (latest && isDataVersionNewer(current, latest)) {
         set({ dataUpdateAvailable: true });
       }
     } catch {
-      // 网络失败时提示处于离线状态，下次检查再恢复
-      set({ fromCache: true });
+      // 网络失败时保持现状，下次再检查
     }
   },
 
   async applyDataUpdate() {
-    await clearAtlasCache();
     set({
       dataUpdateAvailable: false,
       index: null,
       dataset: null,
       searchIndex: null,
       error: null,
-      fromCache: false,
     });
     await get().loadIndex();
   },
@@ -640,14 +617,12 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
   async loadSearchData() {
     if (get().searchLoading || get().searchIndex) return;
     set({ searchLoading: true, searchError: null });
-    resetCacheHit();
     try {
       const searchIndex = await fetchSearchIndex();
       set({
         searchIndex,
         dataVersion: searchIndex.dataVersion ?? get().dataVersion,
         searchLoading: false,
-        fromCache: consumeCacheHit(),
       });
     } catch (error) {
       set({ searchError: (error as Error).message, searchLoading: false });

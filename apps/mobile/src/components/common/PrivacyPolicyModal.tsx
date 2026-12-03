@@ -11,7 +11,7 @@ interface Props {
   onClose: () => void;
 }
 
-/** App 内隐私政策（离线可读，不依赖外部域名）。 */
+/** App 内隐私政策（应用内可读，不依赖外部域名）。 */
 export function PrivacyPolicyModal({ visible, onClose }: Props) {
   const { t } = useI18n();
 

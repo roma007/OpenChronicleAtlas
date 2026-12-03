@@ -36,7 +36,6 @@ export function AtlasScreen({ route, navigation }: Props) {
   const pause = useAtlasStore((state) => state.pause);
   const play = useAtlasStore((state) => state.play);
   const setCinematicFollow = useAtlasStore((state) => state.setCinematicFollow);
-  const fromCache = useAtlasStore((state) => state.fromCache);
   const setLocale = useAtlasStore((state) => state.setLocale);
   const setActiveEntities = useAtlasStore((state) => state.setActiveEntities);
   const selectRoute = useAtlasStore((state) => state.selectRoute);
@@ -149,9 +148,6 @@ export function AtlasScreen({ route, navigation }: Props) {
                 {resolveLocalized(manifest.subtitle, locale)}
               </Text>
             ) : null}
-            {fromCache ? (
-              <Text style={styles.cacheBadge}>{t('offline.cacheBadge')}</Text>
-            ) : null}
           </View>
 
           <LanguageToggle />
@@ -213,17 +209,6 @@ const styles = StyleSheet.create({
   titleBlock: { flex: 1, marginLeft: spacing.xs },
   title: { fontSize: 17, fontWeight: '700', color: colors.ink },
   subtitle: { fontSize: 10, color: colors.inkSoft },
-  cacheBadge: {
-    alignSelf: 'flex-start',
-    marginTop: 2,
-    fontSize: 9,
-    color: colors.inkSoft,
-    backgroundColor: colors.ochre + '22',
-    borderRadius: radii.pill,
-    paddingHorizontal: 6,
-    paddingVertical: 1,
-    overflow: 'hidden',
-  },
   overlay: {
     position: 'absolute',
     top: 0,

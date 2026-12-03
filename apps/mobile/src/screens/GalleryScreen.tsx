@@ -3,7 +3,6 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useEffect, useState } from 'react';
 import {
   ActivityIndicator,
-  Alert,
   FlatList,
   Image,
   StyleSheet,
@@ -108,14 +107,11 @@ export function GalleryScreen({ navigation }: Props) {
   const loadIndex = useAtlasStore((state) => state.loadIndex);
   const [privacyOpen, setPrivacyOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
-  const fromCache = useAtlasStore((state) => state.fromCache);
-  const clearCache = useAtlasStore((state) => state.clearCache);
   const { locale, t } = useI18n();
   const { width } = useWindowDimensions();
   const columns = width >= 1000 ? 3 : width >= 680 ? 2 : 1;
   const cardWidth =
     (width - spacing.lg * 2 - spacing.lg * (columns - 1)) / columns;
-  const [cleared, setCleared] = useState(false);
 
   useEffect(() => {
     void loadIndex();
@@ -137,11 +133,6 @@ export function GalleryScreen({ navigation }: Props) {
               <LanguageToggle />
             </View>
             <Text style={styles.title}>{t('app.title')}</Text>
-            {fromCache ? (
-              <View style={styles.cacheBadge}>
-                <Text style={styles.cacheBadgeText}>{t('offline.cacheBadge')}</Text>
-              </View>
-            ) : null}
             <Text style={styles.subtitle}>{t('app.tagline')}</Text>
             <AnimatedPressable
               style={styles.searchButton}
@@ -154,35 +145,13 @@ export function GalleryScreen({ navigation }: Props) {
         }
         ListFooterComponent={
           index && index.length > 0 ? (
-            <View style={styles.cacheFooter}>
-              <AnimatedPressable
-                style={styles.cacheButton}
-                onPress={() => {
-                  Alert.alert(t('cache.clear'), t('cache.clearConfirm'), [
-                    { text: t('cache.cancel'), style: 'cancel' },
-                    {
-                      text: t('cache.clear'),
-                      style: 'destructive',
-                      onPress: () => {
-                        void clearCache().then(() => setCleared(true));
-                      },
-                    },
-                  ]);
-                }}
-              >
-                <Text style={styles.cacheButtonText}>
-                  {cleared ? t('cache.cleared') : t('cache.clear')}
-                </Text>
+            <View style={styles.footerLinks}>
+              <AnimatedPressable style={styles.privacyLink} onPress={() => setPrivacyOpen(true)}>
+                <Text style={styles.privacyLinkText}>{t('privacy.title')}</Text>
               </AnimatedPressable>
-              <Text style={styles.cacheHint}>{t('cache.clearHint')}</Text>
-              <View style={styles.footerLinks}>
-                <AnimatedPressable style={styles.privacyLink} onPress={() => setPrivacyOpen(true)}>
-                  <Text style={styles.privacyLinkText}>{t('privacy.title')}</Text>
-                </AnimatedPressable>
-                <AnimatedPressable style={styles.privacyLink} onPress={() => setAboutOpen(true)}>
-                  <Text style={styles.privacyLinkText}>{t('about.title')}</Text>
-                </AnimatedPressable>
-              </View>
+              <AnimatedPressable style={styles.privacyLink} onPress={() => setAboutOpen(true)}>
+                <Text style={styles.privacyLinkText}>{t('about.title')}</Text>
+              </AnimatedPressable>
             </View>
           ) : undefined
         }
@@ -247,27 +216,9 @@ const styles = StyleSheet.create({
   cardGrid: { flex: 1, minWidth: 0 },
   header: { gap: spacing.sm, marginBottom: spacing.sm },
   headerTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  cacheBadge: {
-    alignSelf: 'flex-start',
-    backgroundColor: colors.ochre + '22',
-    borderRadius: radii.pill,
-    paddingHorizontal: 10,
-    paddingVertical: 3,
-  },
-  cacheBadgeText: { fontSize: 10, color: colors.inkSoft },
-  cacheFooter: { alignItems: 'center', gap: spacing.xs, paddingTop: spacing.md },
-  footerLinks: { flexDirection: 'row', gap: spacing.lg },
+  footerLinks: { flexDirection: 'row', gap: spacing.lg, paddingTop: spacing.md },
   privacyLink: { paddingTop: spacing.sm },
   privacyLinkText: { fontSize: 12, color: colors.cinnabar, textDecorationLine: 'underline' },
-  cacheButton: {
-    borderWidth: 1,
-    borderColor: colors.ink + '18',
-    borderRadius: radii.pill,
-    paddingHorizontal: 14,
-    paddingVertical: 7,
-  },
-  cacheButtonText: { fontSize: 11, color: colors.inkSoft },
-  cacheHint: { fontSize: 10, color: colors.inkSoft, opacity: 0.6, textAlign: 'center' },
   kicker: { fontSize: 10, letterSpacing: 3, color: colors.cinnabar, fontWeight: '600' },
   title: { fontSize: 32, fontWeight: '700', color: colors.ink },
   subtitle: { fontSize: 14, lineHeight: 22, color: colors.inkSoft },
