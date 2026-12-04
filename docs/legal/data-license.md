@@ -32,7 +32,7 @@
 | --- | --- | --- |
 | Seshat Cliopatria | CC BY 4.0 | 隋唐、宋元、三国、郑和、明清、战国等疆域面 |
 | GeoNames | CC BY 4.0 | 抗日战争专题县治点位 |
-| 江山时序 jiangshan-map | GPL-3.0 | 抗日战争专题民国省界示意 |
+| ENP-China（Virtual Shanghai） | CC0 1.0 | 抗日战争专题民国省界（M257 起；旧版曾用江山时序 GPL-3.0） |
 | OpenStreetMap contributors | ODbL 1.0 | 京杭大运河现存航道几何 |
 | Natural Earth | public domain | 底图辅助数据 |
 

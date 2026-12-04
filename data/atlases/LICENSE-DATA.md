@@ -19,7 +19,7 @@
 
 - Seshat Cliopatria（CC BY 4.0）；
 - GeoNames（CC BY 4.0）；
-- 江山时序 jiangshan-map `region` 图层（GPL-3.0）；
+- ENP-China 民国省界（Virtual Shanghai，CC0 1.0；旧版曾用江山时序 GPL-3.0，已不再使用）；
 - OpenStreetMap 运河几何（ODbL 1.0）；
 - Natural Earth（public domain）；
 - 其余在 `ATTRIBUTION.md` 中列明的素材。
