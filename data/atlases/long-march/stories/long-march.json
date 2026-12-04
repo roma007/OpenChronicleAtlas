@@ -881,21 +881,16 @@
           "eventIds": [
             "wayaobao-meeting-1935-12"
           ],
-          "atlasTime": "1935-11-24",
+          "atlasTime": "1935-12-17",
           "text": {
             "zh": "十二月，中共中央在瓦窑堡召开扩大会议，确定建立抗日民族统一战线，并决定渡黄河东征。"
           },
           "camera": {
             "mode": "event",
-            "zoom": 7,
+            "zoom": 8,
             "cues": [
               {
                 "atMs": 0,
-                "eventId": "zhiluozhen-1935-11",
-                "zoom": 7
-              },
-              {
-                "atMs": 5000,
                 "eventId": "wayaobao-meeting-1935-12",
                 "zoom": 8
               }
@@ -903,7 +898,7 @@
           },
           "routeAnimation": {
             "entityId": "central-red-army",
-            "startDate": "1935-11-24",
+            "startDate": "1935-12-17",
             "endDate": "1935-12-25"
           },
           "audio": "audio/s23b-yunjian.m4a",
