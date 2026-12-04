@@ -3,6 +3,19 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.307] - 2026-12-04
+
+### Fixed
+- **Android 构建从未真正跑完**：`.github/workflows/build-installers.yml` 的
+  `concurrency.cancel-in-progress: true` 会让同一分支的每次 push 取消正在跑的整条流水线，
+  Gradle 是最慢的一步，日志结尾固定是 `The runner has received a shutdown signal`，
+  于是 APK 每次都停在编译中途（表现为 job「失败」，实为被取消）。
+- 把 Android 拆到独立工作流 `.github/workflows/build-android.yml`：`group: android-<ref>`、
+  `cancel-in-progress: false`，连续提交只会排队，不再打断编译；并加 `gradle/actions/setup-gradle`
+  缓存、签名密钥就地探测（有 `ANDROID_KEYSTORE_BASE64` 才构建 release AAB/APK）。
+- `build-installers.yml` 移除 Android job 与 `check-secrets` 的 android 输出；
+  `release` job 的 `needs` 不再引用已删除的 android/ios，避免 tag 发布任务被拖死。
+
 ## [v1.0.306] - 2026-12-04
 
 ### Changed
