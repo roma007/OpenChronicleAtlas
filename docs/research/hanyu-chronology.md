@@ -175,10 +175,10 @@
 ## 五、校验
 
 ```text
-pnpm validate:data          ✅ 14 个专题 / 2460 个事件（本专题 248 条）
-pnpm build:search-index     ✅ 2460 条事件，数据版本 2026-12-04-74b841dedd5b
-pnpm check:routes --atlas tang-song-badajia  ✅ 247 事件 / 95 路线段，0 个问题
-pnpm check:heads  --atlas tang-song-badajia  ✅ 95 段路线，0 个无来由端点
+pnpm validate:data          ✅ 14 个专题 / 2661 个事件（本专题 449 条）
+pnpm build:search-index     ✅ 2661 条事件，数据版本 2026-12-04-d9a0cae5c55d
+pnpm check:routes --atlas tang-song-badajia  ✅ 449 事件 / 93 路线段，0 个问题
+pnpm check:heads  --atlas tang-song-badajia  ✅ 93 段路线，0 个无来由端点
 pnpm check:land   --atlas tang-song-badajia  ✅ 0 条航线（无 naval 航段）
 pnpm typecheck / lint / test ✅
 ```
