@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "long-march-story",
+  "atlasId": "long-march",
+  "title": {
+    "zh": "长征：从瑞金到会宁",
+    "en": "The Long March: From Ruijin to Huining"
+  },
+  "subtitle": {
+    "zh": "地图 · 时间轴 · 语音讲解",
+    "en": "Map, timeline and narrated story"
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": { "zh": "序章：落脚点", "en": "Prologue: The Destination" },
+      "segments": [
+        {
+          "id": "s01",
+          "eventIds": ["zhaojin-1933-10", "baojiazhai-1933-11"],
+          "atlasTime": "1933-10-12",
+          "audio": "audio/s01.m4a",
+          "text": {
+            "zh": "一九三三年十月，陕西照金。国民党军以杨子恒为总指挥，调来四个正规团，又加上耀县、淳化、旬邑等县的民团，几千人，带着大炮，向照金苏区压过来。刘志丹没有死守，他带着红二十六军主力撤出照金，转到外线。十月十八日，薛家寨失守。陕甘边的党政军向包家寨、南梁转移。十一月，包家寨会议决定：恢复红二十六军，把根据地建在南梁。",
+            "en": "October 1933, Zhaojin, Shaanxi. Nationalist forces under Yang Ziheng brought four regular regiments, plus thousands of county militia from Yao, Chunhua and Xunyi, and pressed on the Zhaojin Soviet area with artillery. Liu Zhidan did not hold his ground; he led the main force of the 26th Red Army out of Zhaojin to fight on the outer lines. On 18 October, Xuejiazhai fell. The Party, government and military organs of the Shaan-Gan border moved towards Baojiazhai and Nanliang. In November, the Baojiazhai meeting decided to restore the 26th Red Army and build a base area centred on Nanliang."
+          },
+          "camera": { "mode": "event", "zoom": 8 },
+          "pauseAfterMs": 900
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": { "zh": "一、突围", "en": "I. Breaking Out" },
+      "segments": [
+        {
+          "id": "s02",
+          "eventIds": ["ruijin-1934-10", "yudu-1934-10"],
+          "atlasTime": "1934-10-10",
+          "audio": "audio/s02.m4a",
+          "text": {
+            "zh": "一九三四年十月，江西瑞金。中央红军主力和中央机关，从瑞金、于都出发，开始战略转移。十月十七日，部队渡过于都河，向湘南挺进。没有人知道，这一走，就是整整一年。",
+            "en": "October 1934, Ruijin, Jiangxi. The main force of the Central Red Army and the central organs set out from Ruijin and Yudu on a strategic transfer. On 17 October they crossed the Yudu River and moved towards southern Hunan. No one knew that this march would last a full year."
+          },
+          "camera": { "mode": "event", "zoom": 7 },
+          "pauseAfterMs": 900
+        },
+        {
+          "id": "s03",
+          "eventIds": ["xiangjiang-1934-11"],
+          "atlasTime": "1934-11-27",
+          "audio": "audio/s03.m4a",
+          "text": {
+            "zh": "十一月二十七日，广西兴安、全州、灌阳之间，湘江。中央红军要在这里突破第四道封锁线。红军控制屏山、大坪、凤凰嘴、界首等渡口，用新圩、脚山铺、光华铺阻击，掩护中央纵队过江。十二月一日下午，界首浮桥被炸毁。后卫红三十四师、红十八团被阻在湘江以东，损失惨重。这一战之后，中央红军从出发时的八万多人，锐减到三万多人。",
+            "en": "27 November, on the Xiang River between Xing'an, Quanzhou and Guanyang in Guangxi. The Central Red Army had to break the fourth blockade line. It held the crossings at Pingshan, Daping, Fenghuangzui and Jieshou, while blocking actions at Xinxu, Jiaoshanpu and Guanghuapu covered the central column. On the afternoon of 1 December the Jieshou pontoon bridge was blown up. The rear guard, the 34th Division and the 18th Regiment, were cut off east of the river and suffered heavy losses. After this battle the Central Red Army fell from more than 80,000 to just over 30,000."
+          },
+          "camera": { "mode": "event", "zoom": 8 },
+          "pauseAfterMs": 900
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": { "zh": "二、转折", "en": "II. The Turning Point" },
+      "segments": [
+        {
+          "id": "s04",
+          "eventIds": ["zunyi-1935-01"],
+          "atlasTime": "1935-01-15",
+          "audio": "audio/s04.m4a",
+          "text": {
+            "zh": "一九三五年一月，贵州遵义。中共中央政治局扩大会议在这里召开。会议总结第五次反“围剿”失败和长征初期失利的教训，实际确立了毛泽东在党中央和红军的领导地位。遵义会议，成为长征的转折点。",
+            "en": "January 1935, Zunyi, Guizhou. An enlarged meeting of the Politburo of the CPC Central Committee was held here. It reviewed the failure of the fifth counter-encirclement campaign and the early losses of the Long March, and in practice established Mao Zedong's leadership in the Party and the Red Army. Zunyi became the turning point of the Long March."
+          },
+          "camera": { "mode": "event", "zoom": 9 },
+          "pauseAfterMs": 900
+        },
+        {
+          "id": "s05",
+          "eventIds": [
+            "tucheng-1935-01",
+            "yidu-chishui-1935-01",
+            "erdu-chishui-1935-02",
+            "sandu-chishui-1935-03",
+            "sidu-chishui-1935-03"
+          ],
+          "atlasTime": "1935-01-29",
+          "audio": "audio/s05.m4a",
+          "text": {
+            "zh": "遵义会议之后，红军准备北渡长江。一月二十八日，土城青杠坡，红军与川军激战，因敌情判断有误，没有取胜。当天晚上，中革军委改变计划，西渡赤水。一月二十九日，一渡赤水，进入川南。二月十八日，二渡赤水，回师黔北，再占遵义。三月十六日，三渡赤水，做出北渡长江的姿态，把敌军引向川南。三月二十一日，四渡赤水，秘密东渡，把敌人甩在赤水河西岸。四渡赤水，红军在川黔滇边境来回穿插，终于跳出包围圈。",
+            "en": "After Zunyi, the Red Army prepared to cross the Yangtze northward. On 28 January, at Qinggangpo near Tucheng, it fought hard against Sichuanese troops but failed to win because the enemy situation had been misjudged. That night the Central Military Commission changed the plan and crossed the Chishui River westward. On 29 January the first crossing took the army into southern Sichuan. On 18 February the second crossing brought it back to northern Guizhou and Zunyi. On 16 March the third crossing feigned a northern crossing of the Yangtze and drew the enemy towards southern Sichuan. On 21 March the fourth crossing secretly turned east and left the enemy on the west bank. Four times across the Chishui: the Red Army threaded back and forth through the Sichuan-Guizhou-Yunnan border and finally broke out of the encirclement."
+          },
+          "camera": { "mode": "event", "zoom": 7 },
+          "routeAnimation": {
+            "entityId": "central-red-army",
+            "startDate": "1935-01-29",
+            "endDate": "1935-03-22"
+          },
+          "pauseAfterMs": 900
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": { "zh": "三、跳出包围", "en": "III. Out of the Encirclement" },
+      "segments": [
+        {
+          "id": "s06",
+          "eventIds": ["jinsha-1935-05", "dadu-1935-05", "luding-1935-05"],
+          "atlasTime": "1935-05-03",
+          "audio": "audio/s06.m4a",
+          "text": {
+            "zh": "一九三五年五月，云南皎平渡。中央红军主力用六条木船、三十七名船工，七天七夜渡过金沙江。等国民党军赶到，江面上只剩下空船。五月二十五日，四川安顺场，十七名勇士强渡大渡河，打开北上通道。五月二十九日，红四团一昼夜急行军二百四十里，赶到泸定桥。二十二名勇士攀着十三根铁索，冲过火墙，夺下泸定桥。",
+            "en": "May 1935, Jiaopingdu, Yunnan. The main force of the Central Red Army crossed the Jinsha River in seven days and nights with six wooden boats and thirty-seven boatmen. By the time the Nationalist troops arrived, only empty boats were left on the river. On 25 May at Anshunchang in Sichuan, seventeen heroes forced the Dadu River and opened the road north. On 29 May the 4th Regiment marched 240 li in a day and a night to reach Luding Bridge. Twenty-two heroes climbed along thirteen iron chains, charged through the flames, and took the bridge."
+          },
+          "camera": { "mode": "event", "zoom": 6 },
+          "routeAnimation": {
+            "entityId": "central-red-army",
+            "startDate": "1935-05-03",
+            "endDate": "1935-05-29"
+          },
+          "pauseAfterMs": 900
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": { "zh": "四、雪山草地", "en": "IV. Snow Mountains and Grassland" },
+      "segments": [
+        {
+          "id": "s07",
+          "eventIds": ["jiajinshan-1935-06", "caodi-1935-08", "lazigou-1935-09"],
+          "atlasTime": "1935-06-12",
+          "audio": "audio/s07.m4a",
+          "text": {
+            "zh": "一九三五年六月，中央红军翻越海拔四千多米的夹金山。这是长征路上的第一座大雪山，许多战士因为严寒和缺氧，倒在了山上。八月，红军从毛儿盖出发，穿越松潘草地。沼泽、暴雨、饥饿，造成大量非战斗减员。九月十七日，红一军团攻克甘肃迭部腊子口，打开了进入甘南的最后一道天险。",
+            "en": "June 1935: the Central Red Army crossed the Jiajin Mountains, more than 4,000 metres above sea level. It was the first great snow mountain of the Long March, and many soldiers fell to the cold and the thin air. In August the army set out from Maoergai and crossed the Songpan grasslands. Swamps, rainstorms and hunger caused heavy non-combat losses. On 17 September the 1st Army Corps took Lazikou in Diebu, Gansu, opening the last natural barrier into southern Gansu."
+          },
+          "camera": { "mode": "event", "zoom": 6 },
+          "routeAnimation": {
+            "entityId": "central-red-army",
+            "startDate": "1935-06-12",
+            "endDate": "1935-09-17"
+          },
+          "pauseAfterMs": 900
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": { "zh": "五、落脚与会师", "en": "V. Arrival and Meeting" },
+      "segments": [
+        {
+          "id": "s08",
+          "eventIds": ["wuqi-1935-10", "huining-1936-10", "jiangtaibao-1936-10"],
+          "atlasTime": "1935-10-19",
+          "audio": "audio/s08.m4a",
+          "text": {
+            "zh": "一九三五年十月十九日，中共中央率陕甘支队到达陕北吴起镇，进入西北苏区。中央红军的长征，在这里结束。一九三六年十月，红军三大主力在甘肃会宁、宁夏将台堡会师。从瑞金出发，到会宁会师，整整两年。长征，胜利结束。",
+            "en": "On 19 October 1935 the CPC Central Committee led the Shaan-Gan Detachment into Wuqi Town in northern Shaanxi, entering the northwest Soviet area. There the Central Red Army's Long March ended. In October 1936 the three main forces of the Red Army met at Huining in Gansu and Jiangtaibao in Ningxia. From Ruijin to Huining, two full years. The Long March had ended in victory."
+          },
+          "camera": { "mode": "event", "zoom": 6 },
+          "routeAnimation": {
+            "entityId": "central-red-army",
+            "startDate": "1935-10-19",
+            "endDate": "1936-10-22"
+          },
+          "pauseAfterMs": 1200
+        }
+      ]
+    }
+  ]
+}

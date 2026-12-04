@@ -1,0 +1,125 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {
+  loadAtlas,
+  storyFileSchema,
+  type DataSource,
+} from '../packages/shared/src/index.ts';
+
+class FsDataSource implements DataSource {
+  async readText(file: string): Promise<string> {
+    return fs.promises.readFile(file, 'utf8');
+  }
+
+  resolve(baseDir: string, relative: string): string {
+    return path.resolve(baseDir, relative);
+  }
+
+  dirname(file: string): string {
+    return path.dirname(file);
+  }
+}
+
+const root = path.resolve('data/atlases');
+const atlasIds = fs
+  .readdirSync(root, { withFileTypes: true })
+  .filter((entry) => entry.isDirectory())
+  .map((entry) => entry.name)
+  .sort();
+
+let failed = 0;
+let storyCount = 0;
+let segmentCount = 0;
+
+for (const atlasId of atlasIds) {
+  const storyDir = path.join(root, atlasId, 'stories');
+  if (!fs.existsSync(storyDir)) continue;
+
+  const dataset = await loadAtlas(path.join(root, atlasId, 'manifest.json'), {
+    dataSource: new FsDataSource(),
+  });
+  const files = fs
+    .readdirSync(storyDir)
+    .filter((file) => file.endsWith('.json'))
+    .sort();
+
+  for (const file of files) {
+    const filePath = path.join(storyDir, file);
+    try {
+      const raw = JSON.parse(fs.readFileSync(filePath, 'utf8')) as unknown;
+      const story = storyFileSchema.parse(raw);
+      if (story.atlasId !== atlasId) {
+        throw new Error(`atlasId=${story.atlasId} 与目录 ${atlasId} 不一致`);
+      }
+
+      for (const chapter of story.chapters) {
+        for (const segment of chapter.segments) {
+          for (const eventId of segment.eventIds) {
+            if (!dataset.eventsById.has(eventId)) {
+              throw new Error(`段 ${segment.id} 引用了不存在的事件 ${eventId}`);
+            }
+          }
+
+          if (
+            segment.atlasTime < dataset.manifest.timeRange.start ||
+            segment.atlasTime > dataset.manifest.timeRange.end
+          ) {
+            throw new Error(
+              `段 ${segment.id} 的 atlasTime ${segment.atlasTime} 超出专题时间范围`,
+            );
+          }
+
+          const audioPath = path.join(root, atlasId, segment.audio);
+          if (!fs.existsSync(audioPath)) {
+            throw new Error(`段 ${segment.id} 缺少音频文件 ${segment.audio}`);
+          }
+
+          if (segment.route) {
+            const exists = dataset.routes.some(
+              (route) =>
+                route.properties.entityId === segment.route?.entityId &&
+                route.properties.order === segment.route?.order,
+            );
+            if (!exists) {
+              throw new Error(
+                `段 ${segment.id} 引用了不存在的路线 ${segment.route.entityId}#${segment.route.order}`,
+              );
+            }
+          }
+
+          if (segment.routeAnimation) {
+            if (!dataset.entitiesById.has(segment.routeAnimation.entityId)) {
+              throw new Error(
+                `段 ${segment.id} 的 routeAnimation 引用了不存在的实体 ${segment.routeAnimation.entityId}`,
+              );
+            }
+            if (
+              segment.routeAnimation.startDate < dataset.manifest.timeRange.start ||
+              segment.routeAnimation.endDate > dataset.manifest.timeRange.end
+            ) {
+              throw new Error(`段 ${segment.id} 的 routeAnimation 超出专题时间范围`);
+            }
+          }
+
+          segmentCount += 1;
+        }
+      }
+      storyCount += 1;
+      console.log(
+        `✅ ${atlasId}/${file}：${story.chapters.length} 章 / ${story.chapters.reduce(
+          (sum, chapter) => sum + chapter.segments.length,
+          0,
+        )} 段`,
+      );
+    } catch (error) {
+      failed += 1;
+      console.error(`❌ ${atlasId}/${file}: ${(error as Error).message}`);
+    }
+  }
+}
+
+console.log(`\n共 ${storyCount} 个故事 / ${segmentCount} 段。`);
+if (failed > 0) {
+  console.error(`❌ ${failed} 个故事校验失败`);
+  process.exit(1);
+}

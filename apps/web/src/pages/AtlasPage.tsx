@@ -10,6 +10,7 @@ import { EventDetailPanel } from '../components/detail/EventDetailPanel';
 import { RouteDetailPanel } from '../components/detail/RouteDetailPanel';
 import { Legend } from '../components/layout/Legend';
 import { Timeline } from '../components/timeline/Timeline';
+import { StoryPanel } from '../components/story/StoryPanel';
 import { MapCanvas } from '../components/map/MapCanvas';
 import { BasemapToggle } from '../components/map/BasemapToggle';
 import { useAtlasStore } from '../stores/useAtlasStore';
@@ -39,6 +40,11 @@ export function AtlasPage() {
 
   const appliedShareRef = useRef(false);
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const [storyMode, setStoryMode] = useState(false);
+
+  useEffect(() => {
+    setStoryMode(false);
+  }, [atlasId]);
 
   useEffect(() => {
     if (atlasId) void loadAtlas(atlasId);
@@ -135,6 +141,23 @@ export function AtlasPage() {
           </div>
 
           <div className="flex shrink-0 items-center gap-3">
+            {manifest?.id === 'long-march' ? (
+              <button
+                type="button"
+                aria-pressed={storyMode}
+                onClick={() => {
+                  pause();
+                  setStoryMode((value) => !value);
+                }}
+                className={`rounded-full border px-3 py-1.5 text-xs transition ${
+                  storyMode
+                    ? 'border-cinnabar/40 bg-cinnabar text-parchment'
+                    : 'border-ink/10 text-ink-soft hover:border-cinnabar/40 hover:text-cinnabar'
+                }`}
+              >
+                {storyMode ? t('story.exit') : t('story.enter')}
+              </button>
+            ) : null}
             <BasemapToggle />
             <LanguageToggle />
             <button
@@ -159,7 +182,18 @@ export function AtlasPage() {
 
       <Legend className="absolute left-4 top-24 z-20 hidden max-h-[calc(100vh-16rem)] w-64 overflow-y-auto md:block" />
 
-      {manifest ? <Timeline /> : null}
+      {manifest ? (
+        storyMode ? (
+          <StoryPanel
+            onClose={() => {
+              setStoryMode(false);
+              pause();
+            }}
+          />
+        ) : (
+          <Timeline />
+        )
+      ) : null}
 
       <EventDetailPanel />
       <RouteDetailPanel />

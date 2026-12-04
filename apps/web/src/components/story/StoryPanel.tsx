@@ -1,0 +1,407 @@
+import {
+  parseDateString,
+  resolveLocalized,
+  storyFileSchema,
+  wgs84ToGcj02,
+  type StoryFile,
+  type StorySegment,
+} from '@atlas/shared';
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from 'react';
+import { dataUrl } from '../../data/client';
+import { useI18n } from '../../hooks/useI18n';
+import { useAtlasStore } from '../../stores/useAtlasStore';
+
+const SPEEDS = [0.75, 1, 1.25, 1.5] as const;
+
+function formatClock(seconds: number): string {
+  const safe = Number.isFinite(seconds) ? Math.max(0, Math.floor(seconds)) : 0;
+  const minute = Math.floor(safe / 60);
+  const second = safe % 60;
+  return `${minute}:${String(second).padStart(2, '0')}`;
+}
+
+interface FlatSegment {
+  chapterIndex: number;
+  chapterTitle: string;
+  segment: StorySegment;
+  segmentIndex: number;
+}
+
+export function StoryPanel({ onClose }: { onClose: () => void }) {
+  const dataset = useAtlasStore((state) => state.dataset);
+  const pause = useAtlasStore((state) => state.pause);
+  const setCurrentTime = useAtlasStore((state) => state.setCurrentTime);
+  const requestView = useAtlasStore((state) => state.requestView);
+  const selectEvent = useAtlasStore((state) => state.selectEvent);
+  const setBubbleEvent = useAtlasStore((state) => state.setBubbleEvent);
+  const { locale, t } = useI18n();
+
+  const [story, setStory] = useState<StoryFile | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [index, setIndex] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  const [progress, setProgress] = useState(0);
+  const [duration, setDuration] = useState(0);
+  const [speed, setSpeed] = useState<number>(1);
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const playAfterLoadRef = useRef(false);
+  const advanceTimerRef = useRef<number | undefined>(undefined);
+
+  const atlasId = dataset?.manifest.id ?? 'long-march';
+
+  useEffect(() => {
+    let cancelled = false;
+    setLoading(true);
+    setError(null);
+    fetch(dataUrl(`${atlasId}/stories/${atlasId}.json`), { cache: 'no-cache' })
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        return response.json() as Promise<unknown>;
+      })
+      .then((raw) => {
+        if (cancelled) return;
+        setStory(storyFileSchema.parse(raw));
+        setIndex(0);
+      })
+      .catch((loadError: Error) => {
+        if (!cancelled) setError(loadError.message);
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [atlasId]);
+
+  const flat = useMemo<FlatSegment[]>(() => {
+    if (!story) return [];
+    return story.chapters.flatMap((chapter, chapterIndex) =>
+      chapter.segments.map((segment, segmentIndex) => ({
+        chapterIndex,
+        chapterTitle: resolveLocalized(chapter.title, locale),
+        segment,
+        segmentIndex,
+      })),
+    );
+  }, [story, locale]);
+
+  const current = flat[index];
+  const currentRef = useRef<FlatSegment | undefined>(current);
+  currentRef.current = current;
+
+  const seekMapToSegment = useCallback(
+    (segment: StorySegment) => {
+      pause();
+      selectEvent(null);
+      setBubbleEvent(null);
+      setCurrentTime(parseDateString(segment.atlasTime));
+
+      const event = dataset?.eventsById.get(segment.eventIds[0] ?? '');
+      if (event) {
+        const point = wgs84ToGcj02(event.location.lng, event.location.lat);
+        requestView({
+          lng: point.lng,
+          lat: point.lat,
+          zoom: segment.camera?.zoom ?? 7,
+        });
+      }
+    },
+    [dataset, pause, requestView, selectEvent, setBubbleEvent, setCurrentTime],
+  );
+
+  // 切段：换音频、定位地图、复位进度。
+  // 依赖 segment.id 而不是 current 对象，避免切换语言时重载音频。
+  useEffect(() => {
+    const segment = currentRef.current?.segment;
+    if (!segment) return;
+    const audio = audioRef.current;
+    if (audio) {
+      audio.pause();
+      audio.src = dataUrl(`${atlasId}/${segment.audio}`);
+      audio.load();
+      audio.playbackRate = speed;
+    }
+    setProgress(0);
+    setDuration(0);
+    seekMapToSegment(segment);
+    // speed 只影响播放速率，不触发重新加载
+  }, [atlasId, current?.segment.id, seekMapToSegment]);
+
+  useEffect(() => {
+    if (audioRef.current) audioRef.current.playbackRate = speed;
+  }, [speed]);
+
+  // 卸载时停掉音频与定时器
+  useEffect(
+    () => () => {
+      audioRef.current?.pause();
+      if (advanceTimerRef.current !== undefined) {
+        window.clearTimeout(advanceTimerRef.current);
+      }
+    },
+    [],
+  );
+
+  const goTo = (nextIndex: number, autoplay = playing) => {
+    if (flat.length === 0) return;
+    const clamped = Math.max(0, Math.min(flat.length - 1, nextIndex));
+    if (clamped === index) return;
+    if (advanceTimerRef.current !== undefined) {
+      window.clearTimeout(advanceTimerRef.current);
+      advanceTimerRef.current = undefined;
+    }
+    playAfterLoadRef.current = autoplay;
+    setIndex(clamped);
+  };
+
+  const toggle = () => {
+    const audio = audioRef.current;
+    if (!audio || !current) return;
+    if (playing) {
+      audio.pause();
+      setPlaying(false);
+      return;
+    }
+    void audio
+      .play()
+      .then(() => setPlaying(true))
+      .catch(() => setPlaying(false));
+  };
+
+  const onLoadedMetadata = () => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    setDuration(audio.duration);
+    audio.playbackRate = speed;
+    if (playAfterLoadRef.current) {
+      playAfterLoadRef.current = false;
+      void audio
+        .play()
+        .then(() => setPlaying(true))
+        .catch(() => setPlaying(false));
+    }
+  };
+
+  const onTimeUpdate = () => {
+    const audio = audioRef.current;
+    if (!audio || !current) return;
+    setProgress(audio.currentTime);
+    const animation = current.segment.routeAnimation;
+    if (animation && Number.isFinite(audio.duration) && audio.duration > 0) {
+      const start = parseDateString(animation.startDate);
+      const end = parseDateString(animation.endDate);
+      const ratio = Math.min(1, Math.max(0, audio.currentTime / audio.duration));
+      setCurrentTime(start + (end - start) * ratio);
+    }
+  };
+
+  const onEnded = () => {
+    setPlaying(false);
+    if (index >= flat.length - 1) return;
+    const wait = current?.segment.pauseAfterMs ?? 600;
+    advanceTimerRef.current = window.setTimeout(() => {
+      playAfterLoadRef.current = true;
+      setIndex((value) => Math.min(flat.length - 1, value + 1));
+    }, wait);
+  };
+
+  const seekAudio = (value: number) => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.currentTime = value;
+    setProgress(value);
+    const animation = current?.segment.routeAnimation;
+    if (animation && Number.isFinite(audio.duration) && audio.duration > 0) {
+      const start = parseDateString(animation.startDate);
+      const end = parseDateString(animation.endDate);
+      setCurrentTime(start + (end - start) * (value / audio.duration));
+    }
+  };
+
+  const changeSpeed = (value: number) => {
+    setSpeed(value);
+    if (audioRef.current) audioRef.current.playbackRate = value;
+  };
+
+  const event = current
+    ? dataset?.eventsById.get(current.segment.eventIds[0] ?? '')
+    : undefined;
+  const eventName = event ? resolveLocalized(event.name, locale) : '';
+  const caption = current ? resolveLocalized(current.segment.text, locale) : '';
+
+  if (loading) {
+    return (
+      <StoryShell>
+        <p className="text-sm tracking-wider text-ink-soft">{t('story.loading')}</p>
+      </StoryShell>
+    );
+  }
+
+  if (error || !story || flat.length === 0) {
+    return (
+      <StoryShell>
+        <div className="flex items-center justify-between gap-4">
+          <p className="text-sm text-cinnabar">
+            {t('story.error')}
+            {error ? `：${error}` : ''}
+          </p>
+          <button
+            type="button"
+            onClick={onClose}
+            className="shrink-0 rounded-full border border-ink/15 px-3 py-1 text-xs text-ink-soft hover:border-cinnabar/40 hover:text-cinnabar"
+          >
+            {t('story.exit')}
+          </button>
+        </div>
+      </StoryShell>
+    );
+  }
+
+  return (
+    <StoryShell>
+      <audio
+        ref={audioRef}
+        preload="metadata"
+        onLoadedMetadata={onLoadedMetadata}
+        onTimeUpdate={onTimeUpdate}
+        onEnded={onEnded}
+        onPlay={() => setPlaying(true)}
+        onPause={() => setPlaying(false)}
+      />
+
+      <div className="flex flex-wrap items-start justify-between gap-2">
+        <div className="min-w-0">
+          <p className="text-[10px] uppercase tracking-[0.2em] text-ink-soft/60">
+            {t('story.enter')} · {current?.chapterTitle}
+          </p>
+          <p className="truncate font-serif text-sm font-semibold text-ink">
+            {eventName || resolveLocalized(story.title, locale)}
+          </p>
+        </div>
+        <div className="flex shrink-0 items-center gap-2">
+          <span className="rounded-full border border-cinnabar/25 bg-cinnabar/5 px-2 py-0.5 text-[10px] text-cinnabar">
+            {t('story.aiVoice')}
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              audioRef.current?.pause();
+              onClose();
+            }}
+            className="rounded-full border border-ink/15 px-3 py-1 text-xs text-ink-soft hover:border-cinnabar/40 hover:text-cinnabar"
+          >
+            {t('story.exit')}
+          </button>
+        </div>
+      </div>
+
+      <div className="mt-2 flex items-center gap-2">
+        <button
+          type="button"
+          onClick={toggle}
+          aria-label={playing ? t('story.pause') : t('story.play')}
+          className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-cinnabar text-parchment transition hover:bg-cinnabar/90"
+        >
+          <span aria-hidden className="text-[12px] leading-none">
+            {playing ? '❚❚' : '▶'}
+          </span>
+        </button>
+        <button
+          type="button"
+          onClick={() => goTo(index - 1)}
+          aria-label={t('story.previous')}
+          disabled={index <= 0}
+          className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-ink/15 text-sm text-ink-soft disabled:opacity-35"
+        >
+          ‹
+        </button>
+        <button
+          type="button"
+          onClick={() => goTo(index + 1)}
+          aria-label={t('story.next')}
+          disabled={index >= flat.length - 1}
+          className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-ink/15 text-sm text-ink-soft disabled:opacity-35"
+        >
+          ›
+        </button>
+
+        <input
+          type="range"
+          min={0}
+          max={Number.isFinite(duration) ? duration : 0}
+          step={0.1}
+          value={Math.min(progress, Number.isFinite(duration) ? duration : progress)}
+          onChange={(changeEvent) => seekAudio(Number(changeEvent.target.value))}
+          aria-label={t('story.play')}
+          className="min-w-0 flex-1 accent-cinnabar"
+        />
+
+        <span className="shrink-0 text-[10px] tabular-nums text-ink-soft/70">
+          {formatClock(progress)} / {formatClock(duration)}
+        </span>
+
+        <select
+          aria-label={t('story.chapter')}
+          value={index}
+          onChange={(changeEvent) => goTo(Number(changeEvent.target.value))}
+          className="max-w-[9rem] shrink-0 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft"
+        >
+          {flat.map((entry, entryIndex) => (
+            <option key={entry.segment.id} value={entryIndex}>
+              {entry.chapterIndex + 1}.{entry.segmentIndex + 1} {entry.chapterTitle}
+            </option>
+          ))}
+        </select>
+
+        <select
+          aria-label={t('story.speed')}
+          value={speed}
+          onChange={(changeEvent) => changeSpeed(Number(changeEvent.target.value))}
+          className="shrink-0 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft"
+        >
+          {SPEEDS.map((value) => (
+            <option key={value} value={value}>
+              {value}x
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div className="mt-2 max-h-[22vh] overflow-y-auto rounded-xl bg-ink/[0.03] px-3 py-2">
+        <p className="text-sm leading-6 text-ink">{caption}</p>
+        <p className="mt-1 text-[10px] tabular-nums text-ink-soft/60">
+          {current?.segment.atlasTime}
+          {event?.location.place
+            ? ` · ${resolveLocalized(event.location.place, locale)}`
+            : ''}
+          {' · '}
+          {index + 1}/{flat.length}
+        </p>
+      </div>
+    </StoryShell>
+  );
+}
+
+function StoryShell({ children }: { children: ReactNode }) {
+  return (
+    <section
+      aria-label="语音讲解"
+      className="pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 pb-3 md:px-6 md:pb-5"
+    >
+      <div className="pointer-events-auto mx-auto max-w-4xl rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
+        {children}
+      </div>
+    </section>
+  );
+}
