@@ -373,7 +373,13 @@
           "id": "s09",
           "eventIds": [
             "loushanguan-1935-02",
-            "zunyi-campaign-1935-02"
+            "tongzi-1935-02",
+            "zunyi-campaign-1935-02",
+            "honghuagang-1935-02",
+            "laoyashan-1935-02",
+            "zhongzhuangpu-1935-02",
+            "kmt-guizhou-loushanguan-1935-02",
+            "kmt-wuqiwei-counterattack-1935-02"
           ],
           "atlasTime": "1935-02-25",
           "text": {
@@ -381,7 +387,7 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 8,
+            "zoom": 9,
             "cues": [
               {
                 "atMs": 0,
@@ -389,8 +395,18 @@
                 "zoom": 9
               },
               {
-                "atMs": 18000,
+                "atMs": 14000,
                 "eventId": "zunyi-campaign-1935-02",
+                "zoom": 8
+              },
+              {
+                "atMs": 22000,
+                "eventId": "honghuagang-1935-02",
+                "zoom": 9
+              },
+              {
+                "atMs": 30000,
+                "eventId": "zhongzhuangpu-1935-02",
                 "zoom": 8
               }
             ]
