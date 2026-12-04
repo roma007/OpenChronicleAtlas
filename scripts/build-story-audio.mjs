@@ -1,13 +1,17 @@
 #!/usr/bin/env node
 /**
- * 用 macOS `say` 生成故事旁白音频，再用 ffmpeg 转成 m4a。
+ * 生成故事旁白音频。
+ *
+ * 默认使用 Microsoft Edge TTS 的 `zh-CN-YunjianNeural`（云健），输出 m4a。
+ * 需要先安装：`pip install edge-tts`（或使用 `EDGE_TTS_BIN` 指向可执行文件）。
  *
  * 用法：
  *   node scripts/build-story-audio.mjs data/atlases/long-march/stories/long-march.json
- *   STORY_VOICE=Tingting STORY_RATE=165 node scripts/build-story-audio.mjs ...
+ *   STORY_VOICE=zh-CN-YunyangNeural node scripts/build-story-audio.mjs ...
+ *   STORY_ENGINE=say node scripts/build-story-audio.mjs ...   # macOS 本地演示音
  *
- * 说明：这是演示/初稿用的离线生成脚本，不进入 CI；正式发布建议换成
- * 可商用 TTS 或真人配音，并把授权记录写进 data/atlases/ATTRIBUTION.md。
+ * 说明：Edge TTS 只适合做 demo；正式商用请换 Azure TTS（同一批声音，有商用授权）
+ * 或已授权真人配音，并把授权/生成记录写进 data/atlases/ATTRIBUTION.md。
  */
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -20,8 +24,14 @@ if (!storyPath) {
   process.exit(1);
 }
 
-const voice = process.env.STORY_VOICE ?? 'Tingting';
-const rate = process.env.STORY_RATE ?? '165';
+const engine = process.env.STORY_ENGINE ?? 'edge';
+const voice = process.env.STORY_VOICE ?? 'zh-CN-YunjianNeural';
+const rate = process.env.STORY_RATE ?? '-8%';
+const pitch = process.env.STORY_PITCH ?? '-2Hz';
+const edgeBin = process.env.EDGE_TTS_BIN ?? 'edge-tts';
+const sayVoice = process.env.STORY_SAY_VOICE ?? 'Tingting';
+const sayRate = process.env.STORY_SAY_RATE ?? '165';
+
 const story = JSON.parse(fs.readFileSync(storyPath, 'utf8'));
 const atlasDir = path.dirname(path.dirname(path.resolve(storyPath)));
 
@@ -35,15 +45,39 @@ for (const chapter of story.chapters ?? []) {
     }
     const out = path.join(atlasDir, segment.audio);
     fs.mkdirSync(path.dirname(out), { recursive: true });
-    const tmp = path.join(os.tmpdir(), `${story.id}-${segment.id}.aiff`);
+    const tmpText = path.join(os.tmpdir(), `${story.id}-${segment.id}.txt`);
+    const tmpMedia = path.join(
+      os.tmpdir(),
+      `${story.id}-${segment.id}.${engine === 'say' ? 'aiff' : 'mp3'}`,
+    );
+    fs.writeFileSync(tmpText, text, 'utf8');
 
-    execFileSync('say', ['-v', voice, '-r', rate, '-o', tmp, text]);
+    if (engine === 'say') {
+      execFileSync('say', ['-v', sayVoice, '-r', sayRate, '-o', tmpMedia, text]);
+    } else {
+      execFileSync(edgeBin, [
+        '--voice',
+        voice,
+        '--rate',
+        rate,
+        '--pitch',
+        pitch,
+        '--file',
+        tmpText,
+        '--write-media',
+        tmpMedia,
+        '--no-progress',
+      ]);
+    }
+
+    const producer =
+      engine === 'say' ? `macOS say (${sayVoice})` : `Microsoft Edge TTS (${voice})`;
     execFileSync('ffmpeg', [
       '-y',
       '-loglevel',
       'error',
       '-i',
-      tmp,
+      tmpMedia,
       '-c:a',
       'aac',
       '-b:a',
@@ -51,12 +85,14 @@ for (const chapter of story.chapters ?? []) {
       '-metadata',
       'title=OpenChronicle Atlas AI narration',
       '-metadata',
-      'comment=AI-generated speech (macOS say, Tingting); TC260:AIGC',
+      `comment=AI-generated speech (${producer}); TC260:AIGC`,
       out,
     ]);
-    fs.rmSync(tmp, { force: true });
+
+    fs.rmSync(tmpText, { force: true });
+    fs.rmSync(tmpMedia, { force: true });
     console.log(`✅ ${segment.id} → ${path.relative(process.cwd(), out)}`);
     count += 1;
   }
 }
-console.log(`\n完成：${count} 段音频，voice=${voice}，rate=${rate}`);
+console.log(`\n完成：${count} 段音频，engine=${engine}，voice=${voice}`);
