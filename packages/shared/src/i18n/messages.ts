@@ -3,7 +3,7 @@ import type { Locale } from './locale';
 const zh = {
   'app.title': '史迹时空',
   'app.tagline':
-    '以地图与时间轴浏览历史专题的路线、事件与时空演变。专题以数据包接入，平台不绑定单一历史叙事。',
+    '以地图与时间轴浏览历史专题的路线、事件与时空演变。',
   'app.footer': '史迹时空',
   'app.footerData': '数据为示意初稿，待史料校订',
   'privacy.link': '隐私政策',
@@ -68,8 +68,6 @@ const zh = {
   'gallery.subtitle': '历史专题',
   'gallery.count': '{count} 个专题',
   'gallery.searchEvents': '搜索事件 →',
-  'gallery.dataContract': '数据契约 v1.2.0',
-  'gallery.mapService': '地图服务 · 高德',
   'gallery.empty': '还没有专题数据包。请按 docs/schema/atlas-schema-v1.2.0.md 添加。',
   'gallery.errorTitle': '专题索引加载失败',
 
@@ -282,7 +280,7 @@ const zh = {
 const en: Record<keyof typeof zh, string> = {
   'app.title': 'OpenChronicle Atlas',
   'app.tagline':
-    'Explore historical atlases through maps and timelines. Atlases are pluggable data packages; the platform does not prescribe a single historical narrative.',
+    'Explore historical atlases through maps and timelines.',
   'app.footer': 'OpenChronicle Atlas',
   'app.footerData': 'Illustrative draft data, pending historical review',
   'privacy.link': 'Privacy Policy',
@@ -347,8 +345,6 @@ const en: Record<keyof typeof zh, string> = {
   'gallery.subtitle': 'Historical atlases',
   'gallery.count': '{count} atlases',
   'gallery.searchEvents': 'Search events →',
-  'gallery.dataContract': 'Data contract v1.2.0',
-  'gallery.mapService': 'Map service · AMap',
   'gallery.empty':
     'No atlas data packages yet. Add one following docs/schema/atlas-schema-v1.2.0.md.',
   'gallery.errorTitle': 'Failed to load atlas index',

@@ -40,11 +40,6 @@ export function AtlasGalleryPage() {
               >
                 {t('gallery.searchEvents')}
               </Link>
-              <p className="text-xs leading-6 text-ink-soft/80 md:text-right">
-                {t('gallery.dataContract')}
-                <br />
-                {t('gallery.mapService')}
-              </p>
             </div>
           </div>
         </div>
