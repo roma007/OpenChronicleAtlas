@@ -3,6 +3,14 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.311] - 2026-12-04
+
+### Changed
+- **专题首页去掉技术元信息**：头部右侧不再显示「数据契约 v1.2.0」「地图服务 · 高德」两行
+  （删除 `gallery.dataContract` / `gallery.mapService` 文案与渲染）。
+- **首页副标题精简**：`app.tagline` 去掉「专题以数据包接入，平台不绑定单一历史叙事。」，
+  中英文同步；Web 与移动端共用同一条文案。
+
 ## [v1.0.310] - 2026-12-04
 
 ### Changed
