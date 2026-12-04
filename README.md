@@ -297,13 +297,18 @@ pnpm --filter @atlas/mobile exec expo prebuild   # 生成 android/ios（已 giti
 
 ## 八、数据来源与许可
 
-- 事件、路线与专题文本：项目自行整理，示意初稿，待史料页码级校订；
+- 事件、路线、专题文本与手绘示意面：项目自行整理，示意初稿，待史料页码级校订；
+  版权归 © 2026 roma007，**保留所有权利**（`LicenseRef-Atlas-Proprietary-1.0`），
+  商业使用需书面授权，详见 [`data/atlases/LICENSE-DATA.md`](data/atlases/LICENSE-DATA.md)；
+  2026-12-04 之前发布的版本按 CC BY 4.0 提供；
 - 时代疆域面（隋唐、宋元、三国、郑和）：**Seshat Cliopatria**，CC BY 4.0；
 - 明清疆域面：**World Empires**（底层 Cliopatria），CC BY 4.0；
 - 郑和专题的满剌加、古里、忽鲁谟斯、溜山、佐法儿、东非城邦与古吉拉特为示意补绘，不是 Cliopatria 数据；
   - 仓库：https://github.com/Seshat-Global-History-Databank/cliopatria
   - 引用：Bennett, J. S., Mutch, E., & Chalstrey, E. (2025). Cliopatria. *Scientific Data*.
 - 详细修改说明与署名见 [`data/atlases/ATTRIBUTION.md`](data/atlases/ATTRIBUTION.md)；
+- 代码按 MIT 许可；项目自有数据按 All Rights Reserved；两者分开授权，时间线见
+  [`LICENSE-CHANGE.md`](LICENSE-CHANGE.md)；
 - Cliopatria 边界为学术估算，不是精确国界，不应作为边界测量或领土主张的依据。
 
 ### 人工智能生成内容

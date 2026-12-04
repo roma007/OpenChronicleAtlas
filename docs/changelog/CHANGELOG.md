@@ -12,6 +12,13 @@
 ## [数据更新] 2026-12-04
 
 ### Changed
+- **数据许可改为保留所有权利**：14 个专题 `manifest.json` 的 `license` 从 `CC-BY-4.0`
+  改为 `LicenseRef-Atlas-Proprietary-1.0`；新增 `data/atlases/LICENSE-DATA.md`、
+  根 `LICENSE-DATA`、`LICENSE-CHANGE.md` 与 `docs/legal/data-license.md`；
+  更新 `data/atlases/ATTRIBUTION.md`、`README.md` 第八节与数据契约说明。
+  第三方数据（Seshat Cliopatria、GeoNames、江山时序、OpenStreetMap、Natural Earth）
+  仍按各自许可提供，未并入专有许可。2026-12-04 之前发布的版本仍为 CC BY 4.0，
+  该授权对已分发副本不可撤回。详见 ADR-0016。
 - **唐宋八大家 · 韩愈生平分期与作品**：`data/atlases/tang-song-badajia` 韩愈事件 15 → 108，
   路线 11 → 30 段。按十一期补出生、父卒、随兄贬韶州、迁宣城、应举、汴徐幕府、四门博士、
   阳山、江陵、三为博士、分司东都、淮西、潮州、袁州、镇州宣慰等生平锚点；

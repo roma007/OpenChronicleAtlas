@@ -89,6 +89,12 @@ type LocalizedString = string | { zh: string; en?: string };
 }
 ```
 
+> **许可说明（2026-12-04）**：上例中的 `CC-BY-4.0` 为历史值。自 2026-12-04 起，
+> 项目自有数据按 `LicenseRef-Atlas-Proprietary-1.0`（All Rights Reserved）提供，
+> 见 [`LICENSE-DATA.md`](../../data/atlases/LICENSE-DATA.md)；第三方数据仍按各自许可，
+> 见 [`ATTRIBUTION.md`](../../data/atlases/ATTRIBUTION.md)。字段仍为自由字符串，
+> 不引入枚举校验。
+
 ### 3.2 字段定义
 
 | 字段 | 类型 | 必填 | 说明 |
