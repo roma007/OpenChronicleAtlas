@@ -1011,7 +1011,7 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1056-03-01",
-        "endDate": "1057-03-01",
+        "endDate": "1057-03-31",
         "order": 1,
         "segmentType": "advance",
         "name": {
@@ -1019,8 +1019,100 @@
           "en": "Meishan, Meizhou – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.31,
+            34.8
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            108.94,
+            34.34
+          ],
+          [
+            104.07,
+            30.57
+          ],
+          [
+            103.83,
+            30.05
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "sushi",
+        "startDate": "1057-05-01",
+        "endDate": "1057-08-31",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "开封府—眉州眉山（归蜀守制）",
+          "en": "Kaifeng – Meishan (mourning)"
+        },
+        "description": {
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.83,
+            30.05
+          ],
+          [
+            104.07,
+            30.57
+          ],
+          [
+            108.94,
+            34.34
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "sushi",
+        "startDate": "1059-10-01",
+        "endDate": "1060-02-28",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "眉州眉山—开封府（服除还朝）",
+          "en": "Meishan – Kaifeng (return to court)"
+        },
+        "description": {
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1052,17 +1144,17 @@
       },
       "properties": {
         "entityId": "sushi",
-        "startDate": "1061-10-01",
-        "endDate": "1061-11-01",
-        "order": 2,
+        "startDate": "1061-11-01",
+        "endDate": "1061-12-31",
+        "order": 4,
         "segmentType": "advance",
         "name": {
           "zh": "开封府—凤翔府",
-          "en": "Kaifeng – Fengxiang Prefecture"
+          "en": "Kaifeng – Fengxiang"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1095,16 +1187,108 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1064-12-01",
-        "endDate": "1065-02-01",
-        "order": 3,
+        "endDate": "1065-02-28",
+        "order": 5,
         "segmentType": "advance",
         "name": {
           "zh": "凤翔府—开封府",
-          "en": "Fengxiang Prefecture – Kaifeng"
+          "en": "Fengxiang – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.31,
+            34.8
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            108.94,
+            34.34
+          ],
+          [
+            104.07,
+            30.57
+          ],
+          [
+            103.83,
+            30.05
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "sushi",
+        "startDate": "1066-05-01",
+        "endDate": "1066-07-31",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "开封府—眉州眉山（父丧归蜀）",
+          "en": "Kaifeng – Meishan (funeral)"
+        },
+        "description": {
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.83,
+            30.05
+          ],
+          [
+            104.07,
+            30.57
+          ],
+          [
+            108.94,
+            34.34
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "sushi",
+        "startDate": "1068-05-01",
+        "endDate": "1068-07-31",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "眉州眉山—开封府（服除还朝）",
+          "en": "Meishan – Kaifeng (return to court)"
+        },
+        "description": {
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1129,8 +1313,8 @@
             32.39
           ],
           [
-            119.45,
-            32.2
+            118.8,
+            32.06
           ],
           [
             120.62,
@@ -1145,16 +1329,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1071-10-01",
-        "endDate": "1071-11-01",
-        "order": 4,
+        "endDate": "1071-11-30",
+        "order": 8,
         "segmentType": "advance",
         "name": {
           "zh": "开封府—杭州",
           "en": "Kaifeng – Hangzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1191,16 +1375,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1074-09-01",
-        "endDate": "1074-11-01",
-        "order": 5,
+        "endDate": "1074-11-30",
+        "order": 9,
         "segmentType": "advance",
         "name": {
           "zh": "杭州—密州",
           "en": "Hangzhou – Mizhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1229,16 +1413,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1077-03-01",
-        "endDate": "1077-04-01",
-        "order": 6,
+        "endDate": "1077-04-30",
+        "order": 10,
         "segmentType": "advance",
         "name": {
           "zh": "密州—徐州",
           "en": "Mizhou – Xuzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1263,8 +1447,8 @@
             32.39
           ],
           [
-            119.45,
-            32.2
+            118.8,
+            32.06
           ],
           [
             120.62,
@@ -1279,16 +1463,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1079-03-01",
-        "endDate": "1079-08-01",
-        "order": 7,
+        "endDate": "1079-04-30",
+        "order": 11,
         "segmentType": "advance",
         "name": {
           "zh": "徐州—湖州",
           "en": "Xuzhou – Huzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1305,24 +1489,50 @@
             30.89
           ],
           [
-            119.45,
-            32.2
-          ],
-          [
             118.8,
             32.06
           ],
           [
-            117.18,
-            34.26
+            117.2,
+            34.2
           ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "sushi",
+        "startDate": "1079-07-01",
+        "endDate": "1079-08-31",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "湖州—开封府（被逮）",
+          "en": "Huzhou – Kaifeng (arrest)"
+        },
+        "description": {
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             114.31,
             34.8
           ],
           [
-            114.36,
-            32.98
+            114.6,
+            32.0
           ],
           [
             114.88,
@@ -1332,17 +1542,17 @@
       },
       "properties": {
         "entityId": "sushi",
-        "startDate": "1079-08-15",
-        "endDate": "1080-02-01",
-        "order": 8,
+        "startDate": "1079-12-01",
+        "endDate": "1080-02-28",
+        "order": 13,
         "segmentType": "advance",
         "name": {
-          "zh": "湖州—黄州",
-          "en": "Huzhou – Huangzhou"
+          "zh": "开封府—黄州（贬谪）",
+          "en": "Kaifeng – Huangzhou (exile)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1371,16 +1581,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1084-03-01",
-        "endDate": "1084-04-01",
-        "order": 9,
+        "endDate": "1084-04-30",
+        "order": 14,
         "segmentType": "advance",
         "name": {
           "zh": "黄州—庐山",
           "en": "Huangzhou – Mount Lu"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1397,8 +1607,8 @@
             29.55
           ],
           [
-            116,
-            29.7
+            116.22,
+            29.73
           ],
           [
             118.8,
@@ -1416,17 +1626,17 @@
       },
       "properties": {
         "entityId": "sushi",
-        "startDate": "1084-05-01",
-        "endDate": "1085-01-01",
-        "order": 10,
+        "startDate": "1084-04-01",
+        "endDate": "1085-05-31",
+        "order": 15,
         "segmentType": "advance",
         "name": {
-          "zh": "庐山—常州",
-          "en": "Mount Lu – Changzhou"
+          "zh": "庐山—常州（经湖口、金陵）",
+          "en": "Mount Lu – Changzhou via Hukou and Jinling"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1447,16 +1657,46 @@
             32.2
           ],
           [
-            119.42,
-            32.39
+            120.3,
+            34.0
           ],
           [
-            119.02,
-            33.5
+            120.75,
+            37.81
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "sushi",
+        "startDate": "1085-07-01",
+        "endDate": "1085-10-31",
+        "order": 16,
+        "segmentType": "advance",
+        "name": {
+          "zh": "常州—登州",
+          "en": "Changzhou – Dengzhou"
+        },
+        "description": {
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.75,
+            37.81
           ],
           [
-            115.65,
-            34.41
+            118.0,
+            37.0
           ],
           [
             114.31,
@@ -1466,17 +1706,17 @@
       },
       "properties": {
         "entityId": "sushi",
-        "startDate": "1086-03-01",
-        "endDate": "1086-05-01",
-        "order": 11,
+        "startDate": "1085-10-31",
+        "endDate": "1085-12-31",
+        "order": 17,
         "segmentType": "advance",
         "name": {
-          "zh": "常州—开封府",
-          "en": "Changzhou – Kaifeng"
+          "zh": "登州—开封府（召还）",
+          "en": "Dengzhou – Kaifeng (recall)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1513,16 +1753,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1089-06-01",
-        "endDate": "1089-07-01",
-        "order": 12,
+        "endDate": "1089-07-31",
+        "order": 18,
         "segmentType": "advance",
         "name": {
-          "zh": "开封府—杭州",
-          "en": "Kaifeng – Hangzhou"
+          "zh": "开封府—杭州（出知）",
+          "en": "Kaifeng – Hangzhou (appointment)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1559,16 +1799,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1091-06-01",
-        "endDate": "1091-08-01",
-        "order": 13,
+        "endDate": "1091-08-31",
+        "order": 19,
         "segmentType": "advance",
         "name": {
           "zh": "杭州—颍州",
           "en": "Hangzhou – Yingzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1596,17 +1836,17 @@
       },
       "properties": {
         "entityId": "sushi",
-        "startDate": "1092-07-01",
-        "endDate": "1092-08-01",
-        "order": 14,
+        "startDate": "1092-01-01",
+        "endDate": "1092-02-28",
+        "order": 20,
         "segmentType": "advance",
         "name": {
           "zh": "颍州—扬州",
           "en": "Yingzhou – Yangzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1623,9 +1863,43 @@
             32.39
           ],
           [
-            119.42,
-            32.39
+            119.02,
+            33.5
           ],
+          [
+            115.65,
+            34.41
+          ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "sushi",
+        "startDate": "1092-08-01",
+        "endDate": "1092-09-30",
+        "order": 21,
+        "segmentType": "advance",
+        "name": {
+          "zh": "扬州—开封府（召还）",
+          "en": "Yangzhou – Kaifeng (recall)"
+        },
+        "description": {
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             114.31,
             34.8
@@ -1643,16 +1917,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1093-09-01",
-        "endDate": "1093-10-01",
-        "order": 15,
+        "endDate": "1093-10-31",
+        "order": 22,
         "segmentType": "advance",
         "name": {
-          "zh": "扬州—定州",
-          "en": "Yangzhou – Dingzhou"
+          "zh": "开封府—定州",
+          "en": "Kaifeng – Dingzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1701,16 +1975,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1094-09-01",
-        "endDate": "1094-10-01",
-        "order": 16,
+        "endDate": "1094-10-31",
+        "order": 23,
         "segmentType": "advance",
         "name": {
           "zh": "定州—惠州",
           "en": "Dingzhou – Huizhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1747,16 +2021,16 @@
       "properties": {
         "entityId": "sushi",
         "startDate": "1097-06-01",
-        "endDate": "1097-07-01",
-        "order": 17,
+        "endDate": "1097-07-31",
+        "order": 24,
         "segmentType": "advance",
         "name": {
           "zh": "惠州—儋州",
           "en": "Huizhou – Danzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1797,8 +2071,8 @@
             28.68
           ],
           [
-            116,
-            29.7
+            116.22,
+            29.73
           ],
           [
             118.8,
@@ -1808,17 +2082,17 @@
       },
       "properties": {
         "entityId": "sushi",
-        "startDate": "1100-06-20",
-        "endDate": "1100-11-01",
-        "order": 18,
+        "startDate": "1100-06-01",
+        "endDate": "1101-04-30",
+        "order": 25,
         "segmentType": "advance",
         "name": {
-          "zh": "儋州—江宁",
-          "en": "Danzhou – Jiangning"
+          "zh": "儋州—江宁（北归）",
+          "en": "Danzhou – Jiangning (northward journey)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -1846,17 +2120,17 @@
       },
       "properties": {
         "entityId": "sushi",
-        "startDate": "1100-12-01",
-        "endDate": "1101-01-01",
-        "order": 19,
+        "startDate": "1101-04-01",
+        "endDate": "1101-07-31",
+        "order": 26,
         "segmentType": "advance",
         "name": {
           "zh": "江宁—常州",
           "en": "Jiangning – Changzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，仅表示城市间行旅方向，待史料校订。",
+          "en": "Illustrative simplified route showing only the direction of travel between cities, pending historical review."
         },
         "extensions": {
           "precision": "schematic"

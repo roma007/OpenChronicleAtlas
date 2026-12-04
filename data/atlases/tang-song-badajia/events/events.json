@@ -2553,6 +2553,73 @@
     }
   },
   {
+    "id": "sushi-marriage-1054",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "娶王弗",
+      "en": "Marries Wang Fu"
+    },
+    "date": "1054-01-01",
+    "location": {
+      "lng": 103.83,
+      "lat": 30.05,
+      "place": {
+        "zh": "眉州眉山",
+        "en": "Meishan, Meizhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "家庭",
+    "summary": {
+      "zh": "至和元年，娶眉州青神王弗。",
+      "en": "In 1054 Su Shi married Wang Fu of Qingshen, Meizhou."
+    },
+    "description": {
+      "zh": "至和元年（1054），苏轼娶眉州青神王方之女王弗，时年十九，王弗十六。王弗侍亲甚孝，苏轼读书时从旁提醒，事后谓其“敏而静”。治平二年（1065）卒于京师，年二十七。",
+      "en": "In 1054 Su Shi married Wang Fu, daughter of Wang Fang of Qingshen, Meizhou. He was nineteen and she sixteen. She was known for her care for his parents and her quiet intelligence, and died in the capital in 1065 aged twenty-seven."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "ouyangxiu-huichao-1054",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -2887,6 +2954,143 @@
     }
   },
   {
+    "id": "sushi-xingshang-1057",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《刑赏忠厚之至论》",
+      "en": "\"On the Supremacy of Clemency in Reward and Punishment\""
+    },
+    "date": "1057-03-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "嘉祐二年礼部试文，欧阳修激赏。",
+      "en": "Su Shi's 1057 examination essay, admired by Ouyang Xiu."
+    },
+    "description": {
+      "zh": "嘉祐二年（1057）礼部试，苏轼作《刑赏忠厚之至论》，主考欧阳修读之惊喜，疑为门人曾巩所作，置第二。文中“罪疑惟轻，功疑惟重”之论，成为北宋古文名篇。",
+      "en": "At the 1057 Ministry of Rites examination Su Shi wrote this essay on clemency in reward and punishment. Ouyang Xiu was delighted, suspected it was by his disciple Zeng Gong, and placed it second. Its argument that doubtful guilt should be treated leniently became a celebrated piece of Northern Song prose."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-jinshi-1057"
+    ]
+  },
+  {
+    "id": "sushi-mufu-1057",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "母程夫人卒，归蜀守制",
+      "en": "Death of His Mother and Return to Sichuan"
+    },
+    "date": "1057-04-08",
+    "location": {
+      "lng": 103.83,
+      "lat": 30.05,
+      "place": {
+        "zh": "眉州眉山",
+        "en": "Meishan, Meizhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "家庭",
+    "summary": {
+      "zh": "嘉祐二年四月，母程夫人卒，父子归蜀守制。",
+      "en": "His mother née Cheng died in 1057; father and sons returned to Sichuan for mourning."
+    },
+    "description": {
+      "zh": "嘉祐二年（1057）四月八日，母程夫人卒于眉山，年四十八。苏轼、苏辙随父苏洵仓促归蜀，守制三年。程夫人曾以《后汉书·范滂传》勉励苏轼，影响其一生立身。",
+      "en": "On 8 April 1057 Su Shi's mother née Cheng died at Meishan aged forty-eight. Su Shi and his brother Su Zhe returned with their father to observe mourning for three years. She had encouraged him with the story of Fan Pang in the Hou Hanshu, shaping his sense of public duty."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "suzhe-shanghanshu-1057",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -3057,6 +3261,72 @@
     ]
   },
   {
+    "id": "sushi-huanchao-1060",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "服除还朝",
+      "en": "Return to the Capital after Mourning"
+    },
+    "date": "1060-02-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "嘉祐四年十月服除，舟行入京，次年二月抵汴京。",
+      "en": "After mourning ended in 1059 the family travelled by river to the capital, arriving in 1060."
+    },
+    "description": {
+      "zh": "嘉祐四年（1059）十月，苏轼兄弟服除，随父自眉山启程，沿岷江、长江东下，十二月抵江陵，次年二月抵汴京。沿途诗文编为《南行集》，父子三人各为之序。",
+      "en": "In the tenth month of 1059 the brothers ended their mourning and set out from Meishan with their father, sailing down the Min and Yangtze and reaching the capital in the second month of 1060. Their travel poems were collected as the Nanxing ji, each of the three writing a preface."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
     "id": "zenggong-dangtu-1060",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -3225,6 +3495,310 @@
     }
   },
   {
+    "id": "sushi-heziyou-1061",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《和子由渑池怀旧》",
+      "en": "\"Remembering the Past at Mianchi, in Reply to Ziyou\""
+    },
+    "date": "1061-11-01",
+    "location": {
+      "lng": 111.76,
+      "lat": 34.77,
+      "place": {
+        "zh": "渑池",
+        "en": "Mianchi"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“人生到处知何似，应似飞鸿踏雪泥。”",
+      "en": "\"What is human life like? Like a wild goose treading on snow.\""
+    },
+    "description": {
+      "zh": "嘉祐六年（1061）十一月，苏轼赴凤翔签判任，弟苏辙送至郑州，作《怀渑池寄子瞻兄》；苏轼过渑池，和作此诗。以“飞鸿踏雪泥”喻人生行迹，为苏轼早期名作。",
+      "en": "In the eleventh month of 1061, on his way to his post at Fengxiang, Su Shi passed Mianchi and wrote this reply to his brother's poem. Its image of a wild goose leaving footprints in snow became one of his best-known early metaphors for human transience."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-fengxiang-1061"
+    ],
+    "poem": {
+      "title": "和子由渑池怀旧",
+      "form": "七言律诗",
+      "stanzas": [
+        [
+          "人生到处知何似，",
+          "应似飞鸿踏雪泥。"
+        ],
+        [
+          "泥上偶然留指爪，",
+          "鸿飞那复计东西。"
+        ],
+        [
+          "老僧已死成新塔，",
+          "坏壁无由见旧题。"
+        ],
+        [
+          "往日崎岖还记否，",
+          "路长人困蹇驴嘶。"
+        ]
+      ],
+      "note": "嘉祐六年（1061）苏轼赴凤翔签判任，过渑池和弟苏辙诗。",
+      "source": "《苏轼诗集》卷三（中华书局）"
+    }
+  },
+  {
+    "id": "sushi-fengxiang-baguan-1062",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《凤翔八观》",
+      "en": "\"Eight Views of Fengxiang\""
+    },
+    "date": "1062-01-01",
+    "location": {
+      "lng": 107.24,
+      "lat": 34.52,
+      "place": {
+        "zh": "凤翔府",
+        "en": "Fengxiang Prefecture"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "凤翔任上作组诗，咏八处古迹。",
+      "en": "A set of eight poems on local antiquities at Fengxiang."
+    },
+    "description": {
+      "zh": "嘉祐七年（1062），苏轼在凤翔签判任上作《凤翔八观》组诗，咏石鼓、诅楚文、王维吴道子画、维摩像、东湖、真兴寺阁、李氏园、秦穆公冢八景，是其早期纪游咏古的代表。",
+      "en": "In 1062, while serving at Fengxiang, Su Shi wrote a set of eight poems on local antiquities, including the Stone Drums, the Curse of Chu text, paintings by Wang Wei and Wu Daozi, and the tomb of Duke Mu of Qin. They are representative of his early travel and antiquarian verse."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-fengxiang-1061"
+    ]
+  },
+  {
+    "id": "sushi-xiyuting-1062",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《喜雨亭记》",
+      "en": "\"Record of the Pavilion of Joyful Rain\""
+    },
+    "date": "1062-05-01",
+    "location": {
+      "lng": 107.24,
+      "lat": 34.52,
+      "place": {
+        "zh": "凤翔府",
+        "en": "Fengxiang Prefecture"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "凤翔久旱得雨，建亭纪喜。",
+      "en": "After a long drought at Fengxiang, a pavilion is built and named for the rain."
+    },
+    "description": {
+      "zh": "嘉祐七年（1062），凤翔久旱，苏轼代太守祈雨得雨，官民筑亭于堂北，轼名之“喜雨”，作记。文以“雨”系于“民”，见其早期民本思想。",
+      "en": "In 1062, after a long drought at Fengxiang, Su Shi prayed for rain on the prefect's behalf; when rain came, a pavilion was built and named \"Joyful Rain\". His record of it ties the rain to the people's welfare, showing his early concern for good government."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-fengxiang-1061"
+    ]
+  },
+  {
+    "id": "sushi-lingxutai-1063",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《凌虚台记》",
+      "en": "\"Record of the Lingxu Terrace\""
+    },
+    "date": "1063-01-01",
+    "location": {
+      "lng": 107.24,
+      "lat": 34.52,
+      "place": {
+        "zh": "凤翔府",
+        "en": "Fengxiang Prefecture"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "为凤翔太守陈希亮作凌虚台记。",
+      "en": "Written for the Lingxu Terrace built by the prefect Chen Xiliang."
+    },
+    "description": {
+      "zh": "嘉祐八年（1063），凤翔太守陈希亮筑凌虚台，请苏轼作记。苏轼由台之兴废论“物之废兴成毁，不可得而知”，寄寓盛衰无常之慨。陈希亮之子陈慥后为苏轼挚友。",
+      "en": "In 1063 the prefect Chen Xiliang built the Lingxu Terrace and asked Su Shi for a record. Su Shi used the terrace's rise and fall to reflect on the impermanence of all things. Chen's son Chen Zao later became a close friend."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-fengxiang-1061"
+    ]
+  },
+  {
     "id": "sushi-huichao-1065",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -3285,6 +3859,73 @@
     }
   },
   {
+    "id": "sushi-wangfu-1065",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "妻王弗卒",
+      "en": "Death of Wang Fu"
+    },
+    "date": "1065-05-28",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "家庭",
+    "summary": {
+      "zh": "治平二年五月，王弗卒于京师，年二十七。",
+      "en": "Wang Fu died in the capital in 1065 aged twenty-seven."
+    },
+    "description": {
+      "zh": "治平二年（1065）五月二十八日，王弗卒于汴京，年二十七。苏轼作《亡妻王氏墓志铭》，记其“敏而静”“有识度”。次年扶父丧归蜀，葬王弗于眉山先茔。",
+      "en": "Wang Fu died in the capital on the twenty-eighth day of the fifth month of 1065 aged twenty-seven. Su Shi wrote her epitaph, praising her quiet intelligence and judgment. The following year, when he took his father's coffin home, she was buried in the family cemetery at Meishan."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "suxun-death-1066",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -3340,6 +3981,142 @@
     }
   },
   {
+    "id": "sushi-fusang-1066",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "父苏洵卒，扶丧归蜀",
+      "en": "Death of Su Xun and Return to Sichuan"
+    },
+    "date": "1066-07-01",
+    "location": {
+      "lng": 103.83,
+      "lat": 30.05,
+      "place": {
+        "zh": "眉州眉山",
+        "en": "Meishan, Meizhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "家庭",
+    "summary": {
+      "zh": "治平三年四月，父苏洵卒；苏轼兄弟扶丧归蜀，葬于眉山。",
+      "en": "Su Xun died in 1066; the brothers took his coffin back to Meishan for burial."
+    },
+    "description": {
+      "zh": "治平三年（1066）四月二十五日，父苏洵卒于京师，年五十八。苏轼、苏辙扶丧归蜀，治平四年葬于眉山。苏轼守制期间，韩琦、欧阳修等致书慰问。",
+      "en": "Su Xun died in the capital on 21 May 1066 aged fifty-eight. Su Shi and Su Zhe took his coffin back to Meishan and buried him in 1067. During mourning, Han Qi, Ouyang Xiu and others wrote to condole."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "sushi-wangfu-ming-1066",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《亡妻王氏墓志铭》",
+      "en": "\"Epitaph for My Late Wife, née Wang\""
+    },
+    "date": "1066-08-01",
+    "location": {
+      "lng": 103.83,
+      "lat": 30.05,
+      "place": {
+        "zh": "眉州眉山",
+        "en": "Meishan, Meizhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "为亡妻王弗作墓志铭。",
+      "en": "Su Shi writes the epitaph for his late wife Wang Fu."
+    },
+    "description": {
+      "zh": "治平三年（1066），苏轼扶父丧归蜀，将王弗葬于眉山先茔，作《亡妻王氏墓志铭》。铭中记王弗“敏而静”，能识人于微；苏轼与人言，她在屏后听之，事后多所规益。",
+      "en": "In 1066, bringing his father's coffin home, Su Shi buried Wang Fu in the family cemetery at Meishan and wrote her epitaph. He praised her quiet intelligence and her habit of listening behind a screen to his conversations and later offering shrewd advice."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-wangfu-1065"
+    ]
+  },
+  {
     "id": "ouyangxiu-bozhou-1067",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -3389,6 +4166,72 @@
       }
     ],
     "importance": 1,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "sushi-huanchao-1068",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "服除还朝",
+      "en": "Return to Court"
+    },
+    "date": "1068-07-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "熙宁元年服除，还朝任职。",
+      "en": "After mourning ended in 1068 Su Shi returned to court."
+    },
+    "description": {
+      "zh": "熙宁元年（1068）服除，苏轼还朝，任殿中丞、直史馆，后监官告院。时神宗即位，王安石渐用事，新政将起。",
+      "en": "After mourning ended in 1068 Su Shi returned to court, serving as assistant director of the Palace Library and later supervising the Office of Mandates. Emperor Shenzong had just ascended the throne and Wang Anshi was rising to power."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
     "extensions": {
       "datePrecision": "year"
     }
@@ -3669,6 +4512,143 @@
     ]
   },
   {
+    "id": "sushi-xinfa-1070",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "上书论新法",
+      "en": "Memorials against the New Policies"
+    },
+    "date": "1070-12-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "熙宁间屡上书神宗，论新法不便。",
+      "en": "Su Shi repeatedly memorialised against the New Policies."
+    },
+    "description": {
+      "zh": "熙宁二年（1069）至三年（1070），苏轼在朝任殿中丞、直史馆、监官告院，先后上《议学校贡举状》《上神宗皇帝书》《再上皇帝书》，反对王安石骤变法度，主张“渐变”“用人”。神宗不纳，苏轼自请外任。",
+      "en": "In 1069–1070, while serving in the capital, Su Shi submitted several memorials opposing Wang Anshi's rapid reforms and urging gradual change and the use of able men. Shenzong did not accept them, and Su Shi asked for a provincial post."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "sushi-shang-shenzong-1070",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《上神宗皇帝书》",
+      "en": "\"Memorial to Emperor Shenzong\""
+    },
+    "date": "1070-12-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "熙宁三年上神宗万言书，论新法之弊。",
+      "en": "Su Shi's long 1070 memorial against the New Policies."
+    },
+    "description": {
+      "zh": "熙宁三年（1070）十二月，苏轼上《上神宗皇帝书》，历论青苗、免役、市易、保甲等法扰民，主张“结人心、厚风俗、存纪纲”。神宗不纳，苏轼遂自请外任。",
+      "en": "In the twelfth month of 1070 Su Shi submitted a long memorial to Shenzong, arguing that the green sprouts, corvée, market exchange and baojia policies burdened the people, and urging the court to win hearts, foster custom and preserve discipline. The emperor did not accept it, and Su Shi asked for a provincial post."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-xinfa-1070"
+    ]
+  },
+  {
     "id": "zenggong-qizhou-1071",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -3837,6 +4817,92 @@
     }
   },
   {
+    "id": "sushi-wanghulou-1072",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《六月二十七日望湖楼醉书》",
+      "en": "\"Written Drunk at Wanghu Tower, 27 June\""
+    },
+    "date": "1072-06-27",
+    "location": {
+      "lng": 120.16,
+      "lat": 30.27,
+      "place": {
+        "zh": "杭州西湖",
+        "en": "West Lake, Hangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“黑云翻墨未遮山，白雨跳珠乱入船。”",
+      "en": "\"Black clouds spill like ink but have not yet hidden the hills; white rain leaps like pearls into the boat.\""
+    },
+    "description": {
+      "zh": "熙宁五年（1072）六月二十七日，苏轼在杭州望湖楼饮酒，遇骤雨，作五首之一。写西湖夏日风雨，瞬息变幻，是苏轼杭州时期的名篇。",
+      "en": "On 27 June 1072 Su Shi was drinking at Wanghu Tower in Hangzhou when a sudden storm broke; this is the first of five poems written that day. It captures the rapid shifts of a West Lake summer storm."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-hangzhou-1071"
+    ],
+    "poem": {
+      "title": "六月二十七日望湖楼醉书五首·其一",
+      "form": "七言绝句",
+      "stanzas": [
+        [
+          "黑云翻墨未遮山，",
+          "白雨跳珠乱入船。"
+        ],
+        [
+          "卷地风来忽吹散，",
+          "望湖楼下水如天。"
+        ]
+      ],
+      "note": "熙宁五年（1072）六月二十七日，苏轼通判杭州时作。",
+      "source": "《苏轼诗集》卷七（中华书局）"
+    }
+  },
+  {
     "id": "ouyangxiu-death-1072",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -3890,6 +4956,76 @@
       "datePrecision": "day",
       "routeEvent": false
     }
+  },
+  {
+    "id": "sushi-wuzhong-1073",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《吴中田妇叹》",
+      "en": "\"Lament of a Wu Peasant Woman\""
+    },
+    "date": "1073-01-01",
+    "location": {
+      "lng": 120.16,
+      "lat": 30.27,
+      "place": {
+        "zh": "杭州",
+        "en": "Hangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "写吴中田妇苦于秋潦、赋税与钱荒。",
+      "en": "A peasant woman's complaint about flood, taxes and a shortage of cash."
+    },
+    "description": {
+      "zh": "熙宁六年（1073），苏轼在杭州通判任上作《吴中田妇叹》，借田妇口吻写水灾、米贱、赋重、钱荒之苦，讥新法执行之弊。与《山村五绝》同为苏轼早期讽谕诗代表。",
+      "en": "Written in 1073 while Su Shi was assistant prefect of Hangzhou, this poem in a peasant woman's voice describes flood, cheap grain, heavy taxes and a shortage of cash, criticising the implementation of the New Policies. With the \"Five Poems on Mountain Villages\" it represents his early satirical verse."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-hangzhou-1071"
+    ]
   },
   {
     "id": "sushi-yinhu-1073",
@@ -3969,6 +5105,96 @@
       ],
       "note": "熙宁六年（1073）苏轼通判杭州时作。「空蒙」一作「空濛」。",
       "source": "《苏轼诗集》卷九（中华书局）"
+    }
+  },
+  {
+    "id": "sushi-xingxiangzi-1073",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《行香子·过七里濑》",
+      "en": "\"Xingxiangzi: Passing the Qili Rapids\""
+    },
+    "date": "1073-06-01",
+    "location": {
+      "lng": 119.68,
+      "lat": 29.8,
+      "place": {
+        "zh": "桐庐七里濑",
+        "en": "Qili Rapids, Tonglu"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“一叶舟轻，双桨鸿惊。”",
+      "en": "\"A leaf of a boat, light; two oars startle the geese.\""
+    },
+    "description": {
+      "zh": "熙宁六年（1073），苏轼巡行富阳、桐庐，过七里濑，作此词。上阕写富春江清景，下阕由严子陵钓台生发“君臣一梦，今古空名”之叹。",
+      "en": "In 1073, on an inspection tour through Fuyang and Tonglu, Su Shi passed the Qili Rapids and wrote this lyric. The upper half describes the clear Fuchun River; the lower reflects on the fishing terrace of Yan Guang and the vanity of fame."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-hangzhou-1071"
+    ],
+    "poem": {
+      "title": "行香子·过七里濑",
+      "form": "词·行香子",
+      "stanzas": [
+        [
+          "一叶舟轻，双桨鸿惊。",
+          "水天清、影湛波平。",
+          "鱼翻藻鉴，鹭点烟汀。",
+          "过沙溪急，霜溪冷，月溪明。"
+        ],
+        [
+          "重重似画，曲曲如屏。",
+          "算当年、虚老严陵。",
+          "君臣一梦，今古空名。",
+          "但远山长，云山乱，晓山青。"
+        ]
+      ],
+      "note": "熙宁六年（1073）苏轼通判杭州，巡行桐庐过七里濑时作。",
+      "source": "《全宋词》第一册（中华书局）"
     }
   },
   {
@@ -4216,6 +5442,76 @@
     "extensions": {
       "datePrecision": "year"
     }
+  },
+  {
+    "id": "sushi-chaorantai-1075",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《超然台记》",
+      "en": "\"Record of the Chaoran Terrace\""
+    },
+    "date": "1075-01-01",
+    "location": {
+      "lng": 119.41,
+      "lat": 35.99,
+      "place": {
+        "zh": "密州",
+        "en": "Mizhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "修葺密州超然台，作记。",
+      "en": "Su Shi repairs the Chaoran Terrace at Mizhou and writes its record."
+    },
+    "description": {
+      "zh": "熙宁八年（1075），苏轼修葺密州城北旧台，其弟苏辙名之“超然”，苏轼作《超然台记》，发挥“游于物之外”则无往不乐的思想。次年中秋作《水调歌头》于此台。",
+      "en": "In 1075 Su Shi repaired an old terrace north of Mizhou; his brother Su Zhe named it \"Chaoran\" (Transcendence), and Su Shi wrote its record, developing the idea that one who travels beyond things finds joy everywhere. The following Mid-Autumn he wrote \"Prelude to Water Melody\" there."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-mizhou-1074"
+    ]
   },
   {
     "id": "sushi-jiangchengzi-1075",
@@ -4481,6 +5777,182 @@
     }
   },
   {
+    "id": "sushi-chumlie-1075",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《江城子·密州出猎》",
+      "en": "\"Jiangchengzi: Hunting at Mizhou\""
+    },
+    "date": "1075-10-01",
+    "location": {
+      "lng": 119.41,
+      "lat": 35.99,
+      "place": {
+        "zh": "密州",
+        "en": "Mizhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“老夫聊发少年狂，左牵黄，右擎苍。”",
+      "en": "\"An old man indulges a young man's ardour: yellow hound on the left, goshawk on the right.\""
+    },
+    "description": {
+      "zh": "熙宁八年（1075）冬，苏轼在密州出猎，作此词。以孙权射虎、冯唐持节自况，抒报国壮志，是苏轼豪放词的开山之作之一。",
+      "en": "In the winter of 1075 Su Shi went hunting at Mizhou and wrote this lyric, comparing himself to Sun Quan and Feng Tang and expressing his ambition to serve the state. It is one of the founding works of his bold, heroic ci style."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-mizhou-1074"
+    ],
+    "poem": {
+      "title": "江城子·密州出猎",
+      "form": "词·江城子",
+      "stanzas": [
+        [
+          "老夫聊发少年狂，左牵黄，右擎苍，",
+          "锦帽貂裘，千骑卷平冈。",
+          "为报倾城随太守，亲射虎，看孙郎。"
+        ],
+        [
+          "酒酣胸胆尚开张，鬓微霜，又何妨！",
+          "持节云中，何日遣冯唐？",
+          "会挽雕弓如满月，西北望，射天狼。"
+        ]
+      ],
+      "note": "熙宁八年（1075）冬，苏轼知密州时出猎作。",
+      "source": "《全宋词》第一册（中华书局）"
+    }
+  },
+  {
+    "id": "sushi-wangjiangnan-1076",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《望江南·超然台作》",
+      "en": "\"Wangjiangnan: Written at the Chaoran Terrace\""
+    },
+    "date": "1076-03-01",
+    "location": {
+      "lng": 119.41,
+      "lat": 35.99,
+      "place": {
+        "zh": "密州",
+        "en": "Mizhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“休对故人思故国，且将新火试新茶。”",
+      "en": "\"Do not grieve for home before old friends; try new tea with the new fire.\""
+    },
+    "description": {
+      "zh": "熙宁九年（1076）暮春，苏轼登密州超然台，作此词。由春景、寒食、思乡写到“诗酒趁年华”，于旷达中见乡愁。",
+      "en": "In late spring 1076 Su Shi climbed the Chaoran Terrace at Mizhou and wrote this lyric. Moving from spring scenery and the Cold Food festival to homesickness, it ends with the resolve to enjoy poetry and wine while young—open-hearted yet tinged with longing for home."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-mizhou-1074"
+    ],
+    "poem": {
+      "title": "望江南·超然台作",
+      "form": "词·望江南",
+      "stanzas": [
+        [
+          "春未老，风细柳斜斜。",
+          "试上超然台上看，半壕春水一城花。",
+          "烟雨暗千家。"
+        ],
+        [
+          "寒食后，酒醒却咨嗟。",
+          "休对故人思故国，且将新火试新茶。",
+          "诗酒趁年华。"
+        ]
+      ],
+      "note": "熙宁九年（1076）暮春，苏轼登密州超然台作。",
+      "source": "《全宋词》第一册（中华书局）"
+    }
+  },
+  {
     "id": "sushi-shuidiaogetou-1076",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -4733,6 +6205,297 @@
     }
   },
   {
+    "id": "sushi-xuzhou-flood-1077",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "徐州抗洪",
+      "en": "Defending Xuzhou from the Flood"
+    },
+    "date": "1077-08-01",
+    "location": {
+      "lng": 117.18,
+      "lat": 34.26,
+      "place": {
+        "zh": "徐州",
+        "en": "Xuzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "熙宁十年秋，黄河决口，苏轼率军民守城。",
+      "en": "In the autumn of 1077 Su Shi led the defence of Xuzhou against the Yellow River flood."
+    },
+    "description": {
+      "zh": "熙宁十年（1077）七月，黄河在澶州曹村决口，八月水至徐州，城下水深二丈八尺。苏轼禁富民出城，亲率军民筑堤守城，凡七十余日，城赖以全。次年筑黄楼以纪其事。",
+      "en": "In the seventh month of 1077 the Yellow River burst its dikes at Caocun in Chanzhou; by the eighth month the flood reached Xuzhou, rising nearly nine metres below the city. Su Shi forbade the wealthy to flee, led soldiers and civilians in building dikes, and held the city for more than seventy days. The following year he built the Yellow Tower to commemorate the defence."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "sushi-huanxisha-1078",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《浣溪沙·徐门石潭谢雨》",
+      "en": "\"Huanxisha: Thanksgiving for Rain at Shitan\""
+    },
+    "date": "1078-05-01",
+    "location": {
+      "lng": 117.18,
+      "lat": 34.26,
+      "place": {
+        "zh": "徐州",
+        "en": "Xuzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“簌簌衣巾落枣花，村南村北响缫车。”",
+      "en": "\"Date blossoms fall rustling on clothes and cap; south and north of the village sound the silk-reeling wheels.\""
+    },
+    "description": {
+      "zh": "元丰元年（1078），徐州旱，苏轼赴石潭谢雨，途中所作五首之一。写初夏农村蚕事、枣花、缫车与野人卖瓜，是苏轼农村词的代表。",
+      "en": "In 1078, during a drought at Xuzhou, Su Shi went to Shitan to give thanks for rain and wrote five lyrics on the way. This one depicts early-summer village life—date blossoms, reeling machines and a melon seller—and is representative of his rural ci."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-xuzhou-1077"
+    ],
+    "poem": {
+      "title": "浣溪沙·徐门石潭谢雨道上作五首·其四",
+      "form": "词·浣溪沙",
+      "stanzas": [
+        [
+          "簌簌衣巾落枣花，",
+          "村南村北响缫车，",
+          "牛衣古柳卖黄瓜。"
+        ],
+        [
+          "酒困路长惟欲睡，",
+          "日高人渴漫思茶，",
+          "敲门试问野人家。"
+        ]
+      ],
+      "note": "元丰元年（1078）徐州谢雨道上作，五首之一。",
+      "source": "《全宋词》第一册（中华书局）"
+    }
+  },
+  {
+    "id": "sushi-fangheting-1078",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《放鹤亭记》",
+      "en": "\"Record of the Crane-Release Pavilion\""
+    },
+    "date": "1078-11-01",
+    "location": {
+      "lng": 117.18,
+      "lat": 34.26,
+      "place": {
+        "zh": "徐州",
+        "en": "Xuzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "为徐州云龙山隐士张天骥作放鹤亭记。",
+      "en": "Written for the recluse Zhang Tianji's crane pavilion on Yunlong Mountain."
+    },
+    "description": {
+      "zh": "元丰元年（1078），苏轼为徐州云龙山隐士张天骥作《放鹤亭记》，写其驯鹤、放鹤之乐，并以“南面之君”与“山林遁世之士”对比，寄寓归隐之思。",
+      "en": "In 1078 Su Shi wrote this record for Zhang Tianji, a recluse on Yunlong Mountain at Xuzhou, who kept and released cranes. Contrasting the lord of a state with the hermit, the essay expresses Su Shi's own longing for retirement."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-xuzhou-1077"
+    ]
+  },
+  {
+    "id": "sushi-huzhou-1079",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "知湖州",
+      "en": "Prefect of Huzhou"
+    },
+    "date": "1079-04-01",
+    "location": {
+      "lng": 120.09,
+      "lat": 30.89,
+      "place": {
+        "zh": "湖州",
+        "en": "Huzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元丰二年四月到任湖州，七月以诗文被劾。",
+      "en": "Su Shi arrived at Huzhou in 1079 and was impeached over his writings that autumn."
+    },
+    "description": {
+      "zh": "元丰二年（1079）三月，苏轼由徐州移知湖州，四月到任，上《湖州谢上表》。七月，御史李定、舒亶等摘其诗文句，劾以“讪谤朝政”，被逮赴御史台狱，史称“乌台诗案”。",
+      "en": "In 1079 Su Shi moved from Xuzhou to Huzhou, arriving in the fourth month and submitting the customary thank-you memorial. In the seventh month censors Li Ding and Shu Dan seized on phrases in his writings and accused him of slandering the government; he was arrested and taken to the Censorate prison—the \"Wutai Poetry Case\"."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
     "id": "zenggong-fuzhou-1079",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -4787,13 +6550,13 @@
     }
   },
   {
-    "id": "sushi-wutaian-1079",
+    "id": "sushi-wutaian-arrest-1079",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "乌台诗案被逮",
-      "en": "The Wutai Poetry Case"
+      "zh": "湖州被逮",
+      "en": "Arrested at Huzhou"
     },
-    "date": "1079-08-01",
+    "date": "1079-07-01",
     "location": {
       "lng": 120.09,
       "lat": 30.89,
@@ -4807,12 +6570,78 @@
     ],
     "category": "贬谪",
     "summary": {
-      "zh": "知湖州后因诗文被劾，下御史台狱。",
-      "en": "Prefect of Huzhou, he was impeached over his poems and imprisoned in the Censorate."
+      "zh": "七月，御史台吏至湖州逮苏轼，押赴汴京。",
+      "en": "In the seventh month Censorate officers arrested Su Shi at Huzhou and took him to the capital."
     },
     "description": {
-      "zh": "元丰二年（1079），苏轼知湖州，作《湖州谢上表》被御史李定、舒亶等摘句弹劾“讪谤朝政”，七月被逮赴御史台狱，史称“乌台诗案”。十二月贬黄州。",
-      "en": "In 1079 Su Shi became prefect of Huzhou. Censors Li Ding and Shu Dan seized on phrases in his thank-you memorial and accused him of slandering the government. Arrested in the seventh month and jailed in the Censorate—the \"Wutai Poetry Case\"—he was banished to Huangzhou in the twelfth month."
+      "zh": "元丰二年（1079）七月，御史台差官皇甫遵至湖州，逮捕苏轼。苏轼与长子苏迈被押解赴汴京，八月下御史台狱。湖州百姓送行，苏轼自度必死，途中寄诗苏辙。",
+      "en": "In the seventh month of 1079 Censorate officers under Huangfu Zun arrested Su Shi at Huzhou. He and his eldest son Su Mai were taken to the capital and imprisoned in the Censorate in the eighth month. The people of Huzhou saw him off; expecting death, he sent poems to his brother Su Zhe on the road."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "sushi-wutaian-1079",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "乌台诗案系狱",
+      "en": "Imprisoned in the Wutai Poetry Case"
+    },
+    "date": "1079-08-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "汴京御史台狱",
+        "en": "Censorate Prison, Bianjing"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "贬谪",
+    "summary": {
+      "zh": "八月下御史台狱，十二月贬黄州。",
+      "en": "Imprisoned in the Censorate in the eighth month, banished to Huangzhou in the twelfth."
+    },
+    "description": {
+      "zh": "元丰二年（1079）八月，苏轼被押至汴京，下御史台狱，史称“乌台诗案”。御史李定、舒亶等摘其诗文句，劾以“讪谤朝政”。十二月结案，贬黄州团练副使，本州安置。",
+      "en": "In the eighth month of 1079 Su Shi was taken to the capital and imprisoned in the Censorate—the \"Wutai Poetry Case\". Censors Li Ding and Shu Dan had seized on phrases in his writings and accused him of slandering the government. In the twelfth month the case was closed and he was banished to Huangzhou as assistant militia commander, there to reside."
     },
     "images": [],
     "sources": [
@@ -5019,6 +6848,96 @@
     }
   },
   {
+    "id": "sushi-busuanzi-1080",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《卜算子·黄州定慧院寓居作》",
+      "en": "\"Busuanzi: Living at Dinghui Monastery\""
+    },
+    "date": "1080-02-01",
+    "location": {
+      "lng": 114.88,
+      "lat": 30.45,
+      "place": {
+        "zh": "黄州",
+        "en": "Huangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“拣尽寒枝不肯栖，寂寞沙洲冷。”",
+      "en": "\"Having chosen every cold branch and refused to roost, it keeps a lonely vigil on the cold sandbar.\""
+    },
+    "description": {
+      "zh": "元丰三年（1080）初到黄州，寓居定慧院，作此词。以孤鸿自喻，写贬谪中的孤寂与不肯苟合之志。系年有元丰三年、五年异说，此取通行说。",
+      "en": "Soon after arriving at Huangzhou in 1080, Su Shi lodged at Dinghui Monastery and wrote this lyric, likening himself to a lone wild goose—solitary in exile but unwilling to settle for compromise. Dating has been placed in either 1080 or 1082; the conventional date is followed here."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-huangzhou-1080"
+    ],
+    "poem": {
+      "title": "卜算子·黄州定慧院寓居作",
+      "form": "词·卜算子",
+      "stanzas": [
+        [
+          "缺月挂疏桐，",
+          "漏断人初静。",
+          "谁见幽人独往来，",
+          "缥缈孤鸿影。"
+        ],
+        [
+          "惊起却回头，",
+          "有恨无人省。",
+          "拣尽寒枝不肯栖，",
+          "寂寞沙洲冷。"
+        ]
+      ],
+      "note": "元丰三年（1080）苏轼初到黄州，寓居定慧院时作；系年另有元丰五年说。",
+      "source": "《全宋词》第一册（中华书局）"
+    }
+  },
+  {
     "id": "zenggong-mingzhou-1080",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -5071,6 +6990,146 @@
     "extensions": {
       "datePrecision": "year"
     }
+  },
+  {
+    "id": "sushi-dongpo-bashou-1081",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《东坡八首》",
+      "en": "\"Eight Poems of the Eastern Slope\""
+    },
+    "date": "1081-01-01",
+    "location": {
+      "lng": 114.88,
+      "lat": 30.45,
+      "place": {
+        "zh": "黄州",
+        "en": "Huangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "躬耕东坡，作组诗八首。",
+      "en": "Eight poems on farming the Eastern Slope."
+    },
+    "description": {
+      "zh": "元丰四年（1081），苏轼在黄州城东得故营地数十亩，躬耕其中，自号“东坡居士”，作《东坡八首》，写开荒、种麦、灌溉之劳与自适之情。",
+      "en": "In 1081 Su Shi obtained several dozen mu of abandoned land east of Huangzhou, farmed it himself, took the name \"Recluse of the Eastern Slope\", and wrote eight poems on clearing the land, sowing wheat, irrigation and the pleasures of self-sufficiency."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-huangzhou-1080"
+    ]
+  },
+  {
+    "id": "sushi-hanshi-1082",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "书《黄州寒食诗帖》",
+      "en": "\"Cold Food Observance\""
+    },
+    "date": "1082-03-01",
+    "location": {
+      "lng": 114.88,
+      "lat": 30.45,
+      "place": {
+        "zh": "黄州",
+        "en": "Huangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "元丰五年寒食，作诗二首，后书成《黄州寒食诗帖》。",
+      "en": "Two Cold Food poems, later copied as the celebrated Cold Food Observance scroll."
+    },
+    "description": {
+      "zh": "元丰五年（1082）三月寒食，苏轼在黄州作《寒食雨二首》，后手书成卷，即《黄州寒食诗帖》，被誉为“天下第三行书”。诗写贬谪生活的困顿与阴雨之愁。",
+      "en": "At the Cold Food festival in 1082 Su Shi wrote two poems on Huangzhou, later copied as a calligraphy scroll known as the \"Cold Food Observance\" and celebrated as one of the greatest works of Chinese calligraphy. The poems describe the hardship and gloom of exile."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-huangzhou-1080"
+    ]
   },
   {
     "id": "sushi-dingfengbo-1082",
@@ -5355,6 +7414,76 @@
     ]
   },
   {
+    "id": "sushi-houchibifu-1082",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《后赤壁赋》",
+      "en": "\"Second Red Cliff Rhapsody\""
+    },
+    "date": "1082-10-15",
+    "location": {
+      "lng": 114.88,
+      "lat": 30.45,
+      "place": {
+        "zh": "黄州赤壁",
+        "en": "Red Cliff, Huangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "元丰五年十月再游赤壁，作《后赤壁赋》。",
+      "en": "Su Shi revisits Red Cliff in the tenth month of 1082 and writes the second rhapsody."
+    },
+    "description": {
+      "zh": "元丰五年（1082）十月十五日，苏轼与客再游黄州赤壁，作《后赤壁赋》。与前赋相比，后赋更多写景叙事与道士化鹤的幻境，二赋并称“前后赤壁赋”。",
+      "en": "On 15 October 1082 Su Shi revisited Red Cliff with friends and wrote the \"Second Red Cliff Rhapsody\". Compared with the first, it is more narrative and ends with a dream of a Daoist transforming into a crane; the two are known together as the Former and Latter Red Cliff Rhapsodies."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-huangzhou-1080"
+    ]
+  },
+  {
     "id": "zenggong-death-1083",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -5465,6 +7594,76 @@
     },
     "relatedIds": [
       "suzhe-junzhou-1079"
+    ]
+  },
+  {
+    "id": "sushi-chengtiansi-1083",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《记承天寺夜游》",
+      "en": "\"A Night Walk at Chengtian Monastery\""
+    },
+    "date": "1083-10-12",
+    "location": {
+      "lng": 114.88,
+      "lat": 30.45,
+      "place": {
+        "zh": "黄州",
+        "en": "Huangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "元丰六年十月，与张怀民夜游承天寺。",
+      "en": "A night walk with Zhang Huaimin at Chengtian Monastery in 1083."
+    },
+    "description": {
+      "zh": "元丰六年（1083）十月十二日夜，苏轼至黄州承天寺访张怀民，同游庭中，作此记。以“积水空明”“藻荇交横”写月色，八十余字而成千古名篇。",
+      "en": "On the night of 12 October 1083 Su Shi visited Zhang Huaimin at Chengtian Monastery in Huangzhou and walked with him in the courtyard. In just over eighty characters he describes moonlight as clear water and bamboo shadows as drifting weeds—a celebrated miniature essay."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-huangzhou-1080"
     ]
   },
   {
@@ -5607,32 +7806,32 @@
     }
   },
   {
-    "id": "sushi-changzhou-1085",
+    "id": "sushi-shizhongshan-1084",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "居常州",
-      "en": "Settling at Changzhou"
+      "zh": "作《石钟山记》",
+      "en": "\"Record of Stone Bell Mountain\""
     },
-    "date": "1085-01-01",
+    "date": "1084-06-01",
     "location": {
-      "lng": 119.97,
-      "lat": 31.81,
+      "lng": 116.22,
+      "lat": 29.73,
       "place": {
-        "zh": "常州",
-        "en": "Changzhou"
+        "zh": "湖口石钟山",
+        "en": "Stone Bell Mountain, Hukou"
       }
     },
     "entityIds": [
       "sushi"
     ],
-    "category": "游历",
+    "category": "创作",
     "summary": {
-      "zh": "途中上书求居常州，获准。",
-      "en": "He petitioned to settle at Changzhou and was permitted."
+      "zh": "元丰七年过湖口，探石钟山得名之由，作记。",
+      "en": "Su Shi investigates the name of Stone Bell Mountain and writes its record."
     },
     "description": {
-      "zh": "元丰七年（1084），苏轼赴汝州途中，上《乞常州居住表》。元丰八年（1085）获准居常州，遂往宜兴、常州一带安家。",
-      "en": "In 1084, on the road to Ruzhou, Su Shi petitioned to live at Changzhou. Permission came in 1085, and he settled with his family in the Changzhou–Yixing area."
+      "zh": "元丰七年（1084）六月，苏轼自黄州量移汝州，途经湖口，夜泊石钟山下，与长子苏迈乘舟听水石相激之声，考订山名由来，作《石钟山记》，提倡“事不目见耳闻”不可臆断。",
+      "en": "In the sixth month of 1084, on his way from Huangzhou to Ruzhou, Su Shi stopped at the mouth of the Poyang Lake and moored below Stone Bell Mountain. He and his son Su Mai took a boat at night to hear the water striking the rock, investigated the origin of the name, and wrote this record, insisting that one should not judge without seeing and hearing for oneself."
     },
     "images": [],
     "sources": [
@@ -5649,6 +7848,12 @@
         "note": "熙宁至元符朝政事与仕历"
       },
       {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
         "title": "《苏轼诗集》",
         "author": "王文诰辑注",
         "year": 1982,
@@ -5661,9 +7866,99 @@
         "note": "文赋系年与篇目参考"
       }
     ],
-    "importance": 2,
+    "importance": 3,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-lushan-1084"
+    ]
+  },
+  {
+    "id": "sushi-huichong-1085",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《惠崇春江晚景》",
+      "en": "\"Spring River in the Evening, after Hui Chong\""
+    },
+    "date": "1085-03-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“竹外桃花三两枝，春江水暖鸭先知。”",
+      "en": "\"Beyond the bamboo three or two peach sprays; the ducks are first to know the spring river has warmed.\""
+    },
+    "description": {
+      "zh": "元丰八年（1085），苏轼为僧人惠崇所画《春江晚景》题诗二首，此其一。由画中桃花、春江、蒌蒿、芦芽，写到“河豚欲上”，是题画诗名篇。系年据通行说法。",
+      "en": "In 1085 Su Shi wrote two poems for a painting of a spring river by the monk Hui Chong; this is the first. From peach blossoms, the river, wormwood and reed shoots it moves to the approaching pufferfish, and it became a famous example of poetry on painting. Dating follows conventional scholarship."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-changzhou-1085"
+    ],
+    "poem": {
+      "title": "惠崇春江晚景二首·其一",
+      "form": "七言绝句",
+      "stanzas": [
+        [
+          "竹外桃花三两枝，",
+          "春江水暖鸭先知。"
+        ],
+        [
+          "蒌蒿满地芦芽短，",
+          "正是河豚欲上时。"
+        ]
+      ],
+      "note": "元丰八年（1085）苏轼题惠崇画作，系年据通行说法。",
+      "source": "《苏轼诗集》卷二十六（中华书局）"
     }
   },
   {
@@ -5721,32 +8016,32 @@
     }
   },
   {
-    "id": "sushi-huichao-1086",
+    "id": "sushi-changzhou-1085",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "还朝任翰林学士",
-      "en": "Recalled as Hanlin Academician"
+      "zh": "居常州",
+      "en": "Residing at Changzhou"
     },
-    "date": "1086-05-01",
+    "date": "1085-05-01",
     "location": {
-      "lng": 114.31,
-      "lat": 34.8,
+      "lng": 119.97,
+      "lat": 31.81,
       "place": {
-        "zh": "开封府（汴京）",
-        "en": "Kaifeng (Bianjing)"
+        "zh": "常州",
+        "en": "Changzhou"
       }
     },
     "entityIds": [
       "sushi"
     ],
-    "category": "仕宦",
+    "category": "游历",
     "summary": {
-      "zh": "元祐元年召还，任翰林学士、知制诰。",
-      "en": "Recalled in 1086, he became a Hanlin academician and drafter of edicts."
+      "zh": "得旨居常州，旋起知登州。",
+      "en": "Permitted to live at Changzhou, then appointed prefect of Dengzhou."
     },
     "description": {
-      "zh": "元祐元年（1086），苏轼召还京师，任翰林学士、知制诰，兼侍读。因反对尽废新法、与司马光争论，又遭旧党排挤。",
-      "en": "In 1086 Su Shi was recalled to the capital as a Hanlin academician and drafter of edicts, also serving as imperial tutor. He opposed the wholesale abolition of the New Policies, quarrelled with Sima Guang, and was squeezed by the old faction."
+      "zh": "元丰八年（1085）正月，苏轼得旨常州居住，五月抵常州。六月接知登州之命，七月启程，十月到任。",
+      "en": "In the first month of 1085 Su Shi received permission to live at Changzhou and arrived there in the fifth month. In the sixth month he was appointed prefect of Dengzhou, set out in the seventh month and took up the post in the tenth."
     },
     "images": [],
     "sources": [
@@ -5773,6 +8068,238 @@
         "author": "孔凡礼点校",
         "year": 1986,
         "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "sushi-dengzhou-haishi-1085",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《登州海市》",
+      "en": "\"The Mirage at Dengzhou\""
+    },
+    "date": "1085-10-01",
+    "location": {
+      "lng": 120.75,
+      "lat": 37.81,
+      "place": {
+        "zh": "登州（今山东蓬莱）",
+        "en": "Dengzhou (modern Penglai, Shandong)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "元丰八年十月，登州见海市，作诗。",
+      "en": "Su Shi sees the famous sea mirage at Dengzhou and writes a poem."
+    },
+    "description": {
+      "zh": "元丰八年（1085）十月，苏轼到登州任，适逢海市出现，作《登州海市》诗，并序云“予闻登州海市旧矣，父老云尝出于春夏，今岁晚不复见矣。予到郡五日而去，以不见为恨，祷于海神广德王之庙，明日见焉”。为登州五日知州的重要作品。",
+      "en": "In the tenth month of 1085, soon after arriving at Dengzhou, Su Shi witnessed the famous mirage over the sea and wrote this poem. In his preface he notes that the mirage usually appears in spring and summer, and that he prayed at the temple of the Sea God and saw it the next day before leaving after five days."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      },
+      {
+        "title": "《东坡纪年录》",
+        "author": "傅藻",
+        "note": "元丰八年知登州行实"
+      },
+      {
+        "title": "《登州谢上表》",
+        "author": "苏轼",
+        "note": "到任登州所作谢表"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-dengzhou-1085"
+    ]
+  },
+  {
+    "id": "sushi-dengzhou-1085",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "知登州",
+      "en": "Prefect of Dengzhou"
+    },
+    "date": "1085-10-15",
+    "location": {
+      "lng": 120.75,
+      "lat": 37.81,
+      "place": {
+        "zh": "登州（今山东蓬莱）",
+        "en": "Dengzhou (modern Penglai, Shandong)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元丰八年十月到登州，五日召还。",
+      "en": "Su Shi reached Dengzhou in 1085 and was recalled after five days."
+    },
+    "description": {
+      "zh": "元丰八年（1085）五月，苏轼复朝奉郎、知登州；六月接命，七月自常州启程，十月十五日到任。到任五日，即召还朝任礼部郎中。在登州上《登州谢上表》，并奏《登州召还议水军状》，论海防。",
+      "en": "In 1085 Su Shi was appointed prefect of Dengzhou. He set out from Changzhou in the seventh month and arrived on 15 October. Five days later he was recalled to the capital as a vice director of the Ministry of Rites. At Dengzhou he submitted a thank-you memorial and a memorandum on coastal defence."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      },
+      {
+        "title": "《东坡纪年录》",
+        "author": "傅藻",
+        "note": "元丰八年知登州行实"
+      },
+      {
+        "title": "《登州谢上表》",
+        "author": "苏轼",
+        "note": "到任登州所作谢表"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day"
+    }
+  },
+  {
+    "id": "sushi-dida-jing-1085",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "抵京任礼部郎中",
+      "en": "Arrives in the Capital as Vice Director of Rites"
+    },
+    "date": "1085-12-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "十二月抵京，任礼部郎中、起居舍人。",
+      "en": "In the twelfth month he reached the capital and was appointed vice director of the Ministry of Rites and imperial diarist."
+    },
+    "description": {
+      "zh": "元丰八年（1085）十一月，苏轼离登州赴京，十二月初抵京，任礼部郎中，寻迁起居舍人。次年改元元祐，旧党起复，苏轼随之进入朝廷中枢。",
+      "en": "In the eleventh month of 1085 Su Shi left Dengzhou for the capital, arriving in the twelfth month. He was appointed vice director of the Ministry of Rites and soon imperial diarist. The next year, with the change of reign title to Yuanyou and the return of the old-party ministers, he entered the centre of court politics."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      },
+      {
+        "title": "《东坡纪年录》",
+        "author": "傅藻",
+        "note": "元丰八年知登州行实"
+      },
+      {
+        "title": "《登州谢上表》",
+        "author": "苏轼",
+        "note": "到任登州所作谢表"
       }
     ],
     "importance": 2,
@@ -5836,6 +8363,67 @@
     }
   },
   {
+    "id": "sushi-huichao-1086",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "任翰林学士",
+      "en": "Hanlin Academician"
+    },
+    "date": "1086-09-12",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "还朝历起居舍人、中书舍人，九月擢翰林学士。",
+      "en": "Returning to court, he rose from imperial diarist to Hanlin academician."
+    },
+    "description": {
+      "zh": "元祐元年（1086），苏轼在朝，半月升起居舍人，三月后迁中书舍人。九月十二日，擢翰林学士、知制诰，兼侍读，成为元祐更化的文字之臣。因反对尽废新法，与司马光等议不合。",
+      "en": "In 1086 Su Shi was at court, rising within months from imperial diarist to drafting official, and on 12 September was appointed Hanlin academician and drafter of edicts, also serving as imperial lecturer. He opposed the wholesale abolition of the New Policies and clashed with Sima Guang."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "sushi-hangzhou-1089",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -5893,6 +8481,182 @@
     "importance": 3,
     "extensions": {
       "datePrecision": "year"
+    }
+  },
+  {
+    "id": "sushi-zengliujingwen-1090",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《赠刘景文》",
+      "en": "\"To Liu Jingwen\""
+    },
+    "date": "1090-01-01",
+    "location": {
+      "lng": 120.16,
+      "lat": 30.27,
+      "place": {
+        "zh": "杭州",
+        "en": "Hangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“一年好景君须记，最是橙黄橘绿时。”",
+      "en": "\"Remember the best season of the year: when oranges are yellow and tangerines green.\""
+    },
+    "description": {
+      "zh": "元祐五年（1090），苏轼在杭州知州任上赠友人刘景文。以荷尽菊残、橙黄橘绿写深秋，勉励友人珍惜晚节，是苏轼写景寓志的名篇。",
+      "en": "In 1090, while prefect of Hangzhou, Su Shi wrote this for his friend Liu Jingwen. Using withered lotus, fading chrysanthemums and ripening oranges, it urges him to value late integrity—a famous poem that uses scenery to convey character."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-hangzhou-1089"
+    ],
+    "poem": {
+      "title": "赠刘景文",
+      "form": "七言绝句",
+      "stanzas": [
+        [
+          "荷尽已无擎雨盖，",
+          "菊残犹有傲霜枝。"
+        ],
+        [
+          "一年好景君须记，",
+          "最是橙黄橘绿时。"
+        ]
+      ],
+      "note": "元祐五年（1090）苏轼知杭州时赠刘景文。",
+      "source": "《苏轼诗集》卷三十二（中华书局）"
+    }
+  },
+  {
+    "id": "sushi-bashengganzhou-1091",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《八声甘州·寄参寥子》",
+      "en": "\"Basheng Ganzhou: To Canliao\""
+    },
+    "date": "1091-01-01",
+    "location": {
+      "lng": 120.16,
+      "lat": 30.27,
+      "place": {
+        "zh": "杭州",
+        "en": "Hangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“有情风、万里卷潮来，无情送潮归。”",
+      "en": "\"The feeling wind rolls the tide in from ten thousand li, then sentiently sends it back.\""
+    },
+    "description": {
+      "zh": "元祐六年（1091），苏轼将离杭州赴京，寄赠诗僧参寥子。词写钱塘江潮、西湖山水与二人交谊，末以谢安、羊昙事寄归隐之约，是苏轼晚年词的代表。",
+      "en": "In 1091, about to leave Hangzhou for the capital, Su Shi sent this lyric to the monk-poet Canliao. It describes the Qiantang tide and West Lake scenery, celebrates their friendship, and ends with the story of Xie An and Yang Tan as a pledge of future retirement. It is representative of his late ci."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-hangzhou-1089"
+    ],
+    "poem": {
+      "title": "八声甘州·寄参寥子",
+      "form": "词·八声甘州",
+      "stanzas": [
+        [
+          "有情风、万里卷潮来，无情送潮归。",
+          "问钱塘江上，西兴浦口，几度斜晖。",
+          "不用思量今古，俯仰昔人非。",
+          "谁似东坡老，白首忘机。"
+        ],
+        [
+          "记取西湖西畔，正暮山好处，空翠烟霏。",
+          "算诗人相得，如我与君稀。",
+          "约他年、东还海道，愿谢公、雅志莫相违。",
+          "西州路，不应回首，为我沾衣。"
+        ]
+      ],
+      "note": "元祐六年（1091）苏轼离杭州赴京前寄参寥子。",
+      "source": "《全宋词》第一册（中华书局）"
     }
   },
   {
@@ -5962,7 +8726,7 @@
       "zh": "知扬州",
       "en": "Prefect of Yangzhou"
     },
-    "date": "1092-08-01",
+    "date": "1092-02-01",
     "location": {
       "lng": 119.42,
       "lat": 32.39,
@@ -5976,12 +8740,12 @@
     ],
     "category": "仕宦",
     "summary": {
-      "zh": "元祐七年知扬州，罢劳役、宽盐禁。",
-      "en": "Prefect of Yangzhou in 1092, he eased corvée and salt restrictions."
+      "zh": "移知扬州，罢扬州积欠，八月召还。",
+      "en": "Su Shi became prefect of Yangzhou and was recalled in the eighth month."
     },
     "description": {
-      "zh": "元祐七年（1092），苏轼知扬州。见百姓为“万花会”所扰，即罢之；又奏请宽盐禁、减积欠。",
-      "en": "In 1092 Su Shi became prefect of Yangzhou. He abolished the costly \"Ten Thousand Flowers Festival\" that burdened the people and petitioned to relax the salt monopoly and remit arrears."
+      "zh": "元祐七年（1092）正月二十八日，苏轼自颍州移知扬州。在任罢扬州积欠，减漕运之弊；八月以兵部尚书召还。",
+      "en": "On the twenty-eighth day of the first month of 1092 Su Shi moved from Yingzhou to Yangzhou. There he cancelled accumulated arrears and reduced abuses in grain transport; in the eighth month he was recalled as Minister of War."
     },
     "images": [],
     "sources": [
@@ -6011,6 +8775,138 @@
       }
     ],
     "importance": 1,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "sushi-zhaohuan-1092",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "召还任兵部尚书",
+      "en": "Recalled as Minister of War"
+    },
+    "date": "1092-08-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元祐七年八月，自扬州召还，任兵部尚书。",
+      "en": "In the eighth month of 1092 Su Shi was recalled from Yangzhou as Minister of War."
+    },
+    "description": {
+      "zh": "元祐七年（1092）八月，苏轼自扬州召还，任兵部尚书兼翰林侍读学士；十一月迁端明殿学士、守礼部尚书。次年九月出知定州。",
+      "en": "In the eighth month of 1092 Su Shi was recalled from Yangzhou and appointed Minister of War and Hanlin reader-in-waiting; in the eleventh month he was transferred to the Duanming Pavilion and made Minister of Rites. In the ninth month of the following year he was sent to Dingzhou."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "sushi-chuzhi-dingzhou-1093",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "出知定州",
+      "en": "Appointed Prefect of Dingzhou"
+    },
+    "date": "1093-09-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元祐八年九月，出知定州。",
+      "en": "In the ninth month of 1093 Su Shi was sent to Dingzhou."
+    },
+    "description": {
+      "zh": "元祐八年（1093）九月，苏轼出知定州。定州为河北西路重镇，苏轼到任后整饬军政、赈济灾民。次年四月，以“讥斥先朝”贬英州，途中再贬惠州。",
+      "en": "In the ninth month of 1093 Su Shi was appointed prefect of Dingzhou, a key garrison town in Hebei West Circuit, where he reformed the local military and relieved famine. In the fourth month of the following year he was banished to Yingzhou for \"slandering the former dynasty\", and on the road was further banished to Huizhou."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
     "extensions": {
       "datePrecision": "year"
     }
@@ -6270,6 +9166,73 @@
     }
   },
   {
+    "id": "sushi-chaoyun-1096",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "王朝云卒",
+      "en": "Death of Wang Chaoyun"
+    },
+    "date": "1096-07-05",
+    "location": {
+      "lng": 114.41,
+      "lat": 23.11,
+      "place": {
+        "zh": "惠州",
+        "en": "Huizhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "家庭",
+    "summary": {
+      "zh": "绍圣三年七月，侍妾王朝云卒于惠州。",
+      "en": "Wang Chaoyun died at Huizhou in 1096."
+    },
+    "description": {
+      "zh": "绍圣三年（1096）七月五日，侍妾王朝云卒于惠州，年三十四。苏轼作《朝云墓志铭》《悼朝云》诗，葬之于惠州西湖孤山栖禅寺松林中。",
+      "en": "Wang Chaoyun, Su Shi's companion, died at Huizhou on the fifth day of the seventh month of 1096 aged thirty-four. He wrote her epitaph and mourning poems and buried her by the Qichan Temple on Solitary Hill in West Lake, Huizhou."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "suzhe-xunzhou-1097",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -6443,7 +9406,7 @@
       "datePrecision": "year"
     },
     "relatedIds": [
-      "sushi-beigui-1100"
+      "sushi-beigui-jinling-1101"
     ],
     "poem": {
       "title": "六月二十日夜渡海",
@@ -6468,66 +9431,6 @@
       ],
       "note": "元符三年（1100）六月，苏轼遇赦自海南渡海北归时作。",
       "source": "《苏轼诗集》卷四十三（中华书局）"
-    }
-  },
-  {
-    "id": "sushi-beigui-1100",
-    "atlasId": "tang-song-badajia",
-    "name": {
-      "zh": "北归至金陵",
-      "en": "Northward Return to Jinling"
-    },
-    "date": "1100-11-01",
-    "location": {
-      "lng": 118.8,
-      "lat": 32.06,
-      "place": {
-        "zh": "江宁（今南京）",
-        "en": "Jiangning (modern Nanjing)"
-      }
-    },
-    "entityIds": [
-      "sushi"
-    ],
-    "category": "游历",
-    "summary": {
-      "zh": "徽宗即位大赦，苏轼渡海北归，经金陵赴常州。",
-      "en": "Pardoned after Emperor Huizong's accession, he crossed the sea and returned north via Jinling to Changzhou."
-    },
-    "description": {
-      "zh": "元符三年（1100），徽宗即位，大赦天下，苏轼量移廉州，再改舒州团练副使、永州安置，后复朝奉郎，提举成都玉局观。他渡海北归，经广州、大庾岭、洪州、金陵，年底抵常州。",
-      "en": "In 1100, after Emperor Huizong's accession and a general amnesty, Su Shi was moved to Lianzhou, then to Yongzhou, and finally restored to a nominal temple sinecure. He crossed the sea and travelled north through Guangzhou, the Dayu Pass, Hongzhou, and Jinling, reaching Changzhou at the end of the year."
-    },
-    "images": [],
-    "sources": [
-      {
-        "title": "《宋史·苏轼传》",
-        "author": "脱脱等",
-        "year": 1345,
-        "note": "生平、仕历与贬谪经过"
-      },
-      {
-        "title": "《续资治通鉴长编》",
-        "author": "李焘",
-        "year": 1183,
-        "note": "熙宁至元符朝政事与仕历"
-      },
-      {
-        "title": "《苏轼诗集》",
-        "author": "王文诰辑注",
-        "year": 1982,
-        "note": "诗作系年与编年参考"
-      },
-      {
-        "title": "《苏轼文集》",
-        "author": "孔凡礼点校",
-        "year": 1986,
-        "note": "文赋系年与篇目参考"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "year"
     }
   },
   {
@@ -6585,13 +9488,170 @@
     }
   },
   {
+    "id": "sushi-beigui-jinling-1101",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "北归过金陵",
+      "en": "Northward Journey through Jinling"
+    },
+    "date": "1101-04-01",
+    "location": {
+      "lng": 118.8,
+      "lat": 32.06,
+      "place": {
+        "zh": "江宁（今南京）",
+        "en": "Jiangning (modern Nanjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "游历",
+    "summary": {
+      "zh": "建中靖国元年春，北归过金陵、真州。",
+      "en": "On his northward journey in 1101 Su Shi passed Jinling and Zhenzhou."
+    },
+    "description": {
+      "zh": "元符三年（1100）六月，苏轼自儋州渡海北归，经廉州、广州、韶州、虔州。建中靖国元年（1101）正月过大庾岭，春夏间过金陵，五月至真州，六月病暑，七月抵常州。",
+      "en": "In the sixth month of 1100 Su Shi crossed from Danzhou and journeyed north through Lianzhou, Guangzhou, Shaozhou and Qianzhou. In the first month of 1101 he crossed the Dayu Ridge, passed Jinling in spring, reached Zhenzhou in the fifth month, fell ill in the summer heat, and arrived at Changzhou in the seventh month."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      },
+      {
+        "title": "《东坡先生年谱》",
+        "author": "王宗稷",
+        "note": "建中靖国元年北归行实"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "sushi-zibi-1101",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《自题金山画像》",
+      "en": "\"Inscription on My Portrait at Jinshan\""
+    },
+    "date": "1101-06-01",
+    "location": {
+      "lng": 119.45,
+      "lat": 32.2,
+      "place": {
+        "zh": "镇江金山寺",
+        "en": "Jinshan Temple, Zhenjiang"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“问汝平生功业，黄州惠州儋州。”",
+      "en": "\"Ask what your life's achievement was: Huangzhou, Huizhou, Danzhou.\""
+    },
+    "description": {
+      "zh": "建中靖国元年（1101），苏轼北归过镇江金山寺，见寺中自己的画像，作此诗。以“黄州惠州儋州”三处贬所概括一生，语极沉痛而旷达，为其绝笔之一。",
+      "en": "In 1101, on his northward journey, Su Shi saw his own portrait at Jinshan Temple near Zhenjiang and wrote this poem. Summing up his life through the three places of exile—Huangzhou, Huizhou and Danzhou—it is poignant yet detached, and is regarded as one of his last poems."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-beigui-jinling-1101"
+    ],
+    "poem": {
+      "title": "自题金山画像",
+      "form": "六言绝句",
+      "stanzas": [
+        [
+          "心似已灰之木，",
+          "身如不系之舟。"
+        ],
+        [
+          "问汝平生功业，",
+          "黄州惠州儋州。"
+        ]
+      ],
+      "note": "建中靖国元年（1101）苏轼北归过镇江金山寺，见画像作。",
+      "source": "《苏轼诗集》卷四十八（中华书局）"
+    }
+  },
+  {
     "id": "sushi-changzhou-arrival-1101",
     "atlasId": "tang-song-badajia",
     "name": {
       "zh": "北归抵常州",
       "en": "Arrival at Changzhou"
     },
-    "date": "1101-01-01",
+    "date": "1101-07-01",
     "location": {
       "lng": 119.97,
       "lat": 31.81,
@@ -6605,12 +9665,12 @@
     ],
     "category": "游历",
     "summary": {
-      "zh": "建中靖国元年抵常州，寓顾塘桥孙氏宅。",
-      "en": "He reached Changzhou in 1101 and lodged at the Sun family house by Gutang Bridge."
+      "zh": "七月抵常州，寓孙氏宅，七月二十八日卒。",
+      "en": "He reached Changzhou in the seventh month and died there on 24 August 1101."
     },
     "description": {
-      "zh": "建中靖国元年（1101）正月，苏轼度大庾岭、经金陵，抵常州，寓顾塘桥孙氏宅。岭南瘴暑与长途跋涉，使他一病不起。",
-      "en": "In the first month of 1101 Su Shi crossed the Dayu Pass, passed Jinling, and reached Changzhou, lodging at the Sun family house by Gutang Bridge. The southern climate and long journey had undermined his health."
+      "zh": "建中靖国元年（1101）七月，苏轼北归抵常州，寓居孙氏宅。因长途暑热，病势加重，七月二十八日（1101-08-24）卒于常州，年六十六。",
+      "en": "In the seventh month of 1101 Su Shi reached Changzhou on his northward journey and lodged in the Sun family house. Exhausted by the summer heat, he grew worse and died there on 24 August 1101, aged sixty-six."
     },
     "images": [],
     "sources": [
