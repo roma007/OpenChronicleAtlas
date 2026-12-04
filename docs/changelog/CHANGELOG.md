@@ -9,6 +9,16 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [华为提交] 2026-12-05
+
+### Changed
+- 华为 AppGallery 已提交审核：APP ID `120126109`，版本 `1.0.316`（10316），
+  仅中国大陆，年龄分级中国区 12+ / 巴西 A14；
+- 隐私标签按高德 SDK 声明 11 项设备/应用信息，业务场景「向第三方披露」；
+- 隐私政策改用静态页 `https://atlas.openapp.asia/privacy.html`；
+- APK SHA-256 `a06f532bbaffafbcfb37d08449b91d1636d05f7ec17c413debbb29dd8ffe43aa`；
+- 预计审核 1–3 个工作日，结果见 `docs/releases/huawei-appgallery.md`。
+
 ## [Web 更新] 2026-12-05 · 字幕去掉逐字高亮
 
 ### Changed
