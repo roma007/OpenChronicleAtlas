@@ -173,6 +173,13 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       setPlaying(false);
       return;
     }
+    // 音频元数据还没到时先记下“要播”，loadedmetadata 后再真正播放，
+    // 避免用户刚打开讲解就点播放时静默失败。
+    if (audio.readyState < 2) {
+      playAfterLoadRef.current = true;
+      setPlaying(true);
+      return;
+    }
     void audio
       .play()
       .then(() => setPlaying(true))
@@ -278,6 +285,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
         onEnded={onEnded}
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
+        onError={() => setPlaying(false)}
       />
 
       <div className="flex flex-wrap items-start justify-between gap-2">
