@@ -51,7 +51,9 @@
     ],
     "relatedIds": [
       "baojiazhai-1933-11",
-      "zhaojin-1934-02"
+      "zhaojin-1934-02",
+      "kmt-encircle-zhaojin-1933-10",
+      "xuejiazhai-fall-1933-10-18"
     ],
     "importance": 3
   },
@@ -16529,6 +16531,120 @@
     "relatedIds": [
       "zhuokeji-1935-06",
       "caodi-1935-08"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-encircle-zhaojin-1933-10",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "国民党军合围照金苏区",
+      "en": "KMT forces close in on the Zhaojin base"
+    },
+    "date": "1933-10-12",
+    "endDate": "1933-10-18",
+    "location": {
+      "lng": 108.65,
+      "lat": 34.95,
+      "place": {
+        "zh": "陕西耀县照金（今铜川市耀州区照金镇）",
+        "en": "Zhaojin, Yao county, Shaanxi (today Zhaojin town, Yaozhou district, Tongchuan)"
+      }
+    },
+    "entityIds": [
+      "kmt-shaanxi-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "国民党军陕军等部及耀县、淳化、旬邑民团多路向照金苏区进攻。",
+      "en": "KMT Shaanxi Army units and county militia advanced on the Zhaojin base from several directions."
+    },
+    "description": {
+      "zh": "1933 年 10 月 12 日，国民党军以杨子恒为总指挥，调集 4 个正规团及耀县、淳化、旬邑等县民团数千人，携带大炮，向照金苏区发起大规模“围剿”。本事件记其合围态势：陕军等部自耀县、淳化、旬邑方向向照金、薛家寨推进。各路线为示意，具体番号、兵力与行军路线待史料校订。",
+      "en": "On 12 October 1933, KMT forces under Yang Ziheng brought four regular regiments and thousands of county militia from Yao, Chunhua and Xunyi against the Zhaojin base. This event records the converging advance; the routes are schematic and unit designations, strengths and exact marches await source-by-source review."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "“娃娃主席”习仲勋：21 岁当选陕甘边区苏维埃政府主席",
+        "author": "人民网·党史频道",
+        "url": "http://dangshi.people.com.cn/n/2014/1219/c85037-26238417.html",
+        "note": "1933-10-12 刘志丹率主力主动撤离照金"
+      },
+      {
+        "title": "红色照金 西北革命烽火燎原地",
+        "author": "凤凰网",
+        "url": "http://inews.ifeng.com/50102839/news.shtml",
+        "note": "1933-10-12 国民党军 4 个正规团及民团围攻照金"
+      },
+      {
+        "title": "探访薛家寨革命旧址：照金苏区大本营",
+        "author": "人民网",
+        "url": "http://leaders.people.com.cn/GB/218481/406771/407373/407426/index.html",
+        "note": "10 月 18 日薛家寨失守、边区机关突围"
+      }
+    ],
+    "relatedIds": [
+      "zhaojin-1933-10",
+      "xuejiazhai-fall-1933-10-18",
+      "baojiazhai-1933-11"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "xuejiazhai-fall-1933-10-18",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "薛家寨失守",
+      "en": "Xuejiazhai falls"
+    },
+    "date": "1933-10-18",
+    "location": {
+      "lng": 108.66,
+      "lat": 35,
+      "place": {
+        "zh": "陕西耀县薛家寨（今铜川市耀州区照金镇薛家寨）",
+        "en": "Xuejiazhai, Yao county, Shaanxi (today Xuejiazhai, Zhaojin town, Yaozhou district)"
+      }
+    },
+    "entityIds": [
+      "shaanxi-red-army",
+      "kmt-shaanxi-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "敌军从后沟石缝攀上薛家寨，寨内守军与边区机关突围，薛家寨失守。",
+      "en": "Enemy troops climbed into Xuejiazhai through the rear gorge; the defenders and border organs broke out and the stronghold fell."
+    },
+    "description": {
+      "zh": "1933 年 10 月 18 日，敌军在叛徒引路下从后沟石缝攀上薛家寨，寨内守军与边区机关突围，薛家寨失守。薛家寨位于照金镇以北约 5 公里，本坐标取旧址代表点。此后陕甘边党政军向包家寨、南梁方向转移。",
+      "en": "On 18 October 1933, guided by a traitor, enemy troops climbed into Xuejiazhai through the rear gorge. The defenders and border organs broke out and the stronghold fell. Xuejiazhai lies about 5 km north of Zhaojin town; the coordinate is a representative point for the site. The border party, government and army then moved toward Baojiazhai and Nanliang."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "“娃娃主席”习仲勋：21 岁当选陕甘边区苏维埃政府主席",
+        "author": "人民网·党史频道",
+        "url": "http://dangshi.people.com.cn/n/2014/1219/c85037-26238417.html",
+        "note": "1933-10-12 刘志丹率主力主动撤离照金"
+      },
+      {
+        "title": "红色照金 西北革命烽火燎原地",
+        "author": "凤凰网",
+        "url": "http://inews.ifeng.com/50102839/news.shtml",
+        "note": "1933-10-12 国民党军 4 个正规团及民团围攻照金"
+      },
+      {
+        "title": "探访薛家寨革命旧址：照金苏区大本营",
+        "author": "人民网",
+        "url": "http://leaders.people.com.cn/GB/218481/406771/407373/407426/index.html",
+        "note": "10 月 18 日薛家寨失守、边区机关突围"
+      }
+    ],
+    "relatedIds": [
+      "zhaojin-1933-10",
+      "kmt-encircle-zhaojin-1933-10",
+      "baojiazhai-1933-11"
     ],
     "importance": 2
   }

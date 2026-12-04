@@ -13,6 +13,40 @@
           [
             108.21,
             36.05
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "shaanxi-red-army",
+        "segmentType": "advance",
+        "extensions": {
+          "precision": "schematic"
+        },
+        "startDate": "1933-10-12",
+        "endDate": "1933-11-03",
+        "order": 101,
+        "name": {
+          "zh": "照金—包家寨（撤离与转移）",
+          "en": "Zhaojin–Baojiazhai (withdrawal and transfer)"
+        },
+        "description": {
+          "zh": "1933 年 10 月照金苏区中心薛家寨失守后，陕甘边红军主力撤离照金，向合水包家寨方向转移。路线为示意，待史料校订。",
+          "en": "After the loss of Xuejiazhai in October 1933, the main force of the Shaanxi-Gansu Red Army withdrew from Zhaojin toward Baojiazhai in Heshui. The route is schematic and awaits historical review."
+        },
+        "label": {
+          "zh": "陕北红军 撤离",
+          "en": "Shaanxi Red Army withdrawing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.21,
+            36.05
           ],
           [
             108.34,
@@ -22,20 +56,24 @@
       },
       "properties": {
         "entityId": "shaanxi-red-army",
-        "startDate": "1933-10-12",
-        "endDate": "1934-11-06",
-        "order": 1,
         "segmentType": "advance",
-        "name": {
-          "zh": "照金—包家寨—南梁（重心北移）",
-          "en": "Zhaojin–Baojiazhai–Nanliang (shift of the base northward)"
-        },
-        "description": {
-          "zh": "1933 年 10 月照金苏区中心薛家寨失守后，陕甘边红军主力北上合水一带；11 月 3—5 日在合水包家寨（今蒿咀铺乡张举塬村）召开联席会议，决定恢复红二十六军、成立第四十二师，进军南梁，建立以南梁为中心的三路游击区。11 月 8 日在平定川莲花寺宣布红四十二师成立，全师 500 余人，随后进军南梁，扫除周围民团，开辟以南梁为中心的根据地。路线为示意；包家寨取蒿咀铺乡代表点（会议旧址在张举塬村东峁），南梁取南梁镇荔园堡一带。",
-          "en": "After the loss of Xuejiazhai, the centre of the Zhaojin base, in October 1933, the main force of the Shaanxi-Gansu Red Army moved north to the Heshui area. On 3–5 November a joint conference at Baojiazhai (Zhangjuyuan village, Haozipu township) decided to restore the 26th Red Army and form its 42nd Division, march on Nanliang and build a base centred there with three guerrilla zones. On 8 November the 42nd Division was formally proclaimed at Lianhuasi, Pingdingchuan, some 500 strong, and moved on Nanliang, clearing the surrounding militia and opening the base. The line is schematic; Baojiazhai uses the Haozipu township point (the meeting site is at the eastern ridge of Zhangjuyuan) and Nanliang the Liyuanpu area of Nanliang town."
-        },
         "extensions": {
           "precision": "schematic"
+        },
+        "startDate": "1933-11-03",
+        "endDate": "1934-02-25",
+        "order": 102,
+        "name": {
+          "zh": "包家寨—南梁（进军）",
+          "en": "Baojiazhai–Nanliang (advance)"
+        },
+        "description": {
+          "zh": "1933 年 11 月包家寨会议后，红二十六军恢复、红四十二师成立，随后进军南梁，创建以南梁为中心的根据地。路线为示意，待史料校订。",
+          "en": "After the Baojiazhai conference of November 1933, the 26th Red Army was restored and the 42nd Division formed; the force then moved on Nanliang to build a base centred there. The route is schematic and awaits historical review."
+        },
+        "label": {
+          "zh": "陕北红军 进军南梁",
+          "en": "Shaanxi Red Army to Nanliang"
         }
       }
     },
