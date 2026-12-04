@@ -113,7 +113,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "ruijin-1934-10",
+                "zoom": 8
+              },
+              {
+                "atMs": 12000,
+                "eventId": "yudu-1934-10",
+                "zoom": 8
+              }
+            ]
           },
           "audio": "audio/s02-yunjian.m4a",
           "pauseAfterMs": 900,
@@ -134,7 +146,29 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 8
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "xiangjiang-1934-11",
+                "zoom": 8
+              },
+              {
+                "atMs": 12000,
+                "eventId": "xinxu-defense-1934-11",
+                "zoom": 9
+              },
+              {
+                "atMs": 24000,
+                "eventId": "jiaoshanpu-defense-1934-11",
+                "zoom": 9
+              },
+              {
+                "atMs": 32000,
+                "eventId": "xiangjiang-1934-11",
+                "zoom": 8
+              }
+            ]
           },
           "audio": "audio/s03-yunjian.m4a",
           "pauseAfterMs": 900,
@@ -157,7 +191,24 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "tongdao-1934-12",
+                "zoom": 8
+              },
+              {
+                "atMs": 14000,
+                "eventId": "liping-1934-12",
+                "zoom": 8
+              },
+              {
+                "atMs": 28000,
+                "eventId": "houchang-1934-12",
+                "zoom": 8
+              }
+            ]
           },
           "audio": "audio/s04-yunjian.m4a",
           "pauseAfterMs": 900,
@@ -178,7 +229,24 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 8
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "wujiang-1935-01",
+                "zoom": 8
+              },
+              {
+                "atMs": 12000,
+                "eventId": "ferry-huilongchang-1935-01",
+                "zoom": 9
+              },
+              {
+                "atMs": 24000,
+                "eventId": "ferry-chashanguan-1935-01",
+                "zoom": 9
+              }
+            ]
           },
           "audio": "audio/s05-yunjian.m4a",
           "pauseAfterMs": 900,
@@ -208,7 +276,14 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 9
+            "zoom": 9,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "zunyi-1935-01",
+                "zoom": 9
+              }
+            ]
           },
           "audio": "audio/s06-yunjian.m4a",
           "pauseAfterMs": 900
@@ -225,7 +300,24 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "tucheng-1935-01",
+                "zoom": 8
+              },
+              {
+                "atMs": 16000,
+                "eventId": "ferry-tucheng-hunxikou-1935",
+                "zoom": 9
+              },
+              {
+                "atMs": 30000,
+                "eventId": "yidu-chishui-1935-01",
+                "zoom": 7
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -247,7 +339,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "zhaxi-meeting-1935-02",
+                "zoom": 8
+              },
+              {
+                "atMs": 18000,
+                "eventId": "erdu-chishui-1935-02",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -269,7 +373,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 8
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "loushanguan-1935-02",
+                "zoom": 9
+              },
+              {
+                "atMs": 18000,
+                "eventId": "zunyi-campaign-1935-02",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -291,7 +407,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "gouba-meeting-1935-03",
+                "zoom": 9
+              },
+              {
+                "atMs": 26000,
+                "eventId": "sandu-chishui-1935-03",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -312,7 +440,14 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "sidu-chishui-1935-03",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -343,7 +478,24 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "south-wujiang-1935-03",
+                "zoom": 8
+              },
+              {
+                "atMs": 16000,
+                "eventId": "guiyang-feint-1935-04",
+                "zoom": 7
+              },
+              {
+                "atMs": 34000,
+                "eventId": "guiyang-feint-1935-04",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -364,7 +516,24 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "jinsha-1935-05",
+                "zoom": 8
+              },
+              {
+                "atMs": 12000,
+                "eventId": "shibanhe-defense-1935-05",
+                "zoom": 9
+              },
+              {
+                "atMs": 24000,
+                "eventId": "jinsha-1935-05",
+                "zoom": 7
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -386,7 +555,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "huili-1935-05",
+                "zoom": 8
+              },
+              {
+                "atMs": 22000,
+                "eventId": "yihai-1935-05",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -407,7 +588,14 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 8
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "dadu-1935-05",
+                "zoom": 9
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -428,7 +616,14 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 8
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "luding-1935-05",
+                "zoom": 10
+              }
+            ]
           },
           "audio": "audio/s16-yunjian.m4a",
           "pauseAfterMs": 900
@@ -453,7 +648,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "jiajinshan-1935-06",
+                "zoom": 8
+              },
+              {
+                "atMs": 12000,
+                "eventId": "dawei-meeting-1935-06",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -475,7 +682,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "maogong-1935-06",
+                "zoom": 8
+              },
+              {
+                "atMs": 16000,
+                "eventId": "lianghekou-meeting-1935-06",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -498,7 +717,24 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 6
+            "zoom": 6,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "maoergai-1935-08",
+                "zoom": 8
+              },
+              {
+                "atMs": 12000,
+                "eventId": "caodi-1935-08",
+                "zoom": 7
+              },
+              {
+                "atMs": 24000,
+                "eventId": "baozuo-1935-08",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -519,7 +755,14 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 8
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "lazigou-1935-09",
+                "zoom": 10
+              }
+            ]
           },
           "audio": "audio/s20-yunjian.m4a",
           "pauseAfterMs": 900
@@ -545,7 +788,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 6
+            "zoom": 6,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "hadapu-1935-09",
+                "zoom": 8
+              },
+              {
+                "atMs": 14000,
+                "eventId": "bangluo-1935-09",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -566,7 +821,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "wuqi-1935-10",
+                "zoom": 8
+              },
+              {
+                "atMs": 16000,
+                "eventId": "qieweiba-1935-10",
+                "zoom": 9
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
@@ -577,26 +844,70 @@
           "pauseAfterMs": 900
         },
         {
-          "id": "s23",
+          "id": "s23a",
           "eventIds": [
-            "zhiluozhen-1935-11",
-            "wayaobao-meeting-1935-12"
+            "zhiluozhen-1935-11"
           ],
           "atlasTime": "1935-11-20",
           "text": {
-            "zh": "一九三五年十一月，国民党军第109师沿葫芦河川进入直罗镇。红一方面军当夜将其包围；二十一日拂晓，红一军团由北向南、红十五军团由南向北猛攻，攻入镇内。到二十四日，红军歼敌一个师又一个团，为党中央把革命大本营放在西北，举行了“奠基礼”。十二月，中共中央在瓦窑堡召开扩大会议，确定建立抗日民族统一战线，并决定渡黄河东征。"
+            "zh": "一九三五年十一月，国民党军第109师沿葫芦河川进入直罗镇。红一方面军当夜将其包围；二十一日拂晓，红一军团由北向南、红十五军团由南向北猛攻，攻入镇内。到二十四日，红军歼敌一个师又一个团，为党中央把革命大本营放在西北，举行了“奠基礼”。"
           },
           "camera": {
             "mode": "event",
-            "zoom": 7
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "zhiluozhen-1935-11",
+                "zoom": 8
+              },
+              {
+                "atMs": 13000,
+                "eventId": "zhiluozhen-1935-11",
+                "zoom": 10
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
             "startDate": "1935-11-20",
+            "endDate": "1935-11-24"
+          },
+          "audio": "audio/s23a-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "s23b",
+          "eventIds": [
+            "wayaobao-meeting-1935-12"
+          ],
+          "atlasTime": "1935-11-24",
+          "text": {
+            "zh": "十二月，中共中央在瓦窑堡召开扩大会议，确定建立抗日民族统一战线，并决定渡黄河东征。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "zhiluozhen-1935-11",
+                "zoom": 7
+              },
+              {
+                "atMs": 5000,
+                "eventId": "wayaobao-meeting-1935-12",
+                "zoom": 8
+              }
+            ]
+          },
+          "routeAnimation": {
+            "entityId": "central-red-army",
+            "startDate": "1935-11-24",
             "endDate": "1935-12-25"
           },
-          "audio": "audio/s23-yunjian.m4a",
-          "pauseAfterMs": 900
+          "audio": "audio/s23b-yunjian.m4a",
+          "pauseAfterMs": 1000
         },
         {
           "id": "s24",
@@ -610,7 +921,19 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 6
+            "zoom": 6,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "huining-1936-10",
+                "zoom": 8
+              },
+              {
+                "atMs": 14000,
+                "eventId": "jiangtaibao-1936-10",
+                "zoom": 8
+              }
+            ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
