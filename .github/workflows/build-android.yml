@@ -88,17 +88,14 @@ jobs:
         run: npx expo prebuild --platform android --no-install
 
       # prebuild 默认按 4 个 ABI 各编译一遍原生模块（x86 / x86_64 只有模拟器用），
-      # 2 核 / 7 GB 的 runner 上耗时与磁盘占用都翻倍。手机安装包只需要
-      # arm64-v8a 与 armeabi-v7a，砍掉模拟器 ABI 能显著缩短编译并降低内存峰值。
-      - name: Limit ABIs and add swap headroom
+      # 4 核 runner 上 Gradle 会同时铺开十几路 clang，内存峰值过高时 runner 会被
+      # 直接回收（日志表现为 "The runner has received a shutdown signal"，无编译错误）。
+      # 手机安装包只需要 arm64-v8a 与 armeabi-v7a。
+      - name: Limit ABIs
         working-directory: apps/mobile/android
         run: |
           sed -i 's/^reactNativeArchitectures=.*/reactNativeArchitectures=arm64-v8a,armeabi-v7a/' gradle.properties
           grep -n '^reactNativeArchitectures=' gradle.properties
-          sudo fallocate -l 4G /swapfile || sudo dd if=/dev/zero of=/swapfile bs=1M count=4096
-          sudo chmod 600 /swapfile
-          sudo mkswap /swapfile
-          sudo swapon /swapfile
           free -m
           df -h /
 
