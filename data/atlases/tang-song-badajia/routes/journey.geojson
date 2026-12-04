@@ -15,6 +15,102 @@
             34.62
           ],
           [
+            114.31,
+            34.8
+          ],
+          [
+            119.42,
+            32.39
+          ],
+          [
+            115.89,
+            28.68
+          ],
+          [
+            113.6,
+            24.81
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0777-04-01",
+        "endDate": "0777-06-01",
+        "order": 1,
+        "segmentType": "advance",
+        "name": {
+          "zh": "河阳—韶州（随兄赴贬所）",
+          "en": "Heyang – Shaozhou (with his banished brother)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.6,
+            24.81
+          ],
+          [
+            115.89,
+            28.68
+          ],
+          [
+            116.0,
+            29.7
+          ],
+          [
+            118.76,
+            30.95
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0779-01-01",
+        "endDate": "0779-06-01",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "韶州—宣城（北归避地）",
+          "en": "Shaozhou – Xuancheng (returning north)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.76,
+            30.95
+          ],
+          [
+            114.31,
+            34.8
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
             108.94,
             34.34
           ]
@@ -22,17 +118,17 @@
       },
       "properties": {
         "entityId": "hanyu",
-        "startDate": "0791-03-01",
-        "endDate": "0792-02-01",
-        "order": 1,
+        "startDate": "0786-02-01",
+        "endDate": "0786-05-01",
+        "order": 3,
         "segmentType": "advance",
         "name": {
-          "zh": "河南河阳—京兆长安",
-          "en": "Heyang, Henan – Chang'an, Jingzhao"
+          "zh": "宣城—长安（赴举）",
+          "en": "Xuancheng – Chang’an (for the examinations)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -47,6 +143,230 @@
           [
             108.94,
             34.34
+          ],
+          [
+            110.45,
+            34.83
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0786-06-01",
+        "endDate": "0786-08-01",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "长安—河中府（投韩弇）",
+          "en": "Chang’an – Hezhong (seeking Han Yan)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.45,
+            34.83
+          ],
+          [
+            108.94,
+            34.34
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0787-01-01",
+        "endDate": "0787-03-01",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "河中府—长安（还京）",
+          "en": "Hezhong – Chang’an (returning)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.94,
+            34.34
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            114.31,
+            34.8
+          ],
+          [
+            118.76,
+            30.95
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0789-01-01",
+        "endDate": "0789-03-01",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "长安—宣城（东归）",
+          "en": "Chang’an – Xuancheng (returning east)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.76,
+            30.95
+          ],
+          [
+            114.31,
+            34.8
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            108.94,
+            34.34
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0792-01-01",
+        "endDate": "0792-02-01",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "宣城—长安（再赴举）",
+          "en": "Xuancheng – Chang’an (examinations again)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.94,
+            34.34
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            112.79,
+            34.91
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0793-01-01",
+        "endDate": "0793-03-01",
+        "order": 8,
+        "segmentType": "advance",
+        "name": {
+          "zh": "长安—河阳（归乡）",
+          "en": "Chang’an – Heyang (home visit)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.79,
+            34.91
+          ],
+          [
+            112.45,
+            34.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0795-01-01",
+        "endDate": "0796-04-30",
+        "order": 9,
+        "segmentType": "advance",
+        "name": {
+          "zh": "河阳—洛阳（东归）",
+          "en": "Heyang – Luoyang (returning east)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.45,
+            34.62
           ],
           [
             114.31,
@@ -58,15 +378,15 @@
         "entityId": "hanyu",
         "startDate": "0796-05-01",
         "endDate": "0796-07-01",
-        "order": 2,
+        "order": 10,
         "segmentType": "advance",
         "name": {
-          "zh": "京兆长安—汴州",
-          "en": "Chang'an, Jingzhao – Bianzhou"
+          "zh": "洛阳—汴州（入宣武军幕）",
+          "en": "Luoyang – Bianzhou (joining the Xuanwu command)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -83,6 +403,200 @@
             34.8
           ],
           [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0799-02-01",
+        "endDate": "0799-03-01",
+        "order": 11,
+        "segmentType": "advance",
+        "name": {
+          "zh": "汴州—洛阳（护董晋丧）",
+          "en": "Bianzhou – Luoyang (escorting Dong Jin’s coffin)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.31,
+            34.8
+          ],
+          [
+            114.31,
+            34.8
+          ],
+          [
+            117.18,
+            34.26
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0799-03-01",
+        "endDate": "0799-09-01",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "洛阳—徐州（依张建封）",
+          "en": "Luoyang – Xuzhou (joining Zhang Jianfeng)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.18,
+            34.26
+          ],
+          [
+            114.31,
+            34.8
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            117.18,
+            34.26
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0799-12-01",
+        "endDate": "0800-01-01",
+        "order": 13,
+        "segmentType": "advance",
+        "name": {
+          "zh": "徐州—长安（朝正）",
+          "en": "Xuzhou – Chang’an (New Year audience)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.18,
+            34.26
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            114.31,
+            34.8
+          ],
+          [
+            117.18,
+            34.26
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0800-02-01",
+        "endDate": "0800-03-01",
+        "order": 14,
+        "segmentType": "advance",
+        "name": {
+          "zh": "长安—徐州（还幕）",
+          "en": "Chang’an – Xuzhou (returning to the command)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.18,
+            34.26
+          ],
+          [
+            114.31,
+            34.8
+          ],
+          [
+            117.18,
+            34.26
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0800-05-01",
+        "endDate": "0800-06-01",
+        "order": 15,
+        "segmentType": "advance",
+        "name": {
+          "zh": "徐州—洛阳（离徐）",
+          "en": "Xuzhou – Luoyang (leaving Xuzhou)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.18,
+            34.26
+          ],
+          [
             108.94,
             34.34
           ]
@@ -90,17 +604,17 @@
       },
       "properties": {
         "entityId": "hanyu",
-        "startDate": "0802-12-01",
-        "endDate": "0803-02-01",
-        "order": 3,
+        "startDate": "0800-12-01",
+        "endDate": "0801-01-01",
+        "order": 16,
         "segmentType": "advance",
         "name": {
-          "zh": "汴州—京兆长安",
-          "en": "Bianzhou – Chang'an, Jingzhao"
+          "zh": "洛阳—长安（铨选）",
+          "en": "Luoyang – Chang’an (for selection)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -138,15 +652,15 @@
         "entityId": "hanyu",
         "startDate": "0803-12-01",
         "endDate": "0804-03-01",
-        "order": 4,
+        "order": 17,
         "segmentType": "advance",
         "name": {
-          "zh": "京兆长安—连州阳山",
-          "en": "Chang'an, Jingzhao – Yangshan, Lianzhou"
+          "zh": "长安—连州阳山（贬谪）",
+          "en": "Chang’an – Yangshan, Lianzhou (exile)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -165,10 +679,74 @@
           [
             113.02,
             25.77
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0805-05-01",
+        "endDate": "0805-06-01",
+        "order": 18,
+        "segmentType": "advance",
+        "name": {
+          "zh": "阳山—郴州（待命）",
+          "en": "Yangshan – Chenzhou (awaiting orders)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.02,
+            25.77
           ],
           [
-            112.94,
-            28.23
+            112.73,
+            27.25
+          ],
+          [
+            112.19,
+            30.35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0805-08-01",
+        "endDate": "0805-09-01",
+        "order": 19,
+        "segmentType": "advance",
+        "name": {
+          "zh": "郴州—江陵（赴法曹参军）",
+          "en": "Chenzhou – Jiangling (legal officer)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.19,
+            30.35
           ],
           [
             112.14,
@@ -182,17 +760,85 @@
       },
       "properties": {
         "entityId": "hanyu",
-        "startDate": "0805-10-01",
-        "endDate": "0806-06-01",
-        "order": 5,
+        "startDate": "0806-06-01",
+        "endDate": "0806-07-01",
+        "order": 20,
         "segmentType": "advance",
         "name": {
-          "zh": "连州阳山—京兆长安",
-          "en": "Yangshan, Lianzhou – Chang'an, Jingzhao"
+          "zh": "江陵—长安（召还）",
+          "en": "Jiangling – Chang’an (recalled)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.94,
+            34.34
+          ],
+          [
+            112.45,
+            34.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0809-06-01",
+        "endDate": "0809-07-01",
+        "order": 21,
+        "segmentType": "advance",
+        "name": {
+          "zh": "长安—洛阳（分司东都）",
+          "en": "Chang’an – Luoyang (eastern capital)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.45,
+            34.62
+          ],
+          [
+            108.94,
+            34.34
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0811-01-01",
+        "endDate": "0811-02-01",
+        "order": 22,
+        "segmentType": "advance",
+        "name": {
+          "zh": "洛阳—长安（迁职方员外郎）",
+          "en": "Luoyang – Chang’an (Bureau of Operations)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -224,17 +870,17 @@
       },
       "properties": {
         "entityId": "hanyu",
-        "startDate": "0817-05-01",
-        "endDate": "0817-08-01",
-        "order": 6,
+        "startDate": "0817-08-01",
+        "endDate": "0817-09-01",
+        "order": 23,
         "segmentType": "advance",
         "name": {
-          "zh": "京兆长安—蔡州",
-          "en": "Chang'an, Jingzhao – Caizhou"
+          "zh": "长安—蔡州（平淮西）",
+          "en": "Chang’an – Caizhou (Huaixi campaign)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -266,17 +912,17 @@
       },
       "properties": {
         "entityId": "hanyu",
-        "startDate": "0817-12-01",
-        "endDate": "0819-01-15",
-        "order": 7,
+        "startDate": "0817-11-01",
+        "endDate": "0817-12-01",
+        "order": 24,
         "segmentType": "advance",
         "name": {
-          "zh": "蔡州—京兆长安",
-          "en": "Caizhou – Chang'an, Jingzhao"
+          "zh": "蔡州—长安（凯旋）",
+          "en": "Caizhou – Chang’an (triumphal return)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -302,15 +948,15 @@
         "entityId": "hanyu",
         "startDate": "0819-01-20",
         "endDate": "0819-02-01",
-        "order": 8,
+        "order": 25,
         "segmentType": "advance",
         "name": {
-          "zh": "京兆长安—蓝田关",
-          "en": "Chang'an, Jingzhao – Lantian Pass"
+          "zh": "长安—蓝田关（贬潮）",
+          "en": "Chang’an – Lantian Pass (to Chaozhou)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -347,16 +993,16 @@
       "properties": {
         "entityId": "hanyu",
         "startDate": "0819-02-10",
-        "endDate": "0819-04-01",
-        "order": 9,
+        "endDate": "0819-03-25",
+        "order": 26,
         "segmentType": "advance",
         "name": {
-          "zh": "蓝田关—潮州",
-          "en": "Lantian Pass – Chaozhou"
+          "zh": "蓝田关—潮州（赴贬所）",
+          "en": "Lantian Pass – Chaozhou (to exile)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -388,17 +1034,17 @@
       },
       "properties": {
         "entityId": "hanyu",
-        "startDate": "0819-09-01",
-        "endDate": "0819-10-01",
-        "order": 10,
+        "startDate": "0819-10-01",
+        "endDate": "0820-01-31",
+        "order": 27,
         "segmentType": "advance",
         "name": {
-          "zh": "潮州—袁州",
-          "en": "Chaozhou – Yuanzhou"
+          "zh": "潮州—袁州（量移）",
+          "en": "Chaozhou – Yuanzhou (transfer)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -434,17 +1080,101 @@
       },
       "properties": {
         "entityId": "hanyu",
-        "startDate": "0820-12-01",
-        "endDate": "0821-02-01",
-        "order": 11,
+        "startDate": "0820-09-01",
+        "endDate": "0820-11-30",
+        "order": 28,
         "segmentType": "advance",
         "name": {
-          "zh": "袁州—京兆长安",
-          "en": "Yuanzhou – Chang'an, Jingzhao"
+          "zh": "袁州—长安（召拜国子祭酒）",
+          "en": "Yuanzhou – Chang’an (recalled to the Academy)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.94,
+            34.34
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            114.31,
+            34.8
+          ],
+          [
+            114.57,
+            38.14
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0822-02-01",
+        "endDate": "0822-03-01",
+        "order": 29,
+        "segmentType": "advance",
+        "name": {
+          "zh": "长安—镇州（宣慰）",
+          "en": "Chang’an – Zhenzhou (pacification mission)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.57,
+            38.14
+          ],
+          [
+            114.31,
+            34.8
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            108.94,
+            34.34
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "hanyu",
+        "startDate": "0822-03-01",
+        "endDate": "0822-04-01",
+        "order": 30,
+        "segmentType": "advance",
+        "name": {
+          "zh": "镇州—长安（还朝）",
+          "en": "Zhenzhou – Chang’an (returning)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
