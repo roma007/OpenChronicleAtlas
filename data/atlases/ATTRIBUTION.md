@@ -1,4 +1,17 @@
-# 疆域数据来源与许可
+# 数据来源与许可
+
+## 项目自有内容
+
+本项目原创的事件、路线、专题文本、索引、标签与手绘示意面/线/点，
+版权归 © 2026 roma007（史迹时空 OpenChronicle Atlas）所有，**保留所有权利**。
+
+- 许可标识：`LicenseRef-Atlas-Proprietary-1.0`
+- 许可全文：[`LICENSE-DATA.md`](LICENSE-DATA.md)
+- 商业授权：<https://www.openapp.asia/>
+- 变更时间线：2026-12-04 之前发布的版本按 CC BY 4.0 提供；此后版本按上述专有许可提供。
+  第三方内容不适用本许可，见下方各节。
+
+## 第三方疆域数据
 
 本仓库的「时代疆域遮罩」数据中，隋唐、宋元、三国三个专题的疆域面来自 **Seshat Cliopatria**，按 CC BY 4.0 许可使用。
 
@@ -63,7 +76,7 @@ Cliopatria 的边界来自历史地图的数字化与人工校订，属于**学�
 - 精度：**手工绘制示意，非测绘边界**；界面标注「历史省界（示意）」，只描边不填充
 - 范围：中华民国名义省区，不表示伪满洲国、汪伪政权或抗日根据地的实际控制线
 
-> 该 GeoJSON 数据文件（`data/atlases/anti-japanese-war/territories/roc-provinces.geojson`）单独按 **GPL-3.0** 提供；本仓库其余代码与数据仍按 MIT 许可。转载或截图时请注明「江山时序 Jiangshan Atlas」及上述来源。
+> 该 GeoJSON 数据文件（`data/atlases/anti-japanese-war/territories/roc-provinces.geojson`）单独按 **GPL-3.0** 提供。本仓库代码按 **MIT** 许可；项目自有数据按 **`LicenseRef-Atlas-Proprietary-1.0`**（All Rights Reserved，见 [`LICENSE-DATA.md`](LICENSE-DATA.md)）；其余第三方数据按各自许可。转载或截图时请注明「江山时序 Jiangshan Atlas」及上述来源。
 
 ### 县治标注点位
 
@@ -109,7 +122,7 @@ Cliopatria 的边界来自历史地图的数字化与人工校订，属于**学�
    无开放授权的历史水系矢量数据，仍按《隋书》《中国运河志》等记载的沿线城镇连线，
    为 `precision: schematic` 示意折线，不是实测河道。
 
-ODbL 只适用于上述 OSM 派生几何；事件文本仍为 CC-BY-4.0。
+ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`LICENSE-DATA.md`](LICENSE-DATA.md) 的专有许可提供，不再按 CC-BY-4.0。
 
 ## 封面图
 
@@ -140,3 +153,13 @@ ODbL 只适用于上述 OSM 派生几何；事件文本仍为 CC-BY-4.0。
 
 详细口径、商店提审话术与用户协议条款草案见
 [`docs/guides/ai-content-labeling.md`](../../docs/guides/ai-content-labeling.md)。
+
+## 许可变更
+
+| 时间 | 项目自有数据 | 说明 |
+| --- | --- | --- |
+| 2026-11-03 — 2026-12-04 | CC BY 4.0 | 允许署名后复制、改编、商用 |
+| 2026-12-04 起 | `LicenseRef-Atlas-Proprietary-1.0`（All Rights Reserved） | 商业使用需书面授权 |
+
+CC BY 4.0 对已分发副本的授权不可撤回；上述日期之前获得副本的第三方仍可按 CC BY 4.0 使用。
+第三方数据的许可不因本变更而改变，见上文各节。完整时间线见仓库根目录 `LICENSE-CHANGE.md`。
