@@ -130,7 +130,7 @@ ODbL 只适用于上述 OSM 派生几何；事件文本仍为 CC-BY-4.0。
 - **显式标识**：图片右下角保留生成工具水印「豆包 AI 生成」；Web 与移动端的专题卡片另加
   「AI 生成示意图」角标；关于页与移动端「关于」写明封面为 AI 生成示意插画。
 - **隐式标识**：11 张封面的 JPEG 文件元数据写入 XMP `TC260:AIGC`，字段包括
-  `Label=1`、`ContentProducer=豆包（字节跳动）`、`ProduceID`、`ContentPropagator=史迹 · 时空地图`
+  `Label=1`、`ContentProducer=豆包（字节跳动）`、`ProduceID`、`ContentPropagator=史迹时空`
   与 `PropagateID`；登记表见 [`ai-content.json`](ai-content.json)。
 - **生成时间**：9 张为 2026-11-16，抗日战争与明清两张为 2026-11-17。
 - **文本说明**：专题文本由项目整理，部分由 AI 辅助起草，经人工校订；仍为示意初稿，

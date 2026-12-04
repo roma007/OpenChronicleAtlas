@@ -4,7 +4,7 @@ const zh = {
   'app.title': '史迹时空',
   'app.tagline':
     '以地图与时间轴浏览历史专题的路线、事件与时空演变。专题以数据包接入，平台不绑定单一历史叙事。',
-  'app.footer': '史迹时空 — M7 示例数据',
+  'app.footer': '史迹时空',
   'app.footerData': '数据为示意初稿，待史料校订',
   'privacy.link': '隐私政策',
   'about.link': '关于',
@@ -280,10 +280,10 @@ const zh = {
 } as const;
 
 const en: Record<keyof typeof zh, string> = {
-  'app.title': 'Chronicles Atlas',
+  'app.title': 'OpenChronicle Atlas',
   'app.tagline':
     'Explore historical atlases through maps and timelines. Atlases are pluggable data packages; the platform does not prescribe a single historical narrative.',
-  'app.footer': 'Chronicles Atlas — M7 sample data',
+  'app.footer': 'OpenChronicle Atlas',
   'app.footerData': 'Illustrative draft data, pending historical review',
   'privacy.link': 'Privacy Policy',
   'about.link': 'About',
