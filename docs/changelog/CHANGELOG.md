@@ -3,16 +3,24 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.309] - 2026-12-04
+
+### Fixed
+- 1.0.308 里 `fallocate /swapfile` 失败（镜像自带 swap，`/swapfile` 已在使用，
+  报 `Text file busy`）导致工作流在第 11 步就退出；删掉建 swap 的步骤，
+  只保留 ABI 收窄与磁盘清理。构建前打印 `nproc` / `free -m` / `df -h` 留作排查依据。
+
 ## [v1.0.308] - 2026-12-04
 
 ### Fixed
-- **Android 构建在编译中途被终止**（`The runner has received a shutdown signal`，无任何编译错误）：
-  托管 runner 磁盘与内存有限，prebuild 默认按 4 个 ABI 编译原生模块，CMake 产物把
-  磁盘写满 / 内存打满后 runner 直接被回收。
-  - 构建前清理预装工具链（dotnet、ghc、boost、Android system-images、CodeQL）释放磁盘；
-  - 只保留手机需要的 `arm64-v8a` 与 `armeabi-v7a` 两个 ABI（去掉模拟器用的 x86/x86_64）；
-  - 加 4 GB swap、Gradle `--max-workers=2`，降低 2 核 runner 的内存峰值；
-  - 构建前打印 `nproc` / `free -m` / `df -h` 供后续排查。
+- **Android 构建在编译中途被终止**（`The runner has received a shutdown signal`，无任何编译错误；
+  runner 实测为 4 核 / 16 GB / 145 GB 磁盘，磁盘 41% 占用，排除单纯磁盘写满）：
+  prebuild 默认按 4 个 ABI 编译原生模块（含只有模拟器用的 x86 / x86_64），Gradle 同时铺开
+  十几路 clang，内存峰值过高时 runner 被回收。
+  - 只保留手机需要的 `arm64-v8a` 与 `armeabi-v7a` 两个 ABI；
+  - 构建前清理预装工具链（dotnet、ghc、boost、Android system-images、CodeQL、悬空镜像），
+    实测释放约 11 GB；
+  - Gradle 加 `--max-workers=2`，降低 4 核 runner 的内存峰值。
 
 ## [v1.0.307] - 2026-12-04
 
