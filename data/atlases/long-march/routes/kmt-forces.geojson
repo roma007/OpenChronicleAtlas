@@ -1280,6 +1280,132 @@
           "en": "Hunan Army at Rucheng"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.98,
+            34.91
+          ],
+          [
+            108.82,
+            34.93
+          ],
+          [
+            108.66,
+            35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-shaanxi-army",
+        "startDate": "1933-10-12",
+        "endDate": "1933-10-18",
+        "order": 101,
+        "segmentType": "advance",
+        "name": {
+          "zh": "陕军合围照金（耀县方向）",
+          "en": "Shaanxi Army closes on Zhaojin from Yao"
+        },
+        "description": {
+          "zh": "国民党军陕军等部自耀县、淳化、旬邑方向向照金、薛家寨进攻。路线为示意，具体番号与行军路线待史料校订。",
+          "en": "KMT Shaanxi Army units advanced on Zhaojin and Xuejiazhai from Yao, Chunhua and Xunyi. The routes are schematic; unit designations and exact marches await historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "陕军 耀县方向",
+          "en": "Shaanxi Army from Yao"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.57,
+            34.81
+          ],
+          [
+            108.62,
+            34.88
+          ],
+          [
+            108.66,
+            35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-shaanxi-army",
+        "startDate": "1933-10-12",
+        "endDate": "1933-10-18",
+        "order": 102,
+        "segmentType": "advance",
+        "name": {
+          "zh": "陕军合围照金（淳化方向）",
+          "en": "Shaanxi Army closes on Zhaojin from Chunhua"
+        },
+        "description": {
+          "zh": "国民党军陕军等部自耀县、淳化、旬邑方向向照金、薛家寨进攻。路线为示意，具体番号与行军路线待史料校订。",
+          "en": "KMT Shaanxi Army units advanced on Zhaojin and Xuejiazhai from Yao, Chunhua and Xunyi. The routes are schematic; unit designations and exact marches await historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "陕军 淳化方向",
+          "en": "Shaanxi Army from Chunhua"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.33,
+            35.13
+          ],
+          [
+            108.5,
+            35.05
+          ],
+          [
+            108.66,
+            35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-shaanxi-army",
+        "startDate": "1933-10-12",
+        "endDate": "1933-10-18",
+        "order": 103,
+        "segmentType": "advance",
+        "name": {
+          "zh": "陕军合围照金（旬邑方向）",
+          "en": "Shaanxi Army closes on Zhaojin from Xunyi"
+        },
+        "description": {
+          "zh": "国民党军陕军等部自耀县、淳化、旬邑方向向照金、薛家寨进攻。路线为示意，具体番号与行军路线待史料校订。",
+          "en": "KMT Shaanxi Army units advanced on Zhaojin and Xuejiazhai from Yao, Chunhua and Xunyi. The routes are schematic; unit designations and exact marches await historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "陕军 旬邑方向",
+          "en": "Shaanxi Army from Xunyi"
+        }
+      }
     }
   ]
 }
