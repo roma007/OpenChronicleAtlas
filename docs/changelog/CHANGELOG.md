@@ -3,6 +3,18 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.306] - 2026-12-04
+
+### Changed
+- **去除界面上的里程碑占位**：页脚不再出现「M7 示例数据」，中文页脚为「史迹时空」；
+  英文标题与页脚由「Chronicles Atlas」对齐商店英文名「OpenChronicle Atlas」。
+- **专题封面品牌行**（`coverText.brand`）：`long-march`、`warring-states`、`xi-lu-jun`、`zheng-he`
+  由「史迹 · 时空地图」改为「史迹时空」；`anti-japanese-war` 保持专题品牌「十四年抗战 · 时空地图」。
+- **AIGC 隐式标识**：`ai-content.json` 的 `ContentPropagator` 更新为「史迹时空（OpenChronicle Atlas）」，
+  用 `pnpm apply:aigc` 重写 14 张封面 + 3 张事件配图的 XMP 标识；封面/配图按内容哈希重命名，
+  `manifest.cover`、事件 `src`、`index.json` 同步，专题 `updatedAt` 统一为 2026-12-04。
+- 数据版本 `2026-11-29-7fe337baec01` → `2026-12-04-f79508d3db42`，`search-index.json` 与 `index.json` 一并重建。
+
 ## [v1.0.305] - 2026-12-04
 
 ### Changed
