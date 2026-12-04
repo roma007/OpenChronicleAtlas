@@ -1,6 +1,6 @@
 # 高德地图 Key 与签名配置指南
 
-- **日期**：2026-11-03
+- **日期**：2026-11-03（2026-12-04 更新：华为上架改用新签名）
 - **关联**：[ADR-0004](../decisions/ADR-0004-底图改用高德地图与坐标体系.md)
 - **适用**：Web / Android / iOS 三端
 - **原则**：Key、安全密钥、签名文件、证书**一律不入库**；本文只记录申请步骤与配置位置。
@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | Android `applicationId` | `com.openchronicle.atlas` | 必须与高德 Key 的 PackageName 完全一致 |
 | iOS `Bundle Identifier` | `com.openchronicle.atlas` | 必须与高德 iOS Key 的 Bundle ID 完全一致 |
-| Android Key 名称 | `atlas-android` | 控制台展示用 |
+| Android Key 名称 | `atlas-store`（新）；`atlas-android`（旧，保留给 1.0.309 及更早 APK） | 控制台展示用 |
 | Web Key 名称 | `atlas-web` | 控制台展示用 |
 | iOS Key 名称 | `atlas-ios` | 控制台展示用 |
 
@@ -25,7 +25,7 @@
 
 | 平台 | 绑定信息 | 用途 | 状态 | 注入方式 |
 | --- | --- | --- | --- | --- |
-| Android | PackageName + 发布版 SHA1 + 调试版 SHA1 | 地图 SDK（后续可加定位 SDK） | **已配置（本地）** | `EXPO_PUBLIC_AMAP_ANDROID_KEY` |
+| Android | PackageName + 发布版 SHA1 + 调试版 SHA1 | 地图 SDK（后续可加定位 SDK） | 新 Key `atlas-store` 已创建并绑定 SHA1（2026-12-05） | `EXPO_PUBLIC_AMAP_ANDROID_KEY` |
 | Web 端 (JS API) | 域名白名单 + 安全密钥 | Web 地图 | **已配置（本地）** | `VITE_AMAP_KEY` / `VITE_AMAP_SECURITY_CODE` |
 | 桌面端 (JS API) | 来源白名单 + 安全密钥 | macOS / Windows 地图 | **已配置（本地）** | `VITE_AMAP_DESKTOP_KEY` / `VITE_AMAP_DESKTOP_SECURITY_CODE` |
 | iOS | Bundle ID | iOS 地图 SDK | **已配置（本地）** | `EXPO_PUBLIC_AMAP_IOS_KEY` |
@@ -41,10 +41,10 @@
 
 | 表单项 | 填写值 / 操作 |
 | --- | --- |
-| **Key 名称** | `atlas-android` |
+| **Key 名称** | `atlas-store`（新建）；旧 Key `atlas-android` 保留 |
 | **服务平台** | 选择 **Android 平台** |
 | **可使用服务** | 勾选 **Android 地图 SDK**；若 M1 后需要「我的位置」，再勾选 **Android 定位 SDK**（可后续修改） |
-| **发布版安全码 SHA1** | `EA:94:B4:C2:A2:44:ED:D6:D9:65:84:6C:3A:D2:80:11:8F:46:F9:96` |
+| **发布版安全码 SHA1** | `C0:05:3B:EC:8B:14:B4:2A:74:54:E4:F8:16:DE:2D:85:6F:3E:6C:3E` |
 | **调试版安全码 SHA1** | `51:54:06:91:3E:27:9D:30:7F:24:3A:DC:F4:8B:EB:56:89:6B:4A:52`（本机 `~/.android/debug.keystore`） |
 | **PackageName** | `com.openchronicle.atlas` |
 | 协议 | 勾选同意《高德地图开放平台服务协议》与《隐私权政策》 |
@@ -73,23 +73,32 @@ SHA1: 51:54:06:91:3E:27:9D:30:7F:24:3A:DC:F4:8B:EB:56:89:6B:4A:52
 
 ### 4.2 发布版（项目 release keystore）
 
-项目 release keystore 存放于仓库之外（默认 `~/.openchronicle/atlas-release.keystore`），口令存于 `~/.openchronicle/atlas-keystore.properties`（权限 600）。
+**2026-12-04 起**，华为上架版本使用新 keystore（与 APP 备案 `粤ICP备2026058093号-3A` 的证书 MD5 一致）：
+
+| 项 | 值 |
+| --- | --- |
+| keystore | `~/keystores/atlas-release.keystore` |
+| 口令文件 | `~/.openchronicle/atlas-keystore.properties`（权限 600） |
+| 证书 MD5 | `1E:A9:4E:16:4A:7B:74:F9:D2:03:37:41:61:93:B2:02` |
+| 证书 SHA1 | `C0:05:3B:EC:8B:14:B4:2A:74:54:E4:F8:16:DE:2D:85:6F:3E:6C:3E` |
 
 ```bash
 keytool -list -v \
-  -keystore ~/.openchronicle/atlas-release.keystore \
-  -alias atlas | grep "SHA1:"
+  -keystore ~/keystores/atlas-release.keystore \
+  -alias atlas | grep -E "SHA1|SHA256|MD5"
 ```
 
-本项目当前 release keystore 的 SHA1（2026-11-03 生成）：
+旧 keystore（1.0.309 及更早官网 APK 使用）：
 
-```
-SHA1: EA:94:B4:C2:A2:44:ED:D6:D9:65:84:6C:3A:D2:80:11:8F:46:F9:96
-SHA256: CF:85:D0:57:1B:28:09:8A:6C:66:86:33:DF:64:28:6C:60:88:4E:3D:31:37:E1:1A:44:15:5E:63:8B:11:F8:24
-```
+| 项 | 值 |
+| --- | --- |
+| keystore | `~/.openchronicle/atlas-release.keystore` |
+| SHA1 | `EA:94:B4:C2:A2:44:ED:D6:D9:65:84:6C:3A:D2:80:11:8F:46:F9:96` |
+| SHA256 | `CF:85:D0:57:1B:28:09:8A:6C:66:86:33:DF:64:28:6C:60:88:4E:3D:31:37:E1:1A:44:15:5E:63:8B:11:F8:24` |
 
-> keystore：`~/.openchronicle/atlas-release.keystore`；口令：`~/.openchronicle/atlas-keystore.properties`（权限 600）。
-> 两者均在仓库之外，**必须离线备份**。本文只记录 SHA1 指纹（公开信息），不记录口令。
+> **签名沿革**：旧签名与新签名不同，官网旧 APK 不能覆盖升级，老用户需卸载重装；
+> 新 SHA1 已绑定到 `atlas-store` Key；旧 `atlas-android` Key 保留给旧 APK。
+> keystore 与口令均在仓库之外，**必须离线备份**。本文只记录指纹（公开信息），不记录口令。
 
 生成新 keystore（**仅在还没有 release keystore 时执行**；口令自行设置，切勿写入仓库或聊天记录）：
 
