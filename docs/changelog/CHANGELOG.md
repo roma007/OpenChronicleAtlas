@@ -9,6 +9,13 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [v1.0.315] 2026-12-04
+
+### Fixed
+- **抗日战争「关于」页地区说明**：省界来源由「GPL-3.0 江山时序」更正为
+  「ENP-China CC0 1.0，Virtual Shanghai」，与 M257（2026-11-22）换源后的
+  `roc-provinces.geojson` 实际许可一致；同步修正英文文案。
+
 ## [数据更新] 2026-12-04
 
 ### Changed
@@ -16,9 +23,11 @@
   改为 `LicenseRef-Atlas-Proprietary-1.0`；新增 `data/atlases/LICENSE-DATA.md`、
   根 `LICENSE-DATA`、`LICENSE-CHANGE.md` 与 `docs/legal/data-license.md`；
   更新 `data/atlases/ATTRIBUTION.md`、`README.md` 第八节与数据契约说明。
-  第三方数据（Seshat Cliopatria、GeoNames、江山时序、OpenStreetMap、Natural Earth）
+  第三方数据（Seshat Cliopatria、GeoNames、ENP-China、OpenStreetMap、Natural Earth）
   仍按各自许可提供，未并入专有许可。2026-12-04 之前发布的版本仍为 CC BY 4.0，
-  该授权对已分发副本不可撤回。详见 ADR-0016。
+  该授权对已分发副本不可撤回。同时订正抗日战争省界署名：M257 起已改用 ENP-China
+  民国省界（CC0 1.0），原文档与界面仍写「GPL-3.0 江山时序」，本次一并更正。
+  详见 ADR-0016。
 - **唐宋八大家 · 韩愈生平分期与作品**：`data/atlases/tang-song-badajia` 韩愈事件 15 → 108，
   路线 11 → 30 段。按十一期补出生、父卒、随兄贬韶州、迁宣城、应举、汴徐幕府、四门博士、
   阳山、江陵、三为博士、分司东都、淮西、潮州、袁州、镇州宣慰等生平锚点；

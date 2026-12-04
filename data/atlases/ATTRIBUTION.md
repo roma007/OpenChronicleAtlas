@@ -65,18 +65,23 @@ Cliopatria 的边界来自历史地图的数字化与人工校订，属于**学�
 
 ## 抗日战争专题
 
-### 民国省界示意
+### 民国省界（ENP-China，CC0 1.0）
 
-抗日战争专题的 1931 / 1932—1937 / 1938—1944 / 1945 四张省界示意面来自 **江山时序（jiangshan-map）** 的一级政区 `region` 图层。
+抗日战争专题的 1931 / 1937 / 1938 / 1939—1944 / 1945 五帧省界面来自
+**ENP-China「Provinces in Republican China (boundaries)」**（Christian Henriot，
+Virtual Shanghai / ERC grant 788476），按 **CC0 1.0 Universal** 提供。
 
-- 仓库：https://github.com/DeanChensj/jiangshan-map
-- 文件：由 `scripts/export_geojson.js` 从 `js/atlas_snapshots.js` 导出 `snapshots/*.geojson`，再由 `scripts/import-roc-provinces.py` 提取 `layer=region` 要素
-- 许可：**GPL-3.0**（仅 `region` 图层）；该项目的 `prefecture` 图层来自 CHGIS V6，本项目**不使用、不转载**
-- 修改：按 1931、1932—1937、1938—1944、1945 四个时段筛选；简化到约 0.01°；补 `regionId`、短名、标识点、日期范围、来源与精度标记
-- 精度：**手工绘制示意，非测绘边界**；界面标注「历史省界（示意）」，只描边不填充
+- 数据集：https://www.virtualshanghai.net/Data/Tables?ID=198
+- 生成脚本：`scripts/import-roc-provinces-enp.py`
+- 源图层：`Prov_1928_1945` 与 `Prov_1945_1946` 两套面
+- 修改：Web Mercator 反算 WGS84、RDP 抽稀 0.008°、分五帧、补 `regionId`、短名、标识点、日期范围、来源与精度标记；台湾 1931—1944 帧按 1945 层补绘并标「日占时期，中国领土」
+- 精度：源数据为学术整理的民国省界，仍非现代测绘边界；界面只描边不填充
 - 范围：中华民国名义省区，不表示伪满洲国、汪伪政权或抗日根据地的实际控制线
 
-> 该 GeoJSON 数据文件（`data/atlases/anti-japanese-war/territories/roc-provinces.geojson`）单独按 **GPL-3.0** 提供。本仓库代码按 **MIT** 许可；项目自有数据按 **`LicenseRef-Atlas-Proprietary-1.0`**（All Rights Reserved，见 [`LICENSE-DATA.md`](LICENSE-DATA.md)）；其余第三方数据按各自许可。转载或截图时请注明「江山时序 Jiangshan Atlas」及上述来源。
+> 2026-11-22（M257）之前的版本曾使用江山时序（jiangshan-map）`region` 图层（GPL-3.0）；
+> 该图层已不再使用，历史版本中的许可仍按 GPL-3.0。当前 `roc-provinces.geojson` 按 **CC0 1.0** 提供。
+> 本仓库代码按 MIT；项目自有数据按 `LicenseRef-Atlas-Proprietary-1.0`（All Rights Reserved，见
+> [`LICENSE-DATA.md`](LICENSE-DATA.md)）；其余第三方数据按各自许可。
 
 ### 县治标注点位
 

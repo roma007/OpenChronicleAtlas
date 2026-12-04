@@ -15,7 +15,7 @@ const zh = {
   'about.sources': '来源与许可',
   'about.regionsTitle': '地区与边界口径',
   'about.regionsBody':
-    '抗日战争专题按 1931—1945 年名义省区提供省 / 县市 / 地点筛选。省界为手工绘制示意（GPL-3.0，江山时序），县治与地点标注来自 GeoNames（CC BY 4.0）及人工校订；县界暂不绘制，县名点位不表示精确县治或边界。',
+    '抗日战争专题按 1931—1945 年名义省区提供省 / 县市 / 地点筛选。省界为 ENP-China 民国省界数据（CC0 1.0，Virtual Shanghai），县治与地点标注来自 GeoNames（CC BY 4.0）及人工校订；县界暂不绘制，县名点位不表示精确县治或边界。',
   'about.regionsAttribution': '查看地区与边界来源',
   'about.mapService': '地图服务',
   'about.repo': '官方网站',
@@ -292,7 +292,7 @@ const en: Record<keyof typeof zh, string> = {
   'about.sources': 'Sources & licences',
   'about.regionsTitle': 'Regions and boundaries',
   'about.regionsBody':
-    'The War of Resistance atlas filters by nominal 1931–1945 provinces, counties/cities and places. Provincial outlines are hand-drawn and schematic (GPL-3.0, Jiangshan Atlas); county seats and place labels come from GeoNames (CC BY 4.0) and manual review. County boundaries are not drawn, and county labels are not precise seats or borders.',
+    'The War of Resistance atlas filters by nominal 1931–1945 provinces, counties/cities and places. Provincial outlines come from the ENP-China Republican China boundaries dataset (CC0 1.0, Virtual Shanghai); county seats and place labels come from GeoNames (CC BY 4.0) and manual review. County boundaries are not drawn, and county labels are not precise seats or borders.',
   'about.regionsAttribution': 'Region and boundary sources',
   'about.mapService': 'Map service',
   'about.repo': 'Official website',
