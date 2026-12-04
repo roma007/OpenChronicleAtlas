@@ -2420,6 +2420,48 @@
           "en": "Red Army Wu River crossing"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.63,
+            26.65
+          ],
+          [
+            106.8,
+            26.55
+          ],
+          [
+            106.95,
+            26.45
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-04-08",
+        "endDate": "1935-04-09",
+        "order": 109,
+        "segmentType": "advance",
+        "name": {
+          "zh": "穿过贵阳—龙里间湘黔公路",
+          "en": "Crossing the Hunan–Guizhou highway between Guiyang and Longli"
+        },
+        "description": {
+          "zh": "1935年4月8—9日，中央红军从贵阳、龙里之间的狭窄地段穿过湘黔公路，向西进入云南。路线为示意，具体过路点待考。",
+          "en": "On 8–9 April 1935 the Central Red Army crossed the Hunan–Guizhou highway through the narrow gap between Guiyang and Longli and moved west into Yunnan. The route is schematic; the exact crossing points await verification."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 穿过湘黔公路",
+          "en": "Red Army crossing the highway"
+        }
+      }
     }
   ]
 }
