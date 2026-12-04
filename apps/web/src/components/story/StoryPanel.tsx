@@ -56,23 +56,54 @@ interface TimingFile {
   cues: TimingCue[];
 }
 
-function charIndexAt(timing: TimingFile, ms: number): number {
-  const cues = timing.cues;
-  const first = cues[0];
-  if (!first) return -1;
-  if (ms < first.startMs) return 0;
-  for (const cue of cues) {
-    if (ms <= cue.endMs) {
-      const span = Math.max(1, cue.endMs - cue.startMs);
-      const ratio = Math.min(1, Math.max(0, (ms - cue.startMs) / span));
-      return Math.min(
-        cue.charEnd - 1,
-        cue.charStart + Math.floor(ratio * (cue.charEnd - cue.charStart)),
-      );
+interface SubtitlePart {
+  text: string;
+  startMs: number;
+  endMs: number;
+}
+
+/** 把句级 cue 再切成「一句或半句」，句内按字数分配时间。 */
+function buildSubtitleParts(timing: TimingFile): SubtitlePart[] {
+  const parts: SubtitlePart[] = [];
+  for (const cue of timing.cues) {
+    const clauses = cue.text.match(/[^，；：。！？]+[，；：。！？]?/g) ?? [cue.text];
+    const pieces = clauses.flatMap((clause) => {
+      const text = clause.trim();
+      if (!text) return [];
+      if (text.length <= 26) return [text];
+      // 长句拆成半句，优先在中间附近的逗号处断开
+      const middle = Math.floor(text.length / 2);
+      const comma = text.lastIndexOf('，', middle);
+      const cut = comma > 6 ? comma + 1 : middle;
+      return [text.slice(0, cut), text.slice(cut)];
+    });
+    const totalChars = pieces.reduce((sum, text) => sum + text.length, 0) || 1;
+    let cursor = cue.startMs;
+    for (const text of pieces) {
+      const span = Math.max(1, ((cue.endMs - cue.startMs) * text.length) / totalChars);
+      parts.push({ text, startMs: cursor, endMs: cursor + span });
+      cursor += span;
     }
   }
-  const last = cues[cues.length - 1];
-  return last ? last.charEnd - 1 : -1;
+  return parts;
+}
+
+function activePartIndex(parts: SubtitlePart[], ms: number): number {
+  const first = parts[0];
+  if (!first) return -1;
+  if (ms < first.startMs) return 0;
+  for (let i = 0; i < parts.length; i += 1) {
+    const part = parts[i];
+    if (part && ms <= part.endMs) return i;
+  }
+  return parts.length - 1;
+}
+
+/** 当前半句内的高亮字序号，句内按字数平滑推进。 */
+function partCharIndex(part: SubtitlePart, ms: number): number {
+  const span = Math.max(1, part.endMs - part.startMs);
+  const ratio = Math.min(1, Math.max(0, (ms - part.startMs) / span));
+  return Math.min(part.text.length - 1, Math.floor(ratio * part.text.length));
 }
 
 function cameraCues(segment: StorySegment): CameraCue[] {
@@ -97,19 +128,19 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const [index, setIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [progress, setProgress] = useState(0);
-  const [duration, setDuration] = useState(0);
   const [displayTime, setDisplayTime] = useState(0);
   const [focusEventId, setFocusEventId] = useState<string | null>(null);
   const [timing, setTiming] = useState<TimingFile | null>(null);
-  const [highlightChar, setHighlightChar] = useState(-1);
+  const [subtitleIndex, setSubtitleIndex] = useState(-1);
+  const [subtitleChar, setSubtitleChar] = useState(-1);
+  const [durations, setDurations] = useState<number[]>([]);
   const [speed, setSpeed] = useState<number>(1);
   const audioRef = useRef<HTMLAudioElement>(null);
-  const captionRef = useRef<HTMLParagraphElement>(null);
-  const timingRef = useRef<TimingFile | null>(null);
+  const partsRef = useRef<SubtitlePart[]>([]);
+  const pendingSeekRef = useRef<number | null>(null);
   const playAfterLoadRef = useRef(false);
   const advanceTimerRef = useRef<number | undefined>(undefined);
   const cueIndexRef = useRef(-1);
-  timingRef.current = timing;
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
 
@@ -155,6 +186,50 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const current = flat[index];
   const currentRef = useRef<FlatSegment | undefined>(current);
   currentRef.current = current;
+
+  // 全片一条进度条：先按文本长度估一个时长，再用每段 timing.json 的 durationMs 校正
+  useEffect(() => {
+    if (!story) return;
+    const segments = story.chapters.flatMap((chapter) => chapter.segments);
+    setDurations(
+      segments.map((segment) =>
+        Math.max(4, resolveLocalized(segment.text, 'zh').length / 4.5),
+      ),
+    );
+    let cancelled = false;
+    Promise.all(
+      segments.map((segment) =>
+        fetch(
+          dataUrl(`${atlasId}/${segment.audio.replace(/\.m4a$/, '.timing.json')}`),
+          { cache: 'no-cache' },
+        )
+          .then((response) =>
+            response.ok ? (response.json() as Promise<TimingFile>) : null,
+          )
+          .catch(() => null),
+      ),
+    ).then((list) => {
+      if (cancelled) return;
+      setDurations((previous) => {
+        const next = [...previous];
+        list.forEach((item, position) => {
+          if (item?.durationMs && item.durationMs > 0) {
+            next[position] = item.durationMs / 1000;
+          }
+        });
+        return next;
+      });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [atlasId, story]);
+
+  const totalDuration = durations.reduce((sum, value) => sum + (value || 0), 0);
+  const elapsedBefore = durations
+    .slice(0, index)
+    .reduce((sum, value) => sum + (value || 0), 0);
+  const globalProgress = elapsedBefore + progress;
 
   const seekMapToSegment = useCallback(
     (segment: StorySegment) => {
@@ -235,7 +310,6 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       audio.playbackRate = speed;
     }
     setProgress(0);
-    setDuration(0);
     seekMapToSegment(segment);
     // speed 只影响播放速率，不触发重新加载
   }, [atlasId, current?.segment.id, seekMapToSegment]);
@@ -244,11 +318,12 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     if (audioRef.current) audioRef.current.playbackRate = speed;
   }, [speed]);
 
-  // 每段加载同名的 .timing.json；中文才做逐字高亮
+  // 每段加载同名的 .timing.json；中文才显示逐字字幕
   useEffect(() => {
     let cancelled = false;
     setTiming(null);
-    setHighlightChar(-1);
+    setSubtitleIndex(-1);
+    setSubtitleChar(-1);
     const segment = currentRef.current?.segment;
     if (!segment || locale !== 'zh') return;
     const url = dataUrl(
@@ -259,7 +334,6 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       .then((data) => {
         if (!cancelled && data?.cues?.length) {
           setTiming(data);
-          timingRef.current = data;
         }
       })
       .catch(() => {
@@ -270,31 +344,39 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     };
   }, [atlasId, current?.segment.id, locale]);
 
-  const updateHighlight = useCallback((ms: number) => {
-    const currentTiming = timingRef.current;
-    if (!currentTiming) return;
-    const next = charIndexAt(currentTiming, ms);
-    setHighlightChar((previous) => (previous === next ? previous : next));
+  const subtitleParts = useMemo(
+    () => (timing ? buildSubtitleParts(timing) : []),
+    [timing],
+  );
+  partsRef.current = subtitleParts;
+
+  const updateSubtitle = useCallback((ms: number) => {
+    const parts = partsRef.current;
+    const nextIndex = activePartIndex(parts, ms);
+    setSubtitleIndex((previous) => (previous === nextIndex ? previous : nextIndex));
+    const part = nextIndex >= 0 ? parts[nextIndex] : undefined;
+    const nextChar = part ? partCharIndex(part, ms) : -1;
+    setSubtitleChar((previous) => (previous === nextChar ? previous : nextChar));
   }, []);
 
-  // 长句高亮时把当前字滚进可视区
+  // 时间戳加载完先按当前播放位置定位字幕，避免暂停时空白
   useEffect(() => {
-    const active = captionRef.current?.querySelector('[data-active="true"]');
-    active?.scrollIntoView({ block: 'nearest' });
-  }, [highlightChar]);
+    if (subtitleParts.length === 0) return;
+    updateSubtitle((audioRef.current?.currentTime ?? 0) * 1000);
+  }, [subtitleParts, updateSubtitle]);
 
-  // 播放时用 rAF 更新高亮；只在字符变化时 setState，避免每帧重渲染
+  // 播放时用 rAF 推进字幕；只在半句或字变化时 setState，避免每帧重渲染
   useEffect(() => {
     if (!playing || !timing) return;
     let frame = 0;
     const tick = () => {
       const audio = audioRef.current;
-      if (audio) updateHighlight(audio.currentTime * 1000);
+      if (audio) updateSubtitle(audio.currentTime * 1000);
       frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, [playing, timing, updateHighlight]);
+  }, [playing, timing, updateSubtitle]);
 
   // 卸载时停掉音频与定时器
   useEffect(
@@ -315,6 +397,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       window.clearTimeout(advanceTimerRef.current);
       advanceTimerRef.current = undefined;
     }
+    pendingSeekRef.current = null;
     playAfterLoadRef.current = autoplay;
     setIndex(clamped);
   };
@@ -343,8 +426,28 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const onLoadedMetadata = () => {
     const audio = audioRef.current;
     if (!audio) return;
-    setDuration(audio.duration);
+    const loaded = audio.duration;
+    if (Number.isFinite(loaded) && loaded > 0) {
+      setDurations((previous) => {
+        if (previous[index] === loaded) return previous;
+        const next = [...previous];
+        next[index] = loaded;
+        return next;
+      });
+    }
     audio.playbackRate = speed;
+    // 从全片进度条跨段跳转时，元数据就绪后再落到段内位置
+    const pending = pendingSeekRef.current;
+    pendingSeekRef.current = null;
+    if (pending !== null) {
+      const target = Math.max(
+        0,
+        Number.isFinite(loaded) ? Math.min(pending, Math.max(0, loaded - 0.05)) : pending,
+      );
+      audio.currentTime = target;
+      setProgress(target);
+      updateSubtitle(target * 1000);
+    }
     if (playAfterLoadRef.current) {
       playAfterLoadRef.current = false;
       void audio
@@ -358,7 +461,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     const audio = audioRef.current;
     if (!audio || !current) return;
     setProgress(audio.currentTime);
-    updateHighlight(audio.currentTime * 1000);
+    updateSubtitle(audio.currentTime * 1000);
     const animation = current.segment.routeAnimation;
     if (animation && Number.isFinite(audio.duration) && audio.duration > 0) {
       const start = parseDateString(animation.startDate);
@@ -386,7 +489,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     if (!audio || !current) return;
     audio.currentTime = value;
     setProgress(value);
-    updateHighlight(value * 1000);
+    updateSubtitle(value * 1000);
     const animation = current?.segment.routeAnimation;
     if (animation && Number.isFinite(audio.duration) && audio.duration > 0) {
       const start = parseDateString(animation.startDate);
@@ -396,6 +499,29 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       setDisplayTime(next);
     }
     applyCameraCueForTime(current.segment, value * 1000);
+  };
+
+  // 全片一条进度条：按总时长定位到某段音频的内部位置
+  const seekGlobal = (value: number) => {
+    const audio = audioRef.current;
+    if (!audio || flat.length === 0) return;
+    let start = 0;
+    for (let position = 0; position < flat.length; position += 1) {
+      const length = durations[position] ?? 0;
+      const isLast = position === flat.length - 1;
+      if (isLast || value < start + length) {
+        const local = Math.max(0, Math.min(length || value, value - start));
+        if (position === index) {
+          seekAudio(local);
+        } else {
+          pendingSeekRef.current = local;
+          playAfterLoadRef.current = playing;
+          setIndex(position);
+        }
+        return;
+      }
+      start += length;
+    }
   };
 
   const changeSpeed = (value: number) => {
@@ -411,6 +537,8 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     : event;
   const eventName = event ? resolveLocalized(event.name, locale) : '';
   const caption = current ? resolveLocalized(current.segment.text, locale) : '';
+  const activePart =
+    subtitleIndex >= 0 ? subtitleParts[subtitleIndex] : undefined;
 
   if (loading) {
     return (
@@ -512,16 +640,16 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
         <input
           type="range"
           min={0}
-          max={Number.isFinite(duration) ? duration : 0}
+          max={totalDuration > 0 ? totalDuration : 0}
           step={0.1}
-          value={Math.min(progress, Number.isFinite(duration) ? duration : progress)}
-          onChange={(changeEvent) => seekAudio(Number(changeEvent.target.value))}
+          value={Math.min(globalProgress, totalDuration || globalProgress)}
+          onChange={(changeEvent) => seekGlobal(Number(changeEvent.target.value))}
           aria-label={t('story.play')}
           className="min-w-0 flex-1 accent-cinnabar"
         />
 
         <span className="shrink-0 text-[10px] tabular-nums text-ink-soft/70">
-          {formatClock(progress)} / {formatClock(duration)}
+          {formatClock(globalProgress)} / {formatClock(totalDuration)}
         </span>
 
         <select
@@ -551,35 +679,34 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
         </select>
       </div>
 
-      <div className="mt-2 max-h-[22vh] overflow-y-auto rounded-xl bg-ink/[0.03] px-3 py-2">
-        {timing && locale === 'zh' && highlightChar >= 0 ? (
-          <p ref={captionRef} className="text-sm leading-6 text-ink">
-            {caption.split('').map((char, charIndex) => {
-              const active = charIndex === highlightChar;
-              const passed = charIndex < highlightChar;
-              return (
-                <span
-                  key={`${charIndex}-${char}`}
-                  data-active={active ? 'true' : undefined}
-                  className={
-                    active
-                      ? 'rounded-sm bg-cinnabar/20 text-cinnabar'
-                      : passed
-                        ? 'text-ink'
-                        : 'text-ink-soft/45'
-                  }
-                >
-                  {char}
-                </span>
-              );
-            })}
-          </p>
-        ) : (
-          <p ref={captionRef} className="text-sm leading-6 text-ink">
-            {caption}
-          </p>
-        )}
-        <p className="mt-1 text-[10px] tabular-nums text-ink-soft/60">
+      <div className="mt-2 rounded-xl bg-ink/[0.03] px-3 py-2">
+        <div className="flex min-h-[3.5rem] items-center justify-center text-center">
+          {timing && locale === 'zh' && activePart && subtitleChar >= 0 ? (
+            <p key={subtitleIndex} className="text-base leading-7 text-ink">
+              {activePart.text.split('').map((char, charIndex) => {
+                const active = charIndex === subtitleChar;
+                const passed = charIndex < subtitleChar;
+                return (
+                  <span
+                    key={`${charIndex}-${char}`}
+                    className={
+                      active
+                        ? 'rounded-sm bg-cinnabar/20 text-cinnabar'
+                        : passed
+                          ? 'text-ink'
+                          : 'text-ink-soft/45'
+                    }
+                  >
+                    {char}
+                  </span>
+                );
+              })}
+            </p>
+          ) : (
+            <p className="text-sm leading-6 text-ink">{caption}</p>
+          )}
+        </div>
+        <p className="mt-1 text-center text-[10px] tabular-nums text-ink-soft/60">
           {displayTime
             ? formatDate(displayTime, dateLocale, 'day')
             : current?.segment.atlasTime}
