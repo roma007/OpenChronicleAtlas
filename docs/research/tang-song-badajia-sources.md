@@ -2,7 +2,7 @@
 
 - **日期**：2026-11-28
 - **专题**：`tang-song-badajia`（`data/atlases/tang-song-badajia`）
-- **规模**：8 位人物 / 248 个事件 / 95 段路线
+- **规模**：8 位人物 / 449 个事件 / 93 段路线
 - **范围**：出生、科举、仕宦、贬谪、行旅、创作、逝世；创作类事件收录代表性诗文，不追求全集。
 
 ## 口径
@@ -131,53 +131,158 @@
 
 ## 2. 柳宗元（唐代文学家、思想家，与韩愈并称“韩柳”，世称柳河东。）
 
-事件 10 个 / 路线 2 段。来源：《旧唐书》《新唐书》本传；《柳宗元集》。
+事件 43 个 / 路线 5 段。来源：《旧唐书》《新唐书》本传；《柳宗元集》；《柳宗元年谱》。
 
 | 事件 id | 名称 | 日期 | 类别 | 存疑 / 说明 |
 | --- | --- | --- | --- | --- |
 | `liuzongyuan-birth-0773` | 生于长安 | 0773-01-01（year） | 出生 | — |
+| `liuzongyuan-youxue-0785` | 随父宦游江右 | 0785-06-01（year） | 游历 | 日期/系年待考或异说，正文已注。 |
 | `liuzongyuan-jinshi-0793` | 进士及第 | 0793-02-01（year） | 科举 | — |
+| `liuzongyuan-father-death-0793` | 父柳镇卒，丁忧守制 | 0793-05-17（day） | 家庭 | — |
+| `liuzongyuan-marriage-0796` | 娶弘农杨氏 | 0796-10-01（year） | 家庭 | 日期/系年待考或异说，正文已注。 |
+| `liuzongyuan-bohongci-0798` | 中博学宏词科，授集贤殿正字 | 0798-03-01（year） | 科举 | — |
+| `liuzongyuan-yushitai-0803` | 擢监察御史里行 | 0803-10-01（month） | 仕宦 | — |
+| `liuzongyuan-guotuotuo-0804` | 作《种树郭橐驼传》 | 0804-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `liuzongyuan-zirenzhuan-0804` | 作《梓人传》 | 0804-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
 | `liuzongyuan-yongzhen-0805` | 参与永贞革新 | 0805-08-01（year） | 仕宦 | — |
-| `liuzongyuan-yongzhou-0806` | 贬永州司马 | 0806-03-01（year） | 贬谪 | 805 年贬，806 年春抵永州；年份取通行。 |
-| `liuzongyuan-jiangxue-0807` | 作《江雪》 | 0807-01-01（year） | 创作 | 系年约 807，通行说法。 |
-| `liuzongyuan-xiaoshitan-0809` | 作《小石潭记》 | 0809-01-01（year） | 创作 | 《永州八记》系年，元和四年（809）通行。 |
-| `liuzongyuan-bushezhe-0809` | 作《捕蛇者说》 | 0809-06-01（year） | 创作 | 系年存异说，约作于永州时期。 |
-| `liuzongyuan-liuzhou-0815` | 改贬柳州刺史 | 0815-06-01（year） | 仕宦 | — |
+| `liuzongyuan-bian-shaozhou-0805` | 贬邵州刺史，再贬永州司马 | 0805-09-01（month） | 贬谪 | — |
+| `liuzongyuan-yongzhou-0806` | 贬永州司马 | 0806-03-01（year） | 贬谪 | — |
+| `liuzongyuan-jiangxue-0807` | 作《江雪》 | 0807-01-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-tianshuo-0807` | 作《天说》 | 0807-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `liuzongyuan-fengjianlun-0808` | 作《封建论》 | 0808-06-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-yuweng-0808` | 作《渔翁》 | 0808-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `liuzongyuan-bushezhe-0809` | 作《捕蛇者说》 | 0809-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `liuzongyuan-shidexishan-0809` | 作《始得西山宴游记》 | 0809-09-01（month） | 创作 | — |
+| `liuzongyuan-gumutan-0809` | 作《钴鉧潭记》 | 0809-10-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-xiaoqiu-0809` | 作《钴鉧潭西小丘记》 | 0809-10-15（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-xiaoshitan-0809` | 作《小石潭记》 | 0809-10-20（day） | 创作 | — |
+| `liuzongyuan-yuxi-0810` | 迁居愚溪 | 0810-03-01（year） | 游历 | — |
+| `liuzongyuan-yuxi-shi-0810` | 作《愚溪诗序》 | 0810-03-15（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-sanji-0810` | 作《三戒》 | 0810-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `liuzongyuan-feiguoyu-0810` | 作《非国语》 | 0810-09-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `liuzongyuan-yuanjiahe-0812` | 作《袁家渴记》 | 0812-03-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-shiqu-0812` | 作《石渠记》 | 0812-04-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-shijian-0812` | 作《石涧记》 | 0812-05-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-xiaoshicheng-0812` | 作《小石城山记》 | 0812-06-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-tongquji-0812` | 作《童区寄传》 | 0812-09-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-daweizhongli-0813` | 作《答韦中立论师道书》 | 0813-06-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-yuhanyu-shiguan-0814` | 作《与韩愈论史官书》 | 0814-06-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-duantaiwei-0814` | 作《段太尉逸事状》 | 0814-09-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-zhaohuan-0815` | 奉召还京 | 0815-01-15（month） | 仕宦 | — |
+| `liuzongyuan-hengyang-0815` | 衡阳与刘禹锡分路 | 0815-03-15（month） | 游历 | — |
+| `liuzongyuan-hengyang-shi-0815` | 作《衡阳与梦得分路赠别》 | 0815-03-15（month） | 创作 | — |
+| `liuzongyuan-liuzhou-0815` | 到柳州任所 | 0815-06-01（month） | 仕宦 | — |
 | `liuzongyuan-dengliuzhou-0815` | 作《登柳州城楼》 | 0815-09-01（year） | 创作 | 系年据通行说法。 |
-| `liuzongyuan-death-0819` | 病逝于柳州 | 0819-11-28 | 逝世 | — |
+| `liuzongyuan-bieshedi-0816` | 作《别舍弟宗一》 | 0816-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `liuzongyuan-haochu-0816` | 作《与浩初上人同看山寄京华亲故》 | 0816-09-01（year） | 创作 | 系年据通行说法。 |
+| `liuzongyuan-rongye-0817` | 作《柳州二月榕叶落尽偶题》 | 0817-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `liuzongyuan-zongzhi-0819` | 弟柳宗直卒于柳州 | 0819-07-01（year） | 家庭 | — |
+| `liuzongyuan-death-0819` | 病逝于柳州 | 0819-11-28（day） | 逝世 | — |
+
 
 ## 3. 欧阳修（北宋文学家、史学家，古文运动领袖，号醉翁、六一居士。）
 
-事件 14 个 / 路线 10 段。来源：《宋史》本传；《续资治通鉴长编》；《欧阳修全集》。
+事件 49 个 / 路线 7 段。来源：《宋史》本传；《续资治通鉴长编》；《欧阳文忠公年谱》；《欧阳修全集》。
 
 | 事件 id | 名称 | 日期 | 类别 | 存疑 / 说明 |
 | --- | --- | --- | --- | --- |
-| `ouyangxiu-birth-1007` | 生于绵州 | 1007-08-06（year） | 出生 | 生日有 8 月 6 日、8 月 1 日两说；日期精度降为 year。 |
-| `ouyangxiu-suizhou-1010` | 随母至随州 | 1010-06-01（year） | 游历 | — |
+| `ouyangxiu-birth-1007` | 生于绵州 | 1007-08-06（year） | 出生 | — |
+| `ouyangxiu-suizhou-1010` | 随母至随州 | 1010-06-01（year） | 家庭 | 日期/系年待考或异说，正文已注。 |
 | `ouyangxiu-jinshi-1030` | 进士及第 | 1030-03-01（year） | 科举 | — |
+| `ouyangxiu-luoyang-1030` | 授西京留守推官 | 1030-05-01（year） | 仕宦 | — |
+| `ouyangxiu-yulouchun-1034` | 作《玉楼春·尊前拟把归期说》 | 1034-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-mudanji-1034` | 作《洛阳牡丹记》 | 1034-04-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-tashaxing-1035` | 作《踏莎行·候馆梅残》 | 1035-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
 | `ouyangxiu-yiling-1036` | 贬夷陵县令 | 1036-05-01（year） | 贬谪 | — |
+| `ouyangxiu-yugaosijian-1036` | 作《与高司谏书》 | 1036-05-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-xidayuanzhen-1037` | 作《戏答元珍》 | 1037-02-01（year） | 创作 | 系年据通行说法。 |
 | `ouyangxiu-huichao-1040` | 召还京师 | 1040-06-01（year） | 仕宦 | — |
-| `ouyangxiu-chuzhou-1045` | 知滁州 | 1045-10-01（year） | 仕宦 | — |
-| `ouyangxiu-zuiweng-1046` | 作《醉翁亭记》 | 1046-01-01（year） | 创作 | 庆历六年（1046）通行。 |
-| `ouyangxiu-yingzhou-1049` | 知颍州 | 1049-06-01（year） | 仕宦 | — |
-| `ouyangxiu-huichao-1054` | 召还任翰林学士 | 1054-05-01（year） | 仕宦 | — |
-| `ouyangxiu-qiusheng-1059` | 作《秋声赋》 | 1059-01-01（year） | 创作 | 嘉祐四年（1059）通行。 |
+| `ouyangxiu-jianyuan-1043` | 知谏院，赞庆历新政 | 1043-03-01（year） | 仕宦 | — |
+| `ouyangxiu-pengdanglun-1044` | 作《朋党论》 | 1044-04-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-lunduyan-1045` | 上《论杜衍范仲淹等罢政事状》 | 1045-02-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-chuzhou-1045` | 贬知滁州 | 1045-10-01（year） | 贬谪 | — |
+| `ouyangxiu-zuiweng-1046` | 作《醉翁亭记》 | 1046-01-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-fengle-1046` | 作《丰乐亭记》 | 1046-06-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-lingxi-1046` | 作《菱溪石记》 | 1046-08-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-yanhong-1046` | 作《偃虹堤记》 | 1046-10-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-meishengyu-1046` | 作《梅圣俞诗集序》 | 1046-12-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-fengleyouchun-1047` | 作《丰乐亭游春》 | 1047-03-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-huameiniao-1047` | 作《画眉鸟》 | 1047-03-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-songyangzhi-1047` | 作《送杨寘序》 | 1047-06-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-biechu-1048` | 作《别滁》 | 1048-01-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-jisumei-1049` | 作《祭苏子美文》 | 1049-01-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-yingzhou-1049` | 移知颍州 | 1049-01-01（year） | 仕宦 | — |
+| `ouyangxiu-dawuchong-1050` | 作《答吴充秀才书》 | 1050-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-musang-1052` | 母丧守制 | 1052-03-01（year） | 家庭 | — |
+| `ouyangxiu-sushiji-1052` | 作《苏氏文集序》 | 1052-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-wudaishi-1053` | 撰《新五代史》 | 1053-01-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-huichao-1054` | 召还为翰林学士 | 1054-05-01（year） | 仕宦 | — |
+| `ouyangxiu-songxuwudang-1055` | 作《送徐无党南归序》 | 1055-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-gongju-1057` | 知贡举，痛抑太学体 | 1057-01-01（year） | 仕宦 | — |
+| `ouyangxiu-gongyuan-1057` | 作《礼部贡院阅进士就试》 | 1057-02-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-qiusheng-1059` | 作《秋声赋》 | 1059-01-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-xintang-1060` | 修成《新唐书》 | 1060-07-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-canzheng-1061` | 拜枢密副使、参知政事 | 1061-08-01（year） | 仕宦 | — |
+| `ouyangxiu-jigulu-1063` | 作《集古录目序》 | 1063-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-puyi-1065` | 濮议之争 | 1065-04-01（year） | 仕宦 | — |
+| `ouyangxiu-puyiwen-1065` | 编《濮议》 | 1065-06-01（year） | 创作 | 系年据通行说法。 |
 | `ouyangxiu-bozhou-1067` | 出知亳州 | 1067-04-01（year） | 仕宦 | — |
-| `ouyangxiu-qingzhou-1068` | 知青州 | 1068-08-01（year） | 仕宦 | — |
+| `ouyangxiu-qingzhou-1068` | 知青州，论青苗法 | 1068-08-01（year） | 仕宦 | — |
+| `ouyangxiu-longgang-1070` | 作《泷冈阡表》 | 1070-04-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-caizhou-1070` | 知蔡州 | 1070-07-01（year） | 仕宦 | — |
 | `ouyangxiu-guilaoying-1071` | 致仕归颍 | 1071-07-01（year） | 仕宦 | — |
-| `ouyangxiu-death-1072` | 病逝于颍州 | 1072-09-22 | 逝世 | — |
+| `ouyangxiu-liuyi-1071` | 作《六一居士传》 | 1071-08-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-caisangzi-1071` | 作《采桑子·轻舟短棹西湖好》 | 1071-09-01（year） | 创作 | 系年据通行说法。 |
+| `ouyangxiu-guilinlu-1071` | 撰《归田录》 | 1071-10-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `ouyangxiu-death-1072` | 病逝于颍州 | 1072-09-22（day） | 逝世 | — |
+
 
 ## 4. 苏洵（北宋散文家，与二子苏轼、苏辙合称“三苏”，号老泉。）
 
-事件 5 个 / 路线 1 段。来源：《宋史》本传；《续资治通鉴长编》；《嘉祐集笺注》。
+事件 39 个 / 路线 4 段。来源：《宋史》本传；《续资治通鉴长编》；《嘉祐集笺注》；欧阳修《苏明允墓志铭》。
 
 | 事件 id | 名称 | 日期 | 类别 | 存疑 / 说明 |
 | --- | --- | --- | --- | --- |
-| `suxun-birth-1009` | 生于眉山 | 1009-05-22 | 出生 | — |
-| `suxun-liuguolun-1045` | 作《六国论》 | 1045-01-01（year） | 创作 | 系年待考，约庆历年间家居读书时。 |
+| `suxun-birth-1009` | 生于眉山 | 1009-05-22（day） | 出生 | — |
+| `suxun-marriage-1028` | 娶程氏 | 1028-09-01（year） | 家庭 | 日期/系年待考或异说，正文已注。 |
+| `suxun-chengdu-1030` | 游成都玉局观 | 1030-09-09（year） | 游历 | 日期/系年待考或异说，正文已注。 |
+| `suxun-mother-death-1032` | 母史氏卒 | 1032-04-01（year） | 家庭 | — |
+| `suxun-fazen-1035` | 二十七岁始发愤读书 | 1035-01-01（year） | 科举 | — |
+| `suxun-keju-fail-1038` | 举进士、茂才异等皆不中 | 1038-06-01（year） | 科举 | 日期/系年待考或异说，正文已注。 |
+| `suxun-liuguolun-1045` | 作《六国论》 | 1045-01-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-ming-erzi-1049` | 作《名二子说》 | 1049-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-mujiashan-1054` | 作《木假山记》 | 1054-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-zupu-1055` | 作《族谱引》 | 1055-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-zupu-tingji-1055` | 作《苏氏族谱亭记》 | 1055-04-01（year） | 创作 | 系年据通行说法。 |
+| `suxun-chengdu-zhang-1055` | 携二子谒张方平 | 1055-05-01（year） | 游历 | — |
 | `suxun-rujing-1056` | 携二子入京 | 1056-05-01（year） | 游历 | — |
+| `suxun-henglun-1056` | 献《衡论》十篇 | 1056-05-15（year） | 创作 | 系年据通行说法。 |
+| `suxun-hongfanlun-1056` | 作《洪范论》 | 1056-05-15（year） | 创作 | 系年据通行说法。 |
+| `suxun-jice-1056` | 献《几策》二篇 | 1056-05-15（year） | 创作 | 系年据通行说法。 |
+| `suxun-quanshu-1056` | 献《权书》十篇 | 1056-05-15（year） | 创作 | 系年据通行说法。 |
+| `suxun-shilun-1056` | 作《史论》 | 1056-05-15（year） | 创作 | 系年据通行说法。 |
 | `suxun-shangouyang-1056` | 上欧阳修书 | 1056-06-01（year） | 创作 | 系年据通行说法。 |
-| `suxun-death-1066` | 病逝于京师 | 1066-05-21 | 逝世 | 治平三年四月二十五日（1066-05-21）通行。 |
+| `suxun-zhangyizhou-1056` | 作《张益州画像记》 | 1056-08-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-shanghan-1056` | 上《上韩枢密书》 | 1056-09-01（year） | 创作 | 系年据通行说法。 |
+| `suxun-erzi-jinshi-1057` | 二子同榜进士及第 | 1057-03-01（year） | 家庭 | — |
+| `suxun-qi-zusi-1057` | 妻程氏卒，父子归蜀 | 1057-04-08（year） | 家庭 | — |
+| `suxun-jiaqiwencheng-1057` | 作《祭亡妻程氏文》 | 1057-06-01（year） | 创作 | 系年据通行说法。 |
+| `suxun-zhaoshi-1058` | 召试舍人院，辞疾不赴 | 1058-06-01（year） | 仕宦 | — |
+| `suxun-shanghuangdi-1058` | 上《上皇帝书》 | 1058-07-01（year） | 创作 | 系年据通行说法。 |
+| `suxun-jianlun-1058` | 作《谏论》 | 1058-09-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-guanzhonglun-1059` | 作《管仲论》 | 1059-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-shichangyan-1059` | 作《送石昌言使北引》 | 1059-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-liujinglun-1059` | 作《六经论》 | 1059-08-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-chushu-1059` | 服除，舟行出蜀 | 1059-10-01（month） | 游历 | — |
+| `suxun-jiangling-1059` | 舟行抵江陵度岁 | 1059-12-20（month） | 游历 | — |
+| `suxun-xiaoshulang-1060` | 授试秘书省校书郎 | 1060-02-01（year） | 仕宦 | — |
+| `suxun-wenanjie-1061` | 除霸州文安县主簿，修礼书 | 1061-07-01（year） | 仕宦 | — |
+| `suxun-yixiu-1061` | 上《议修礼书状》 | 1061-08-01（year） | 创作 | 系年据通行说法。 |
+| `suxun-shanling-1063` | 上《上韩昭文论山陵书》 | 1063-04-23（day） | 创作 | — |
+| `suxun-jiugiri-1064` | 作《九日和韩魏公》 | 1064-09-09（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suxun-taichang-1066` | 《太常因革礼》书成 | 1066-03-01（year） | 创作 | 系年据通行说法。 |
+| `suxun-death-1066` | 病逝于京师 | 1066-05-21（day） | 逝世 | — |
+
 
 ## 5. 苏轼（北宋文学家、书画家，号东坡居士，诗词文书画皆卓然成家。）
 
@@ -259,64 +364,166 @@
 
 ## 6. 苏辙（北宋散文家、政治家，苏轼之弟，晚号颍滨遗老。）
 
-事件 12 个 / 路线 8 段。来源：《宋史》本传；《续资治通鉴长编》；《栾城集》。
+事件 43 个 / 路线 7 段。来源：《宋史》本传；《续资治通鉴长编》；《栾城集》；《苏颍滨年表》。
 
 | 事件 id | 名称 | 日期 | 类别 | 存疑 / 说明 |
 | --- | --- | --- | --- | --- |
-| `suzhe-birth-1039` | 生于眉山 | 1039-03-18 | 出生 | — |
+| `suzhe-birth-1039` | 生于眉山 | 1039-03-18（day） | 出生 | — |
 | `suzhe-jinshi-1057` | 进士及第 | 1057-03-01（year） | 科举 | — |
+| `suzhe-musang-1057` | 母丧归蜀守制 | 1057-04-08（year） | 家庭 | — |
 | `suzhe-shanghanshu-1057` | 作《上枢密韩太尉书》 | 1057-06-01（year） | 创作 | 系年据通行说法。 |
-| `suzhe-damingfu-1061` | 任大名府推官 | 1061-06-01（year） | 仕宦 | 初授商州推官，改大名府推官。 |
-| `suzhe-chenzhou-1070` | 出为陈州教授 | 1070-06-01（year） | 仕宦 | — |
-| `suzhe-junzhou-1079` | 贬监筠州盐酒税 | 1079-09-01（year） | 贬谪 | — |
-| `suzhe-kuaizaiting-1083` | 作《黄州快哉亭记》 | 1083-06-01（year） | 创作 | 作于筠州贬所，所记为黄州快哉亭；地点取写作地。 |
-| `suzhe-huichao-1085` | 召还为右司谏 | 1085-03-01（year） | 仕宦 | — |
-| `suzhe-leizhou-1094` | 贬雷州安置 | 1094-08-01（year） | 贬谪 | — |
-| `suzhe-xunzhou-1097` | 移循州安置 | 1097-04-01（year） | 贬谪 | — |
+| `suzhe-zhuzhige-1059` | 作《竹枝歌》 | 1059-12-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-nanxing-1060` | 作《南行后集引》 | 1060-02-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-liuguolun-1061` | 作《六国论》 | 1061-06-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-sanguolun-1061` | 作《三国论》 | 1061-06-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-zhike-1061` | 制科及第 | 1061-08-01（year） | 科举 | — |
+| `suzhe-mianchi-1061` | 作《怀渑池寄子瞻兄》 | 1061-11-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-damingfu-1061` | 任大名府推官 | 1065-06-01（year） | 仕宦 | — |
+| `suzhe-fusang-1066` | 父丧归葬 | 1066-06-01（year） | 家庭 | — |
+| `suzhe-henan-1069` | 出为河南府留守推官 | 1069-08-01（year） | 仕宦 | — |
+| `suzhe-chenzhou-1070` | 出为陈州教授 | 1070-02-01（year） | 仕宦 | — |
+| `suzhe-qizhou-1073` | 改齐州掌书记 | 1073-06-01（year） | 仕宦 | — |
+| `suzhe-chaorantai-1075` | 作《超然台赋》 | 1075-06-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-luoyuan-1075` | 作《齐州泺源石桥记》 | 1075-09-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suzhe-minzi-1075` | 作《齐州闵子祠堂记》 | 1075-10-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-xiaoyaotang-1077` | 作《逍遥堂会宿二首》 | 1077-07-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-shuidiaoge-1077` | 作《水调歌头·徐州中秋》 | 1077-08-15（year） | 创作 | 系年据通行说法。 |
+| `suzhe-nanjing-1077` | 签书应天府判官 | 1077-09-01（year） | 仕宦 | — |
+| `suzhe-mozhu-1078` | 作《墨竹赋》 | 1078-06-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-huanglou-1078` | 作《黄楼赋》 | 1078-09-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suzhe-junzhou-1079` | 贬监筠州盐酒税 | 1079-08-01（year） | 贬谪 | — |
+| `suzhe-dongxuan-1080` | 作《东轩记》 | 1080-06-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-jiuqu-1082` | 作《武昌九曲亭记》 | 1082-09-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-kuaizaiting-1083` | 作《黄州快哉亭记》 | 1083-06-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-gushi-1085` | 撰《古史》 | 1085-01-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suzhe-huichao-1085` | 召还为秘书省校书郎 | 1085-08-01（year） | 仕宦 | — |
+| `suzhe-yousheng-1091` | 拜尚书右丞 | 1091-02-01（year） | 仕宦 | — |
+| `suzhe-ruzhou-1094` | 落职知汝州 | 1094-04-01（year） | 贬谪 | — |
+| `suzhe-leizhou-1094` | 责授雷州安置 | 1097-02-01（year） | 贬谪 | — |
+| `suzhe-xunzhou-1097` | 移循州安置 | 1098-02-01（year） | 贬谪 | — |
+| `suzhe-longchuanlue-1099` | 作《龙川略志》 | 1099-01-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-longchuanbie-1099` | 作《龙川别志》 | 1099-04-01（year） | 创作 | 系年据通行说法。 |
 | `suzhe-yingchang-1100` | 北归居颍昌 | 1100-11-01（year） | 游历 | — |
-| `suzhe-death-1112` | 病逝于颍昌 | 1112-10-25 | 逝世 | — |
+| `suzhe-jiwaxiong-1101` | 作《祭亡兄端明文》 | 1101-08-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-muzhiming-1102` | 作《亡兄子瞻端明墓志铭》 | 1102-06-01（year） | 创作 | 系年据通行说法。 |
+| `suzhe-luanchengji-1104` | 编定《栾城集》 | 1104-01-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suzhe-shizhuan-1105` | 著《诗传》 | 1105-01-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suzhe-chunqiu-1105` | 著《春秋传》 | 1105-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suzhe-laozi-1105` | 著《老子解》 | 1105-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `suzhe-death-1112` | 病逝于颍昌 | 1112-10-25（day） | 逝世 | — |
+
 
 ## 7. 王安石（北宋政治家、文学家，主持熙宁变法，世称王荆公。）
 
-事件 15 个 / 路线 8 段。来源：《宋史》本传；《续资治通鉴长编》；《临川先生文集》。
+事件 48 个 / 路线 7 段。来源：《宋史》本传；《续资治通鉴长编》；《王荆文公诗笺注》；《王文公文集》；《王荆公年谱考略》。
 
 | 事件 id | 名称 | 日期 | 类别 | 存疑 / 说明 |
 | --- | --- | --- | --- | --- |
-| `wanganshi-birth-1021` | 生于临川 | 1021-12-18 | 出生 | — |
-| `wanganshi-jinshi-1042` | 进士及第 | 1042-04-01（year） | 科举 | — |
+| `wanganshi-birth-1021` | 生于临川 | 1021-12-18（day） | 出生 | — |
+| `wanganshi-father-death-1039` | 父王益卒，家寓江宁 | 1039-02-01（year） | 家庭 | — |
+| `wanganshi-jinshi-1042` | 进士及第 | 1042-04-01（year） | 科举 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-huainan-1042` | 签书淮南判官 | 1042-07-01（year） | 仕宦 | — |
+| `wanganshi-shangzhongyong-1043` | 作《伤仲永》 | 1043-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
 | `wanganshi-yinxian-1047` | 知鄞县 | 1047-04-01（year） | 仕宦 | — |
+| `wanganshi-kaike-1047` | 作《上杜学士言开河书》 | 1047-08-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-yinxianguoji-1047` | 作《鄞县经游记》 | 1047-11-01（month） | 创作 | — |
+| `wanganshi-cixi-1048` | 作《慈溪县学记》 | 1048-06-01（year） | 创作 | 系年据通行说法。 |
 | `wanganshi-feilaifeng-1050` | 作《登飞来峰》 | 1050-05-01（year） | 创作 | 系年据通行说法。 |
-| `wanganshi-hangzhou-1050` | 任满归途过杭州 | 1050-05-01（year） | 游历 | 鄞县任满归途过杭州，系年通行。 |
-| `wanganshi-wanyanshu-1058` | 上《万言书》 | 1058-10-01（year） | 仕宦 | — |
+| `wanganshi-hangzhou-1050` | 任满归途过杭州 | 1050-05-01（year） | 游历 | — |
+| `wanganshi-gexieyi-1050` | 作《葛溪驿》 | 1050-09-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-shuzhou-1051` | 通判舒州 | 1051-04-01（year） | 仕宦 | — |
+| `wanganshi-baochanshan-1054` | 游褒禅山 | 1054-07-01（month） | 游历 | — |
+| `wanganshi-baochanshanji-1054` | 作《游褒禅山记》 | 1054-07-15（month） | 创作 | — |
+| `wanganshi-wujiangting-1054` | 作《乌江亭》 | 1054-08-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-duzhi-1058` | 作《度支副使厅壁题名记》 | 1058-06-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-wanyanshu-1058` | 上《万言书》 | 1058-10-01（year） | 仕宦 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-mingfeiqu-1059` | 作《明妃曲二首》 | 1059-06-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-baigou-1060` | 作《白沟行》 | 1060-02-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-shichangjun-1060` | 作《示长安君》 | 1060-09-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-shangshizheng-1061` | 上《上时政疏》 | 1061-06-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-dingyou-1063` | 丁母忧归江宁 | 1063-08-01（year） | 家庭 | — |
+| `wanganshi-hanlin-1067` | 召为翰林学士 | 1067-09-01（year） | 仕宦 | — |
+| `wanganshi-benzhao-1068` | 作《本朝百年无事札子》 | 1068-05-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-xitaiyi-1068` | 作《题西太一宫壁二首》 | 1068-07-01（year） | 创作 | 系年据通行说法。 |
 | `wanganshi-canzheng-1069` | 任参知政事，推行新法 | 1069-02-01（year） | 仕宦 | — |
+| `wanganshi-yezhi-1069` | 作《夜直》 | 1069-03-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-yuanri-1070` | 作《元日》 | 1070-01-15（year） | 创作 | 系年据通行说法。 |
 | `wanganshi-dasima-1070` | 作《答司马谏议书》 | 1070-06-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-shangyang-1070` | 作《商鞅》 | 1070-08-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-dazenggong-1070` | 作《答曾公立书》 | 1070-10-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-baixiang-1070` | 拜相 | 1070-12-01（month） | 仕宦 | — |
 | `wanganshi-jiangning-1074` | 罢相知江宁 | 1074-06-01（year） | 仕宦 | — |
-| `wanganshi-guizhixiang-1074` | 作《桂枝香·金陵怀古》 | 1074-09-01（year） | 创作 | 系年待考，约在罢相知江宁之后。 |
+| `wanganshi-guizhixiang-1074` | 作《桂枝香·金陵怀古》 | 1074-09-01（year） | 创作 | 系年据通行说法。 |
 | `wanganshi-bochuanguazhou-1075` | 作《泊船瓜洲》 | 1075-02-01（year） | 创作 | 系年据通行说法。 |
 | `wanganshi-guazhou-1075` | 复相北上过瓜洲 | 1075-02-01（year） | 游历 | — |
-| `wanganshi-fuxiang-1075` | 复拜宰相 | 1075-03-01（year） | 仕宦 | — |
+| `wanganshi-zhouguan-1075` | 撰《周官新义》 | 1075-10-01（year） | 创作 | 系年据通行说法。 |
 | `wanganshi-tuiju-1076` | 再罢相，退居江宁 | 1076-10-01（year） | 仕宦 | — |
-| `wanganshi-death-1086` | 病逝于江宁 | 1086-05-21 | 逝世 | — |
+| `wanganshi-beibei-1080` | 作《北陂杏花》 | 1080-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-zhongshan-1080` | 作《钟山即事》 | 1080-04-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-zishuo-1080` | 著《字说》 | 1080-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-xiegongdun-1081` | 作《谢公墩》 | 1081-04-01（year） | 创作 | 系年据通行说法。 |
+| `wanganshi-meihua-1082` | 作《梅花》 | 1082-01-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-huyin-1082` | 作《书湖阴先生壁》 | 1082-05-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-jiangshang-1082` | 作《江上》 | 1082-09-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `wanganshi-sushi-1084` | 苏轼过访金陵 | 1084-08-01（year） | 游历 | — |
+| `wanganshi-death-1086` | 病逝于江宁 | 1086-05-21（day） | 逝世 | — |
+
 
 ## 8. 曾巩（北宋散文家、史学家，世称南丰先生。）
 
-事件 13 个 / 路线 10 段。来源：《宋史》本传；《续资治通鉴长编》；《曾巩集》。
+事件 48 个 / 路线 7 段。来源：《宋史》本传；《续资治通鉴长编》；《元丰类稿》《曾巩集》；《曾南丰年谱》。
 
 | 事件 id | 名称 | 日期 | 类别 | 存疑 / 说明 |
 | --- | --- | --- | --- | --- |
-| `zenggong-birth-1019` | 生于南丰 | 1019-09-30 | 出生 | — |
-| `zenggong-mochi-1048` | 作《墨池记》 | 1048-09-01（year） | 创作 | 庆历八年（1048）通行。 |
+| `zenggong-birth-1019` | 生于南丰 | 1019-09-30（day） | 出生 | — |
+| `zenggong-rujing-1042` | 入京应举，上书欧阳修 | 1042-03-01（year） | 科举 | — |
+| `zenggong-shangouyang-1042` | 作《上欧阳舍人书》 | 1042-06-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-xueheji-1046` | 作《学舍记》 | 1046-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `zenggong-nanxuan-1046` | 作《南轩记》 | 1046-08-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `zenggong-father-death-1047` | 父曾易占卒，归南丰守丧 | 1047-01-01（year） | 家庭 | — |
+| `zenggong-xingxinting-1047` | 作《醒心亭记》 | 1047-06-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-mochi-1048` | 作《墨池记》 | 1048-09-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-jiouyang-1048` | 作《寄欧阳舍人书》 | 1048-10-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
 | `zenggong-jinshi-1057` | 进士及第 | 1057-03-01（year） | 科举 | — |
+| `zenggong-nixiantai-1057` | 作《拟岘台记》 | 1057-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `zenggong-yanlugong-1058` | 作《抚州颜鲁公祠堂记》 | 1058-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `zenggong-zenglier-1059` | 作《赠黎安二生序》 | 1059-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
 | `zenggong-dangtu-1060` | 任太平州司法参军 | 1060-06-01（year） | 仕宦 | — |
+| `zenggong-shiguan-1061` | 召编校史馆书籍 | 1061-03-01（year） | 仕宦 | — |
+| `zenggong-zhanguoce-1063` | 作《战国策目录序》 | 1063-01-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-lienvzhuan-1063` | 作《列女传目录序》 | 1063-02-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-shuoyuan-1063` | 作《说苑目录序》 | 1063-03-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-xinxu-1063` | 作《新序目录序》 | 1063-04-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-chenshu-1063` | 作《陈书目录序》 | 1063-05-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-guangdehu-1068` | 作《广德湖记》 | 1068-06-01（year） | 创作 | 系年据通行说法。 |
 | `zenggong-yuezhou-1069` | 通判越州 | 1069-06-01（year） | 仕宦 | — |
+| `zenggong-jianhu-1069` | 作《越州鉴湖图序》 | 1069-09-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-yongliu-1070` | 作《咏柳》 | 1070-03-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `zenggong-zhaogong-1070` | 作《越州赵公救灾记》 | 1070-06-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-duojinglou-1070` | 作《甘露寺多景楼》 | 1070-10-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
 | `zenggong-qizhou-1071` | 知齐州 | 1071-06-01（year） | 仕宦 | — |
+| `zenggong-baotu-1072` | 作《趵突泉》 | 1072-05-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-beishuimen-1072` | 作《齐州北水门记》 | 1072-06-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-xihu-1072` | 作《西湖》 | 1072-07-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-qizhouertang-1073` | 作《齐州二堂记》 | 1073-03-01（year） | 创作 | 系年据通行说法。 |
 | `zenggong-xiangzhou-1074` | 知襄州 | 1074-06-01（year） | 仕宦 | — |
+| `zenggong-changqu-1076` | 作《襄州宜城县长渠记》 | 1076-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
 | `zenggong-hongzhou-1077` | 知洪州 | 1077-06-01（year） | 仕宦 | — |
+| `zenggong-hongzhoudongmen-1078` | 作《洪州东门记》 | 1078-06-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
 | `zenggong-fuzhou-1079` | 知福州 | 1079-06-01（year） | 仕宦 | — |
-| `zenggong-daoshan-1079` | 作《道山亭记》 | 1079-10-01（year） | 创作 | 元丰二年（1079）知福州时作。 |
-| `zenggong-mingzhou-1080` | 知明州 | 1080-10-01（year） | 仕宦 | — |
+| `zenggong-fuzhoushang-1079` | 上《福州上执政书》 | 1079-08-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `zenggong-daoshan-1079` | 作《道山亭记》 | 1079-10-01（year） | 创作 | 系年据通行说法。 |
+| `zenggong-chengnan-1080` | 作《城南》 | 1080-04-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `zenggong-mingzhou-1080` | 知明州 | 1080-04-01（year） | 仕宦 | — |
+| `zenggong-xilou-1080` | 作《西楼》 | 1080-07-01（year） | 创作 | 日期/系年待考或异说，正文已注。 |
+| `zenggong-bozhou-1080` | 知亳州 | 1080-08-01（year） | 仕宦 | — |
+| `zenggong-cangzhou-1080` | 除知沧州，过阙召见 | 1080-12-01（year） | 仕宦 | — |
+| `zenggong-shiguan-1081` | 史馆修撰，典五朝国史 | 1081-03-01（year） | 仕宦 | — |
+| `zenggong-yijiangfei-1081` | 上《议经费札子》 | 1081-06-01（year） | 创作 | 系年据通行说法。 |
 | `zenggong-bianjing-1082` | 擢中书舍人 | 1082-04-01（year） | 仕宦 | — |
-| `zenggong-death-1083` | 病逝于江宁 | 1083-04-30 | 逝世 | — |
+| `zenggong-muyou-1082` | 丁母忧去官 | 1082-09-01（year） | 家庭 | — |
+| `zenggong-death-1083` | 病逝于江宁 | 1083-04-30（day） | 逝世 | — |
+
 
 ## 9. 诗词原文收录（34 首）
 
@@ -367,11 +574,11 @@
 ## 校验结果
 
 ```text
-pnpm validate:data          ✅ 14 个专题 / 2460 事件 / 1389 路线段，AIGC 封面标识通过
-pnpm build:search-index     ✅ 14 个专题 / 2460 条事件（本专题 248 条），数据版本 2026-12-04-74b841dedd5b
+pnpm validate:data          ✅ 14 个专题 / 2661 事件 / 1387 路线段，AIGC 封面标识通过
+pnpm build:search-index     ✅ 14 个专题 / 2661 条事件（本专题 449 条），数据版本 2026-12-04-d9a0cae5c55d
 pnpm build:mobile-data --check ✅ 移动端已切远端模式
-pnpm check:routes --atlas tang-song-badajia  ✅ 247 事件 / 95 路线段，0 个问题
-pnpm check:heads  --atlas tang-song-badajia  ✅ 95 段路线，0 个无来由端点
+pnpm check:routes --atlas tang-song-badajia  ✅ 449 事件 / 93 路线段，0 个问题
+pnpm check:heads  --atlas tang-song-badajia  ✅ 93 段路线，0 个无来由端点
 pnpm check:land   --atlas tang-song-badajia  ✅ 0 条航线（无 naval 航段）
 pnpm typecheck / lint / test ✅
 ```
@@ -386,9 +593,9 @@ pnpm typecheck / lint / test ✅
 | --- | --- | --- |
 | `index.json` 摘要 | ✅ | id / 标题 / 副标题 / 封面 / 时间范围 / 标签 / `path` 齐全，位于列表第 14 位 |
 | 首页专题卡 | ✅ | `http://127.0.0.1:5180/` 实际渲染「唐宋八大家 · 768—1112」，封面加载正常 |
-| 专题页路由 | ✅ | `/atlas/tang-song-badajia` 打开成功，8 位人物、248 事件、95 段路线进入时间轴与图例 |
+| 专题页路由 | ✅ | `/atlas/tang-song-badajia` 打开成功，8 位人物、449 事件、93 段路线进入时间轴与图例 |
 | 事件详情 | ✅ | 点击「生于河阳」弹出详情，时间/地点/主体、正文与 3 条史料来源正常显示 |
-| 搜索接入 | ✅ | `search-index.json` 含本专题 248 条；搜索「韩愈」返回 108 条，专题筛选项含「唐宋八大家」 |
+| 搜索接入 | ✅ | `search-index.json` 含本专题 449 条；搜索「韩愈」返回 108 条，专题筛选项含「唐宋八大家」 |
 | 类别中英标签 | ✅ | 新增 出生/科举/仕宦/贬谪/游历/创作/逝世，与事件 category 完全一致 |
 | 专题标签中英标签 | ✅ | 新增 唐宋八大家/唐代/宋代/文学/散文/诗词 |
 | 封面与 AIGC 标识 | ✅ | `cover-598b33a2.jpg` 1600×900 位图，保留「豆包 AI 生成」水印，`ai-content.json` 已登记 |
@@ -402,6 +609,8 @@ pnpm typecheck / lint / test ✅
 - 韩愈生平分十一期、68 件作品见 `docs/research/hanyu-chronology.md`。
 - 韩愈生地：河阳说与长安说并存，正文已并列；若要改为单一定点，需再查《韩文公神道碑》与吕大防《韩愈年谱》。
 - 韩愈《马说》《获麟解》《原道》《原毁》《原性》《听颖师弹琴》系年均有异说，已在事件正文与 `hanyu-chronology.md` 注明，暂不写死。
+- 柳宗元、欧阳修、苏洵、苏辙、王安石、曾巩六家的分期与存疑，分别见 `docs/research/{liuzongyuan,ouyangxiu,suxun,suzhe,wanganshi,zenggong}-chronology.md`。
+- 苏辙 `suzhe-damingfu-1061`、`suzhe-leizhou-1094`、`suzhe-xunzhou-1097` 三处旧 id 与实际年份不符，保留 id 以兼容既有链接，正文已注订正。
 - 欧阳修生日：8 月 6 日与 8 月 1 日两说，需以《欧阳文忠公年谱》核对农历六月二十一日换算。
 - 苏轼黄州诸作（《定风波》《赤壁赋》）的农历—公历换算，目前按年精度显示，若后续有精确历表可逐条改为日精度。
 - 苏洵《六国论》系年、王安石《桂枝香》系年，均属通行系年而非定论，后续可补单篇考证。

@@ -1191,16 +1191,50 @@
             34.34
           ],
           [
-            112.14,
-            32.04
+            114.3,
+            30.55
+          ],
+          [
+            115.89,
+            28.68
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "liuzongyuan",
+        "startDate": "0785-06-01",
+        "endDate": "0790-06-01",
+        "order": 1,
+        "segmentType": "advance",
+        "name": {
+          "zh": "长安—夏口—洪州（随父宦游）",
+          "en": "Chang’an – Xiakou – Hongzhou (with his father)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。柳宗元随父在江右约五年，其后返京。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.94,
+            34.34
+          ],
+          [
+            112.19,
+            30.35
           ],
           [
             112.94,
             28.23
-          ],
-          [
-            112.57,
-            26.89
           ],
           [
             111.61,
@@ -1210,17 +1244,17 @@
       },
       "properties": {
         "entityId": "liuzongyuan",
-        "startDate": "0805-08-15",
+        "startDate": "0805-09-01",
         "endDate": "0806-03-01",
-        "order": 1,
+        "order": 2,
         "segmentType": "advance",
         "name": {
-          "zh": "京兆长安—永州",
-          "en": "Chang'an, Jingzhao – Yongzhou"
+          "zh": "长安—江陵—潭州—永州（贬谪）",
+          "en": "Chang’an – Jiangling – Tanzhou – Yongzhou (exile)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -1237,6 +1271,90 @@
             26.42
           ],
           [
+            112.94,
+            28.23
+          ],
+          [
+            112.19,
+            30.35
+          ],
+          [
+            108.94,
+            34.34
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "liuzongyuan",
+        "startDate": "0815-01-15",
+        "endDate": "0815-02-20",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "永州—潭州—江陵—长安（召还）",
+          "en": "Yongzhou – Tanzhou – Jiangling – Chang’an (recall)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.94,
+            34.34
+          ],
+          [
+            112.19,
+            30.35
+          ],
+          [
+            112.94,
+            28.23
+          ],
+          [
+            112.57,
+            26.89
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "liuzongyuan",
+        "startDate": "0815-03-01",
+        "endDate": "0815-03-31",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "长安—江陵—潭州—衡阳（赴柳州）",
+          "en": "Chang’an – Jiangling – Tanzhou – Hengyang (to Liuzhou)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.57,
+            26.89
+          ],
+          [
             110.29,
             25.27
           ],
@@ -1248,17 +1366,17 @@
       },
       "properties": {
         "entityId": "liuzongyuan",
-        "startDate": "0815-06-01",
+        "startDate": "0815-04-01",
         "endDate": "0815-06-01",
-        "order": 2,
+        "order": 5,
         "segmentType": "advance",
         "name": {
-          "zh": "永州—柳州",
-          "en": "Yongzhou – Liuzhou"
+          "zh": "衡阳—桂州—柳州（赴贬所）",
+          "en": "Hengyang – Guizhou – Liuzhou (to his post)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -1275,6 +1393,14 @@
             31.47
           ],
           [
+            108.94,
+            34.34
+          ],
+          [
+            112.14,
+            32.04
+          ],
+          [
             113.38,
             31.69
           ]
@@ -1283,7 +1409,7 @@
       "properties": {
         "entityId": "ouyangxiu",
         "startDate": "1010-03-01",
-        "endDate": "1010-06-01",
+        "endDate": "1029-10-01",
         "order": 1,
         "segmentType": "advance",
         "name": {
@@ -1291,8 +1417,8 @@
           "en": "Mianzhou – Suizhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "父丧后随母自绵州北上，经关中、襄阳至随州依叔父，此后在随州读书成长。示意简化路线，不代表实际驿路。",
+          "en": "After his father's death he travelled with his mother from Mianzhou via the Guanzhong and Xiangyang regions to Suizhou, where he grew up. Schematic simplification, not the actual post road."
         },
         "extensions": {
           "precision": "schematic"
@@ -1319,22 +1445,26 @@
           [
             114.31,
             34.8
+          ],
+          [
+            112.45,
+            34.62
           ]
         ]
       },
       "properties": {
         "entityId": "ouyangxiu",
         "startDate": "1029-10-01",
-        "endDate": "1030-03-01",
+        "endDate": "1036-02-01",
         "order": 2,
         "segmentType": "advance",
         "name": {
-          "zh": "随州—开封府",
-          "en": "Suizhou – Kaifeng"
+          "zh": "随州—汴京—洛阳",
+          "en": "Suizhou – Kaifeng – Luoyang"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "随胥偃入京应举，天圣八年及第后赴西京洛阳任留守推官，至景祐元年任满还京。示意简化路线。",
+          "en": "He entered the capital with Xu Yan, passed the examination in 1030, and went to Luoyang as a judge under the Western Capital until his term ended in 1034. Schematic simplification."
         },
         "extensions": {
           "precision": "schematic"
@@ -1346,6 +1476,10 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
+          [
+            112.45,
+            34.62
+          ],
           [
             114.31,
             34.8
@@ -1371,16 +1505,16 @@
       "properties": {
         "entityId": "ouyangxiu",
         "startDate": "1036-03-01",
-        "endDate": "1036-05-01",
+        "endDate": "1039-12-01",
         "order": 3,
         "segmentType": "advance",
         "name": {
-          "zh": "开封府—峡州夷陵",
-          "en": "Kaifeng – Yiling, Xiazhou"
+          "zh": "洛阳—汴京—夷陵",
+          "en": "Luoyang – Kaifeng – Yiling"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "自洛阳还京任馆阁校勘，景祐三年因《与高司谏书》贬峡州夷陵，取道汴河、襄汉、江陵入峡。示意简化路线。",
+          "en": "From Luoyang he returned to the capital as a library collator, then in 1036 was banished to Yiling, travelling by the Bian canal, the Han valley, and the Yangzi into the gorges. Schematic simplification."
         },
         "extensions": {
           "precision": "schematic"
@@ -1411,36 +1545,6 @@
           [
             114.31,
             34.8
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "ouyangxiu",
-        "startDate": "1039-12-01",
-        "endDate": "1040-06-01",
-        "order": 4,
-        "segmentType": "advance",
-        "name": {
-          "zh": "峡州夷陵—开封府",
-          "en": "Yiling, Xiazhou – Kaifeng"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            114.31,
-            34.8
           ],
           [
             115.65,
@@ -1458,17 +1562,17 @@
       },
       "properties": {
         "entityId": "ouyangxiu",
-        "startDate": "1045-08-01",
-        "endDate": "1045-10-01",
-        "order": 5,
+        "startDate": "1039-12-01",
+        "endDate": "1048-01-01",
+        "order": 4,
         "segmentType": "advance",
         "name": {
-          "zh": "开封府—滁州",
-          "en": "Kaifeng – Chuzhou"
+          "zh": "夷陵—汴京—滁州",
+          "en": "Yiling – Kaifeng – Chuzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "康定元年自夷陵召还，历馆阁校勘、知谏院、河北都转运按察使，庆历五年落职知滁州，在滁四年。示意简化路线。",
+          "en": "Recalled from Yiling in 1040, he served as collator, remonstrance official, and Hebei commissioner, then in 1045 was sent to govern Chuzhou for four years. Schematic simplification."
         },
         "extensions": {
           "precision": "schematic"
@@ -1485,62 +1589,74 @@
             32.3
           ],
           [
+            119.42,
+            32.39
+          ],
+          [
+            117.2,
+            32.6
+          ],
+          [
             115.81,
             32.89
+          ],
+          [
+            115.65,
+            34.41
           ]
         ]
       },
       "properties": {
         "entityId": "ouyangxiu",
-        "startDate": "1049-02-01",
-        "endDate": "1049-06-01",
+        "startDate": "1048-01-01",
+        "endDate": "1052-03-01",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "滁州—扬州—颍州—应天府",
+          "en": "Chuzhou – Yangzhou – Yingzhou – Yingtian"
+        },
+        "description": {
+          "zh": "庆历八年移知扬州，皇祐元年移知颍州，二年改知应天府兼南京留守司事。示意简化路线。",
+          "en": "Transferred to Yangzhou in 1048, to Yingzhou in 1049, and to Yingtian, the Southern Capital, in 1050. Schematic simplification."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.65,
+            34.41
+          ],
+          [
+            115.81,
+            32.89
+          ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "ouyangxiu",
+        "startDate": "1052-03-01",
+        "endDate": "1054-05-01",
         "order": 6,
         "segmentType": "advance",
         "name": {
-          "zh": "滁州—颍州",
-          "en": "Chuzhou – Yingzhou"
+          "zh": "应天府—颍州—汴京",
+          "en": "Yingtian – Yingzhou – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            115.81,
-            32.89
-          ],
-          [
-            115.6,
-            33.9
-          ],
-          [
-            114.31,
-            34.8
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "ouyangxiu",
-        "startDate": "1053-12-01",
-        "endDate": "1054-05-01",
-        "order": 7,
-        "segmentType": "advance",
-        "name": {
-          "zh": "颍州—开封府",
-          "en": "Yingzhou – Kaifeng"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "皇祐四年母丧去职，归颍州守制，至和元年服除还京，判吏部流内铨。示意简化路线。",
+          "en": "He left office for his mother's death in 1052, mourned at Yingzhou, and returned to the capital in 1054. Schematic simplification."
         },
         "extensions": {
           "precision": "schematic"
@@ -1556,40 +1672,6 @@
             114.31,
             34.8
           ],
-          [
-            115,
-            34.3
-          ],
-          [
-            115.78,
-            33.84
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "ouyangxiu",
-        "startDate": "1067-03-01",
-        "endDate": "1067-04-01",
-        "order": 8,
-        "segmentType": "advance",
-        "name": {
-          "zh": "开封府—亳州",
-          "en": "Kaifeng – Bozhou"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
           [
             115.78,
             33.84
@@ -1601,43 +1683,13 @@
           [
             118.48,
             36.7
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "ouyangxiu",
-        "startDate": "1068-06-01",
-        "endDate": "1068-08-01",
-        "order": 9,
-        "segmentType": "advance",
-        "name": {
-          "zh": "亳州—青州",
-          "en": "Bozhou – Qingzhou"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            118.48,
-            36.7
           ],
           [
             117.18,
             34.26
           ],
           [
-            116,
+            116.0,
             33.5
           ],
           [
@@ -1648,17 +1700,17 @@
       },
       "properties": {
         "entityId": "ouyangxiu",
-        "startDate": "1071-05-01",
+        "startDate": "1054-05-01",
         "endDate": "1071-07-01",
-        "order": 10,
+        "order": 7,
         "segmentType": "advance",
         "name": {
-          "zh": "青州—颍州",
-          "en": "Qingzhou – Yingzhou"
+          "zh": "汴京—亳州—青州—颍州",
+          "en": "Kaifeng – Bozhou – Qingzhou – Yingzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "自翰林学士、参知政事而罢知亳州、青州，熙宁四年致仕归颍。示意简化路线，中间停留与往返从略。",
+          "en": "From Hanlin academician and vice chancellor to prefect of Bozhou and Qingzhou, then retirement at Yingzhou in 1071. Schematic simplification; intermediate stays are omitted."
         },
         "extensions": {
           "precision": "schematic"
@@ -1699,12 +1751,158 @@
         "order": 1,
         "segmentType": "advance",
         "name": {
-          "zh": "眉州眉山—开封府",
-          "en": "Meishan, Meizhou – Kaifeng"
+          "zh": "眉州眉山—成都—长安—洛阳—开封府（入京）",
+          "en": "Meishan – Chengdu – Chang’an – Luoyang – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.31,
+            34.8
+          ],
+          [
+            112.45,
+            34.62
+          ],
+          [
+            108.94,
+            34.34
+          ],
+          [
+            104.07,
+            30.57
+          ],
+          [
+            103.83,
+            30.05
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "suxun",
+        "startDate": "1057-04-08",
+        "endDate": "1057-07-31",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "开封府—洛阳—长安—成都—眉州眉山（归蜀守制）",
+          "en": "Kaifeng – Luoyang – Chang’an – Chengdu – Meishan (mourning)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.83,
+            30.05
+          ],
+          [
+            103.77,
+            29.55
+          ],
+          [
+            104.62,
+            28.77
+          ],
+          [
+            105.44,
+            28.87
+          ],
+          [
+            106.55,
+            29.56
+          ],
+          [
+            109.46,
+            31.02
+          ],
+          [
+            112.19,
+            30.35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "suxun",
+        "startDate": "1059-10-01",
+        "endDate": "1059-12-31",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "眉州眉山—嘉州—戎州—泸州—渝州—夔州—江陵（舟行出蜀）",
+          "en": "Meishan – Jiazhou – Rongzhou – Luzhou – Yuzhou – Kuizhou – Jiangling (downriver)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.19,
+            30.35
+          ],
+          [
+            112.14,
+            32.04
+          ],
+          [
+            112.09,
+            32.68
+          ],
+          [
+            113.85,
+            34.03
+          ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "suxun",
+        "startDate": "1060-01-15",
+        "endDate": "1060-02-28",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "江陵—襄阳—邓州—许州—开封府（陆行还京）",
+          "en": "Jiangling – Xiangyang – Dengzhou – Xuzhou – Kaifeng (overland)"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel, not the actual road."
         },
         "extensions": {
           "precision": "schematic"
@@ -2881,6 +3079,10 @@
             30.57
           ],
           [
+            105.85,
+            32.44
+          ],
+          [
             108.94,
             34.34
           ],
@@ -2901,12 +3103,12 @@
         "order": 1,
         "segmentType": "advance",
         "name": {
-          "zh": "眉州眉山—开封府",
-          "en": "Meishan, Meizhou – Kaifeng"
+          "zh": "眉山—汴京",
+          "en": "Meishan – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "嘉祐元年随父兄自眉山入京，取蜀道出关中、经洛阳至汴京，次年兄弟同榜及第。示意简化路线。",
+          "en": "In 1056 he went with his father and brother from Meishan to the capital by the Sichuan road, through the Guanzhong and Luoyang, passing the examination the next year. Schematic simplification."
         },
         "extensions": {
           "precision": "schematic"
@@ -2923,28 +3125,40 @@
             34.8
           ],
           [
-            114.31,
-            34.8
+            112.45,
+            34.62
           ],
           [
-            115.15,
-            36.28
+            108.94,
+            34.34
+          ],
+          [
+            105.85,
+            32.44
+          ],
+          [
+            104.07,
+            30.57
+          ],
+          [
+            103.83,
+            30.05
           ]
         ]
       },
       "properties": {
         "entityId": "suzhe",
-        "startDate": "1061-05-01",
-        "endDate": "1061-06-01",
+        "startDate": "1057-04-01",
+        "endDate": "1059-10-01",
         "order": 2,
         "segmentType": "advance",
         "name": {
-          "zh": "开封府—大名府",
-          "en": "Kaifeng – Daming Prefecture"
+          "zh": "汴京—眉山",
+          "en": "Kaifeng – Meishan"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "母丧后扶柩归蜀，守制眉山，至嘉祐四年服除。示意简化路线。",
+          "en": "After his mother's death he carried her coffin back to Sichuan and mourned at Meishan until the end of the mourning period in 1059. Schematic simplification."
         },
         "extensions": {
           "precision": "schematic"
@@ -2956,6 +3170,64 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
+          [
+            103.83,
+            30.05
+          ],
+          [
+            103.76,
+            29.55
+          ],
+          [
+            106.55,
+            29.56
+          ],
+          [
+            108.04,
+            30.3
+          ],
+          [
+            109.47,
+            31.02
+          ],
+          [
+            112.24,
+            30.33
+          ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "suzhe",
+        "startDate": "1059-10-01",
+        "endDate": "1065-05-01",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "眉山—江陵—汴京",
+          "en": "Meishan – Jiangling – Kaifeng"
+        },
+        "description": {
+          "zh": "嘉祐四年冬随父兄沿岷江、长江东下，经嘉州、渝州、忠州、夔州至江陵，再北上入京，此后居京应制科、侍父。示意简化路线。",
+          "en": "In the winter of 1059 he went down the Min and Yangzi with his father and brother past Jiazhou, Yuzhou, Zhongzhou, and Kuizhou to Jiangling, then north to the capital, where he sat the special examination and cared for his father. Schematic simplification."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.31,
+            34.8
+          ],
           [
             115.15,
             36.28
@@ -2965,66 +3237,44 @@
             34.8
           ],
           [
-            114.89,
-            33.73
+            114.09,
+            32.15
+          ],
+          [
+            112.14,
+            32.04
+          ],
+          [
+            108.94,
+            34.34
+          ],
+          [
+            105.85,
+            32.44
+          ],
+          [
+            104.07,
+            30.57
+          ],
+          [
+            103.83,
+            30.05
           ]
         ]
       },
       "properties": {
         "entityId": "suzhe",
-        "startDate": "1070-05-01",
-        "endDate": "1070-06-01",
-        "order": 3,
-        "segmentType": "advance",
-        "name": {
-          "zh": "大名府—陈州",
-          "en": "Daming Prefecture – Chenzhou"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            114.89,
-            33.73
-          ],
-          [
-            114.31,
-            34.8
-          ],
-          [
-            115.86,
-            28.68
-          ],
-          [
-            115.38,
-            28.42
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "suzhe",
-        "startDate": "1079-07-01",
-        "endDate": "1079-09-01",
+        "startDate": "1065-05-01",
+        "endDate": "1068-10-01",
         "order": 4,
         "segmentType": "advance",
         "name": {
-          "zh": "陈州—筠州",
-          "en": "Chenzhou – Junzhou"
+          "zh": "汴京—大名府—汴京—眉山",
+          "en": "Kaifeng – Daming – Kaifeng – Meishan"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "治平二年赴大名府任推官，三年父丧还京，扶柩归蜀，葬父守制至熙宁元年。示意简化路线，往返合为一段。",
+          "en": "He went to Daming as judge in 1065, returned to the capital on his father's death in 1066, carried the coffin to Sichuan, and mourned there until 1068. Schematic simplification combining the journeys."
         },
         "extensions": {
           "precision": "schematic"
@@ -3037,94 +3287,48 @@
         "type": "LineString",
         "coordinates": [
           [
-            115.38,
-            28.42
+            103.83,
+            30.05
           ],
           [
-            115.86,
-            28.68
+            105.85,
+            32.44
           ],
           [
-            116,
-            29.7
-          ],
-          [
-            119.42,
-            32.39
+            108.94,
+            34.34
           ],
           [
             114.31,
             34.8
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "suzhe",
-        "startDate": "1085-01-01",
-        "endDate": "1085-03-01",
-        "order": 5,
-        "segmentType": "advance",
-        "name": {
-          "zh": "筠州—开封府",
-          "en": "Junzhou – Kaifeng"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
+          ],
           [
-            114.31,
-            34.8
+            112.45,
+            34.62
           ],
           [
             114.89,
             33.73
           ],
           [
-            115.86,
-            28.68
-          ],
-          [
-            114.94,
-            25.85
-          ],
-          [
-            113.6,
-            24.81
-          ],
-          [
-            113.26,
-            23.13
-          ],
-          [
-            110.1,
-            20.91
+            117.02,
+            36.65
           ]
         ]
       },
       "properties": {
         "entityId": "suzhe",
-        "startDate": "1094-06-01",
-        "endDate": "1094-08-01",
-        "order": 6,
+        "startDate": "1068-10-01",
+        "endDate": "1077-01-01",
+        "order": 5,
         "segmentType": "advance",
         "name": {
-          "zh": "开封府—雷州",
-          "en": "Kaifeng – Leizhou"
+          "zh": "眉山—汴京—洛阳—陈州—齐州",
+          "en": "Meishan – Kaifeng – Luoyang – Chenzhou – Qizhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "服除还朝，历河南府推官、陈州教授，熙宁六年改齐州掌书记。示意简化路线，任职迁徙合为一段。",
+          "en": "Returning to court after mourning, he served at Luoyang and Chenzhou and in 1073 became secretary of Qizhou. Schematic simplification combining the postings."
         },
         "extensions": {
           "precision": "schematic"
@@ -3137,74 +3341,102 @@
         "type": "LineString",
         "coordinates": [
           [
-            110.1,
-            20.91
+            117.02,
+            36.65
           ],
           [
-            113.26,
-            23.13
+            117.18,
+            34.26
           ],
           [
-            114.41,
-            23.11
+            115.65,
+            34.41
           ],
           [
-            115.26,
-            24.1
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "suzhe",
-        "startDate": "1097-03-01",
-        "endDate": "1097-04-01",
-        "order": 7,
-        "segmentType": "advance",
-        "name": {
-          "zh": "雷州—循州",
-          "en": "Leizhou – Xunzhou"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            115.26,
-            24.1
-          ],
-          [
-            114.94,
-            25.85
-          ],
-          [
-            115.86,
-            28.68
-          ],
-          [
-            116,
-            29.7
-          ],
-          [
-            118.8,
-            32.06
+            117.2,
+            32.9
           ],
           [
             119.42,
             32.39
           ],
           [
+            116.0,
+            29.7
+          ],
+          [
+            115.86,
+            28.68
+          ],
+          [
+            115.38,
+            28.42
+          ],
+          [
+            118.59,
+            30.07
+          ],
+          [
             114.31,
             34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "suzhe",
+        "startDate": "1077-01-01",
+        "endDate": "1094-06-01",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "齐州—徐州—南京—筠州—绩溪—汴京",
+          "en": "Qizhou – Xuzhou – Yingtian – Junzhou – Jixi – Kaifeng"
+        },
+        "description": {
+          "zh": "自齐州赴南京签判，元丰二年贬筠州，七年量移绩溪，元丰八年召还，元祐间官至执政。示意简化路线，分段合为一段。",
+          "en": "From Qizhou to the Southern Capital, then exile at Junzhou, a move to Jixi, recall in 1085, and high office through the Yuanyou years. Schematic simplification combining several journeys."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.31,
+            34.8
+          ],
+          [
+            112.84,
+            34.17
+          ],
+          [
+            114.31,
+            32.15
+          ],
+          [
+            115.86,
+            28.68
+          ],
+          [
+            115.38,
+            28.42
+          ],
+          [
+            113.26,
+            23.13
+          ],
+          [
+            110.1,
+            20.91
+          ],
+          [
+            115.26,
+            24.1
           ],
           [
             113.85,
@@ -3214,17 +3446,17 @@
       },
       "properties": {
         "entityId": "suzhe",
-        "startDate": "1100-02-01",
+        "startDate": "1094-03-01",
         "endDate": "1100-11-01",
-        "order": 8,
+        "order": 7,
         "segmentType": "advance",
         "name": {
-          "zh": "循州—颍昌",
-          "en": "Xunzhou – Yingchang"
+          "zh": "汴京—汝州—筠州—雷州—循州—颍昌",
+          "en": "Kaifeng – Ruzhou – Junzhou – Leizhou – Xunzhou – Yingchang"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "绍圣元年落职知汝州，再贬分司筠州，绍圣四年责授雷州，元符元年移循州，元符三年遇赦北归颍昌。示意简化路线。",
+          "en": "Dismissed to Ruzhou in 1094, restricted to Junzhou, banished to Leizhou in 1097, moved to Xunzhou in 1098, and pardoned north to Yingchang in 1100. Schematic simplification."
         },
         "extensions": {
           "precision": "schematic"
@@ -3245,7 +3477,7 @@
             28.68
           ],
           [
-            116,
+            116.0,
             29.7
           ],
           [
@@ -3255,6 +3487,14 @@
           [
             119.42,
             32.39
+          ],
+          [
+            119.02,
+            33.5
+          ],
+          [
+            118.25,
+            33.48
           ],
           [
             114.31,
@@ -3273,8 +3513,8 @@
           "en": "Linchuan, Fuzhou – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3289,6 +3529,22 @@
           [
             114.31,
             34.8
+          ],
+          [
+            115.65,
+            34.41
+          ],
+          [
+            116.98,
+            33.63
+          ],
+          [
+            118.25,
+            33.48
+          ],
+          [
+            119.02,
+            33.5
           ],
           [
             119.42,
@@ -3314,17 +3570,17 @@
       },
       "properties": {
         "entityId": "wanganshi",
-        "startDate": "1047-03-01",
+        "startDate": "1042-05-01",
         "endDate": "1047-04-01",
         "order": 2,
         "segmentType": "advance",
         "name": {
-          "zh": "开封府—鄞县",
-          "en": "Kaifeng – Yin County"
+          "zh": "开封府—扬州—鄞县",
+          "en": "Kaifeng – Yangzhou – Yin County"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3343,22 +3599,46 @@
           [
             120.16,
             30.27
+          ],
+          [
+            118.87,
+            28.94
+          ],
+          [
+            117.97,
+            28.45
+          ],
+          [
+            116.36,
+            27.95
+          ],
+          [
+            115.86,
+            28.68
+          ],
+          [
+            116.0,
+            29.7
+          ],
+          [
+            116.57,
+            30.63
           ]
         ]
       },
       "properties": {
         "entityId": "wanganshi",
         "startDate": "1050-04-01",
-        "endDate": "1050-05-01",
+        "endDate": "1051-04-01",
         "order": 3,
         "segmentType": "advance",
         "name": {
-          "zh": "鄞县—杭州",
-          "en": "Yin County – Hangzhou"
+          "zh": "鄞县—杭州—临川—舒州",
+          "en": "Yin County – Hangzhou – Linchuan – Shuzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3371,24 +3651,28 @@
         "type": "LineString",
         "coordinates": [
           [
-            120.16,
-            30.27
+            116.57,
+            30.63
           ],
           [
-            120.62,
-            31.3
+            118.1,
+            31.73
           ],
           [
-            119.45,
-            32.2
+            118.8,
+            32.06
           ],
           [
             119.42,
             32.39
           ],
           [
-            115.65,
-            34.41
+            119.02,
+            33.5
+          ],
+          [
+            118.25,
+            33.48
           ],
           [
             114.31,
@@ -3398,17 +3682,17 @@
       },
       "properties": {
         "entityId": "wanganshi",
-        "startDate": "1058-08-01",
+        "startDate": "1054-06-01",
         "endDate": "1058-10-01",
         "order": 4,
         "segmentType": "advance",
         "name": {
-          "zh": "杭州—开封府",
-          "en": "Hangzhou – Kaifeng"
+          "zh": "舒州—褒禅山—江宁—开封府",
+          "en": "Shuzhou – Mount Baochan – Jiangning – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3429,8 +3713,20 @@
             34.41
           ],
           [
+            118.25,
+            33.48
+          ],
+          [
+            119.02,
+            33.5
+          ],
+          [
             119.42,
             32.39
+          ],
+          [
+            119.45,
+            32.2
           ],
           [
             118.8,
@@ -3449,8 +3745,8 @@
           "en": "Kaifeng – Jiangning"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3467,35 +3763,9 @@
             32.06
           ],
           [
-            119.41,
-            32.24
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "wanganshi",
-        "startDate": "1075-01-01",
-        "endDate": "1075-02-01",
-        "order": 6,
-        "segmentType": "advance",
-        "name": {
-          "zh": "江宁府—瓜洲",
-          "en": "Jiangning – Guazhou"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
+            119.45,
+            32.2
+          ],
           [
             119.41,
             32.24
@@ -3509,8 +3779,8 @@
             33.5
           ],
           [
-            115.65,
-            34.41
+            118.25,
+            33.48
           ],
           [
             114.31,
@@ -3520,17 +3790,17 @@
       },
       "properties": {
         "entityId": "wanganshi",
-        "startDate": "1075-02-10",
+        "startDate": "1075-01-01",
         "endDate": "1075-03-01",
-        "order": 7,
+        "order": 6,
         "segmentType": "advance",
         "name": {
-          "zh": "瓜洲—开封府",
-          "en": "Guazhou – Kaifeng"
+          "zh": "江宁府—瓜洲—开封府",
+          "en": "Jiangning – Guazhou – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3547,8 +3817,24 @@
             34.8
           ],
           [
+            115.65,
+            34.41
+          ],
+          [
+            118.25,
+            33.48
+          ],
+          [
+            119.02,
+            33.5
+          ],
+          [
             119.42,
             32.39
+          ],
+          [
+            119.45,
+            32.2
           ],
           [
             118.8,
@@ -3560,15 +3846,15 @@
         "entityId": "wanganshi",
         "startDate": "1076-09-01",
         "endDate": "1076-10-01",
-        "order": 8,
+        "order": 7,
         "segmentType": "advance",
         "name": {
           "zh": "开封府—江宁府",
           "en": "Kaifeng – Jiangning"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3589,7 +3875,7 @@
             28.68
           ],
           [
-            116,
+            116.0,
             29.7
           ],
           [
@@ -3601,6 +3887,14 @@
             32.39
           ],
           [
+            119.02,
+            33.5
+          ],
+          [
+            118.25,
+            33.48
+          ],
+          [
             114.31,
             34.8
           ]
@@ -3608,8 +3902,8 @@
       },
       "properties": {
         "entityId": "zenggong",
-        "startDate": "1056-03-01",
-        "endDate": "1057-03-01",
+        "startDate": "1041-10-01",
+        "endDate": "1042-03-01",
         "order": 1,
         "segmentType": "advance",
         "name": {
@@ -3617,8 +3911,66 @@
           "en": "Nanfeng, Jianchang – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.53,
+            27.22
+          ],
+          [
+            115.86,
+            28.68
+          ],
+          [
+            116.0,
+            29.7
+          ],
+          [
+            118.8,
+            32.06
+          ],
+          [
+            119.42,
+            32.39
+          ],
+          [
+            119.02,
+            33.5
+          ],
+          [
+            118.25,
+            33.48
+          ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "zenggong",
+        "startDate": "1056-10-01",
+        "endDate": "1057-03-01",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "建昌军南丰—开封府",
+          "en": "Nanfeng, Jianchang – Kaifeng"
+        },
+        "description": {
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3639,78 +3991,48 @@
             34.41
           ],
           [
+            118.25,
+            33.48
+          ],
+          [
+            119.02,
+            33.5
+          ],
+          [
             119.42,
             32.39
-          ],
-          [
-            118.8,
-            32.06
-          ],
-          [
-            118.5,
-            31.57
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "zenggong",
-        "startDate": "1060-05-01",
-        "endDate": "1060-06-01",
-        "order": 2,
-        "segmentType": "advance",
-        "name": {
-          "zh": "开封府—太平州当涂",
-          "en": "Kaifeng – Dangtu, Taiping Prefecture"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            118.5,
-            31.57
-          ],
-          [
-            118.8,
-            32.06
           ],
           [
             119.45,
             32.2
           ],
           [
-            120.62,
-            31.3
+            118.5,
+            31.57
+          ],
+          [
+            120.09,
+            30.89
           ],
           [
             120.58,
-            30
+            30.0
           ]
         ]
       },
       "properties": {
         "entityId": "zenggong",
-        "startDate": "1069-04-01",
+        "startDate": "1060-05-01",
         "endDate": "1069-06-01",
         "order": 3,
         "segmentType": "advance",
         "name": {
-          "zh": "太平州当涂—越州",
-          "en": "Dangtu, Taiping Prefecture – Yuezhou"
+          "zh": "开封府—太平州—越州",
+          "en": "Kaifeng – Taiping Prefecture – Yuezhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3724,7 +4046,7 @@
         "coordinates": [
           [
             120.58,
-            30
+            30.0
           ],
           [
             120.62,
@@ -3743,37 +4065,7 @@
             33.5
           ],
           [
-            117,
-            36.67
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "zenggong",
-        "startDate": "1071-04-01",
-        "endDate": "1071-06-01",
-        "order": 4,
-        "segmentType": "advance",
-        "name": {
-          "zh": "越州—齐州",
-          "en": "Yuezhou – Qizhou"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            117,
+            117.0,
             36.67
           ],
           [
@@ -3792,17 +4084,17 @@
       },
       "properties": {
         "entityId": "zenggong",
-        "startDate": "1074-05-01",
+        "startDate": "1071-04-01",
         "endDate": "1074-06-01",
-        "order": 5,
+        "order": 4,
         "segmentType": "advance",
         "name": {
-          "zh": "齐州—襄州",
-          "en": "Qizhou – Xiangzhou"
+          "zh": "越州—齐州—襄州",
+          "en": "Yuezhou – Qizhou – Xiangzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3823,39 +4115,9 @@
             30.33
           ],
           [
-            116,
-            29.7
+            114.31,
+            30.59
           ],
-          [
-            115.86,
-            28.68
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "zenggong",
-        "startDate": "1077-05-01",
-        "endDate": "1077-06-01",
-        "order": 6,
-        "segmentType": "advance",
-        "name": {
-          "zh": "襄州—洪州",
-          "en": "Xiangzhou – Hongzhou"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
           [
             115.86,
             28.68
@@ -3865,6 +4127,10 @@
             27.95
           ],
           [
+            118.32,
+            27.03
+          ],
+          [
             119.3,
             26.08
           ]
@@ -3872,17 +4138,17 @@
       },
       "properties": {
         "entityId": "zenggong",
-        "startDate": "1079-05-01",
+        "startDate": "1077-05-01",
         "endDate": "1079-06-01",
-        "order": 7,
+        "order": 5,
         "segmentType": "advance",
         "name": {
-          "zh": "洪州—福州",
-          "en": "Hongzhou – Fuzhou"
+          "zh": "襄州—洪州—福州",
+          "en": "Xiangzhou – Hongzhou – Fuzhou"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3900,7 +4166,7 @@
           ],
           [
             120.7,
-            28
+            28.0
           ],
           [
             121.42,
@@ -3909,44 +4175,10 @@
           [
             121.55,
             29.87
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "zenggong",
-        "startDate": "1080-09-01",
-        "endDate": "1080-10-01",
-        "order": 8,
-        "segmentType": "advance",
-        "name": {
-          "zh": "福州—明州",
-          "en": "Fuzhou – Mingzhou"
-        },
-        "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            121.55,
-            29.87
           ],
           [
             120.16,
             30.27
-          ],
-          [
-            120.62,
-            31.3
           ],
           [
             119.45,
@@ -3957,8 +4189,16 @@
             32.39
           ],
           [
-            115.65,
-            34.41
+            119.02,
+            33.5
+          ],
+          [
+            118.25,
+            33.48
+          ],
+          [
+            115.78,
+            33.84
           ],
           [
             114.31,
@@ -3968,17 +4208,17 @@
       },
       "properties": {
         "entityId": "zenggong",
-        "startDate": "1082-02-01",
-        "endDate": "1082-04-01",
-        "order": 9,
+        "startDate": "1080-02-01",
+        "endDate": "1082-03-01",
+        "order": 6,
         "segmentType": "advance",
         "name": {
-          "zh": "明州—开封府",
-          "en": "Mingzhou – Kaifeng"
+          "zh": "福州—明州—亳州—开封府",
+          "en": "Fuzhou – Mingzhou – Bozhou – Kaifeng"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
@@ -3993,6 +4233,26 @@
           [
             114.31,
             34.8
+          ],
+          [
+            115.65,
+            34.41
+          ],
+          [
+            118.25,
+            33.48
+          ],
+          [
+            119.02,
+            33.5
+          ],
+          [
+            119.42,
+            32.39
+          ],
+          [
+            119.45,
+            32.2
           ],
           [
             118.8,
@@ -4004,15 +4264,15 @@
         "entityId": "zenggong",
         "startDate": "1082-04-01",
         "endDate": "1083-04-30",
-        "order": 10,
+        "order": 7,
         "segmentType": "advance",
         "name": {
           "zh": "开封府—江宁府",
           "en": "Kaifeng – Jiangning"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "示意简化路线，只表示行旅方向，不代表实际驿路。",
+          "en": "Illustrative simplified route showing direction of travel only."
         },
         "extensions": {
           "precision": "schematic"
