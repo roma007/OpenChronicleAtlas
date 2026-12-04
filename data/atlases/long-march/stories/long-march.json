@@ -138,7 +138,16 @@
         {
           "id": "s03",
           "eventIds": [
-            "xiangjiang-1934-11"
+            "xiangjiang-1934-11",
+            "ferry-pingshan-1934-11",
+            "ferry-daping-1934-11",
+            "ferry-jieshou-1934-11",
+            "ferry-fenghuangzui-1934-11",
+            "xinxu-defense-1934-11",
+            "jiaoshanpu-defense-1934-11",
+            "guanghuapu-defense-1934-11",
+            "red34-rearguard-1934-11",
+            "red18-regiment-defense-1934-11"
           ],
           "atlasTime": "1934-11-27",
           "text": {
@@ -150,21 +159,31 @@
             "cues": [
               {
                 "atMs": 0,
-                "eventId": "xiangjiang-1934-11",
-                "zoom": 8
+                "eventId": "ferry-jieshou-1934-11",
+                "zoom": 9
               },
               {
-                "atMs": 12000,
+                "atMs": 8000,
                 "eventId": "xinxu-defense-1934-11",
                 "zoom": 9
               },
               {
-                "atMs": 24000,
+                "atMs": 16000,
                 "eventId": "jiaoshanpu-defense-1934-11",
                 "zoom": 9
               },
               {
-                "atMs": 32000,
+                "atMs": 24000,
+                "eventId": "guanghuapu-defense-1934-11",
+                "zoom": 9
+              },
+              {
+                "atMs": 30000,
+                "eventId": "ferry-fenghuangzui-1934-11",
+                "zoom": 9
+              },
+              {
+                "atMs": 34000,
                 "eventId": "xiangjiang-1934-11",
                 "zoom": 8
               }
@@ -579,7 +598,13 @@
         {
           "id": "s13",
           "eventIds": [
-            "jinsha-1935-05"
+            "jinsha-1935-05",
+            "jinsha-campaign-1935-05",
+            "ferry-jiaopingdu-1935-05",
+            "ferry-longjie-1935-05",
+            "ferry-hongmendu-1935-05",
+            "ferry-shujudu-1935-05",
+            "shibanhe-defense-1935-05"
           ],
           "atlasTime": "1935-05-03",
           "text": {
@@ -587,22 +612,27 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 7,
+            "zoom": 8,
             "cues": [
               {
                 "atMs": 0,
-                "eventId": "jinsha-1935-05",
-                "zoom": 8
+                "eventId": "ferry-jiaopingdu-1935-05",
+                "zoom": 9
               },
               {
-                "atMs": 12000,
+                "atMs": 9000,
                 "eventId": "shibanhe-defense-1935-05",
                 "zoom": 9
               },
               {
-                "atMs": 24000,
-                "eventId": "jinsha-1935-05",
-                "zoom": 7
+                "atMs": 18000,
+                "eventId": "ferry-longjie-1935-05",
+                "zoom": 8
+              },
+              {
+                "atMs": 26000,
+                "eventId": "ferry-shujudu-1935-05",
+                "zoom": 8
               }
             ]
           },
@@ -679,7 +709,10 @@
         {
           "id": "s16",
           "eventIds": [
-            "luding-1935-05"
+            "luding-1935-05",
+            "hualinping-1935-05",
+            "feiyueling-1935-05",
+            "luding-meeting-1935-05"
           ],
           "atlasTime": "1935-05-29",
           "text": {
@@ -687,10 +720,20 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 8,
+            "zoom": 10,
             "cues": [
               {
                 "atMs": 0,
+                "eventId": "hualinping-1935-05",
+                "zoom": 9
+              },
+              {
+                "atMs": 8000,
+                "eventId": "feiyueling-1935-05",
+                "zoom": 9
+              },
+              {
+                "atMs": 16000,
                 "eventId": "luding-1935-05",
                 "zoom": 10
               }
@@ -779,6 +822,7 @@
           "id": "s19",
           "eventIds": [
             "maoergai-1935-08",
+            "caodi-start-1935-08",
             "caodi-1935-08",
             "baozuo-1935-08"
           ],
@@ -788,7 +832,7 @@
           },
           "camera": {
             "mode": "event",
-            "zoom": 6,
+            "zoom": 8,
             "cues": [
               {
                 "atMs": 0,
@@ -796,12 +840,17 @@
                 "zoom": 8
               },
               {
-                "atMs": 12000,
+                "atMs": 10000,
+                "eventId": "caodi-start-1935-08",
+                "zoom": 7
+              },
+              {
+                "atMs": 18000,
                 "eventId": "caodi-1935-08",
                 "zoom": 7
               },
               {
-                "atMs": 24000,
+                "atMs": 26000,
                 "eventId": "baozuo-1935-08",
                 "zoom": 8
               }
