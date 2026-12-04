@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
 # OpenChronicle Atlas 提交前铁律执行者（AGENTS.md 第 1 节）
 #
-# 做五件事：
+# 做六件事：
 #   1. 版本文件有未暂存改动时拒绝提交（避免自增覆盖你正在写的内容）
-#   2. 未升版则自动 pnpm version:bump（已手动升版或 amend 时跳过）
-#   3. pnpm check:versions，版本/构建号不一致直接拒绝
-#   4. 本次提交没有暂存 CHANGELOG.md 时拒绝
+#   2. 本次提交没有暂存 CHANGELOG.md 时拒绝
+#   3. 判断是否影响安装包：只有 apps/mobile、apps/desktop、packages/shared 等才升 1.0.X；
+#      数据 / Web / 文档 / 脚本提交不升代码版本（scripts/version-scope.ts）
+#   4. pnpm check:versions，版本/构建号不一致直接拒绝
 #   5. 改动的专题路线必须过 pnpm check:heads（无来由线头 / 无后续线尾）
+#   6. 跨项目请求只提示、不阻塞
 #
 # 启用：pnpm install（prepare 脚本）或 git config core.hooksPath .githooks
 set -euo pipefail
@@ -74,14 +76,33 @@ fi
 head_version="$(read_version 'HEAD:')"
 index_version="$(read_version ':')"
 
-# 3. 已手动升版（含 amend）就不再自增
+# 3. 判断本次提交是否影响安装包，只对影响安装包的提交升代码版本。
+#    数据 / Web / 文档 / 脚本提交不升 1.0.X，只更新 dataVersion。
+scope="$(pnpm -s tsx scripts/version-scope.ts)"
+echo "  版本范围：${scope}"
+
 if [ "${SKIP_VERSION_BUMP:-0}" = "1" ]; then
   echo "↷ SKIP_VERSION_BUMP=1，跳过自增（amend / 补提交）"
-elif [ -n "$index_version" ] && [ "$head_version" != "$index_version" ]; then
-  echo "↷ 已升版：${head_version:-<无>} → ${index_version}，跳过自增"
+elif [ "$scope" = "bump" ]; then
+  if [ -n "$index_version" ] && [ "$head_version" != "$index_version" ]; then
+    echo "↷ 已升版：${head_version:-<无>} → ${index_version}，跳过自增"
+  else
+    pnpm -s version:bump
+    git add "${TRACKED_VERSION_FILES[@]}"
+  fi
 else
-  pnpm -s version:bump
-  git add "${TRACKED_VERSION_FILES[@]}"
+  if [ -n "$index_version" ] && [ "$head_version" != "$index_version" ]; then
+    if [ "${ALLOW_VERSION_BUMP:-0}" = "1" ]; then
+      echo "↷ ALLOW_VERSION_BUMP=1，允许不涉及安装包的提交手动升版"
+    else
+      echo "❌ 本次提交不涉及安装包代码，不应升代码版本（${head_version:-<无>} → ${index_version}）。" >&2
+      echo "   数据 / Web / 文档 / 脚本提交只更新 dataVersion，不升 1.0.X。" >&2
+      echo "   确需升版时：ALLOW_VERSION_BUMP=1 git commit ..." >&2
+      exit 1
+    fi
+  else
+    echo "↷ 本次提交不涉及安装包代码，不升代码版本"
+  fi
 fi
 
 # 4. 版本与构建号必须全局一致，且构建号必须由版本推导

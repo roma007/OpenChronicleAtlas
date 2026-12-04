@@ -4,6 +4,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    # 纯数据 / Web / 文档提交不改变安装包代码，不构建 APK/AAB。
+    paths-ignore:
+      - 'data/**'
+      - 'apps/web/**'
+      - 'docs/**'
+      - '**/*.md'
 
 permissions:
   contents: read

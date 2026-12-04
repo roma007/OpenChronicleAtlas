@@ -137,6 +137,7 @@ else
   EVENTS="$(python3 -c "import json;print(len(json.load(open('apps/web/dist/data/atlases/search-index.json'))['entries']))" 2>/dev/null ||
             python3 -c "import json;print(len(json.load(open('data/atlases/search-index.json'))['entries']))")"
   VERSION="$(node -p "require('./package.json').version")"
+  DATA_VERSION="$(node -p "require('./data/atlases/index.json').dataVersion || ''")"
   COMMIT="$(git rev-parse HEAD)"
   NOW="$(date '+%Y-%m-%dT%H:%M:%S%z')"
 
@@ -145,12 +146,12 @@ else
   "project": "atlas",
   "updatedAt": "$NOW",
   "updatedBy": "atlas-ai",
-  "release": { "version": "$VERSION", "commit": "$COMMIT" },
+  "release": { "version": "$VERSION", "commit": "$COMMIT", "dataVersion": "$DATA_VERSION" },
   "verify": { "indexMd5": "$INDEX_MD5", "events": $EVENTS }
 }
 JSON
-  ssh -o BatchMode=yes "$HOST" "echo '$NOW [atlas]  deploy  | atlas $VERSION -> /srv/atlas | $EVENTS events | self-check ok' >> /srv/ops/journal/\$(date +%Y-%m).log"
-  echo "  已登记 state/atlas.json（$VERSION / $EVENTS events）并写入 journal"
+  ssh -o BatchMode=yes "$HOST" "echo '$NOW [atlas]  deploy  | atlas $VERSION ($DATA_VERSION) -> /srv/atlas | $EVENTS events | self-check ok' >> /srv/ops/journal/\$(date +%Y-%m).log"
+  echo "  已登记 state/atlas.json（$VERSION / $DATA_VERSION / $EVENTS events）并写入 journal"
 fi
 
 echo
