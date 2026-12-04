@@ -23,6 +23,7 @@ const CATEGORY_LABELS: Record<string, CategoryLabel> = {
   宗教: { zh: '宗教', en: 'Religion' },
   求法: { zh: '求法', en: 'Pilgrimage' },
   出生: { zh: '出生', en: 'Birth' },
+  家庭: { zh: '家庭', en: 'Family' },
   科举: { zh: '科举', en: 'Examination' },
   仕宦: { zh: '仕宦', en: 'Official career' },
   贬谪: { zh: '贬谪', en: 'Exile' },
