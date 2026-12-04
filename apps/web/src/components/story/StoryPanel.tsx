@@ -1,4 +1,5 @@
 import {
+  formatDate,
   parseDateString,
   resolveLocalized,
   storyFileSchema,
@@ -41,7 +42,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const requestView = useAtlasStore((state) => state.requestView);
   const selectEvent = useAtlasStore((state) => state.selectEvent);
   const setBubbleEvent = useAtlasStore((state) => state.setBubbleEvent);
-  const { locale, t } = useI18n();
+  const { locale, t, dateLocale } = useI18n();
 
   const [story, setStory] = useState<StoryFile | null>(null);
   const [loading, setLoading] = useState(true);
@@ -50,6 +51,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const [playing, setPlaying] = useState(false);
   const [progress, setProgress] = useState(0);
   const [duration, setDuration] = useState(0);
+  const [displayTime, setDisplayTime] = useState(0);
   const [speed, setSpeed] = useState<number>(1);
   const audioRef = useRef<HTMLAudioElement>(null);
   const playAfterLoadRef = useRef(false);
@@ -105,7 +107,9 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       pause();
       selectEvent(null);
       setBubbleEvent(null);
-      setCurrentTime(parseDateString(segment.atlasTime));
+      const time = parseDateString(segment.atlasTime);
+      setCurrentTime(time);
+      setDisplayTime(time);
 
       const event = dataset?.eventsById.get(segment.eventIds[0] ?? '');
       if (event) {
@@ -209,7 +213,9 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       const start = parseDateString(animation.startDate);
       const end = parseDateString(animation.endDate);
       const ratio = Math.min(1, Math.max(0, audio.currentTime / audio.duration));
-      setCurrentTime(start + (end - start) * ratio);
+      const next = start + (end - start) * ratio;
+      setCurrentTime(next);
+      setDisplayTime(next);
     }
   };
 
@@ -232,7 +238,9 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     if (animation && Number.isFinite(audio.duration) && audio.duration > 0) {
       const start = parseDateString(animation.startDate);
       const end = parseDateString(animation.endDate);
-      setCurrentTime(start + (end - start) * (value / audio.duration));
+      const next = start + (end - start) * (value / audio.duration);
+      setCurrentTime(next);
+      setDisplayTime(next);
     }
   };
 
@@ -389,7 +397,9 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       <div className="mt-2 max-h-[22vh] overflow-y-auto rounded-xl bg-ink/[0.03] px-3 py-2">
         <p className="text-sm leading-6 text-ink">{caption}</p>
         <p className="mt-1 text-[10px] tabular-nums text-ink-soft/60">
-          {current?.segment.atlasTime}
+          {displayTime
+            ? formatDate(displayTime, dateLocale, 'day')
+            : current?.segment.atlasTime}
           {event?.location.place
             ? ` · ${resolveLocalized(event.location.place, locale)}`
             : ''}

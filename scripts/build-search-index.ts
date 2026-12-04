@@ -29,18 +29,42 @@ const ids = fs
 
 const dataSource = new FsDataSource();
 const datasets = await Promise.all(
-  ids.map((id) => loadAtlas(path.join(root, id, 'manifest.json'), { dataSource })),
+  ids.map(async (id) => ({
+    id,
+    dataset: await loadAtlas(path.join(root, id, 'manifest.json'), { dataSource }),
+  })),
 );
+
+/** 故事与音频也是数据：改动后必须让 dataVersion 变化，客户端才会提示更新。 */
+function sha256File(file: string): string {
+  return createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+}
+
+function assetDigests(dir: string): Array<{ name: string; sha256: string }> {
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir, { withFileTypes: true })
+    .filter((entry) => entry.isFile())
+    .map((entry) => ({
+      name: entry.name,
+      sha256: sha256File(path.join(dir, entry.name)),
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name));
+}
+
 const fingerprint = createHash('sha256')
   .update(
     JSON.stringify(
-      datasets.map((dataset) => ({
+      datasets.map(({ id, dataset }) => ({
+        id,
         manifest: dataset.manifest,
         routes: dataset.routes,
         events: dataset.events,
         territories: dataset.territories,
         regions: dataset.regions,
         regionIndex: dataset.regionIndex,
+        stories: assetDigests(path.join(root, id, 'stories')),
+        audio: assetDigests(path.join(root, id, 'audio')),
       })),
     ),
   )
@@ -48,13 +72,16 @@ const fingerprint = createHash('sha256')
   .slice(0, 12);
 
 const latestUpdatedAt = datasets
-  .map((dataset) => dataset.manifest.updatedAt ?? '')
+  .map(({ dataset }) => dataset.manifest.updatedAt ?? '')
   .sort()
   .at(-1);
 const dataVersion = `${latestUpdatedAt || new Date().toISOString().slice(0, 10)}-${fingerprint}`;
 
 const provider = await loadPinyinProvider();
-const index = buildSearchIndex(datasets, provider);
+const index = buildSearchIndex(
+  datasets.map(({ dataset }) => dataset),
+  provider,
+);
 const output = {
   schemaVersion: '1.0.0',
   generatedAt: new Date().toISOString(),
