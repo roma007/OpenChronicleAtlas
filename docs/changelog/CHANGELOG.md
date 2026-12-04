@@ -31,7 +31,7 @@
 ### Changed
 - 新增事件类别「家庭」中英标签（`packages/shared/src/i18n/categories.ts`），用于婚姻与亲属逝世。
 
-## [v1.0.312] - 2026-12-04
+## [v1.0.313] - 2026-12-04
 
 ### Added
 - `scripts/capture-website-screenshots.mjs`（`pnpm capture:site`）：按官网产品页资源尺寸
