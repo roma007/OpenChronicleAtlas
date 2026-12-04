@@ -3,6 +3,14 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.310] - 2026-12-04
+
+### Changed
+- 新增 `docs/conversations/2026-12-04-修复Android构建并发布APK.md`：记录 Android 构建失败
+  的真实原因（4 ABI 全编导致 runner 被回收）、v1.0.307–309 的三步修复与验证结果。
+- 官网下载中心四个安装包统一为 1.0.309（含首个可用 Android APK），并在产品页恢复
+  版本 / 日期 / 大小 / SHA-256 与安装提示的展示。
+
 ## [v1.0.309] - 2026-12-04
 
 ### Fixed
