@@ -31,6 +31,17 @@
 ### Changed
 - 新增事件类别「家庭」中英标签（`packages/shared/src/i18n/categories.ts`），用于婚姻与亲属逝世。
 
+## [v1.0.312] - 2026-12-04
+
+### Added
+- `scripts/capture-website-screenshots.mjs`（`pnpm capture:site`）：按官网产品页资源尺寸
+  （iPhone 440×956@3 / iPad 1032×1376@2）抓 6 张截图，Playwright 驱动系统 Edge，不额外下载浏览器。
+
+### Fixed
+- 官网「史迹时空」产品页截图替换为当前版本：旧图是 2026-11-13 的，标题还是「史迹 · 时空地图」、
+  副标题含已删句子、标注「数据契约 v1.1.0 / 地图服务 · 高德」、写着「10 个专题」、封面还是程序绘制版。
+  新图为 14 个专题 + AI 封面 + 新的地图与检索界面。
+
 ## [v1.0.311] - 2026-12-04
 
 ### Changed
