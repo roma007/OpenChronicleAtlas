@@ -1406,6 +1406,56 @@
           "en": "Shaanxi Army from Xunyi"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.71,
+            25.05
+          ],
+          [
+            103.8,
+            25.5
+          ],
+          [
+            104.47,
+            25.7
+          ],
+          [
+            105.93,
+            26.25
+          ],
+          [
+            106.63,
+            26.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-yunnan-army",
+        "startDate": "1935-04-02",
+        "endDate": "1935-04-09",
+        "order": 106,
+        "segmentType": "advance",
+        "name": {
+          "zh": "滇军孙渡纵队驰援贵阳",
+          "en": "Sun Du’s Yunnan column to Guiyang"
+        },
+        "description": {
+          "zh": "蒋介石急调滇军孙渡纵队自云南东进贵阳“保驾”，红军趁隙从贵阳、龙里间西进云南。路线为示意，具体行军路线待史料校订。",
+          "en": "Chiang Kai-shek summoned Sun Du’s Yunnan column eastward to Guiyang; the Red Army used the opening to move west through the Guiyang–Longli gap. The route is schematic and awaits historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "滇军 孙渡纵队",
+          "en": "Yunnan column under Sun Du"
+        }
+      }
     }
   ]
 }

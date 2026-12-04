@@ -2306,6 +2306,120 @@
           "en": "Red Army at Chashanguan"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.54,
+            27.26
+          ],
+          [
+            106.54,
+            27.3
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-03-29",
+        "endDate": "1935-04-01",
+        "order": 106,
+        "segmentType": "advance",
+        "name": {
+          "zh": "江口渡口强渡",
+          "en": "Wu River crossing"
+        },
+        "description": {
+          "zh": "中央红军南渡乌江的渡口强渡段。渡口位置为示意，三个渡口待分别落位。",
+          "en": "Assault crossing of the Wu River during the southern crossing. The ferry positions are schematic; the three ferries await separate placement."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 江口渡口",
+          "en": "Red Army Wu River crossing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.58,
+            27.25
+          ],
+          [
+            106.58,
+            27.29
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-03-29",
+        "endDate": "1935-04-01",
+        "order": 107,
+        "segmentType": "advance",
+        "name": {
+          "zh": "大塘渡口强渡",
+          "en": "Wu River crossing"
+        },
+        "description": {
+          "zh": "中央红军南渡乌江的渡口强渡段。渡口位置为示意，三个渡口待分别落位。",
+          "en": "Assault crossing of the Wu River during the southern crossing. The ferry positions are schematic; the three ferries await separate placement."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 大塘渡口",
+          "en": "Red Army Wu River crossing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.6,
+            27.240000000000002
+          ],
+          [
+            106.6,
+            27.28
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-03-29",
+        "endDate": "1935-04-01",
+        "order": 108,
+        "segmentType": "advance",
+        "name": {
+          "zh": "梯子岩渡口强渡",
+          "en": "Wu River crossing"
+        },
+        "description": {
+          "zh": "中央红军南渡乌江的渡口强渡段。渡口位置为示意，三个渡口待分别落位。",
+          "en": "Assault crossing of the Wu River during the southern crossing. The ferry positions are schematic; the three ferries await separate placement."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 梯子岩渡口",
+          "en": "Red Army Wu River crossing"
+        }
+      }
     }
   ]
 }

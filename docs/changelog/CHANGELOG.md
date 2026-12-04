@@ -79,6 +79,21 @@
 - **语音讲解首点播放静默失败**：音频元数据尚未加载时点击播放会没有反应；
   现在先记录播放意图，`loadedmetadata` 后自动开始播放。
 
+## [工程与文档] 2026-12-04
+
+### Added
+- 新增 `docs/releases/huawei-appgallery.md`：华为 AppGallery 上架清单、APK 校验、审核备注与驳回处理。
+- 新增 `docs/conversations/2026-12-04-华为上架准备与签名切换.md`。
+- 新增 `apps/web/public/privacy.html`：静态隐私政策页，供华为等商店抓取与展示。
+
+### Changed
+- 华为上架签名切换为 `~/keystores/atlas-release.keystore`（与 APP 备案 `粤ICP备2026058093号-3A` 的证书 MD5 `1EA94E…` 一致）；
+  同步更新 `~/.openchronicle/atlas-keystore.properties` 与 GitHub Actions Android 签名 Secrets。
+- 高德 Android Key `atlas-store` 已创建并绑定新 SHA1 `C0053B…`；旧 `atlas-android` Key 保留给旧 APK。
+- 华为 AppGallery 应用已创建：APP ID `120126109`，应用名「史迹时空」，分类「应用 / 教育 / 学习」，仅手机。
+- `docs/releases/store-metadata.md` 更新为 14 专题 / 2661 事件 / 1387 路线、`1.0.316`、备案号与新签名。
+- 说明：旧官网 APK（1.0.309，旧签名）不能覆盖升级；新包需在官网说明「卸载旧版后重装」。
+
 ## [v1.0.316] 2026-12-04
 
 ### Added

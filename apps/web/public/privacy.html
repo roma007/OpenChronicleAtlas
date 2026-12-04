@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5efe2" />
+    <title>隐私政策 · 史迹时空</title>
+    <meta
+      name="description"
+      content="史迹时空隐私政策：收集范围、高德地图 SDK 披露、权限说明、数据保留与联系方式。"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #2b2118;
+        --soft: #5b5148;
+        --paper: #f5efe2;
+        --line: #d9cdb8;
+        --accent: #8c2f1f;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: system-ui, -apple-system, "PingFang SC", "Noto Sans SC", sans-serif;
+        line-height: 1.85;
+      }
+      main {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 48px 24px 72px;
+      }
+      h1 { font-size: 34px; line-height: 1.25; margin: 0 0 8px; }
+      h2 { font-size: 19px; margin: 32px 0 8px; }
+      p, li { color: var(--soft); font-size: 15px; }
+      .meta { color: var(--soft); font-size: 13px; margin: 0 0 24px; }
+      .kicker {
+        color: var(--accent);
+        font-size: 11px;
+        letter-spacing: 0.24em;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+      hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+      a { color: var(--accent); }
+      footer { margin-top: 40px; font-size: 12px; color: var(--soft); }
+      code { font-size: 0.92em; }
+      ul { padding-left: 1.2em; }
+      @media (max-width: 520px) {
+        main { padding: 28px 18px 48px; }
+        h1 { font-size: 28px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="kicker">OPENCHRONICLE ATLAS</div>
+      <h1>史迹时空隐私政策</h1>
+      <p class="meta">更新日期：2026-12-04 · 适用版本：Android / iOS / 网页版 / 桌面端</p>
+
+      <p>
+        本政策说明「史迹时空」（OpenChronicle Atlas，以下简称“本应用”）如何处理与你有关的信息。
+        本应用不要求注册账号，不收集姓名、手机号、邮箱、通讯录、照片等个人身份信息。
+      </p>
+
+      <h2>1. 我们收集什么</h2>
+      <p>
+        本应用不要求注册账号，不收集姓名、手机号、邮箱、通讯录、照片等个人身份信息。
+        服务器访问日志可能包含 IP 地址，见第五节。专题数据为静态历史资料，不含用户个人信息。
+      </p>
+
+      <h2>2. 高德地图 SDK 与 JS API</h2>
+      <p>
+        本应用使用高德地图 SDK（移动端）与高德地图 JS API（网页版、桌面端）提供地图展示服务。
+        高德开放平台的运营主体为北京高德图强科技有限公司（以其最新隐私政策为准）。
+      </p>
+      <p>
+        为提供地图渲染、服务鉴权、网络判断、故障诊断与服务统计，高德可能收集设备品牌与型号、
+        操作系统、应用名与版本、屏幕分辨率、运营商、传感器信息、设备信号强度、网络类型、
+        Wi-Fi 状态与 IP 地址等信息；在开发者启用时，还可能收集 OAID（Android）或 IDFA（iOS）。
+        高德是独立的个人信息处理者，具体处理规则见其隐私政策：
+        <a href="https://lbs.amap.com/pages/privacy/" rel="noopener noreferrer"
+          >https://lbs.amap.com/pages/privacy/</a
+        >。
+      </p>
+      <p>
+        本版本不申请系统定位权限，也不会主动调用定位接口。iOS 端因高德 SDK 链接系统定位库，
+        Info.plist 保留了定位用途说明，但应用不会请求或使用定位权限。
+      </p>
+
+      <h2>3. 权限说明</h2>
+      <p>Android 端仅声明以下权限：</p>
+      <ul>
+        <li>网络访问（INTERNET）：加载专题数据、搜索索引与地图瓦片。</li>
+        <li>
+          网络状态 / Wi-Fi 状态（ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE）：
+          判断网络可用性，供高德地图服务使用。
+        </li>
+      </ul>
+      <p>
+        本应用所有平台（Android、iOS、网页版与桌面端）均不申请定位、通讯录、相册、麦克风、
+        摄像头等权限。
+      </p>
+
+      <h2>4. 分享链接</h2>
+      <p>
+        分享链接可能包含专题、时间点、事件、语言、筛选条件、图层开关、路线与地图视野参数，
+        不包含姓名、账号、设备标识等个人信息。我们不进行广告或用户画像统计；服务器访问日志见下一节。
+      </p>
+
+      <h2>5. 服务器访问日志</h2>
+      <p>
+        为保障服务安全、排查故障并满足备案要求，服务器会记录访问日志，可能包含 IP 地址、
+        访问时间、请求地址与状态、来源页面（Referer）、浏览器/设备标识（User-Agent）及请求耗时。
+        日志仅用于安全防护、故障排查与法定留存，不用于广告、用户画像或出售。
+        当前保留期限约为 200 天，到期后按日志轮转策略删除。
+      </p>
+
+      <h2>6. 数据存储与第三方</h2>
+      <p>
+        三端的专题数据均从 <code>https://atlas.openapp.asia</code> 加载，需要保持网络连接，
+        不提供离线浏览，也不会在本机缓存专题内容。应用只在本机保存语言、底图、地图视角等偏好，
+        不缓存专题数据、封面或地图瓦片；这些内容不会上传到我们的服务器，卸载应用或清除浏览器数据会删除。
+        地图瓦片由高德联网提供；WGS-84 到 GCJ-02 的坐标转换在本地完成。
+      </p>
+      <p>
+        除高德地图 SDK / JS API 外，本应用不集成广告、统计或用户画像类第三方 SDK。
+        除高德按其隐私政策独立处理，以及法律法规另有要求外，我们不会出售、出租或向第三方提供你的个人信息。
+      </p>
+
+      <h2>7. AI 生成内容</h2>
+      <p>
+        本应用不提供用户可触发的生成式 AI 功能。部分专题封面为 AI 生成的示意插画，
+        不是史实图像；应用内保留生成标识与说明，封面仅用于专题入口展示。
+        部分专题文本由 AI 辅助起草，并经人工校订。
+      </p>
+
+      <h2>8. 未成年人</h2>
+      <p>本应用不针对未成年人设计，不会有意收集未成年人的个人信息。</p>
+
+      <h2>9. 数据保留与你的权利</h2>
+      <ul>
+        <li>本机偏好：通过卸载应用或清除浏览器数据删除；不提供应用内缓存清理入口。</li>
+        <li>服务器访问日志：按上一节所述期限保留。</li>
+      </ul>
+      <p>
+        你可以通过下方邮箱联系我们，请求查询、更正或删除与你相关的信息，或撤回同意。
+        我们会在合理期限内处理。高德地图 SDK / JS API 处理的信息，请同时参照高德隐私政策向其提出请求。
+      </p>
+
+      <h2>10. 政策更新</h2>
+      <p>
+        本政策更新时会同步修改本页顶部的更新日期；涉及收集范围变化的重大变更，
+        会在本页与应用内隐私政策中说明。
+      </p>
+
+      <h2>11. 联系我们</h2>
+      <p>
+        如对本政策有疑问，可访问官方网站
+        <a href="https://www.openapp.asia" rel="noopener noreferrer">https://www.openapp.asia</a>，
+        或发送邮件至
+        <a href="mailto:mengfeng007@hotmail.com">mengfeng007@hotmail.com</a>。
+      </p>
+
+      <hr />
+      <footer>
+        <p>史迹时空（OpenChronicle Atlas）· 粤ICP备2026058093号-2 / APP 备案号 粤ICP备2026058093号-3A</p>
+        <p>
+          高德地图开放平台隐私权政策：
+          <a href="https://lbs.amap.com/pages/privacy/" rel="noopener noreferrer">lbs.amap.com/pages/privacy</a>
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

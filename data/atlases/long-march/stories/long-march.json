@@ -471,18 +471,17 @@
       },
       "segments": [
         {
-          "id": "s12",
+          "id": "s12a",
           "eventIds": [
-            "south-wujiang-1935-03",
-            "guiyang-feint-1935-04"
+            "south-wujiang-1935-03"
           ],
           "atlasTime": "1935-03-29",
           "text": {
-            "zh": "一九三五年三月二十九日，红一军团先遣部队进到金沙后山乌江边，红三团袭击江口、大塘、梯子岩渡口，工兵连夜架浮桥。三十日到三十一日，红一、红三军团和军委纵队先后渡江；四月一日，红五军团渡江完毕。红军主力全部进入息烽境内，把国民党军主力甩在乌江以北。四月二日，红军逼近贵阳，佯攻龙里。蒋介石急调滇军孙渡纵队星夜赴贵阳。四月八日到九日，红军从贵阳、龙里之间的狭窄地段穿过湘黔公路，向西进入云南。"
+            "zh": "一九三五年三月二十九日，红一军团先遣部队进到金沙后山乌江边，红三团袭击江口、大塘、梯子岩渡口，工兵连夜架浮桥。三十日到三十一日，红一、红三军团和军委纵队先后渡江；四月一日，红五军团渡江完毕。红军主力全部进入息烽境内，把国民党军主力甩在乌江以北。"
           },
           "camera": {
             "mode": "event",
-            "zoom": 7,
+            "zoom": 8,
             "cues": [
               {
                 "atMs": 0,
@@ -490,23 +489,71 @@
                 "zoom": 8
               },
               {
-                "atMs": 16000,
-                "eventId": "guiyang-feint-1935-04",
-                "zoom": 7
+                "atMs": 6000,
+                "lng": 106.54,
+                "lat": 27.28,
+                "zoom": 10
               },
               {
-                "atMs": 34000,
-                "eventId": "guiyang-feint-1935-04",
-                "zoom": 8
+                "atMs": 12000,
+                "lng": 106.58,
+                "lat": 27.27,
+                "zoom": 10
+              },
+              {
+                "atMs": 18000,
+                "lng": 106.6,
+                "lat": 27.26,
+                "zoom": 10
               }
             ]
           },
           "routeAnimation": {
             "entityId": "central-red-army",
             "startDate": "1935-03-29",
+            "endDate": "1935-04-01"
+          },
+          "audio": "audio/s12a-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "s12b",
+          "eventIds": [
+            "guiyang-feint-1935-04",
+            "longli-feint-1935-04",
+            "kmt-yunnan-relief-guiyang-1935-04"
+          ],
+          "atlasTime": "1935-04-02",
+          "text": {
+            "zh": "四月二日，红军逼近贵阳，佯攻龙里。蒋介石急调滇军孙渡纵队星夜赴贵阳。四月八日到九日，红军从贵阳、龙里之间的狭窄地段穿过湘黔公路，向西进入云南。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "guiyang-feint-1935-04",
+                "zoom": 8
+              },
+              {
+                "atMs": 5000,
+                "eventId": "kmt-yunnan-relief-guiyang-1935-04",
+                "zoom": 7
+              },
+              {
+                "atMs": 10000,
+                "eventId": "longli-feint-1935-04",
+                "zoom": 9
+              }
+            ]
+          },
+          "routeAnimation": {
+            "entityId": "central-red-army",
+            "startDate": "1935-04-02",
             "endDate": "1935-04-09"
           },
-          "audio": "audio/s12-yunjian.m4a",
+          "audio": "audio/s12b-yunjian.m4a",
           "pauseAfterMs": 900
         },
         {
