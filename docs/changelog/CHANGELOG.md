@@ -3,6 +3,41 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+章节约定：
+
+- `## [v1.0.X]`：影响安装包的客户端代码发布，升代码版本并打 `v1.0.X` tag。
+- `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
+- `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
+
+## [工程与文档] 2026-12-04
+
+### Changed
+- **数据更新与代码版本分离**：`1.0.X` 只表示安装包/客户端代码版本；
+  新增专题、主体、事件、路线等纯数据提交不再升 `1.0.X`，只更新 `dataVersion`。
+- `.githooks/pre-commit` 新增 `scripts/version-scope.ts` 判定：仅
+  `apps/mobile/**`、`apps/desktop/**`、`packages/shared/**` 与根构建配置升版本；
+  `data/**`、`apps/web/**`、`docs/**`、`scripts/**` 等不升版本，手动升版会被拒绝。
+- CI 的 `build-installers.yml` / `build-android.yml` 对纯数据、Web、文档提交加
+  `paths-ignore`，不再构建安装包。
+- `scripts/deploy.sh` 在 `/srv/ops/state/atlas.json` 与 journal 中登记 `dataVersion`。
+- `AGENTS.md` 第 1、2、3、7 节同步新规则；纯数据提交不打 `v1.0.X` tag。
+
+## [v1.0.314] - 2026-12-04
+
+### Fixed
+- 修正 CHANGELOG 版本号重复：截图抓取脚本属 v1.0.313；本次仅文档修正。
+
+## [v1.0.313] - 2026-12-04
+
+### Added
+- `scripts/capture-website-screenshots.mjs`（`pnpm capture:site`）：按官网产品页资源尺寸
+  （iPhone 440×956@3 / iPad 1032×1376@2）抓 6 张截图，Playwright 驱动系统 Edge，不额外下载浏览器。
+
+### Fixed
+- 官网「史迹时空」产品页截图替换为当前版本：旧图是 2026-11-13 的，标题还是「史迹 · 时空地图」、
+  副标题含已删句子、标注「数据契约 v1.1.0 / 地图服务 · 高德」、写着「10 个专题」、封面还是程序绘制版。
+  新图为 14 个专题 + AI 封面 + 新的地图与检索界面。
+
 ## [v1.0.312] - 2026-12-04
 
 ### Added
@@ -30,17 +65,6 @@
 
 ### Changed
 - 新增事件类别「家庭」中英标签（`packages/shared/src/i18n/categories.ts`），用于婚姻与亲属逝世。
-
-## [v1.0.313] - 2026-12-04
-
-### Added
-- `scripts/capture-website-screenshots.mjs`（`pnpm capture:site`）：按官网产品页资源尺寸
-  （iPhone 440×956@3 / iPad 1032×1376@2）抓 6 张截图，Playwright 驱动系统 Edge，不额外下载浏览器。
-
-### Fixed
-- 官网「史迹时空」产品页截图替换为当前版本：旧图是 2026-11-13 的，标题还是「史迹 · 时空地图」、
-  副标题含已删句子、标注「数据契约 v1.1.0 / 地图服务 · 高德」、写着「10 个专题」、封面还是程序绘制版。
-  新图为 14 个专题 + AI 封面 + 新的地图与检索界面。
 
 ## [v1.0.311] - 2026-12-04
 

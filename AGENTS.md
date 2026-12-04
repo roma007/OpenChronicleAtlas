@@ -17,12 +17,27 @@
 > OpenCode 只会加载当前目录的 AGENTS.md。协作不靠人传话，走服务器上的 `/srv/ops/`（见第 8 节）；
 > 需要读对方规约时再主动读 `../OpenQuizGo/AGENTS.md`。
 
-## 1. 版本铁律（由 Git 钩子自动执行）
+## 1. 版本与数据版本铁律（由 Git 钩子自动执行）
 
-> 这一节不依赖人记：`.githooks/pre-commit` 在每次提交时自动完成升版与校验。
+> 这一节不依赖人记：`.githooks/pre-commit` 在每次提交时判断是否需要升代码版本，并执行校验。
 
-1. 版本号格式固定 `1.0.X`，每次提交 `X + 1`。
-2. **不要手动改版本**。钩子会自动执行 `pnpm version:bump`，更新下列位置并暂存：
+`1.0.X` 是**安装包/客户端代码版本**，不是数据版本。数据内容由 `dataVersion` 单独标识；
+纯数据、Web、文档、脚本提交**不升 `1.0.X`**，避免用户被无谓的 APP 更新提示打扰。
+
+1. 只有会影响安装包的提交才升 `1.0.X`，格式固定 `1.0.X`，每次 `X + 1`：
+   - `apps/mobile/**`
+   - `apps/desktop/**`
+   - `packages/shared/**`
+   - 根 `package.json`、`pnpm-lock.yaml`、`pnpm-workspace.yaml`、`tsconfig.base.json`
+   - `patches/**`
+2. 以下改动**不升代码版本**，只更新数据版本或文档：
+   - `data/atlases/**`（新增专题、主体、事件、路线、索引）
+   - `apps/web/**`（Web 直接部署，不需要用户安装新包）
+   - `docs/**`、`README.md`、`AGENTS.md`
+   - `scripts/**`、`.githooks/**`、`.github/**`
+   - 其他不进入安装包的文件
+   钩子检测到此类提交时跳过升版；若手动升了版本会拒绝提交（例外用 `ALLOW_VERSION_BUMP=1`）。
+3. **不要手动改版本**。影响安装包的提交，钩子会自动执行 `pnpm version:bump`，更新下列位置并暂存：
    - 根 `package.json`
    - `apps/web/package.json`
    - `apps/mobile/package.json`
@@ -35,42 +50,47 @@
    - `apps/mobile/app.config.ts`（`version`、`buildNumber`、`versionCode`）
    - 生成的 `apps/mobile/android/app/build.gradle`
    - 生成的 `apps/mobile/ios/app/Info.plist`
-3. 构建号由版本推导，且被 `check:versions` 强校验：`major * 10000 + minor * 100 + patch`。
+4. **数据版本 `dataVersion` 不手改**。数据变更后执行 `pnpm build:search-index`，
+   由脚本按「最近 `manifest.updatedAt` + 全量数据 SHA256」生成，并写回
+   `data/atlases/search-index.json` 与 `data/atlases/index.json`；两者必须一并提交。
+5. 构建号由版本推导，且被 `check:versions` 强校验：`major * 10000 + minor * 100 + patch`。
    - `1.0.0` → `10000`，`1.0.5` → `10005`
    - 构建号领先或落后于版本都会被拒绝提交（防止「构建号 10005、版本 1.0.3」这类漂移）
-4. 每次提交都会执行 `pnpm check:versions`，必须输出 `✅ 版本一致`。
-5. 首次启用（每个新克隆一次）：`pnpm install` 的 `prepare` 会自动设置
+6. 每次提交都会执行 `pnpm check:versions`，必须输出 `✅ 版本一致`。
+7. 首次启用（每个新克隆一次）：`pnpm install` 的 `prepare` 会自动设置
    `core.hooksPath`；没生效时手动 `git config core.hooksPath .githooks` 并确认
    `git config --get core.hooksPath` 输出 `.githooks`。
-6. 需要指定版本（例如构建号已领先、要一次补齐）：`pnpm version:bump 1.0.5`。
+8. 需要指定版本（例如构建号已领先、要一次补齐）：`pnpm version:bump 1.0.5`。
    钩子检测到已升版就不再自增；版本禁止倒退。
-7. 合并 / 变基 / cherry-pick / revert 时钩子自动跳过，不会重复自增。
+9. 合并 / 变基 / cherry-pick / revert 时钩子自动跳过，不会重复自增。
    `git commit --amend` 补提交时加 `SKIP_VERSION_BUMP=1`，否则会再升一版。
-8. 每个提交必须同时暂存 `docs/changelog/CHANGELOG.md`，否则钩子拒绝提交。
-   确属例外用 `ALLOW_NO_CHANGELOG=1 git commit ...`。
-9. 禁止 `git commit --no-verify`。唯一正当场景是钩子本身故障，且必须在同一次提交里修好。
-10. 提交后打 tag 并推送两端：
+10. 每个提交必须同时暂存 `docs/changelog/CHANGELOG.md`，否则钩子拒绝提交。
+    确属例外用 `ALLOW_NO_CHANGELOG=1 git commit ...`。
+11. 禁止 `git commit --no-verify`。唯一正当场景是钩子本身故障，且必须在同一次提交里修好。
+12. 提交后推送两端，并按类型打 tag：
+    - **影响安装包的提交**：打 `v1.0.X`，例如 `v1.0.5`、`v1.0.6`
+    - **纯数据 / Web / 文档提交**：**不要**打 `v1.0.X`；需要追溯时打
+      `data-YYYY-MM-DD-HHMM`（或不打），避免复用已存在的版本 tag
 
     ```bash
     V=$(node -p "require('./package.json').version")
-    git tag -a "v$V" -m "v$V"
+    git tag -a "v$V" -m "v$V"   # 仅安装包代码提交
     ```
-
-    Git tag 使用 `v1.0.X`，例如 `v1.0.5`、`v1.0.6`。
 
 ## 2. 提交铁律
 
 - 提交信息使用 Conventional Commits：`feat:`、`fix:`、`docs:`、`chore:`、`ci:`。
-- 提交必须同时包含版本升级与变更内容，不允许先提交代码再补版本。
+- 影响安装包的提交必须同时包含版本升级与变更内容；数据 / Web / 文档提交不升代码版本，但必须包含 `dataVersion` 或对应文档变更。
 - **提交必须同时更新服务器**：每次 commit 后必须执行 `pnpm release`，完成构建、备份、同步、自检与 `/srv/ops` 登记；只 commit / push 不算完成。发布被跨项目请求或漂移检查硬拦时，先处理或显式 `--ack-open`，不得跳过。
 - 禁止提交任何密钥、证书、`.env.local`、keystore、provisioning profile。
 - 推送同时覆盖 GitHub 与 Gitee；推送后校验两端 `main` 指向同一 commit。
 
 ## 3. 发布铁律
 
-- 版本必须是 `1.0.X`，且移动端 `versionCode` / `buildNumber` 必须递增。
+- 安装包代码发布版本必须是 `1.0.X`；纯数据发布以 `dataVersion` 标识，**不升代码版本**。
+- 移动端 `versionCode` / `buildNumber` 在代码版本升级时递增；纯数据提交保持不变。
 - 上架前必须通过：`pnpm typecheck`、`pnpm lint`、`pnpm check:versions`、`pnpm validate:data`。
-- GitHub Actions 必须产出对应版本的安装包；tag 推送必须生成 GitHub Release。
+- GitHub Actions 只为影响安装包的提交构建安装包；安装包代码 tag 推送必须生成 GitHub Release。
 - 不跳过任何平台的构建；无法签名的平台必须在发布说明中标注原因。
 
 ## 4. 数据铁律
@@ -339,14 +359,18 @@ curl -sI https://atlas.openapp.asia/sw.js | grep -i cache-control               
 
 **自 v1.0.14 起，每次提交都必须跟随一次服务器更新（见第 2 节提交铁律）。** 不再按「用户能不能看出区别」攒发布；只 commit / push 视为未完成。
 
-| 变更类型 | 是否发布 | 说明 |
-| --- | --- | --- |
-| 页面 / 交互 / 文案 / 样式 | ✅ 必须 | 用户可见 |
-| `data/atlases/**`（事件、专题、封面、路线、索引） | ✅ 必须 | 不发则线上内容不更新 |
-| bug 修复、安全修复 | ✅ 必须（安全类立刻发） | |
-| 只改文档、注释、测试 | ✅ 必须 | 按提交铁律，每次提交都发 |
-| 纯重构且行为不变 | ✅ 必须 | 按提交铁律，每次提交都发 |
-| feature 分支、本地实验 | ❌ 不发 | 未合并不发 |
+数据更新与代码版本分离：纯数据提交（新增专题、主体、事件、路线等）**不升 `1.0.X`**，
+只更新 `dataVersion`；Web 仍然要发布，用户端只收到「数据已更新」提示，不会看到 APP 新版本。
+
+| 变更类型 | 是否发布 | 代码版本 | 说明 |
+| --- | --- | --- | --- |
+| 页面 / 交互 / 文案 / 样式（`apps/web/**`） | ✅ 必须 | 不升 | Web 直接部署，不需要用户安装 |
+| `data/atlases/**`（事件、专题、封面、路线、索引） | ✅ 必须 | 不升 | 只更新 `dataVersion` |
+| 移动端 / 桌面端 / `packages/shared/**` | ✅ 必须 | 升 `1.0.X` | 需要新安装包 |
+| bug 修复、安全修复 | ✅ 必须（安全类立刻发） | 按路径判断 | |
+| 只改文档、注释、测试 | ✅ 必须 | 不升 | 按提交铁律，每次提交都发 |
+| 纯重构且行为不变 | ✅ 必须 | 按路径判断 | 按提交铁律，每次提交都发 |
+| feature 分支、本地实验 | ❌ 不发 | 不升 | 未合并不发 |
 
 ### 7.2 发布流程（6 步，可停机为零）
 
@@ -370,9 +394,9 @@ pnpm check:versions            # 必须输出 ✅ 版本一致
 pnpm build:mobile-data
 
 # 2. 先提交，再构建。顺序不能反：
-#    钩子在提交时升版，About 页嵌的是构建那一刻的 package.json version，
+#    钩子只在影响安装包时升 1.0.X；数据提交只更新 dataVersion。
+#    About 页嵌的是构建那一刻的 package.json version；
 #    先构建后提交 = 线上显示旧版本号。
-#    发布后再提交纯文档改动，线上版本会滞后一档（About 显示的是已发布的构建），属正常。
 git add -A && git commit ...
 
 # 3. 构建（本地构建，禁止在服务器构建）
@@ -391,11 +415,11 @@ ssh quizgo 'cat > /srv/ops/state/atlas.json' <<'JSON'
 {
   "project": "atlas",
   "updatedAt": "2026-11-14T18:20:00+08:00",
-  "release": { "version": "1.0.7", "commit": "61e7b9b" },
+  "release": { "version": "1.0.7", "commit": "61e7b9b", "dataVersion": "2026-11-14-abcdef123456" },
   "verify": { "indexMd5": "<md5 apps/web/dist/index.html>", "events": 719 }
 }
 JSON
-ssh quizgo "echo '$(date '+%Y-%m-%dT%H:%M%z') [atlas] deploy | atlas 1.0.7 | 719 events | ok' >> /srv/ops/journal/\$(date +%Y-%m).log"
+ssh quizgo "echo '$(date '+%Y-%m-%dT%H:%M%z') [atlas] deploy | atlas 1.0.7 (2026-11-14-abcdef123456) | 719 events | ok' >> /srv/ops/journal/\$(date +%Y-%m).log"
 ssh quizgo '/srv/ops/bin/status.sh'   # 漂移检测必须全绿
 ```
 

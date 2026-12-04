@@ -4,6 +4,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    # 纯数据 / Web / 文档提交不改变安装包代码，不构建安装包。
+    # 同时改了 apps/mobile、apps/desktop、packages/shared 等路径时仍会触发。
+    paths-ignore:
+      - 'data/**'
+      - 'apps/web/**'
+      - 'docs/**'
+      - '**/*.md'
     tags:
       - 'v*-m*'
 
