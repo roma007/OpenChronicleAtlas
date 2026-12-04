@@ -1,10 +1,10 @@
 import type { Locale } from './locale';
 
 const zh = {
-  'app.title': '史迹 · 时空地图',
+  'app.title': '史迹时空',
   'app.tagline':
     '以地图与时间轴浏览历史专题的路线、事件与时空演变。专题以数据包接入，平台不绑定单一历史叙事。',
-  'app.footer': '史迹 · 时空地图 — M7 示例数据',
+  'app.footer': '史迹时空 — M7 示例数据',
   'app.footerData': '数据为示意初稿，待史料校订',
   'privacy.link': '隐私政策',
   'about.link': '关于',

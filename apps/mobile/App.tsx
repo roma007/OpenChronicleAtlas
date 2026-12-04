@@ -7,7 +7,7 @@ export default function App() {
       <StatusBar style="dark" />
       <View style={styles.container}>
         <Text style={styles.kicker}>OPENCHRONICLE ATLAS</Text>
-        <Text style={styles.title}>史迹 · 时空地图</Text>
+        <Text style={styles.title}>史迹时空</Text>
         <Text style={styles.subtitle}>移动端骨架（M1）</Text>
         <Text style={styles.note}>
           地图、时间轴与事件详情将在 M4 接入高德地图 SDK。{'\n'}

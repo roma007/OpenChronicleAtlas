@@ -128,7 +128,7 @@ jobs:
       - name: Archive .app
         run: |
           cd "apps/desktop/src-tauri/target/${{ matrix.target }}/release/bundle/macos"
-          tar -czf "$RUNNER_TEMP/atlas-macos-${{ matrix.target }}.app.tar.gz" "史迹.app"
+          tar -czf "$RUNNER_TEMP/atlas-macos-${{ matrix.target }}.app.tar.gz" "史迹时空.app"
 
       - uses: actions/upload-artifact@v4
         with:

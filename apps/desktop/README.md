@@ -1,4 +1,4 @@
-# 史迹 · 时空地图 桌面端
+# 史迹时空 桌面端
 
 macOS / Windows 桌面端，使用 [Tauri 2](https://v2.tauri.app/) 复用 `apps/web` 的构建产物。
 
@@ -26,8 +26,8 @@ pnpm --filter @atlas/desktop bundle:win
 
 产物位于 `src-tauri/target/release/bundle/`：
 
-- macOS：`macos/史迹.app`、`dmg/史迹_*.dmg`
-- Windows：`nsis/史迹_*_x64-setup.exe`（NSIS 支持中文；WiX MSI 在中文 productName 下会触发代码页错误）
+- macOS：`macos/史迹时空.app`、`dmg/史迹时空_*.dmg`
+- Windows：`nsis/史迹时空_*_x64-setup.exe`（NSIS 支持中文；WiX MSI 在中文 productName 下会触发代码页错误）
 
 ## 图标
 
