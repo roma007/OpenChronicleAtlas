@@ -50,6 +50,21 @@ jobs:
         run: |
           echo "ANDROID_HOME=$ANDROID_HOME"
           ls "$ANDROID_HOME"
+          nproc
+          free -m
+          df -h /
+
+      # 托管 runner 的磁盘只有十几 GB，预装工具链占掉一大半；原生模块的 CMake
+      # 编译产物体积很大，磁盘写满时 runner 会直接被终止（日志表现为
+      # "The runner has received a shutdown signal"，没有任何编译错误）。
+      - name: Free disk space
+        run: |
+          df -h /
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost \
+                      /usr/local/lib/android/sdk/system-images \
+                      /opt/hostedtoolcache/CodeQL
+          sudo docker image prune -af || true
+          df -h /
 
       - name: Detect signing secret
         id: signing
@@ -72,6 +87,21 @@ jobs:
         working-directory: apps/mobile
         run: npx expo prebuild --platform android --no-install
 
+      # prebuild 默认按 4 个 ABI 各编译一遍原生模块（x86 / x86_64 只有模拟器用），
+      # 2 核 / 7 GB 的 runner 上耗时与磁盘占用都翻倍。手机安装包只需要
+      # arm64-v8a 与 armeabi-v7a，砍掉模拟器 ABI 能显著缩短编译并降低内存峰值。
+      - name: Limit ABIs and add swap headroom
+        working-directory: apps/mobile/android
+        run: |
+          sed -i 's/^reactNativeArchitectures=.*/reactNativeArchitectures=arm64-v8a,armeabi-v7a/' gradle.properties
+          grep -n '^reactNativeArchitectures=' gradle.properties
+          sudo fallocate -l 4G /swapfile || sudo dd if=/dev/zero of=/swapfile bs=1M count=4096
+          sudo chmod 600 /swapfile
+          sudo mkswap /swapfile
+          sudo swapon /swapfile
+          free -m
+          df -h /
+
       - name: Set up Gradle cache
         uses: gradle/actions/setup-gradle@v4
         with:
@@ -81,7 +111,8 @@ jobs:
         working-directory: apps/mobile/android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          ./gradlew assembleDebug --no-daemon --max-workers=2 \
+            -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
 
       - name: Prepare release signing
         if: steps.signing.outputs.enabled == 'true'
