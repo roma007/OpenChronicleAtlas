@@ -35,6 +35,21 @@ interface FlatSegment {
   segmentIndex: number;
 }
 
+interface CameraCue {
+  atMs: number;
+  eventId?: string;
+  lng?: number;
+  lat?: number;
+  zoom?: number;
+}
+
+function cameraCues(segment: StorySegment): CameraCue[] {
+  const camera = segment.camera as
+    | (StorySegment['camera'] & { cues?: unknown })
+    | undefined;
+  return Array.isArray(camera?.cues) ? (camera.cues as CameraCue[]) : [];
+}
+
 export function StoryPanel({ onClose }: { onClose: () => void }) {
   const dataset = useAtlasStore((state) => state.dataset);
   const pause = useAtlasStore((state) => state.pause);
@@ -56,6 +71,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const playAfterLoadRef = useRef(false);
   const advanceTimerRef = useRef<number | undefined>(undefined);
+  const cueIndexRef = useRef(-1);
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
 
@@ -110,6 +126,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       const time = parseDateString(segment.atlasTime);
       setCurrentTime(time);
       setDisplayTime(time);
+      cueIndexRef.current = -1;
 
       const event = dataset?.eventsById.get(segment.eventIds[0] ?? '');
       if (event) {
@@ -122,6 +139,47 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       }
     },
     [dataset, pause, requestView, selectEvent, setBubbleEvent, setCurrentTime],
+  );
+
+  /** 讲解镜头 cue：按音频时间切到事件/坐标，只切一次，不跟每一帧。 */
+  const applyCameraCue = useCallback(
+    (segment: StorySegment, cue: CameraCue) => {
+      let point: { lng: number; lat: number } | null = null;
+      if (cue.eventId) {
+        const event = dataset?.eventsById.get(cue.eventId);
+        if (event) {
+          point = wgs84ToGcj02(event.location.lng, event.location.lat);
+        }
+      } else if (typeof cue.lng === 'number' && typeof cue.lat === 'number') {
+        point = wgs84ToGcj02(cue.lng, cue.lat);
+      }
+      if (!point) return;
+      requestView({
+        lng: point.lng,
+        lat: point.lat,
+        zoom: cue.zoom ?? segment.camera?.zoom ?? 7,
+      });
+    },
+    [dataset, requestView],
+  );
+
+  const applyCameraCueForTime = useCallback(
+    (segment: StorySegment, atMs: number) => {
+      const cues = cameraCues(segment);
+      if (cues.length === 0) return;
+      let nextIndex = -1;
+      for (let i = 0; i < cues.length; i += 1) {
+        const cue = cues[i];
+        if (!cue) continue;
+        if (cue.atMs <= atMs) nextIndex = i;
+        else break;
+      }
+      if (nextIndex === cueIndexRef.current) return;
+      cueIndexRef.current = nextIndex;
+      const nextCue = nextIndex >= 0 ? cues[nextIndex] : undefined;
+      if (nextCue) applyCameraCue(segment, nextCue);
+    },
+    [applyCameraCue],
   );
 
   // 切段：换音频、定位地图、复位进度。
@@ -217,6 +275,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       setCurrentTime(next);
       setDisplayTime(next);
     }
+    applyCameraCueForTime(current.segment, audio.currentTime * 1000);
   };
 
   const onEnded = () => {
@@ -231,7 +290,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
 
   const seekAudio = (value: number) => {
     const audio = audioRef.current;
-    if (!audio) return;
+    if (!audio || !current) return;
     audio.currentTime = value;
     setProgress(value);
     const animation = current?.segment.routeAnimation;
@@ -242,6 +301,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       setCurrentTime(next);
       setDisplayTime(next);
     }
+    applyCameraCueForTime(current.segment, value * 1000);
   };
 
   const changeSpeed = (value: number) => {
