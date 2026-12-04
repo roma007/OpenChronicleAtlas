@@ -1,6 +1,6 @@
 {
   "name": "open-chronicle-atlas",
-  "version": "1.0.312",
+  "version": "1.0.313",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@10.30.3",
@@ -26,7 +26,8 @@
     "check:heads": "tsx scripts/check-route-endpoints.ts",
     "check:land": "tsx scripts/check-route-land.ts",
     "check:aigc": "tsx scripts/aigc-labels.ts",
-    "apply:aigc": "tsx scripts/aigc-labels.ts --apply"
+    "apply:aigc": "tsx scripts/aigc-labels.ts --apply",
+    "capture:site": "node scripts/capture-website-screenshots.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^9.15.0",
