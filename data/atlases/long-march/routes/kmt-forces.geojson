@@ -1456,6 +1456,48 @@
           "en": "Yunnan column under Sun Du"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.4,
+            28.5
+          ],
+          [
+            106.2,
+            28.4
+          ],
+          [
+            106,
+            28.27
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-sichuan-army",
+        "startDate": "1935-01-28",
+        "endDate": "1935-01-28",
+        "order": 107,
+        "segmentType": "advance",
+        "name": {
+          "zh": "川军郭勋祺部堵截土城",
+          "en": "Guo Xunqi’s Sichuan troops block at Tucheng"
+        },
+        "description": {
+          "zh": "川军郭勋祺部自温水方向向土城青杠坡推进，堵截中央红军。路线为示意，具体番号与行军路线待史料校订。",
+          "en": "Guo Xunqi’s Sichuan troops advanced from the WenShui direction toward Qinggangpo, Tucheng, blocking the Central Red Army. The route is schematic and unit details await historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "川军 郭勋祺部",
+          "en": "Sichuan troops under Guo Xunqi"
+        }
+      }
     }
   ]
 }
