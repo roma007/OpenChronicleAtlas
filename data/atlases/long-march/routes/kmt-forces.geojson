@@ -1498,6 +1498,94 @@
           "en": "Sichuan troops under Guo Xunqi"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.85,
+            28.08
+          ],
+          [
+            106.83,
+            27.95
+          ],
+          [
+            106.88,
+            27.85
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-guizhou-army",
+        "startDate": "1935-02-25",
+        "endDate": "1935-02-26",
+        "order": 108,
+        "segmentType": "defense",
+        "name": {
+          "zh": "黔军娄山关防线",
+          "en": "Guizhou defense at Loushan Pass"
+        },
+        "description": {
+          "zh": "黔军四个团据守娄山关，阻止红军南下遵义。路线为示意，具体番号与阵地待史料校订。",
+          "en": "Four Guizhou regiments held Loushan Pass to block the Red Army’s advance on Zunyi. The route is schematic and unit details await historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "黔军 娄山关防线",
+          "en": "Guizhou troops at Loushan Pass"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.6,
+            27.3
+          ],
+          [
+            106.75,
+            27.5
+          ],
+          [
+            106.9,
+            27.65
+          ],
+          [
+            106.92,
+            27.72
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-02-27",
+        "endDate": "1935-03-01",
+        "order": 109,
+        "segmentType": "advance",
+        "name": {
+          "zh": "吴奇伟纵队反扑遵义",
+          "en": "Wu Qiwei’s column counterattacks at Zunyi"
+        },
+        "description": {
+          "zh": "吴奇伟纵队自乌江方向北进，反扑遵义城南红花岗、老鸦山，被红军击退并追至乌江边。路线为示意，具体番号与阵地待史料校订。",
+          "en": "Wu Qiwei’s column advanced north from the Wu River and counterattacked at Honghuagang and Laoyashan south of Zunyi, but was repulsed and pursued back to the river. The route is schematic and unit details await historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 吴奇伟纵队",
+          "en": "Wu Qiwei’s Central Army column"
+        }
+      }
     }
   ]
 }
