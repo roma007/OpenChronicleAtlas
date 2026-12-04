@@ -43,6 +43,38 @@ interface CameraCue {
   zoom?: number;
 }
 
+interface TimingCue {
+  text: string;
+  startMs: number;
+  endMs: number;
+  charStart: number;
+  charEnd: number;
+}
+
+interface TimingFile {
+  durationMs: number | null;
+  cues: TimingCue[];
+}
+
+function charIndexAt(timing: TimingFile, ms: number): number {
+  const cues = timing.cues;
+  const first = cues[0];
+  if (!first) return -1;
+  if (ms < first.startMs) return 0;
+  for (const cue of cues) {
+    if (ms <= cue.endMs) {
+      const span = Math.max(1, cue.endMs - cue.startMs);
+      const ratio = Math.min(1, Math.max(0, (ms - cue.startMs) / span));
+      return Math.min(
+        cue.charEnd - 1,
+        cue.charStart + Math.floor(ratio * (cue.charEnd - cue.charStart)),
+      );
+    }
+  }
+  const last = cues[cues.length - 1];
+  return last ? last.charEnd - 1 : -1;
+}
+
 function cameraCues(segment: StorySegment): CameraCue[] {
   const camera = segment.camera as
     | (StorySegment['camera'] & { cues?: unknown })
@@ -68,11 +100,16 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const [duration, setDuration] = useState(0);
   const [displayTime, setDisplayTime] = useState(0);
   const [focusEventId, setFocusEventId] = useState<string | null>(null);
+  const [timing, setTiming] = useState<TimingFile | null>(null);
+  const [highlightChar, setHighlightChar] = useState(-1);
   const [speed, setSpeed] = useState<number>(1);
   const audioRef = useRef<HTMLAudioElement>(null);
+  const captionRef = useRef<HTMLParagraphElement>(null);
+  const timingRef = useRef<TimingFile | null>(null);
   const playAfterLoadRef = useRef(false);
   const advanceTimerRef = useRef<number | undefined>(undefined);
   const cueIndexRef = useRef(-1);
+  timingRef.current = timing;
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
 
@@ -207,6 +244,58 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     if (audioRef.current) audioRef.current.playbackRate = speed;
   }, [speed]);
 
+  // 每段加载同名的 .timing.json；中文才做逐字高亮
+  useEffect(() => {
+    let cancelled = false;
+    setTiming(null);
+    setHighlightChar(-1);
+    const segment = currentRef.current?.segment;
+    if (!segment || locale !== 'zh') return;
+    const url = dataUrl(
+      `${atlasId}/${segment.audio.replace(/\.m4a$/, '.timing.json')}`,
+    );
+    fetch(url, { cache: 'no-cache' })
+      .then((response) => (response.ok ? (response.json() as Promise<TimingFile>) : null))
+      .then((data) => {
+        if (!cancelled && data?.cues?.length) {
+          setTiming(data);
+          timingRef.current = data;
+        }
+      })
+      .catch(() => {
+        // 没有时间戳就退化为普通整段文本
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [atlasId, current?.segment.id, locale]);
+
+  const updateHighlight = useCallback((ms: number) => {
+    const currentTiming = timingRef.current;
+    if (!currentTiming) return;
+    const next = charIndexAt(currentTiming, ms);
+    setHighlightChar((previous) => (previous === next ? previous : next));
+  }, []);
+
+  // 长句高亮时把当前字滚进可视区
+  useEffect(() => {
+    const active = captionRef.current?.querySelector('[data-active="true"]');
+    active?.scrollIntoView({ block: 'nearest' });
+  }, [highlightChar]);
+
+  // 播放时用 rAF 更新高亮；只在字符变化时 setState，避免每帧重渲染
+  useEffect(() => {
+    if (!playing || !timing) return;
+    let frame = 0;
+    const tick = () => {
+      const audio = audioRef.current;
+      if (audio) updateHighlight(audio.currentTime * 1000);
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [playing, timing, updateHighlight]);
+
   // 卸载时停掉音频与定时器
   useEffect(
     () => () => {
@@ -269,6 +358,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     const audio = audioRef.current;
     if (!audio || !current) return;
     setProgress(audio.currentTime);
+    updateHighlight(audio.currentTime * 1000);
     const animation = current.segment.routeAnimation;
     if (animation && Number.isFinite(audio.duration) && audio.duration > 0) {
       const start = parseDateString(animation.startDate);
@@ -296,6 +386,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     if (!audio || !current) return;
     audio.currentTime = value;
     setProgress(value);
+    updateHighlight(value * 1000);
     const animation = current?.segment.routeAnimation;
     if (animation && Number.isFinite(audio.duration) && audio.duration > 0) {
       const start = parseDateString(animation.startDate);
@@ -461,7 +552,33 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       </div>
 
       <div className="mt-2 max-h-[22vh] overflow-y-auto rounded-xl bg-ink/[0.03] px-3 py-2">
-        <p className="text-sm leading-6 text-ink">{caption}</p>
+        {timing && locale === 'zh' && highlightChar >= 0 ? (
+          <p ref={captionRef} className="text-sm leading-6 text-ink">
+            {caption.split('').map((char, charIndex) => {
+              const active = charIndex === highlightChar;
+              const passed = charIndex < highlightChar;
+              return (
+                <span
+                  key={`${charIndex}-${char}`}
+                  data-active={active ? 'true' : undefined}
+                  className={
+                    active
+                      ? 'rounded-sm bg-cinnabar/20 text-cinnabar'
+                      : passed
+                        ? 'text-ink'
+                        : 'text-ink-soft/45'
+                  }
+                >
+                  {char}
+                </span>
+              );
+            })}
+          </p>
+        ) : (
+          <p ref={captionRef} className="text-sm leading-6 text-ink">
+            {caption}
+          </p>
+        )}
         <p className="mt-1 text-[10px] tabular-nums text-ink-soft/60">
           {displayTime
             ? formatDate(displayTime, dateLocale, 'day')
