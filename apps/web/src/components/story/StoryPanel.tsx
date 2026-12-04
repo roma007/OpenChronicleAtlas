@@ -99,13 +99,6 @@ function activePartIndex(parts: SubtitlePart[], ms: number): number {
   return parts.length - 1;
 }
 
-/** 当前半句内的高亮字序号，句内按字数平滑推进。 */
-function partCharIndex(part: SubtitlePart, ms: number): number {
-  const span = Math.max(1, part.endMs - part.startMs);
-  const ratio = Math.min(1, Math.max(0, (ms - part.startMs) / span));
-  return Math.min(part.text.length - 1, Math.floor(ratio * part.text.length));
-}
-
 function cameraCues(segment: StorySegment): CameraCue[] {
   const camera = segment.camera as
     | (StorySegment['camera'] & { cues?: unknown })
@@ -132,7 +125,6 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const [focusEventId, setFocusEventId] = useState<string | null>(null);
   const [timing, setTiming] = useState<TimingFile | null>(null);
   const [subtitleIndex, setSubtitleIndex] = useState(-1);
-  const [subtitleChar, setSubtitleChar] = useState(-1);
   const [durations, setDurations] = useState<number[]>([]);
   const [speed, setSpeed] = useState<number>(1);
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -318,12 +310,11 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     if (audioRef.current) audioRef.current.playbackRate = speed;
   }, [speed]);
 
-  // 每段加载同名的 .timing.json；中文才显示逐字字幕
+  // 每段加载同名的 .timing.json；中文才按时间切字幕
   useEffect(() => {
     let cancelled = false;
     setTiming(null);
     setSubtitleIndex(-1);
-    setSubtitleChar(-1);
     const segment = currentRef.current?.segment;
     if (!segment || locale !== 'zh') return;
     const url = dataUrl(
@@ -354,9 +345,6 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     const parts = partsRef.current;
     const nextIndex = activePartIndex(parts, ms);
     setSubtitleIndex((previous) => (previous === nextIndex ? previous : nextIndex));
-    const part = nextIndex >= 0 ? parts[nextIndex] : undefined;
-    const nextChar = part ? partCharIndex(part, ms) : -1;
-    setSubtitleChar((previous) => (previous === nextChar ? previous : nextChar));
   }, []);
 
   // 时间戳加载完先按当前播放位置定位字幕，避免暂停时空白
@@ -365,7 +353,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     updateSubtitle((audioRef.current?.currentTime ?? 0) * 1000);
   }, [subtitleParts, updateSubtitle]);
 
-  // 播放时用 rAF 推进字幕；只在半句或字变化时 setState，避免每帧重渲染
+  // 播放时用 rAF 推进字幕；只在半句变化时 setState，避免每帧重渲染
   useEffect(() => {
     if (!playing || !timing) return;
     let frame = 0;
@@ -681,27 +669,8 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
 
       <div className="mt-2 rounded-xl bg-ink/[0.03] px-3 py-2">
         <div className="flex min-h-[3.5rem] items-center justify-center text-center">
-          {timing && locale === 'zh' && activePart && subtitleChar >= 0 ? (
-            <p key={subtitleIndex} className="text-base leading-7 text-ink">
-              {activePart.text.split('').map((char, charIndex) => {
-                const active = charIndex === subtitleChar;
-                const passed = charIndex < subtitleChar;
-                return (
-                  <span
-                    key={`${charIndex}-${char}`}
-                    className={
-                      active
-                        ? 'rounded-sm bg-cinnabar/20 text-cinnabar'
-                        : passed
-                          ? 'text-ink'
-                          : 'text-ink-soft/45'
-                    }
-                  >
-                    {char}
-                  </span>
-                );
-              })}
-            </p>
+          {timing && locale === 'zh' && activePart ? (
+            <p className="text-base leading-7 text-ink">{activePart.text}</p>
           ) : (
             <p className="text-sm leading-6 text-ink">{caption}</p>
           )}
