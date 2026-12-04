@@ -159,6 +159,15 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
 详细口径、商店提审话术与用户协议条款草案见
 [`docs/guides/ai-content-labeling.md`](../../docs/guides/ai-content-labeling.md)。
 
+## 语音讲解（AI 语音）
+
+长征专题首版讲解音频由 macOS `say`（Tingting，zh_CN）生成，不是真人录音。
+
+- 文本：由项目根据 `data/atlases/long-march/events/events.json` 的既有事件正文改写，未新增史实；
+- 显式标识：播放器显示「AI 语音」；
+- 隐式标识：m4a 元数据 `comment` 写入 `TC260:AIGC`；
+- 正式发布前：替换为可商用 TTS 或已授权真人配音，并在本文件登记工具、授权与生成日期。
+
 ## 许可变更
 
 | 时间 | 项目自有数据 | 说明 |

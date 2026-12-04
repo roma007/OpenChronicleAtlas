@@ -9,6 +9,24 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [v1.0.316] 2026-12-04
+
+### Added
+- **长征语音讲解首版**：Web 端长征专题新增「语音讲解」入口，6 章 8 段，
+  支持播放/暂停、上一段/下一段、章节跳转、倍速与字幕；地图镜头跟随段落，
+  路线在 `routeAnimation` 区间内按日期推进。
+- 新增 `data/atlases/long-march/stories/long-march.json` 与 8 段演示音频；
+- 新增 `packages/shared/src/story.ts` 故事类型与 zod 校验；
+- 新增 `apps/web/src/components/story/StoryPanel.tsx` 与 `AtlasPage` 入口；
+- 新增 `scripts/build-story-audio.mjs`（macOS `say` 演示音）与
+  `scripts/validate-stories.ts`，并纳入 `pnpm validate:data`。
+
+### Notes
+- 首版音频为 macOS `say`（Tingting）生成的 AI 语音，仅用于演示；
+  播放器显示「AI 语音」，m4a 元数据写入 `TC260:AIGC`。正式发布前替换为
+  可商用 TTS 或已授权真人配音。
+- 移动端/桌面端暂未接入，后续复用同一份故事数据与状态机。
+
 ## [v1.0.315] 2026-12-04
 
 ### Fixed
