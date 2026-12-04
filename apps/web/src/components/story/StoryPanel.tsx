@@ -67,6 +67,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const [progress, setProgress] = useState(0);
   const [duration, setDuration] = useState(0);
   const [displayTime, setDisplayTime] = useState(0);
+  const [focusEventId, setFocusEventId] = useState<string | null>(null);
   const [speed, setSpeed] = useState<number>(1);
   const audioRef = useRef<HTMLAudioElement>(null);
   const playAfterLoadRef = useRef(false);
@@ -126,6 +127,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       const time = parseDateString(segment.atlasTime);
       setCurrentTime(time);
       setDisplayTime(time);
+      setFocusEventId(segment.eventIds[0] ?? null);
       cueIndexRef.current = -1;
 
       const event = dataset?.eventsById.get(segment.eventIds[0] ?? '');
@@ -154,6 +156,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
         point = wgs84ToGcj02(cue.lng, cue.lat);
       }
       if (!point) return;
+      setFocusEventId(cue.eventId ?? null);
       requestView({
         lng: point.lng,
         lat: point.lat,
@@ -312,6 +315,9 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const event = current
     ? dataset?.eventsById.get(current.segment.eventIds[0] ?? '')
     : undefined;
+  const focusEvent = focusEventId
+    ? dataset?.eventsById.get(focusEventId)
+    : event;
   const eventName = event ? resolveLocalized(event.name, locale) : '';
   const caption = current ? resolveLocalized(current.segment.text, locale) : '';
 
@@ -460,8 +466,8 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
           {displayTime
             ? formatDate(displayTime, dateLocale, 'day')
             : current?.segment.atlasTime}
-          {event?.location.place
-            ? ` · ${resolveLocalized(event.location.place, locale)}`
+          {focusEvent?.location.place
+            ? ` · ${resolveLocalized(focusEvent.location.place, locale)}`
             : ''}
           {' · '}
           {index + 1}/{flat.length}

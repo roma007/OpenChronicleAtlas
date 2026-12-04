@@ -2192,6 +2192,120 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.36,
+            27.24
+          ],
+          [
+            107.36,
+            27.33
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-01-01",
+        "endDate": "1935-01-03",
+        "order": 103,
+        "segmentType": "advance",
+        "name": {
+          "zh": "江界河强渡",
+          "en": "Assault crossing at Jiangjiehe"
+        },
+        "description": {
+          "zh": "中央红军在乌江渡口的强渡段。渡口位置取现有事件坐标，横渡方向为示意，具体架桥位置与战斗经过待史料校订。",
+          "en": "Assault crossing of the Wu River by the Central Red Army. The ferry points follow existing event coordinates; the crossing direction is schematic and the bridge sites and action await historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 江界河强渡",
+          "en": "Red Army at Jiangjiehe"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.55,
+            27.25
+          ],
+          [
+            107.55,
+            27.35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-01-01",
+        "endDate": "1935-01-03",
+        "order": 104,
+        "segmentType": "advance",
+        "name": {
+          "zh": "回龙场强渡",
+          "en": "Assault crossing at Huilongchang"
+        },
+        "description": {
+          "zh": "中央红军在乌江渡口的强渡段。渡口位置取现有事件坐标，横渡方向为示意，具体架桥位置与战斗经过待史料校订。",
+          "en": "Assault crossing of the Wu River by the Central Red Army. The ferry points follow existing event coordinates; the crossing direction is schematic and the bridge sites and action await historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 回龙场强渡",
+          "en": "Red Army at Huilongchang"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.95,
+            27.25
+          ],
+          [
+            106.95,
+            27.35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-01-03",
+        "endDate": "1935-01-06",
+        "order": 105,
+        "segmentType": "advance",
+        "name": {
+          "zh": "茶山关强渡",
+          "en": "Assault crossing at Chashanguan"
+        },
+        "description": {
+          "zh": "中央红军在乌江渡口的强渡段。渡口位置取现有事件坐标，横渡方向为示意，具体架桥位置与战斗经过待史料校订。",
+          "en": "Assault crossing of the Wu River by the Central Red Army. The ferry points follow existing event coordinates; the crossing direction is schematic and the bridge sites and action await historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 茶山关强渡",
+          "en": "Red Army at Chashanguan"
+        }
+      }
     }
   ]
 }
