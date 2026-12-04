@@ -23,7 +23,8 @@
 
 ### Changed
 - 语音讲解音频由 macOS `say`（Tingting）替换为 Microsoft Edge TTS
-  `zh-CN-YunjianNeural`（云健），语速 -8%；仍是演示音，正式发布前替换为
+  `zh-CN-YunjianNeural`（云健），语速 -8%；音频文件名加 `-yunjian` 后缀，
+  避免浏览器继续使用旧 Tingting 版本缓存。仍是演示音，正式发布前替换为
   可商用 Azure TTS 或已授权真人配音。
 
 ### Notes
