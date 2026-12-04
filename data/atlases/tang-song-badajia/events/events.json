@@ -20,12 +20,12 @@
     ],
     "category": "出生",
     "summary": {
-      "zh": "韩愈生于大历三年，籍贯河阳，祖籍昌黎。",
-      "en": "Han Yu was born in 768; his ancestral home was Heyang and his clan claimed Changli."
+      "zh": "大历三年生于河阳，郡望昌黎，三岁丧父。",
+      "en": "Born in 768 in Heyang; his clan claimed Changli, and his father died when he was three."
     },
     "description": {
-      "zh": "大历三年（768），韩愈生于河阳（今河南孟州），祖籍昌黎，故自称昌黎韩愈；一说生于长安，待考。三岁丧父，由兄韩会、嫂郑氏抚养。",
-      "en": "Han Yu was born in 768 in Heyang (modern Mengzhou, Henan); his clan claimed Changli, hence his self-style \"Han of Changli\". One tradition places his birth in Chang'an; this remains disputed. His father died when he was three, and he was raised by his elder brother Han Hui and sister-in-law."
+      "zh": "大历三年（768），韩愈生于河阳（今河南孟州），郡望昌黎，故自称昌黎韩愈；一说生于长安，待考。父韩仲卿，官至秘书郎。三岁丧父，由兄韩会、嫂郑氏抚养。",
+      "en": "Han Yu was born in 768 in Heyang (modern Mengzhou, Henan); his clan claimed Changli, hence his self-style “Han of Changli”. One tradition places his birth in Chang’an; this remains disputed. His father Han Zhongqing served as secretary of the palace library. Orphaned at three, Han Yu was raised by his elder brother Han Hui and sister-in-law Zheng."
     },
     "images": [],
     "sources": [
@@ -42,10 +42,10 @@
         "note": "与《旧唐书》互证，兼采行状"
       },
       {
-        "title": "《韩昌黎文集校注》",
-        "author": "马其昶校注",
-        "year": 1986,
-        "note": "诗文系年与篇目参考"
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
       }
     ],
     "importance": 3,
@@ -59,6 +59,61 @@
         "en": "Han Changli"
       }
     ]
+  },
+  {
+    "id": "hanyu-father-death-0771",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "父韩仲卿卒",
+      "en": "Father’s Death"
+    },
+    "date": "0771-01-01",
+    "location": {
+      "lng": 112.79,
+      "lat": 34.91,
+      "place": {
+        "zh": "河南河阳（今孟州）",
+        "en": "Heyang, Henan (modern Mengzhou)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "家庭",
+    "summary": {
+      "zh": "三岁丧父，由兄韩会、嫂郑氏抚养。",
+      "en": "His father died when he was three; he was raised by his brother and sister-in-law."
+    },
+    "description": {
+      "zh": "大历六年（771），父韩仲卿卒，韩愈时年三岁。此后由长兄韩会与嫂郑氏抚养。韩愈后作《祭郑夫人文》，追念嫂郑氏抚养之恩。",
+      "en": "In 771 Han Yu’s father Han Zhongqing died; the boy was three. He was raised by his elder brother Han Hui and sister-in-law Zheng, whom he later commemorated in “A Sacrifice to Madam Zheng”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
   },
   {
     "id": "liuzongyuan-birth-0773",
@@ -122,6 +177,222 @@
     ]
   },
   {
+    "id": "hanyu-shaozhou-0777",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "随兄贬韶州",
+      "en": "Following His Brother to Shaozhou"
+    },
+    "date": "0777-04-01",
+    "location": {
+      "lng": 113.6,
+      "lat": 24.81,
+      "place": {
+        "zh": "韶州（今广东韶关）",
+        "en": "Shaozhou (modern Shaoguan, Guangdong)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "家庭",
+    "summary": {
+      "zh": "大历十二年，韩会坐元载党贬韶州刺史，韩愈随行。",
+      "en": "In 777 his brother Han Hui was banished to Shaozhou; Han Yu went with him."
+    },
+    "description": {
+      "zh": "大历十二年（777），韩会受宰相元载党争牵连，贬韶州刺史，韩愈随兄南行。次年韩会卒于韶州，韩愈随嫂郑氏北归，避地宣城。",
+      "en": "In 777 Han Hui was banished to Shaozhou as prefect amid the factional fall of Chancellor Yuan Zai; Han Yu accompanied him south. Han Hui died there the next year, and the boy returned north with his sister-in-law to Xuancheng."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-xuancheng-0779",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "随嫂迁宣城",
+      "en": "Moving to Xuancheng"
+    },
+    "date": "0779-01-01",
+    "location": {
+      "lng": 118.76,
+      "lat": 30.95,
+      "place": {
+        "zh": "宣州宣城（今安徽宣城）",
+        "en": "Xuancheng, Xuanzhou (modern Xuancheng, Anhui)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "游历",
+    "summary": {
+      "zh": "兄卒后随嫂郑氏避地宣城，读书习文。",
+      "en": "After his brother’s death he moved with his sister-in-law to Xuancheng and studied there."
+    },
+    "description": {
+      "zh": "韩会卒后，嫂郑氏携家北归，避地宣城（今安徽宣城）。韩愈在此读书，七岁读书、十三能文，及长通六经百家学；贞元二年（786）离宣城赴长安应举。",
+      "en": "After Han Hui’s death, his widow Zheng moved the family to Xuancheng (modern Xuancheng, Anhui). There Han Yu began studying at seven, wrote at thirteen, and in later years mastered the Six Classics and the hundred schools; in 786 he left for Chang’an to sit the examinations."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-changan-0786",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "赴长安应举",
+      "en": "To Chang’an for the Examinations"
+    },
+    "date": "0786-02-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "游历",
+    "summary": {
+      "zh": "贞元二年，十九岁，离宣城赴长安应进士试。",
+      "en": "In 786, aged nineteen, he left Xuancheng for Chang’an to sit the jinshi examination."
+    },
+    "description": {
+      "zh": "贞元二年（786），韩愈十九岁，独自离宣城赴长安应进士试。无门第资荫，三试不第；曾赴河中府投族兄韩弇，希求荐举，无果。",
+      "en": "In 786, aged nineteen, Han Yu travelled alone from Xuancheng to Chang’an for the jinshi examination. Without family patronage he failed three times; he also sought recommendation at Hezhong through his kinsman Han Yan, to no avail."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-hezhong-0786",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "投河中府韩弇",
+      "en": "Seeking Help at Hezhong"
+    },
+    "date": "0786-06-01",
+    "location": {
+      "lng": 110.45,
+      "lat": 34.83,
+      "place": {
+        "zh": "河中府（今山西永济）",
+        "en": "Hezhong (modern Yongji, Shanxi)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "游历",
+    "summary": {
+      "zh": "赴河中府投族兄韩弇，希望通过浑瑊荐举，无果。",
+      "en": "He sought help from his kinsman Han Yan at Hezhong, hoping for a recommendation, but failed."
+    },
+    "description": {
+      "zh": "贞元二年至三年间，韩愈赴河中府（今山西永济）投族兄韩弇，欲借河中节度使浑瑊之力得荐，未成。韩弇后死于平凉劫盟。",
+      "en": "Around 786–787 Han Yu went to Hezhong (modern Yongji, Shanxi) to seek his kinsman Han Yan and, through him, a recommendation from the military governor Hun Jian. Nothing came of it; Han Yan later died at the Pingliang ambush."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
     "id": "hanyu-jinshi-0792",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -142,12 +413,66 @@
     ],
     "category": "科举",
     "summary": {
-      "zh": "贞元八年登进士第，开始步入仕途。",
-      "en": "He passed the jinshi examination in 792 and entered official life."
+      "zh": "贞元八年第四次应进士试，登第；陆贽、梁肃知举。",
+      "en": "He passed the jinshi on his fourth attempt in 792, under examiners Lu Zhi and Liang Su."
     },
     "description": {
-      "zh": "贞元八年（792），韩愈登进士第。此后三应吏部博学宏词科不中，先后入董晋、张建封幕府。",
-      "en": "In 792 Han Yu passed the jinshi examination. He failed the Ministry of Personnel's special examinations three times and served in the provincial administrations of Dong Jin and Zhang Jianfeng."
+      "zh": "贞元八年（792），韩愈第四次应进士试，登进士第。本科知举为陆贽，梁肃等与闻，世称“龙虎榜”。此后三应吏部博学宏词科不中，遂入幕府。",
+      "en": "In 792 Han Yu passed the jinshi on his fourth attempt. The examination was overseen by Lu Zhi, with Liang Su among the examiners; the cohort was later celebrated as a “dragon and tiger list”. He then failed the Ministry of Personnel’s special examination three times and entered provincial service."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-yingkemu-0792",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《应科目时与人书》",
+      "en": "“Letter to the Examiners”"
+    },
+    "date": "0792-06-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "干谒之作，论“相须”“相资”。",
+      "en": "A patronage letter arguing that scholars need one another."
+    },
+    "description": {
+      "zh": "贞元八年及第后，韩愈应吏部博学宏词科，作书干谒，提出士人相须、相资之说，为其早期政论文代表。",
+      "en": "After passing the jinshi in 792, Han Yu wrote this letter while seeking advancement through the special examination, arguing that scholars depend on one another’s support."
     },
     "images": [],
     "sources": [
@@ -170,10 +495,72 @@
         "note": "诗文系年与篇目参考"
       }
     ],
-    "importance": 3,
+    "importance": 1,
     "extensions": {
-      "datePrecision": "year"
-    }
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-jinshi-0792"
+    ]
+  },
+  {
+    "id": "hanyu-zhengchenlun-0793",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《争臣论》",
+      "en": "“On a Remonstrating Minister”"
+    },
+    "date": "0793-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "批评谏议大夫阳城居位五年不言政事。",
+      "en": "A critique of the remonstrating minister Yang Cheng, who served five years without speaking on affairs of state."
+    },
+    "description": {
+      "zh": "约贞元九年（793）作。阳城为谏议大夫五年，未尝言政事，韩愈作四问四答以讽，强调谏官当尽其职。系年据通行说法。",
+      "en": "Written around 793. Yang Cheng had been a remonstrating minister for five years without discussing government; Han Yu’s four questions and answers insist that a remonstrating official must do his duty. Dating follows conventional scholarship."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-jinshi-0792"
+    ]
   },
   {
     "id": "liuzongyuan-jinshi-0793",
@@ -231,32 +618,203 @@
     }
   },
   {
-    "id": "hanyu-bianzhou-0796",
+    "id": "hanyu-bohongci-0795",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "入宣武军幕",
-      "en": "Joining the Xuanwu Command"
+      "zh": "三试博学宏词不中",
+      "en": "Three Failures in the Special Examination"
     },
-    "date": "0796-07-01",
+    "date": "0795-01-01",
     "location": {
-      "lng": 114.31,
-      "lat": 34.8,
+      "lng": 108.94,
+      "lat": 34.34,
       "place": {
-        "zh": "汴州（今开封）",
-        "en": "Bianzhou (modern Kaifeng)"
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
       }
     },
     "entityIds": [
       "hanyu"
     ],
-    "category": "仕宦",
+    "category": "科举",
     "summary": {
-      "zh": "入宣武军节度使董晋幕，任观察推官。",
-      "en": "He joined the staff of Dong Jin, military governor of Xuanwu, as observation judge."
+      "zh": "792—795 三应吏部博学宏词科，均落选。",
+      "en": "He sat the Ministry of Personnel’s special examination three times between 792 and 795 and failed each time."
     },
     "description": {
-      "zh": "贞元十二年（796），韩愈入宣武军节度使董晋幕府，任观察推官，居汴州。董晋死后，又依武宁军张建封于徐州。",
-      "en": "In 796 Han Yu entered the staff of Dong Jin, military governor of Xuanwu, as observation judge in Bianzhou. After Dong's death he served Zhang Jianfeng at Xuzhou."
+      "zh": "及第后，韩愈于贞元九年、十年、十一年（793—795）三应吏部博学宏词科，均不中。生活困窘，作《马说》《获麟解》等以自喻；贞元十一年三上宰相书求荐，不报。",
+      "en": "After passing the jinshi, Han Yu sat the Ministry of Personnel’s “broad learning and grand diction” examination in 793, 794, and 795, failing each time. In straitened circumstances he wrote “On the Horse” and “Explaining the Capture of the Qilin”; in 795 he sent three letters to the chancellor seeking recommendation, without reply."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-huolinjie-0795",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《获麟解》",
+      "en": "“Explaining the Capture of the Qilin”"
+    },
+    "date": "0795-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "以麟自喻，叹知者难得。",
+      "en": "Using the qilin as a figure for the talented man whom no one recognises."
+    },
+    "description": {
+      "zh": "约作于贞元年间，借获麟之事发“祥瑞因人而知”之论，寓才士不遇之慨。系年待考。",
+      "en": "Written around the Zhenyuan era. The captured qilin, a auspicious beast whose significance depends on the observer, becomes a figure for unrecognised talent. Dating uncertain."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-bohongci-0795"
+    ]
+  },
+  {
+    "id": "hanyu-mashuo-0795",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《马说》",
+      "en": "“On the Horse”"
+    },
+    "date": "0795-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“世有伯乐，然后有千里马。”",
+      "en": "“Only when there is a Bo Le is there a thousand-li horse.”"
+    },
+    "description": {
+      "zh": "《杂说》第四篇，约作于贞元十一年至十六年间，韩愈困顿不遇时。以千里马不遇伯乐，喻才士沉沦下僚。系年待考。",
+      "en": "The fourth of the “Miscellaneous Discourses”, written around 795–800 when Han Yu was unsuccessful. The thousand-li horse unrecognised by Bo Le figures the talented scholar buried in petty office. Dating uncertain."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-bohongci-0795"
+    ]
+  },
+  {
+    "id": "hanyu-shangzaixiang-0795",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "三上宰相书",
+      "en": "Three Letters to the Chancellor"
+    },
+    "date": "0795-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "贞元十一年三上宰相书求荐，不报。",
+      "en": "In 795 he sent three letters to the chancellor seeking recommendation; none was answered."
+    },
+    "description": {
+      "zh": "贞元十一年（795），韩愈三次上书宰相，陈说才志与困窘，请求荐举，皆不报。与《应科目时与人书》同为干谒文代表。",
+      "en": "In 795 Han Yu sent three letters to the chancellor setting out his abilities and poverty and asking for recommendation; all went unanswered. With the “Letter to the Examiners” they represent his early patronage prose."
     },
     "images": [],
     "sources": [
@@ -281,17 +839,787 @@
     ],
     "importance": 2,
     "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-bohongci-0795"
+    ]
+  },
+  {
+    "id": "hanyu-luoyang-0796",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "东归洛阳",
+      "en": "Returning East to Luoyang"
+    },
+    "date": "0796-03-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "东都洛阳",
+        "en": "Luoyang, Eastern Capital"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "游历",
+    "summary": {
+      "zh": "贞元十一年离长安东归，往来河阳、洛阳；次年入汴州幕。",
+      "en": "In 795 he left Chang’an for the east, moving between Heyang and Luoyang; the next year he joined the Xuanwu command at Bianzhou."
+    },
+    "description": {
+      "zh": "贞元十一年（795），韩愈三上宰相书不报，东归河阳、洛阳。贞元十二年（796），宣武军节度使董晋辟为观察推官，遂赴汴州。",
+      "en": "In 795, after his three letters to the chancellor went unanswered, Han Yu returned east to Heyang and Luoyang. In 796 the Xuanwu military governor Dong Jin appointed him observation judge, and he went to Bianzhou."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
       "datePrecision": "year"
     }
+  },
+  {
+    "id": "hanyu-bianzhou-0796",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "入宣武军幕",
+      "en": "Joining the Xuanwu Command"
+    },
+    "date": "0796-07-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "汴州（今河南开封）",
+        "en": "Bianzhou (modern Kaifeng, Henan)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "入宣武军节度使董晋幕，任观察推官。",
+      "en": "He joined the staff of Dong Jin, military governor of Xuanwu, as observation judge."
+    },
+    "description": {
+      "zh": "贞元十二年（796），韩愈入宣武军节度使董晋幕府，任观察推官，居汴州。任内指导李翱、张籍等学文，宣传古文主张。贞元十五年董晋卒，韩愈护丧离汴，四日后汴州兵变。",
+      "en": "In 796 Han Yu entered the staff of Dong Jin, military governor of Xuanwu, as observation judge in Bianzhou. There he taught Li Ao and Zhang Ji and promoted classical prose. When Dong Jin died in 799, Han Yu escorted the coffin out of the city; four days later Bianzhou mutinied."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-bianzhouluan-0799",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《汴州乱》",
+      "en": "“Chaos in Bianzhou”"
+    },
+    "date": "0799-02-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "汴州（今河南开封）",
+        "en": "Bianzhou (modern Kaifeng, Henan)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "记宣武军兵变，陆长源等遇害。",
+      "en": "A poem on the Xuanwu mutiny and the killing of Lu Changyuan and others."
+    },
+    "description": {
+      "zh": "贞元十五年（799）二月，董晋卒，汴州兵变，留后陆长源等被杀。韩愈作《汴州乱》二首纪其事，痛悼乱亡。",
+      "en": "In the second month of 799 Dong Jin died and Bianzhou mutinied; the acting commander Lu Changyuan and others were killed. Han Yu wrote two poems, “Chaos in Bianzhou”, recording the disaster."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-dongjin-death-0799"
+    ]
+  },
+  {
+    "id": "hanyu-dongjin-death-0799",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "董晋卒，护丧离汴",
+      "en": "Dong Jin’s Death and the Bianzhou Mutiny"
+    },
+    "date": "0799-02-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "汴州（今河南开封）",
+        "en": "Bianzhou (modern Kaifeng, Henan)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "董晋卒，韩愈护丧至洛阳；四日后宣武军乱。",
+      "en": "Dong Jin died; Han Yu escorted the coffin to Luoyang, and four days later the Xuanwu army mutinied."
+    },
+    "description": {
+      "zh": "贞元十五年（799）二月，董晋卒，韩愈随灵柩离汴。四日后宣武军兵变，留后陆长源等被杀，韩愈因先离得免。护丧至洛阳后，转赴徐州依张建封。",
+      "en": "In the second month of 799 Dong Jin died and Han Yu left Bianzhou with the coffin. Four days later the Xuanwu army mutinied and killed the acting commander Lu Changyuan and others; Han Yu escaped because he had already left. After the funeral at Luoyang he went to Xuzhou to serve Zhang Jianfeng."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "hanyu-xuzhou-0799",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "入武宁军幕",
+      "en": "Joining the Wuning Command"
+    },
+    "date": "0799-09-01",
+    "location": {
+      "lng": 117.18,
+      "lat": 34.26,
+      "place": {
+        "zh": "徐州",
+        "en": "Xuzhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "依武宁军节度使张建封，任节度推官，试协律郎。",
+      "en": "He served Zhang Jianfeng, military governor of Wuning, as command judge and acting music director."
+    },
+    "description": {
+      "zh": "贞元十五年（799）秋，韩愈应徐泗濠节度使张建封之聘，任节度推官，试协律郎，居徐州。冬，张建封派其赴长安朝正。",
+      "en": "In the autumn of 799 Han Yu accepted Zhang Jianfeng’s invitation to serve as command judge and acting director of music at Xuzhou. That winter Zhang sent him to Chang’an for the New Year court audience."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-cirizu-0800",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《此日足可惜赠张籍》",
+      "en": "“This Day Is Indeed to Be Pitied”: For Zhang Ji"
+    },
+    "date": "0800-01-01",
+    "location": {
+      "lng": 117.18,
+      "lat": 34.26,
+      "place": {
+        "zh": "徐州",
+        "en": "Xuzhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "赠张籍长诗，叙离合与志业。",
+      "en": "A long poem for Zhang Ji on separation, reunion, and literary ambition."
+    },
+    "description": {
+      "zh": "约贞元十六年（800）作于徐州，赠门人张籍。诗叙乱离、友情与古文之志，是韩愈早期五言长诗代表。",
+      "en": "Written at Xuzhou around 800 for his disciple Zhang Ji. The poem recounts war, separation, friendship, and commitment to classical prose, and is a major early long poem."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-xuzhou-0799"
+    ]
+  },
+  {
+    "id": "hanyu-shangzhangpushe-0800",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《上张仆射书》",
+      "en": "“Letter to Minister Zhang”"
+    },
+    "date": "0800-01-01",
+    "location": {
+      "lng": 117.18,
+      "lat": 34.26,
+      "place": {
+        "zh": "徐州",
+        "en": "Xuzhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "论幕府晨入夜归之制，主张待士以礼。",
+      "en": "A letter arguing that a patron should treat scholars with courtesy rather than demand dawn-to-night attendance."
+    },
+    "description": {
+      "zh": "贞元十六年（800）作于徐州，上武宁军节度使张建封，论幕府作息与待士之礼，体现韩愈“不顾流俗”的个性。",
+      "en": "Written at Xuzhou in 800 to Zhang Jianfeng, the letter disputes the command’s dawn-to-night schedule and argues for treating retainers with courtesy, showing Han Yu’s refusal to bend to convention."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-xuzhou-0799"
+    ]
+  },
+  {
+    "id": "hanyu-zhidaijian-0800",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《雉带箭》",
+      "en": "“The Pheasant with the Arrow”"
+    },
+    "date": "0800-01-01",
+    "location": {
+      "lng": 117.18,
+      "lat": 34.26,
+      "place": {
+        "zh": "徐州",
+        "en": "Xuzhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "写张建封校猎，盘马弯弓，一箭中的。",
+      "en": "A hunting poem on Zhang Jianfeng’s poised bow and single unerring shot."
+    },
+    "description": {
+      "zh": "约作于贞元十六年（800）徐州幕中，记张建封校猎射雉。全诗写“盘马弯弓惜不发”的蓄势与一箭而中的骤变，是韩愈七古名篇。",
+      "en": "Written at Xuzhou around 800, recording Zhang Jianfeng’s hunt. The poem dwells on the tense poise before the shot and the sudden release, a famous example of Han Yu’s seven-character ancient-style verse."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-xuzhou-0799"
+    ],
+    "poem": {
+      "title": "雉带箭",
+      "form": "七言古诗",
+      "stanzas": [
+        [
+          "原头火烧静兀兀，野雉畏鹰出复没。",
+          "将军欲以巧伏人，盘马弯弓惜不发。",
+          "地形渐窄观者多，雉惊弓满劲箭加。",
+          "冲人决起百余尺，红翎白镞随倾斜。",
+          "将军仰笑军吏贺，五色离披马前堕。"
+        ]
+      ],
+      "note": "约贞元十六年（800）徐州幕中作，写张建封校猎射雉。",
+      "source": "《韩昌黎诗系年集释》"
+    }
+  },
+  {
+    "id": "hanyu-zhangjianfeng-death-0800",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "张建封卒，离徐州",
+      "en": "Zhang Jianfeng’s Death"
+    },
+    "date": "0800-05-01",
+    "location": {
+      "lng": 117.18,
+      "lat": 34.26,
+      "place": {
+        "zh": "徐州",
+        "en": "Xuzhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "张建封卒，徐州军乱；韩愈离徐州回洛阳，冬赴长安铨选。",
+      "en": "Zhang Jianfeng died and Xuzhou mutinied; Han Yu returned to Luoyang and that winter went to Chang’an for selection."
+    },
+    "description": {
+      "zh": "贞元十六年（800）春，韩愈自长安还徐州；不久张建封卒，徐州军乱。韩愈夏离徐州，回洛阳；冬赴长安参加吏部铨选。贞元十七年（801）通过铨选。",
+      "en": "In the spring of 800 Han Yu returned to Xuzhou from Chang’an. Soon Zhang Jianfeng died and Xuzhou mutinied. Han Yu left in summer for Luoyang, and that winter went to Chang’an for the Ministry of Personnel selection, which he passed in 801."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-shanashi-0801",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《山石》",
+      "en": "“Mountain Stones”"
+    },
+    "date": "0801-07-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "东都洛阳",
+        "en": "Luoyang, Eastern Capital"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“山石荦确行径微，黄昏到寺蝙蝠飞。”",
+      "en": "“Mountain stones jagged, the path narrow; at dusk I reach the temple as bats fly.”"
+    },
+    "description": {
+      "zh": "贞元十七年（801）七月，韩愈游洛阳北惠林寺，宿寺中，次日清晨下山，作此诗。以散文笔法入诗，按游踪顺序写景，是韩愈“以文为诗”的代表作。",
+      "en": "In the seventh month of 801 Han Yu visited Huilin Temple north of Luoyang, stayed overnight, and descended at dawn. The poem follows the journey in prose-like order, a landmark of his “poetry in the manner of prose”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-zhangjianfeng-death-0800"
+    ],
+    "poem": {
+      "title": "山石",
+      "form": "七言古诗",
+      "stanzas": [
+        [
+          "山石荦确行径微，黄昏到寺蝙蝠飞。",
+          "升堂坐阶新雨足，芭蕉叶大栀子肥。",
+          "僧言古壁佛画好，以火来照所见稀。",
+          "铺床拂席置羹饭，疏粝亦足饱我饥。",
+          "夜深静卧百虫绝，清月出岭光入扉。",
+          "天明独去无道路，出入高下穷烟霏。",
+          "山红涧碧纷烂漫，时见松枥皆十围。",
+          "当流赤足踏涧石，水声激激风吹衣。",
+          "人生如此自可乐，岂必局束为人鞿。",
+          "嗟哉吾党二三子，安得至老不更归。"
+        ]
+      ],
+      "note": "贞元十七年（801）七月游洛阳北惠林寺作。",
+      "source": "《韩昌黎诗系年集释》"
+    }
+  },
+  {
+    "id": "hanyu-songliyuan-0801",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《送李愿归盘谷序》",
+      "en": "“Preface: Seeing Li Yuan Back to Pangu”"
+    },
+    "date": "0801-12-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "借送李愿归隐，讽刺官场奔竞。",
+      "en": "A farewell preface that satirises careerist officials through the figure of a recluse."
+    },
+    "description": {
+      "zh": "贞元十七年（801）冬作于长安。韩愈候调不得，借送李愿归盘谷，写富贵、隐士、奔竞三种人，抒发不平。苏轼称其为唐代第一篇文章。",
+      "en": "Written at Chang’an in the winter of 801 while Han Yu waited for an appointment. Through Li Yuan’s return to the Pangu valley he contrasts the powerful, the true recluse, and the sycophantic careerist. Su Shi called it the finest prose of the Tang."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-zhangjianfeng-death-0800"
+    ]
+  },
+  {
+    "id": "hanyu-simenboshi-0802",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "授四门博士",
+      "en": "Appointed Erudite of the Four Gates"
+    },
+    "date": "0802-03-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "贞元十八年春，授国子监四门博士，收召后学。",
+      "en": "In spring 802 he was appointed erudite of the Four Gates School and gathered disciples."
+    },
+    "description": {
+      "zh": "贞元十八年（802）春，韩愈授国子监四门博士。时士大夫耻于从师，韩愈抗颜为师，收召后学，作《师说》《答李翊书》，倡导古文与师道。",
+      "en": "In the spring of 802 Han Yu was appointed erudite of the Four Gates School. When officials disdained studying under teachers, he boldly took disciples and wrote “On Teachers” and “Reply to Li Yi”, promoting classical prose and the master-disciple relation."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-daliyishu-0802",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《答李翊书》",
+      "en": "“Reply to Li Yi”"
+    },
+    "date": "0802-06-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "论学文之道：“无望其速成，无诱于势利。”",
+      "en": "On learning to write: do not seek quick success or be tempted by power and profit."
+    },
+    "description": {
+      "zh": "贞元十八年（802）作，答李翊问作文。韩愈提出学古文须先立行、养气，反对蹈袭，是唐代古文运动的重要文论。",
+      "en": "Written in 802 in reply to Li Yi’s questions on writing. Han Yu argues that the student of ancient prose must first establish his conduct and nourish his vital force, and must not merely imitate; it is a key document of the Classical Prose Movement."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-simenboshi-0802"
+    ]
   },
   {
     "id": "hanyu-shishuo-0802",
     "atlasId": "tang-song-badajia",
     "name": {
       "zh": "作《师说》",
-      "en": "\"On Teachers\""
+      "en": "“On Teachers”"
     },
-    "date": "0802-01-01",
+    "date": "0802-06-01",
     "location": {
       "lng": 108.94,
       "lat": 34.34,
@@ -310,7 +1638,297 @@
     },
     "description": {
       "zh": "约贞元十八年（802）作于长安，韩愈时任四门博士。文章批评士大夫耻于从师之风，提出“道之所存，师之所存”。系年据通行说法。",
-      "en": "Written in Chang'an around 802, when Han Yu was an erudite of the Four Gates School. The essay criticises the gentleman-officials' reluctance to study under teachers and argues that wherever the Way is, there the teacher is. Dating follows conventional scholarship."
+      "en": "Written at Chang’an around 802, when Han Yu was erudite of the Four Gates School. The essay criticises officials’ refusal to study under teachers and argues that wherever the Way is, there the teacher is. Dating follows conventional scholarship."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-simenboshi-0802"
+    ]
+  },
+  {
+    "id": "hanyu-songmengdongye-0802",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《送孟东野序》",
+      "en": "“Preface: Seeing Meng Dongye Off”"
+    },
+    "date": "0802-06-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“大凡物不得其平则鸣。”",
+      "en": "“Generally, when things are not at peace, they cry out.”"
+    },
+    "description": {
+      "zh": "贞元十八年（802），孟郊赴溧阳尉，韩愈作序送之。提出“不平则鸣”，历数历代善鸣者，是韩愈文论名篇。",
+      "en": "In 802 Meng Jiao left for the post of Liyang defender, and Han Yu wrote this preface. Its doctrine that “things cry out when they are not at peace” surveys the great voices of the past and is a central statement of Han Yu’s literary theory."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-simenboshi-0802"
+    ]
+  },
+  {
+    "id": "hanyu-yuandao-0802",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《原道》",
+      "en": "“On the Origin of the Way”"
+    },
+    "date": "0802-06-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "倡仁义道德，排佛老，建立道统。",
+      "en": "A manifesto of Confucian ethics, anti-Buddhist and anti-Daoist polemic, and the Confucian lineage."
+    },
+    "description": {
+      "zh": "约作于贞元十八年（802）前后，韩愈四门博士任上。文章提出“博爱之谓仁，行而宜之之谓义”，构建尧舜禹汤文武周公孔孟的道统，排斥佛老，是韩愈思想纲领。系年有贞元末、元和初异说。",
+      "en": "Written around 802 while Han Yu was at the Four Gates School. It defines benevolence as universal love and righteousness as acting rightly, constructs a lineage from Yao and Shun through Confucius and Mencius, and attacks Buddhism and Daoism. Some scholars date it to the late Zhenyuan or early Yuanhe era."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-simenboshi-0802"
+    ]
+  },
+  {
+    "id": "hanyu-yuanduan-0802",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《原毁》",
+      "en": "“On Slandering Others”"
+    },
+    "date": "0802-06-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "论“责己重以周，待人轻以约”。",
+      "en": "On judging oneself strictly and others leniently."
+    },
+    "description": {
+      "zh": "约与《原道》同时，针对当时士大夫“怠者不能修，忌者畏人修”的风气，主张责己严、待人宽。系年待考。",
+      "en": "Written around the same time as “On the Origin of the Way”. Against officials who excuse their own idleness and resent the efforts of others, Han Yu urges strict self-examination and lenient judgement of others. Dating uncertain."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-simenboshi-0802"
+    ]
+  },
+  {
+    "id": "hanyu-yuanxing-0802",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《原性》",
+      "en": "“On the Origin of Human Nature”"
+    },
+    "date": "0802-06-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "论性三品，反对佛老性情之说。",
+      "en": "A theory of three grades of human nature against Buddhist and Daoist accounts."
+    },
+    "description": {
+      "zh": "约作于贞元末元和初，提出性有上中下三品，情接于物而生，与董仲舒、扬雄诸说辨异。系年待考。",
+      "en": "Written around the turn of the ninth century. Han Yu proposes three grades of nature and describes emotion as arising when nature responds to things, distinguishing his view from those of Dong Zhongshu and Yang Xiong. Dating uncertain."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-simenboshi-0802"
+    ]
+  },
+  {
+    "id": "hanyu-jishierlang-0803",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《祭十二郎文》",
+      "en": "“Sacrifice to the Twelfth Nephew”"
+    },
+    "date": "0803-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "祭侄韩老成，被誉为“千古第一祭文”。",
+      "en": "A sacrifice to his nephew Han Laocheng, often called the finest mourning essay in Chinese."
+    },
+    "description": {
+      "zh": "贞元十九年（803），韩愈闻侄韩老成（十二郎）卒，作祭文。追叙幼年孤苦、兄嫂抚养与聚散生死，语语从肺腑流出，是古代祭文名篇。",
+      "en": "In 803 Han Yu learned of the death of his nephew Han Laocheng, the “Twelfth Nephew”. The sacrifice recalls their orphaned childhood, their sister-in-law’s care, and the separations and deaths of the family; it is a canonical mourning text."
     },
     "images": [],
     "sources": [
@@ -343,13 +1961,13 @@
     ]
   },
   {
-    "id": "hanyu-yushitai-0803",
+    "id": "hanyu-songdongshaonan-0803",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "任监察御史",
-      "en": "Appointed Censor"
+      "zh": "作《送董邵南序》",
+      "en": "“Preface: Seeing Dong Shaonan Off”"
     },
-    "date": "0803-02-01",
+    "date": "0803-01-01",
     "location": {
       "lng": 108.94,
       "lat": 34.34,
@@ -361,14 +1979,14 @@
     "entityIds": [
       "hanyu"
     ],
-    "category": "仕宦",
+    "category": "创作",
     "summary": {
-      "zh": "入朝任监察御史，因上疏言事被贬。",
-      "en": "He became a censor and was demoted after submitting a memorial."
+      "zh": "送董邵南游河北，寓讽藩镇之意。",
+      "en": "A farewell preface to a failed candidate going to the rebellious Hebei provinces, with a subtle remonstrance."
     },
     "description": {
-      "zh": "贞元十九年（803），韩愈任监察御史。同年关中大旱，上《论天旱人饥状》，触怒权贵，被贬为连州阳山令。",
-      "en": "In 803 Han Yu was appointed censor. That year he submitted a memorial on drought and famine in the capital region, angered powerful officials, and was demoted to magistrate of Yangshan in Lianzhou."
+      "zh": "贞元十九年（803），董邵南举进士不第，将游河北藩镇，韩愈作序送之。表面送行，实寓“明天子在上，可以出而仕”的讽劝。",
+      "en": "In 803 Dong Shaonan, having failed the jinshi, set out for the autonomous Hebei provinces. Han Yu’s preface seems to bid him farewell but quietly urges that with a wise emperor on the throne, a scholar should serve the court rather than the provinces."
     },
     "images": [],
     "sources": [
@@ -393,15 +2011,418 @@
     ],
     "importance": 2,
     "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yushitai-0803"
+    ]
+  },
+  {
+    "id": "hanyu-songwenchang-0803",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《送浮屠文畅师序》",
+      "en": "“Preface: Seeing the Monk Wenchang Off”"
+    },
+    "date": "0803-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "送僧文畅游河北，重申儒者之道。",
+      "en": "A farewell to a Buddhist monk that restates the Confucian way rather than Buddhist doctrine."
+    },
+    "description": {
+      "zh": "约贞元十九年（803）作。文畅上人将游河北，韩愈作序，不以浮屠之说相赠，而告以先王之道、君臣父子之礼，体现其排佛立场。",
+      "en": "Written around 803. When the monk Wenchang set out for Hebei, Han Yu declined to commend Buddhist teaching and instead expounded the way of the ancient kings and the obligations of ruler and subject, father and son."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yushitai-0803"
+    ]
+  },
+  {
+    "id": "hanyu-yushitai-0803",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "任监察御史",
+      "en": "Censor"
+    },
+    "date": "0803-02-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "贞元十九年迁监察御史，上疏论天旱人饥、宫市之弊。",
+      "en": "In 803 he became a censor and memorialised on drought, famine, and the abuses of the palace market."
+    },
+    "description": {
+      "zh": "贞元十九年（803），韩愈迁监察御史。关中大旱，上《御史台上论天旱人饥状》，并论宫市之弊，触怒权幸，冬贬连州阳山令。",
+      "en": "In 803 Han Yu was promoted to censor. When the capital region suffered drought, he submitted a memorial on the famine and on the abuses of the palace market, angering powerful favourites; that winter he was banished to Yangshan in Lianzhou."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-bian-yangshan-0803",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "贬连州阳山令",
+      "en": "Exiled to Yangshan"
+    },
+    "date": "0803-12-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "贬谪",
+    "summary": {
+      "zh": "贞元十九年冬，因上疏论事贬阳山令。",
+      "en": "In the winter of 803 he was banished to be magistrate of Yangshan for his memorials."
+    },
+    "description": {
+      "zh": "贞元十九年（803）冬，韩愈因《论天旱人饥状》及论宫市，被贬为连州阳山令。次年春抵阳山，在任兴学爱民，岭南人称“有爱在民”。",
+      "en": "In the winter of 803, for his memorial on drought and famine and his criticism of the palace market, Han Yu was banished to be magistrate of Yangshan in Lianzhou. He reached the post in spring 804 and governed with care for the people, promoting schools; local tradition remembered him as “one who loved the people”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
       "datePrecision": "year"
     }
+  },
+  {
+    "id": "hanyu-tianhan-0803",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "上《论天旱人饥状》",
+      "en": "“Memorial on Drought and Famine”"
+    },
+    "date": "0803-12-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "奏关中旱饥，请减免赋税。",
+      "en": "A memorial on drought and famine in the capital region, asking for tax relief."
+    },
+    "description": {
+      "zh": "贞元十九年（803）冬，关中大旱，韩愈以监察御史上《御史台上论天旱人饥状》，请减免赋税、赈济灾民，并论宫市之弊，触怒权幸，遂贬阳山。",
+      "en": "In the winter of 803, with the capital region stricken by drought, Han Yu as censor submitted a memorial asking for tax remission and famine relief and attacking the abuses of the palace market. Powerful favourites were angered, and he was banished to Yangshan."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yushitai-0803"
+    ]
+  },
+  {
+    "id": "hanyu-songquce-0804",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《送区册序》",
+      "en": "“Preface: Seeing Qu Ce Off”"
+    },
+    "date": "0804-01-01",
+    "location": {
+      "lng": 112.64,
+      "lat": 24.47,
+      "place": {
+        "zh": "连州阳山（今广东阳山）",
+        "en": "Yangshan, Lianzhou (modern Yangshan, Guangdong)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "送区册自阳山归，写岭南风土。",
+      "en": "A farewell to a student returning from Yangshan, describing the southern frontier."
+    },
+    "description": {
+      "zh": "贞元二十年（804）作于阳山。区册自南海来从学，将归，韩愈作序送之，写阳山荒僻与士人向学之难。",
+      "en": "Written at Yangshan in 804. Qu Ce had come from the southern coast to study with Han Yu and was now returning; the preface describes the remoteness of Yangshan and the difficulty of scholarship there."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yangshan-0804"
+    ]
+  },
+  {
+    "id": "hanyu-xianzhai-0804",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《县斋有怀》",
+      "en": "“Thoughts from the County Studio”"
+    },
+    "date": "0804-01-01",
+    "location": {
+      "lng": 112.64,
+      "lat": 24.47,
+      "place": {
+        "zh": "连州阳山（今广东阳山）",
+        "en": "Yangshan, Lianzhou (modern Yangshan, Guangdong)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "阳山县斋抒怀，自伤贬谪。",
+      "en": "A poem from the Yangshan county studio lamenting his exile."
+    },
+    "description": {
+      "zh": "贞元二十年（804）作于阳山。诗述少年志学、仕途坎坷与贬谪蛮荒的苦闷，是研究韩愈阳山时期心境的重要作品。",
+      "en": "Written at Yangshan in 804. The poem traces his youthful studies, the frustrations of office, and the misery of banishment to the far south, an important witness to his state of mind in exile."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yangshan-0804"
+    ]
+  },
+  {
+    "id": "hanyu-yanxiting-0804",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《燕喜亭记》",
+      "en": "“Record of the Yanxi Pavilion”"
+    },
+    "date": "0804-01-01",
+    "location": {
+      "lng": 112.64,
+      "lat": 24.47,
+      "place": {
+        "zh": "连州阳山（今广东阳山）",
+        "en": "Yangshan, Lianzhou (modern Yangshan, Guangdong)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "记阳山燕喜亭山水，寓贬谪中的自适。",
+      "en": "A record of the Yanxi Pavilion and its landscape, finding composure in exile."
+    },
+    "description": {
+      "zh": "贞元二十年（804）作于阳山。为王弘中建燕喜亭作记，写山泉丘壑与登临之乐，是韩愈贬谪时期散文代表作。",
+      "en": "Written at Yangshan in 804 for the Yanxi Pavilion built by Wang Hongzhong. It describes springs, hills, and the pleasure of climbing, and is a representative essay of Han Yu’s exile years."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yangshan-0804"
+    ]
   },
   {
     "id": "hanyu-yangshan-0804",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "贬阳山令",
-      "en": "Demoted to Yangshan"
+      "zh": "至阳山任所",
+      "en": "Arriving at Yangshan"
     },
     "date": "0804-03-01",
     "location": {
@@ -417,12 +2438,12 @@
     ],
     "category": "贬谪",
     "summary": {
-      "zh": "被贬为阳山县令，在岭南约一年。",
-      "en": "He served as magistrate of Yangshan in Lingnan for about a year."
+      "zh": "贞元二十年春抵阳山，兴学爱民，约一年。",
+      "en": "He arrived at Yangshan in spring 804 and served about a year, promoting schools and caring for the people."
     },
     "description": {
-      "zh": "贞元二十年（804），韩愈抵达阳山，任县令约一年。在贬所仍关心民瘼，与当地士人往还。",
-      "en": "In 804 Han Yu arrived at Yangshan and served as magistrate for about a year, still attentive to local welfare and in contact with local scholars."
+      "zh": "贞元二十年（804）春，韩愈抵阳山任所。在任兴办学校、教民耕渔，作《燕喜亭记》《县斋有怀》《送区册序》等。永贞元年（805）遇赦，离阳山。",
+      "en": "In the spring of 804 Han Yu reached Yangshan. There he founded schools, taught farming and fishing, and wrote “Record of the Yanxi Pavilion”, “Thoughts from the County Studio”, and “Preface for Qu Ce”. Pardoned in 805, he left Yangshan."
     },
     "images": [],
     "sources": [
@@ -448,6 +2469,326 @@
     "importance": 3,
     "extensions": {
       "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-jingtan-0805",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《荆潭唱和诗序》",
+      "en": "“Preface to the Jingtan Matching Poems”"
+    },
+    "date": "0805-01-01",
+    "location": {
+      "lng": 112.19,
+      "lat": 30.35,
+      "place": {
+        "zh": "江陵府（今湖北荆州）",
+        "en": "Jiangling (modern Jingzhou, Hubei)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "论“欢愉之辞难工，穷苦之言易好”。",
+      "en": "On how joyful words are hard to perfect while words of hardship come easily."
+    },
+    "description": {
+      "zh": "永贞元年（805）作于江陵，为荆南裴均、湖南杨凭唱和诗作序。提出“欢愉之辞难工，穷苦之言易好”，是韩愈重要诗论。",
+      "en": "Written at Jiangling in 805 for the matching poems of Pei Jun of Jingnan and Yang Ping of Hunan. Its claim that joyful speech is hard to perfect while suffering speaks well is a key statement of Han Yu’s poetics."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-jiangling-0805"
+    ]
+  },
+  {
+    "id": "hanyu-xiangzhong-0805",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《湘中》",
+      "en": "“In the Xiang River Region”"
+    },
+    "date": "0805-01-01",
+    "location": {
+      "lng": 113.08,
+      "lat": 28.81,
+      "place": {
+        "zh": "汨罗江畔",
+        "en": "Banks of the Miluo River"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“猿愁鱼踊水翻波，自古流传是汨罗。”",
+      "en": "“Apes wail, fish leap, the water churns: this is the Miluo of old legend.”"
+    },
+    "description": {
+      "zh": "永贞元年（805）赴江陵途中经汨罗，吊屈原，作此诗。以“空闻渔父扣舷歌”写忠不见用的寂寞。",
+      "en": "On the way to Jiangling in 805 Han Yu passed the Miluo River and commemorated Qu Yuan. The closing image of the fisherman’s song heard in vain gives voice to loyal service unrecognised."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-jiangling-0805"
+    ],
+    "poem": {
+      "title": "湘中",
+      "form": "七言绝句",
+      "stanzas": [
+        [
+          "猿愁鱼踊水翻波，自古流传是汨罗。",
+          "蘋藻满盘无处奠，空闻渔父扣舷歌。"
+        ]
+      ],
+      "note": "永贞元年（805）赴江陵途中经汨罗吊屈原作。",
+      "source": "《韩昌黎诗系年集释》"
+    }
+  },
+  {
+    "id": "hanyu-chenzhou-0805",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "郴州待命",
+      "en": "Waiting at Chenzhou"
+    },
+    "date": "0805-05-01",
+    "location": {
+      "lng": 113.02,
+      "lat": 25.77,
+      "place": {
+        "zh": "郴州",
+        "en": "Chenzhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "永贞元年遇赦离阳山，于郴州待新命。",
+      "en": "Pardoned in 805, he left Yangshan and waited at Chenzhou for a new appointment."
+    },
+    "description": {
+      "zh": "永贞元年（805），顺宗即位大赦，韩愈离阳山，于郴州待命。八月授江陵府法曹参军，遂北上，经衡山赴江陵。",
+      "en": "In 805, after Emperor Shunzong’s accession and general pardon, Han Yu left Yangshan and waited at Chenzhou. In the eighth month he was appointed legal officer at Jiangling and travelled north by way of Mount Heng."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-jiangling-0805",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "授江陵法曹参军",
+      "en": "Legal Officer at Jiangling"
+    },
+    "date": "0805-08-01",
+    "location": {
+      "lng": 112.19,
+      "lat": 30.35,
+      "place": {
+        "zh": "江陵府（今湖北荆州）",
+        "en": "Jiangling (modern Jingzhou, Hubei)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "八月授江陵府法曹参军，秋抵江陵。",
+      "en": "In the eighth month he was appointed legal officer at Jiangling and arrived there in autumn."
+    },
+    "description": {
+      "zh": "永贞元年（805）八月，韩愈授江陵府法曹参军。韩愈对这一“职掌猥杂”的俗吏之职颇为不满，作《八月十五夜赠张功曹》《谒衡岳庙》等。元和元年（806）六月召还长安。",
+      "en": "In the eighth month of 805 Han Yu was appointed legal officer at Jiangling, a minor post he resented. There he wrote “Mid-Autumn Night, for Secretary Zhang” and “Visiting the Heng Mountain Temple”. In the sixth month of 806 he was recalled to Chang’an."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-yueheng-0805",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《谒衡岳庙遂宿岳寺题门楼》",
+      "en": "“Visiting the Heng Mountain Temple and Lodging There”"
+    },
+    "date": "0805-08-01",
+    "location": {
+      "lng": 112.73,
+      "lat": 27.25,
+      "place": {
+        "zh": "衡山",
+        "en": "Mount Heng"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“须臾静扫众峰出，仰见突兀撑青空。”",
+      "en": "“In a moment the clouds are swept away and the peaks appear, jagged against the blue sky.”"
+    },
+    "description": {
+      "zh": "永贞元年（805）秋，韩愈北上江陵，途经衡山，谒衡岳庙，宿岳寺，题诗门楼。写衡山秋雨初霁、众峰突现的奇景，是韩愈山水诗代表作。",
+      "en": "In the autumn of 805, travelling north to Jiangling, Han Yu visited the Heng Mountain temple, lodged there, and wrote this poem on the door tower. It describes the sudden clearing of autumn rain and the appearance of the peaks, a masterpiece of his landscape verse."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-jiangling-0805"
+    ],
+    "poem": {
+      "title": "谒衡岳庙遂宿岳寺题门楼",
+      "form": "七言古诗",
+      "stanzas": [
+        [
+          "五岳祭秩皆三公，四方环镇嵩当中。",
+          "火维地荒足妖怪，天假神柄专其雄。",
+          "喷云泄雾藏半腹，虽有绝顶谁能穷。",
+          "我来正逢秋雨节，阴气晦昧无清风。",
+          "潜心默祷若有应，岂非正直能感通。",
+          "须臾静扫众峰出，仰见突兀撑青空。",
+          "紫盖连延接天柱，石廪腾掷堆祝融。",
+          "森然魄动下马拜，松柏一径趋灵宫。",
+          "粉墙丹柱动光彩，鬼物图画填青红。",
+          "升阶伛偻荐脯酒，欲以菲薄明其衷。",
+          "庙令老人识神意，睢盱侦伺能鞠躬。",
+          "手持杯珓导我掷，云此最吉余难同。",
+          "窜逐蛮荒幸不死，衣食才足甘长终。",
+          "侯王将相望久绝，神纵欲福难为功。",
+          "夜投佛寺上高阁，星月掩映云曈昽。",
+          "猿鸣钟动不知曙，杲杲寒日生于东。"
+        ]
+      ],
+      "note": "永贞元年（805）秋赴江陵途中经衡山作。",
+      "source": "《韩昌黎诗系年集释》"
     }
   },
   {
@@ -504,6 +2845,205 @@
       "datePrecision": "year",
       "routeEvent": false
     }
+  },
+  {
+    "id": "hanyu-bayue-0805",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《八月十五夜赠张功曹》",
+      "en": "“Mid-Autumn Night, for Secretary Zhang”"
+    },
+    "date": "0805-08-15",
+    "location": {
+      "lng": 113.02,
+      "lat": 25.77,
+      "place": {
+        "zh": "郴州",
+        "en": "Chenzhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“一年明月今宵多，人生由命非由他。”",
+      "en": "“Tonight the bright moon of the year is fullest; life is fate, not another’s doing.”"
+    },
+    "description": {
+      "zh": "永贞元年（805）中秋作于郴州，赠同贬的张署（张功曹）。诗写贬谪南荒的艰险与遇赦量移的曲折，悲慨中见旷达。",
+      "en": "Written at Chenzhou at the mid-autumn festival of 805 for Zhang Shu, a fellow exile. It describes the dangers of the southern wilderness and the twists of pardon and transfer, moving from grief to acceptance."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-chenzhou-0805"
+    ],
+    "poem": {
+      "title": "八月十五夜赠张功曹",
+      "form": "七言古诗",
+      "stanzas": [
+        [
+          "纤云四卷天无河，清风吹空月舒波。",
+          "沙平水息声影绝，一杯相属君当歌。",
+          "君歌声酸辞且苦，不能听终泪如雨。",
+          "洞庭连天九疑高，蛟龙出没猩鼯号。",
+          "十生九死到官所，幽居默默如藏逃。",
+          "下床畏蛇食畏药，海气湿蛰熏腥臊。",
+          "昨者州前捶大鼓，嗣皇继圣登夔皋。",
+          "赦书一日行万里，罪从大辟皆除死。",
+          "迁者追回流者还，涤瑕荡垢清朝班。",
+          "州家申名使家抑，坎轲只得移荆蛮。",
+          "判司卑官不堪说，未免捶楚尘埃间。",
+          "同时辈流多上道，天路幽险难追攀。",
+          "君歌且休听我歌，我歌今与君殊科。",
+          "一年明月今宵多，人生由命非由他。",
+          "有酒不饮奈明何。"
+        ]
+      ],
+      "note": "永贞元年（805）中秋作于郴州，赠同贬的张署。",
+      "source": "《韩昌黎诗系年集释》"
+    }
+  },
+  {
+    "id": "hanyu-nanshan-0806",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《南山诗》",
+      "en": "“Poem on the Southern Mountains”"
+    },
+    "date": "0806-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "写终南山全景，联翩奇险。",
+      "en": "A panoramic, craggy poem on the Zhongnan Mountains."
+    },
+    "description": {
+      "zh": "元和元年（806）作。以五十余“或”字句铺写终南山形势，雄奇恣肆，是韩愈五言古诗长篇代表作。",
+      "en": "Written in 806. More than fifty lines beginning with “or” pile up images of the Zhongnan range in a display of rugged grandeur, a major long poem in Han Yu’s five-character ancient style."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-guoziboshi-0806"
+    ]
+  },
+  {
+    "id": "hanyu-yuanheshengde-0806",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《元和圣德诗》",
+      "en": "“Poem on the Sage Virtue of the Yuanhe Reign”"
+    },
+    "date": "0806-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "颂宪宗即位平乱，四言长篇。",
+      "en": "A long four-character poem celebrating Xianzong’s accession and the suppression of rebellions."
+    },
+    "description": {
+      "zh": "元和元年（806）作于长安。以四言颂宪宗即位、平定刘辟等事，是韩愈“以文为诗”、以诗存史的代表作。",
+      "en": "Written at Chang’an in 806. The four-character poem celebrates Xianzong’s accession and the defeat of Liu Pi and others, exemplifying Han Yu’s use of poetry for history."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-guoziboshi-0806"
+    ]
   },
   {
     "id": "liuzongyuan-yongzhou-0806",
@@ -563,8 +3103,8 @@
     "id": "hanyu-guoziboshi-0806",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "召为国子博士",
-      "en": "Recalled as Erudite of the Imperial College"
+      "zh": "权知国子博士",
+      "en": "Acting Erudite of the National Academy"
     },
     "date": "0806-06-01",
     "location": {
@@ -580,12 +3120,66 @@
     ],
     "category": "仕宦",
     "summary": {
-      "zh": "遇赦北还，召为国子博士。",
-      "en": "Pardoned and recalled north, he was appointed erudite of the Imperial College."
+      "zh": "元和元年六月召还长安，权知国子博士。",
+      "en": "Recalled to Chang’an in 806, he acted as erudite of the National Academy."
     },
     "description": {
-      "zh": "贞元二十一年（805）顺宗即位大赦，韩愈北还；元和元年（806）召为国子博士，重返长安。",
-      "en": "Pardoned after Emperor Shunzong's accession in 805, Han Yu returned north and in 806 was appointed erudite of the Imperial College in Chang'an."
+      "zh": "元和元年（806）六月，韩愈自江陵召还长安，权知国子博士。元和三年（808）真授。作《元和圣德诗》《南山诗》等。",
+      "en": "In the sixth month of 806 Han Yu was recalled from Jiangling to Chang’an and appointed acting erudite of the National Academy; he received the substantive post in 808. There he wrote “Poem on the Sage Virtue of the Yuanhe Reign” and “Poem on the Southern Mountains”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-huibian-0807",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《讳辩》",
+      "en": "“On the Taboo of Names”"
+    },
+    "date": "0807-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "为李贺应举辩，反“避讳”之滥。",
+      "en": "A defence of Li He’s right to sit the examinations against absurd name-taboo arguments."
+    },
+    "description": {
+      "zh": "约元和二年（807）作。李贺父名晋肃，时人谓贺不得应进士试，韩愈作《讳辩》驳之，谓“父名晋肃，子不得举进士；若父名仁，子不得为人乎？”系年待考。",
+      "en": "Written around 807. When contemporaries argued that Li He could not sit the jinshi because his father’s name contained the character jin, Han Yu ridiculed the taboo: if a father were named Ren, would his son be forbidden to be human? Dating uncertain."
     },
     "images": [],
     "sources": [
@@ -610,8 +3204,128 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
-    }
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-guoziboshi-0806"
+    ]
+  },
+  {
+    "id": "hanyu-yucuiqun-0807",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《与崔群书》",
+      "en": "“Letter to Cui Qun”"
+    },
+    "date": "0807-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "论交友与士人出处。",
+      "en": "On friendship and the scholar’s conduct in office and retirement."
+    },
+    "description": {
+      "zh": "约元和二年（807）作，与友人崔群论交游、仕途与文章，见韩愈中年心境。系年待考。",
+      "en": "Written around 807 to his friend Cui Qun, discussing friendship, official career, and writing, and revealing Han Yu’s mood in middle age. Dating uncertain."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-guoziboshi-0806"
+    ]
+  },
+  {
+    "id": "hanyu-zhangzhongcheng-0807",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《张中丞传后叙》",
+      "en": "“Postscript to the Biography of Censor Zhang”"
+    },
+    "date": "0807-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "补李翰《张巡传》之阙，辨许远之诬。",
+      "en": "A supplement to Li Han’s biography of Zhang Xun, defending Xu Yuan against slander."
+    },
+    "description": {
+      "zh": "元和二年（807）作。读李翰《张中丞传》，补记张巡、许远、南霁云守睢阳事，辨许远之诬，是韩愈史传散文名篇。",
+      "en": "Written in 807 after reading Li Han’s biography of Zhang Xun. Han Yu supplements the account of the defence of Suiyang by Zhang Xun, Xu Yuan, and Nan Jiyun and rebuts the slander against Xu Yuan; it is a masterpiece of historical prose."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-guoziboshi-0806"
+    ]
   },
   {
     "id": "liuzongyuan-jiangxue-0807",
@@ -746,6 +3460,60 @@
     ]
   },
   {
+    "id": "hanyu-duguan-0809",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "改都官员外郎，分司东都",
+      "en": "Vice Director of the Ministry of Justice, Eastern Capital"
+    },
+    "date": "0809-06-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "东都洛阳",
+        "en": "Luoyang, Eastern Capital"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元和四年六月，改都官员外郎、分司东都，兼判祠部。",
+      "en": "In the sixth month of 809 he became vice director of the Ministry of Justice in the eastern capital, also overseeing the Bureau of Sacrifices."
+    },
+    "description": {
+      "zh": "元和四年（809）六月，韩愈改都官员外郎、分司东都，兼判祠部，居洛阳。因祠部事务与宦官冲突，次年降授河南令。",
+      "en": "In the sixth month of 809 Han Yu was appointed vice director of the Ministry of Justice in the eastern capital, additionally overseeing the Bureau of Sacrifices, and lived at Luoyang. Conflicts with eunuchs over sacrificial affairs led to his demotion to magistrate of Henan the next year."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
     "id": "liuzongyuan-bushezhe-0809",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -802,6 +3570,1090 @@
     "relatedIds": [
       "liuzongyuan-yongzhou-0806"
     ]
+  },
+  {
+    "id": "hanyu-henanling-0810",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "降授河南令",
+      "en": "Magistrate of Henan"
+    },
+    "date": "0810-01-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "东都洛阳",
+        "en": "Luoyang, Eastern Capital"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元和五年降授河南县令，抑制藩镇军人，兴学。",
+      "en": "In 810 he was demoted to magistrate of Henan, where he curbed garrison soldiers and promoted schools."
+    },
+    "description": {
+      "zh": "元和五年（810），韩愈降授河南县令。时魏、郓、幽、镇四镇留守潜蓄士兵、窝藏逃犯，韩愈部署官吏，切断其与百姓往来，留守畏惧敛手。任内兴学，作《送石处士序》《送温处士赴河阳军序》等。",
+      "en": "In 810 Han Yu was demoted to magistrate of Henan. When the留守 offices of four restive provinces secretly kept soldiers and sheltered fugitives, he organised his officials to cut their contacts with the populace; the garrisons backed down. He promoted schools and wrote “Preface for the Recluse Shi” and “Preface for the Recluse Wen on Going to the Heyang Army”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-huashannv-0810",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《华山女》",
+      "en": "“The Woman of Mount Hua”"
+    },
+    "date": "0810-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "讽刺女道士惑众，反映佛道之盛。",
+      "en": "A satire on a Daoist priestess and the crowds she draws, reflecting the fashion for Buddhism and Daoism."
+    },
+    "description": {
+      "zh": "约元和年间作。写华山女道士以姿色惑众、士女奔走，讽刺宗教迷信，是韩愈排佛老的诗体表达。系年待考。",
+      "en": "Written around the Yuanhe era. A Daoist priestess from Mount Hua draws crowds by her beauty; the poem satirises religious credulity and expresses Han Yu’s anti-Buddhist, anti-Daoist stance in verse. Dating uncertain."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-henanling-0810"
+    ]
+  },
+  {
+    "id": "hanyu-luhunshanhuo-0810",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《陆浑山火和皇甫湜用其韵》",
+      "en": "“Matching Huangfu Shi on the Luhun Mountain Fire”"
+    },
+    "date": "0810-01-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "东都洛阳",
+        "en": "Luoyang, Eastern Capital"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "写陆浑山火，奇险瑰丽。",
+      "en": "A wild, fantastical poem on a mountain fire at Luhun."
+    },
+    "description": {
+      "zh": "约元和五年（810）作于洛阳，和皇甫湜诗。以奇险笔法写山火，是韩愈“奇险”诗风代表。",
+      "en": "Written at Luoyang around 810, matching a poem by Huangfu Shi. Its bizarre and violent imagery of a mountain fire exemplifies Han Yu’s “strange and dangerous” style."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-henanling-0810"
+    ]
+  },
+  {
+    "id": "hanyu-shuishizi-0810",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《谁氏子》",
+      "en": "“Whose Son Is This?”"
+    },
+    "date": "0810-01-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "东都洛阳",
+        "en": "Luoyang, Eastern Capital"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "讥士人弃亲学仙。",
+      "en": "A satire on a young man who abandons his mother to seek immortality."
+    },
+    "description": {
+      "zh": "约元和年间作。写谁氏子弃母入山学仙，韩愈以儒者立场讥之，反映其排佛老、重人伦的思想。",
+      "en": "Written around the Yuanhe era. A young man leaves his mother to seek immortality in the mountains; Han Yu’s Confucian satire reflects his opposition to Buddhism and Daoism and his stress on human bonds."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-henanling-0810"
+    ]
+  },
+  {
+    "id": "hanyu-songshichushi-0810",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《送石处士序》",
+      "en": "“Preface: Seeing the Recluse Shi Off”"
+    },
+    "date": "0810-01-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "东都洛阳",
+        "en": "Luoyang, Eastern Capital"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "送石洪赴河阳乌重胤幕。",
+      "en": "A farewell to the recluse Shi Hong, going to serve under Wu Chongyin at Heyang."
+    },
+    "description": {
+      "zh": "元和五年（810）作于洛阳。石洪隐居嵩山，乌重胤镇河阳，辟为参谋，韩愈作序送之，写处士出仕之机。",
+      "en": "Written at Luoyang in 810. Shi Hong, a recluse of Mount Song, was recruited as a staff adviser by Wu Chongyin at Heyang; Han Yu’s preface marks the recluse’s entry into service."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-henanling-0810"
+    ]
+  },
+  {
+    "id": "hanyu-songwenshushi-0810",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《送温处士赴河阳军序》",
+      "en": "“Preface: Seeing the Recluse Wen Off to the Heyang Army”"
+    },
+    "date": "0810-01-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "东都洛阳",
+        "en": "Luoyang, Eastern Capital"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "送温造赴河阳幕，叹贤者尽出。",
+      "en": "A farewell to Wen Zao, noting that the worthy men of the region have all been gathered into service."
+    },
+    "description": {
+      "zh": "元和五年（810）作。温造继石洪赴河阳乌重胤幕，韩愈作序，有“伯乐一过冀北之野，而马群遂空”之喻。",
+      "en": "Written in 810. When Wen Zao followed Shi Hong into Wu Chongyin’s service at Heyang, Han Yu’s preface used the image of Bo Le passing through the north of Ji and leaving the horse pastures empty."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-henanling-0810"
+    ]
+  },
+  {
+    "id": "hanyu-shiguge-0811",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《石鼓歌》",
+      "en": "“Song of the Stone Drums”"
+    },
+    "date": "0811-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "咏石鼓，叹古文湮没。",
+      "en": "A poem on the Stone Drums, lamenting the neglect of ancient letters."
+    },
+    "description": {
+      "zh": "元和六年（811）作。韩愈见石鼓，考其来历，叹周宣王中兴之迹与古文之废，主张以石鼓置太学。是韩愈七古长篇名作。",
+      "en": "Written in 811. Han Yu examines the Stone Drums, traces them to the Zhou restoration under King Xuan, laments the neglect of ancient writing, and urges that they be placed in the National Academy. It is a major long poem in his seven-character ancient style."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-zhifang-0811"
+    ]
+  },
+  {
+    "id": "hanyu-songqiongwen-0811",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《送穷文》",
+      "en": "“Address to the God of Poverty”"
+    },
+    "date": "0811-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "拟人化“五穷”，自嘲困顿。",
+      "en": "A mock address to the five spirits of poverty, turning hardship into self-mockery."
+    },
+    "description": {
+      "zh": "元和六年（811）正月作。韩愈以“智穷、学穷、文穷、命穷、交穷”五鬼自嘲，表面送穷，实为自慰，是韩愈杂文名篇。",
+      "en": "Written in the first month of 811. Han Yu personifies five spirits of poverty—of intelligence, learning, letters, fate, and friendship—and sends them away, in a mock exorcism that is really self-consolation. It is a famous example of his miscellaneous prose."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-zhifang-0811"
+    ]
+  },
+  {
+    "id": "hanyu-zhifang-0811",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "迁职方员外郎",
+      "en": "Vice Director of the Bureau of Operations"
+    },
+    "date": "0811-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元和六年任尚书职方员外郎，回长安。",
+      "en": "In 811 he became vice director of the Bureau of Operations and returned to Chang’an."
+    },
+    "description": {
+      "zh": "元和六年（811），韩愈任尚书职方员外郎，回长安。作《石鼓歌》《送穷文》等。",
+      "en": "In 811 Han Yu was appointed vice director of the Bureau of Operations and returned to Chang’an. There he wrote “Song of the Stone Drums” and “Address to the God of Poverty”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩愈年谱》",
+        "author": "吕大防等",
+        "year": 1991,
+        "note": "生平与仕历编年"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "hanyu-fu-boshi-0812",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "复为国子博士",
+      "en": "Erudite Again"
+    },
+    "date": "0812-02-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元和七年二月，因论柳涧事复为国子博士。",
+      "en": "In the second month of 812, after memorialising on the Liu Jian case, he was made erudite again."
+    },
+    "description": {
+      "zh": "元和七年（812）二月，韩愈因上疏论华阴令柳涧事，被指妄论，复为国子博士。自以才高屡黜，作《进学解》自喻。",
+      "en": "In the second month of 812 Han Yu memorialised on the case of Liu Jian, magistrate of Huayin, and was accused of reckless argument; he was reappointed erudite. Believing his talents slighted, he wrote “On Progress in Learning” to voice his frustration."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-diaozhangji-0813",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《调张籍》",
+      "en": "“Bantering with Zhang Ji”"
+    },
+    "date": "0813-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“李杜文章在，光焰万丈长。”",
+      "en": "“The writings of Li and Du remain, their radiance ten thousand fathoms long.”"
+    },
+    "description": {
+      "zh": "约元和八年（813）作，赠张籍。韩愈推尊李白、杜甫，讥笑谤伤李杜者“蚍蜉撼大树”，是唐代李杜并称的重要文献。",
+      "en": "Written around 813 for Zhang Ji. Han Yu honours Li Bai and Du Fu and mocks their detractors as ants trying to shake a great tree; it is an important witness to the paired canonisation of Li and Du."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-fu-boshi-0812"
+    ]
+  },
+  {
+    "id": "hanyu-jinxuejie-0813",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《进学解》",
+      "en": "“On Progress in Learning”"
+    },
+    "date": "0813-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“业精于勤，荒于嬉；行成于思，毁于随。”",
+      "en": "“Learning is perfected by diligence and ruined by play; conduct is formed by thought and destroyed by drift.”"
+    },
+    "description": {
+      "zh": "元和八年（813）作。韩愈三为博士，久不迁，作《进学解》以自喻。借国子先生与诸生问答，发泄才高被黜的不平，宰相读后改其官。",
+      "en": "Written in 813. Having served as erudite three times without promotion, Han Yu wrote this dialogue between the National Academy instructor and his students to vent his frustration at talent ignored. The chancellor read it and changed his post."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-fu-boshi-0812"
+    ]
+  },
+  {
+    "id": "hanyu-maoyingzhuan-0813",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《毛颖传》",
+      "en": "“The Biography of Mao Ying”"
+    },
+    "date": "0813-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "以毛笔为传主，游戏成文。",
+      "en": "A mock biography of the writing brush."
+    },
+    "description": {
+      "zh": "约元和八年（813）作。仿史传体为毛笔（毛颖）立传，寓庄于谐。柳宗元读后作《读韩愈所著毛颖传后题》，称其“有益于世”。",
+      "en": "Written around 813. Casting the writing brush as “Mao Ying”, Han Yu composes a mock official biography, combining humour with serious intent. Liu Zongyuan defended it as beneficial to the world."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-fu-boshi-0812"
+    ]
+  },
+  {
+    "id": "hanyu-shunzongshilu-0813",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "修《顺宗实录》",
+      "en": "Compiling the Veritable Records of Shunzong"
+    },
+    "date": "0813-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "任史馆修撰，修成《顺宗实录》五卷。",
+      "en": "As historiographer he compiled the five-volume Veritable Records of Emperor Shunzong."
+    },
+    "description": {
+      "zh": "元和八年（813）至九年（814），韩愈以比部郎中、史馆修撰，主持修撰《顺宗实录》五卷。此书后为《旧唐书》所本，是韩愈史学代表作。",
+      "en": "From 813 to 814, as director of the Bureau of Revenue and historiographer, Han Yu led the compilation of the five-volume Veritable Records of Shunzong. The work became a source for the Old Tang History and is his major historical achievement."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "endDate": "0814-12-31",
+    "relatedIds": [
+      "hanyu-bibu-0813"
+    ]
+  },
+  {
+    "id": "hanyu-bibu-0813",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "改比部郎中、史馆修撰",
+      "en": "Director of the Bureau of Revenue and Historiographer"
+    },
+    "date": "0813-03-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元和八年三月，改比部郎中、史馆修撰，修《顺宗实录》。",
+      "en": "In the third month of 813 he became director of the Bureau of Revenue and historiographer, compiling the Veritable Records of Shunzong."
+    },
+    "description": {
+      "zh": "元和八年（813）三月，宰相览《进学解》，奇其才，改韩愈为比部郎中、史馆修撰，奉命修撰《顺宗实录》。",
+      "en": "In the third month of 813 the chancellor, impressed by “On Progress in Learning”, appointed Han Yu director of the Bureau of Revenue and historiographer, charging him with compiling the Veritable Records of Emperor Shunzong."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-zhenyao-0814",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《贞曜先生墓志铭》",
+      "en": "“Epitaph for Mr Zhenyao”"
+    },
+    "date": "0814-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "为孟郊作墓志，痛悼诗友。",
+      "en": "An epitaph for the poet Meng Jiao, mourning a close friend."
+    },
+    "description": {
+      "zh": "元和九年（814），孟郊卒，韩愈为作墓志铭，序其诗“刿目鉥心，刃迎缕解”，痛悼知己。孟郊私谥“贞曜先生”。",
+      "en": "In 814 Meng Jiao died and Han Yu wrote his epitaph, describing poems that “cut the eye and pierce the heart” and mourning a true friend. Meng was privately given the epithet “Mr Zhenyao”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-kaogong-0814"
+    ]
+  },
+  {
+    "id": "hanyu-kaogong-0814",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "转考功郎中、知制诰",
+      "en": "Director of Merit Evaluation and Drafter of Edicts"
+    },
+    "date": "0814-10-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元和九年十月转考功郎中，十二月知制诰。",
+      "en": "In the tenth month of 814 he became director of merit evaluation; in the twelfth month he was given charge of drafting edicts."
+    },
+    "description": {
+      "zh": "元和九年（814）十月，韩愈转考功郎中，仍任史馆修撰；十二月知制诰。作《贞曜先生墓志铭》，悼孟郊。",
+      "en": "In the tenth month of 814 Han Yu was transferred to director of merit evaluation while remaining historiographer; in the twelfth month he was appointed drafter of edicts. He wrote the epitaph for Meng Jiao, “Mr Zhenyao”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-lantiancheng-0815",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《蓝田县丞厅壁记》",
+      "en": "“Wall Record of the Lantian County Assistantship”"
+    },
+    "date": "0815-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "借蓝田县丞厅壁记，讽县丞有职无权。",
+      "en": "A wall record exposing the emptiness of the assistant magistrate’s office."
+    },
+    "description": {
+      "zh": "元和十年（815）作。友人崔斯立为蓝田县丞，郁郁不得志，韩愈为作厅壁记，借“余方有公事，子姑去”之语，讽刺县丞形同虚设。",
+      "en": "Written in 815. His friend Cui Sili, assistant magistrate of Lantian, was frustrated by his powerless post. Han Yu’s wall record, with its dismissive “I am busy with public business; go away for now”, satirises an office that existed in name only."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-zhongshu-0815"
+    ]
+  },
+  {
+    "id": "hanyu-zhongshu-0815",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "拜中书舍人",
+      "en": "Secretary of the Grand Secretariat"
+    },
+    "date": "0815-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元和十年进中书舍人。",
+      "en": "In 815 he was promoted to secretary of the Grand Secretariat."
+    },
+    "description": {
+      "zh": "元和十年（815），韩愈进中书舍人。作《蓝田县丞厅壁记》，为崔斯立鸣不平。",
+      "en": "In 815 Han Yu was promoted to secretary of the Grand Secretariat. He wrote “Wall Record of the Lantian County Assistant Magistracy” on behalf of his frustrated friend Cui Sili."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
   },
   {
     "id": "liuzongyuan-liuzhou-0815",
@@ -940,32 +4792,32 @@
     }
   },
   {
-    "id": "hanyu-caizhou-0817",
+    "id": "hanyu-lunhuaixi-0816",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "随裴度平淮西",
-      "en": "Campaign Against the Huaixi Rebellion"
+      "zh": "上《论淮西事宜状》",
+      "en": "“Memorial on the Huaixi Situation”"
     },
-    "date": "0817-08-01",
+    "date": "0816-01-01",
     "location": {
-      "lng": 114.36,
-      "lat": 32.98,
+      "lng": 108.94,
+      "lat": 34.34,
       "place": {
-        "zh": "蔡州（今河南汝南）",
-        "en": "Caizhou (modern Runan, Henan)"
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
       }
     },
     "entityIds": [
       "hanyu"
     ],
-    "category": "仕宦",
+    "category": "创作",
     "summary": {
-      "zh": "任行军司马，随裴度平定淮西吴元济。",
-      "en": "He served as army secretary under Pei Du in the campaign that crushed Wu Yuanji in Huaixi."
+      "zh": "主张速平淮西，募土兵、四道并进。",
+      "en": "Urging a swift campaign in Huaixi with local recruits and a four-pronged advance."
     },
     "description": {
-      "zh": "元和十二年（817），韩愈任彰义军行军司马，随宰相裴度征讨淮西吴元济。淮西平后，以功迁刑部侍郎。",
-      "en": "In 817 Han Yu served as army secretary under Chancellor Pei Du against Wu Yuanji in Huaixi. After the victory he was promoted to vice minister of justice."
+      "zh": "元和十一年（816）上。韩愈分析淮西形势，主张决心用兵、速战速决，募当地百姓为兵，四道置兵同时进攻。执政不喜，韩愈改太子右庶子。",
+      "en": "Submitted in 816. Han Yu analysed the Huaixi situation and urged decisive, rapid war, recruiting local people as soldiers and advancing from four directions at once. The government disliked it and moved him to right mentor of the crown prince."
     },
     "images": [],
     "sources": [
@@ -990,15 +4842,376 @@
     ],
     "importance": 2,
     "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-taiziyoushuzi-0816"
+    ]
+  },
+  {
+    "id": "hanyu-taiziyoushuzi-0816",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "改太子右庶子",
+      "en": "Right Mentor of the Crown Prince"
+    },
+    "date": "0816-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元和十一年，因论淮西事与执政不合，改太子右庶子。",
+      "en": "In 816, at odds with the government over Huaixi, he was moved to right mentor of the crown prince."
+    },
+    "description": {
+      "zh": "元和十一年（816），韩愈上《论淮西事宜状》，主张速战、募土兵，与执政不合；又为人所诋，改太子右庶子。次年裴度出镇，奏为行军司马。",
+      "en": "In 816 Han Yu submitted “Memorial on the Huaixi Situation”, urging a swift campaign and the recruitment of local troops. The government disliked it, and after further attacks he was moved to right mentor of the crown prince. The next year Pei Du requested him as march commander."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-tingyingshi-0816",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《听颖师弹琴》",
+      "en": "“Listening to the Monk Yingshi Play the Qin”"
+    },
+    "date": "0816-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“昵昵儿女语，恩怨相尔汝。”",
+      "en": "“Soft as lovers’ whispers, now tender, now reproachful.”"
+    },
+    "description": {
+      "zh": "约元和十一年（816）作于长安，听僧颖师弹琴。以一系列比喻写琴声起伏，是韩愈音乐诗名篇。一说作于元和五年（810），待考。",
+      "en": "Written at Chang’an around 816 after hearing the monk Yingshi play. A series of vivid comparisons traces the music’s rise and fall; it is a famous music poem. Some date it to 810; uncertain."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-taiziyoushuzi-0816"
+    ],
+    "poem": {
+      "title": "听颖师弹琴",
+      "form": "五言古诗",
+      "stanzas": [
+        [
+          "昵昵儿女语，恩怨相尔汝。",
+          "划然变轩昂，勇士赴敌场。",
+          "浮云柳絮无根蒂，天地阔远随飞扬。",
+          "喧啾百鸟群，忽见孤凤凰。",
+          "跻攀分寸不可上，失势一落千丈强。",
+          "嗟余有两耳，未省听丝篁。",
+          "自闻颖师弹，起坐在一旁。",
+          "推手遽止之，湿衣泪滂滂。",
+          "颖乎尔诚能，无以冰炭置我肠。"
+        ]
+      ],
+      "note": "约元和十一年（816）作。一说元和五年（810），待考。",
+      "source": "《韩昌黎诗系年集释》"
+    }
+  },
+  {
+    "id": "hanyu-caizhou-0817",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "随裴度平淮西",
+      "en": "Campaign against Huaixi"
+    },
+    "date": "0817-08-01",
+    "location": {
+      "lng": 114.36,
+      "lat": 32.98,
+      "place": {
+        "zh": "蔡州（今河南汝南）",
+        "en": "Caizhou (modern Runan, Henan)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "任彰义军行军司马，随裴度平定淮西吴元济。",
+      "en": "As march commander of the Zhangyi army he served under Pei Du in the campaign against Wu Yuanji of Huaixi."
+    },
+    "description": {
+      "zh": "元和十二年（817），裴度以宰相节度彰义军，奏韩愈为行军司马。韩愈先入汴说韩弘协力，随军平淮西吴元济。十月淮西平，十二月迁刑部侍郎。",
+      "en": "In 817 Pei Du, as chancellor and military governor of Zhangyi, requested Han Yu as march commander. Han Yu first went to Bianzhou to persuade Han Hong to cooperate, then served through the campaign that crushed Wu Yuanji. Huaixi was pacified in the tenth month; in the twelfth Han Yu was promoted to vice minister of justice."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
       "datePrecision": "year"
     }
+  },
+  {
+    "id": "hanyu-citongguan-0817",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《次潼关先寄张十二阁老使君》",
+      "en": "“Stopping at Tongguan: To Minister Zhang”"
+    },
+    "date": "0817-11-01",
+    "location": {
+      "lng": 110.25,
+      "lat": 34.55,
+      "place": {
+        "zh": "潼关",
+        "en": "Tongguan Pass"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "平淮西后凯旋，写潼关形势。",
+      "en": "A victory poem written at Tongguan on the return from Huaixi."
+    },
+    "description": {
+      "zh": "元和十二年（817）十一月，韩愈随裴度平淮西还朝，至潼关作诗寄张贾。写凯旋气势与潼关险要，是韩愈七绝名篇。",
+      "en": "In the eleventh month of 817, returning from the pacification of Huaixi with Pei Du, Han Yu wrote this poem at Tongguan for Zhang Jia. It captures the triumphal mood and the strategic might of the pass."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-caizhou-0817"
+    ]
+  },
+  {
+    "id": "hanyu-xingbu-0817",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "迁刑部侍郎",
+      "en": "Vice Minister of Justice"
+    },
+    "date": "0817-12-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "淮西平，十二月迁刑部侍郎。",
+      "en": "After the pacification of Huaixi he was promoted to vice minister of justice in the twelfth month."
+    },
+    "description": {
+      "zh": "元和十二年（817）十二月，以平淮西功，韩愈迁刑部侍郎。次年奉诏撰《平淮西碑》，并参与详定礼仪。",
+      "en": "In the twelfth month of 817, for his part in the Huaixi campaign, Han Yu was promoted to vice minister of justice. The next year he was ordered to compose the “Stele of the Pacification of Huaixi” and took part in revising court ritual."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-pinghuaixibei-0818",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《平淮西碑》",
+      "en": "“Stele of the Pacification of Huaixi”"
+    },
+    "date": "0818-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "奉诏撰平淮西碑，后遭磨改。",
+      "en": "The imperially commissioned stele on the pacification of Huaixi, later defaced and replaced."
+    },
+    "description": {
+      "zh": "元和十三年（818），韩愈奉诏撰《平淮西碑》，归功裴度与宪宗。后李愬妻（唐安公主女）诉碑不实，宪宗命段文昌重撰，韩碑被磨。世称“韩碑”。",
+      "en": "In 818 Han Yu was ordered to compose the stele on the pacification of Huaixi, crediting Pei Du and Emperor Xianzong. Li Su’s wife, a Tang princess’s daughter, protested that it misrepresented the campaign; the emperor had Duan Wenchang write a replacement and Han Yu’s stele was effaced. It is known as the “Han Stele”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-xingbu-0817"
+    ]
   },
   {
     "id": "hanyu-fogubiao-0819",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "上《谏迎佛骨表》",
-      "en": "Memorial Against the Buddha Relic"
+      "zh": "上《论佛骨表》",
+      "en": "Memorial against the Buddha Relic"
     },
     "date": "0819-01-15",
     "location": {
@@ -1014,12 +5227,67 @@
     ],
     "category": "仕宦",
     "summary": {
-      "zh": "上表谏迎佛骨，触怒宪宗，被贬潮州。",
-      "en": "His memorial opposing the welcome of a Buddha relic angered Emperor Xianzong and led to his exile to Chaozhou."
+      "zh": "上表谏迎佛骨，触怒宪宗，贬潮州刺史。",
+      "en": "His memorial against the Buddha relic enraged Emperor Xianzong and led to his banishment to Chaozhou."
     },
     "description": {
-      "zh": "元和十四年（819）正月，宪宗遣使迎凤翔法门寺佛骨入宫，韩愈上《谏迎佛骨表》力谏，几遭处死，经裴度等营救，贬为潮州刺史。",
-      "en": "In the first month of 819, Emperor Xianzong had a Buddha relic brought from Famen Temple to the palace. Han Yu's vehement memorial against the procession nearly cost him his life; at Pei Du's intercession he was exiled to Chaozhou."
+      "zh": "元和十四年（819）正月，宪宗遣使迎凤翔法门寺佛骨入宫，韩愈上《论佛骨表》切谏，言佛不足信，触怒宪宗，几遭死罪，赖裴度、崔群等救，贬潮州刺史。",
+      "en": "In the first month of 819 Emperor Xianzong had a Buddha relic brought from Famen Temple to the palace. Han Yu submitted a fierce memorial arguing that the Buddha was not worth believing and that the relic should be destroyed. Xianzong was enraged and wanted him executed; saved by Pei Du and Cui Qun, he was banished to Chaozhou."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-lunfogubiao-0819",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "上《论佛骨表》",
+      "en": "“Memorial on the Buddha Relic”"
+    },
+    "date": "0819-01-15",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "谏迎佛骨，言辞激烈。",
+      "en": "A fierce memorial against the reception of the Buddha relic."
+    },
+    "description": {
+      "zh": "元和十四年（819）正月上。韩愈列举史上奉佛帝王年促，主张将佛骨“付之水火”，触怒宪宗，几死，贬潮州。是唐代排佛名文。",
+      "en": "Submitted in the first month of 819. Han Yu cited Buddhist patrons of the past who suffered short reigns, urged that the relic be burned or drowned, and so enraged Xianzong that he nearly died. It is the most famous anti-Buddhist polemic of the Tang."
     },
     "images": [],
     "sources": [
@@ -1044,15 +5312,19 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
-    }
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-fogubiao-0819"
+    ]
   },
   {
     "id": "hanyu-languan-0819",
     "atlasId": "tang-song-badajia",
     "name": {
       "zh": "蓝关遇雪",
-      "en": "Snow at Lantian Pass"
+      "en": "Snow at the Blue Pass"
     },
     "date": "0819-02-01",
     "location": {
@@ -1068,12 +5340,66 @@
     ],
     "category": "贬谪",
     "summary": {
-      "zh": "赴潮州途中经蓝关，作《左迁至蓝关示侄孙湘》。",
-      "en": "On the road to Chaozhou he crossed Lantian Pass and wrote \"Demoted to Lantian Pass\"."
+      "zh": "赴潮州途中经蓝田关遇雪，作《左迁至蓝关示侄孙湘》。",
+      "en": "On the road to Chaozhou he met snow at the Blue Pass and wrote “On Banishment, at the Blue Pass”."
     },
     "description": {
-      "zh": "元和十四年（819）正月，韩愈被贬潮州，行至蓝田关遇大雪，侄孙韩湘相送，作《左迁至蓝关示侄孙湘》：“云横秦岭家何在，雪拥蓝关马不前。”",
-      "en": "Exiled to Chaozhou in 819, Han Yu reached Lantian Pass in heavy snow, where his grand-nephew Han Xiang saw him off. There he wrote the poem \"Demoted to Lantian Pass\", with the famous lines \"Clouds hang over the Qinling—where is home? Snow blocks Lantian Pass—my horse will not go on.\""
+      "zh": "元和十四年（819）正月，韩愈离长安赴潮州，经蓝田关遇大雪，马不能前。侄孙韩湘赶来同行，韩愈作《左迁至蓝关示侄孙湘》，有“云横秦岭家何在，雪拥蓝关马不前”之句。",
+      "en": "In the first month of 819 Han Yu left Chang’an for Chaozhou. At the Blue Pass heavy snow stopped his horse; his grandnephew Han Xiang came to accompany him, and Han Yu wrote the poem “On Banishment, at the Blue Pass”, with its famous lines “Clouds stretch across the Qinling—where is home? Snow blocks the Blue Pass and the horse will not go on.”"
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "hanyu-nvna-0819",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《女挐圹铭》",
+      "en": "“Grave Inscription for His Daughter Na”"
+    },
+    "date": "0819-02-01",
+    "location": {
+      "lng": 109.94,
+      "lat": 33.87,
+      "place": {
+        "zh": "商州层峰驿",
+        "en": "Cengfeng Post, Shangzhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "幼女挐卒于贬潮途中，作圹铭。",
+      "en": "A grave inscription for his young daughter, who died on the road to exile."
+    },
+    "description": {
+      "zh": "元和十四年（819），韩愈贬潮，幼女挐病卒于商州层峰驿，年仅十二。韩愈作《女挐圹铭》，后归葬河阳。是韩愈家庭悲剧的记录。",
+      "en": "In 819, on the road to Chaozhou, Han Yu’s daughter Na died of illness at Cengfeng Post in Shangzhou, aged twelve. He wrote this grave inscription; she was later reburied at Heyang. It records a family tragedy."
     },
     "images": [],
     "sources": [
@@ -1096,9 +5422,85 @@
         "note": "诗文系年与篇目参考"
       }
     ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-languan-0819"
+    ]
+  },
+  {
+    "id": "hanyu-zuoqianlanguan-0819",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《左迁至蓝关示侄孙湘》",
+      "en": "“On Banishment, at the Blue Pass: For My Grandnephew Xiang”"
+    },
+    "date": "0819-02-01",
+    "location": {
+      "lng": 109.32,
+      "lat": 34.15,
+      "place": {
+        "zh": "蓝田关（今陕西蓝田）",
+        "en": "Lantian Pass (modern Lantian, Shaanxi)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“云横秦岭家何在，雪拥蓝关马不前。”",
+      "en": "“Clouds stretch across the Qinling—where is home? Snow blocks the Blue Pass and the horse will not go on.”"
+    },
+    "description": {
+      "zh": "元和十四年（819）贬潮州途中经蓝关作，示侄孙韩湘。写忠而被贬的悲愤与诀别之意，是韩愈七律代表作。",
+      "en": "Written at the Blue Pass in 819 on the road to exile in Chaozhou, for his grandnephew Han Xiang. It expresses the grief of loyal service rewarded with banishment and the sense of final parting; it is Han Yu’s best-known regulated verse."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "month"
+      "datePrecision": "month",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-languan-0819"
+    ],
+    "poem": {
+      "title": "左迁至蓝关示侄孙湘",
+      "form": "七言律诗",
+      "stanzas": [
+        [
+          "一封朝奏九重天，夕贬潮州路八千。",
+          "欲为圣明除弊事，肯将衰朽惜残年。",
+          "云横秦岭家何在，雪拥蓝关马不前。",
+          "知汝远来应有意，好收吾骨瘴江边。"
+        ]
+      ],
+      "note": "元和十四年（819）贬潮州途中作。「潮州」一作「潮阳」。",
+      "source": "《韩昌黎诗系年集释》"
     }
   },
   {
@@ -1106,9 +5508,9 @@
     "atlasId": "tang-song-badajia",
     "name": {
       "zh": "贬潮州刺史",
-      "en": "Exiled as Prefect of Chaozhou"
+      "en": "Prefect of Chaozhou"
     },
-    "date": "0819-04-01",
+    "date": "0819-03-01",
     "location": {
       "lng": 116.62,
       "lat": 23.66,
@@ -1122,12 +5524,182 @@
     ],
     "category": "贬谪",
     "summary": {
-      "zh": "三月抵潮州，任刺史八月，兴学驱鳄。",
-      "en": "He arrived in Chaozhou in spring 819 and governed for eight months, promoting schools and driving away crocodiles."
+      "zh": "三月抵潮州，任刺史八月，兴学、驱鳄、释奴。",
+      "en": "He reached Chaozhou in the third month and governed for eight months, promoting schools, driving off crocodiles, and freeing slaves."
     },
     "description": {
-      "zh": "元和十四年（819）三月，韩愈抵潮州。在任八月，作《祭鳄鱼文》，兴办州学，释放奴婢，潮人至今祀之。",
-      "en": "Han Yu reached Chaozhou in the third month of 819. During eight months in office he wrote the \"Address to the Crocodiles\", founded schools, and freed enslaved people; local tradition still honours him."
+      "zh": "元和十四年（819）三月，韩愈抵潮州。在任八月，作《祭鳄鱼文》，兴办州学，释放奴婢，关心农桑；潮人至今祀之。",
+      "en": "In the third month of 819 Han Yu reached Chaozhou. During eight months in office he wrote the “Address to the Crocodiles”, founded a prefectural school, freed enslaved people, and promoted agriculture; local people still honour him."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "hanyu-chaozhouxieshang-0819",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "上《潮州刺史谢上表》",
+      "en": "“Memorial of Thanks on Becoming Prefect of Chaozhou”"
+    },
+    "date": "0819-03-01",
+    "location": {
+      "lng": 116.62,
+      "lat": 23.66,
+      "place": {
+        "zh": "潮州",
+        "en": "Chaozhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "到潮州后谢恩，自陈哀苦。",
+      "en": "A memorial of thanks from Chaozhou, pleading his misery and loyalty."
+    },
+    "description": {
+      "zh": "元和十四年（819）到潮州后上。谢恩之外，自陈年老体病、处远恶之地，冀宪宗哀怜。宪宗读后“颇感悔”，欲复用之。",
+      "en": "Submitted after reaching Chaozhou in 819. Beyond thanks, Han Yu describes his age, illness, and the horrors of the far south, hoping for imperial pity. Xianzong is said to have felt remorse and considered recalling him."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-chaozhou-0819"
+    ]
+  },
+  {
+    "id": "hanyu-chaozhouxuexiao-0819",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《潮州请置乡校牒》",
+      "en": "“Notice Requesting a Local School in Chaozhou”"
+    },
+    "date": "0819-04-01",
+    "location": {
+      "lng": 116.62,
+      "lat": 23.66,
+      "place": {
+        "zh": "潮州",
+        "en": "Chaozhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "请置乡校，以赵德为师。",
+      "en": "A notice establishing a local school under Zhao De."
+    },
+    "description": {
+      "zh": "元和十四年（819）作。韩愈到潮州，请置乡校，荐海阳人赵德摄海阳县尉、专勾当州学，以兴文教。潮州文教自此渐盛。",
+      "en": "Written in 819. Han Yu established a local school, appointing the local scholar Zhao De to oversee prefectural education. From this beginning Chaozhou’s literary culture grew."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-chaozhou-0819"
+    ]
+  },
+  {
+    "id": "hanyu-jiyuwen-0819",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《祭鳄鱼文》",
+      "en": "“Address to the Crocodiles”"
+    },
+    "date": "0819-04-01",
+    "location": {
+      "lng": 116.62,
+      "lat": 23.66,
+      "place": {
+        "zh": "潮州",
+        "en": "Chaozhou"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "驱鳄祝文，令鳄南徙于海。",
+      "en": "A ritual address ordering the crocodiles to leave for the sea."
+    },
+    "description": {
+      "zh": "元和十四年（819）作。潮州恶溪有鳄鱼食民畜，韩愈令属吏以一羊一豚投溪，作此文祝之，限鳄鱼三日至七日南徙，否则“选材技民，操强弓毒矢”尽杀之。",
+      "en": "Written in 819. Crocodiles in the E River were devouring livestock; Han Yu had a sheep and a pig thrown into the stream and delivered this address, ordering the crocodiles to withdraw to the sea within three to seven days or be killed by archers."
     },
     "images": [],
     "sources": [
@@ -1152,8 +5724,12 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
-    }
+      "datePrecision": "month",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-chaozhou-0819"
+    ]
   },
   {
     "id": "hanyu-yuanzhou-0819",
@@ -1176,12 +5752,12 @@
     ],
     "category": "仕宦",
     "summary": {
-      "zh": "改任袁州刺史，释放奴婢、兴办教育。",
-      "en": "He was transferred to Yuanzhou, where he freed bondservants and promoted education."
+      "zh": "十月量移袁州刺史，次年正月到袁州。",
+      "en": "In the tenth month he was transferred to Yuanzhou as prefect, arriving the next spring."
     },
     "description": {
-      "zh": "元和十四年（819）十月，韩愈量移袁州刺史。在袁州严禁典贴良人为奴，查放奴婢七百余人。",
-      "en": "In the tenth month of 819 Han Yu was transferred to Yuanzhou. There he enforced the ban on enslaving commoners and liberated more than seven hundred bondservants."
+      "zh": "元和十四年（819）十月，韩愈量移袁州刺史；次年（820）正月抵袁州。在袁州禁隶，计庸赎放奴婢七百余人，兴办教育。",
+      "en": "In the tenth month of 819 Han Yu was transferred to Yuanzhou as prefect, arriving in the first month of 820. There he banned debt bondage, redeeming more than seven hundred enslaved people, and promoted education."
     },
     "images": [],
     "sources": [
@@ -1198,13 +5774,13 @@
         "note": "与《旧唐书》互证，兼采行状"
       },
       {
-        "title": "《韩昌黎文集校注》",
-        "author": "马其昶校注",
-        "year": 1986,
-        "note": "诗文系年与篇目参考"
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
       }
     ],
-    "importance": 2,
+    "importance": 3,
     "extensions": {
       "datePrecision": "year"
     }
@@ -1265,32 +5841,32 @@
     }
   },
   {
-    "id": "hanyu-jijiu-0821",
+    "id": "hanyu-liuzihou-0820",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "还朝任国子祭酒",
-      "en": "Returned as Chancellor of the Imperial College"
+      "zh": "作《柳子厚墓志铭》",
+      "en": "“Epitaph for Liu Zihou”"
     },
-    "date": "0821-02-01",
+    "date": "0820-01-01",
     "location": {
-      "lng": 108.94,
-      "lat": 34.34,
+      "lng": 114.42,
+      "lat": 27.81,
       "place": {
-        "zh": "京兆长安",
-        "en": "Chang'an, Jingzhao"
+        "zh": "袁州（今江西宜春）",
+        "en": "Yuanzhou (modern Yichun, Jiangxi)"
       }
     },
     "entityIds": [
       "hanyu"
     ],
-    "category": "仕宦",
+    "category": "创作",
     "summary": {
-      "zh": "召还长安，历国子祭酒、兵部与吏部侍郎。",
-      "en": "Recalled to Chang'an, he served as chancellor of the Imperial College and vice minister of war and personnel."
+      "zh": "为柳宗元作墓志，痛惜其贬死。",
+      "en": "An epitaph for Liu Zongyuan, mourning a friend’s death in exile."
     },
     "description": {
-      "zh": "元和十五年（820）韩愈召还，长庆元年（821）任国子祭酒，后历兵部侍郎、吏部侍郎、京兆尹等职。",
-      "en": "Recalled in 820, Han Yu became chancellor of the Imperial College in 821 and later served as vice minister of war, vice minister of personnel, and mayor of the capital."
+      "zh": "元和十五年（820）作。柳宗元卒于元和十四年（819）十一月，韩愈为作墓志铭，叙其生平、政事与文学，痛惜“材不为世用，道不行于时”。",
+      "en": "Written in 820. Liu Zongyuan had died in the eleventh month of 819; Han Yu’s epitaph recounts his life, administration, and writing, lamenting that his talents were unused and his way blocked by the times."
     },
     "images": [],
     "sources": [
@@ -1313,19 +5889,251 @@
         "note": "诗文系年与篇目参考"
       }
     ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yuanzhou-0819"
+    ]
+  },
+  {
+    "id": "hanyu-nanhai-0820",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《南海神庙碑》",
+      "en": "“Stele of the South Sea Temple”"
+    },
+    "date": "0820-01-01",
+    "location": {
+      "lng": 114.42,
+      "lat": 27.81,
+      "place": {
+        "zh": "袁州（今江西宜春）",
+        "en": "Yuanzhou (modern Yichun, Jiangxi)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "为广州南海神庙作碑，记祀典与海利。",
+      "en": "A stele for the South Sea Temple at Guangzhou, on sacrifice and maritime trade."
+    },
+    "description": {
+      "zh": "元和十五年（820）作。广州刺史孔戣修南海神庙，请韩愈作碑。碑记南海祀典、海上贸易与地方治理，是韩愈碑志名篇。",
+      "en": "Written in 820. Kong Kui, prefect of Guangzhou, repaired the South Sea Temple and asked Han Yu for a stele. It records the sacrifices, maritime trade, and local government of the region and is a major example of his stele prose."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yuanzhou-0819"
+    ]
+  },
+  {
+    "id": "hanyu-tengwangge-0820",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《新修滕王阁记》",
+      "en": "“Record of the Newly Repaired Prince Teng Pavilion”"
+    },
+    "date": "0820-01-01",
+    "location": {
+      "lng": 114.42,
+      "lat": 27.81,
+      "place": {
+        "zh": "袁州（今江西宜春）",
+        "en": "Yuanzhou (modern Yichun, Jiangxi)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "应王仲舒请，记重修滕王阁。",
+      "en": "A record of the repaired Prince Teng Pavilion, written for Wang Zhongshu."
+    },
+    "description": {
+      "zh": "元和十五年（820）作。洪州观察使王仲舒重修滕王阁，请韩愈作记。韩愈未曾到洪州，凭图经与使者之言成文，是唐代楼阁记名篇。",
+      "en": "Written in 820. Wang Zhongshu, observer of Hongzhou, rebuilt the Prince Teng Pavilion and asked Han Yu for a record. Though Han Yu had never visited Hongzhou, he wrote from maps and messengers; it is a famous Tang pavilion record."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yuanzhou-0819"
+    ]
+  },
+  {
+    "id": "hanyu-yuanzhouxieshang-0820",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "上《袁州刺史谢上表》",
+      "en": "“Memorial of Thanks on Becoming Prefect of Yuanzhou”"
+    },
+    "date": "0820-01-01",
+    "location": {
+      "lng": 114.42,
+      "lat": 27.81,
+      "place": {
+        "zh": "袁州（今江西宜春）",
+        "en": "Yuanzhou (modern Yichun, Jiangxi)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "到袁州后谢恩，陈地方凋敝。",
+      "en": "A memorial of thanks from Yuanzhou, describing local poverty."
+    },
+    "description": {
+      "zh": "元和十五年（820）到袁州后上。谢恩并陈袁州凋敝、民贫役重，请宽赋役。韩愈在袁州禁隶，赎放奴婢七百余人。",
+      "en": "Submitted after reaching Yuanzhou in 820. Han Yu gives thanks and describes the prefecture’s poverty and heavy corvée, asking for relief. At Yuanzhou he banned debt bondage and redeemed more than seven hundred people."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-yuanzhou-0819"
+    ]
+  },
+  {
+    "id": "hanyu-jijiu-0820",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "召拜国子祭酒",
+      "en": "Chancellor of the National Academy"
+    },
+    "date": "0820-09-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "元和十五年九月召拜国子祭酒，十一月到京。",
+      "en": "In the ninth month of 820 he was recalled as chancellor of the National Academy, reaching the capital in the eleventh month."
+    },
+    "description": {
+      "zh": "元和十五年（820）九月，韩愈召拜国子祭酒；十一月到京。长庆元年（821）七月转兵部侍郎。",
+      "en": "In the ninth month of 820 Han Yu was recalled as chancellor of the National Academy, arriving in the capital in the eleventh month. In the seventh month of 821 he was transferred to vice minister of war."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "month"
     }
   },
   {
-    "id": "hanyu-zaochun-0823",
+    "id": "hanyu-liuzhouluochi-0821",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "作《早春呈水部张十八员外》",
-      "en": "\"Early Spring for Zhang Ji\""
+      "zh": "作《柳州罗池庙碑》",
+      "en": "“Stele of the Luochi Temple in Liuzhou”"
     },
-    "date": "0823-02-01",
+    "date": "0821-01-01",
     "location": {
       "lng": 108.94,
       "lat": 34.34,
@@ -1339,12 +6147,12 @@
     ],
     "category": "创作",
     "summary": {
-      "zh": "“天街小雨润如酥，草色遥看近却无。”",
-      "en": "\"A light rain moistens the capital street like butter; from afar the grass shows green, up close it fades.\""
+      "zh": "为柳宗元柳州罗池庙作碑。",
+      "en": "A stele for the Luochi Temple dedicated to Liu Zongyuan at Liuzhou."
     },
     "description": {
-      "zh": "长庆三年（823）作于长安，寄水部员外郎张籍。写早春细雨与草色，为韩愈七绝名篇。系年据通行说法。",
-      "en": "Written in Chang'an in 823 and sent to Zhang Ji, then a vice director in the Ministry of Waterways. The quatrain on early-spring drizzle and distant grass is among Han Yu's best-known poems. Dating follows conventional scholarship."
+      "zh": "长庆元年（821）作。柳州人立罗池庙祀柳宗元，韩愈作碑，写柳宗元在柳州的政绩与死后民间祭祀，是韩柳友谊的见证。",
+      "en": "Written in 821. The people of Liuzhou built the Luochi Temple to Liu Zongyuan, and Han Yu wrote its stele, describing Liu’s governance there and his posthumous cult. It bears witness to the friendship of Han and Liu."
     },
     "images": [],
     "sources": [
@@ -1373,52 +6181,91 @@
       "routeEvent": false
     },
     "relatedIds": [
-      "hanyu-jijiu-0821"
-    ],
-    "poem": {
-      "title": "早春呈水部张十八员外（其一）",
-      "form": "七言绝句",
-      "stanzas": [
-        [
-          "天街小雨润如酥，",
-          "草色遥看近却无。"
-        ],
-        [
-          "最是一年春好处，",
-          "绝胜烟柳满皇都。"
-        ]
-      ],
-      "note": "长庆三年（823）春作，寄水部员外郎张籍。原作二首，此为第一首。",
-      "source": "《韩昌黎诗系年集释》卷十二（上海古籍出版社）"
-    }
+      "hanyu-bingbu-0821"
+    ]
   },
   {
-    "id": "hanyu-death-0824",
+    "id": "hanyu-bingbu-0821",
     "atlasId": "tang-song-badajia",
     "name": {
-      "zh": "病逝于长安",
-      "en": "Death in Chang'an"
+      "zh": "转兵部侍郎",
+      "en": "Vice Minister of War"
     },
-    "date": "0824-12-25",
+    "date": "0821-07-01",
     "location": {
       "lng": 108.94,
       "lat": 34.34,
       "place": {
-        "zh": "京兆长安靖安里",
-        "en": "Jing'an Ward, Chang'an"
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
       }
     },
     "entityIds": [
       "hanyu"
     ],
-    "category": "逝世",
+    "category": "仕宦",
     "summary": {
-      "zh": "长庆四年十二月病逝，年五十七。",
-      "en": "He died in the twelfth month of 824, aged fifty-seven."
+      "zh": "长庆元年七月转兵部侍郎。",
+      "en": "In the seventh month of 821 he was transferred to vice minister of war."
     },
     "description": {
-      "zh": "长庆四年十二月二日（824-12-25），韩愈病逝于长安靖安里，年五十七，谥文。有《昌黎先生集》传世。",
-      "en": "Han Yu died on 25 December 824 at his home in Jing'an Ward, Chang'an, aged fifty-seven, and was posthumously honoured as \"Wen\". His collected works survive as the Changli先生集."
+      "zh": "长庆元年（821）七月，韩愈转兵部侍郎。时镇州兵变，杀成德节度使田弘正，王廷凑自称留后。",
+      "en": "In the seventh month of 821 Han Yu became vice minister of war. Zhenzhou had mutinied, killing the Chengde governor Tian Hongzheng; Wang Tingcou declared himself acting commander."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-lunyanfa-0822",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "上《论变盐法事宜状》",
+      "en": "“Memorial on the Proposed Salt Monopoly”"
+    },
+    "date": "0822-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "驳张平叔官自卖盐之议。",
+      "en": "A rebuttal of Zhang Pingshu’s proposal for state-run salt sales."
+    },
+    "description": {
+      "zh": "长庆二年（822）上。张平叔请官自卖盐，韩愈上状驳之，谓官卖扰民、病商，条列不便。是韩愈经济政论文代表。",
+      "en": "Submitted in 822. When Zhang Pingshu proposed that the state sell salt directly, Han Yu argued that official monopoly would harass the people and ruin merchants, listing its inconveniences. It is a representative economic memorial."
     },
     "images": [],
     "sources": [
@@ -1439,6 +6286,612 @@
         "author": "马其昶校注",
         "year": 1986,
         "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-libu-0822"
+    ]
+  },
+  {
+    "id": "hanyu-zhenzhou-0822",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "宣慰镇州",
+      "en": "Pacifying Zhenzhou"
+    },
+    "date": "0822-02-01",
+    "location": {
+      "lng": 114.57,
+      "lat": 38.14,
+      "place": {
+        "zh": "镇州（今河北正定）",
+        "en": "Zhenzhou (modern Zhengding, Hebei)"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "二月奉使宣慰镇州，折服王廷凑，不费一兵。",
+      "en": "In the second month he was sent to pacify Zhenzhou, overawing Wang Tingcou without a fight."
+    },
+    "description": {
+      "zh": "长庆二年（822）二月，韩愈奉诏宣慰镇州。面对甲士陈廷，韩愈大声责以大义，折服王廷凑，解牛元翼之围。苏轼称其“勇夺三军之帅”。九月转吏部侍郎。",
+      "en": "In the second month of 822 Han Yu was sent to Zhenzhou with an imperial commission. Facing armed ranks, he confronted Wang Tingcou with loyalist arguments and won him over, lifting the siege of Niu Yuanyi. Su Shi praised him for “bravery that could seize the command of three armies”. In the ninth month he was transferred to vice minister of personnel."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "hanyu-libu-0822",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "转吏部侍郎",
+      "en": "Vice Minister of Personnel"
+    },
+    "date": "0822-09-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "长庆二年九月转吏部侍郎。",
+      "en": "In the ninth month of 822 he was transferred to vice minister of personnel."
+    },
+    "description": {
+      "zh": "长庆二年（822）九月，韩愈自镇州还，转吏部侍郎。次年六月为京兆尹兼御史大夫。",
+      "en": "In the ninth month of 822 Han Yu returned from Zhenzhou and was transferred to vice minister of personnel. In the sixth month of the following year he became mayor of the capital and concurrently imperial censor."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-nanxi-0823",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《南溪始泛》",
+      "en": "“First Boating on the South Stream”"
+    },
+    "date": "0823-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "晚年与张籍泛南溪，写闲适。",
+      "en": "A late poem on boating with Zhang Ji, finding ease after illness."
+    },
+    "description": {
+      "zh": "长庆三年（823）作。韩愈晚年与张籍、贾岛等游长安南溪，作《南溪始泛》三首，写病后闲适与人生感慨。",
+      "en": "Written in 823. In his last years Han Yu boated on the South Stream with Zhang Ji and Jia Dao, writing three poems on convalescent ease and the passing of life."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-jingzhaoyin-0823"
+    ]
+  },
+  {
+    "id": "hanyu-songgaoxian-0823",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《送高闲上人序》",
+      "en": "“Preface: Seeing the Monk Gaoxian Off”"
+    },
+    "date": "0823-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "论张旭草书“有动于心，必于草书焉发之”。",
+      "en": "On Zhang Xu’s cursive script as the expression of whatever moves the heart."
+    },
+    "description": {
+      "zh": "长庆三年（823）作。高闲上人善草书，韩愈作序，以张旭草书为例，论“喜怒窘穷、忧悲愉佚”皆寓于书，是韩愈书论名篇。",
+      "en": "Written in 823. The monk Gaoxian was skilled in cursive script; Han Yu’s preface uses Zhang Xu to argue that joy, anger, hardship, sorrow, and delight all find form in calligraphy. It is a key text of his art theory."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-jingzhaoyin-0823"
+    ]
+  },
+  {
+    "id": "hanyu-songyangshaoyin-0823",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《送杨少尹序》",
+      "en": "“Preface: Seeing Vice Mayor Yang Off”"
+    },
+    "date": "0823-01-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "送杨巨源致仕归河中。",
+      "en": "A farewell to Yang Juyuan retiring to Hezhong."
+    },
+    "description": {
+      "zh": "长庆三年（823）作。国子司业杨巨源致仕归河中，韩愈作序送之，以汉疏广、疏受比之，写士人荣归之盛。",
+      "en": "Written in 823. Yang Juyuan, vice rector of the National Academy, retired to Hezhong; Han Yu compared him to the Han officials Shu Guang and Shu Shou and described the glory of a scholar’s homecoming."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎文集校注》",
+        "author": "马其昶校注",
+        "year": 1986,
+        "note": "诗文系年与篇目参考"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-jingzhaoyin-0823"
+    ]
+  },
+  {
+    "id": "hanyu-chunxue-0823",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《春雪》",
+      "en": "“Spring Snow”"
+    },
+    "date": "0823-02-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“白雪却嫌春色晚，故穿庭树作飞花。”",
+      "en": "“The white snow, thinking spring too late, flies through the courtyard trees as blossoms.”"
+    },
+    "description": {
+      "zh": "长庆三年（823）作于长安。写新年无芳华，春雪穿庭树作飞花，构思新巧，是韩愈七绝名篇。",
+      "en": "Written at Chang’an in 823. The new year has no flowers, so the snow itself flies through the trees as blossoms; the conceit is fresh and delicate."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-zaochun-0823"
+    ],
+    "poem": {
+      "title": "春雪",
+      "form": "七言绝句",
+      "stanzas": [
+        [
+          "新年都未有芳华，二月初惊见草芽。",
+          "白雪却嫌春色晚，故穿庭树作飞花。"
+        ]
+      ],
+      "note": "长庆三年（823）作于长安。",
+      "source": "《韩昌黎诗系年集释》"
+    }
+  },
+  {
+    "id": "hanyu-zaochun-0823",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《早春呈水部张十八员外》",
+      "en": "“Early Spring: For Zhang Ji of the Ministry of Waterways”"
+    },
+    "date": "0823-02-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“天街小雨润如酥，草色遥看近却无。”",
+      "en": "“A light rain on the capital streets, soft as butter; from afar the grass shows green, but up close there is none.”"
+    },
+    "description": {
+      "zh": "长庆三年（823）作，赠张籍。写长安早春草色，观察入微，是韩愈晚年七绝名篇。",
+      "en": "Written in 823 for Zhang Ji. Its minute observation of the first green of spring in Chang’an makes it a celebrated late quatrain."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-libu-0822"
+    ],
+    "poem": {
+      "title": "早春呈水部张十八员外",
+      "form": "七言绝句",
+      "stanzas": [
+        [
+          "天街小雨润如酥，草色遥看近却无。",
+          "最是一年春好处，绝胜烟柳满皇都。"
+        ]
+      ],
+      "note": "长庆三年（823）作，赠张籍。",
+      "source": "《韩昌黎诗系年集释》"
+    }
+  },
+  {
+    "id": "hanyu-wanchun-0823",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《晚春》",
+      "en": "“Late Spring”"
+    },
+    "date": "0823-03-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“杨花榆荚无才思，惟解漫天作雪飞。”",
+      "en": "“The willow catkins and elm pods, lacking wit, can only fly across the sky like snow.”"
+    },
+    "description": {
+      "zh": "长庆三年（823）暮春作。写草树知春、红紫斗芳菲，杨花榆荚亦作雪飞，寓老境犹思有为之意。",
+      "en": "Written in the late spring of 823. Plants contend in colour as spring departs, and even the catkins and elm pods join in like snow—an image of striving in old age."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《韩昌黎诗系年集释》",
+        "author": "钱仲联集释",
+        "year": 1984,
+        "note": "诗作系年与异文校勘"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "hanyu-zaochun-0823"
+    ],
+    "poem": {
+      "title": "晚春",
+      "form": "七言绝句",
+      "stanzas": [
+        [
+          "草树知春不久归，百般红紫斗芳菲。",
+          "杨花榆荚无才思，惟解漫天作雪飞。"
+        ]
+      ],
+      "note": "长庆三年（823）暮春作。「惟解」一作「唯解」。",
+      "source": "《韩昌黎诗系年集释》"
+    }
+  },
+  {
+    "id": "hanyu-jingzhaoyin-0823",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "京兆尹兼御史大夫",
+      "en": "Mayor of the Capital"
+    },
+    "date": "0823-06-01",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "六月为京兆尹兼御史大夫，与李绅争，罢复吏部侍郎。",
+      "en": "In the sixth month he became mayor and censor; a quarrel with Li Shen cost him the mayoralty, and he returned to the Ministry of Personnel."
+    },
+    "description": {
+      "zh": "长庆三年（823）六月，韩愈为京兆尹兼御史大夫，特诏不台参。御史中丞李绅劾奏，韩愈以诏自解，二人争辩不已；朝廷罢愈京兆尹，出绅江西观察使，愈复为吏部侍郎。",
+      "en": "In the sixth month of 823 Han Yu became mayor of the capital and imperial censor, with a special edict excusing him from reporting to the Censorate. The censor-in-chief Li Shen impeached him; Han Yu cited the edict, and the two quarrelled repeatedly. The court removed Han Yu from the mayoralty, sent Li Shen to Jiangxi, and restored Han Yu to the Ministry of Personnel."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "hanyu-death-0824",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "病逝于长安",
+      "en": "Death in Chang’an"
+    },
+    "date": "0824-12-25",
+    "location": {
+      "lng": 108.94,
+      "lat": 34.34,
+      "place": {
+        "zh": "京兆长安",
+        "en": "Chang'an, Jingzhao"
+      }
+    },
+    "entityIds": [
+      "hanyu"
+    ],
+    "category": "逝世",
+    "summary": {
+      "zh": "长庆四年十二月二日卒于长安靖安里，年五十七。",
+      "en": "He died on the second day of the twelfth month of 824 in Chang’an, aged fifty-seven."
+    },
+    "description": {
+      "zh": "长庆四年（824）八月，韩愈因病告假；十二月二日（公历 12 月 25 日）卒于长安靖安里第，年五十七。赠礼部尚书，谥“文”，世称韩文公。次年三月葬河阳。",
+      "en": "In the eighth month of 824 Han Yu took leave through illness; on the second day of the twelfth month (25 December 824) he died at his home in Jing’an Ward, Chang’an, aged fifty-seven. He was posthumously appointed minister of rites and given the epithet “Wen”; he was buried at Heyang the following spring."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·韩愈传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《新唐书·韩愈传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "与《旧唐书》互证，兼采行状"
+      },
+      {
+        "title": "《资治通鉴》卷二三五—二四三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "德宗贞元至穆宗长庆朝政事"
       }
     ],
     "importance": 3,
@@ -2846,6 +8299,76 @@
     }
   },
   {
+    "id": "sushi-xingshang-1057",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《刑赏忠厚之至论》",
+      "en": "\"On the Supremacy of Clemency in Reward and Punishment\""
+    },
+    "date": "1057-03-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "嘉祐二年礼部试文，欧阳修激赏。",
+      "en": "Su Shi's 1057 examination essay, admired by Ouyang Xiu."
+    },
+    "description": {
+      "zh": "嘉祐二年（1057）礼部试，苏轼作《刑赏忠厚之至论》，主考欧阳修读之惊喜，疑为门人曾巩所作，置第二。文中“罪疑惟轻，功疑惟重”之论，成为北宋古文名篇。",
+      "en": "At the 1057 Ministry of Rites examination Su Shi wrote this essay on clemency in reward and punishment. Ouyang Xiu was delighted, suspected it was by his disciple Zeng Gong, and placed it second. Its argument that doubtful guilt should be treated leniently became a celebrated piece of Northern Song prose."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-jinshi-1057"
+    ]
+  },
+  {
     "id": "suzhe-jinshi-1057",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -2952,76 +8475,6 @@
     "extensions": {
       "datePrecision": "year"
     }
-  },
-  {
-    "id": "sushi-xingshang-1057",
-    "atlasId": "tang-song-badajia",
-    "name": {
-      "zh": "作《刑赏忠厚之至论》",
-      "en": "\"On the Supremacy of Clemency in Reward and Punishment\""
-    },
-    "date": "1057-03-01",
-    "location": {
-      "lng": 114.31,
-      "lat": 34.8,
-      "place": {
-        "zh": "开封府（汴京）",
-        "en": "Kaifeng (Bianjing)"
-      }
-    },
-    "entityIds": [
-      "sushi"
-    ],
-    "category": "创作",
-    "summary": {
-      "zh": "嘉祐二年礼部试文，欧阳修激赏。",
-      "en": "Su Shi's 1057 examination essay, admired by Ouyang Xiu."
-    },
-    "description": {
-      "zh": "嘉祐二年（1057）礼部试，苏轼作《刑赏忠厚之至论》，主考欧阳修读之惊喜，疑为门人曾巩所作，置第二。文中“罪疑惟轻，功疑惟重”之论，成为北宋古文名篇。",
-      "en": "At the 1057 Ministry of Rites examination Su Shi wrote this essay on clemency in reward and punishment. Ouyang Xiu was delighted, suspected it was by his disciple Zeng Gong, and placed it second. Its argument that doubtful guilt should be treated leniently became a celebrated piece of Northern Song prose."
-    },
-    "images": [],
-    "sources": [
-      {
-        "title": "《宋史·苏轼传》",
-        "author": "脱脱等",
-        "year": 1345,
-        "note": "生平、仕历与贬谪经过"
-      },
-      {
-        "title": "《续资治通鉴长编》",
-        "author": "李焘",
-        "year": 1183,
-        "note": "熙宁至元符朝政事与仕历"
-      },
-      {
-        "title": "《苏轼年谱》",
-        "author": "孔凡礼",
-        "year": 1998,
-        "note": "生卒、仕历与诗文系年"
-      },
-      {
-        "title": "《苏轼诗集》",
-        "author": "王文诰辑注",
-        "year": 1982,
-        "note": "诗作系年与编年参考"
-      },
-      {
-        "title": "《苏轼文集》",
-        "author": "孔凡礼点校",
-        "year": 1986,
-        "note": "文赋系年与篇目参考"
-      }
-    ],
-    "importance": 3,
-    "extensions": {
-      "datePrecision": "year",
-      "routeEvent": false
-    },
-    "relatedIds": [
-      "sushi-jinshi-1057"
-    ]
   },
   {
     "id": "sushi-mufu-1057",
@@ -4512,73 +9965,6 @@
     ]
   },
   {
-    "id": "sushi-xinfa-1070",
-    "atlasId": "tang-song-badajia",
-    "name": {
-      "zh": "上书论新法",
-      "en": "Memorials against the New Policies"
-    },
-    "date": "1070-12-01",
-    "location": {
-      "lng": 114.31,
-      "lat": 34.8,
-      "place": {
-        "zh": "开封府（汴京）",
-        "en": "Kaifeng (Bianjing)"
-      }
-    },
-    "entityIds": [
-      "sushi"
-    ],
-    "category": "仕宦",
-    "summary": {
-      "zh": "熙宁间屡上书神宗，论新法不便。",
-      "en": "Su Shi repeatedly memorialised against the New Policies."
-    },
-    "description": {
-      "zh": "熙宁二年（1069）至三年（1070），苏轼在朝任殿中丞、直史馆、监官告院，先后上《议学校贡举状》《上神宗皇帝书》《再上皇帝书》，反对王安石骤变法度，主张“渐变”“用人”。神宗不纳，苏轼自请外任。",
-      "en": "In 1069–1070, while serving in the capital, Su Shi submitted several memorials opposing Wang Anshi's rapid reforms and urging gradual change and the use of able men. Shenzong did not accept them, and Su Shi asked for a provincial post."
-    },
-    "images": [],
-    "sources": [
-      {
-        "title": "《宋史·苏轼传》",
-        "author": "脱脱等",
-        "year": 1345,
-        "note": "生平、仕历与贬谪经过"
-      },
-      {
-        "title": "《续资治通鉴长编》",
-        "author": "李焘",
-        "year": 1183,
-        "note": "熙宁至元符朝政事与仕历"
-      },
-      {
-        "title": "《苏轼年谱》",
-        "author": "孔凡礼",
-        "year": 1998,
-        "note": "生卒、仕历与诗文系年"
-      },
-      {
-        "title": "《苏轼诗集》",
-        "author": "王文诰辑注",
-        "year": 1982,
-        "note": "诗作系年与编年参考"
-      },
-      {
-        "title": "《苏轼文集》",
-        "author": "孔凡礼点校",
-        "year": 1986,
-        "note": "文赋系年与篇目参考"
-      }
-    ],
-    "importance": 3,
-    "extensions": {
-      "datePrecision": "year",
-      "routeEvent": false
-    }
-  },
-  {
     "id": "sushi-shang-shenzong-1070",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -4647,6 +10033,73 @@
     "relatedIds": [
       "sushi-xinfa-1070"
     ]
+  },
+  {
+    "id": "sushi-xinfa-1070",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "上书论新法",
+      "en": "Memorials against the New Policies"
+    },
+    "date": "1070-12-01",
+    "location": {
+      "lng": 114.31,
+      "lat": 34.8,
+      "place": {
+        "zh": "开封府（汴京）",
+        "en": "Kaifeng (Bianjing)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "仕宦",
+    "summary": {
+      "zh": "熙宁间屡上书神宗，论新法不便。",
+      "en": "Su Shi repeatedly memorialised against the New Policies."
+    },
+    "description": {
+      "zh": "熙宁二年（1069）至三年（1070），苏轼在朝任殿中丞、直史馆、监官告院，先后上《议学校贡举状》《上神宗皇帝书》《再上皇帝书》，反对王安石骤变法度，主张“渐变”“用人”。神宗不纳，苏轼自请外任。",
+      "en": "In 1069–1070, while serving in the capital, Su Shi submitted several memorials opposing Wang Anshi's rapid reforms and urging gradual change and the use of able men. Shenzong did not accept them, and Su Shi asked for a provincial post."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼年谱》",
+        "author": "孔凡礼",
+        "year": 1998,
+        "note": "生卒、仕历与诗文系年"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    }
   },
   {
     "id": "zenggong-qizhou-1071",
@@ -5028,86 +10481,6 @@
     ]
   },
   {
-    "id": "sushi-yinhu-1073",
-    "atlasId": "tang-song-badajia",
-    "name": {
-      "zh": "作《饮湖上初晴后雨》",
-      "en": "\"Rain and Sunshine on West Lake\""
-    },
-    "date": "1073-06-01",
-    "location": {
-      "lng": 120.16,
-      "lat": 30.27,
-      "place": {
-        "zh": "杭州西湖",
-        "en": "West Lake, Hangzhou"
-      }
-    },
-    "entityIds": [
-      "sushi"
-    ],
-    "category": "创作",
-    "summary": {
-      "zh": "“欲把西湖比西子，淡妆浓抹总相宜。”",
-      "en": "\"If West Lake were Xi Shi, light or heavy makeup would suit her equally.\""
-    },
-    "description": {
-      "zh": "熙宁六年（1073）作于杭州通判任上。以美人西施比西湖，成为西湖最著名的题咏。系年据通行说法。",
-      "en": "Written in 1073 while Su Shi was assistant prefect of Hangzhou. Comparing West Lake to the beauty Xi Shi, it became the most famous poem about the lake. Dating follows conventional scholarship."
-    },
-    "images": [],
-    "sources": [
-      {
-        "title": "《宋史·苏轼传》",
-        "author": "脱脱等",
-        "year": 1345,
-        "note": "生平、仕历与贬谪经过"
-      },
-      {
-        "title": "《续资治通鉴长编》",
-        "author": "李焘",
-        "year": 1183,
-        "note": "熙宁至元符朝政事与仕历"
-      },
-      {
-        "title": "《苏轼诗集》",
-        "author": "王文诰辑注",
-        "year": 1982,
-        "note": "诗作系年与编年参考"
-      },
-      {
-        "title": "《苏轼文集》",
-        "author": "孔凡礼点校",
-        "year": 1986,
-        "note": "文赋系年与篇目参考"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "year",
-      "routeEvent": false
-    },
-    "relatedIds": [
-      "sushi-hangzhou-1071"
-    ],
-    "poem": {
-      "title": "饮湖上初晴后雨二首·其二",
-      "form": "七言绝句",
-      "stanzas": [
-        [
-          "水光潋滟晴方好，",
-          "山色空蒙雨亦奇。"
-        ],
-        [
-          "欲把西湖比西子，",
-          "淡妆浓抹总相宜。"
-        ]
-      ],
-      "note": "熙宁六年（1073）苏轼通判杭州时作。「空蒙」一作「空濛」。",
-      "source": "《苏轼诗集》卷九（中华书局）"
-    }
-  },
-  {
     "id": "sushi-xingxiangzi-1073",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -5195,6 +10568,86 @@
       ],
       "note": "熙宁六年（1073）苏轼通判杭州，巡行桐庐过七里濑时作。",
       "source": "《全宋词》第一册（中华书局）"
+    }
+  },
+  {
+    "id": "sushi-yinhu-1073",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "作《饮湖上初晴后雨》",
+      "en": "\"Rain and Sunshine on West Lake\""
+    },
+    "date": "1073-06-01",
+    "location": {
+      "lng": 120.16,
+      "lat": 30.27,
+      "place": {
+        "zh": "杭州西湖",
+        "en": "West Lake, Hangzhou"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "创作",
+    "summary": {
+      "zh": "“欲把西湖比西子，淡妆浓抹总相宜。”",
+      "en": "\"If West Lake were Xi Shi, light or heavy makeup would suit her equally.\""
+    },
+    "description": {
+      "zh": "熙宁六年（1073）作于杭州通判任上。以美人西施比西湖，成为西湖最著名的题咏。系年据通行说法。",
+      "en": "Written in 1073 while Su Shi was assistant prefect of Hangzhou. Comparing West Lake to the beauty Xi Shi, it became the most famous poem about the lake. Dating follows conventional scholarship."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year",
+      "routeEvent": false
+    },
+    "relatedIds": [
+      "sushi-hangzhou-1071"
+    ],
+    "poem": {
+      "title": "饮湖上初晴后雨二首·其二",
+      "form": "七言绝句",
+      "stanzas": [
+        [
+          "水光潋滟晴方好，",
+          "山色空蒙雨亦奇。"
+        ],
+        [
+          "欲把西湖比西子，",
+          "淡妆浓抹总相宜。"
+        ]
+      ],
+      "note": "熙宁六年（1073）苏轼通判杭州时作。「空蒙」一作「空濛」。",
+      "source": "《苏轼诗集》卷九（中华书局）"
     }
   },
   {
@@ -6788,66 +12241,6 @@
     ]
   },
   {
-    "id": "sushi-huangzhou-1080",
-    "atlasId": "tang-song-badajia",
-    "name": {
-      "zh": "贬黄州团练副使",
-      "en": "Exiled to Huangzhou"
-    },
-    "date": "1080-02-01",
-    "location": {
-      "lng": 114.88,
-      "lat": 30.45,
-      "place": {
-        "zh": "黄州（今湖北黄冈）",
-        "en": "Huangzhou (modern Huanggang, Hubei)"
-      }
-    },
-    "entityIds": [
-      "sushi"
-    ],
-    "category": "贬谪",
-    "summary": {
-      "zh": "贬黄州，躬耕东坡，自号东坡居士。",
-      "en": "Banished to Huangzhou, he farmed the Eastern Slope and took the name \"Recluse of the Eastern Slope\"."
-    },
-    "description": {
-      "zh": "元丰三年（1080），苏轼贬黄州团练副使，本州安置，不得签书公事。生活困窘，于城东开垦荒地，名“东坡”，自号东坡居士。元丰五年作《赤壁赋》《念奴娇·赤壁怀古》等。",
-      "en": "In 1080 Su Shi was banished to Huangzhou as an assistant militia commander, forbidden to handle official business. Struggling financially, he reclaimed land east of the city called the Eastern Slope and styled himself its recluse. There, in 1082, he wrote \"Red Cliff\" and \"Niannujiao: Memories of the Past at Red Cliff\"."
-    },
-    "images": [],
-    "sources": [
-      {
-        "title": "《宋史·苏轼传》",
-        "author": "脱脱等",
-        "year": 1345,
-        "note": "生平、仕历与贬谪经过"
-      },
-      {
-        "title": "《续资治通鉴长编》",
-        "author": "李焘",
-        "year": 1183,
-        "note": "熙宁至元符朝政事与仕历"
-      },
-      {
-        "title": "《苏轼诗集》",
-        "author": "王文诰辑注",
-        "year": 1982,
-        "note": "诗作系年与编年参考"
-      },
-      {
-        "title": "《苏轼文集》",
-        "author": "孔凡礼点校",
-        "year": 1986,
-        "note": "文赋系年与篇目参考"
-      }
-    ],
-    "importance": 3,
-    "extensions": {
-      "datePrecision": "year"
-    }
-  },
-  {
     "id": "sushi-busuanzi-1080",
     "atlasId": "tang-song-badajia",
     "name": {
@@ -6935,6 +12328,66 @@
       ],
       "note": "元丰三年（1080）苏轼初到黄州，寓居定慧院时作；系年另有元丰五年说。",
       "source": "《全宋词》第一册（中华书局）"
+    }
+  },
+  {
+    "id": "sushi-huangzhou-1080",
+    "atlasId": "tang-song-badajia",
+    "name": {
+      "zh": "贬黄州团练副使",
+      "en": "Exiled to Huangzhou"
+    },
+    "date": "1080-02-01",
+    "location": {
+      "lng": 114.88,
+      "lat": 30.45,
+      "place": {
+        "zh": "黄州（今湖北黄冈）",
+        "en": "Huangzhou (modern Huanggang, Hubei)"
+      }
+    },
+    "entityIds": [
+      "sushi"
+    ],
+    "category": "贬谪",
+    "summary": {
+      "zh": "贬黄州，躬耕东坡，自号东坡居士。",
+      "en": "Banished to Huangzhou, he farmed the Eastern Slope and took the name \"Recluse of the Eastern Slope\"."
+    },
+    "description": {
+      "zh": "元丰三年（1080），苏轼贬黄州团练副使，本州安置，不得签书公事。生活困窘，于城东开垦荒地，名“东坡”，自号东坡居士。元丰五年作《赤壁赋》《念奴娇·赤壁怀古》等。",
+      "en": "In 1080 Su Shi was banished to Huangzhou as an assistant militia commander, forbidden to handle official business. Struggling financially, he reclaimed land east of the city called the Eastern Slope and styled himself its recluse. There, in 1082, he wrote \"Red Cliff\" and \"Niannujiao: Memories of the Past at Red Cliff\"."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·苏轼传》",
+        "author": "脱脱等",
+        "year": 1345,
+        "note": "生平、仕历与贬谪经过"
+      },
+      {
+        "title": "《续资治通鉴长编》",
+        "author": "李焘",
+        "year": 1183,
+        "note": "熙宁至元符朝政事与仕历"
+      },
+      {
+        "title": "《苏轼诗集》",
+        "author": "王文诰辑注",
+        "year": 1982,
+        "note": "诗作系年与编年参考"
+      },
+      {
+        "title": "《苏轼文集》",
+        "author": "孔凡礼点校",
+        "year": 1986,
+        "note": "文赋系年与篇目参考"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "year"
     }
   },
   {
