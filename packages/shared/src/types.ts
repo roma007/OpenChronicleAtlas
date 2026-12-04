@@ -36,7 +36,7 @@ export interface AtlasCoverText {
   keywords?: string;
   /** 英文关键词行 */
   keywordsEn?: string;
-  /** 简版品牌行前缀，如「史迹 · 时空地图」 */
+  /** 简版品牌行前缀，如「史迹时空」 */
   brand?: string;
   /** 底部注记（中文） */
   note?: string;

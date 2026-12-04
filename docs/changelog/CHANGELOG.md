@@ -3,6 +3,20 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
 版本号与里程碑 tag 对应：`v0.1.0-m1`、`v0.2.0-m2` ……
 
+## [v1.0.305] - 2026-12-04
+
+### Changed
+- **品牌名统一为「史迹时空」**，与 App Store 上架名一致（此前官网写「史迹 · 时空地图」、
+  设备桌面名与桌面端 `productName` 写「史迹」）：
+  - 应用内标题与页脚（`packages/shared/src/i18n/messages.ts`，中文）；
+  - 网页版 `apps/web/index.html`（title / description / 首屏兜底，`<title>` 现为「史迹时空」）；
+  - 桌面端 `tauri.conf.json` `productName` 与窗口标题、`package.json` / `Cargo.toml` 描述；
+  - 移动端 `app.json`、`app.config.ts`、`App.tsx` 启动页、Android `app_name`、iOS `CFBundleDisplayName`；
+  - `.github/workflows/build-installers.yml` 归档 `.app` 的路径随之改为 `史迹时空.app`。
+- 下一个构建产出的安装包文件名将变为 `史迹时空_<版本>_aarch64.dmg` / `史迹时空_<版本>_x64-setup.exe`；
+  官网下载中心继续用 ASCII 文件名托管，链接不受影响。
+- 官网（`../OpenApp`）同步：产品名改为「史迹时空」，产品 logo 由 indigo 草稿配色换回 App 实际使用的金色图标。
+
 ## [v1.0.304] - 2026-12-04
 
 ### Changed
