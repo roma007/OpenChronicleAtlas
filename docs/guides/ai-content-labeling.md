@@ -171,7 +171,8 @@ pnpm validate:data
 
 ### 6.1 语音讲解（AI 语音）
 
-当前长征专题首版讲解音频由 macOS `say`（Tingting，zh_CN）生成，仅用于演示：
+当前长征专题首版讲解音频由 Microsoft Edge TTS 的 `zh-CN-YunjianNeural`（云健）生成，
+仅用于演示；正式商用需换 Azure TTS（同一批声音，有商用授权）或已授权真人配音：
 
 - 播放器显式标注「AI 语音」；
 - m4a 元数据 `comment` 写入 `TC260:AIGC`；

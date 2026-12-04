@@ -21,10 +21,14 @@
 - 新增 `scripts/build-story-audio.mjs`（macOS `say` 演示音）与
   `scripts/validate-stories.ts`，并纳入 `pnpm validate:data`。
 
+### Changed
+- 语音讲解音频由 macOS `say`（Tingting）替换为 Microsoft Edge TTS
+  `zh-CN-YunjianNeural`（云健），语速 -8%；仍是演示音，正式发布前替换为
+  可商用 Azure TTS 或已授权真人配音。
+
 ### Notes
-- 首版音频为 macOS `say`（Tingting）生成的 AI 语音，仅用于演示；
-  播放器显示「AI 语音」，m4a 元数据写入 `TC260:AIGC`。正式发布前替换为
-  可商用 TTS 或已授权真人配音。
+- 首版音频为 AI 语音，仅用于演示；播放器显示「AI 语音」，m4a 元数据写入
+  `TC260:AIGC`。正式发布前替换为可商用 TTS 或已授权真人配音。
 - 移动端/桌面端暂未接入，后续复用同一份故事数据与状态机。
 
 ## [v1.0.315] 2026-12-04
