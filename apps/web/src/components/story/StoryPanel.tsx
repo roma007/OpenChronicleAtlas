@@ -123,16 +123,21 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const [progress, setProgress] = useState(0);
   const [displayTime, setDisplayTime] = useState(0);
   const [focusEventId, setFocusEventId] = useState<string | null>(null);
-  const [timing, setTiming] = useState<TimingFile | null>(null);
-  const [subtitleIndex, setSubtitleIndex] = useState(-1);
+  const [timingCache, setTimingCache] = useState<Record<string, TimingFile>>({});
+  const [subtitle, setSubtitle] = useState<{ segmentId: string; index: number }>({
+    segmentId: '',
+    index: 0,
+  });
   const [durations, setDurations] = useState<number[]>([]);
   const [speed, setSpeed] = useState<number>(1);
   const audioRef = useRef<HTMLAudioElement>(null);
   const partsRef = useRef<SubtitlePart[]>([]);
+  const timingsRef = useRef<Record<string, TimingFile>>({});
   const pendingSeekRef = useRef<number | null>(null);
   const playAfterLoadRef = useRef(false);
   const advanceTimerRef = useRef<number | undefined>(undefined);
   const cueIndexRef = useRef(-1);
+  timingsRef.current = timingCache;
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
 
@@ -179,7 +184,8 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const currentRef = useRef<FlatSegment | undefined>(current);
   currentRef.current = current;
 
-  // 全片一条进度条：先按文本长度估一个时长，再用每段 timing.json 的 durationMs 校正
+  // 故事加载时一次性取回全部 timing.json：既校准全片时长，也缓存字幕时间戳，
+  // 切段时直接取缓存，字幕同步切换，不再有网络空窗。
   useEffect(() => {
     if (!story) return;
     const segments = story.chapters.flatMap((chapter) => chapter.segments);
@@ -188,6 +194,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
         Math.max(4, resolveLocalized(segment.text, 'zh').length / 4.5),
       ),
     );
+    setTimingCache({});
     let cancelled = false;
     Promise.all(
       segments.map((segment) =>
@@ -202,6 +209,13 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       ),
     ).then((list) => {
       if (cancelled) return;
+      const cache: Record<string, TimingFile> = {};
+      list.forEach((item, position) => {
+        const segment = segments[position];
+        if (!segment || !item?.cues?.length) return;
+        cache[segment.id] = item;
+      });
+      setTimingCache(cache);
       setDurations((previous) => {
         const next = [...previous];
         list.forEach((item, position) => {
@@ -310,22 +324,21 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     if (audioRef.current) audioRef.current.playbackRate = speed;
   }, [speed]);
 
-  // 每段加载同名的 .timing.json；中文才按时间切字幕
+  // 缓存里没有该段时间戳时补取一次（预取失败或缓存尚未到位的兜底）
   useEffect(() => {
-    let cancelled = false;
-    setTiming(null);
-    setSubtitleIndex(-1);
     const segment = currentRef.current?.segment;
-    if (!segment || locale !== 'zh') return;
+    if (!segment || timingsRef.current[segment.id]) return;
+    let cancelled = false;
     const url = dataUrl(
       `${atlasId}/${segment.audio.replace(/\.m4a$/, '.timing.json')}`,
     );
     fetch(url, { cache: 'no-cache' })
       .then((response) => (response.ok ? (response.json() as Promise<TimingFile>) : null))
       .then((data) => {
-        if (!cancelled && data?.cues?.length) {
-          setTiming(data);
-        }
+        if (cancelled || !data?.cues?.length) return;
+        setTimingCache((previous) =>
+          previous[segment.id] ? previous : { ...previous, [segment.id]: data },
+        );
       })
       .catch(() => {
         // 没有时间戳就退化为普通整段文本
@@ -333,21 +346,27 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     return () => {
       cancelled = true;
     };
-  }, [atlasId, current?.segment.id, locale]);
+  }, [atlasId, current?.segment.id, timingCache]);
 
+  const currentTiming = current ? timingCache[current.segment.id] ?? null : null;
   const subtitleParts = useMemo(
-    () => (timing ? buildSubtitleParts(timing) : []),
-    [timing],
+    () => (currentTiming ? buildSubtitleParts(currentTiming) : []),
+    [currentTiming],
   );
   partsRef.current = subtitleParts;
 
   const updateSubtitle = useCallback((ms: number) => {
     const parts = partsRef.current;
+    const segmentId = currentRef.current?.segment.id ?? '';
     const nextIndex = activePartIndex(parts, ms);
-    setSubtitleIndex((previous) => (previous === nextIndex ? previous : nextIndex));
+    setSubtitle((previous) =>
+      previous.segmentId === segmentId && previous.index === nextIndex
+        ? previous
+        : { segmentId, index: nextIndex },
+    );
   }, []);
 
-  // 时间戳加载完先按当前播放位置定位字幕，避免暂停时空白
+  // 时间戳就绪后按当前播放位置定位字幕，避免暂停时停在错误的半句
   useEffect(() => {
     if (subtitleParts.length === 0) return;
     updateSubtitle((audioRef.current?.currentTime ?? 0) * 1000);
@@ -355,7 +374,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
 
   // 播放时用 rAF 推进字幕；只在半句变化时 setState，避免每帧重渲染
   useEffect(() => {
-    if (!playing || !timing) return;
+    if (!playing || subtitleParts.length === 0) return;
     let frame = 0;
     const tick = () => {
       const audio = audioRef.current;
@@ -364,7 +383,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     };
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, [playing, timing, updateSubtitle]);
+  }, [playing, subtitleParts, updateSubtitle]);
 
   // 卸载时停掉音频与定时器
   useEffect(
@@ -525,8 +544,14 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     : event;
   const eventName = event ? resolveLocalized(event.name, locale) : '';
   const caption = current ? resolveLocalized(current.segment.text, locale) : '';
+  // 刚切段的那一帧 state 还属于上一段：按目标位置直接取当前段的半句，
+  // 不等 effect，也就不会退回到整段全文。跨段拖动时用 pendingSeek 定位。
+  const pendingMs = (pendingSeekRef.current ?? 0) * 1000;
+  const firstPartIndex = Math.max(0, activePartIndex(subtitleParts, pendingMs));
   const activePart =
-    subtitleIndex >= 0 ? subtitleParts[subtitleIndex] : undefined;
+    subtitle.segmentId === current?.segment.id
+      ? subtitleParts[subtitle.index]
+      : subtitleParts[firstPartIndex];
 
   if (loading) {
     return (
@@ -669,7 +694,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
 
       <div className="mt-2 rounded-xl bg-ink/[0.03] px-3 py-2">
         <div className="flex min-h-[3.5rem] items-center justify-center text-center">
-          {timing && locale === 'zh' && activePart ? (
+          {locale === 'zh' && activePart ? (
             <p className="text-base leading-7 text-ink">{activePart.text}</p>
           ) : (
             <p className="text-sm leading-6 text-ink">{caption}</p>
