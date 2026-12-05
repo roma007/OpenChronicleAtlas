@@ -176,7 +176,9 @@ const zh = {
   'timeline.jumpToYear': '跳转到年份',
 
   'story.enter': '语音讲解',
+  'story.enterShort': '讲解',
   'story.exit': '退出讲解',
+  'story.exitShort': '退出',
   'story.loading': '正在加载讲解…',
   'story.error': '讲解加载失败',
   'story.play': '播放讲解',
@@ -476,7 +478,9 @@ const en: Record<keyof typeof zh, string> = {
   'timeline.jumpToYear': 'Jump to year',
 
   'story.enter': 'Audio story',
+  'story.enterShort': 'Story',
   'story.exit': 'Exit story',
+  'story.exitShort': 'Exit',
   'story.loading': 'Loading story…',
   'story.error': 'Failed to load the story',
   'story.play': 'Play story',

@@ -1,11 +1,21 @@
 import {
+  activeStoryPartIndex,
+  buildStorySubtitleParts,
+  flattenStory,
   formatDate,
+  formatStoryClock,
   parseDateString,
   resolveLocalized,
+  storyCameraCues,
   storyFileSchema,
+  storyTimingPath,
   wgs84ToGcj02,
+  type FlatStorySegment,
+  type StoryCameraCue,
   type StoryFile,
   type StorySegment,
+  type StorySubtitlePart,
+  type StoryTimingFile,
 } from '@atlas/shared';
 import {
   useCallback,
@@ -15,96 +25,11 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { dataUrl } from '../../data/client';
+import { dataUrl, fetchDataJson } from '../../data/client';
 import { useI18n } from '../../hooks/useI18n';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 
 const SPEEDS = [0.75, 1, 1.25, 1.5] as const;
-
-function formatClock(seconds: number): string {
-  const safe = Number.isFinite(seconds) ? Math.max(0, Math.floor(seconds)) : 0;
-  const minute = Math.floor(safe / 60);
-  const second = safe % 60;
-  return `${minute}:${String(second).padStart(2, '0')}`;
-}
-
-interface FlatSegment {
-  chapterIndex: number;
-  chapterTitle: string;
-  segment: StorySegment;
-  segmentIndex: number;
-}
-
-interface CameraCue {
-  atMs: number;
-  eventId?: string;
-  lng?: number;
-  lat?: number;
-  zoom?: number;
-}
-
-interface TimingCue {
-  text: string;
-  startMs: number;
-  endMs: number;
-  charStart: number;
-  charEnd: number;
-}
-
-interface TimingFile {
-  durationMs: number | null;
-  cues: TimingCue[];
-}
-
-interface SubtitlePart {
-  text: string;
-  startMs: number;
-  endMs: number;
-}
-
-/** 把句级 cue 再切成「一句或半句」，句内按字数分配时间。 */
-function buildSubtitleParts(timing: TimingFile): SubtitlePart[] {
-  const parts: SubtitlePart[] = [];
-  for (const cue of timing.cues) {
-    const clauses = cue.text.match(/[^，；：。！？]+[，；：。！？]?/g) ?? [cue.text];
-    const pieces = clauses.flatMap((clause) => {
-      const text = clause.trim();
-      if (!text) return [];
-      if (text.length <= 26) return [text];
-      // 长句拆成半句，优先在中间附近的逗号处断开
-      const middle = Math.floor(text.length / 2);
-      const comma = text.lastIndexOf('，', middle);
-      const cut = comma > 6 ? comma + 1 : middle;
-      return [text.slice(0, cut), text.slice(cut)];
-    });
-    const totalChars = pieces.reduce((sum, text) => sum + text.length, 0) || 1;
-    let cursor = cue.startMs;
-    for (const text of pieces) {
-      const span = Math.max(1, ((cue.endMs - cue.startMs) * text.length) / totalChars);
-      parts.push({ text, startMs: cursor, endMs: cursor + span });
-      cursor += span;
-    }
-  }
-  return parts;
-}
-
-function activePartIndex(parts: SubtitlePart[], ms: number): number {
-  const first = parts[0];
-  if (!first) return -1;
-  if (ms < first.startMs) return 0;
-  for (let i = 0; i < parts.length; i += 1) {
-    const part = parts[i];
-    if (part && ms <= part.endMs) return i;
-  }
-  return parts.length - 1;
-}
-
-function cameraCues(segment: StorySegment): CameraCue[] {
-  const camera = segment.camera as
-    | (StorySegment['camera'] & { cues?: unknown })
-    | undefined;
-  return Array.isArray(camera?.cues) ? (camera.cues as CameraCue[]) : [];
-}
 
 export function StoryPanel({ onClose }: { onClose: () => void }) {
   const dataset = useAtlasStore((state) => state.dataset);
@@ -123,7 +48,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const [progress, setProgress] = useState(0);
   const [displayTime, setDisplayTime] = useState(0);
   const [focusEventId, setFocusEventId] = useState<string | null>(null);
-  const [timingCache, setTimingCache] = useState<Record<string, TimingFile>>({});
+  const [timingCache, setTimingCache] = useState<Record<string, StoryTimingFile>>({});
   const [subtitle, setSubtitle] = useState<{ segmentId: string; index: number }>({
     segmentId: '',
     index: 0,
@@ -131,8 +56,8 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const [durations, setDurations] = useState<number[]>([]);
   const [speed, setSpeed] = useState<number>(1);
   const audioRef = useRef<HTMLAudioElement>(null);
-  const partsRef = useRef<SubtitlePart[]>([]);
-  const timingsRef = useRef<Record<string, TimingFile>>({});
+  const partsRef = useRef<StorySubtitlePart[]>([]);
+  const timingsRef = useRef<Record<string, StoryTimingFile>>({});
   const pendingSeekRef = useRef<number | null>(null);
   const playAfterLoadRef = useRef(false);
   const advanceTimerRef = useRef<number | undefined>(undefined);
@@ -145,13 +70,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     let cancelled = false;
     setLoading(true);
     setError(null);
-    fetch(dataUrl(`${atlasId}/stories/${atlasId}.json`), { cache: 'no-cache' })
-      .then((response) => {
-        if (!response.ok) {
-          throw new Error(`HTTP ${response.status}`);
-        }
-        return response.json() as Promise<unknown>;
-      })
+    fetchDataJson<unknown>(`${atlasId}/stories/${atlasId}.json`)
       .then((raw) => {
         if (cancelled) return;
         setStory(storyFileSchema.parse(raw));
@@ -168,20 +87,13 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     };
   }, [atlasId]);
 
-  const flat = useMemo<FlatSegment[]>(() => {
-    if (!story) return [];
-    return story.chapters.flatMap((chapter, chapterIndex) =>
-      chapter.segments.map((segment, segmentIndex) => ({
-        chapterIndex,
-        chapterTitle: resolveLocalized(chapter.title, locale),
-        segment,
-        segmentIndex,
-      })),
-    );
-  }, [story, locale]);
+  const flat = useMemo<FlatStorySegment[]>(
+    () => (story ? flattenStory(story) : []),
+    [story],
+  );
 
   const current = flat[index];
-  const currentRef = useRef<FlatSegment | undefined>(current);
+  const currentRef = useRef<FlatStorySegment | undefined>(current);
   currentRef.current = current;
 
   // 故事加载时一次性取回全部 timing.json：既校准全片时长，也缓存字幕时间戳，
@@ -198,18 +110,13 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     let cancelled = false;
     Promise.all(
       segments.map((segment) =>
-        fetch(
-          dataUrl(`${atlasId}/${segment.audio.replace(/\.m4a$/, '.timing.json')}`),
-          { cache: 'no-cache' },
-        )
-          .then((response) =>
-            response.ok ? (response.json() as Promise<TimingFile>) : null,
-          )
-          .catch(() => null),
+        fetchDataJson<StoryTimingFile>(`${atlasId}/${storyTimingPath(segment)}`).catch(
+          () => null,
+        ),
       ),
     ).then((list) => {
       if (cancelled) return;
-      const cache: Record<string, TimingFile> = {};
+      const cache: Record<string, StoryTimingFile> = {};
       list.forEach((item, position) => {
         const segment = segments[position];
         if (!segment || !item?.cues?.length) return;
@@ -263,7 +170,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
 
   /** 讲解镜头 cue：按音频时间切到事件/坐标，只切一次，不跟每一帧。 */
   const applyCameraCue = useCallback(
-    (segment: StorySegment, cue: CameraCue) => {
+    (segment: StorySegment, cue: StoryCameraCue) => {
       let point: { lng: number; lat: number } | null = null;
       if (cue.eventId) {
         const event = dataset?.eventsById.get(cue.eventId);
@@ -286,7 +193,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
 
   const applyCameraCueForTime = useCallback(
     (segment: StorySegment, atMs: number) => {
-      const cues = cameraCues(segment);
+      const cues = storyCameraCues(segment);
       if (cues.length === 0) return;
       let nextIndex = -1;
       for (let i = 0; i < cues.length; i += 1) {
@@ -329,11 +236,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
     const segment = currentRef.current?.segment;
     if (!segment || timingsRef.current[segment.id]) return;
     let cancelled = false;
-    const url = dataUrl(
-      `${atlasId}/${segment.audio.replace(/\.m4a$/, '.timing.json')}`,
-    );
-    fetch(url, { cache: 'no-cache' })
-      .then((response) => (response.ok ? (response.json() as Promise<TimingFile>) : null))
+    fetchDataJson<StoryTimingFile>(`${atlasId}/${storyTimingPath(segment)}`)
       .then((data) => {
         if (cancelled || !data?.cues?.length) return;
         setTimingCache((previous) =>
@@ -350,7 +253,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
 
   const currentTiming = current ? timingCache[current.segment.id] ?? null : null;
   const subtitleParts = useMemo(
-    () => (currentTiming ? buildSubtitleParts(currentTiming) : []),
+    () => (currentTiming ? buildStorySubtitleParts(currentTiming) : []),
     [currentTiming],
   );
   partsRef.current = subtitleParts;
@@ -358,7 +261,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const updateSubtitle = useCallback((ms: number) => {
     const parts = partsRef.current;
     const segmentId = currentRef.current?.segment.id ?? '';
-    const nextIndex = activePartIndex(parts, ms);
+    const nextIndex = activeStoryPartIndex(parts, ms);
     setSubtitle((previous) =>
       previous.segmentId === segmentId && previous.index === nextIndex
         ? previous
@@ -547,7 +450,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   // 刚切段的那一帧 state 还属于上一段：按目标位置直接取当前段的半句，
   // 不等 effect，也就不会退回到整段全文。跨段拖动时用 pendingSeek 定位。
   const pendingMs = (pendingSeekRef.current ?? 0) * 1000;
-  const firstPartIndex = Math.max(0, activePartIndex(subtitleParts, pendingMs));
+  const firstPartIndex = Math.max(0, activeStoryPartIndex(subtitleParts, pendingMs));
   const activePart =
     subtitle.segmentId === current?.segment.id
       ? subtitleParts[subtitle.index]
@@ -597,7 +500,8 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div className="min-w-0">
           <p className="text-[10px] uppercase tracking-[0.2em] text-ink-soft/60">
-            {t('story.enter')} · {current?.chapterTitle}
+            {t('story.enter')} ·{' '}
+            {current ? resolveLocalized(current.chapter.title, locale) : ''}
           </p>
           <p className="truncate font-serif text-sm font-semibold text-ink">
             {eventName || resolveLocalized(story.title, locale)}
@@ -662,7 +566,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
         />
 
         <span className="shrink-0 text-[10px] tabular-nums text-ink-soft/70">
-          {formatClock(globalProgress)} / {formatClock(totalDuration)}
+          {formatStoryClock(globalProgress)} / {formatStoryClock(totalDuration)}
         </span>
 
         <select
@@ -673,7 +577,8 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
         >
           {flat.map((entry, entryIndex) => (
             <option key={entry.segment.id} value={entryIndex}>
-              {entry.chapterIndex + 1}.{entry.segmentIndex + 1} {entry.chapterTitle}
+              {entry.chapterIndex + 1}.{entry.segmentIndex + 1}{' '}
+              {resolveLocalized(entry.chapter.title, locale)}
             </option>
           ))}
         </select>

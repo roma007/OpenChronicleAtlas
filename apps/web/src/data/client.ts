@@ -47,3 +47,23 @@ export async function fetchSearchIndex() {
     dataSource: await resolveDataSource(),
   });
 }
+
+/**
+ * 读取数据包内的任意文本文件。
+ * 浏览器用默认 fetch，桌面端必须走 Tauri HTTP 插件，
+ * 否则 tauri://localhost 页面直接 fetch 线上文件会被同源策略拦下（语音讲解即走这里）。
+ */
+export async function fetchDataText(relativePath: string): Promise<string> {
+  const url = dataUrl(relativePath);
+  const source = await resolveDataSource();
+  if (source) return source.readText(url);
+  const response = await fetch(url, { cache: 'no-cache' });
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status}`);
+  }
+  return response.text();
+}
+
+export async function fetchDataJson<T>(relativePath: string): Promise<T> {
+  return JSON.parse(await fetchDataText(relativePath)) as T;
+}

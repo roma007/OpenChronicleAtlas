@@ -14,6 +14,7 @@ import { EventSheet } from '../components/detail/EventSheet';
 import { RouteSheet } from '../components/detail/RouteSheet';
 import { FilterSheet } from '../components/filter/FilterSheet';
 import { AtlasMap } from '../components/map/AtlasMap';
+import { StorySheet } from '../components/story/StorySheet';
 import { Timeline } from '../components/timeline/Timeline';
 import type { RootStackParamList } from '../navigation/types';
 import { useAtlasStore } from '../stores/useAtlasStore';
@@ -48,6 +49,7 @@ export function AtlasScreen({ route, navigation }: Props) {
 
   const appliedRef = useRef(false);
   const [filterOpen, setFilterOpen] = useState(false);
+  const [storyOpen, setStoryOpen] = useState(false);
 
   useEffect(() => {
     void loadAtlas(atlasId);
@@ -151,13 +153,35 @@ export function AtlasScreen({ route, navigation }: Props) {
           </View>
 
           <LanguageToggle />
+          {manifest?.id === 'long-march' ? (
+            <AnimatedPressable
+              style={[styles.pill, storyOpen ? styles.pillActive : null]}
+              onPress={() => {
+                pause();
+                setStoryOpen((value) => !value);
+              }}
+            >
+              <Text style={[styles.pillText, storyOpen ? styles.pillTextActive : null]}>
+                {storyOpen ? t('story.exitShort') : t('story.enterShort')}
+              </Text>
+            </AnimatedPressable>
+          ) : null}
           <AnimatedPressable style={styles.pill} onPress={() => setFilterOpen(true)}>
             <Text style={styles.pillText}>{t('atlas.filters')}</Text>
           </AnimatedPressable>
         </View>
       </Reveal>
 
-      <Timeline />
+      {storyOpen ? (
+        <StorySheet
+          onClose={() => {
+            setStoryOpen(false);
+            pause();
+          }}
+        />
+      ) : (
+        <Timeline />
+      )}
       <EventSheet />
       <RouteSheet />
       <FilterSheet visible={filterOpen} onClose={() => setFilterOpen(false)} />
@@ -206,6 +230,8 @@ const styles = StyleSheet.create({
     paddingVertical: 5,
   },
   pillText: { fontSize: 11, color: colors.inkSoft },
+  pillActive: { borderColor: colors.cinnabar + '66', backgroundColor: colors.cinnabar },
+  pillTextActive: { color: colors.parchment },
   titleBlock: { flex: 1, marginLeft: spacing.xs },
   title: { fontSize: 17, fontWeight: '700', color: colors.ink },
   subtitle: { fontSize: 10, color: colors.inkSoft },
