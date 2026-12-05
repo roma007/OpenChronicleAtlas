@@ -17,6 +17,7 @@ import {
   type StoryTimingFile,
 } from '@atlas/shared';
 import { setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
+import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ActivityIndicator,
@@ -37,6 +38,9 @@ import { AnimatedPressable } from '../common/AnimatedPressable';
 const SPEEDS = [0.75, 1, 1.25, 1.5] as const;
 
 const HISTORY_ZOOM = 7;
+
+/** 讲解播放期间的常亮锁标识，释放时用同一个 tag。 */
+const KEEP_AWAKE_TAG = 'atlas-story-playback';
 
 /** 全片进度条：点按或拖动都换算成 0—1，松手才提交定位。 */
 function StorySeekBar({
@@ -175,6 +179,24 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
   useEffect(() => {
     void setAudioModeAsync({ playsInSilentMode: true }).catch(() => {});
   }, []);
+
+  // 讲解播放中禁止自动熄屏；暂停、播完或关闭讲解后恢复系统策略。
+  useEffect(() => {
+    if (!isPlaying) return;
+    let cancelled = false;
+    void activateKeepAwakeAsync(KEEP_AWAKE_TAG)
+      .then(() => {
+        // 激活是异步的：若期间已经暂停，立刻把锁释放掉，避免屏幕被永久点亮。
+        if (cancelled) void deactivateKeepAwake(KEEP_AWAKE_TAG);
+      })
+      .catch(() => {
+        // 平台不支持时静默降级，不影响播放。
+      });
+    return () => {
+      cancelled = true;
+      void deactivateKeepAwake(KEEP_AWAKE_TAG);
+    };
+  }, [isPlaying]);
 
   // 加载故事文件
   useEffect(() => {
