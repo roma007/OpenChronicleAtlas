@@ -86,3 +86,110 @@ export type StoryRouteAnimation = z.infer<typeof storyRouteAnimationSchema>;
 export type StorySegment = z.infer<typeof storySegmentSchema>;
 export type StoryChapter = z.infer<typeof storyChapterSchema>;
 export type StoryFile = z.infer<typeof storyFileSchema>;
+
+/** 镜头 cue：音频播放到 atMs 时把地图中心切到事件点或坐标。 */
+export interface StoryCameraCue {
+  atMs: number;
+  eventId?: string;
+  lng?: number;
+  lat?: number;
+  zoom?: number;
+}
+
+/** Edge TTS 生成的句级时间戳。 */
+export interface StoryTimingCue {
+  text: string;
+  startMs: number;
+  endMs: number;
+  charStart: number;
+  charEnd: number;
+}
+
+export interface StoryTimingFile {
+  durationMs: number | null;
+  cues: StoryTimingCue[];
+}
+
+/** 字幕显示单元：一句或半句，句内按字数分配时间。 */
+export interface StorySubtitlePart {
+  text: string;
+  startMs: number;
+  endMs: number;
+}
+
+/** 展平后的段落，chapterIndex/segmentIndex 用于显示「1.2」这类编号。 */
+export interface FlatStorySegment {
+  chapterIndex: number;
+  chapter: StoryChapter;
+  segment: StorySegment;
+  segmentIndex: number;
+}
+
+/** 音频同目录、同名的时间戳文件：audio/s01.m4a → audio/s01.timing.json */
+export function storyTimingPath(segment: Pick<StorySegment, 'audio'>): string {
+  return segment.audio.replace(/\.[^./]+$/, '.timing.json');
+}
+
+export function flattenStory(story: StoryFile): FlatStorySegment[] {
+  return story.chapters.flatMap((chapter, chapterIndex) =>
+    chapter.segments.map((segment, segmentIndex) => ({
+      chapterIndex,
+      chapter,
+      segment,
+      segmentIndex,
+    })),
+  );
+}
+
+/** camera.cues 在 schema 中是 passthrough，读取时再做一次类型收窄。 */
+export function storyCameraCues(segment: StorySegment): StoryCameraCue[] {
+  const camera = segment.camera as
+    | (StorySegment['camera'] & { cues?: unknown })
+    | undefined;
+  return Array.isArray(camera?.cues) ? (camera.cues as StoryCameraCue[]) : [];
+}
+
+/** 把句级 cue 再切成「一句或半句」，句内按字数分配时间。 */
+export function buildStorySubtitleParts(timing: StoryTimingFile): StorySubtitlePart[] {
+  const parts: StorySubtitlePart[] = [];
+  for (const cue of timing.cues) {
+    const clauses = cue.text.match(/[^，；：。！？]+[，；：。！？]?/g) ?? [cue.text];
+    const pieces = clauses.flatMap((clause) => {
+      const text = clause.trim();
+      if (!text) return [];
+      if (text.length <= 26) return [text];
+      // 长句拆成半句，优先在中间附近的逗号处断开
+      const middle = Math.floor(text.length / 2);
+      const comma = text.lastIndexOf('，', middle);
+      const cut = comma > 6 ? comma + 1 : middle;
+      return [text.slice(0, cut), text.slice(cut)];
+    });
+    const totalChars = pieces.reduce((sum, text) => sum + text.length, 0) || 1;
+    let cursor = cue.startMs;
+    for (const text of pieces) {
+      const span = Math.max(1, ((cue.endMs - cue.startMs) * text.length) / totalChars);
+      parts.push({ text, startMs: cursor, endMs: cursor + span });
+      cursor += span;
+    }
+  }
+  return parts;
+}
+
+export function activeStoryPartIndex(parts: StorySubtitlePart[], ms: number): number {
+  const first = parts[0];
+  if (!first) return -1;
+  if (ms < first.startMs) return 0;
+  for (let i = 0; i < parts.length; i += 1) {
+    const part = parts[i];
+    if (part && ms <= part.endMs) return i;
+  }
+  return parts.length - 1;
+}
+
+/** 全片进度显示 mm:ss。 */
+export function formatStoryClock(seconds: number): string {
+  const safe = Number.isFinite(seconds) ? Math.max(0, Math.floor(seconds)) : 0;
+  const minute = Math.floor(safe / 60);
+  const second = safe % 60;
+  return `${minute}:${String(second).padStart(2, '0')}`;
+}

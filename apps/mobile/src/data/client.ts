@@ -16,6 +16,15 @@ export const DATA_BASE = REMOTE_BASE;
 
 const dataSource: DataSource = new HttpDataSource();
 
+/** 数据包内相对路径转远端绝对地址（音频、故事 JSON 都走这里）。 */
+export function dataUrl(relativePath: string): string {
+  return `${REMOTE_BASE}/${relativePath.replace(/^\/+/, '')}`;
+}
+
+export async function fetchDataJson<T>(relativePath: string): Promise<T> {
+  return JSON.parse(await dataSource.readText(dataUrl(relativePath))) as T;
+}
+
 /**
  * 解析数据包内的图片路径：远端模式返回 HTTP URL。
  */
