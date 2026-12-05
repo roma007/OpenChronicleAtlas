@@ -9,6 +9,19 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [v1.0.318] 2026-12-05 · 修复 iOS 讲解倍速崩溃
+
+### Fixed
+- 移动端真机（iOS）点「倍速」或进入讲解即抛
+  `Cannot assign to property 'playbackRate' which has only a getter`：
+  `expo-audio` 的原生播放器把 `playbackRate` 暴露为只读 getter，
+  改为调用 `setPlaybackRate(speed, 'high')`，保留 Web / 旧版本赋值兜底；
+  变速不影响音高（`high` 音高校正）。
+
+### Notes
+- 只改 `apps/mobile/src/components/story/StorySheet.tsx`，APP 版本升至 `1.0.318`（10318）；
+- 数据与 `dataVersion` 未变（`2026-12-04-a608c300645c`）。
+
 ## [v1.0.317] 2026-12-05 · 移动端 / 桌面端接入完整语音讲解
 
 ### Added
