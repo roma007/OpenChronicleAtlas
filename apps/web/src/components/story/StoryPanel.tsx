@@ -31,7 +31,7 @@ import { useAtlasStore } from '../../stores/useAtlasStore';
 
 const SPEEDS = [0.75, 1, 1.25, 1.5] as const;
 
-export function StoryPanel({ onClose }: { onClose: () => void }) {
+export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: ReactNode }) {
   const dataset = useAtlasStore((state) => state.dataset);
   const pause = useAtlasStore((state) => state.pause);
   const setCurrentTime = useAtlasStore((state) => state.setCurrentTime);
@@ -445,7 +445,6 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   const focusEvent = focusEventId
     ? dataset?.eventsById.get(focusEventId)
     : event;
-  const eventName = event ? resolveLocalized(event.name, locale) : '';
   const caption = current ? resolveLocalized(current.segment.text, locale) : '';
   // 刚切段的那一帧 state 还属于上一段：按目标位置直接取当前段的半句，
   // 不等 effect，也就不会退回到整段全文。跨段拖动时用 pendingSeek 定位。
@@ -458,7 +457,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
 
   if (loading) {
     return (
-      <StoryShell>
+      <StoryShell tabs={tabs}>
         <p className="text-sm tracking-wider text-ink-soft">{t('story.loading')}</p>
       </StoryShell>
     );
@@ -466,7 +465,7 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
 
   if (error || !story || flat.length === 0) {
     return (
-      <StoryShell>
+      <StoryShell tabs={tabs}>
         <div className="flex items-center justify-between gap-4">
           <p className="text-sm text-cinnabar">
             {t('story.error')}
@@ -485,7 +484,24 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
   }
 
   return (
-    <StoryShell>
+    <StoryShell
+      tabs={tabs}
+      subtitle={
+        <div className="min-w-0">
+          <p className="line-clamp-2 text-sm leading-6 text-ink sm:text-base sm:leading-7">
+            {locale === 'zh' && activePart ? activePart.text : caption}
+          </p>
+          <p className="mt-0.5 max-w-full truncate text-[10px] tabular-nums text-ink-soft/60">
+            {displayTime
+              ? formatDate(displayTime, dateLocale, 'day')
+              : current?.segment.atlasTime}
+            {focusEvent?.location.place
+              ? ` · ${resolveLocalized(focusEvent.location.place, locale)}`
+              : ''}
+          </p>
+        </div>
+      }
+    >
       <audio
         ref={audioRef}
         preload="metadata"
@@ -497,62 +513,37 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
         onError={() => setPlaying(false)}
       />
 
-      <div className="flex flex-wrap items-start justify-between gap-2">
-        <div className="min-w-0">
-          <p className="text-[10px] uppercase tracking-[0.2em] text-ink-soft/60">
-            {t('story.enter')} ·{' '}
-            {current ? resolveLocalized(current.chapter.title, locale) : ''}
-          </p>
-          <p className="truncate font-serif text-sm font-semibold text-ink">
-            {eventName || resolveLocalized(story.title, locale)}
-          </p>
-        </div>
-        <div className="flex shrink-0 items-center gap-2">
-          <span className="rounded-full border border-cinnabar/25 bg-cinnabar/5 px-2 py-0.5 text-[10px] text-cinnabar">
-            {t('story.aiVoice')}
-          </span>
-          <button
-            type="button"
-            onClick={() => {
-              audioRef.current?.pause();
-              onClose();
-            }}
-            className="rounded-full border border-ink/15 px-3 py-1 text-xs text-ink-soft hover:border-cinnabar/40 hover:text-cinnabar"
-          >
-            {t('story.exit')}
-          </button>
-        </div>
-      </div>
-
-      <div className="mt-2 flex items-center gap-2">
+      <div className="mt-0.5 flex shrink-0 items-center gap-3">
         <button
           type="button"
           onClick={toggle}
           aria-label={playing ? t('story.pause') : t('story.play')}
-          className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-cinnabar text-parchment transition hover:bg-cinnabar/90"
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cinnabar text-parchment transition hover:bg-cinnabar/90"
         >
-          <span aria-hidden className="text-[12px] leading-none">
+          <span aria-hidden className="text-[13px] leading-none">
             {playing ? '❚❚' : '▶'}
           </span>
         </button>
-        <button
-          type="button"
-          onClick={() => goTo(index - 1)}
-          aria-label={t('story.previous')}
-          disabled={index <= 0}
-          className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-ink/15 text-sm text-ink-soft disabled:opacity-35"
-        >
-          ‹
-        </button>
-        <button
-          type="button"
-          onClick={() => goTo(index + 1)}
-          aria-label={t('story.next')}
-          disabled={index >= flat.length - 1}
-          className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-ink/15 text-sm text-ink-soft disabled:opacity-35"
-        >
-          ›
-        </button>
+        <div className="flex shrink-0 items-center gap-1">
+          <button
+            type="button"
+            onClick={() => goTo(index - 1)}
+            aria-label={t('story.previous')}
+            disabled={index <= 0}
+            className="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-ink/15 text-sm text-ink-soft disabled:opacity-35"
+          >
+            ‹
+          </button>
+          <button
+            type="button"
+            onClick={() => goTo(index + 1)}
+            aria-label={t('story.next')}
+            disabled={index >= flat.length - 1}
+            className="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-ink/15 text-sm text-ink-soft disabled:opacity-35"
+          >
+            ›
+          </button>
+        </div>
 
         <input
           type="range"
@@ -596,37 +587,35 @@ export function StoryPanel({ onClose }: { onClose: () => void }) {
           ))}
         </select>
       </div>
-
-      <div className="mt-2 rounded-xl bg-ink/[0.03] px-3 py-2">
-        <div className="flex min-h-[3.5rem] items-center justify-center text-center">
-          {locale === 'zh' && activePart ? (
-            <p className="text-base leading-7 text-ink">{activePart.text}</p>
-          ) : (
-            <p className="text-sm leading-6 text-ink">{caption}</p>
-          )}
-        </div>
-        <p className="mt-1 text-center text-[10px] tabular-nums text-ink-soft/60">
-          {displayTime
-            ? formatDate(displayTime, dateLocale, 'day')
-            : current?.segment.atlasTime}
-          {focusEvent?.location.place
-            ? ` · ${resolveLocalized(focusEvent.location.place, locale)}`
-            : ''}
-          {' · '}
-          {index + 1}/{flat.length}
-        </p>
-      </div>
     </StoryShell>
   );
 }
 
-function StoryShell({ children }: { children: ReactNode }) {
+function StoryShell({
+  tabs,
+  subtitle,
+  children,
+}: {
+  tabs?: ReactNode;
+  subtitle?: ReactNode;
+  children: ReactNode;
+}) {
   return (
     <section
       aria-label="语音讲解"
       className="pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 pb-3 md:px-6 md:pb-5"
     >
-      <div className="pointer-events-auto mx-auto max-w-4xl rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
+      <div className="pointer-events-auto mx-auto flex h-[10.25rem] max-w-4xl flex-col rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
+        {tabs || subtitle ? (
+          <div className="relative mb-1 flex shrink-0 items-center gap-3 sm:min-h-16">
+            {tabs ? <div className="shrink-0">{tabs}</div> : null}
+            {subtitle ? (
+              <div className="min-w-0 flex-1 text-center sm:pointer-events-none sm:absolute sm:left-1/2 sm:top-1/2 sm:w-max sm:max-w-[calc(100%_-_20rem)] sm:-translate-x-1/2 sm:-translate-y-1/2">
+                {subtitle}
+              </div>
+            ) : null}
+          </div>
+        ) : null}
         {children}
       </div>
     </section>

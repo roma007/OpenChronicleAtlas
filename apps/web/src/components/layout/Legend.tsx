@@ -16,6 +16,8 @@ interface LegendProps {
   className?: string;
 }
 
+const LEGEND_TABS = ['layers', 'regions', 'filters', 'notes'] as const;
+
 export function Legend({ className = '' }: LegendProps) {
   const dataset = useAtlasStore((state) => state.dataset);
   const activeEntityIds = useAtlasStore((state) => state.activeEntityIds);
@@ -101,8 +103,16 @@ export function Legend({ className = '' }: LegendProps) {
       <div
         role="tablist"
         aria-label={t('legend.layers')}
-        className="mb-3 flex gap-1 rounded-lg bg-ink/5 p-1"
+        className="relative mb-3 flex rounded-full bg-parchment-deep p-1"
       >
+        <span
+          aria-hidden
+          className="pointer-events-none absolute bottom-1 left-1 top-1 rounded-full bg-cinnabar shadow-[0_2px_8px_rgba(140,47,36,0.32)] transition-transform duration-300 ease-out motion-reduce:transition-none"
+          style={{
+            width: `calc((100% - 0.5rem) / ${LEGEND_TABS.length})`,
+            transform: `translateX(${LEGEND_TABS.indexOf(tab) * 100}%)`,
+          }}
+        />
         {(
           [
             ['layers', 'legend.tab.layers'],
@@ -127,9 +137,9 @@ export function Legend({ className = '' }: LegendProps) {
                 setTab(id);
                 if (panelRef.current) panelRef.current.scrollTop = 0;
               }}
-              className={`flex-1 rounded-md px-1.5 py-1 text-[11px] transition ${
+              className={`relative z-10 flex-1 rounded-full px-1.5 py-1 text-[11px] transition-colors duration-200 ${
                 tab === id
-                  ? 'bg-parchment text-cinnabar shadow-sm'
+                  ? 'text-parchment'
                   : 'text-ink-soft/70 hover:text-cinnabar'
               }`}
             >
@@ -137,7 +147,7 @@ export function Legend({ className = '' }: LegendProps) {
               {badge ? (
                 <span
                   aria-hidden
-                  className="ml-0.5 inline-block h-1 w-1 rounded-full bg-cinnabar align-middle"
+                  className="ml-0.5 inline-block h-1 w-1 rounded-full bg-current align-middle"
                 />
               ) : null}
             </button>

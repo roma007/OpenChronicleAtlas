@@ -19,6 +19,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AnimatedPressable } from '../common/AnimatedPressable';
+import { SegmentedTabs } from '../common/SegmentedTabs';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 import { colors, radii, spacing } from '../../theme';
 import { useI18n } from '../../hooks/useI18n';
@@ -47,6 +48,9 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
 
   const [fromDraft, setFromDraft] = useState(filters.from ?? '');
   const [toDraft, setToDraft] = useState(filters.to ?? '');
+  const [tab, setTab] = useState<'layers' | 'regions' | 'filters' | 'notes'>(
+    'layers',
+  );
 
   useEffect(() => {
     setFromDraft(filters.from ?? '');
@@ -104,183 +108,227 @@ export function FilterSheet({ visible, onClose }: FilterSheetProps) {
           </AnimatedPressable>
         </View>
 
-        <ScrollView contentContainerStyle={styles.content}>
-          <View style={styles.sectionHeader}>
-            <Text style={styles.sectionTitle}>{t('legend.layers')}</Text>
-            <Text style={styles.count}>{filtered.length} / {dataset.events.length}</Text>
-          </View>
-          {entities.map((entity) => {
-            const active = activeEntityIds.has(entity.id);
-            return (
-              <AnimatedPressable
-                key={entity.id}
-                style={styles.entityRow}
-                onPress={() => toggleEntity(entity.id)}
-                accessibilityRole="button"
-                accessibilityState={{ selected: active }}
-              >
-                <View
-                  style={[
-                    styles.entityDot,
-                    { backgroundColor: entity.color, opacity: active ? 1 : 0.3 },
-                  ]}
-                />
-                <Text style={[styles.entityName, !active && styles.dim]}>
-                  {resolveLocalized(entity.name, locale)}
-                </Text>
-                <Text style={styles.check}>{active ? '✓' : ''}</Text>
-              </AnimatedPressable>
-            );
-          })}
+        <View style={styles.tabBar}>
+          <SegmentedTabs
+            items={[
+              { id: 'layers' as const, label: t('legend.tab.layers') },
+              { id: 'regions' as const, label: t('legend.tab.regions') },
+              { id: 'filters' as const, label: t('legend.tab.filters') },
+              { id: 'notes' as const, label: t('legend.tab.notes') },
+            ]}
+            value={tab}
+            onChange={setTab}
+            accessibilityLabel={t('legend.layers')}
+            fullWidth
+          />
+        </View>
 
-          {notes.length > 0 ? (
+        <ScrollView contentContainerStyle={styles.content}>
+          {tab === 'layers' ? (
             <>
-              <View style={styles.divider} />
-              <Text style={styles.sectionTitle}>{t('legend.notes')}</Text>
-              {notes.map((note, index) => (
-                <Text key={index} style={styles.note}>
-                  {resolveLocalized(note, locale)}
+              <View style={styles.sectionHeader}>
+                <Text style={styles.sectionTitle}>{t('legend.layers')}</Text>
+                <Text style={styles.count}>
+                  {filtered.length} / {dataset.events.length}
                 </Text>
-              ))}
+              </View>
+              {entities.map((entity) => {
+                const active = activeEntityIds.has(entity.id);
+                return (
+                  <AnimatedPressable
+                    key={entity.id}
+                    style={styles.entityRow}
+                    onPress={() => toggleEntity(entity.id)}
+                    accessibilityRole="button"
+                    accessibilityState={{ selected: active }}
+                  >
+                    <View
+                      style={[
+                        styles.entityDot,
+                        { backgroundColor: entity.color, opacity: active ? 1 : 0.3 },
+                      ]}
+                    />
+                    <Text style={[styles.entityName, !active && styles.dim]}>
+                      {resolveLocalized(entity.name, locale)}
+                    </Text>
+                    <Text style={styles.check}>{active ? '✓' : ''}</Text>
+                  </AnimatedPressable>
+                );
+              })}
+
+              {dataset.territories.some(
+                (feature) => feature.properties.extensions?.kind !== 'admin-boundary',
+              ) ? (
+                <AnimatedPressable
+                  style={styles.adminToggle}
+                  onPress={toggleTerritories}
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: showTerritories }}
+                >
+                  <Text
+                    style={[
+                      styles.adminToggleText,
+                      showTerritories && styles.adminToggleActive,
+                    ]}
+                  >
+                    {t('legend.territories')} ·{' '}
+                    {t(showTerritories ? 'legend.on' : 'legend.off')}
+                  </Text>
+                </AnimatedPressable>
+              ) : null}
+
+              {dataset.territories.some(
+                (feature) => feature.properties.extensions?.kind === 'admin-boundary',
+              ) ? (
+                <AnimatedPressable
+                  style={styles.adminToggle}
+                  onPress={toggleAdminBoundaries}
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: showAdminBoundaries }}
+                >
+                  <Text
+                    style={[
+                      styles.adminToggleText,
+                      showAdminBoundaries && styles.adminToggleActive,
+                    ]}
+                  >
+                    {t('legend.adminBoundaries')} ·{' '}
+                    {t(showAdminBoundaries ? 'legend.on' : 'legend.off')}
+                  </Text>
+                </AnimatedPressable>
+              ) : null}
+
+              {dataset.regions.length > 0 ? (
+                <AnimatedPressable
+                  style={styles.adminToggle}
+                  onPress={toggleRegionLabels}
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: showRegionLabels }}
+                >
+                  <Text
+                    style={[
+                      styles.adminToggleText,
+                      showRegionLabels && styles.adminToggleActive,
+                    ]}
+                  >
+                    {t('legend.regionLabels')} ·{' '}
+                    {t(showRegionLabels ? 'legend.on' : 'legend.off')}
+                  </Text>
+                </AnimatedPressable>
+              ) : null}
+              {showRegionLabels ? (
+                <Text style={styles.labelHint}>{t('legend.regionLabelHint')}</Text>
+              ) : null}
+
+              <View style={styles.divider} />
+
+              <Text style={styles.sectionTitle}>{t('legend.routeStyles')}</Text>
+              <View style={styles.segmentList}>
+                {segmentTypes.map((type) => {
+                  const style = routeStyleForSegmentType(type);
+                  return (
+                    <View key={type} style={styles.segmentRow}>
+                      <View
+                        style={[
+                          styles.segmentLine,
+                          {
+                            borderStyle:
+                              style.dash === 'dotted'
+                                ? 'dotted'
+                                : style.dash === 'dashed'
+                                  ? 'dashed'
+                                  : 'solid',
+                            borderTopWidth: style.weight,
+                          },
+                        ]}
+                      />
+                      <Text style={styles.segmentLabel}>
+                        {segmentTypeLabel(type, locale)}
+                      </Text>
+                    </View>
+                  );
+                })}
+              </View>
             </>
           ) : null}
 
-          <View style={styles.divider} />
+          {tab === 'regions' ? <RegionFilter onNavigate={onClose} /> : null}
 
-          <RegionFilter onNavigate={onClose} />
+          {tab === 'filters' ? (
+            <>
+              <Text style={styles.sectionTitle}>{t('common.category')}</Text>
+              <View style={styles.chips}>
+                {categories.map((category) => {
+                  const active = filters.categories.includes(category);
+                  return (
+                    <AnimatedPressable
+                      key={category}
+                      style={[styles.chip, active && styles.chipActive]}
+                      onPress={() => toggleCategory(category)}
+                      accessibilityRole="button"
+                      accessibilityState={{ selected: active }}
+                    >
+                      <Text style={[styles.chipText, active && styles.chipTextActive]}>
+                        {categoryLabel(category, locale)}
+                      </Text>
+                    </AnimatedPressable>
+                  );
+                })}
+              </View>
 
-          {dataset.territories.some(
-            (feature) => feature.properties.extensions?.kind !== 'admin-boundary',
-          ) ? (
-            <AnimatedPressable
-              style={styles.adminToggle}
-              onPress={toggleTerritories}
-              accessibilityRole="button"
-              accessibilityState={{ selected: showTerritories }}
-            >
-              <Text style={[styles.adminToggleText, showTerritories && styles.adminToggleActive]}>
-                {t('legend.territories')} · {t(showTerritories ? 'legend.on' : 'legend.off')}
-              </Text>
-            </AnimatedPressable>
+              <View style={styles.divider} />
+
+              <Text style={styles.sectionTitle}>{t('common.time')}</Text>
+              <View style={styles.dateRow}>
+                <TextInput
+                  value={fromDraft}
+                  onChangeText={setFromDraft}
+                  onEndEditing={applyDates}
+                  placeholder={`${t('common.start')} YYYY-MM-DD`}
+                  placeholderTextColor={colors.inkSoft + '66'}
+                  style={styles.dateInput}
+                  keyboardType="numbers-and-punctuation"
+                />
+                <TextInput
+                  value={toDraft}
+                  onChangeText={setToDraft}
+                  onEndEditing={applyDates}
+                  placeholder={`${t('common.end')} YYYY-MM-DD`}
+                  placeholderTextColor={colors.inkSoft + '66'}
+                  style={styles.dateInput}
+                  keyboardType="numbers-and-punctuation"
+                />
+              </View>
+
+              <Text style={styles.hint}>{t('legend.hint')}</Text>
+
+              <AnimatedPressable
+                style={styles.reset}
+                onPress={() => {
+                  resetFilters();
+                  setFromDraft('');
+                  setToDraft('');
+                }}
+              >
+                <Text style={styles.resetText}>{t('legend.reset')}</Text>
+              </AnimatedPressable>
+            </>
           ) : null}
 
-          {dataset.territories.some(
-            (feature) => feature.properties.extensions?.kind === 'admin-boundary',
-          ) ? (
-            <AnimatedPressable
-              style={styles.adminToggle}
-              onPress={toggleAdminBoundaries}
-              accessibilityRole="button"
-              accessibilityState={{ selected: showAdminBoundaries }}
-            >
-              <Text style={[styles.adminToggleText, showAdminBoundaries && styles.adminToggleActive]}>
-                {t('legend.adminBoundaries')} · {t(showAdminBoundaries ? 'legend.on' : 'legend.off')}
-              </Text>
-            </AnimatedPressable>
-          ) : null}
-
-          {dataset.regions.length > 0 ? (
-            <AnimatedPressable
-              style={styles.adminToggle}
-              onPress={toggleRegionLabels}
-              accessibilityRole="button"
-              accessibilityState={{ selected: showRegionLabels }}
-            >
-              <Text style={[styles.adminToggleText, showRegionLabels && styles.adminToggleActive]}>
-                {t('legend.regionLabels')} · {t(showRegionLabels ? 'legend.on' : 'legend.off')}
-              </Text>
-            </AnimatedPressable>
-          ) : null}
-          {showRegionLabels ? (
-            <Text style={styles.labelHint}>{t('legend.regionLabelHint')}</Text>
-          ) : null}
-
-          <View style={styles.divider} />
-
-          <Text style={styles.sectionTitle}>{t('legend.routeStyles')}</Text>
-          <View style={styles.segmentList}>
-            {segmentTypes.map((type) => {
-              const style = routeStyleForSegmentType(type);
-              return (
-                <View key={type} style={styles.segmentRow}>
-                  <View
-                    style={[
-                      styles.segmentLine,
-                      {
-                        borderStyle:
-                          style.dash === 'dotted'
-                            ? 'dotted'
-                            : style.dash === 'dashed'
-                              ? 'dashed'
-                              : 'solid',
-                        borderTopWidth: style.weight,
-                      },
-                    ]}
-                  />
-                  <Text style={styles.segmentLabel}>{segmentTypeLabel(type, locale)}</Text>
-                </View>
-              );
-            })}
-          </View>
-
-          <View style={styles.divider} />
-
-          <Text style={styles.sectionTitle}>{t('common.category')}</Text>
-          <View style={styles.chips}>
-            {categories.map((category) => {
-              const active = filters.categories.includes(category);
-              return (
-                <AnimatedPressable
-                  key={category}
-                  style={[styles.chip, active && styles.chipActive]}
-                  onPress={() => toggleCategory(category)}
-                  accessibilityRole="button"
-                  accessibilityState={{ selected: active }}
-                >
-                  <Text style={[styles.chipText, active && styles.chipTextActive]}>
-                    {categoryLabel(category, locale)}
+          {tab === 'notes' ? (
+            notes.length > 0 ? (
+              <>
+                <Text style={styles.sectionTitle}>{t('legend.notes')}</Text>
+                {notes.map((note, index) => (
+                  <Text key={index} style={styles.note}>
+                    {resolveLocalized(note, locale)}
                   </Text>
-                </AnimatedPressable>
-              );
-            })}
-          </View>
-
-          <View style={styles.divider} />
-
-          <Text style={styles.sectionTitle}>{t('common.time')}</Text>
-          <View style={styles.dateRow}>
-            <TextInput
-              value={fromDraft}
-              onChangeText={setFromDraft}
-              onEndEditing={applyDates}
-              placeholder={`${t('common.start')} YYYY-MM-DD`}
-              placeholderTextColor={colors.inkSoft + '66'}
-              style={styles.dateInput}
-              keyboardType="numbers-and-punctuation"
-            />
-            <TextInput
-              value={toDraft}
-              onChangeText={setToDraft}
-              onEndEditing={applyDates}
-              placeholder={`${t('common.end')} YYYY-MM-DD`}
-              placeholderTextColor={colors.inkSoft + '66'}
-              style={styles.dateInput}
-              keyboardType="numbers-and-punctuation"
-            />
-          </View>
-
-          <Text style={styles.hint}>{t('legend.hint')}</Text>
-
-          <AnimatedPressable
-            style={styles.reset}
-            onPress={() => {
-              resetFilters();
-              setFromDraft('');
-              setToDraft('');
-            }}
-          >
-            <Text style={styles.resetText}>{t('legend.reset')}</Text>
-          </AnimatedPressable>
+                ))}
+              </>
+            ) : (
+              <Text style={styles.hint}>{t('legend.notesEmpty')}</Text>
+            )
+          ) : null}
         </ScrollView>
       </SafeAreaView>
     </Modal>
@@ -307,6 +355,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   closeText: { color: colors.inkSoft },
+  tabBar: { paddingHorizontal: spacing.lg, paddingBottom: spacing.sm },
   content: { padding: spacing.lg, paddingBottom: 40, gap: spacing.sm },
   sectionHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   sectionTitle: { fontSize: 12, letterSpacing: 2, color: colors.inkSoft, opacity: 0.8 },

@@ -45,7 +45,7 @@ describe('story helpers', () => {
     const flat = flattenStory(story);
     expect(flat).toHaveLength(2);
     expect(flat[0]).toMatchObject({ chapterIndex: 0, segmentIndex: 0 });
-    expect(flat[1].segment.id).toBe('s2');
+    expect(flat[1]?.segment.id).toBe('s2');
   });
 
   it('由音频路径推导时间戳路径', () => {

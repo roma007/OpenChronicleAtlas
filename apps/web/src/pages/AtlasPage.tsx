@@ -108,6 +108,16 @@ export function AtlasPage() {
   ]);
 
   const manifest = dataset && dataset.manifest.id === atlasId ? dataset.manifest : null;
+  const storyAvailable = manifest?.id === 'long-march';
+  const modeTabs = storyAvailable ? (
+    <StoryModeTabs
+      mode={storyMode ? 'voice' : 'text'}
+      onChange={(next) => {
+        pause();
+        setStoryMode(next === 'voice');
+      }}
+    />
+  ) : undefined;
 
   return (
     <div id="main-content" tabIndex={-1} className="relative h-screen w-screen overflow-hidden bg-ink outline-none">
@@ -141,23 +151,6 @@ export function AtlasPage() {
           </div>
 
           <div className="flex shrink-0 items-center gap-3">
-            {manifest?.id === 'long-march' ? (
-              <button
-                type="button"
-                aria-pressed={storyMode}
-                onClick={() => {
-                  pause();
-                  setStoryMode((value) => !value);
-                }}
-                className={`rounded-full border px-3 py-1.5 text-xs transition ${
-                  storyMode
-                    ? 'border-cinnabar/40 bg-cinnabar text-parchment'
-                    : 'border-ink/10 text-ink-soft hover:border-cinnabar/40 hover:text-cinnabar'
-                }`}
-              >
-                {storyMode ? t('story.exit') : t('story.enter')}
-              </button>
-            ) : null}
             <BasemapToggle />
             <LanguageToggle />
             <button
@@ -183,15 +176,16 @@ export function AtlasPage() {
       <Legend className="absolute left-4 top-24 z-20 hidden max-h-[calc(100vh-16rem)] w-64 overflow-y-auto md:block" />
 
       {manifest ? (
-        storyMode ? (
+        storyMode && storyAvailable ? (
           <StoryPanel
+            tabs={modeTabs}
             onClose={() => {
               setStoryMode(false);
               pause();
             }}
           />
         ) : (
-          <Timeline />
+          <Timeline tabs={modeTabs} />
         )
       ) : null}
 
@@ -251,6 +245,52 @@ export function AtlasPage() {
           </div>
         </div>
       ) : null}
+    </div>
+  );
+}
+
+/** 底部进度栏上方的凸起模式切换：文字（时间轴）/ 语音（讲解）。 */
+function StoryModeTabs({
+  mode,
+  onChange,
+}: {
+  mode: 'text' | 'voice';
+  onChange: (mode: 'text' | 'voice') => void;
+}) {
+  const { t } = useI18n();
+  const tabs = [
+    { id: 'text' as const, label: t('story.tab.text') },
+    { id: 'voice' as const, label: t('story.tab.voice') },
+  ];
+  const activeIndex = mode === 'voice' ? 1 : 0;
+  return (
+    <div
+      role="tablist"
+      aria-label={t('story.enter')}
+      className="relative inline-flex rounded-full bg-parchment-deep p-1"
+    >
+      <span
+        aria-hidden
+        className="pointer-events-none absolute bottom-1 left-1 top-1 w-16 rounded-full bg-cinnabar shadow-[0_2px_8px_rgba(140,47,36,0.32)] transition-transform duration-300 ease-out motion-reduce:transition-none"
+        style={{ transform: `translateX(${activeIndex * 100}%)` }}
+      />
+      {tabs.map((tab) => {
+        const active = mode === tab.id;
+        return (
+          <button
+            key={tab.id}
+            type="button"
+            role="tab"
+            aria-selected={active}
+            onClick={() => onChange(tab.id)}
+            className={`relative z-10 w-16 rounded-full py-1 text-[11px] transition-colors duration-200 ${
+              active ? 'text-parchment' : 'text-ink-soft/70 hover:text-cinnabar'
+            }`}
+          >
+            {tab.label}
+          </button>
+        );
+      })}
     </div>
   );
 }

@@ -19,11 +19,10 @@ import {
 import { setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
 import {
   ActivityIndicator,
-  Modal,
   PanResponder,
-  ScrollView,
   StyleSheet,
   Text,
   View,
@@ -34,6 +33,7 @@ import { useI18n } from '../../hooks/useI18n';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 import { colors, radii, spacing } from '../../theme';
 import { AnimatedPressable } from '../common/AnimatedPressable';
+import { OptionSheet } from '../common/OptionSheet';
 
 const SPEEDS = [0.75, 1, 1.25, 1.5] as const;
 
@@ -119,8 +119,13 @@ function StorySeekBar({
   );
 }
 
-export function StorySheet({ onClose }: { onClose: () => void }) {
-  const insets = useSafeAreaInsets();
+export function StorySheet({
+  onClose,
+  tabs,
+}: {
+  onClose: () => void;
+  tabs?: ReactNode;
+}) {
   const dataset = useAtlasStore((state) => state.dataset);
   const pause = useAtlasStore((state) => state.pause);
   const setCurrentTime = useAtlasStore((state) => state.setCurrentTime);
@@ -140,6 +145,7 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
   const [focusEventId, setFocusEventId] = useState<string | null>(null);
   const [seekPreview, setSeekPreview] = useState<number | null>(null);
   const [chapterOpen, setChapterOpen] = useState(false);
+  const [speedOpen, setSpeedOpen] = useState(false);
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
 
@@ -555,11 +561,6 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
     }
   };
 
-  const cycleSpeed = () => {
-    const next = SPEEDS[(SPEEDS.indexOf(speed as (typeof SPEEDS)[number]) + 1) % SPEEDS.length];
-    setSpeed(next);
-  };
-
   const close = () => {
     if (advanceTimerRef.current) clearTimeout(advanceTimerRef.current);
     player.pause();
@@ -572,35 +573,32 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
   const focusEvent = focusEventId
     ? dataset?.eventsById.get(focusEventId)
     : event;
-  const eventName = event ? resolveLocalized(event.name, locale) : '';
   const caption = current ? resolveLocalized(current.segment.text, locale) : '';
 
   if (loading) {
     return (
-      <View style={[styles.shell, { paddingBottom: Math.max(insets.bottom, spacing.md) }]}>
-        <View style={styles.panel}>
+      <StoryShell tabs={tabs}>
+        <View style={styles.centerFill}>
           <ActivityIndicator color={colors.cinnabar} />
           <Text style={styles.hint}>{t('story.loading')}</Text>
         </View>
-      </View>
+      </StoryShell>
     );
   }
 
   if (error || !story || flat.length === 0) {
     return (
-      <View style={[styles.shell, { paddingBottom: Math.max(insets.bottom, spacing.md) }]}>
-        <View style={styles.panel}>
-          <View style={styles.errorRow}>
-            <Text style={styles.errorText} numberOfLines={2}>
-              {t('story.error')}
-              {error ? `：${error}` : ''}
-            </Text>
-            <AnimatedPressable style={styles.pill} onPress={close}>
-              <Text style={styles.pillText}>{t('story.exit')}</Text>
-            </AnimatedPressable>
-          </View>
+      <StoryShell tabs={tabs}>
+        <View style={[styles.centerFill, styles.errorRow]}>
+          <Text style={styles.errorText} numberOfLines={2}>
+            {t('story.error')}
+            {error ? `：${error}` : ''}
+          </Text>
+          <AnimatedPressable style={styles.pill} onPress={close}>
+            <Text style={styles.pillText}>{t('story.exit')}</Text>
+          </AnimatedPressable>
         </View>
-      </View>
+      </StoryShell>
     );
   }
 
@@ -612,34 +610,41 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
     : '';
 
   return (
-    <View style={[styles.shell, { paddingBottom: Math.max(insets.bottom, spacing.md) }]}>
-      <View style={styles.panel}>
-        <View style={styles.headerRow}>
-          <View style={styles.headerText}>
-            <Text style={styles.eyebrow} numberOfLines={1}>
-              {t('story.enter')} · {chapterLabel}
+    <StoryShell
+      tabs={tabs}
+      subtitle={
+        <View style={styles.subtitleBlock}>
+          {locale === 'zh' && activePart ? (
+            <Text style={styles.subtitle} numberOfLines={2}>
+              {activePart.text}
             </Text>
-            <Text style={styles.title} numberOfLines={1}>
-              {eventName || resolveLocalized(story.title, locale)}
+          ) : (
+            <Text style={styles.caption} numberOfLines={2}>
+              {caption}
             </Text>
-          </View>
-          <View style={styles.badge}>
-            <Text style={styles.badgeText}>{t('story.aiVoice')}</Text>
-          </View>
-          <AnimatedPressable style={styles.closeButton} onPress={close}>
-            <Text style={styles.closeText}>✕</Text>
-          </AnimatedPressable>
+          )}
+          <Text style={styles.meta} numberOfLines={1}>
+            {displayTime
+              ? formatDate(displayTime, dateLocale, 'day')
+              : current?.segment.atlasTime}
+            {focusEvent?.location.place
+              ? ` · ${resolveLocalized(focusEvent.location.place, locale)}`
+              : ''}
+          </Text>
         </View>
+      }
+    >
+      <View style={styles.controlsRow}>
+        <AnimatedPressable
+          style={styles.playButton}
+          onPress={toggle}
+          accessibilityRole="button"
+          accessibilityLabel={isPlaying ? t('story.pause') : t('story.play')}
+        >
+          <Text style={styles.playIcon}>{isPlaying ? '❚❚' : '▶'}</Text>
+        </AnimatedPressable>
 
-        <View style={styles.controlsRow}>
-          <AnimatedPressable
-            style={styles.playButton}
-            onPress={toggle}
-            accessibilityRole="button"
-            accessibilityLabel={isPlaying ? t('story.pause') : t('story.play')}
-          >
-            <Text style={styles.playIcon}>{isPlaying ? '❚❚' : '▶'}</Text>
-          </AnimatedPressable>
+        <View style={styles.stepGroup}>
           <AnimatedPressable
             style={[styles.stepButton, index <= 0 ? styles.stepDisabled : null]}
             onPress={() => goTo(index - 1)}
@@ -659,116 +664,98 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
           >
             <Text style={styles.stepText}>›</Text>
           </AnimatedPressable>
-
-          <View style={styles.progressBlock}>
-            <StorySeekBar
-              value={globalProgress}
-              max={totalDuration}
-              onSeek={seekGlobal}
-            />
-            <Text style={styles.clock}>
-              {formatStoryClock(globalProgress)} / {formatStoryClock(totalDuration)}
-            </Text>
-          </View>
-
-          <AnimatedPressable style={styles.speedButton} onPress={cycleSpeed}>
-            <Text style={styles.speedText}>{speed}x</Text>
-          </AnimatedPressable>
         </View>
 
-        <View style={styles.subtitleBox}>
-          <View style={styles.subtitleLine}>
-            {locale === 'zh' && activePart ? (
-              <Text style={styles.subtitle} numberOfLines={3}>
-                {activePart.text}
-              </Text>
-            ) : (
-              <Text style={styles.caption} numberOfLines={3}>
-                {caption}
-              </Text>
-            )}
-          </View>
-          <Text style={styles.meta} numberOfLines={1}>
-            {displayTime
-              ? formatDate(displayTime, dateLocale, 'day')
-              : current?.segment.atlasTime}
-            {focusEvent?.location.place
-              ? ` · ${resolveLocalized(focusEvent.location.place, locale)}`
-              : ''}
-            {' · '}
-            {index + 1}/{flat.length}
+        <View style={styles.progressBlock}>
+          <StorySeekBar
+            value={globalProgress}
+            max={totalDuration}
+            onSeek={seekGlobal}
+          />
+          <Text style={styles.clock}>
+            {formatStoryClock(globalProgress)} / {formatStoryClock(totalDuration)}
           </Text>
         </View>
+      </View>
 
+      <View style={styles.bottomRow}>
         <AnimatedPressable
-          style={styles.chapterButton}
+          style={styles.selectButton}
           onPress={() => setChapterOpen(true)}
+          accessibilityRole="button"
+          accessibilityLabel={t('story.chapter')}
         >
-          <Text style={styles.chapterButtonText} numberOfLines={1}>
-            {t('story.chapter')} · {chapterLabel}
+          <Text style={styles.selectText} numberOfLines={1}>
+            {chapterLabel}
           </Text>
-          <Text style={styles.chapterChevron}>›</Text>
+          <Text style={styles.selectChevron}>▾</Text>
+        </AnimatedPressable>
+        <AnimatedPressable
+          style={styles.selectButton}
+          onPress={() => setSpeedOpen(true)}
+          accessibilityRole="button"
+          accessibilityLabel={t('story.speed')}
+        >
+          <Text style={styles.selectText}>{speed}x</Text>
+          <Text style={styles.selectChevron}>▾</Text>
         </AnimatedPressable>
       </View>
 
-      <Modal
+      <OptionSheet
         visible={chapterOpen}
-        transparent
-        animationType="slide"
-        onRequestClose={() => setChapterOpen(false)}
-      >
-        <View style={styles.pickerBackdrop}>
-          <View
-            style={[
-              styles.pickerSheet,
-              { paddingBottom: Math.max(insets.bottom, spacing.md) },
-            ]}
-          >
-            <View style={styles.pickerHeader}>
-              <Text style={styles.pickerTitle}>{t('story.chapter')}</Text>
-              <AnimatedPressable
-                style={styles.pill}
-                onPress={() => setChapterOpen(false)}
-              >
-                <Text style={styles.pillText}>✕</Text>
-              </AnimatedPressable>
-            </View>
-            <ScrollView style={styles.pickerList}>
-              {flat.map((entry, entryIndex) => {
-                const selected = entryIndex === index;
-                return (
-                  <AnimatedPressable
-                    key={entry.segment.id}
-                    style={[styles.pickerItem, selected ? styles.pickerItemActive : null]}
-                    onPress={() => {
-                      setChapterOpen(false);
-                      goTo(entryIndex);
-                    }}
-                  >
-                    <Text
-                      style={[
-                        styles.pickerItemIndex,
-                        selected ? styles.pickerItemIndexActive : null,
-                      ]}
-                    >
-                      {entry.chapterIndex + 1}.{entry.segmentIndex + 1}
-                    </Text>
-                    <Text
-                      style={[
-                        styles.pickerItemText,
-                        selected ? styles.pickerItemTextActive : null,
-                      ]}
-                      numberOfLines={1}
-                    >
-                      {resolveLocalized(entry.chapter.title, locale)}
-                    </Text>
-                  </AnimatedPressable>
-                );
-              })}
-            </ScrollView>
+        title={t('story.chapter')}
+        options={flat.map((entry, entryIndex) => ({
+          value: entryIndex,
+          label: `${entry.chapterIndex + 1}.${entry.segmentIndex + 1} ${resolveLocalized(
+            entry.chapter.title,
+            locale,
+          )}`,
+        }))}
+        value={index}
+        onSelect={(next) => goTo(next)}
+        onClose={() => setChapterOpen(false)}
+      />
+
+      <OptionSheet
+        visible={speedOpen}
+        title={t('story.speed')}
+        options={SPEEDS.map((value) => ({ value, label: `${value}x` }))}
+        value={speed}
+        onSelect={setSpeed}
+        onClose={() => setSpeedOpen(false)}
+      />
+    </StoryShell>
+  );
+}
+
+function StoryShell({
+  tabs,
+  subtitle,
+  children,
+}: {
+  tabs?: ReactNode;
+  subtitle?: ReactNode;
+  children: ReactNode;
+}) {
+  const insets = useSafeAreaInsets();
+  return (
+    <View
+      style={[
+        styles.shell,
+        { paddingBottom: Math.max(insets.bottom, spacing.md) },
+      ]}
+    >
+      <View style={styles.panel}>
+        {tabs || subtitle ? (
+          <View style={styles.tabsRow}>
+            {tabs ? <View style={styles.tabs}>{tabs}</View> : null}
+            {subtitle ? (
+              <View style={styles.subtitleWrap}>{subtitle}</View>
+            ) : null}
           </View>
-        </View>
-      </Modal>
+        ) : null}
+        {children}
+      </View>
     </View>
   );
 }
@@ -788,48 +775,40 @@ const styles = StyleSheet.create({
     borderColor: colors.ink + '14',
     backgroundColor: colors.parchment + 'F5',
     paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm,
-    gap: spacing.xs,
+    paddingVertical: spacing.md,
+    height: 180,
+    justifyContent: 'space-between',
+    gap: 0,
   },
   hint: { fontSize: 12, color: colors.inkSoft, textAlign: 'center' },
-  headerRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
-  headerText: { flex: 1, minWidth: 0 },
-  eyebrow: { fontSize: 9, letterSpacing: 1, color: colors.inkSoft + 'AA' },
-  title: { fontSize: 13, fontWeight: '700', color: colors.ink },
-  badge: {
-    borderRadius: radii.pill,
-    borderWidth: 1,
-    borderColor: colors.cinnabar + '44',
-    backgroundColor: colors.cinnabar + '0D',
-    paddingHorizontal: 6,
-    paddingVertical: 2,
+  tabsRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    minHeight: 56,
   },
-  badgeText: { fontSize: 9, color: colors.cinnabar },
-  closeButton: {
-    width: 26,
-    height: 26,
-    borderRadius: 13,
-    borderWidth: 1,
-    borderColor: colors.ink + '18',
+  tabs: { flexShrink: 0 },
+  subtitleWrap: { flex: 1, minWidth: 0 },
+  subtitleBlock: {
+    minWidth: 0,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  closeText: { fontSize: 12, color: colors.inkSoft },
   controlsRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: spacing.xs,
-    marginTop: 2,
+    gap: spacing.md,
   },
   playButton: {
-    width: 36,
-    height: 36,
-    borderRadius: 18,
+    width: 42,
+    height: 42,
+    borderRadius: 21,
     backgroundColor: colors.cinnabar,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  playIcon: { fontSize: 11, color: colors.parchment },
+  playIcon: { fontSize: 12, color: colors.parchment },
+  stepGroup: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   stepButton: {
     width: 28,
     height: 28,
@@ -841,7 +820,7 @@ const styles = StyleSheet.create({
   },
   stepDisabled: { opacity: 0.35 },
   stepText: { fontSize: 15, color: colors.inkSoft, lineHeight: 18 },
-  progressBlock: { flex: 1, marginHorizontal: 4 },
+  progressBlock: { flex: 1 },
   seekHit: { height: 24, justifyContent: 'center' },
   seekTrack: {
     height: 4,
@@ -861,28 +840,6 @@ const styles = StyleSheet.create({
     borderColor: colors.parchment,
   },
   clock: { fontSize: 9, color: colors.inkSoft + 'AA', textAlign: 'right' },
-  speedButton: {
-    borderRadius: radii.pill,
-    borderWidth: 1,
-    borderColor: colors.ink + '18',
-    paddingHorizontal: 8,
-    paddingVertical: 5,
-    minWidth: 42,
-    alignItems: 'center',
-  },
-  speedText: { fontSize: 10, color: colors.inkSoft },
-  subtitleBox: {
-    borderRadius: radii.md,
-    backgroundColor: colors.ink + '08',
-    paddingHorizontal: spacing.sm,
-    paddingVertical: spacing.xs,
-    marginTop: 2,
-  },
-  subtitleLine: {
-    minHeight: 44,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
   subtitle: {
     fontSize: 15,
     lineHeight: 22,
@@ -902,48 +859,31 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     marginTop: 2,
   },
-  chapterButton: {
+  bottomRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: spacing.xs,
-    paddingTop: 2,
-  },
-  chapterButtonText: { flex: 1, fontSize: 10, color: colors.inkSoft },
-  chapterChevron: { fontSize: 14, color: colors.inkSoft + 'AA' },
-  pickerBackdrop: {
-    flex: 1,
-    backgroundColor: colors.overlay,
     justifyContent: 'flex-end',
-  },
-  pickerSheet: {
-    maxHeight: '72%',
-    backgroundColor: colors.parchment,
-    borderTopLeftRadius: radii.lg,
-    borderTopRightRadius: radii.lg,
-    paddingHorizontal: spacing.md,
-    paddingTop: spacing.md,
-  },
-  pickerHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    marginBottom: spacing.sm,
-  },
-  pickerTitle: { fontSize: 15, fontWeight: '700', color: colors.ink },
-  pickerList: { flexGrow: 0 },
-  pickerItem: {
-    flexDirection: 'row',
-    alignItems: 'center',
     gap: spacing.sm,
-    paddingVertical: 10,
-    paddingHorizontal: spacing.sm,
-    borderRadius: radii.sm,
   },
-  pickerItemActive: { backgroundColor: colors.cinnabar + '12' },
-  pickerItemIndex: { width: 32, fontSize: 10, color: colors.inkSoft + 'AA' },
-  pickerItemIndexActive: { color: colors.cinnabar },
-  pickerItemText: { flex: 1, fontSize: 13, color: colors.inkSoft },
-  pickerItemTextActive: { color: colors.cinnabar, fontWeight: '600' },
+  selectButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    maxWidth: '72%',
+    borderWidth: 1,
+    borderColor: colors.ink + '18',
+    borderRadius: radii.sm,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+  },
+  selectText: { flexShrink: 1, fontSize: 11, color: colors.inkSoft },
+  selectChevron: { fontSize: 9, color: colors.inkSoft },
+  centerFill: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: spacing.sm,
+  },
   pill: {
     borderWidth: 1,
     borderColor: colors.ink + '18',
@@ -952,6 +892,12 @@ const styles = StyleSheet.create({
     paddingVertical: 5,
   },
   pillText: { fontSize: 11, color: colors.inkSoft },
-  errorRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  errorRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: spacing.sm,
+    paddingHorizontal: spacing.sm,
+  },
   errorText: { flex: 1, fontSize: 12, color: colors.cinnabar },
 });
