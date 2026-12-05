@@ -16,7 +16,7 @@ export function BasemapToggle() {
     <div
       role="group"
       aria-label={t('atlas.basemap')}
-      className="flex items-center rounded-full border border-ink/10 bg-parchment/80 p-0.5"
+      className="flex items-center rounded-full border border-ink/10 bg-parchment-deep p-0.5"
     >
       {MODES.map((mode) => {
         const active = basemap === mode.id;
@@ -34,9 +34,6 @@ export function BasemapToggle() {
             }`}
           >
             {t(mode.label)}
-            {mode.id === 'satellite' ? (
-              <span className="ml-1 text-[9px] font-semibold opacity-70">3D</span>
-            ) : null}
           </button>
         );
       })}

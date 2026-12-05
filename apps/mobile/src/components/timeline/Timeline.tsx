@@ -15,6 +15,7 @@ import {
   type Timeline as AtlasTimeline,
 } from '@atlas/shared';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
 import {
   PanResponder,
   StyleSheet,
@@ -24,6 +25,7 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AnimatedPressable } from '../common/AnimatedPressable';
+import { OptionSheet } from '../common/OptionSheet';
 import { Reveal } from '../common/Reveal';
 import { usePlayback } from '../../hooks/usePlayback';
 import { useI18n } from '../../hooks/useI18n';
@@ -32,7 +34,7 @@ import { colors, radii, spacing } from '../../theme';
 
 const SPEEDS: PlaybackSpeed[] = [0.5, 1, 2, 4];
 
-export function Timeline() {
+export function Timeline({ tabs }: { tabs?: ReactNode }) {
   const insets = useSafeAreaInsets();
   const dataset = useAtlasStore((state) => state.dataset);
   const timeline = useAtlasStore((state) => state.timeline);
@@ -57,6 +59,7 @@ export function Timeline() {
   const [width, setWidth] = useState(0);
   const widthRef = useRef(0);
   const [dateDraft, setDateDraft] = useState('');
+  const [speedOpen, setSpeedOpen] = useState(false);
 
   const viewport = useMemo(
     () => (timeline ? createViewport(timeline, 0) : null),
@@ -103,6 +106,10 @@ export function Timeline() {
     );
     return latestEventAt(events, currentTime);
   }, [dataset, filters, activeEntityIds, currentTime]);
+
+  const currentEntity = currentEvent
+    ? dataset?.entitiesById.get(currentEvent.entityIds[0] ?? '')
+    : undefined;
 
   const markers = useMemo(() => {
     if (!dataset || !viewport) return [];
@@ -167,7 +174,54 @@ export function Timeline() {
       style={[styles.container, { paddingBottom: Math.max(insets.bottom, 12) }]}
       offset={16}
     >
-      <View style={styles.panel}>
+      <View style={[styles.panel, tabs ? styles.panelWithTabs : null]}>
+        {tabs || currentEvent ? (
+          <View style={styles.tabsRow}>
+            {tabs ? <View style={styles.tabs}>{tabs}</View> : null}
+            <View style={styles.infoBlock}>
+              {currentEvent ? (
+                <>
+                  {currentEntity ? (
+                    <View style={styles.entityRow}>
+                      <View
+                        style={[
+                          styles.entityDot,
+                          { backgroundColor: currentEntity.color },
+                        ]}
+                      />
+                      <Text
+                        numberOfLines={1}
+                        style={[
+                          styles.entityName,
+                          { color: currentEntity.color },
+                        ]}
+                      >
+                        {resolveLocalized(currentEntity.name, locale)}
+                      </Text>
+                    </View>
+                  ) : null}
+                  <Text numberOfLines={2} style={styles.eventTitle}>
+                    {resolveLocalized(currentEvent.name, locale)}
+                  </Text>
+                </>
+              ) : null}
+            </View>
+            {currentEvent ? (
+              <AnimatedPressable
+                style={styles.detailButton}
+                onPress={() => {
+                  pause();
+                  selectEvent(currentEvent.id);
+                }}
+                accessibilityRole="button"
+                accessibilityLabel={t('common.viewDetails')}
+              >
+                <Text style={styles.detailText}>{t('common.viewDetails')}</Text>
+              </AnimatedPressable>
+            ) : null}
+          </View>
+        ) : null}
+
         <View style={styles.topRow}>
           <AnimatedPressable
             style={styles.playButton}
@@ -304,25 +358,26 @@ export function Timeline() {
             accessibilityLabel={t('timeline.jumpToDate')}
           />
 
-          <View style={styles.speeds}>
-            {SPEEDS.map((value) => (
-              <AnimatedPressable
-                key={value}
-                onPress={() => setSpeed(value)}
-                style={[styles.speedButton, speed === value && styles.speedButtonActive]}
-                accessibilityRole="button"
-                accessibilityState={{ selected: speed === value }}
-              >
-                <Text
-                  style={[styles.speedText, speed === value && styles.speedTextActive]}
-                >
-                  {value}x
-                </Text>
-              </AnimatedPressable>
-            ))}
-          </View>
+          <AnimatedPressable
+            style={styles.speedSelect}
+            onPress={() => setSpeedOpen(true)}
+            accessibilityRole="button"
+            accessibilityLabel={t('timeline.speed')}
+          >
+            <Text style={styles.speedSelectText}>{speed}x</Text>
+            <Text style={styles.speedChevron}>▾</Text>
+          </AnimatedPressable>
         </View>
       </View>
+
+      <OptionSheet
+        visible={speedOpen}
+        title={t('timeline.speed')}
+        options={SPEEDS.map((value) => ({ value, label: `${value}x` }))}
+        value={speed}
+        onSelect={setSpeed}
+        onClose={() => setSpeedOpen(false)}
+      />
     </Reveal>
   );
 }
@@ -343,6 +398,46 @@ const styles = StyleSheet.create({
     padding: spacing.md,
     gap: spacing.sm,
   },
+  panelWithTabs: {
+    height: 180,
+    justifyContent: 'space-between',
+    gap: 0,
+  },
+  tabsRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    minHeight: 40,
+  },
+  tabs: { flexShrink: 0 },
+  infoBlock: {
+    flex: 1,
+    minWidth: 0,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  entityRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    maxWidth: '100%',
+  },
+  entityDot: { width: 6, height: 6, borderRadius: 3 },
+  entityName: { fontSize: 10, fontWeight: '600' },
+  eventTitle: {
+    fontSize: 13,
+    fontWeight: '600',
+    color: colors.ink,
+    textAlign: 'center',
+  },
+  detailButton: {
+    flexShrink: 0,
+    borderRadius: radii.pill,
+    backgroundColor: colors.cinnabar,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+  },
+  detailText: { fontSize: 10, color: colors.parchment },
   topRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   playButton: {
     width: 42,
@@ -441,7 +536,7 @@ const styles = StyleSheet.create({
   bottomRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'space-between',
+    justifyContent: 'flex-end',
     gap: spacing.sm,
   },
   dateInput: {
@@ -454,9 +549,18 @@ const styles = StyleSheet.create({
     color: colors.inkSoft,
     minWidth: 100,
   },
-  speeds: { flexDirection: 'row', gap: 4 },
-  speedButton: { paddingHorizontal: 8, paddingVertical: 4, borderRadius: radii.pill },
-  speedButtonActive: { backgroundColor: colors.cinnabar },
-  speedText: { fontSize: 10, color: colors.inkSoft },
-  speedTextActive: { color: colors.parchment },
+  speedSelect: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    borderWidth: 1,
+    borderColor: colors.ink + '18',
+    borderRadius: radii.sm,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    minWidth: 48,
+    justifyContent: 'center',
+  },
+  speedSelectText: { fontSize: 11, color: colors.inkSoft },
+  speedChevron: { fontSize: 9, color: colors.inkSoft },
 });

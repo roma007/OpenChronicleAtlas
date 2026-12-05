@@ -10,6 +10,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AnimatedPressable } from '../components/common/AnimatedPressable';
 import { Reveal } from '../components/common/Reveal';
+import { SegmentedTabs } from '../components/common/SegmentedTabs';
 import { EventSheet } from '../components/detail/EventSheet';
 import { RouteSheet } from '../components/detail/RouteSheet';
 import { FilterSheet } from '../components/filter/FilterSheet';
@@ -49,7 +50,11 @@ export function AtlasScreen({ route, navigation }: Props) {
 
   const appliedRef = useRef(false);
   const [filterOpen, setFilterOpen] = useState(false);
-  const [storyOpen, setStoryOpen] = useState(false);
+  const [storyMode, setStoryMode] = useState<'text' | 'voice'>('text');
+
+  useEffect(() => {
+    setStoryMode('text');
+  }, [atlasId]);
 
   useEffect(() => {
     void loadAtlas(atlasId);
@@ -125,6 +130,22 @@ export function AtlasScreen({ route, navigation }: Props) {
 
   const manifest = dataset && dataset.manifest.id === atlasId ? dataset.manifest : null;
 
+  const storyTabs =
+    manifest?.id === 'long-march' ? (
+      <SegmentedTabs
+        items={[
+          { id: 'text' as const, label: t('story.tab.text') },
+          { id: 'voice' as const, label: t('story.tab.voice') },
+        ]}
+        value={storyMode}
+        onChange={(next) => {
+          pause();
+          setStoryMode(next);
+        }}
+        accessibilityLabel={t('story.enter')}
+      />
+    ) : undefined;
+
   return (
     <View style={styles.root}>
       <AtlasMap />
@@ -153,34 +174,22 @@ export function AtlasScreen({ route, navigation }: Props) {
           </View>
 
           <LanguageToggle />
-          {manifest?.id === 'long-march' ? (
-            <AnimatedPressable
-              style={[styles.pill, storyOpen ? styles.pillActive : null]}
-              onPress={() => {
-                pause();
-                setStoryOpen((value) => !value);
-              }}
-            >
-              <Text style={[styles.pillText, storyOpen ? styles.pillTextActive : null]}>
-                {storyOpen ? t('story.exitShort') : t('story.enterShort')}
-              </Text>
-            </AnimatedPressable>
-          ) : null}
           <AnimatedPressable style={styles.pill} onPress={() => setFilterOpen(true)}>
             <Text style={styles.pillText}>{t('atlas.filters')}</Text>
           </AnimatedPressable>
         </View>
       </Reveal>
 
-      {storyOpen ? (
+      {storyMode === 'voice' ? (
         <StorySheet
+          tabs={storyTabs}
           onClose={() => {
-            setStoryOpen(false);
+            setStoryMode('text');
             pause();
           }}
         />
       ) : (
-        <Timeline />
+        <Timeline tabs={storyTabs} />
       )}
       <EventSheet />
       <RouteSheet />
@@ -230,8 +239,6 @@ const styles = StyleSheet.create({
     paddingVertical: 5,
   },
   pillText: { fontSize: 11, color: colors.inkSoft },
-  pillActive: { borderColor: colors.cinnabar + '66', backgroundColor: colors.cinnabar },
-  pillTextActive: { color: colors.parchment },
   titleBlock: { flex: 1, marginLeft: spacing.xs },
   title: { fontSize: 17, fontWeight: '700', color: colors.ink },
   subtitle: { fontSize: 10, color: colors.inkSoft },

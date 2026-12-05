@@ -13,8 +13,12 @@ import {
   toDateString,
   wgs84ToGcj02,
 } from '@atlas/shared';
-import type { AtlasEvent, DatePrecision } from '@atlas/shared';
-import type { KeyboardEvent as ReactKeyboardEvent, PointerEvent as ReactPointerEvent } from 'react';
+import type { AtlasEvent } from '@atlas/shared';
+import type {
+  KeyboardEvent as ReactKeyboardEvent,
+  PointerEvent as ReactPointerEvent,
+  ReactNode,
+} from 'react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { usePlayback } from '../../hooks/usePlayback';
 import { useI18n } from '../../hooks/useI18n';
@@ -22,7 +26,7 @@ import { useAtlasStore, type PlaybackSpeed } from '../../stores/useAtlasStore';
 
 const SPEEDS: PlaybackSpeed[] = [0.5, 1, 2, 4];
 
-export function Timeline() {
+export function Timeline({ tabs }: { tabs?: ReactNode }) {
   const dataset = useAtlasStore((state) => state.dataset);
   const timeline = useAtlasStore((state) => state.timeline);
   const datePrecision = useAtlasStore((state) => state.datePrecision);
@@ -188,8 +192,6 @@ export function Timeline() {
     ? dataset.entitiesById.get(bubbleEvent.entityIds[0] ?? '')
     : undefined;
   const bubbleEntityName = bubbleEntity ? resolveLocalized(bubbleEntity.name, locale) : '';
-  const bubblePrecision =
-    (bubbleEvent?.extensions?.datePrecision as DatePrecision | undefined) ?? datePrecision;
 
   const seekFromClientX = (clientX: number) => {
     const element = trackRef.current;
@@ -286,7 +288,47 @@ export function Timeline() {
       aria-label={t('timeline.label')}
       className="pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 pb-3 md:px-6 md:pb-5"
     >
-      <div className="pointer-events-auto mx-auto max-w-4xl rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
+      <div className="pointer-events-auto mx-auto h-[10.25rem] max-w-4xl rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
+        <div className="relative mb-2 flex min-h-10 items-center gap-3">
+          {tabs ? <div className="shrink-0">{tabs}</div> : null}
+
+          <div className="min-w-0 flex-1 text-right sm:pointer-events-none sm:absolute sm:inset-y-0 sm:left-0 sm:right-1/2 sm:flex sm:flex-col sm:items-end sm:justify-center sm:pl-40 sm:pr-3">
+            {bubbleEvent ? (
+              <>
+                {bubbleEntityName ? (
+                  <span
+                    className="flex max-w-full items-center gap-1 truncate text-[10px] font-semibold"
+                    style={{ color: bubbleEntity?.color }}
+                  >
+                    <span
+                      aria-hidden
+                      className="h-1.5 w-1.5 shrink-0 rounded-full"
+                      style={{ backgroundColor: bubbleEntity?.color }}
+                    />
+                    {bubbleEntityName}
+                  </span>
+                ) : null}
+                <span className="max-w-full truncate font-serif text-sm font-semibold text-ink">
+                  {resolveLocalized(bubbleEvent.name, locale)}
+                </span>
+              </>
+            ) : null}
+          </div>
+
+          {bubbleEvent ? (
+            <button
+              type="button"
+              onClick={() => {
+                pause();
+                selectEvent(bubbleEvent.id);
+                setBubbleEvent(null);
+              }}
+              className="shrink-0 rounded-full bg-cinnabar px-2.5 py-0.5 text-[10px] text-parchment transition hover:bg-cinnabar/90 sm:absolute sm:left-1/2 sm:top-1/2 sm:ml-3 sm:-translate-y-1/2"
+            >
+              {t('common.viewDetails')}
+            </button>
+          ) : null}
+        </div>
         <div className="flex items-center gap-3">
           <button
             type="button"
@@ -464,120 +506,51 @@ export function Timeline() {
             </div>
           </div>
 
-          <div className="hidden shrink-0 items-center gap-1 sm:flex">
+          {datePrecision === 'year' ? (
+            <input
+              type="number"
+              aria-label={t('timeline.jumpToYear')}
+              min={startYear}
+              max={endYear}
+              value={yearValue}
+              onChange={(event) => {
+                const year = Number(event.target.value);
+                if (!Number.isFinite(year)) return;
+                pause();
+                setCurrentTime(
+                  Date.UTC(
+                    Math.min(endYear, Math.max(startYear, Math.trunc(year))),
+                    0,
+                    1,
+                  ),
+                );
+              }}
+              className="hidden w-16 shrink-0 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft focus:border-cinnabar/50 focus:outline-none md:block"
+            />
+          ) : (
+            <input
+              type="date"
+              aria-label={t('timeline.jumpToDate')}
+              min={toDateString(timeline.start)}
+              max={toDateString(timeline.end)}
+              value={dateValue}
+              onChange={(event) => handleDateChange(event.target.value)}
+              className="hidden shrink-0 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft focus:border-cinnabar/50 focus:outline-none md:block"
+            />
+          )}
+
+          <select
+            aria-label={t('timeline.speed')}
+            value={speed}
+            onChange={(event) => setSpeed(Number(event.target.value) as PlaybackSpeed)}
+            className="shrink-0 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft"
+          >
             {SPEEDS.map((value) => (
-              <button
-                key={value}
-                type="button"
-                aria-pressed={speed === value}
-                onClick={() => setSpeed(value)}
-                className={`rounded-full px-2 py-1 text-[11px] tabular-nums transition ${
-                  speed === value
-                    ? 'bg-cinnabar text-parchment'
-                    : 'text-ink-soft hover:bg-ink/5'
-                }`}
-              >
+              <option key={value} value={value}>
                 {value}x
-              </button>
+              </option>
             ))}
-          </div>
-        </div>
-
-        <div className="mt-2 grid grid-cols-2 items-center gap-x-3">
-          <div className="flex min-w-0 items-center justify-end">
-            {bubbleEvent ? (
-              <div className="min-w-0 max-w-full text-right">
-                <p className="truncate font-serif text-sm font-semibold text-ink">
-                  {resolveLocalized(bubbleEvent.name, locale)}
-                </p>
-                <p className="mt-0.5 flex items-center justify-end gap-1.5 text-[10px] tabular-nums text-ink-soft/70">
-                  {bubbleEntityName ? (
-                    <span
-                      className="inline-flex shrink-0 items-center gap-1 font-semibold"
-                      style={{ color: bubbleEntity?.color }}
-                    >
-                      <span
-                        aria-hidden
-                        className="h-1.5 w-1.5 rounded-full"
-                        style={{ backgroundColor: bubbleEntity?.color }}
-                      />
-                      {bubbleEntityName}
-                    </span>
-                  ) : null}
-                  <span className="truncate">
-                    {formatDate(eventStart(bubbleEvent), dateLocale, bubblePrecision)}
-                  </span>
-                </p>
-              </div>
-            ) : null}
-          </div>
-
-          <div className="flex min-w-0 items-center gap-2">
-            {bubbleEvent ? (
-              <button
-                type="button"
-                onClick={() => {
-                  pause();
-                  selectEvent(bubbleEvent.id);
-                  setBubbleEvent(null);
-                }}
-                className="shrink-0 rounded-full bg-cinnabar px-3 py-1 text-[11px] text-parchment transition hover:bg-cinnabar/90"
-              >
-                {t('common.viewDetails')}
-              </button>
-            ) : null}
-
-            {datePrecision === 'year' ? (
-              <input
-                type="number"
-                aria-label={t('timeline.jumpToYear')}
-                min={startYear}
-                max={endYear}
-                value={yearValue}
-                onChange={(event) => {
-                  const year = Number(event.target.value);
-                  if (!Number.isFinite(year)) return;
-                  pause();
-                  setCurrentTime(
-                    Date.UTC(
-                      Math.min(endYear, Math.max(startYear, Math.trunc(year))),
-                      0,
-                      1,
-                    ),
-                  );
-                }}
-                className="ml-auto hidden w-20 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft focus:border-cinnabar/50 focus:outline-none md:block"
-              />
-            ) : (
-              <input
-                type="date"
-                aria-label={t('timeline.jumpToDate')}
-                min={toDateString(timeline.start)}
-                max={toDateString(timeline.end)}
-                value={dateValue}
-                onChange={(event) => handleDateChange(event.target.value)}
-                className="ml-auto hidden rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft focus:border-cinnabar/50 focus:outline-none md:block"
-              />
-            )}
-          </div>
-        </div>
-
-        <div className="mt-1 flex items-center gap-1 sm:hidden">
-          {SPEEDS.map((value) => (
-            <button
-              key={value}
-              type="button"
-              aria-pressed={speed === value}
-              onClick={() => setSpeed(value)}
-              className={`rounded-full px-2 py-1 text-[10px] tabular-nums transition ${
-                speed === value
-                  ? 'bg-cinnabar text-parchment'
-                  : 'text-ink-soft hover:bg-ink/5'
-              }`}
-            >
-              {value}x
-            </button>
-          ))}
+          </select>
         </div>
       </div>
     </section>

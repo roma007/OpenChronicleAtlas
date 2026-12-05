@@ -4,6 +4,7 @@ import type { RefObject } from 'react';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { clampPitch, defaultAngleFor, normalizeRotation, type MapAngle } from '@atlas/shared';
 import { AnimatedPressable } from '../common/AnimatedPressable';
+import { SegmentedTabs } from '../common/SegmentedTabs';
 import { useI18n } from '../../hooks/useI18n';
 import { useReducedMotion } from '../../hooks/useReducedMotion';
 import {
@@ -84,26 +85,14 @@ export function MapSettingsSheet({ visible, onClose, mapRef }: Props) {
         </View>
 
         <Text style={styles.label}>{t('atlas.basemap')}</Text>
-        <View style={styles.row}>
-          {basemapOptions.map((option) => (
-            <AnimatedPressable
-              key={option.id}
-              onPress={() => setBasemap(option.id)}
-              style={[
-                styles.chip,
-                basemap === option.id && styles.chipActive,
-              ]}
-            >
-              <Text
-                style={[
-                  styles.chipText,
-                  basemap === option.id && styles.chipTextActive,
-                ]}
-              >
-                {option.label}
-              </Text>
-            </AnimatedPressable>
-          ))}
+        <View style={styles.basemapTabs}>
+          <SegmentedTabs
+            items={basemapOptions}
+            value={basemap}
+            onChange={setBasemap}
+            accessibilityLabel={t('atlas.basemap')}
+            fullWidth
+          />
         </View>
 
         <View style={styles.labelRow}>
@@ -325,6 +314,7 @@ const styles = StyleSheet.create({
   },
   value: { fontSize: 11, color: colors.ink, fontWeight: '600' },
   row: { flexDirection: 'row', alignItems: 'center', gap: 6, flexWrap: 'wrap' },
+  basemapTabs: { marginTop: spacing.sm },
   chip: {
     minWidth: 48,
     paddingHorizontal: 10,

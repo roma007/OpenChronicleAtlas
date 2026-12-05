@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>底部栏标签样式样例 · 史迹时空</title>
+<style>
+  :root {
+    --ink: #231c15;
+    --ink-soft: #4a3d30;
+    --parchment: #f3ead9;
+    --parchment-deep: #e6d8c0;
+    --cinnabar: #8c2f24;
+    --ochre: #b8863b;
+    --moss: #5b7f6b;
+    --paper-line: rgba(35, 28, 21, 0.08);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: #d9cdb6;
+    color: var(--ink);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    padding: 32px 24px 80px;
+  }
+  .page { max-width: 1180px; margin: 0 auto; }
+  .page-title {
+    font-family: "Songti SC", "STSong", "Noto Serif SC", serif;
+    font-size: 24px;
+    letter-spacing: 0.18em;
+    margin: 0 0 6px;
+  }
+  .page-desc { color: var(--ink-soft); font-size: 13px; margin: 0 0 30px; letter-spacing: 0.04em; }
+  .sample { margin-bottom: 46px; }
+  .sample-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 14px; }
+  .badge {
+    display: inline-grid; place-items: center;
+    width: 24px; height: 24px; border-radius: 50%;
+    background: var(--ink); color: var(--parchment);
+    font-family: "Songti SC", serif; font-size: 13px;
+  }
+  .sample-name { font-family: "Songti SC", "STSong", serif; font-size: 16px; letter-spacing: 0.08em; }
+  .sample-note { color: var(--ink-soft); font-size: 12px; letter-spacing: 0.02em; }
+
+  /* -------- 舞台与假地图 -------- */
+  .stage {
+    position: relative;
+    height: 300px;
+    border-radius: 18px;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 18% 28%, rgba(184, 134, 59, 0.16), transparent 42%),
+      radial-gradient(circle at 78% 68%, rgba(91, 127, 107, 0.14), transparent 46%),
+      linear-gradient(160deg, #efe6d4, #e9dfcb 55%, #e2d6bf);
+  }
+  .stage::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(var(--paper-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--paper-line) 1px, transparent 1px);
+    background-size: 64px 64px;
+    opacity: 0.55;
+    mask-image: radial-gradient(circle at 50% 40%, #000 20%, transparent 90%);
+  }
+  .stage::after {
+    content: "地图示意";
+    position: absolute; left: 50%; top: 42%;
+    transform: translate(-50%, -50%);
+    color: rgba(74, 61, 48, 0.22);
+    font-family: "Songti SC", serif;
+    font-size: 44px;
+    letter-spacing: 0.4em;
+  }
+  .panel-wrap {
+    position: absolute; left: 24px; right: 24px; bottom: 18px;
+    max-width: 860px; margin: 0 auto;
+  }
+  .card {
+    position: relative;
+    background: rgba(243, 234, 217, 0.96);
+    border: 1px solid rgba(35, 28, 21, 0.12);
+    border-radius: 18px;
+    box-shadow: 0 18px 50px rgba(35, 28, 21, 0.22);
+    padding: 14px 18px 12px;
+    backdrop-filter: blur(6px);
+  }
+  .row { display: flex; align-items: center; gap: 12px; }
+  .play {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: var(--cinnabar); color: var(--parchment);
+    display: grid; place-items: center; font-size: 13px; flex: none;
+    box-shadow: 0 2px 6px rgba(140, 47, 36, 0.25);
+  }
+  .mini {
+    width: 28px; height: 28px; border-radius: 50%;
+    border: 1px solid rgba(35, 28, 21, 0.16);
+    display: grid; place-items: center;
+    color: var(--ink-soft); font-size: 13px; flex: none;
+  }
+  .track-wrap { flex: 1; min-width: 0; }
+  .dates { display: flex; justify-content: space-between; font-size: 10px; color: rgba(74, 61, 48, 0.6); margin-bottom: 6px; letter-spacing: 0.02em; }
+  .track { position: relative; height: 10px; }
+  .track .rail { position: absolute; inset: 4px 0; border-radius: 99px; background: rgba(35, 28, 21, 0.14); }
+  .track .fill { position: absolute; left: 0; top: 4px; bottom: 4px; width: 38%; border-radius: 99px; background: rgba(140, 47, 36, 0.55); }
+  .track .thumb { position: absolute; left: 38%; top: 50%; width: 15px; height: 15px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--cinnabar); border: 2px solid var(--parchment); box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+  .track .tick { position: absolute; top: 2px; width: 1px; height: 6px; background: rgba(35, 28, 21, 0.25); }
+  .speeds { display: flex; gap: 4px; flex: none; }
+  .speed { font-size: 11px; padding: 3px 7px; border-radius: 99px; color: var(--ink-soft); }
+  .speed.on { background: var(--cinnabar); color: var(--parchment); }
+
+  /* ============ A 纸签书签 ============ */
+  .tabs { display: flex; align-items: flex-end; gap: 6px; padding-left: 16px; position: relative; z-index: 2; }
+  .tabs-a .tab {
+    -webkit-appearance: none; border: 1px solid rgba(35,28,21,0.12);
+    border-bottom: none;
+    background: rgba(230, 216, 192, 0.65);
+    color: rgba(74,61,48,0.72);
+    font-family: "Songti SC", "STSong", serif;
+    font-size: 13px; letter-spacing: 0.16em;
+    padding: 8px 26px 9px;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: -1px;
+    position: relative;
+    cursor: pointer;
+    transition: all .18s ease;
+  }
+  .tabs-a .tab::before {
+    content: ""; position: absolute; left: 50%; top: 0; transform: translateX(-50%);
+    width: 16px; height: 2px; border-radius: 0 0 2px 2px;
+    background: transparent;
+  }
+  .tabs-a .tab.active {
+    background: rgba(243, 234, 217, 0.98);
+    color: var(--cinnabar);
+    font-weight: 600;
+    padding-top: 10px;
+    box-shadow: 0 -4px 12px rgba(35,28,21,0.06);
+  }
+  .tabs-a .tab.active::before { background: var(--cinnabar); }
+
+  /* ============ B 印章方块 ============ */
+  .tabs-b { gap: 10px; }
+  .tabs-b .tab {
+    -webkit-appearance: none; border: 1px solid rgba(35,28,21,0.18);
+    background: rgba(243, 234, 217, 0.55);
+    color: var(--ink-soft);
+    font-family: "Songti SC", "STSong", serif;
+    font-size: 13px; letter-spacing: 0.22em;
+    padding: 7px 20px 7px 22px;
+    border-radius: 4px 4px 0 0;
+    margin-bottom: -1px;
+    cursor: pointer;
+    transition: all .18s ease;
+  }
+  .tabs-b .tab.active {
+    background: var(--cinnabar);
+    border-color: var(--cinnabar);
+    color: var(--parchment);
+    box-shadow: 0 -3px 10px rgba(140,47,36,0.22);
+  }
+
+  /* ============ C 胶囊分段 ============ */
+  .tabs-c {
+    display: inline-flex; gap: 4px;
+    margin-left: 16px; margin-bottom: 8px;
+    padding: 4px;
+    border-radius: 999px;
+    background: rgba(230, 216, 192, 0.9);
+    border: 1px solid rgba(35,28,21,0.1);
+    box-shadow: 0 8px 20px rgba(35,28,21,0.14);
+    position: relative; z-index: 2;
+  }
+  .tabs-c .tab {
+    -webkit-appearance: none; border: none; background: transparent;
+    font-family: "Songti SC", "STSong", serif;
+    font-size: 13px; letter-spacing: 0.16em;
+    color: rgba(74,61,48,0.72);
+    padding: 7px 24px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all .18s ease;
+  }
+  .tabs-c .tab.active {
+    background: var(--cinnabar);
+    color: var(--parchment);
+    box-shadow: 0 2px 8px rgba(140,47,36,0.32);
+  }
+
+  /* ============ D 极简下划线 ============ */
+  .tabs-d {
+    padding: 0 18px 0;
+    margin-bottom: 0;
+    gap: 28px;
+    border-bottom: 1px solid rgba(35,28,21,0.1);
+  }
+  .tabs-d .tab {
+    -webkit-appearance: none; border: none; background: transparent;
+    font-family: "Songti SC", "STSong", serif;
+    font-size: 13px; letter-spacing: 0.18em;
+    color: rgba(74,61,48,0.6);
+    padding: 10px 2px 11px;
+    position: relative;
+    cursor: pointer;
+    transition: color .18s ease;
+  }
+  .tabs-d .tab .num {
+    font-size: 9px; letter-spacing: 0.04em; opacity: .55;
+    margin-right: 6px; vertical-align: 2px;
+  }
+  .tabs-d .tab.active { color: var(--cinnabar); font-weight: 600; }
+  .tabs-d .tab.active::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -1px;
+    height: 2px; border-radius: 2px; background: var(--cinnabar);
+  }
+  .card.d { border-top-left-radius: 18px; border-top-right-radius: 18px; }
+
+  /* ============ E 缎带折角 ============ */
+  .tabs-e { gap: 8px; }
+  .tabs-e .tab {
+    -webkit-appearance: none;
+    border: 1px solid rgba(35,28,21,0.12);
+    border-bottom: none;
+    background: linear-gradient(180deg, rgba(230,216,192,0.5), rgba(230,216,192,0.85));
+    color: rgba(74,61,48,0.75);
+    font-family: "Songti SC", "STSong", serif;
+    font-size: 13px; letter-spacing: 0.16em;
+    padding: 8px 24px 9px;
+    margin-bottom: -1px;
+    position: relative;
+    clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 50%, calc(100% - 9px) 100%, 0 100%);
+    cursor: pointer;
+    transition: all .18s ease;
+  }
+  .tabs-e .tab.active {
+    background: linear-gradient(180deg, rgba(140,47,36,0.92), var(--cinnabar));
+    border-color: var(--cinnabar);
+    color: var(--parchment);
+    box-shadow: 0 -4px 12px rgba(140,47,36,0.2);
+  }
+
+  /* ============ F 描边纸签 + 圆点 ============ */
+  .tabs-f { gap: 8px; }
+  .tabs-f .tab {
+    -webkit-appearance: none; border: 1px solid rgba(35,28,21,0.14);
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: rgba(74,61,48,0.7);
+    font-family: "Songti SC", "STSong", serif;
+    font-size: 13px; letter-spacing: 0.14em;
+    padding: 7px 18px;
+    border-radius: 9px 9px 0 0;
+    margin-bottom: -1px;
+    display: inline-flex; align-items: center; gap: 7px;
+    cursor: pointer;
+    transition: all .18s ease;
+  }
+  .tabs-f .tab .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .4; transition: all .18s ease; }
+  .tabs-f .tab.active {
+    background: rgba(243, 234, 217, 0.98);
+    border-color: rgba(35,28,21,0.14);
+    border-bottom-color: rgba(243, 234, 217, 0.98);
+    color: var(--cinnabar);
+    font-weight: 600;
+  }
+  .tabs-f .tab.active .dot { opacity: 1; background: var(--cinnabar); box-shadow: 0 0 0 3px rgba(140,47,36,0.14); }
+
+  @media (max-width: 640px) {
+    body { padding: 20px 12px 60px; }
+    .stage { height: 260px; }
+    .panel-wrap { left: 10px; right: 10px; bottom: 10px; }
+    .tabs { padding-left: 8px; }
+    .tabs-a .tab, .tabs-b .tab, .tabs-e .tab { padding-left: 16px; padding-right: 16px; }
+    .speeds { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1 class="page-title">底部栏 · 文字 / 语音标签样例</h1>
+  <p class="page-desc">六种横版凸起标签，套用当前羊皮纸、朱砂与宋体字；每张下方是进度栏的真实位置示意。</p>
+
+  <!-- A -->
+  <section class="sample">
+    <div class="sample-head"><span class="badge">A</span><span class="sample-name">纸签书签</span><span class="sample-note">圆角纸签 + 顶部朱砂短线，最接近原来卡片的语气</span></div>
+    <div class="stage">
+      <div class="panel-wrap">
+        <div class="tabs tabs-a">
+          <button class="tab active">文字</button>
+          <button class="tab">语音</button>
+        </div>
+        <div class="card">
+          <div class="row">
+            <div class="play">▶</div>
+            <div class="mini">‹</div><div class="mini">›</div>
+            <div class="track-wrap">
+              <div class="dates"><span>1933年10月12日</span><span>1936年10月23日</span></div>
+              <div class="track">
+                <span class="rail"></span><span class="fill"></span>
+                <span class="tick" style="left:8%"></span><span class="tick" style="left:22%"></span>
+                <span class="tick" style="left:47%"></span><span class="tick" style="left:66%"></span>
+                <span class="tick" style="left:84%"></span>
+                <span class="thumb"></span>
+              </div>
+            </div>
+            <div class="speeds"><span class="speed">0.5x</span><span class="speed on">1x</span><span class="speed">2x</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- B -->
+  <section class="sample">
+    <div class="sample-head"><span class="badge">B</span><span class="sample-name">印章方块</span><span class="sample-note">选中项填朱砂、白字，像一方印章压在纸面上</span></div>
+    <div class="stage">
+      <div class="panel-wrap">
+        <div class="tabs tabs-b">
+          <button class="tab active">文字</button>
+          <button class="tab">语音</button>
+        </div>
+        <div class="card">
+          <div class="row">
+            <div class="play">▶</div>
+            <div class="mini">‹</div><div class="mini">›</div>
+            <div class="track-wrap">
+              <div class="dates"><span>1933年10月12日</span><span>1936年10月23日</span></div>
+              <div class="track">
+                <span class="rail"></span><span class="fill"></span>
+                <span class="tick" style="left:8%"></span><span class="tick" style="left:22%"></span>
+                <span class="tick" style="left:47%"></span><span class="tick" style="left:66%"></span>
+                <span class="tick" style="left:84%"></span>
+                <span class="thumb"></span>
+              </div>
+            </div>
+            <div class="speeds"><span class="speed">0.5x</span><span class="speed on">1x</span><span class="speed">2x</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C -->
+  <section class="sample">
+    <div class="sample-head"><span class="badge">C</span><span class="sample-name">胶囊分段</span><span class="sample-note">浮在面板上方的分段控件，最现代，也最容易在手机上点</span></div>
+    <div class="stage">
+      <div class="panel-wrap">
+        <div class="tabs tabs-c">
+          <button class="tab active">文字</button>
+          <button class="tab">语音</button>
+        </div>
+        <div class="card">
+          <div class="row">
+            <div class="play">▶</div>
+            <div class="mini">‹</div><div class="mini">›</div>
+            <div class="track-wrap">
+              <div class="dates"><span>1933年10月12日</span><span>1936年10月23日</span></div>
+              <div class="track">
+                <span class="rail"></span><span class="fill"></span>
+                <span class="tick" style="left:8%"></span><span class="tick" style="left:22%"></span>
+                <span class="tick" style="left:47%"></span><span class="tick" style="left:66%"></span>
+                <span class="tick" style="left:84%"></span>
+                <span class="thumb"></span>
+              </div>
+            </div>
+            <div class="speeds"><span class="speed">0.5x</span><span class="speed on">1x</span><span class="speed">2x</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- D -->
+  <section class="sample">
+    <div class="sample-head"><span class="badge">D</span><span class="sample-name">极简下划线</span><span class="sample-note">不凸起，直接嵌在面板顶沿；编号 + 朱砂下划线，最安静</span></div>
+    <div class="stage">
+      <div class="panel-wrap">
+        <div class="card d" style="padding-top:0">
+          <div class="tabs tabs-d">
+            <button class="tab active"><span class="num">01</span>文字</button>
+            <button class="tab"><span class="num">02</span>语音</button>
+          </div>
+          <div class="row" style="padding:12px 0 2px">
+            <div class="play">▶</div>
+            <div class="mini">‹</div><div class="mini">›</div>
+            <div class="track-wrap">
+              <div class="dates"><span>1933年10月12日</span><span>1936年10月23日</span></div>
+              <div class="track">
+                <span class="rail"></span><span class="fill"></span>
+                <span class="tick" style="left:8%"></span><span class="tick" style="left:22%"></span>
+                <span class="tick" style="left:47%"></span><span class="tick" style="left:66%"></span>
+                <span class="tick" style="left:84%"></span>
+                <span class="thumb"></span>
+              </div>
+            </div>
+            <div class="speeds"><span class="speed">0.5x</span><span class="speed on">1x</span><span class="speed">2x</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- E -->
+  <section class="sample">
+    <div class="sample-head"><span class="badge">E</span><span class="sample-name">缎带折角</span><span class="sample-note">右侧斜切一刀，像书签缎带的燕尾，选中项整块朱砂</span></div>
+    <div class="stage">
+      <div class="panel-wrap">
+        <div class="tabs tabs-e">
+          <button class="tab active">文字</button>
+          <button class="tab">语音</button>
+        </div>
+        <div class="card">
+          <div class="row">
+            <div class="play">▶</div>
+            <div class="mini">‹</div><div class="mini">›</div>
+            <div class="track-wrap">
+              <div class="dates"><span>1933年10月12日</span><span>1936年10月23日</span></div>
+              <div class="track">
+                <span class="rail"></span><span class="fill"></span>
+                <span class="tick" style="left:8%"></span><span class="tick" style="left:22%"></span>
+                <span class="tick" style="left:47%"></span><span class="tick" style="left:66%"></span>
+                <span class="tick" style="left:84%"></span>
+                <span class="thumb"></span>
+              </div>
+            </div>
+            <div class="speeds"><span class="speed">0.5x</span><span class="speed on">1x</span><span class="speed">2x</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F -->
+  <section class="sample">
+    <div class="sample-head"><span class="badge">F</span><span class="sample-name">描边纸签</span><span class="sample-note">细描边 + 小圆点，选中项与面板同色“长”在一起，最克制</span></div>
+    <div class="stage">
+      <div class="panel-wrap">
+        <div class="tabs tabs-f">
+          <button class="tab active"><span class="dot"></span>文字</button>
+          <button class="tab"><span class="dot"></span>语音</button>
+        </div>
+        <div class="card">
+          <div class="row">
+            <div class="play">▶</div>
+            <div class="mini">‹</div><div class="mini">›</div>
+            <div class="track-wrap">
+              <div class="dates"><span>1933年10月12日</span><span>1936年10月23日</span></div>
+              <div class="track">
+                <span class="rail"></span><span class="fill"></span>
+                <span class="tick" style="left:8%"></span><span class="tick" style="left:22%"></span>
+                <span class="tick" style="left:47%"></span><span class="tick" style="left:66%"></span>
+                <span class="tick" style="left:84%"></span>
+                <span class="thumb"></span>
+              </div>
+            </div>
+            <div class="speeds"><span class="speed">0.5x</span><span class="speed on">1x</span><span class="speed">2x</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>
