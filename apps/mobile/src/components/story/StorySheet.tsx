@@ -293,7 +293,19 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
   }, [current?.segment.id, player, status.duration, status.isLoaded]);
 
   useEffect(() => {
-    player.playbackRate = speed;
+    if (!status.isLoaded) return;
+    // iOS 上 playbackRate 是只读 getter，赋值会抛
+    // "Cannot assign to property 'playbackRate' which has only a getter"，
+    // 必须走 setPlaybackRate；Web 实现两者都有，保留兜底。
+    try {
+      player.setPlaybackRate(speed, 'high');
+    } catch {
+      try {
+        player.playbackRate = speed;
+      } catch {
+        // 平台不支持变速时按 1x 播放，不影响讲解主流程。
+      }
+    }
   }, [player, speed, status.isLoaded]);
 
   useEffect(() => {
