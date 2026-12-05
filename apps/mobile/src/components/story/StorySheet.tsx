@@ -155,6 +155,16 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
   const player = useAudioPlayer(audioSource, { updateInterval: 200 });
   const status = useAudioPlayerStatus(player);
 
+  // expo-audio 换源后的一两帧里仍会返回上一段播放器的状态（status.id 属于旧实例）。
+  // 若直接使用，旧的 didJustFinish 会把新段瞬间跳过去（真机表现为「一闪而过、没有声音」）。
+  // 这里只信任 id 与当前播放器一致的状态。
+  const statusLive = status.id === player.id;
+  const isLoaded = statusLive && status.isLoaded;
+  const isPlaying = statusLive && status.playing;
+  const duration = statusLive ? status.duration : 0;
+  const currentTime = statusLive ? status.currentTime : 0;
+  const didJustFinish = statusLive && status.didJustFinish;
+
   const cueIndexRef = useRef(-1);
   const pendingSeekRef = useRef<number | null>(null);
   const autoPlayRef = useRef(false);
@@ -268,7 +278,7 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
 
   // 新音频加载完成后：应用跨段定位，并按需自动播放。
   useEffect(() => {
-    if (!current || !status.isLoaded) return;
+    if (!current || !isLoaded) return;
     if (appliedPlayerRef.current === player.id) return;
     appliedPlayerRef.current = player.id;
 
@@ -279,8 +289,8 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
       const target = pendingSeekRef.current;
       pendingSeekRef.current = null;
       const safe =
-        status.duration > 0
-          ? Math.max(0, Math.min(target, status.duration - 0.05))
+        duration > 0
+          ? Math.max(0, Math.min(target, duration - 0.05))
           : Math.max(0, target);
       setSeekPreview(safe);
       void player.seekTo(safe).finally(() => {
@@ -290,10 +300,10 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
     }
 
     if (shouldPlay) player.play();
-  }, [current?.segment.id, player, status.duration, status.isLoaded]);
+  }, [current?.segment.id, player, duration, isLoaded]);
 
   useEffect(() => {
-    if (!status.isLoaded) return;
+    if (!isLoaded) return;
     // iOS 上 playbackRate 是只读 getter，赋值会抛
     // "Cannot assign to property 'playbackRate' which has only a getter"，
     // 必须走 setPlaybackRate；Web 实现两者都有，保留兜底。
@@ -306,18 +316,18 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
         // 平台不支持变速时按 1x 播放，不影响讲解主流程。
       }
     }
-  }, [player, speed, status.isLoaded]);
+  }, [player, speed, isLoaded]);
 
   useEffect(() => {
-    if (!current || !(status.duration > 0)) return;
-    const next = status.duration;
+    if (!current || !(duration > 0)) return;
+    const next = duration;
     setDurations((previous) => {
       if (previous[index] === next) return previous;
       const values = [...previous];
       values[index] = next;
       return values;
     });
-  }, [current?.segment.id, index, status.duration]);
+  }, [current?.segment.id, index, duration]);
 
   useEffect(
     () => () => {
@@ -331,8 +341,7 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
   const elapsedBefore = durations
     .slice(0, index)
     .reduce((sum, value) => sum + (value || 0), 0);
-  const positionSeconds =
-    seekPreview ?? (status.isLoaded ? status.currentTime : 0);
+  const positionSeconds = seekPreview ?? (isLoaded ? currentTime : 0);
   const globalProgress = elapsedBefore + positionSeconds;
 
   const currentTiming = current ? timingCache[current.segment.id] ?? null : null;
@@ -395,8 +404,7 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
   useEffect(() => {
     const segment = current?.segment;
     const animation = segment?.routeAnimation;
-    if (!segment || !animation || !status.isLoaded) return;
-    const duration = status.duration;
+    if (!segment || !animation || !isLoaded) return;
     if (!(duration > 0)) return;
     const ratio = Math.min(1, Math.max(0, positionSeconds / duration));
     const start = parseDateString(animation.startDate);
@@ -404,13 +412,13 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
     const next = start + (end - start) * ratio;
     setCurrentTime(next);
     setDisplayTime(next);
-  }, [current?.segment.id, positionSeconds, status.duration, status.isLoaded, setCurrentTime]);
+  }, [current?.segment.id, positionSeconds, duration, isLoaded, setCurrentTime]);
 
   // 单段播完自动进入下一段（与 Web 相同的停顿规则）。
   // 定时器只在切段/卸载时清理：didJustFinish 往往只出现在一帧里，
   // 不能把 effect 的 cleanup 挂在这个标志上，否则定时器会被立刻清掉。
   useEffect(() => {
-    if (!current || !status.isLoaded || !status.didJustFinish) return;
+    if (!current || !isLoaded || !didJustFinish) return;
     if (appliedPlayerRef.current !== player.id) return;
     if (finishedSegmentRef.current === current.segment.id) return;
     finishedSegmentRef.current = current.segment.id;
@@ -425,8 +433,8 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
     flat.length,
     index,
     player.id,
-    status.didJustFinish,
-    status.isLoaded,
+    didJustFinish,
+    isLoaded,
   ]);
 
   // 补取时间戳：预取失败或尚未返回时兜底。
@@ -451,11 +459,11 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
 
   // 定位成功后清除预览值，让字幕与进度回到真实播放位置。
   useEffect(() => {
-    if (seekPreview === null || !status.isLoaded) return;
-    if (Math.abs(status.currentTime - seekPreview) < 1.5) {
+    if (seekPreview === null || !isLoaded) return;
+    if (Math.abs(currentTime - seekPreview) < 1.5) {
       setSeekPreview(null);
     }
-  }, [seekPreview, status.currentTime, status.isLoaded]);
+  }, [seekPreview, currentTime, isLoaded]);
 
   // 兜底：个别平台 seek 不回报新位置，预览值最多保留 3 秒，避免字幕被冻住。
   useEffect(() => {
@@ -464,7 +472,7 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
     return () => clearTimeout(timer);
   }, [seekPreview]);
 
-  const goTo = (nextIndex: number, autoplay = status.playing) => {
+  const goTo = (nextIndex: number, autoplay = isPlaying) => {
     if (flat.length === 0) return;
     const clamped = Math.max(0, Math.min(flat.length - 1, nextIndex));
     if (clamped === index) return;
@@ -476,14 +484,14 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
 
   const toggle = () => {
     if (!current) return;
-    if (status.playing) {
+    if (isPlaying) {
       autoPlayRef.current = false;
       player.pause();
       return;
     }
     autoPlayRef.current = true;
     // 最后一段播完后点播放：先回到段首，避免原生播放器停在结尾不动。
-    if (status.duration > 0 && status.currentTime >= status.duration - 0.1) {
+    if (duration > 0 && currentTime >= duration - 0.1) {
       void player.seekTo(0);
       setSeekPreview(0);
     }
@@ -494,10 +502,10 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
     void player.seekTo(Math.max(0, value));
     setSeekPreview(Math.max(0, value));
     const animation = segment.routeAnimation;
-    if (animation && status.duration > 0) {
+    if (animation && duration > 0) {
       const start = parseDateString(animation.startDate);
       const end = parseDateString(animation.endDate);
-      const next = start + (end - start) * (value / status.duration);
+      const next = start + (end - start) * (value / duration);
       setCurrentTime(next);
       setDisplayTime(next);
     }
@@ -506,7 +514,7 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
   const seekGlobal = (value: number) => {
     if (flat.length === 0) return;
     let start = 0;
-    const autoplay = status.playing;
+    const autoplay = isPlaying;
     for (let position = 0; position < flat.length; position += 1) {
       const length = durations[position] ?? 0;
       const isLast = position === flat.length - 1;
@@ -606,9 +614,9 @@ export function StorySheet({ onClose }: { onClose: () => void }) {
             style={styles.playButton}
             onPress={toggle}
             accessibilityRole="button"
-            accessibilityLabel={status.playing ? t('story.pause') : t('story.play')}
+            accessibilityLabel={isPlaying ? t('story.pause') : t('story.play')}
           >
-            <Text style={styles.playIcon}>{status.playing ? '❚❚' : '▶'}</Text>
+            <Text style={styles.playIcon}>{isPlaying ? '❚❚' : '▶'}</Text>
           </AnimatedPressable>
           <AnimatedPressable
             style={[styles.stepButton, index <= 0 ? styles.stepDisabled : null]}

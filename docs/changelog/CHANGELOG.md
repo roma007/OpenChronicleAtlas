@@ -9,6 +9,20 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [v1.0.319] 2026-12-05 · 修复讲解切段后音频被瞬间跳过
+
+### Fixed
+- 移动端讲解第一段播完后，其余段落「一闪而过、没有声音」：
+  `expo-audio` 的 `useEvent` 在播放器换源后不会重置状态，换段瞬间仍返回上一段的
+  `didJustFinish: true`，自动切段逻辑据此把新段立刻跳过。
+  现在只信任 `status.id === player.id` 的状态（`isLoaded` / `duration` /
+  `currentTime` / `playing` / `didJustFinish` 全部按此判定），
+  新播放器真正加载完成后才定位、播放与推进。
+
+### Notes
+- 只改 `apps/mobile/src/components/story/StorySheet.tsx`，APP 版本升至 `1.0.319`（10319）；
+- 数据与 `dataVersion` 未变（`2026-12-04-a608c300645c`）。
+
 ## [v1.0.318] 2026-12-05 · 修复 iOS 讲解倍速崩溃
 
 ### Fixed
