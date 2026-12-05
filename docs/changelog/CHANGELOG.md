@@ -39,7 +39,8 @@
 
 ### Notes
 - 改 `apps/web/**`、`apps/mobile/**` 与 `packages/shared/**`，APP 版本升至 `1.0.321`（10321）；
-- 数据与 `dataVersion` 未变（`2026-12-04-a608c300645c`）。
+- 数据与 `dataVersion` 未变（`2026-12-04-a608c300645c`）；
+- 发布提交 `d554ecda`，tag `v1.0.321`，已推送 GitHub / Gitee 并更新服务器。
 
 ## [v1.0.320] 2026-12-05 · 讲解播放时禁止自动熄屏
 
