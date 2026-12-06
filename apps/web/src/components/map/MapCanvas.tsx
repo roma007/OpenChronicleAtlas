@@ -447,14 +447,20 @@ function updateEventLabelVisibility(
     new AMap.LngLat(entry.point[0], entry.point[1]),
   );
   const text = entry.entityText ? `${entry.entityText} · ${entry.nameText}` : entry.nameText;
-  const rect = estimateEventLabelRect(text, containerPoint.x, containerPoint.y);
+
+  // 先挂上标签再量实际尺寸：标签是两行、宽度随主体名长短变化，
+  // 用公式估算会把「中央红军（红一方面军）」这种长主体名算宽一倍（220 vs 实测 125），
+  // 要么漏判重叠、要么把本来放得下的标签挤掉。
+  entry.element.classList.add('atlas-marker--labeled');
+  const rect =
+    measureEventLabelRect(entry.element, map) ??
+    estimateEventLabelRect(text, containerPoint.x, containerPoint.y);
 
   if (!active && placedRects.some((placed) => rectsOverlap(placed, rect))) {
     entry.element.classList.remove('atlas-marker--labeled');
     return null;
   }
 
-  entry.element.classList.add('atlas-marker--labeled');
   return rect;
 }
 
@@ -718,7 +724,28 @@ function rectsOverlap(a: ScreenRect, b: ScreenRect): boolean {
 /**
  * 事件标签是圆点上方的两行小笺：主体一行、事件名一行。
  * 宽度按最长一行估算并夹到 CSS 的最大宽度，高度按实际行高留足。
+ *
+ * 高度取 38 而不是一行文本的 24：标签实际是「主体 + 事件名」两行（`.atlas-marker__label`
+ * 用 flex 纵向排列，padding 4/5），量出来是 38px。按 30 估算会导致上下相邻的两个标签
+ * 判成不重叠，画面上叠在一起（s03 新圩 / 红三十四师一次实测）。
  */
+/** 量标签在屏幕上的真实外框（相对地图容器）；拿不到时返回 null，退回估算。 */
+function measureEventLabelRect(element: HTMLElement, map: any): ScreenRect | null {
+  const label = element.querySelector('.atlas-marker__label') as HTMLElement | null;
+  if (!label) return null;
+  const box = label.getBoundingClientRect();
+  if (box.width < 1 || box.height < 1) return null;
+  const frame = map.getContainer?.()?.getBoundingClientRect?.();
+  const left = frame?.left ?? 0;
+  const top = frame?.top ?? 0;
+  return {
+    left: box.left - left,
+    right: box.right - left,
+    top: box.top - top,
+    bottom: box.bottom - top,
+  };
+}
+
 function estimateEventLabelRect(text: string, x: number, y: number): ScreenRect {
   let wide = 0;
   let narrow = 0;
@@ -727,7 +754,7 @@ function estimateEventLabelRect(text: string, x: number, y: number): ScreenRect 
     else narrow += 1;
   }
   const width = Math.min(EVENT_LABEL_MAX_WIDTH, Math.max(64, wide * 12 + narrow * 6.4 + 20));
-  const height = 30;
+  const height = 38;
   return {
     left: x - width / 2,
     right: x + width / 2,
