@@ -476,7 +476,8 @@
             "ferry-jiangjiehe-1935-01",
             "ferry-huilongchang-1935-01",
             "ferry-chashanguan-1935-01",
-            "kmt-wujiang-defense-1935-01"
+            "kmt-wujiang-defense-1935-01",
+            "zunyi-enter-1935-01"
           ],
           "atlasTime": "1935-01-01",
           "text": {
@@ -500,6 +501,12 @@
                 "atMs": 24000,
                 "eventId": "ferry-chashanguan-1935-01",
                 "zoom": 9
+              },
+              {
+                "atMs": 30000,
+                "eventId": "zunyi-enter-1935-01",
+                "zoom": 8,
+                "date": "1935-01-07"
               }
             ]
           },
@@ -508,7 +515,7 @@
           "routeAnimation": {
             "entityId": "central-red-army",
             "startDate": "1935-01-01",
-            "endDate": "1935-01-06"
+            "endDate": "1935-01-07"
           }
         }
       ]
