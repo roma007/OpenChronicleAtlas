@@ -573,15 +573,6 @@ export function StorySheet({
   const focusEvent = focusEventId
     ? dataset?.eventsById.get(focusEventId)
     : event;
-  const focusEntity = focusEvent
-    ? dataset?.entitiesById.get(focusEvent.entityIds[0] ?? '')
-    : undefined;
-  const focusEntityName = focusEntity
-    ? resolveLocalized(focusEntity.name, locale)
-    : '';
-  const focusEventName = focusEvent
-    ? resolveLocalized(focusEvent.name, locale)
-    : '';
   const caption = current ? resolveLocalized(current.segment.text, locale) : '';
 
   if (loading) {
@@ -623,28 +614,6 @@ export function StorySheet({
       tabs={tabs}
       subtitle={
         <View style={styles.subtitleBlock}>
-          {focusEvent ? (
-            <View style={styles.focusEventRow}>
-              {focusEntity ? (
-                <View
-                  style={[
-                    styles.focusEventDot,
-                    { backgroundColor: focusEntity.color },
-                  ]}
-                />
-              ) : null}
-              <Text
-                numberOfLines={1}
-                style={[
-                  styles.focusEventName,
-                  { color: focusEntity?.color ?? colors.inkSoft },
-                ]}
-              >
-                {focusEntityName ? `${focusEntityName} · ` : ''}
-                {focusEventName}
-              </Text>
-            </View>
-          ) : null}
           {locale === 'zh' && activePart ? (
             <Text style={styles.subtitle} numberOfLines={2}>
               {activePart.text}
@@ -807,7 +776,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.parchment + 'F5',
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.md,
-    height: 196,
+    height: 180,
     justifyContent: 'space-between',
     gap: 0,
   },
@@ -825,16 +794,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  focusEventRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 4,
-    maxWidth: '100%',
-    marginBottom: 2,
-  },
-  focusEventDot: { width: 6, height: 6, borderRadius: 3 },
-  focusEventName: { flexShrink: 1, fontSize: 10, fontWeight: '600' },
   controlsRow: {
     flexDirection: 'row',
     alignItems: 'center',

@@ -399,7 +399,7 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   panelWithTabs: {
-    height: 196,
+    height: 180,
     justifyContent: 'space-between',
     gap: 0,
   },
