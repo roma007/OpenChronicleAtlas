@@ -218,6 +218,8 @@ interface SegmentRow {
   events: string[];
   /** 最近匹配事件的日期差（正=事件晚于时钟），null 表示没有可比对的日精度事件。 */
   gapDays: number | null;
+  /** 这句话开始时镜头 cue 指向的事件（无地名句靠它确认“图上有东西”）。 */
+  cameraEventId: string | null;
   screen: { lng: number; lat: number; x: number; y: number }[];
   flags: string[];
   unbound: string[];
@@ -354,6 +356,7 @@ async function auditStory(
           sentenceCount += 1;
           const clock = clockAt(cue.startMs);
           const clockEnd = clockAt(cue.endMs);
+          const cameraEventId = cameraCueAt(cues, cue.startMs)?.eventId ?? null;
 
           const matched = segmentEvents.filter((event) => eventMentioned(event, cue.text));
           const matchedIds = new Set(matched.map((event) => event.id));
@@ -504,6 +507,7 @@ async function auditStory(
             clockStart: clock,
             clockEnd: clockAt(cue.endMs),
             events: matched.map((event) => event.id),
+            cameraEventId,
             gapDays: nearestGap,
             screen,
             flags: [...flags],
@@ -551,11 +555,12 @@ function formatReport(audit: StoryAudit): string {
     lines.push('');
     lines.push('这些句子没有提到本专题能识别的地名，脚本不给结论；要人工确认图上是否有对应要素。');
     lines.push('');
-    lines.push('| 段 | 句 | 时钟 | 字幕 |');
-    lines.push('| --- | --- | --- | --- |');
+    lines.push('| 段 | 句 | 时钟 | 此时镜头 | 字幕 |');
+    lines.push('| --- | --- | --- | --- | --- |');
     for (const row of untoponym) {
       lines.push(
-        `| ${row.segmentId} | ${row.index} | ${row.clockStart} | ${row.text.replace(/\|/g, '｜')} |`,
+        `| ${row.segmentId} | ${row.index} | ${row.clockStart} | ` +
+          `${row.cameraEventId ?? '—'} | ${row.text.replace(/\|/g, '｜')} |`,
       );
     }
     lines.push('');
