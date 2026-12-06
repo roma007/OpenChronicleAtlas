@@ -40,10 +40,10 @@ jobs:
       # Maven Central / Google Maven 对共享 runner 的 IP 会限流（429 Too Many Requests），
       # 让 Gradle 多点重试与退避，别因为拉依赖被打回。
       GRADLE_OPTS: >-
-        -Dorg.gradle.internal.repository.max.retries=8
-        -Dorg.gradle.internal.repository.initial.backoff=2000
-        -Dorg.gradle.internal.http.connectionTimeout=120000
-        -Dorg.gradle.internal.http.socketTimeout=120000
+        -Dorg.gradle.internal.repository.max.retries=4
+        -Dorg.gradle.internal.repository.initial.backoff=500
+        -Dorg.gradle.internal.http.connectionTimeout=60000
+        -Dorg.gradle.internal.http.socketTimeout=60000
     steps:
       - uses: actions/checkout@v4
 
