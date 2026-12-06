@@ -151,7 +151,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         # 只有 tag 构建需要留产物；main 推送照常编译验证
-        if: startsWith(github.ref, 'refs/tags/')
+        if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
         with:
           name: atlas-android-debug
           path: apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk
@@ -160,7 +160,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         # 只有签名成功、且是 tag 构建时才留产物
-        if: steps.signing.outputs.enabled == 'true' && startsWith(github.ref, 'refs/tags/')
+        if: steps.signing.outputs.enabled == 'true' && (startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch')
         with:
           name: atlas-android-release
           path: |

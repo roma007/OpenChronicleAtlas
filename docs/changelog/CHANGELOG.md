@@ -16,6 +16,7 @@
   `429 Too Many Requests`（`kotlin.jvm.gradle.plugin-2.2.0.jar` 等），不是代码问题。
 - 工作流 job 级 `GRADLE_OPTS` 增加依赖重试与退避（重试 8 次、初始退避 2s、连接/读取超时 120s），
   以后遇到同样的限流能自行重试。
+- Android 产物上传条件放宽到 `workflow_dispatch`：手动触发时也保留 APK，方便给已发布的 tag 补包。
 
 ### Notes
 - 仓库已转 public（2026-12-06），标准 runner 用量为 $0，Actions 的 $0 预算不再拦截任务。
