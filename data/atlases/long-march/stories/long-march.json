@@ -70,17 +70,20 @@
               {
                 "atMs": 0,
                 "eventId": "xuejiazhai-fall-1933-10-18",
-                "zoom": 8
+                "zoom": 7,
+                "date": "1933-10-18"
               },
               {
                 "atMs": 4500,
                 "eventId": "baojiazhai-1933-11",
-                "zoom": 7
+                "zoom": 7,
+                "date": "1933-11-03"
               },
               {
                 "atMs": 10000,
                 "zoom": 7,
-                "eventId": "nanliang-base-1933-11"
+                "eventId": "nanliang-base-1933-11",
+                "date": "1933-11-03"
               }
             ]
           },
@@ -95,6 +98,7 @@
         {
           "id": "s01c",
           "eventIds": [
+            "nanliang-base-1933-11",
             "zhaojin-1934-02",
             "kmt-first-encirclement-1934-02",
             "sandaochuan-1934-03",
@@ -103,7 +107,7 @@
             "nanliang-committee-1934-02",
             "nanliang-1934-11"
           ],
-          "atlasTime": "1934-01-04",
+          "atlasTime": "1933-11-03",
           "text": {
             "zh": "包家寨会议后，陕甘边的红军在南梁落脚。一九三四年二月，国民党军调集万余人，分路合击以南梁为中心的陕甘边苏区。红四十二师以部分游击队袭扰牵制，主力转到外线，三月在三道川、蔺家砭、李家梁打掉骑兵旅四个连，四月十一日在西华池歼敌七百余人，五月上旬又在三里塬歼敌两个连，随后北返南梁。经过三十多次战斗，红军挫败了这次“围剿”。二月二十五日，陕甘边区革命委员会在南梁小河沟四合台成立，习仲勋任主席；十一月，陕甘边区苏维埃政府在荔园堡成立。南梁成了陕甘边根据地的中心。"
           },
@@ -113,38 +117,49 @@
             "cues": [
               {
                 "atMs": 0,
-                "eventId": "zhaojin-1934-02",
-                "zoom": 7
+                "eventId": "nanliang-base-1933-11",
+                "zoom": 8,
+                "date": "1933-11-03"
+              },
+              {
+                "atMs": 4000,
+                "date": "1933-11-20"
               },
               {
                 "atMs": 4800,
                 "eventId": "kmt-first-encirclement-1934-02",
-                "zoom": 7
+                "zoom": 7,
+                "date": "1934-02-01"
               },
               {
                 "atMs": 12665,
                 "eventId": "sandaochuan-1934-03",
-                "zoom": 8
+                "zoom": 8,
+                "date": "1934-03-15"
               },
               {
                 "atMs": 19000,
                 "eventId": "xihuachi-1934-04",
-                "zoom": 8
+                "zoom": 8,
+                "date": "1934-04-11"
               },
               {
                 "atMs": 26000,
                 "eventId": "sanliyuan-1934-05",
-                "zoom": 8
+                "zoom": 8,
+                "date": "1934-05-01"
               },
               {
                 "atMs": 36100,
                 "eventId": "nanliang-committee-1934-02",
-                "zoom": 8
+                "zoom": 8,
+                "date": "1934-08-05"
               },
               {
                 "atMs": 48300,
                 "eventId": "nanliang-1934-11",
-                "zoom": 7
+                "zoom": 7,
+                "date": "1934-11-06"
               }
             ]
           },
@@ -152,7 +167,7 @@
           "pauseAfterMs": 1000,
           "routeAnimation": {
             "entityId": "shaanxi-red-army",
-            "startDate": "1934-01-04",
+            "startDate": "1933-11-03",
             "endDate": "1934-11-06"
           }
         },
@@ -184,12 +199,14 @@
               {
                 "atMs": 0,
                 "eventId": "shaanbei-soviet-1935-01",
-                "zoom": 7
+                "zoom": 7,
+                "date": "1935-01-25"
               },
               {
                 "atMs": 12188,
                 "eventId": "kmt-second-encirclement-1935-02",
-                "zoom": 6
+                "zoom": 6,
+                "date": "1935-02-01"
               },
               {
                 "atMs": 17000,
@@ -199,17 +216,20 @@
               {
                 "atMs": 21138,
                 "eventId": "zhoujiachan-1935-02",
-                "zoom": 7
+                "zoom": 7,
+                "date": "1935-02-05"
               },
               {
                 "atMs": 35298,
                 "eventId": "xibei-command-1935-05",
-                "zoom": 7
+                "zoom": 7,
+                "date": "1935-05-01"
               },
               {
                 "atMs": 40888,
                 "eventId": "six-counties-1935-06",
-                "zoom": 8.5
+                "zoom": 8.5,
+                "date": "1935-05-26"
               }
             ]
           },
@@ -239,17 +259,20 @@
               {
                 "atMs": 0,
                 "eventId": "kmt-shaanxi-third-1935-07",
-                "zoom": 6
+                "zoom": 6,
+                "date": "1935-07-01"
               },
               {
                 "atMs": 2200,
                 "eventId": "third-encirclement-1935-07",
-                "zoom": 7
+                "zoom": 7,
+                "date": "1935-07-01"
               },
               {
                 "atMs": 5905,
                 "eventId": "yongping-1935-09",
-                "zoom": 7
+                "zoom": 7,
+                "date": "1935-09-15"
               }
             ]
           },
