@@ -450,6 +450,12 @@ async function auditStory(
             if (eventNames.some((name) => name.includes(phrase) && cue.text.includes(name))) {
               continue;
             }
+            // 「打开了北上甘南的通道」里的「通道」是普通名词（道路），不是湖南通道县。
+            const occurrences: number[] = [];
+            for (let at = cue.text.indexOf(phrase); at !== -1; at = cue.text.indexOf(phrase, at + 1)) {
+              occurrences.push(at);
+            }
+            if (occurrences.every((at) => at > 0 && cue.text[at - 1] === '的')) continue;
             unbound.push(phrase);
           }
           if (unbound.length > 0) {
