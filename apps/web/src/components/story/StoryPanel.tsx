@@ -445,15 +445,6 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   const focusEvent = focusEventId
     ? dataset?.eventsById.get(focusEventId)
     : event;
-  const focusEntity = focusEvent
-    ? dataset?.entitiesById.get(focusEvent.entityIds[0] ?? '')
-    : undefined;
-  const focusEntityName = focusEntity
-    ? resolveLocalized(focusEntity.name, locale)
-    : '';
-  const focusEventName = focusEvent
-    ? resolveLocalized(focusEvent.name, locale)
-    : '';
   const caption = current ? resolveLocalized(current.segment.text, locale) : '';
   // 刚切段的那一帧 state 还属于上一段：按目标位置直接取当前段的半句，
   // 不等 effect，也就不会退回到整段全文。跨段拖动时用 pendingSeek 定位。
@@ -497,24 +488,6 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       tabs={tabs}
       subtitle={
         <div className="min-w-0">
-          {focusEvent ? (
-            <p
-              className="flex items-center justify-center gap-1 truncate text-[10px] font-semibold"
-              style={{ color: focusEntity?.color }}
-            >
-              {focusEntity ? (
-                <span
-                  aria-hidden
-                  className="h-1.5 w-1.5 shrink-0 rounded-full"
-                  style={{ backgroundColor: focusEntity.color }}
-                />
-              ) : null}
-              <span className="truncate">
-                {focusEntityName ? `${focusEntityName} · ` : ''}
-                {focusEventName}
-              </span>
-            </p>
-          ) : null}
           <p className="line-clamp-2 text-sm leading-6 text-ink sm:text-base sm:leading-7">
             {locale === 'zh' && activePart ? activePart.text : caption}
           </p>
@@ -632,7 +605,7 @@ function StoryShell({
       aria-label="语音讲解"
       className="pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 pb-3 md:px-6 md:pb-5"
     >
-      <div className="pointer-events-auto mx-auto flex h-[11.25rem] max-w-4xl flex-col rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
+      <div className="pointer-events-auto mx-auto flex h-[10.25rem] max-w-4xl flex-col rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
         {tabs || subtitle ? (
           <div className="relative mb-1 flex shrink-0 items-center gap-3 sm:min-h-16">
             {tabs ? <div className="shrink-0">{tabs}</div> : null}
