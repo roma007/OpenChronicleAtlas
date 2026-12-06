@@ -7,6 +7,7 @@ import {
   parseDateString,
   resolveLocalized,
   storyCameraCues,
+  storyClockAt,
   storyFileSchema,
   storyTimingPath,
   wgs84ToGcj02,
@@ -428,16 +429,14 @@ export function StorySheet({
     if (cue) applyCameraCue(current.segment, cue);
   }, [applyCameraCue, cueIndex, cues, current]);
 
-  // 路线动画：音频进度线性映射到地图时间。
+  // 地图时间：与 Web 共用 storyClockAt，镜头 cue 上写了 date 的段落按句落点。
   useEffect(() => {
     const segment = current?.segment;
-    const animation = segment?.routeAnimation;
-    if (!segment || !animation || !isLoaded) return;
+    if (!segment || !segment.routeAnimation || !isLoaded) return;
     if (!(duration > 0)) return;
-    const ratio = Math.min(1, Math.max(0, positionSeconds / duration));
-    const start = parseDateString(animation.startDate);
-    const end = parseDateString(animation.endDate);
-    const next = start + (end - start) * ratio;
+    const clock = storyClockAt(segment, positionSeconds * 1000, duration * 1000);
+    if (!clock) return;
+    const next = parseDateString(clock);
     setCurrentTime(next);
     setDisplayTime(next);
   }, [current?.segment.id, positionSeconds, duration, isLoaded, setCurrentTime]);
@@ -529,13 +528,13 @@ export function StorySheet({
   const seekAudio = (segment: StorySegment, value: number) => {
     void player.seekTo(Math.max(0, value));
     setSeekPreview(Math.max(0, value));
-    const animation = segment.routeAnimation;
-    if (animation && duration > 0) {
-      const start = parseDateString(animation.startDate);
-      const end = parseDateString(animation.endDate);
-      const next = start + (end - start) * (value / duration);
-      setCurrentTime(next);
-      setDisplayTime(next);
+    if (segment.routeAnimation && duration > 0) {
+      const clock = storyClockAt(segment, value * 1000, duration * 1000);
+      if (clock) {
+        const next = parseDateString(clock);
+        setCurrentTime(next);
+        setDisplayTime(next);
+      }
     }
   };
 
