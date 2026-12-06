@@ -96,12 +96,13 @@
           "id": "s01c",
           "eventIds": [
             "zhaojin-1934-02",
+            "sandaochuan-1934-03",
             "xihuachi-1934-04",
             "sanliyuan-1934-05",
             "nanliang-committee-1934-02",
             "nanliang-1934-11"
           ],
-          "atlasTime": "1934-11-06",
+          "atlasTime": "1934-02-01",
           "text": {
             "zh": "包家寨会议后，陕甘边的红军在南梁落脚。一九三四年二月，国民党军调集万余人，分路合击以南梁为中心的陕甘边苏区。红四十二师以部分游击队袭扰牵制，主力转到外线，三月在三道川、蔺家砭、李家梁打掉骑兵旅四个连，四月十一日在西华池歼敌七百余人，五月上旬又在三里塬歼敌两个连，随后北返南梁。经过三十多次战斗，红军挫败了这次“围剿”。二月二十五日，陕甘边区革命委员会在南梁小河沟四合台成立，习仲勋任主席；十一月，陕甘边区苏维埃政府在荔园堡成立。南梁成了陕甘边根据地的中心。"
           },
@@ -115,8 +116,18 @@
                 "zoom": 7
               },
               {
-                "atMs": 4800,
+                "atMs": 12665,
+                "eventId": "sandaochuan-1934-03",
+                "zoom": 8
+              },
+              {
+                "atMs": 19000,
                 "eventId": "xihuachi-1934-04",
+                "zoom": 8
+              },
+              {
+                "atMs": 26000,
+                "eventId": "sanliyuan-1934-05",
                 "zoom": 8
               },
               {
@@ -132,7 +143,12 @@
             ]
           },
           "audio": "audio/s01c-yunjian.m4a",
-          "pauseAfterMs": 1000
+          "pauseAfterMs": 1000,
+          "routeAnimation": {
+            "entityId": "shaanxi-red-army",
+            "startDate": "1934-02-01",
+            "endDate": "1934-11-06"
+          }
         },
         {
           "id": "s01d",
@@ -144,7 +160,7 @@
             "xibei-command-1935-05",
             "six-counties-1935-06"
           ],
-          "atlasTime": "1935-06-30",
+          "atlasTime": "1934-11-06",
           "text": {
             "zh": "一九三五年一月，陕北省苏维埃政府在赤源白庙岔成立，马明方任主席；一月底，陕北游击队各支队合编为红二十七军第八十四师。二月起，国民党军对陕甘苏区发动第二次“围剿”，红二十六军、红二十七军并肩作战。二月五日，陕甘边特委和陕北特委在子洲周家硷召开联席会议，成立中共西北工作委员会和西北革命军事委员会，统一两根据地党和红军的领导。五月，西北军委前敌总指挥部成立，刘志丹任总指挥。到六月，红军先后攻克安定、延长、延川、安塞、保安、靖边等县城，陕甘边和陕北两块苏区连成一片。"
           },
@@ -180,20 +196,22 @@
             ]
           },
           "audio": "audio/s01d-yunjian.m4a",
-          "pauseAfterMs": 1000
+          "pauseAfterMs": 1000,
+          "routeAnimation": {
+            "entityId": "shaanxi-red-army",
+            "startDate": "1934-11-06",
+            "endDate": "1935-06-30"
+          }
         },
         {
           "id": "s01e",
           "eventIds": [
             "third-encirclement-1935-07",
-            "yongping-1935-09",
-            "red15-formed-1935-09",
-            "laoshan-1935-10",
-            "yulinqiao-1935-10"
+            "yongping-1935-09"
           ],
-          "atlasTime": "1935-10-25",
+          "atlasTime": "1935-07-01",
           "text": {
-            "zh": "一九三五年七月，国民党军对陕甘苏区发动第三次“围剿”。九月十五日，红二十五军到达延川永坪，同陕北红军会合；十八日，红二十五军、红二十六军、红二十七军合编为红十五军团，徐海东任军团长，程子华任政治委员，刘志丹任副军团长兼参谋长。十月一日，红十五军团在甘泉劳山伏击国民党军第一一〇师，歼其主力，击毙师长何立中；十月二十五日，又在榆林桥歼灭第一〇七师一部，俘团长高福源。陕北的落脚点，到这时已经不再是一块分散的游击区，而是一块有主力红军、有统一指挥的根据地。"
+            "zh": "一九三五年七月，国民党军对陕甘苏区发动第三次“围剿”。九月十五日，红二十五军到达延川永坪，同陕北红军会合。"
           },
           "camera": {
             "mode": "event",
@@ -205,24 +223,59 @@
                 "zoom": 7
               },
               {
-                "atMs": 5889,
+                "atMs": 5905,
                 "eventId": "yongping-1935-09",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s01e-yunjian.m4a",
+          "pauseAfterMs": 900,
+          "routeAnimation": {
+            "entityId": "shaanxi-red-army",
+            "startDate": "1935-07-01",
+            "endDate": "1935-09-15"
+          }
+        },
+        {
+          "id": "s01f",
+          "eventIds": [
+            "red15-formed-1935-09",
+            "laoshan-1935-10",
+            "yulinqiao-1935-10"
+          ],
+          "atlasTime": "1935-09-18",
+          "text": {
+            "zh": "九月十八日，红二十五军、红二十六军、红二十七军合编为红十五军团，徐海东任军团长，程子华任政治委员，刘志丹任副军团长兼参谋长。十月一日，红十五军团在甘泉劳山伏击国民党军第一一〇师，歼其主力，击毙师长何立中；十月二十五日，又在榆林桥歼灭第一〇七师一部，俘团长高福源。陕北的落脚点，到这时已经不再是一块分散的游击区，而是一块有主力红军、有统一指挥的根据地。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "red15-formed-1935-09",
                 "zoom": 7
               },
               {
-                "atMs": 26678,
+                "atMs": 14790,
                 "eventId": "laoshan-1935-10",
                 "zoom": 8
               },
               {
-                "atMs": 36000,
+                "atMs": 26000,
                 "eventId": "yulinqiao-1935-10",
                 "zoom": 8
               }
             ]
           },
-          "audio": "audio/s01e-yunjian.m4a",
-          "pauseAfterMs": 1200
+          "audio": "audio/s01f-yunjian.m4a",
+          "pauseAfterMs": 1200,
+          "routeAnimation": {
+            "entityId": "red-15-army",
+            "startDate": "1935-09-18",
+            "endDate": "1935-10-25"
+          }
         }
       ]
     },
