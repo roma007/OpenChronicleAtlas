@@ -288,7 +288,7 @@ export function Timeline({ tabs }: { tabs?: ReactNode }) {
       aria-label={t('timeline.label')}
       className="pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 pb-3 md:px-6 md:pb-5"
     >
-      <div className="pointer-events-auto mx-auto h-[10.25rem] max-w-4xl rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
+      <div className="pointer-events-auto mx-auto h-[11.25rem] max-w-4xl rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
         <div className="relative mb-2 flex min-h-10 items-center gap-3">
           {tabs ? <div className="shrink-0">{tabs}</div> : null}
 
