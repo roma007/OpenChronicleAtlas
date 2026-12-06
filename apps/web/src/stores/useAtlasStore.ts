@@ -162,6 +162,11 @@ interface AtlasState {
   scrubbing: boolean;
   speed: PlaybackSpeed;
   bubbleEventId: string | null;
+  /**
+   * 语音讲解当前段落/镜头的焦点事件（含一层 relatedIds）。
+   * 地图据此把无关事件与路线退到背景；为空时不影响时间轴播放的行为。
+   */
+  focusEventIds: ReadonlySet<string>;
 
   mapView: ShareView | null;
   viewRequest: ViewRequest | null;
@@ -216,6 +221,7 @@ interface AtlasState {
   setSpeed(speed: PlaybackSpeed): void;
   resetPlayback(): void;
   setBubbleEvent(eventId: string | null): void;
+  setFocusEventIds(eventIds: readonly string[]): void;
 
   setMapView(view: ShareView): void;
   requestView(view: ShareView): void;
@@ -256,6 +262,7 @@ export const useAtlasStore = create<AtlasState>((set, get) => ({
   scrubbing: false,
   speed: 1,
   bubbleEventId: null,
+  focusEventIds: new Set(),
 
   mapView: null,
   viewRequest: null,
@@ -295,6 +302,7 @@ export const useAtlasStore = create<AtlasState>((set, get) => ({
       timeline: null,
       filters: EMPTY_FILTERS,
       bubbleEventId: null,
+      focusEventIds: new Set(),
       mapView: null,
       viewRequest: null,
       regionFocus: null,
@@ -680,6 +688,11 @@ export const useAtlasStore = create<AtlasState>((set, get) => ({
 
   setBubbleEvent(eventId) {
     set({ bubbleEventId: eventId });
+  },
+
+  setFocusEventIds(eventIds) {
+    // 每次都换新 Set，保证订阅者一定收到变化（同一批事件重复设置也幂等）
+    set({ focusEventIds: new Set(eventIds) });
   },
 
   setMapView(view) {

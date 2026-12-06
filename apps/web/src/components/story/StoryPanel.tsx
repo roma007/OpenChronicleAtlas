@@ -38,6 +38,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   const requestView = useAtlasStore((state) => state.requestView);
   const selectEvent = useAtlasStore((state) => state.selectEvent);
   const setBubbleEvent = useAtlasStore((state) => state.setBubbleEvent);
+  const setFocusEventIds = useAtlasStore((state) => state.setFocusEventIds);
   const { locale, t, dateLocale } = useI18n();
 
   const [story, setStory] = useState<StoryFile | null>(null);
@@ -65,6 +66,9 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   timingsRef.current = timingCache;
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
+
+  // 关闭讲解时收起焦点事件，地图回到普通浏览状态
+  useEffect(() => () => setFocusEventIds([]), [setFocusEventIds]);
 
   useEffect(() => {
     let cancelled = false;
@@ -144,6 +148,26 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     .reduce((sum, value) => sum + (value || 0), 0);
   const globalProgress = elapsedBefore + progress;
 
+  /**
+   * 讲解段落的相关事件：本段 eventIds 加上一层 relatedIds。
+   * 地图用它判断「哪些事件与当前讲解有关」，其余退到背景。
+   */
+  const focusIdsFor = useCallback(
+    (eventIds: readonly string[]) => {
+      const ids = new Set<string>();
+      for (const id of eventIds) {
+        const item = dataset?.eventsById.get(id);
+        if (!item) continue;
+        ids.add(id);
+        for (const relatedId of item.relatedIds ?? []) {
+          if (dataset?.eventsById.has(relatedId)) ids.add(relatedId);
+        }
+      }
+      return [...ids];
+    },
+    [dataset],
+  );
+
   const seekMapToSegment = useCallback(
     (segment: StorySegment) => {
       pause();
@@ -153,6 +177,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       setCurrentTime(time);
       setDisplayTime(time);
       setFocusEventId(segment.eventIds[0] ?? null);
+      setFocusEventIds(focusIdsFor(segment.eventIds));
       cueIndexRef.current = -1;
 
       const event = dataset?.eventsById.get(segment.eventIds[0] ?? '');
@@ -165,7 +190,16 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
         });
       }
     },
-    [dataset, pause, requestView, selectEvent, setBubbleEvent, setCurrentTime],
+    [
+      dataset,
+      focusIdsFor,
+      pause,
+      requestView,
+      selectEvent,
+      setBubbleEvent,
+      setCurrentTime,
+      setFocusEventIds,
+    ],
   );
 
   /** 讲解镜头 cue：按音频时间切到事件/坐标，只切一次，不跟每一帧。 */
@@ -182,13 +216,14 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       }
       if (!point) return;
       setFocusEventId(cue.eventId ?? null);
+      if (cue.eventId) setFocusEventIds(focusIdsFor([cue.eventId]));
       requestView({
         lng: point.lng,
         lat: point.lat,
         zoom: cue.zoom ?? segment.camera?.zoom ?? 7,
       });
     },
-    [dataset, requestView],
+    [dataset, focusIdsFor, requestView, setFocusEventIds],
   );
 
   const applyCameraCueForTime = useCallback(
