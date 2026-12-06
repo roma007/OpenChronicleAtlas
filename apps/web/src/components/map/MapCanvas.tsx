@@ -423,13 +423,20 @@ function updateEventLabelVisibility(
   zoom: number,
   playing: boolean,
   activeId: string | undefined,
+  focusIds: ReadonlySet<string>,
   map: any,
   AMap: any,
   placedRects: ScreenRect[],
 ): ScreenRect | null {
   const active = entry.displayedId !== null && entry.displayedId === activeId;
   const threshold = EVENT_LABEL_ZOOM[entry.importance] ?? 99;
-  const wanted = active || (!playing && zoom >= threshold);
+  const storyFocusing = focusIds.size > 0;
+  const focused =
+    storyFocusing && entry.displayedId !== null && focusIds.has(entry.displayedId);
+  // 讲解中只给「本段相关事件」挂常驻标签，其余事件点退到背景，不再抢字。
+  const wanted = storyFocusing
+    ? focused
+    : active || (!playing && zoom >= threshold);
 
   if (!wanted) {
     entry.element.classList.remove('atlas-marker--labeled');
@@ -449,6 +456,22 @@ function updateEventLabelVisibility(
 
   entry.element.classList.add('atlas-marker--labeled');
   return rect;
+}
+
+/**
+ * 讲解焦点：本段 eventIds（含一层 relatedIds）对应的事件与主体集合。
+ * 地图用事件集合淡化无关事件，用主体集合淡化无关路线。
+ */
+function storyFocusContext(dataset: AtlasDataset, focusIds: ReadonlySet<string>) {
+  const events: AtlasEvent[] = [];
+  const entityIds = new Set<string>();
+  for (const id of focusIds) {
+    const event = dataset.eventsById.get(id);
+    if (!event) continue;
+    events.push(event);
+    for (const entityId of event.entityIds) entityIds.add(entityId);
+  }
+  return { events, entityIds };
 }
 
 /**
@@ -754,6 +777,7 @@ export function MapCanvas() {
   const currentTime = useAtlasStore((state) => state.currentTime);
   const playing = useAtlasStore((state) => state.playing);
   const scrubbing = useAtlasStore((state) => state.scrubbing);
+  const focusEventIds = useAtlasStore((state) => state.focusEventIds);
   const selectedEventId = useAtlasStore((state) => state.selectedEventId);
   const showTerritories = useAtlasStore((state) => state.showTerritories);
   const showAdminBoundaries = useAtlasStore((state) => state.showAdminBoundaries);
@@ -1480,11 +1504,18 @@ export function MapCanvas() {
     markerEntriesRef.current.clear();
 
     const currentTime = useAtlasStore.getState().currentTime;
+    const storyFocusIds = useAtlasStore.getState().focusEventIds;
+    const storyFocus = storyFocusIds.size > 0
+      ? storyFocusContext(dataset, storyFocusIds)
+      : null;
     const filteredEvents = applyEventFilters(dataset.events, filters).filter((event) =>
       event.entityIds.some((entityId) => activeEntityIds.has(entityId)),
     );
     const clusters = clusterEvents(filteredEvents, zoom);
-    const latest = latestEventAt(filteredEvents, currentTime);
+    // 讲解中「当前事件」取本段焦点里日期最新的一条，而不是全图最新的一条
+    const activeEventId = storyFocus
+      ? latestEventAt(storyFocus.events, currentTime)?.id
+      : latestEventAt(filteredEvents, currentTime)?.id;
 
     // 低缩放按网格聚合为一个圆点；高缩放按精确坐标拆分，让不同地点各有自己的点。
     // 每个圆点只显示当前时间最新的事件，旧事件被同点的新事件覆盖后隐藏。
@@ -1549,7 +1580,14 @@ export function MapCanvas() {
         entityText: '',
         nameText: '',
       };
-      applyEventMarkerState(entry, currentTime, latest?.id, dataset.entitiesById, locale, t);
+      applyEventMarkerState(
+        entry,
+        currentTime,
+        activeEventId,
+        dataset.entitiesById,
+        locale,
+        t,
+      );
       map.add(marker);
       markerEntriesRef.current.set(group.key, entry);
     }
@@ -1565,8 +1603,17 @@ export function MapCanvas() {
       event.entityIds.some((entityId) => activeEntityIds.has(entityId)),
     );
     const latest = latestEventAt(activeEvents, currentTime);
-    const focusEntityIds = new Set(latest?.entityIds ?? []);
-    const focusing = Boolean(latest) && (playing || scrubbing);
+    const storyFocus = focusEventIds.size > 0
+      ? storyFocusContext(dataset, focusEventIds)
+      : null;
+    const focusEntityIds = storyFocus
+      ? storyFocus.entityIds
+      : new Set(latest?.entityIds ?? []);
+    // 讲解中即使音频暂停，也保持「只突出本段相关事件」的状态
+    const focusing = Boolean(storyFocus) || (Boolean(latest) && (playing || scrubbing));
+    const activeEventId = storyFocus
+      ? latestEventAt(storyFocus.events, currentTime)?.id
+      : latest?.id;
 
     for (const [key, entry] of lineEntriesRef.current) {
       const rawProgress = routeProgress(entry.feature, currentTime);
@@ -1715,14 +1762,22 @@ export function MapCanvas() {
     // 事件圆点：先更新当前时间的事件与标签层级，再做屏幕避让。
     // 播放中只保留当前事件的标签，地图回到「线路为主、文字为辅」。
     for (const entry of markerEntriesRef.current.values()) {
-      applyEventMarkerState(entry, currentTime, latest?.id, dataset.entitiesById, locale, t);
+      applyEventMarkerState(
+        entry,
+        currentTime,
+        activeEventId,
+        dataset.entitiesById,
+        locale,
+        t,
+      );
       const displayed = entry.displayedId
         ? dataset.eventsById.get(entry.displayedId)
         : undefined;
-      const muted =
-        focusing &&
-        displayed !== undefined &&
-        !displayed.entityIds.some((entityId) => focusEntityIds.has(entityId));
+      const muted = storyFocus
+        ? displayed !== undefined && !focusEventIds.has(displayed.id)
+        : focusing &&
+          displayed !== undefined &&
+          !displayed.entityIds.some((entityId) => focusEntityIds.has(entityId));
       entry.element.classList.toggle('atlas-marker--muted', muted);
     }
 
@@ -1747,7 +1802,8 @@ export function MapCanvas() {
     if (followedRoute?.head) followedRoute.head.marker.hide();
 
     followPointRef.current = activeMarker?.point ?? null;
-    if (latest && latest.id !== lastCinematicEventRef.current) {
+    // 讲解有自己的镜头 cue，不再用时间轴的关键事件镜头抢焦点
+    if (!storyFocus && latest && latest.id !== lastCinematicEventRef.current) {
       // 关键事件到站时镜头短暂停一下，再继续跟线头
       if ((latest.importance ?? 1) >= 3) {
         cinematicHoldUntilRef.current = performance.now() + 1300;
@@ -1768,7 +1824,8 @@ export function MapCanvas() {
         entry,
         zoom,
         playing || scrubbing,
-        latest?.id,
+        activeEventId,
+        focusEventIds,
         map,
         AMap,
         eventLabelRects,
@@ -1790,6 +1847,11 @@ export function MapCanvas() {
       const label = entry.label;
       const point = entry.labelPoint;
       if (!label) continue;
+      // 退到背景的路线不再挂番号牌，避免无关标签压住本段内容
+      if (entry.muted) {
+        label.hide();
+        continue;
+      }
       const visible =
         zoom >= ROUTE_LABEL_MIN_ZOOM &&
         entry.progress >= ROUTE_LABEL_PROGRESS &&
@@ -1819,7 +1881,7 @@ export function MapCanvas() {
     });
 
     // 当前事件所属线路前置：线、番号牌、线头、据点一起抬高，避免被遮挡
-    const activeEventEntityIds = new Set(latest?.entityIds ?? []);
+    const activeEventEntityIds = focusEntityIds;
     for (const entry of lineEntriesRef.current.values()) {
       applyLineZIndex(entry, activeEventEntityIds.has(entry.feature.properties.entityId));
     }
@@ -1835,7 +1897,7 @@ export function MapCanvas() {
       routeHighlightRef.current.halo.setOptions({ zIndex: 78 + boost });
       routeHighlightRef.current.line.setOptions({ zIndex: 79 + boost });
     }
-  }, [currentTime, dataset, activeEntityIds, filters, ready, showTerritories, showAdminBoundaries, showRegionLabels, selectedRoute, locale, zoom, playing, scrubbing, t]);
+  }, [currentTime, dataset, activeEntityIds, filters, focusEventIds, ready, showTerritories, showAdminBoundaries, showRegionLabels, selectedRoute, locale, zoom, playing, scrubbing, t]);
 
   // 进入「跟随路线」时至少抬到 50°，让行进方向有纵深感；退出时恢复原视角
   useEffect(() => {
