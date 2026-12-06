@@ -18,6 +18,9 @@
 - 现在 main 推送**照常编译验证**，只有 `refs/tags/*` 才上传 artifact，Release 仍从 tag 构建取产物。
 - 两个工作流的 `paths-ignore` 补上 `scripts/**`、`.githooks/**`：工具脚本提交不再触发安装包构建
   （AGENTS.md 第 1 节：`scripts/**` 不进入安装包）。
+- `build-installers.yml` 的 tag 过滤由 `v*-m*` 改为 `v*`：原来只匹配里程碑 tag，
+  `v1.0.X` 推送根本不触发构建，也就没有 Release——与 AGENTS.md 第 1 节“安装包提交打 `v1.0.X`、
+  tag 推送必须生成 GitHub Release”对不上。
 
 ### Notes
 - 已占用的配额不会因此自动释放，旧的 artifact 需要按需清理或提升配额；本次只止血。
