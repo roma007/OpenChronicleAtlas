@@ -37,6 +37,13 @@ jobs:
       EXPO_PUBLIC_AMAP_ANDROID_KEY: ${{ secrets.EXPO_PUBLIC_AMAP_ANDROID_KEY }}
       ANDROID_HOME: /usr/local/lib/android/sdk
       ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+      # Maven Central / Google Maven 对共享 runner 的 IP 会限流（429 Too Many Requests），
+      # 让 Gradle 多点重试与退避，别因为拉依赖被打回。
+      GRADLE_OPTS: >-
+        -Dorg.gradle.internal.repository.max.retries=8
+        -Dorg.gradle.internal.repository.initial.backoff=2000
+        -Dorg.gradle.internal.http.connectionTimeout=120000
+        -Dorg.gradle.internal.http.socketTimeout=120000
     steps:
       - uses: actions/checkout@v4
 

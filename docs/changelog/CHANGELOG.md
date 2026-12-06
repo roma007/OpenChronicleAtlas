@@ -9,6 +9,18 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [工程与文档] 2026-12-06 · Android 构建给 Gradle 加依赖重试，缓解 Maven 429
+
+### Fixed
+- `Build Android` 连续两次在拉依赖时失败：Maven Central 对共享 runner 的 IP 返回
+  `429 Too Many Requests`（`kotlin.jvm.gradle.plugin-2.2.0.jar` 等），不是代码问题。
+- 工作流 job 级 `GRADLE_OPTS` 增加依赖重试与退避（重试 8 次、初始退避 2s、连接/读取超时 120s），
+  以后遇到同样的限流能自行重试。
+
+### Notes
+- 仓库已转 public（2026-12-06），标准 runner 用量为 $0，Actions 的 $0 预算不再拦截任务。
+- 只改 CI 配置，不升代码版本，保持 `1.0.323`。
+
 ## [工程与文档] 2026-12-06 · CI 只在 tag 构建留产物，脚本提交不再触发安装包构建
 
 ### Fixed
