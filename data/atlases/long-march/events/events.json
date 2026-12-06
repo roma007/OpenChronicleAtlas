@@ -3211,7 +3211,9 @@
         "note": "用于核对遵义会议的时间、参会人员与决议内容"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "zunyi-enter-1935-01"
+    ],
     "endDate": "1935-01-17"
   },
   {
@@ -17467,5 +17469,70 @@
       "zhongzhuangpu-1935-02"
     ],
     "importance": 2
+  },
+  {
+    "id": "zunyi-enter-1935-01",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "红军进占遵义",
+      "en": "The Red Army enters Zunyi"
+    },
+    "aliases": [
+      {
+        "zh": "智取遵义",
+        "en": "Taking Zunyi by stratagem"
+      }
+    ],
+    "date": "1935-01-07",
+    "location": {
+      "lng": 106.92,
+      "lat": 27.72,
+      "place": {
+        "zh": "贵州遵义老城",
+        "en": "Zunyi old town, Guizhou"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "行军",
+    "summary": {
+      "zh": "红军渡过乌江后智取遵义，1 月 7 日控制新老两城，为遵义会议的召开创造了条件。",
+      "en": "After crossing the Wu River the Red Army took Zunyi by stratagem, controlling both the new and old towns on 7 January and making the Zunyi meeting possible."
+    },
+    "description": {
+      "zh": "1935 年 1 月 5 日，红一军团第二师第六团从团溪直扑深溪水，拔掉黔军前哨据点；傍晚，第一营营长曾保堂带三个步兵连和军团侦察连化装成黔军，押着俘虏叫开城门。1 月 6 日凌晨，红军其他部队陆续进城；1 月 7 日，红军全面控制遵义新、老两城。1 月 9 日，毛泽东、朱德等随军委纵队入城，遵义群众在丰乐桥夹道迎接。进占遵义为 1 月 15 日至 17 日召开的政治局扩大会议创造了条件。",
+      "en": "On 5 January 1935 the 6th Regiment of the 2nd Division struck from Tuanxi at Shenxishui and destroyed the Guizhou army’s outpost. That evening Zeng Baotang led three infantry companies and the corps reconnaissance company, disguised as Guizhou troops and escorting prisoners, talked the gate open. Other units entered before dawn on 6 January, and by 7 January the Red Army controlled both the new and old towns of Zunyi. On 9 January Mao Zedong, Zhu De and the Central Military Commission column entered the city, welcomed by crowds at Fengle Bridge. The occupation made possible the enlarged Politburo meeting of 15–17 January."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "党的历史上生死攸关的转折点——纪念遵义会议召开90周年",
+        "author": "曲青山（学习时报）",
+        "year": 2025,
+        "url": "http://dangjian.people.com.cn/n1/2025/0113/c117092-40400661.html",
+        "note": "“猴场会议后，红军于1935年1月7日占领遵义。”"
+      },
+      {
+        "title": "中央红军长征在贵州",
+        "author": "中共贵州省委党史研究室",
+        "year": 2026,
+        "url": "https://www.dswxyjy.org.cn/n1/2026/0722/c244516-40765893.html",
+        "note": "“1月6日凌晨，红军其他部队陆续进城。1月7日，红军全面控制了遵义新、老城。”另记 1 月 9 日中央领导入城、丰乐桥迎接。"
+      },
+      {
+        "title": "遵义会议：翻开了新的一页",
+        "author": "中国组织人事报（共产党员网转载）",
+        "year": 2025,
+        "url": "https://www.12371.cn/2025/01/14/ARTI1736811128608387.shtml",
+        "note": "“1月7日，红一军团第二师袭占遵义城。”"
+      }
+    ],
+    "relatedIds": [
+      "zunyi-1935-01",
+      "houchang-1934-12",
+      "wujiang-1935-01"
+    ],
+    "endDate": "1935-01-09"
   }
 ]

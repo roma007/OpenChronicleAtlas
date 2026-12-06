@@ -167,7 +167,10 @@ function eventMentioned(event: AtlasEvent, text: string): boolean {
     if (phrase.length >= 2 && text.includes(phrase)) return true;
     if (longestCommonSubstringLength(phrase, text) >= 2) return true;
   }
-  return false;
+  // 事件名整串出现在字幕里也算命中（“猴场会议”“遵义会议”），
+  // 但要求整串匹配：按“国民党”“第一次”这种前缀匹配会把两次围剿混为一谈。
+  const name = event.name.zh;
+  return name.length >= 3 && text.includes(name);
 }
 
 /** 路线名「安定—安塞」拆成两端地名，两端都出现在字幕里才算这句在说这条线。 */
