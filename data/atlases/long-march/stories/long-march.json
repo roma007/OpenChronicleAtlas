@@ -998,7 +998,8 @@
         {
           "id": "s17",
           "eventIds": [
-            "jiajinshan-1935-06"
+            "jiajinshan-1935-06",
+            "dawei-meeting-1935-06"
           ],
           "atlasTime": "1935-06-12",
           "text": {
@@ -1023,7 +1024,7 @@
           "routeAnimation": {
             "entityId": "central-red-army",
             "startDate": "1935-06-12",
-            "endDate": "1935-06-18"
+            "endDate": "1935-06-15"
           },
           "audio": "audio/s17-yunjian.m4a",
           "pauseAfterMs": 900
@@ -1045,12 +1046,18 @@
               {
                 "atMs": 0,
                 "eventId": "maogong-1935-06",
-                "zoom": 8
+                "zoom": 8,
+                "date": "1935-06-18"
+              },
+              {
+                "atMs": 8400,
+                "date": "1935-06-26"
               },
               {
                 "atMs": 16000,
                 "eventId": "lianghekou-meeting-1935-06",
-                "zoom": 8
+                "zoom": 8,
+                "date": "1935-06-26"
               }
             ]
           },
