@@ -27,7 +27,8 @@
     "check:land": "tsx scripts/check-route-land.ts",
     "check:aigc": "tsx scripts/aigc-labels.ts",
     "apply:aigc": "tsx scripts/aigc-labels.ts --apply",
-    "capture:site": "node scripts/capture-website-screenshots.mjs"
+    "capture:site": "node scripts/capture-website-screenshots.mjs",
+    "check:story": "tsx scripts/audit-story-alignment.ts"
   },
   "devDependencies": {
     "@eslint/js": "^9.15.0",
