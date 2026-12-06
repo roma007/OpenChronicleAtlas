@@ -96,6 +96,7 @@
           "id": "s01c",
           "eventIds": [
             "zhaojin-1934-02",
+            "kmt-first-encirclement-1934-02",
             "sandaochuan-1934-03",
             "xihuachi-1934-04",
             "sanliyuan-1934-05",
@@ -114,6 +115,11 @@
                 "atMs": 0,
                 "eventId": "zhaojin-1934-02",
                 "zoom": 7
+              },
+              {
+                "atMs": 4800,
+                "eventId": "kmt-first-encirclement-1934-02",
+                "zoom": 6
               },
               {
                 "atMs": 12665,
@@ -155,12 +161,13 @@
           "eventIds": [
             "shaanbei-soviet-1935-01",
             "red27-1935-01",
+            "kmt-second-encirclement-1935-02",
             "second-encirclement-1935-02",
             "zhoujiachan-1935-02",
             "xibei-command-1935-05",
             "six-counties-1935-06"
           ],
-          "atlasTime": "1934-11-06",
+          "atlasTime": "1935-01-25",
           "text": {
             "zh": "一九三五年一月，陕北省苏维埃政府在赤源白庙岔成立，马明方任主席；一月底，陕北游击队各支队合编为红二十七军第八十四师。二月起，国民党军对陕甘苏区发动第二次“围剿”，红二十六军、红二十七军并肩作战。二月五日，陕甘边特委和陕北特委在子洲周家硷召开联席会议，成立中共西北工作委员会和西北革命军事委员会，统一两根据地党和红军的领导。五月，西北军委前敌总指挥部成立，刘志丹任总指挥。到六月，红军先后攻克安定、延长、延川、安塞、保安、靖边等县城，陕甘边和陕北两块苏区连成一片。"
           },
@@ -175,6 +182,11 @@
               },
               {
                 "atMs": 12189,
+                "eventId": "kmt-second-encirclement-1935-02",
+                "zoom": 6
+              },
+              {
+                "atMs": 17000,
                 "eventId": "second-encirclement-1935-02",
                 "zoom": 7
               },
@@ -199,13 +211,14 @@
           "pauseAfterMs": 1000,
           "routeAnimation": {
             "entityId": "shaanxi-red-army",
-            "startDate": "1934-11-06",
+            "startDate": "1935-01-25",
             "endDate": "1935-06-30"
           }
         },
         {
           "id": "s01e",
           "eventIds": [
+            "kmt-shaanxi-third-1935-07",
             "third-encirclement-1935-07",
             "yongping-1935-09"
           ],
@@ -219,6 +232,11 @@
             "cues": [
               {
                 "atMs": 0,
+                "eventId": "kmt-shaanxi-third-1935-07",
+                "zoom": 6
+              },
+              {
+                "atMs": 2200,
                 "eventId": "third-encirclement-1935-07",
                 "zoom": 7
               },
