@@ -121,7 +121,9 @@ function stripProvince(place: string): string {
 /** 地名核心词：去掉省名、括号注释与「县城/镇」等后缀。 */
 function corePlace(place: string): string {
   let value = stripProvince(place);
-  value = value.split(/[（(]/)[0] ?? value;
+  // 括号是注释（今地名、代表点、范围说明），整段去掉而不是把后半截地名一起砍掉：
+  // 「四川懋功（今小金）达维镇」要留下「懋功达维镇」，否则字幕说「懋功」「达维」都对不上。
+  value = value.replace(/[（(][^）)]*[）)]/g, '');
   for (const suffix of PLACE_SUFFIXES) {
     if (value.endsWith(suffix)) {
       value = value.slice(0, -suffix.length);
@@ -443,7 +445,9 @@ async function auditStory(
             if (eventIds.some((id) => segment.eventIds.includes(id))) continue;
             // 「延川永坪」已绑定时，不应再因为地名以「延川」开头而报「延川未绑定」。
             const covered = matched.some((event) =>
-              placePhrases(event.location.place.zh).some((place) => place.startsWith(phrase)),
+              placePhrases(event.location.place.zh).some(
+                (place) => place.startsWith(phrase) || phrase.startsWith(place),
+              ),
             );
             if (covered) continue;
             // 「遵义会议决议」里的「遵义」是会议指代，不是要说一个地点。
