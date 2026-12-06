@@ -137,6 +137,11 @@ function placePhrases(place: string): string[] {
   if (core.length >= 2) phrases.add(core);
   const plain = stripProvince(place).split(/[（(]/)[0]?.trim() ?? '';
   if (plain.length >= 2) phrases.add(plain);
+  // 括号里常是真正的地名：「贵州桐梓、遵义交界（娄山关）」「贵州习水青杠坡（土城）」。
+  for (const match of place.matchAll(/[（(]([^）)]{2,12})[）)]/g)) {
+    const inner = match[1]?.trim() ?? '';
+    if (inner.length >= 2 && !/[、，,]/.test(inner)) phrases.add(inner);
+  }
   return [...phrases];
 }
 
@@ -301,6 +306,10 @@ async function auditStory(
   if (storyFiles.length === 0) throw new Error(`${atlasId} 没有讲解故事`);
 
   const gazetteer = buildGazetteer(dataset.events);
+  // 事件名整串：用于把「遵义会议之后」里的「遵义」认成会议指代，而不是漏绑的地点。
+  const eventNames = dataset.events
+    .map((event) => event.name.zh)
+    .filter((name) => name.length >= 3);
   const stats: StoryAudit['stats'] = {
     sentencesWithoutEvent: 0,
     sentencesWithoutToponym: 0,
@@ -437,6 +446,10 @@ async function auditStory(
               placePhrases(event.location.place.zh).some((place) => place.startsWith(phrase)),
             );
             if (covered) continue;
+            // 「遵义会议决议」里的「遵义」是会议指代，不是要说一个地点。
+            if (eventNames.some((name) => name.includes(phrase) && cue.text.includes(name))) {
+              continue;
+            }
             unbound.push(phrase);
           }
           if (unbound.length > 0) {
