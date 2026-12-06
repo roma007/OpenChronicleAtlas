@@ -9,6 +9,20 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [工程与文档] 2026-12-06 · CI 只在 tag 构建留产物，脚本提交不再触发安装包构建
+
+### Fixed
+- `Build installers` / `Build Android` 每次 main 推送都把产物上传成 artifact，30 天保留，
+  把 GitHub Actions 的存储配额占满——v1.0.322 之后的 main 构建因此报
+  `Failed to CreateArtifact: Artifact storage quota has been hit`（编译本身是成功的）。
+- 现在 main 推送**照常编译验证**，只有 `refs/tags/*` 才上传 artifact，Release 仍从 tag 构建取产物。
+- 两个工作流的 `paths-ignore` 补上 `scripts/**`、`.githooks/**`：工具脚本提交不再触发安装包构建
+  （AGENTS.md 第 1 节：`scripts/**` 不进入安装包）。
+
+### Notes
+- 已占用的配额不会因此自动释放，旧的 artifact 需要按需清理或提升配额；本次只止血。
+- 只改 CI 配置，不升代码版本，保持 `1.0.323`。
+
 ## [v1.0.323] 2026-12-06 · 移动端讲解改用 storyClockAt，跟 Web 同一套时钟
 
 ### Fixed

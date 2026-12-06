@@ -10,6 +10,8 @@ on:
       - 'data/**'
       - 'apps/web/**'
       - 'docs/**'
+      - 'scripts/**'
+      - '.githooks/**'
       - '**/*.md'
     tags:
       - 'v*-m*'
@@ -75,6 +77,8 @@ jobs:
         run: cd apps/web && zip -r "$RUNNER_TEMP/atlas-web.zip" dist
 
       - uses: actions/upload-artifact@v4
+        # 只有 tag 构建需要留产物；main 推送照常编译验证，避免占满 artifact 配额
+        if: startsWith(github.ref, 'refs/tags/')
         with:
           name: atlas-web
           path: ${{ runner.temp }}/atlas-web.zip
@@ -131,6 +135,8 @@ jobs:
           tar -czf "$RUNNER_TEMP/atlas-macos-${{ matrix.target }}.app.tar.gz" "史迹时空.app"
 
       - uses: actions/upload-artifact@v4
+        # 只有 tag 构建需要留产物；main 推送照常编译验证，避免占满 artifact 配额
+        if: startsWith(github.ref, 'refs/tags/')
         with:
           name: ${{ matrix.artifact }}
           path: |
@@ -173,6 +179,8 @@ jobs:
         run: pnpm --filter @atlas/desktop exec tauri build --bundles nsis
 
       - uses: actions/upload-artifact@v4
+        # 只有 tag 构建需要留产物；main 推送照常编译验证，避免占满 artifact 配额
+        if: startsWith(github.ref, 'refs/tags/')
         with:
           name: atlas-windows
           path: apps/desktop/src-tauri/target/release/bundle/nsis/*.exe
@@ -288,6 +296,8 @@ jobs:
             -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist"
 
       - uses: actions/upload-artifact@v4
+        # 只有 tag 构建需要留产物；main 推送照常编译验证，避免占满 artifact 配额
+        if: startsWith(github.ref, 'refs/tags/')
         with:
           name: atlas-ios
           path: |
