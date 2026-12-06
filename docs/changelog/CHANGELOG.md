@@ -14,8 +14,9 @@
 ### Fixed
 - `Build Android` 连续两次在拉依赖时失败：Maven Central 对共享 runner 的 IP 返回
   `429 Too Many Requests`（`kotlin.jvm.gradle.plugin-2.2.0.jar` 等），不是代码问题。
-- 工作流 job 级 `GRADLE_OPTS` 增加依赖重试与退避（重试 8 次、初始退避 2s、连接/读取超时 120s），
-  以后遇到同样的限流能自行重试。
+- 工作流 job 级 `GRADLE_OPTS` 增加依赖重试与退避：先按 8 次/2s 起调，实测在 429 上退避太久
+  （每个依赖累计要等 8 分钟以上），已收敛为 **重试 4 次、初始退避 0.5s、超时 60s**——
+  既能扛住短时限流，又不会把一次构建拖到一小时。
 - Android 产物上传条件放宽到 `workflow_dispatch`：手动触发时也保留 APK，方便给已发布的 tag 补包。
 
 ### Notes
