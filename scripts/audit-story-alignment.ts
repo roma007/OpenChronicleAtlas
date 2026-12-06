@@ -1,0 +1,593 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {
+  loadAtlas,
+  storyFileSchema,
+  type AtlasEvent,
+  type DataSource,
+  type StoryFile,
+} from '../packages/shared/src/index.ts';
+
+/**
+ * 讲解字幕 × 地图要素对齐审计。
+ *
+ * 逐段逐句算出「这句话说的时候，地图时钟在哪、图上有哪些要素、要素在屏幕什么位置、
+ * 路线画到几成」，把「说到哪，地图表现到哪」变成可核对的清单。
+ *
+ * 判据（见 docs/plans/2026-12-06-讲解字幕与地图全量对齐计划.md）：
+ *   J1 字幕提到的地名/战斗，本段要有事件
+ *   J2 要素在当前镜头视野内，且不被顶栏、讲解面板、图层面板遮挡
+ *   J3 要素出现时间与句子时间的差 ≤ N 天（月精度事件除外）
+ *   J4 说路线动作时，路线进度 ≥ 45%（番号牌阈值）
+ */
+
+class FsDataSource implements DataSource {
+  async readText(file: string): Promise<string> {
+    return fs.promises.readFile(file, 'utf8');
+  }
+
+  resolve(baseDir: string, relative: string): string {
+    return path.resolve(baseDir, relative);
+  }
+
+  dirname(file: string): string {
+    return path.dirname(file);
+  }
+}
+
+/** 参照桌面端讲解打开时的地图容器与遮挡区（px）。 */
+const VIEW = {
+  width: 1203,
+  height: 811,
+  header: 110,
+  bottomPanel: 210,
+  sidebar: 340,
+};
+
+const ROUTE_LABEL_PROGRESS = 0.45;
+
+const PROVINCES = [
+  '陕西', '甘肃', '宁夏', '贵州', '四川', '云南', '青海', '河南', '湖北', '湖南',
+  '广西', '江西', '福建', '广东', '安徽', '江苏', '浙江', '山东', '山西', '河北',
+  '辽宁', '吉林', '黑龙江', '内蒙古', '新疆', '西藏', '台湾', '北京', '上海',
+  '天津', '重庆',
+];
+
+const PLACE_SUFFIXES = ['县城', '县', '城', '镇', '地区', '市', '村', '渡口'];
+
+interface CliOptions {
+  atlas: string;
+  gapDays: number;
+  strict: boolean;
+  write: boolean;
+  json: boolean;
+}
+
+function printUsage(): void {
+  console.log(`用法：pnpm check:story [选项]
+
+选项：
+  --atlas <id>      专题 id，默认 long-march
+  --gap-days <n>    判定「日期差过大」的天数阈值，默认 3
+  --write           把完整清单写到 docs/research/story-alignment-<日期>.md
+  --strict          J1/J2/J3 有失败时返回非 0（默认只报告）
+  --json            以 JSON 输出
+  -h, --help        显示帮助`);
+}
+
+function parseArgs(argv: string[]): CliOptions {
+  const options: CliOptions = {
+    atlas: 'long-march',
+    gapDays: 3,
+    strict: false,
+    write: false,
+    json: false,
+  };
+  for (let i = 0; i < argv.length; i += 1) {
+    const arg = argv[i];
+    if (arg === '--atlas') {
+      options.atlas = argv[++i] ?? '';
+      if (!options.atlas) throw new Error('--atlas 需要专题 id');
+    } else if (arg === '--gap-days') {
+      const value = Number(argv[++i]);
+      if (!Number.isFinite(value) || value < 0) {
+        throw new Error('--gap-days 需要大于等于 0 的数字');
+      }
+      options.gapDays = value;
+    } else if (arg === '--write') {
+      options.write = true;
+    } else if (arg === '--strict') {
+      options.strict = true;
+    } else if (arg === '--json') {
+      options.json = true;
+    } else if (arg === '-h' || arg === '--help') {
+      printUsage();
+      process.exit(0);
+    } else {
+      throw new Error(`未知参数：${arg}`);
+    }
+  }
+  return options;
+}
+
+function stripProvince(place: string): string {
+  for (const province of PROVINCES) {
+    if (place.startsWith(province)) return place.slice(province.length);
+  }
+  return place;
+}
+
+/** 地名核心词：去掉省名、括号注释与「县城/镇」等后缀。 */
+function corePlace(place: string): string {
+  let value = stripProvince(place);
+  value = value.split(/[（(]/)[0] ?? value;
+  for (const suffix of PLACE_SUFFIXES) {
+    if (value.endsWith(suffix)) {
+      value = value.slice(0, -suffix.length);
+      break;
+    }
+  }
+  return value.trim();
+}
+
+function placePhrases(place: string): string[] {
+  const phrases = new Set<string>();
+  const core = corePlace(place);
+  if (core.length >= 2) phrases.add(core);
+  const plain = stripProvince(place).split(/[（(]/)[0]?.trim() ?? '';
+  if (plain.length >= 2) phrases.add(plain);
+  return [...phrases];
+}
+
+/** 最长公共子串长度：地名「华池南梁」与字幕「在南梁落脚」要能对上「南梁」。 */
+function longestCommonSubstringLength(a: string, b: string): number {
+  if (!a || !b) return 0;
+  let best = 0;
+  let previous = new Array<number>(b.length + 1).fill(0);
+  for (let i = 1; i <= a.length; i += 1) {
+    const current = new Array<number>(b.length + 1).fill(0);
+    for (let j = 1; j <= b.length; j += 1) {
+      if (a[i - 1] === b[j - 1]) {
+        current[j] = previous[j - 1] + 1;
+        if (current[j] > best) best = current[j];
+      }
+    }
+    previous = current;
+  }
+  return best;
+}
+
+/**
+ * 事件是否被这句话点名：只看地名，不看事件名。
+ * 事件名带「第一次/第二次」这类修饰，按名匹配会把两次围剿混为一谈。
+ */
+function eventMentioned(event: AtlasEvent, text: string): boolean {
+  for (const phrase of placePhrases(event.location.place.zh)) {
+    if (phrase.length >= 2 && text.includes(phrase)) return true;
+    if (longestCommonSubstringLength(phrase, text) >= 2) return true;
+  }
+  return false;
+}
+
+/** 路线名「安定—安塞」拆成两端地名，两端都出现在字幕里才算这句在说这条线。 */
+function routePhrases(name: string): string[] {
+  return name
+    .split(/[—–\-→至到]/)
+    .map((part) => part.trim())
+    .filter((part) => part.length >= 2);
+}
+
+interface TimingCue {
+  text: string;
+  startMs: number;
+  endMs: number;
+}
+
+interface TimingFile {
+  durationMs: number | null;
+  cues: TimingCue[];
+}
+
+interface CameraCue {
+  atMs: number;
+  eventId?: string;
+  lng?: number;
+  lat?: number;
+  zoom?: number;
+}
+
+interface SegmentRow {
+  segmentId: string;
+  index: number;
+  text: string;
+  startMs: number;
+  endMs: number;
+  clockStart: string;
+  clockEnd: string;
+  events: string[];
+  /** 最近匹配事件的日期差（正=事件晚于时钟），null 表示没有可比对的日精度事件。 */
+  gapDays: number | null;
+  screen: { lng: number; lat: number; x: number; y: number }[];
+  flags: string[];
+  unbound: string[];
+}
+
+const DAY_MS = 86_400_000;
+
+function daysBetween(from: string, to: string): number {
+  return Math.round((Date.parse(to) - Date.parse(from)) / DAY_MS);
+}
+
+function formatDate(baseDate: string, offsetDays: number): string {
+  return new Date(Date.parse(baseDate) + offsetDays * DAY_MS).toISOString().slice(0, 10);
+}
+
+function pxPerDegree(zoom: number): number {
+  // Web Mercator：世界宽 256 * 2^zoom 像素对应 360°。
+  return (256 * 2 ** zoom) / 360;
+}
+
+function cameraCueAt(cues: CameraCue[], atMs: number): CameraCue | null {
+  let found: CameraCue | null = null;
+  for (const cue of cues) {
+    if (cue.atMs <= atMs) found = cue;
+    else break;
+  }
+  return found;
+}
+
+function routeProgress(
+  feature: { properties: { startDate: string; endDate: string } },
+  clock: string,
+): number {
+  const { startDate, endDate } = feature.properties;
+  if (clock < startDate) return 0;
+  if (clock > endDate) return 1;
+  const total = Math.max(1, daysBetween(startDate, endDate));
+  return daysBetween(startDate, clock) / total;
+}
+
+function loadTiming(file: string): TimingFile {
+  const raw = JSON.parse(fs.readFileSync(file, 'utf8')) as TimingFile;
+  if (!Array.isArray(raw.cues)) throw new Error(`${file} 缺少 cues`);
+  return { durationMs: raw.durationMs, cues: raw.cues };
+}
+
+interface StoryAudit {
+  atlasId: string;
+  segments: number;
+  sentences: number;
+  durationSeconds: number;
+  rows: SegmentRow[];
+  stats: {
+    sentencesWithoutEvent: number;
+    sentencesWithoutToponym: number;
+    unboundMentions: number;
+    outOfView: number;
+    underHeader: number;
+    underPanel: number;
+    underSidebar: number;
+    dateGaps: number;
+    shallowRoutes: number;
+  };
+}
+
+function buildGazetteer(events: AtlasEvent[]): Map<string, string[]> {
+  const gazetteer = new Map<string, string[]>();
+  for (const event of events) {
+    const core = corePlace(event.location.place.zh);
+    if (core.length < 2) continue;
+    const list = gazetteer.get(core) ?? [];
+    list.push(event.id);
+    gazetteer.set(core, list);
+  }
+  return gazetteer;
+}
+
+async function auditStory(
+  atlasId: string,
+  options: CliOptions,
+): Promise<StoryAudit> {
+  const root = path.resolve('data/atlases', atlasId);
+  const dataset = await loadAtlas(path.join(root, 'manifest.json'), {
+    dataSource: new FsDataSource(),
+  });
+
+  const storyDir = path.join(root, 'stories');
+  const storyFiles = fs
+    .readdirSync(storyDir)
+    .filter((file) => file.endsWith('.json'))
+    .sort();
+  if (storyFiles.length === 0) throw new Error(`${atlasId} 没有讲解故事`);
+
+  const gazetteer = buildGazetteer(dataset.events);
+  const stats: StoryAudit['stats'] = {
+    sentencesWithoutEvent: 0,
+    sentencesWithoutToponym: 0,
+    unboundMentions: 0,
+    outOfView: 0,
+    underHeader: 0,
+    underPanel: 0,
+    underSidebar: 0,
+    dateGaps: 0,
+    shallowRoutes: 0,
+  };
+  const rows: SegmentRow[] = [];
+  let sentenceCount = 0;
+  let durationSeconds = 0;
+  let segmentCount = 0;
+
+  for (const file of storyFiles) {
+    const story = storyFileSchema.parse(
+      JSON.parse(fs.readFileSync(path.join(storyDir, file), 'utf8')),
+    ) as StoryFile;
+
+    for (const chapter of story.chapters) {
+      for (const segment of chapter.segments) {
+        segmentCount += 1;
+        const timingPath = path.join(root, segment.audio.replace(/\.[^./]+$/, '.timing.json'));
+        const timing = loadTiming(timingPath);
+        const duration = (timing.durationMs ?? 0) / 1000;
+        durationSeconds += duration;
+
+        const animation = segment.routeAnimation;
+        const clockStart = animation?.startDate ?? segment.atlasTime;
+        const clockEnd = animation?.endDate ?? segment.atlasTime;
+        const clockAt = (ms: number): string => {
+          if (!duration || clockStart === clockEnd) return clockStart;
+          const ratio = Math.min(1, Math.max(0, ms / 1000 / duration));
+          return formatDate(clockStart, Math.round(daysBetween(clockStart, clockEnd) * ratio));
+        };
+
+        const cues = (segment.camera?.cues ?? []) as CameraCue[];
+        const segmentEvents = segment.eventIds
+          .map((id) => dataset.eventsById.get(id))
+          .filter((event): event is AtlasEvent => Boolean(event));
+
+        for (const [index, cue] of timing.cues.entries()) {
+          sentenceCount += 1;
+          const clock = clockAt(cue.startMs);
+          const cameraCue = cameraCueAt(cues, cue.startMs);
+          const anchorEvent = cameraCue?.eventId
+            ? dataset.eventsById.get(cameraCue.eventId)
+            : segmentEvents[0];
+          const center = cameraCue?.lng !== undefined && cameraCue.lat !== undefined
+            ? { lng: cameraCue.lng, lat: cameraCue.lat }
+            : anchorEvent?.location ?? null;
+          const zoom = cameraCue?.zoom ?? segment.camera?.zoom ?? 7;
+
+          const matched = segmentEvents.filter((event) => eventMentioned(event, cue.text));
+          const matchedIds = new Set(matched.map((event) => event.id));
+
+          const screen: SegmentRow['screen'] = [];
+          const flags = new Set<string>();
+          let maxGap: number | null = null;
+
+          if (center) {
+            const perDegree = pxPerDegree(zoom);
+            const perDegreeLat = perDegree / Math.cos((center.lat * Math.PI) / 180);
+            for (const event of matched) {
+              const x = VIEW.width / 2 + (event.location.lng - center.lng) * perDegree;
+              const y = VIEW.height / 2 - (event.location.lat - center.lat) * perDegreeLat;
+              screen.push({ lng: event.location.lng, lat: event.location.lat, x, y });
+              if (x < 0 || x > VIEW.width || y < 0 || y > VIEW.height) {
+                flags.add('出框');
+                stats.outOfView += 1;
+              } else if (y < VIEW.header) {
+                flags.add('压顶栏');
+                stats.underHeader += 1;
+              } else if (y > VIEW.height - VIEW.bottomPanel) {
+                flags.add('压面板');
+                stats.underPanel += 1;
+              } else if (x < VIEW.sidebar) {
+                flags.add('压侧栏');
+                stats.underSidebar += 1;
+              }
+            }
+          }
+
+          // 取「离当前时钟最近的那个事件」的日期差：一句里可能同时提到早晚两件事
+          // （例如「在南梁落脚」既对得上 1933 年落脚，也对得上 1934 年 11 月的苏维埃政府），
+          // 只要有一个要素是准时的，这句就算表现到位；最近的那个都偏差过大才是问题。
+          for (const event of matched) {
+            if (event.extensions?.datePrecision === 'month') continue;
+            const gap = daysBetween(clock, event.date);
+            if (maxGap === null || Math.abs(gap) < Math.abs(maxGap)) maxGap = gap;
+          }
+          if (maxGap !== null && Math.abs(maxGap) > options.gapDays) {
+            flags.add(`日期差${maxGap > 0 ? '+' : ''}${maxGap}天`);
+            stats.dateGaps += 1;
+          }
+
+          // J1 反向检查：字幕提到的地方，本专题有事件，但不在本段 eventIds 里。
+          const unbound: string[] = [];
+          for (const [phrase, eventIds] of gazetteer) {
+            if (phrase.length < 2 || !cue.text.includes(phrase)) continue;
+            if (eventIds.some((id) => matchedIds.has(id))) continue;
+            if (eventIds.some((id) => segment.eventIds.includes(id))) continue;
+            unbound.push(phrase);
+          }
+          if (unbound.length > 0) {
+            flags.add('提到未绑定：' + unbound.join('/'));
+            stats.unboundMentions += unbound.length;
+          }
+
+          if (matched.length === 0) {
+            if (unbound.length > 0) {
+              // 字幕点名的地名在本专题里有事件，却没绑到这一段——真缺口。
+              flags.add('本段无命中事件');
+              stats.sentencesWithoutEvent += 1;
+            } else {
+              // 纯叙述句（“这是长征以来第一个较大的胜利”），没有地名可比，不算缺口。
+              flags.add('无地名句');
+              stats.sentencesWithoutToponym += 1;
+            }
+          }
+
+          // J4：本段动画实体的路线在句子开始时画了不到一半（番号牌还没挂）。
+          if (animation) {
+            const shallow = dataset.routes.filter((feature) => {
+              if (feature.properties.entityId !== animation.entityId) return false;
+              if (feature.properties.startDate > clock) return false;
+              if (feature.properties.endDate < clock) return false;
+              const parts = routePhrases(feature.properties.name.zh);
+              const spoken = parts.length >= 2 && parts.every((part) => cue.text.includes(part));
+              return spoken && routeProgress(feature, clock) < ROUTE_LABEL_PROGRESS;
+            });
+            if (shallow.length > 0) {
+              flags.add(`路线${shallow.length}段<45%`);
+              stats.shallowRoutes += shallow.length;
+            }
+          }
+
+          rows.push({
+            segmentId: segment.id,
+            index: index + 1,
+            text: cue.text,
+            startMs: cue.startMs,
+            endMs: cue.endMs,
+            clockStart: clock,
+            clockEnd: clockAt(cue.endMs),
+            events: matched.map((event) => event.id),
+            gapDays: maxGap,
+            screen,
+            flags: [...flags],
+            unbound,
+          });
+        }
+      }
+    }
+  }
+
+  return {
+    atlasId,
+    segments: segmentCount,
+    sentences: sentenceCount,
+    durationSeconds,
+    rows,
+    stats,
+  };
+}
+
+function formatReport(audit: StoryAudit): string {
+  const lines: string[] = [];
+  lines.push(`# 讲解对齐清单 · ${audit.atlasId}`);
+  lines.push('');
+  lines.push(`- 生成时间：${new Date().toISOString().slice(0, 19).replace('T', ' ')}`);
+  lines.push(`- 规模：${audit.segments} 段 / ${audit.sentences} 句 / ${audit.durationSeconds.toFixed(1)} 秒`);
+  lines.push('');
+  lines.push('## 汇总');
+  lines.push('');
+  lines.push('| 项 | 数量 |');
+  lines.push('| --- | --- |');
+  lines.push(`| 本段无命中事件的句子 | ${audit.stats.sentencesWithoutEvent} |`);
+  lines.push(`| 无地名可映射的叙述句 | ${audit.stats.sentencesWithoutToponym} |`);
+  lines.push(`| 字幕提到但本段未绑定的事件地名 | ${audit.stats.unboundMentions} |`);
+  lines.push(`| 要素出框 | ${audit.stats.outOfView} |`);
+  lines.push(`| 要素压顶栏 | ${audit.stats.underHeader} |`);
+  lines.push(`| 要素压讲解面板 | ${audit.stats.underPanel} |`);
+  lines.push(`| 要素压图层面板 | ${audit.stats.underSidebar} |`);
+  lines.push(`| 日期差超阈值的句子 | ${audit.stats.dateGaps} |`);
+  lines.push(`| 路线进度不足 45% 的段句 | ${audit.stats.shallowRoutes} |`);
+  lines.push('');
+  const untoponym = audit.rows.filter((row) => row.flags.includes('无地名句'));
+  if (untoponym.length > 0) {
+    lines.push('## 无地名可自动匹配的句子（需人工判断）');
+    lines.push('');
+    lines.push('这些句子没有提到本专题能识别的地名，脚本不给结论；要人工确认图上是否有对应要素。');
+    lines.push('');
+    lines.push('| 段 | 句 | 时钟 | 字幕 |');
+    lines.push('| --- | --- | --- | --- |');
+    for (const row of untoponym) {
+      lines.push(
+        `| ${row.segmentId} | ${row.index} | ${row.clockStart} | ${row.text.replace(/\|/g, '｜')} |`,
+      );
+    }
+    lines.push('');
+  }
+  lines.push('## 逐句清单');
+  lines.push('');
+  lines.push('| 段 | 句 | 时间 | 时钟 | 命中事件 | 日期差(最近) | 标记 | 字幕 |');
+  lines.push('| --- | --- | --- | --- | --- | --- | --- | --- |');
+  for (const row of audit.rows) {
+    const seconds = (ms: number) => `${(ms / 1000).toFixed(1)}s`;
+    lines.push(
+      `| ${row.segmentId} | ${row.index} | ${seconds(row.startMs)}–${seconds(row.endMs)} | ` +
+        `${row.clockStart}→${row.clockEnd} | ${row.events.join(', ') || '—'} | ` +
+        `${row.gapDays === null ? '—' : row.gapDays > 0 ? `+${row.gapDays}` : row.gapDays} | ` +
+        `${row.flags.join('；') || '✅'} | ${row.text.replace(/\|/g, '｜')} |`,
+    );
+  }
+  lines.push('');
+  return lines.join('\n');
+}
+
+function printSummary(audit: StoryAudit): void {
+  console.log(`\n== 讲解对齐审计 · ${audit.atlasId} ==`);
+  console.log(
+    `段 ${audit.segments} / 句 ${audit.sentences} / 时长 ${audit.durationSeconds.toFixed(1)}s`,
+  );
+  console.log(`  J1 本段无命中事件的句子：${audit.stats.sentencesWithoutEvent}`);
+  console.log(`  J1 无地名可映射的叙述句：${audit.stats.sentencesWithoutToponym}`);
+  console.log(`  J1 字幕提到但未绑定的地名：${audit.stats.unboundMentions}`);
+  console.log(
+    `  J2 出框 ${audit.stats.outOfView} / 压顶栏 ${audit.stats.underHeader} / ` +
+      `压面板 ${audit.stats.underPanel} / 压侧栏 ${audit.stats.underSidebar}`,
+  );
+  console.log(`  J3 日期差超阈值：${audit.stats.dateGaps}`);
+  console.log(`  J4 路线进度不足 45%：${audit.stats.shallowRoutes}`);
+  console.log('');
+
+  const problemRows = audit.rows.filter((row) =>
+    row.flags.some((flag) => flag !== '无地名句'),
+  );
+  if (problemRows.length > 0) {
+    console.log('需要人工看的问题句：');
+    for (const row of problemRows.slice(0, 40)) {
+      console.log(
+        `  ${row.segmentId} 第${row.index}句 ${row.clockStart} · ` +
+          `${row.flags.join('；')} · ${row.text.slice(0, 28)}`,
+      );
+    }
+    if (problemRows.length > 40) {
+      console.log(`  ……另有 ${problemRows.length - 40} 句，见 --write 报告`);
+    }
+  }
+  console.log('');
+}
+
+async function main(): Promise<void> {
+  const options = parseArgs(process.argv.slice(2));
+  const audit = await auditStory(options.atlas, options);
+
+  if (options.json) {
+    console.log(JSON.stringify(audit, null, 2));
+  } else {
+    printSummary(audit);
+  }
+
+  if (options.write) {
+    const outDir = path.resolve('docs/research');
+    fs.mkdirSync(outDir, { recursive: true });
+    const outFile = path.join(
+      outDir,
+      `story-alignment-${new Date().toISOString().slice(0, 10)}.md`,
+    );
+    fs.writeFileSync(outFile, formatReport(audit), 'utf8');
+    console.log(`已写入 ${path.relative(process.cwd(), outFile)}`);
+  }
+
+  const failed =
+    audit.stats.sentencesWithoutEvent > 0 ||
+    audit.stats.outOfView > 0 ||
+    audit.stats.dateGaps > 0;
+  if (options.strict && failed) {
+    console.error('❌ --strict：存在 J1/J2/J3 失败项');
+    process.exitCode = 1;
+  }
+}
+
+void main().catch((error: unknown) => {
+  console.error(error instanceof Error ? error.message : error);
+  process.exitCode = 1;
+});
