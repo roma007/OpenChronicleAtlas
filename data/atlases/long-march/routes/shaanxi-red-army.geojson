@@ -281,6 +281,176 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.512,
+            37.176
+          ],
+          [
+            109.3207,
+            36.8639
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "shaanxi-red-army",
+        "startDate": "1935-05-10",
+        "endDate": "1935-05-16",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "安定—安塞",
+          "en": "Anding–Ansai"
+        },
+        "description": {
+          "zh": "5 月 10 日红军进驻安定后转向安塞，5 月 16 日至 22 日解放安塞。按攻克先后连接，不代表连续行军。",
+          "en": "After entering Anding on 10 May the Red Army turned to Ansai, which was freed between 16 and 22 May. The line links the places in order of capture and is not a continuous march route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.3207,
+            36.8639
+          ],
+          [
+            108.794,
+            37.5207
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "shaanxi-red-army",
+        "startDate": "1935-05-16",
+        "endDate": "1935-05-28",
+        "order": 8,
+        "segmentType": "advance",
+        "name": {
+          "zh": "安塞—靖边",
+          "en": "Ansai–Jingbian"
+        },
+        "description": {
+          "zh": "安塞解放后红军北上，5 月 28 日攻克靖边县城镇靖。按攻克先后连接，不代表连续行军。",
+          "en": "After Ansai the Red Army moved north and took Zhenjing, the seat of Jingbian county, on 28 May. The line links the places in order of capture and is not a continuous march route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.794,
+            37.5207
+          ],
+          [
+            110.0062,
+            36.5794
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "shaanxi-red-army",
+        "startDate": "1935-05-28",
+        "endDate": "1935-05-30",
+        "order": 9,
+        "segmentType": "advance",
+        "name": {
+          "zh": "靖边—延长",
+          "en": "Jingbian–Yanchang"
+        },
+        "description": {
+          "zh": "攻克靖边后红军回师南下，5 月 30 日解放延长县城。按攻克先后连接，不代表连续行军。",
+          "en": "After Jingbian the Red Army turned south and freed Yanchang county town on 30 May. The line links the places in order of capture and is not a continuous march route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.0062,
+            36.5794
+          ],
+          [
+            110.1842,
+            36.8804
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "shaanxi-red-army",
+        "startDate": "1935-05-30",
+        "endDate": "1935-06-01",
+        "order": 10,
+        "segmentType": "advance",
+        "name": {
+          "zh": "延长—延川",
+          "en": "Yanchang–Yanchuan"
+        },
+        "description": {
+          "zh": "延长解放后红军东向延川，6 月延川县城解放。按攻克先后连接，不代表连续行军。",
+          "en": "After Yanchang the Red Army moved east to Yanchuan, whose county town was freed in June. The line links the places in order of capture and is not a continuous march route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.1842,
+            36.8804
+          ],
+          [
+            108.77,
+            36.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "shaanxi-red-army",
+        "startDate": "1935-06-01",
+        "endDate": "1935-06-30",
+        "order": 11,
+        "segmentType": "advance",
+        "name": {
+          "zh": "延川—保安",
+          "en": "Yanchuan–Bao’an"
+        },
+        "description": {
+          "zh": "延川解放后红军西进，6 月保安守敌不战而逃，红军解放保安县城。保安解放的精确日期待考，路线在 6 月内示意。",
+          "en": "After Yanchuan the Red Army moved west; in June the Bao’an garrison fled without a fight and the Red Army took the county town. The exact date awaits verification, so the line is schematic within June."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
