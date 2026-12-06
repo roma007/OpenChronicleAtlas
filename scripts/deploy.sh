@@ -83,6 +83,13 @@ if [ "$SKIP_CHECKS" = 0 ]; then
   run pnpm -s build:mobile-data --check
   run pnpm -s validate:data
   run pnpm -s check:heads
+  # 讲解对齐审计：只提示，不阻塞。长段的线性时钟还有已登记的例外（见 docs/research 的“不可表现项登记”）。
+  if [ "$DRY" = 1 ]; then
+    echo "[dry-run] pnpm -s check:story"
+  else
+    echo "  -- 讲解对齐（只提示） --"
+    pnpm -s check:story 2>&1 | sed -n '3,12p' | sed 's/^/  /' || true
+  fi
 fi
 
 echo
