@@ -9,6 +9,20 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [v1.0.323] 2026-12-06 · 移动端讲解改用 storyClockAt，跟 Web 同一套时钟
+
+### Fixed
+- 移动端 `StorySheet` 自己按 `start + (end-start)*ratio` 线性算地图时间，忽略了
+  `camera.cues[].date` 这个新字段。结果是：Web 上已经对齐的句子在 App 里仍然错位——
+  永坪、周家硷、两河口、将台堡、六城这些段落依旧差几十天。
+- 两处计算（播放推进、拖动进度条）都改为调用 `storyClockAt(segment, ms, durationMs)`，
+  与 Web 讲解面板、`pnpm check:story` 共用同一个实现。
+
+### Notes
+- 数据本身不需要同步：移动端只读远端 `https://atlas.openapp.asia/data/atlases`，
+  故事与事件改动发布后即时生效；这次要换的是 App 里的时钟代码，所以升 `1.0.323`。
+- Web 的标签避让修复在 `apps/web` 的 `MapCanvas`，移动端地图是另一套实现，不受影响也不需要同步。
+
 ## [Web 更新] 2026-12-06 · 事件标签按实际尺寸避让，长主体名不再互相压住
 
 ### Fixed
