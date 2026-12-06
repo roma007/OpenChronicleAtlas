@@ -7,6 +7,7 @@ import {
   parseDateString,
   resolveLocalized,
   storyCameraCues,
+  storyClockAt,
   storyFileSchema,
   storyTimingPath,
   wgs84ToGcj02,
@@ -407,12 +408,13 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     if (!audio || !current) return;
     setProgress(audio.currentTime);
     updateSubtitle(audio.currentTime * 1000);
-    const animation = current.segment.routeAnimation;
-    if (animation && Number.isFinite(audio.duration) && audio.duration > 0) {
-      const start = parseDateString(animation.startDate);
-      const end = parseDateString(animation.endDate);
-      const ratio = Math.min(1, Math.max(0, audio.currentTime / audio.duration));
-      const next = start + (end - start) * ratio;
+    const clock = storyClockAt(
+      current.segment,
+      audio.currentTime * 1000,
+      audio.duration * 1000,
+    );
+    if (clock) {
+      const next = parseDateString(clock);
       setCurrentTime(next);
       setDisplayTime(next);
     }
@@ -435,11 +437,11 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     audio.currentTime = value;
     setProgress(value);
     updateSubtitle(value * 1000);
-    const animation = current?.segment.routeAnimation;
-    if (animation && Number.isFinite(audio.duration) && audio.duration > 0) {
-      const start = parseDateString(animation.startDate);
-      const end = parseDateString(animation.endDate);
-      const next = start + (end - start) * (value / audio.duration);
+    const clock = current
+      ? storyClockAt(current.segment, value * 1000, audio.duration * 1000)
+      : null;
+    if (clock) {
+      const next = parseDateString(clock);
       setCurrentTime(next);
       setDisplayTime(next);
     }

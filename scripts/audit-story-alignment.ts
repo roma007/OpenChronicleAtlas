@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   loadAtlas,
+  storyClockAt,
   storyFileSchema,
   type AtlasEvent,
   type DataSource,
@@ -218,10 +219,6 @@ function daysBetween(from: string, to: string): number {
   return Math.round((Date.parse(to) - Date.parse(from)) / DAY_MS);
 }
 
-function formatDate(baseDate: string, offsetDays: number): string {
-  return new Date(Date.parse(baseDate) + offsetDays * DAY_MS).toISOString().slice(0, 10);
-}
-
 function pxPerDegree(zoom: number): number {
   // Web Mercator：世界宽 256 * 2^zoom 像素对应 360°。
   return (256 * 2 ** zoom) / 360;
@@ -331,13 +328,8 @@ async function auditStory(
         durationSeconds += duration;
 
         const animation = segment.routeAnimation;
-        const clockStart = animation?.startDate ?? segment.atlasTime;
-        const clockEnd = animation?.endDate ?? segment.atlasTime;
-        const clockAt = (ms: number): string => {
-          if (!duration || clockStart === clockEnd) return clockStart;
-          const ratio = Math.min(1, Math.max(0, ms / 1000 / duration));
-          return formatDate(clockStart, Math.round(daysBetween(clockStart, clockEnd) * ratio));
-        };
+        const clockAt = (ms: number): string =>
+          storyClockAt(segment, ms, duration * 1000) ?? segment.atlasTime;
 
         const cues = (segment.camera?.cues ?? []) as CameraCue[];
         const segmentEvents = segment.eventIds
@@ -347,55 +339,87 @@ async function auditStory(
         for (const [index, cue] of timing.cues.entries()) {
           sentenceCount += 1;
           const clock = clockAt(cue.startMs);
-          const cameraCue = cameraCueAt(cues, cue.startMs);
-          const anchorEvent = cameraCue?.eventId
-            ? dataset.eventsById.get(cameraCue.eventId)
-            : segmentEvents[0];
-          const center = cameraCue?.lng !== undefined && cameraCue.lat !== undefined
-            ? { lng: cameraCue.lng, lat: cameraCue.lat }
-            : anchorEvent?.location ?? null;
-          const zoom = cameraCue?.zoom ?? segment.camera?.zoom ?? 7;
+          const clockEnd = clockAt(cue.endMs);
 
           const matched = segmentEvents.filter((event) => eventMentioned(event, cue.text));
           const matchedIds = new Set(matched.map((event) => event.id));
 
-          const screen: SegmentRow['screen'] = [];
           const flags = new Set<string>();
-          let maxGap: number | null = null;
+          const screen: SegmentRow['screen'] = [];
 
-          if (center) {
+          // J2：一句里镜头可能换好几次（三道川→西华池→三里塬），
+          // 只要在句子播放期间的某个镜头里看得到，就算这句表现到了；
+          // 用句子开始那一刻的画面判定，会把「随后镜头才转过去」误报成遮挡。
+          const samples = [cue.startMs];
+          for (const sampleCue of cues) {
+            if (sampleCue.atMs > cue.startMs && sampleCue.atMs <= cue.endMs) {
+              samples.push(sampleCue.atMs);
+            }
+          }
+          const visibleIds = new Set<string>();
+          const firstPositions = new Map<string, { x: number; y: number }>();
+          for (const sampleMs of samples) {
+            const cameraCue = cameraCueAt(cues, sampleMs);
+            const anchorEvent = cameraCue?.eventId
+              ? dataset.eventsById.get(cameraCue.eventId)
+              : segmentEvents[0];
+            const center = cameraCue?.lng !== undefined && cameraCue.lat !== undefined
+              ? { lng: cameraCue.lng, lat: cameraCue.lat }
+              : anchorEvent?.location ?? null;
+            if (!center) continue;
+            const zoom = cameraCue?.zoom ?? segment.camera?.zoom ?? 7;
             const perDegree = pxPerDegree(zoom);
             const perDegreeLat = perDegree / Math.cos((center.lat * Math.PI) / 180);
             for (const event of matched) {
               const x = VIEW.width / 2 + (event.location.lng - center.lng) * perDegree;
               const y = VIEW.height / 2 - (event.location.lat - center.lat) * perDegreeLat;
-              screen.push({ lng: event.location.lng, lat: event.location.lat, x, y });
-              if (x < 0 || x > VIEW.width || y < 0 || y > VIEW.height) {
-                flags.add('出框');
-                stats.outOfView += 1;
-              } else if (y < VIEW.header) {
-                flags.add('压顶栏');
-                stats.underHeader += 1;
-              } else if (y > VIEW.height - VIEW.bottomPanel) {
-                flags.add('压面板');
-                stats.underPanel += 1;
-              } else if (x < VIEW.sidebar) {
-                flags.add('压侧栏');
-                stats.underSidebar += 1;
+              if (sampleMs === cue.startMs) {
+                firstPositions.set(event.id, { x, y });
+                screen.push({ lng: event.location.lng, lat: event.location.lat, x, y });
               }
+              const inView = x >= 0 && x <= VIEW.width && y >= 0 && y <= VIEW.height;
+              const inSafe =
+                inView &&
+                y >= VIEW.header &&
+                y <= VIEW.height - VIEW.bottomPanel &&
+                x >= VIEW.sidebar;
+              if (inSafe) visibleIds.add(event.id);
+            }
+          }
+          for (const event of matched) {
+            if (visibleIds.has(event.id)) continue;
+            const position = firstPositions.get(event.id);
+            if (!position) continue;
+            if (position.x < 0 || position.x > VIEW.width || position.y < 0 || position.y > VIEW.height) {
+              flags.add('出框');
+              stats.outOfView += 1;
+            } else if (position.y < VIEW.header) {
+              flags.add('压顶栏');
+              stats.underHeader += 1;
+            } else if (position.y > VIEW.height - VIEW.bottomPanel) {
+              flags.add('压面板');
+              stats.underPanel += 1;
+            } else {
+              flags.add('压侧栏');
+              stats.underSidebar += 1;
             }
           }
 
-          // 取「离当前时钟最近的那个事件」的日期差：一句里可能同时提到早晚两件事
-          // （例如「在南梁落脚」既对得上 1933 年落脚，也对得上 1934 年 11 月的苏维埃政府），
-          // 只要有一个要素是准时的，这句就算表现到位；最近的那个都偏差过大才是问题。
+          // J3：取「离本句时钟区间最近的那个事件」。
+          // 句子播放期间时钟会往前走，事件日期落在这段时间里就算准时；
+          // 事件本身有 endDate 的（战役、围剿），时钟落在区间内也算准时。
+          let nearestGap: number | null = null;
           for (const event of matched) {
             if (event.extensions?.datePrecision === 'month') continue;
-            const gap = daysBetween(clock, event.date);
-            if (maxGap === null || Math.abs(gap) < Math.abs(maxGap)) maxGap = gap;
+            const eventStart = event.date;
+            const eventEnd = event.endDate ?? event.date;
+            let gap = 0;
+            if (clockEnd < eventStart) gap = daysBetween(clockEnd, eventStart);
+            else if (clock > eventEnd) gap = -daysBetween(eventEnd, clock);
+            if (nearestGap === null || Math.abs(gap) < Math.abs(nearestGap)) nearestGap = gap;
           }
-          if (maxGap !== null && Math.abs(maxGap) > options.gapDays) {
-            flags.add(`日期差${maxGap > 0 ? '+' : ''}${maxGap}天`);
+          if (nearestGap !== null && Math.abs(nearestGap) > options.gapDays) {
+            flags.add(`日期差${nearestGap > 0 ? '+' : ''}${nearestGap}天`);
             stats.dateGaps += 1;
           }
 
@@ -405,6 +429,11 @@ async function auditStory(
             if (phrase.length < 2 || !cue.text.includes(phrase)) continue;
             if (eventIds.some((id) => matchedIds.has(id))) continue;
             if (eventIds.some((id) => segment.eventIds.includes(id))) continue;
+            // 「延川永坪」已绑定时，不应再因为地名以「延川」开头而报「延川未绑定」。
+            const covered = matched.some((event) =>
+              placePhrases(event.location.place.zh).some((place) => place.startsWith(phrase)),
+            );
+            if (covered) continue;
             unbound.push(phrase);
           }
           if (unbound.length > 0) {
@@ -449,7 +478,7 @@ async function auditStory(
             clockStart: clock,
             clockEnd: clockAt(cue.endMs),
             events: matched.map((event) => event.id),
-            gapDays: maxGap,
+            gapDays: nearestGap,
             screen,
             flags: [...flags],
             unbound,
@@ -535,12 +564,15 @@ function printSummary(audit: StoryAudit): void {
       `压面板 ${audit.stats.underPanel} / 压侧栏 ${audit.stats.underSidebar}`,
   );
   console.log(`  J3 日期差超阈值：${audit.stats.dateGaps}`);
-  console.log(`  J4 路线进度不足 45%：${audit.stats.shallowRoutes}`);
+  console.log(
+    `  J4 路线进度不足 45%：${audit.stats.shallowRoutes}（刚出发时属正常，仅供人工判断）`,
+  );
   console.log('');
 
-  const problemRows = audit.rows.filter((row) =>
-    row.flags.some((flag) => flag !== '无地名句'),
-  );
+  // 「路线进度不足 45%」只在路线刚开始推进时出现，属正常，不进问题清单。
+  const controllable = (flag: string): boolean =>
+    flag !== '无地名句' && !flag.startsWith('路线');
+  const problemRows = audit.rows.filter((row) => row.flags.some(controllable));
   if (problemRows.length > 0) {
     console.log('需要人工看的问题句：');
     for (const row of problemRows.slice(0, 40)) {
