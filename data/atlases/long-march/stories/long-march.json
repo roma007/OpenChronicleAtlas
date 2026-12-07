@@ -14,8 +14,8 @@
     {
       "id": "ch1",
       "title": {
-        "zh": "序章：落脚点",
-        "en": "Prologue: The Destination"
+        "zh": "一、1933—1934：陕甘边的落脚点",
+        "en": "I. 1933–1934: A base at Nanliang"
       },
       "segments": [
         {
@@ -92,28 +92,24 @@
           "routeAnimation": {
             "entityId": "shaanxi-red-army",
             "startDate": "1933-10-18",
-            "endDate": "1933-11-30"
+            "endDate": "1933-11-03"
           }
         },
         {
-          "id": "s01c",
+          "id": "s01c1",
           "eventIds": [
             "nanliang-base-1933-11",
             "zhaojin-1934-02",
-            "kmt-first-encirclement-1934-02",
-            "sandaochuan-1934-03",
-            "xihuachi-1934-04",
-            "sanliyuan-1934-05",
-            "nanliang-committee-1934-02",
-            "nanliang-1934-11"
+            "kmt-first-encirclement-1934-02"
           ],
           "atlasTime": "1933-11-03",
+          "audio": "audio/s01c1-yunjian.m4a",
           "text": {
-            "zh": "包家寨会议后，陕甘边的红军在南梁落脚。一九三四年二月，国民党军调集万余人，分路合击以南梁为中心的陕甘边苏区。红四十二师以部分游击队袭扰牵制，主力转到外线，三月在三道川、蔺家砭、李家梁打掉骑兵旅四个连，四月十一日在西华池歼敌七百余人，五月上旬又在三里塬歼敌两个连，随后北返南梁。经过三十多次战斗，红军挫败了这次“围剿”。二月二十五日，陕甘边区革命委员会在南梁小河沟四合台成立，习仲勋任主席；十一月，陕甘边区苏维埃政府在荔园堡成立。南梁成了陕甘边根据地的中心。"
+            "zh": "包家寨会议后，陕甘边的红军在南梁落脚。一九三四年二月，国民党军调集万余人，分路合击以南梁为中心的陕甘边苏区。"
           },
           "camera": {
             "mode": "event",
-            "zoom": 7,
+            "zoom": 8,
             "cues": [
               {
                 "atMs": 0,
@@ -122,206 +118,86 @@
                 "date": "1933-11-03"
               },
               {
-                "atMs": 4000,
-                "date": "1933-11-20"
-              },
-              {
-                "atMs": 4800,
+                "atMs": 4817,
                 "eventId": "kmt-first-encirclement-1934-02",
                 "zoom": 7,
                 "date": "1934-02-01"
-              },
+              }
+            ]
+          },
+          "pauseAfterMs": 800,
+          "routeAnimation": {
+            "entityId": "shaanxi-red-army",
+            "startDate": "1933-11-03",
+            "endDate": "1934-02-01"
+          }
+        },
+        {
+          "id": "s01c2",
+          "eventIds": [
+            "nanliang-committee-1934-02"
+          ],
+          "atlasTime": "1934-02-25",
+          "audio": "audio/s01c2-yunjian.m4a",
+          "text": {
+            "zh": "二月二十五日，陕甘边区革命委员会在南梁小河沟四合台成立，习仲勋任主席。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
               {
-                "atMs": 12665,
+                "atMs": 0,
+                "eventId": "nanliang-committee-1934-02",
+                "zoom": 8,
+                "date": "1934-02-25"
+              }
+            ]
+          },
+          "pauseAfterMs": 800
+        },
+        {
+          "id": "s01c3",
+          "eventIds": [
+            "sandaochuan-1934-03",
+            "xihuachi-1934-04",
+            "sanliyuan-1934-05",
+            "zhaojin-1934-02"
+          ],
+          "atlasTime": "1934-03-15",
+          "audio": "audio/s01c3-yunjian.m4a",
+          "text": {
+            "zh": "红四十二师以部分游击队袭扰牵制，主力转到外线，三月在三道川、蔺家砭、李家梁打掉骑兵旅四个连，四月十一日在西华池歼敌七百余人，五月上旬又在三里塬歼敌两个连，随后北返南梁。经过三十多次战斗，红军挫败了这次“围剿”。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
                 "eventId": "sandaochuan-1934-03",
                 "zoom": 8,
                 "date": "1934-03-15"
               },
               {
-                "atMs": 19000,
+                "atMs": 8000,
                 "eventId": "xihuachi-1934-04",
                 "zoom": 8,
                 "date": "1934-04-11"
               },
               {
-                "atMs": 26000,
+                "atMs": 15000,
                 "eventId": "sanliyuan-1934-05",
                 "zoom": 8,
                 "date": "1934-05-01"
-              },
-              {
-                "atMs": 36100,
-                "eventId": "nanliang-committee-1934-02",
-                "zoom": 8,
-                "date": "1934-08-05"
-              },
-              {
-                "atMs": 48300,
-                "eventId": "nanliang-1934-11",
-                "zoom": 7,
-                "date": "1934-11-06"
               }
             ]
           },
-          "audio": "audio/s01c-yunjian.m4a",
-          "pauseAfterMs": 1000,
+          "pauseAfterMs": 800,
           "routeAnimation": {
             "entityId": "shaanxi-red-army",
-            "startDate": "1933-11-03",
-            "endDate": "1934-11-06"
-          }
-        },
-        {
-          "id": "s01d",
-          "eventIds": [
-            "shaanbei-soviet-1935-01",
-            "red27-1935-01",
-            "kmt-second-encirclement-1935-02",
-            "second-encirclement-1935-02",
-            "zhoujiachan-1935-02",
-            "xibei-command-1935-05",
-            "anding-1935-05",
-            "ansai-1935-05",
-            "jingbian-1935-05",
-            "yanchang-1935-05",
-            "yanchuan-1935-06",
-            "baoan-1935-06",
-            "six-counties-1935-06"
-          ],
-          "atlasTime": "1935-01-25",
-          "text": {
-            "zh": "一九三五年一月，陕北省苏维埃政府在赤源白庙岔成立，马明方任主席；一月底，陕北游击队各支队合编为红二十七军第八十四师。二月起，国民党军对陕甘苏区发动第二次“围剿”，红二十六军、红二十七军并肩作战。二月五日，陕甘边特委和陕北特委在子洲周家硷召开联席会议，成立中共西北工作委员会和西北革命军事委员会，统一两根据地党和红军的领导。五月，西北军委前敌总指挥部成立，刘志丹任总指挥。五月到六月，红军先后攻克安定、安塞、靖边、延长、延川、保安等六座县城，陕甘边和陕北两块苏区连成一片。"
-          },
-          "camera": {
-            "mode": "event",
-            "zoom": 7,
-            "cues": [
-              {
-                "atMs": 0,
-                "eventId": "shaanbei-soviet-1935-01",
-                "zoom": 7,
-                "date": "1935-01-25"
-              },
-              {
-                "atMs": 12188,
-                "eventId": "kmt-second-encirclement-1935-02",
-                "zoom": 6,
-                "date": "1935-02-01"
-              },
-              {
-                "atMs": 17000,
-                "eventId": "second-encirclement-1935-02",
-                "zoom": 7
-              },
-              {
-                "atMs": 21138,
-                "eventId": "zhoujiachan-1935-02",
-                "zoom": 7,
-                "date": "1935-02-05"
-              },
-              {
-                "atMs": 35298,
-                "eventId": "xibei-command-1935-05",
-                "zoom": 7,
-                "date": "1935-05-01"
-              },
-              {
-                "atMs": 40888,
-                "eventId": "six-counties-1935-06",
-                "zoom": 8.5,
-                "date": "1935-05-26"
-              }
-            ]
-          },
-          "audio": "audio/s01d-yunjian.m4a",
-          "pauseAfterMs": 1000,
-          "routeAnimation": {
-            "entityId": "shaanxi-red-army",
-            "startDate": "1935-01-25",
-            "endDate": "1935-06-30"
-          }
-        },
-        {
-          "id": "s01e",
-          "eventIds": [
-            "kmt-shaanxi-third-1935-07",
-            "third-encirclement-1935-07",
-            "yongping-1935-09"
-          ],
-          "atlasTime": "1935-07-01",
-          "text": {
-            "zh": "一九三五年七月，国民党军对陕甘苏区发动第三次“围剿”。九月十五日，红二十五军到达延川永坪，同陕北红军会合。"
-          },
-          "camera": {
-            "mode": "event",
-            "zoom": 7,
-            "cues": [
-              {
-                "atMs": 0,
-                "eventId": "kmt-shaanxi-third-1935-07",
-                "zoom": 6,
-                "date": "1935-07-01"
-              },
-              {
-                "atMs": 2200,
-                "eventId": "third-encirclement-1935-07",
-                "zoom": 7,
-                "date": "1935-07-01"
-              },
-              {
-                "atMs": 5905,
-                "eventId": "yongping-1935-09",
-                "zoom": 7,
-                "date": "1935-09-15"
-              }
-            ]
-          },
-          "audio": "audio/s01e-yunjian.m4a",
-          "pauseAfterMs": 900,
-          "routeAnimation": {
-            "entityId": "shaanxi-red-army",
-            "startDate": "1935-07-01",
-            "endDate": "1935-09-15"
-          }
-        },
-        {
-          "id": "s01f",
-          "eventIds": [
-            "red15-formed-1935-09",
-            "laoshan-1935-10",
-            "yulinqiao-1935-10"
-          ],
-          "atlasTime": "1935-09-18",
-          "text": {
-            "zh": "九月十八日，红二十五军、红二十六军、红二十七军合编为红十五军团，徐海东任军团长，程子华任政治委员，刘志丹任副军团长兼参谋长。十月一日，红十五军团在甘泉劳山伏击国民党军第一一〇师，歼其主力，击毙师长何立中；十月二十五日，又在榆林桥歼灭第一〇七师一部，俘团长高福源。陕北的落脚点，到这时已经不再是一块分散的游击区，而是一块有主力红军、有统一指挥的根据地。"
-          },
-          "camera": {
-            "mode": "event",
-            "zoom": 7,
-            "cues": [
-              {
-                "atMs": 0,
-                "eventId": "red15-formed-1935-09",
-                "zoom": 7
-              },
-              {
-                "atMs": 14790,
-                "eventId": "laoshan-1935-10",
-                "zoom": 8
-              },
-              {
-                "atMs": 26000,
-                "eventId": "yulinqiao-1935-10",
-                "zoom": 8
-              }
-            ]
-          },
-          "audio": "audio/s01f-yunjian.m4a",
-          "pauseAfterMs": 1200,
-          "routeAnimation": {
-            "entityId": "red-15-army",
-            "startDate": "1935-09-18",
-            "endDate": "1935-10-25"
+            "startDate": "1934-03-01",
+            "endDate": "1934-05-31"
           }
         }
       ]
@@ -329,8 +205,8 @@
     {
       "id": "ch2",
       "title": {
-        "zh": "一、突围",
-        "en": "I. Breaking Out"
+        "zh": "二、1934 秋：突围",
+        "en": "II. Autumn 1934: Breakout"
       },
       "segments": [
         {
@@ -366,6 +242,30 @@
             "startDate": "1934-10-10",
             "endDate": "1934-10-17"
           }
+        },
+        {
+          "id": "s01c4",
+          "eventIds": [
+            "nanliang-1934-11"
+          ],
+          "atlasTime": "1934-11-06",
+          "audio": "audio/s01c4-yunjian.m4a",
+          "text": {
+            "zh": "十一月，陕甘边区苏维埃政府在荔园堡成立。南梁成了陕甘边根据地的中心。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "nanliang-1934-11",
+                "zoom": 7,
+                "date": "1934-11-06"
+              }
+            ]
+          },
+          "pauseAfterMs": 800
         },
         {
           "id": "s03",
@@ -468,7 +368,16 @@
             "startDate": "1934-12-12",
             "endDate": "1934-12-31"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": {
+        "zh": "三、1935 年初：转折",
+        "en": "III. Early 1935: The turning point"
+      },
+      "segments": [
         {
           "id": "s05",
           "eventIds": [
@@ -517,16 +426,7 @@
             "startDate": "1935-01-01",
             "endDate": "1935-01-07"
           }
-        }
-      ]
-    },
-    {
-      "id": "ch3",
-      "title": {
-        "zh": "二、转折",
-        "en": "II. The Turning Point"
-      },
-      "segments": [
+        },
         {
           "id": "s06",
           "eventIds": [
@@ -549,6 +449,44 @@
           },
           "audio": "audio/s06-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s01d1",
+          "eventIds": [
+            "shaanbei-soviet-1935-01",
+            "red27-1935-01",
+            "kmt-second-encirclement-1935-02",
+            "second-encirclement-1935-02"
+          ],
+          "atlasTime": "1935-01-25",
+          "audio": "audio/s01d1-yunjian.m4a",
+          "text": {
+            "zh": "一九三五年一月，陕北省苏维埃政府在赤源白庙岔成立，马明方任主席；一月底，陕北游击队各支队合编为红二十七军第八十四师。二月起，国民党军对陕甘苏区发动第二次“围剿”，红二十六军、红二十七军并肩作战。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "shaanbei-soviet-1935-01",
+                "zoom": 7,
+                "date": "1935-01-25"
+              },
+              {
+                "atMs": 12210,
+                "eventId": "kmt-second-encirclement-1935-02",
+                "zoom": 6,
+                "date": "1935-02-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 800,
+          "routeAnimation": {
+            "entityId": "shaanxi-red-army",
+            "startDate": "1935-01-25",
+            "endDate": "1935-02-01"
+          }
         },
         {
           "id": "s07",
@@ -599,6 +537,30 @@
           },
           "audio": "audio/s07-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s01d2",
+          "eventIds": [
+            "zhoujiachan-1935-02"
+          ],
+          "atlasTime": "1935-02-05",
+          "audio": "audio/s01d2-yunjian.m4a",
+          "text": {
+            "zh": "二月五日，陕甘边特委和陕北特委在子洲周家硷召开联席会议，成立中共西北工作委员会和西北革命军事委员会，统一两根据地党和红军的领导。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "zhoujiachan-1935-02",
+                "zoom": 7,
+                "date": "1935-02-05"
+              }
+            ]
+          },
+          "pauseAfterMs": 800
         },
         {
           "id": "s08",
@@ -757,8 +719,8 @@
     {
       "id": "ch4",
       "title": {
-        "zh": "三、跳出包围",
-        "en": "III. Out of the Encirclement"
+        "zh": "四、1935 年春：跳出包围",
+        "en": "IV. Spring 1935: Out of the ring"
       },
       "segments": [
         {
@@ -846,6 +808,30 @@
           },
           "audio": "audio/s12b-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s01d3a",
+          "eventIds": [
+            "xibei-command-1935-05"
+          ],
+          "atlasTime": "1935-05-01",
+          "audio": "audio/s01d3a-yunjian.m4a",
+          "text": {
+            "zh": "五月，西北军委前敌总指挥部成立，刘志丹任总指挥。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "xibei-command-1935-05",
+                "zoom": 7,
+                "date": "1935-05-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 800
         },
         {
           "id": "s13",
@@ -991,8 +977,8 @@
     {
       "id": "ch5",
       "title": {
-        "zh": "四、雪山草地",
-        "en": "IV. Snow Mountains and Grassland"
+        "zh": "五、1935 年夏秋：雪山草地",
+        "en": "V. Summer–autumn 1935: Snow and marsh"
       },
       "segments": [
         {
@@ -1028,6 +1014,41 @@
           },
           "audio": "audio/s17-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s01d3b",
+          "eventIds": [
+            "anding-1935-05",
+            "ansai-1935-05",
+            "jingbian-1935-05",
+            "yanchang-1935-05",
+            "yanchuan-1935-06",
+            "baoan-1935-06",
+            "six-counties-1935-06"
+          ],
+          "atlasTime": "1935-05-26",
+          "audio": "audio/s01d3b-yunjian.m4a",
+          "text": {
+            "zh": "五月到六月，红军先后攻克安定、安塞、靖边、延长、延川、保安等六座县城，陕甘边和陕北两块苏区连成一片。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8.5,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "six-counties-1935-06",
+                "zoom": 8.5,
+                "date": "1935-05-26"
+              }
+            ]
+          },
+          "pauseAfterMs": 800,
+          "routeAnimation": {
+            "entityId": "shaanxi-red-army",
+            "startDate": "1935-05-26",
+            "endDate": "1935-06-30"
+          }
         },
         {
           "id": "s18",
@@ -1068,6 +1089,31 @@
           },
           "audio": "audio/s18-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s01e1",
+          "eventIds": [
+            "kmt-shaanxi-third-1935-07",
+            "third-encirclement-1935-07"
+          ],
+          "atlasTime": "1935-07-01",
+          "audio": "audio/s01e1-yunjian.m4a",
+          "text": {
+            "zh": "一九三五年七月，国民党军对陕甘苏区发动第三次“围剿”。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 6,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "kmt-shaanxi-third-1935-07",
+                "zoom": 6,
+                "date": "1935-07-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 800
         },
         {
           "id": "s19",
@@ -1116,6 +1162,30 @@
           "pauseAfterMs": 900
         },
         {
+          "id": "s01e2",
+          "eventIds": [
+            "yongping-1935-09"
+          ],
+          "atlasTime": "1935-09-15",
+          "audio": "audio/s01e2-yunjian.m4a",
+          "text": {
+            "zh": "九月十五日，红二十五军到达延川永坪，同陕北红军会合。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "yongping-1935-09",
+                "zoom": 7,
+                "date": "1935-09-15"
+              }
+            ]
+          },
+          "pauseAfterMs": 800
+        },
+        {
           "id": "s20",
           "eventIds": [
             "lazigou-1935-09"
@@ -1143,8 +1213,8 @@
     {
       "id": "ch6",
       "title": {
-        "zh": "五、落脚与会师",
-        "en": "V. Arrival and Meeting"
+        "zh": "六、1935 年秋—1936：落脚与会师",
+        "en": "VI. Autumn 1935–1936: Base and rendezvous"
       },
       "segments": [
         {
@@ -1180,6 +1250,54 @@
           },
           "audio": "audio/s21-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s01f1",
+          "eventIds": [
+            "red15-formed-1935-09"
+          ],
+          "atlasTime": "1935-09-18",
+          "audio": "audio/s01f1-yunjian.m4a",
+          "text": {
+            "zh": "九月十八日，红二十五军、红二十六军、红二十七军合编为红十五军团，徐海东任军团长，程子华任政治委员，刘志丹任副军团长兼参谋长。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "red15-formed-1935-09",
+                "zoom": 7,
+                "date": "1935-09-18"
+              }
+            ]
+          },
+          "pauseAfterMs": 800
+        },
+        {
+          "id": "s01f2",
+          "eventIds": [
+            "laoshan-1935-10"
+          ],
+          "atlasTime": "1935-10-01",
+          "audio": "audio/s01f2-yunjian.m4a",
+          "text": {
+            "zh": "十月一日，红十五军团在甘泉劳山伏击国民党军第一一〇师，歼其主力，击毙师长何立中。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "laoshan-1935-10",
+                "zoom": 8,
+                "date": "1935-10-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 800
         },
         {
           "id": "s22",
@@ -1224,6 +1342,30 @@
           },
           "audio": "audio/s22-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s01f3",
+          "eventIds": [
+            "yulinqiao-1935-10"
+          ],
+          "atlasTime": "1935-10-25",
+          "audio": "audio/s01f3-yunjian.m4a",
+          "text": {
+            "zh": "十月二十五日，又在榆林桥歼灭第一〇七师一部，俘团长高福源。陕北的落脚点，到这时已经不再是一块分散的游击区，而是一块有主力红军、有统一指挥的根据地。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "yulinqiao-1935-10",
+                "zoom": 8,
+                "date": "1935-10-25"
+              }
+            ]
+          },
+          "pauseAfterMs": 800
         },
         {
           "id": "s23a",
