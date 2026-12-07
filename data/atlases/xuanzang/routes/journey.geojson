@@ -643,18 +643,170 @@
           [
             74.6,
             30.93
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0633-02-01",
+        "endDate": "0633-05-01",
+        "order": 16,
+        "segmentType": "advance",
+        "name": {
+          "zh": "迦湿弥罗—至那仆底",
+          "en": "Kashmir–Chinasthana"
+        },
+        "description": {
+          "zh": "633 年 2 月 1 日辞别迦湿弥罗，5 月 1 日至至那仆底。",
+          "en": "Left Kashmir on 1 February 633 and reached Chinasthana on 1 May."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "北印度",
+          "en": "Northern India"
+        },
+        "labelPoint": [
+          76.5,
+          30.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.6,
+            30.93
           ],
+          [
+            75.58,
+            31.33
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0633-05-01",
+        "endDate": "0633-07-01",
+        "order": 108,
+        "segmentType": "advance",
+        "name": {
+          "zh": "至那仆底—阇烂达罗",
+          "en": "Chinasthana–Jalandhara"
+        },
+        "description": {
+          "zh": "5 月 1 日至 7 月 1 日由至那仆底至阇烂达罗。",
+          "en": "Moved from Chinasthana to Jalandhara between 1 May and 1 July."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "北印度",
+          "en": "Northern India"
+        },
+        "labelPoint": [
+          76.5,
+          30.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             75.58,
             31.33
           ],
           [
-            76.82,
-            29.97
-          ],
+            77.67,
+            27.5
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0633-07-01",
+        "endDate": "0633-09-01",
+        "order": 109,
+        "segmentType": "advance",
+        "name": {
+          "zh": "阇烂达罗—秣兔罗",
+          "en": "Jalandhara–Mathura"
+        },
+        "description": {
+          "zh": "7 月 1 日至 9 月 1 日由阇烂达罗至秣兔罗。",
+          "en": "Moved from Jalandhara to Mathura between 1 July and 1 September."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "北印度",
+          "en": "Northern India"
+        },
+        "labelPoint": [
+          76.5,
+          30.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             77.67,
             27.5
+          ],
+          [
+            76.82,
+            29.97
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0633-09-01",
+        "endDate": "0633-10-01",
+        "order": 110,
+        "segmentType": "advance",
+        "name": {
+          "zh": "秣兔罗—萨他泥湿伐罗",
+          "en": "Mathura–Sthaneshvara"
+        },
+        "description": {
+          "zh": "9 月 1 日至 10 月 1 日由秣兔罗至萨他泥湿伐罗。",
+          "en": "Moved from Mathura to Sthaneshvara between 1 September and 1 October."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "北印度",
+          "en": "Northern India"
+        },
+        "labelPoint": [
+          76.5,
+          30.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            76.82,
+            29.97
           ],
           [
             79.9,
@@ -664,17 +816,17 @@
       },
       "properties": {
         "entityId": "xuanzang",
-        "startDate": "0633-02-01",
-        "endDate": "0633-12-31",
-        "order": 16,
+        "startDate": "0633-10-01",
+        "endDate": "0633-11-01",
+        "order": 111,
         "segmentType": "advance",
         "name": {
-          "zh": "迦湿弥罗—磔迦—至那仆底—阇烂达罗—萨他泥湿伐罗—秣兔罗—曲女城",
-          "en": "Kashmir–Sakala–Chinasthana–Jalandhara–Sthaneshvara–Mathura–Kanauj"
+          "zh": "萨他泥湿伐罗—曲女城",
+          "en": "Sthaneshvara–Kanyakubja"
         },
         "description": {
-          "zh": "示意简化路线，据《大唐西域记》《大慈恩寺三藏法师传》编次。",
-          "en": "Illustrative simplified route, sequenced from the Records of the Western Regions and the Biography of the Tripitaka Master."
+          "zh": "10 月 1 日至 11 月 1 日由萨他泥湿伐罗至曲女城。",
+          "en": "Moved from Sthaneshvara to Kanyakubja between 1 October and 1 November."
         },
         "extensions": {
           "precision": "schematic"
@@ -699,8 +851,8 @@
             27
           ],
           [
-            82.0,
-            26.0
+            82,
+            26
           ],
           [
             85.44,
@@ -710,8 +862,8 @@
       },
       "properties": {
         "entityId": "xuanzang",
-        "startDate": "0634-01-01",
-        "endDate": "0634-01-31",
+        "startDate": "0633-12-01",
+        "endDate": "0634-01-01",
         "order": 17,
         "segmentType": "advance",
         "name": {
@@ -745,7 +897,7 @@
             24.7
           ],
           [
-            83.0,
+            83,
             25.3
           ],
           [
@@ -761,7 +913,7 @@
             27.48
           ],
           [
-            83.0,
+            83,
             27.5
           ],
           [
@@ -781,7 +933,7 @@
             25.3
           ],
           [
-            87.0,
+            87,
             25.2
           ],
           [
@@ -818,7 +970,7 @@
           ],
           [
             79.9,
-            27.0
+            27
           ],
           [
             85.44,
@@ -841,14 +993,16 @@
           "en": "Illustrative simplified route sequenced from the Records of the Western Regions and the Biography of the Tripitaka Master: from Nalanda around the eight great sites, east to the coast, south to Dravida, west to Valabhi, and north again through Malava."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
         },
         "label": {
           "zh": "那烂陀·五印度",
           "en": "Nalanda and the Five Indias"
         },
         "labelPoint": [
-          83.0,
+          83,
           26.35
         ]
       }
@@ -869,14 +1023,44 @@
           [
             91.75,
             26.18
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0642-12-10",
+        "endDate": "0643-01-15",
+        "order": 19,
+        "segmentType": "advance",
+        "name": {
+          "zh": "那烂陀—迦摩缕波",
+          "en": "Nalanda–Kamarupa"
+        },
+        "description": {
+          "zh": "642 年 12 月自那烂陀东行，643 年 1 月 15 日到迦摩缕波。",
+          "en": "Left Nalanda in December 642 and reached Kamarupa on 15 January 643."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.75,
+            26.18
           ],
           [
-            88.0,
+            88,
             26.3
           ],
           [
-            82.0,
-            26.0
+            82,
+            26
           ],
           [
             79.9,
@@ -886,17 +1070,17 @@
       },
       "properties": {
         "entityId": "xuanzang",
-        "startDate": "0642-12-10",
+        "startDate": "0643-01-15",
         "endDate": "0643-02-01",
-        "order": 19,
+        "order": 100,
         "segmentType": "advance",
         "name": {
-          "zh": "那烂陀—迦摩缕波—曲女城",
-          "en": "Nalanda–Kamarupa–Kanauj"
+          "zh": "迦摩缕波—曲女城",
+          "en": "Kamarupa–Kanyakubja"
         },
         "description": {
-          "zh": "示意简化路线，据《大唐西域记》《大慈恩寺三藏法师传》编次。",
-          "en": "Illustrative simplified route, sequenced from the Records of the Western Regions and the Biography of the Tripitaka Master."
+          "zh": "由迦摩缕波西行，643 年 2 月 1 日抵曲女城，参加曲女城大会。",
+          "en": "Moved west from Kamarupa and reached Kanyakubja on 1 February 643 for the assembly."
         },
         "extensions": {
           "precision": "schematic"
@@ -951,8 +1135,8 @@
             25.3
           ],
           [
-            77.0,
-            29.0
+            77,
+            29
           ],
           [
             72.83,
@@ -961,7 +1145,67 @@
           [
             72.25,
             33.77
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0643-05-20",
+        "endDate": "0643-08-01",
+        "order": 21,
+        "segmentType": "advance",
+        "name": {
+          "zh": "钵罗耶伽—呾叉始罗—信度河",
+          "en": "Prayaga–Taxila–Indus"
+        },
+        "description": {
+          "zh": "643 年 5 月 20 日启程归国，经呾叉始罗，8 月 1 日在信度河失经。",
+          "en": "Set out for China on 20 May 643, passed Taxila and lost scriptures at the Indus on 1 August."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.25,
+            33.77
           ],
+          [
+            69.2,
+            34.9
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0643-08-01",
+        "endDate": "0643-09-20",
+        "order": 101,
+        "segmentType": "advance",
+        "name": {
+          "zh": "信度河—迦毕试",
+          "en": "Indus–Kapisa"
+        },
+        "description": {
+          "zh": "信度河失经后，9 月 20 日至迦毕试抄经。",
+          "en": "After losing the scriptures at the Indus, reached Kapisa on 20 September to copy texts."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             69.2,
             34.9
@@ -974,17 +1218,17 @@
       },
       "properties": {
         "entityId": "xuanzang",
-        "startDate": "0643-04-01",
-        "endDate": "0643-12-31",
-        "order": 21,
+        "startDate": "0643-09-20",
+        "endDate": "0643-12-01",
+        "order": 102,
         "segmentType": "advance",
         "name": {
-          "zh": "钵罗耶伽—憍赏弥—呾叉始罗—信度河—迦毕试—活国",
-          "en": "Prayaga–Kaushambi–Taxila–Indus–Kapisa–Kunduz"
+          "zh": "迦毕试—活国",
+          "en": "Kapisa–Kunduz"
         },
         "description": {
-          "zh": "示意简化路线，据《大唐西域记》《大慈恩寺三藏法师传》编次。",
-          "en": "Illustrative simplified route, sequenced from the Records of the Western Regions and the Biography of the Tripitaka Master."
+          "zh": "迦毕试抄经后北行，12 月 1 日至活国。",
+          "en": "Moved north after copying texts at Kapisa and reached Kunduz on 1 December."
         },
         "extensions": {
           "precision": "schematic"
@@ -1007,38 +1251,22 @@
           [
             73.6,
             37.45
-          ],
-          [
-            75.23,
-            37.77
-          ],
-          [
-            75.99,
-            39.47
-          ],
-          [
-            77.24,
-            37.85
-          ],
-          [
-            79.92,
-            37.11
           ]
         ]
       },
       "properties": {
         "entityId": "xuanzang",
         "startDate": "0644-01-01",
-        "endDate": "0644-03-31",
+        "endDate": "0644-01-05",
         "order": 22,
         "segmentType": "advance",
         "name": {
-          "zh": "活国—葱岭—朅盘陀—疏勒—斫句迦—于阗",
-          "en": "Kunduz–Pamirs–Tashkurgan–Kashgar–Chakuka–Khotan"
+          "zh": "活国—波谜罗川",
+          "en": "Kunduz–Pamir"
         },
         "description": {
-          "zh": "示意简化路线，据《大唐西域记》《大慈恩寺三藏法师传》编次。",
-          "en": "Illustrative simplified route, sequenced from the Records of the Western Regions and the Biography of the Tripitaka Master."
+          "zh": "644 年 1 月 1 日自活国南下，1 月 5 日至波谜罗川。",
+          "en": "Left Kunduz on 1 January 644 and reached the Pamir on 5 January."
         },
         "extensions": {
           "precision": "schematic"
@@ -1051,6 +1279,210 @@
           73.2,
           37.5
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.6,
+            37.45
+          ],
+          [
+            75.23,
+            37.77
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0644-01-05",
+        "endDate": "0644-01-15",
+        "order": 103,
+        "segmentType": "advance",
+        "name": {
+          "zh": "波谜罗川—朅盘陀",
+          "en": "Pamir–Tashkurgan"
+        },
+        "description": {
+          "zh": "1 月 5 日至 15 日经波谜罗川至朅盘陀。",
+          "en": "Crossed the Pamir to Tashkurgan between 5 and 15 January."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "归途",
+          "en": "Homeward Road"
+        },
+        "labelPoint": [
+          73.2,
+          37.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.23,
+            37.77
+          ],
+          [
+            75.99,
+            39.47
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0644-01-15",
+        "endDate": "0644-02-15",
+        "order": 104,
+        "segmentType": "advance",
+        "name": {
+          "zh": "朅盘陀—疏勒",
+          "en": "Tashkurgan–Kashgar"
+        },
+        "description": {
+          "zh": "1 月 15 日至 2 月 15 日由朅盘陀至疏勒。",
+          "en": "Moved from Tashkurgan to Kashgar between 15 January and 15 February."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "归途",
+          "en": "Homeward Road"
+        },
+        "labelPoint": [
+          73.2,
+          37.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.99,
+            39.47
+          ],
+          [
+            77.24,
+            37.85
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0644-02-15",
+        "endDate": "0644-02-25",
+        "order": 105,
+        "segmentType": "advance",
+        "name": {
+          "zh": "疏勒—斫句迦",
+          "en": "Kashgar–Chakuka"
+        },
+        "description": {
+          "zh": "2 月 15 日至 25 日由疏勒至斫句迦。",
+          "en": "Moved from Kashgar to Chakuka between 15 and 25 February."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "归途",
+          "en": "Homeward Road"
+        },
+        "labelPoint": [
+          73.2,
+          37.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.24,
+            37.85
+          ],
+          [
+            79.92,
+            37.11
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0644-02-25",
+        "endDate": "0644-03-01",
+        "order": 106,
+        "segmentType": "advance",
+        "name": {
+          "zh": "斫句迦—于阗",
+          "en": "Chakuka–Khotan"
+        },
+        "description": {
+          "zh": "2 月 25 日至 3 月 1 日由斫句迦至于阗。",
+          "en": "Moved from Chakuka to Khotan between 25 February and 1 March."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "归途",
+          "en": "Homeward Road"
+        },
+        "labelPoint": [
+          73.2,
+          37.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.92,
+            37.11
+          ],
+          [
+            79.95,
+            37.15
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xuanzang",
+        "startDate": "0644-04-01",
+        "endDate": "0644-06-15",
+        "order": 23,
+        "segmentType": "advance",
+        "name": {
+          "zh": "于阗停留",
+          "en": "Stay at Khotan"
+        },
+        "description": {
+          "zh": "644 年 4—6 月，玄奘在于阗等候太宗敕令；6 月 15 日太宗敕迎。",
+          "en": "Xuanzang stayed at Khotan from April to June 644 awaiting the Tang emperor’s reply; the edict arrived on 15 June."
+        },
+        "extensions": {
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
+        }
       }
     },
     {
@@ -1082,17 +1514,17 @@
       },
       "properties": {
         "entityId": "xuanzang",
-        "startDate": "0644-04-01",
-        "endDate": "0644-10-31",
-        "order": 23,
+        "startDate": "0644-06-15",
+        "endDate": "0644-10-01",
+        "order": 107,
         "segmentType": "advance",
         "name": {
           "zh": "于阗—尼壤—若羌—敦煌",
-          "en": "Khotan–Niya–Charklik–Dunhuang"
+          "en": "Khotan–Niya–Charkhlik–Dunhuang"
         },
         "description": {
-          "zh": "示意简化路线，据《大唐西域记》《大慈恩寺三藏法师传》编次。",
-          "en": "Illustrative simplified route, sequenced from the Records of the Western Regions and the Biography of the Tripitaka Master."
+          "zh": "6 月 15 日接太宗敕迎后东行，经尼壤、若羌，10 月 1 日至敦煌。",
+          "en": "After the imperial edict of 15 June, moved east via Niya and Charkhlik and reached Dunhuang on 1 October."
         },
         "extensions": {
           "precision": "schematic"

@@ -9,7 +9,7 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
-## [v1.0.326] 2026-12-08 · 会员权益模型、atlas-api 骨架与 Web 讲解鉴权
+## [v1.0.328] 2026-12-08 · 会员权益模型、atlas-api 骨架与会员中心
 
 ### Added
 - `packages/shared/src/membership.ts`：会员快照、计划（月/年）、`voice` feature 与有效期判断；
@@ -37,6 +37,24 @@
 - 本批**没有**把 `long-march` 标成 `members`，线上音频仍公开；等 Apple/华为内购与会员页完成后再切数据。
 - 本地 `node:sqlite` 仍会打印 experimental 警告；生产镜像使用 Node 24。
 - `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm --filter @atlas/web build` 全过。
+
+## [数据更新] 2026-12-08 · P3 航行与旅程线清零（郑和、玄奘、徐霞客、西路军）
+
+### Changed
+- 郑和 `voyage-1 #2` 爪哇分䑸拆 3 段：旧港—爪哇（2/1—6/1）、爪哇停留（6/1—7/15，staticUntilEnd）、
+  爪哇—旧港返航（7/15—7/31）；
+- 玄奘 `#18` 五印度巡礼环线改 `staticUntilEnd`；`#16/#19/#21/#22/#23` 按事件锚点拆段，
+  `#17` 出发日改为 633-12-01；
+- 徐霞客太湖、泰山两段结束日改为事件当天；
+- 西路军 `#2` 拆 5 段：高台—西洞堡、西洞堡—倪家营子、倪家营子防御、
+  倪家营子—梨园口、梨园口—石窝。
+
+### Notes
+- `check:route-time`：zheng-he 2→0、xuanzang 32→0、xu-xiake 2→0、xi-lu-jun 2→0；
+- 全项目时间错位 **288 → 250**；路线段 1443 → 1461；
+- `check:heads` / `check:routes` 四专题全绿；`check:land --atlas zheng-he` 0 处待处理；
+- 史料核对：`docs/research/2026-12-08-P3航行与旅程线清零.md`；
+- 纯数据改动，不升代码版本，仍为 `1.0.327`。
 
 ## [数据更新] 2026-12-08 · 抗战 P2-b：anti-japanese-war 时间错位清零
 

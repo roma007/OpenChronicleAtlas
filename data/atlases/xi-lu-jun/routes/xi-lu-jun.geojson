@@ -67,11 +67,137 @@
           [
             100.2,
             38.85
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xi-lu-jun",
+        "startDate": "1937-01-20",
+        "endDate": "1937-01-27",
+        "order": 2,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "高台—西洞堡",
+          "en": "Gaotai–Xidongbao"
+        },
+        "description": {
+          "zh": "1937 年 1 月 20 日高台失守后，西路军余部转向西洞堡，1 月 27 日取得西洞堡大捷。",
+          "en": "After Gaotai fell on 20 January 1937, the remaining West Route Army moved to Xidongbao and won a victory there on 27 January."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.2,
+            38.85
           ],
           [
             100.125,
             39.031
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xi-lu-jun",
+        "startDate": "1937-01-27",
+        "endDate": "1937-01-31",
+        "order": 4,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "西洞堡—倪家营子",
+          "en": "Xidongbao–Nijiayingzi"
+        },
+        "description": {
+          "zh": "西洞堡战斗后，西路军转入倪家营子，1 月 31 日起与马家军激战。",
+          "en": "After Xidongbao the West Route Army moved to Nijiayingzi and fought the Ma clique from 31 January."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.125,
+            39.031
           ],
+          [
+            100.13,
+            39.05
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xi-lu-jun",
+        "startDate": "1937-01-31",
+        "endDate": "1937-02-27",
+        "order": 5,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "倪家营子防御",
+          "en": "Defence at Nijiayingzi"
+        },
+        "description": {
+          "zh": "1937 年 1 月 31 日至 2 月 27 日，西路军在倪家营子坚守近一个月。",
+          "en": "From 31 January to 27 February 1937 the West Route Army held Nijiayingzi for nearly a month."
+        },
+        "extensions": {
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.125,
+            39.031
+          ],
+          [
+            100.13,
+            39.1
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xi-lu-jun",
+        "startDate": "1937-02-27",
+        "endDate": "1937-03-12",
+        "order": 6,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "倪家营子—梨园口",
+          "en": "Nijiayingzi–Liyuankou"
+        },
+        "description": {
+          "zh": "倪家营子突围后，西路军转至梨园口，3 月 12 日进行梨园口战斗。",
+          "en": "After breaking out of Nijiayingzi the West Route Army moved to Liyuankou and fought there on 12 March."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             100.13,
             39.1
@@ -84,17 +210,17 @@
       },
       "properties": {
         "entityId": "xi-lu-jun",
-        "startDate": "1937-01-20",
+        "startDate": "1937-03-12",
         "endDate": "1937-03-14",
-        "order": 2,
+        "order": 7,
         "segmentType": "retreat",
         "name": {
-          "zh": "高台—倪家营子—梨园口—石窝",
-          "en": "Gaotai–Nijia Yingzi–Liyuankou–Shiwo"
+          "zh": "梨园口—石窝",
+          "en": "Liyuankou–Shiwo"
         },
         "description": {
-          "zh": "高台失守后，西路军经西洞堡、龙首堡、倪家营子、三道柳沟、梨园口转入祁连山，在石窝山分兵游击。路线为示意，待按行军日志细化。",
-          "en": "After the fall of Gaotai, the West Route Army moved through Xidongbao, Longshoubao, Nijia Yingzi, Sandaoliugou, and Liyuankou into the Qilian Mountains and dispersed at Shiwo Mountain. The route is schematic and awaits refinement from march logs."
+          "zh": "梨园口战斗后，西路军余部退至石窝，3 月 14 日召开石窝会议。",
+          "en": "After Liyuankou the remnants withdrew to Shiwo, where the Shiwo meeting was held on 14 March."
         },
         "extensions": {
           "precision": "schematic"
