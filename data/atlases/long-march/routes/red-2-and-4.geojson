@@ -467,10 +467,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            104.73,
-            27.12
-          ],
-          [
             104.47,
             25.71
           ],
@@ -481,6 +477,40 @@
           [
             102.644,
             25.66
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-2-army",
+        "startDate": "1936-03-30",
+        "endDate": "1936-04-08",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "盘县—曲靖—普渡河",
+          "en": "Panxian–Qujing–Pudu River"
+        },
+        "description": {
+          "zh": "1936 年 3 月 30 日盘县会议决定北渡金沙江后，红二、红六军团由盘县北上，经曲靖、寻甸，4 月 8 日进至禄劝普渡河。乌蒙山回旋段另见「毕节—野马川—以则河—哲庄坝—黑石头—来宾铺—盘县」。",
+          "en": "After the Panxian meeting of 30 March 1936 decided to cross the Jinsha River northward, the Second and Sixth Army Groups moved north from Panxian via Qujing and Xundian, reaching the Pudu River at Luquan on 8 April. The Wumeng Mountains maneuvering leg is drawn separately."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.644,
+            25.66
+          ],
+          [
+            102.6,
+            25.7
           ],
           [
             101.55,
@@ -502,17 +532,17 @@
       },
       "properties": {
         "entityId": "red-2-army",
-        "startDate": "1936-02-27",
+        "startDate": "1936-04-08",
         "endDate": "1936-04-25",
-        "order": 7,
+        "order": 23,
         "segmentType": "advance",
         "name": {
-          "zh": "乌蒙山—盘县—普渡河—石鼓",
-          "en": "Wumeng Mountains–Panxian–Pudu River–Shigu"
+          "zh": "普渡河—楚雄—宾川—石鼓",
+          "en": "Pudu River–Chuxiong–Binchuan–Shigu"
         },
         "description": {
-          "zh": "红二、红六军团经盘县会议决定北上，经普渡河、六甲进入滇西，在石鼓渡过金沙江。",
-          "en": "After the Panxian meeting decided to move north, the Second and Sixth Army Corps passed the Pudu River and Liujia into western Yunnan and crossed the Jinsha River at Shigu."
+          "zh": "1936 年 4 月 8 日普渡河战斗后，红军转至六甲阻击滇军，随后经楚雄、祥云、宾川、鹤庆西进，4 月 25 日进抵丽江石鼓，渡过金沙江。路线为示意。",
+          "en": "After the Pudu River battle on 8 April 1936, the Red Army blocked the Yunnan troops at Liujia and moved west via Chuxiong, Xiangyun, Binchuan and Heqing, reaching Shigu in Lijiang on 25 April and crossing the Jinsha River. The route is schematic."
         },
         "extensions": {
           "precision": "schematic"

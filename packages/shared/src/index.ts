@@ -8,6 +8,7 @@ export * from './data/version';
 export * from './time/date';
 export * from './timeline';
 export * from './qa/routes';
+export * from './qa/route-time';
 export * from './route-style';
 export * from './territory-style';
 export * from './geo/coordinate';

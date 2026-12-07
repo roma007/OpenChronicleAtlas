@@ -31,6 +31,10 @@
             27.8
           ],
           [
+            108.09,
+            27.42
+          ],
+          [
             108.56,
             27.99
           ]
@@ -47,8 +51,8 @@
           "en": "Suichuan–Muhuang (Red Sixth Army Group westward expedition)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "1934 年 8 月红六军团由遂川突围西征，10 月 7 日在石阡甘溪遭桂军截击，损失惨重，10 月 24 日到达印江木黄与红三军会师。路线为示意，待史料校订。",
+          "en": "In August 1934 the Sixth Army Group broke out westward from Suichuan; on 7 October it was intercepted by Guangxi troops at Ganxi, Shiqian, suffering heavy losses, and on 24 October reached Muhuang, Yinjiang, to join the Third Army. The route is schematic and awaits historical review."
         },
         "extensions": {
           "precision": "schematic"
@@ -119,14 +123,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            105.29,
-            27.3
-          ],
-          [
-            104.73,
-            27.12
-          ],
-          [
             104.47,
             25.71
           ],
@@ -137,6 +133,40 @@
           [
             102.644,
             25.66
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1936-03-30",
+        "endDate": "1936-04-08",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "盘县—曲靖—普渡河（红六军团）",
+          "en": "Panxian–Qujing–Pudu River (Sixth Army Group)"
+        },
+        "description": {
+          "zh": "1936 年 3 月 30 日盘县会议后，红六军团随主力由盘县北上，经曲靖、寻甸，4 月 8 日进至禄劝普渡河。乌蒙山回旋段另见「毕节—野马川—以则河—哲庄坝—黑石头—来宾铺—盘县」。",
+          "en": "After the Panxian meeting of 30 March 1936, the Sixth Army Group moved north from Panxian with the main force via Qujing and Xundian, reaching the Pudu River at Luquan on 8 April. The Wumeng Mountains maneuvering leg is drawn separately."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.644,
+            25.66
+          ],
+          [
+            102.6,
+            25.7
           ],
           [
             101.55,
@@ -158,17 +188,17 @@
       },
       "properties": {
         "entityId": "red-6-army",
-        "startDate": "1936-02-27",
+        "startDate": "1936-04-08",
         "endDate": "1936-04-25",
-        "order": 3,
+        "order": 6,
         "segmentType": "advance",
         "name": {
-          "zh": "毕节—乌蒙山—盘县—普渡河—石鼓（红六军团）",
-          "en": "Bijie–Wumeng Mountains–Panxian–Pudu River–Shigu (Sixth Army Group)"
+          "zh": "普渡河—楚雄—宾川—石鼓（红六军团）",
+          "en": "Pudu River–Chuxiong–Binchuan–Shigu (Sixth Army Group)"
         },
         "description": {
-          "zh": "红六军团随主力撤离毕节，在乌蒙山区回旋，经盘县、普渡河、丽江石鼓渡金沙江。路线为示意，待按行军日志细化。",
-          "en": "The Sixth Army Group withdrew from Bijie with the main force, maneuvered in the Wumeng Mountains, and moved via Panxian and the Pudu River to Shigu in Lijiang for the Jinsha River crossing. The route is schematic and awaits refinement from march logs."
+          "zh": "1936 年 4 月 8 日普渡河战斗后，红六军团随主力转至六甲阻击滇军，随后经楚雄、祥云、宾川、鹤庆西进，4 月 25 日进抵丽江石鼓。路线为示意。",
+          "en": "After the Pudu River battle on 8 April 1936, the Sixth Army Group blocked the Yunnan troops at Liujia with the main force and moved west via Chuxiong, Xiangyun, Binchuan and Heqing, reaching Shigu in Lijiang on 25 April. The route is schematic."
         },
         "extensions": {
           "precision": "schematic"
