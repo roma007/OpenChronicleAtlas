@@ -26,7 +26,8 @@
   会员锁定占位弹层。
 - `apps/web/src/pages/MembershipPage.tsx`：`/membership` 会员中心；开发环境可手机号登录，
   显示会员状态、到期日、权益和月/年计划（内购接入中）。
-- 首页与专题页在 `VITE_MEMBERSHIP_ENABLED=1` 时显示「会员」入口。
+- `apps/mobile/src/screens/MembershipScreen.tsx`：移动端会员中心，接入同一套登录/会员/计划。
+- 首页与专题页在 `VITE_MEMBERSHIP_ENABLED=1` 时显示「会员」入口；移动端首页同理。
 - 会员/故事访问单测：`membership.test.ts`、`story.test.ts`、`atlas-api/src/__tests__/story-access.test.ts`。
 
 ### Changed
@@ -37,6 +38,22 @@
 - 本批**没有**把 `long-march` 标成 `members`，线上音频仍公开；等 Apple/华为内购与会员页完成后再切数据。
 - 本地 `node:sqlite` 仍会打印 experimental 警告；生产镜像使用 Node 24。
 - `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm --filter @atlas/web build` 全过。
+
+## [数据更新] 2026-12-08 · P4-a 大运河、隋唐时间错位清零
+
+### Changed
+- `grand-canal`：`sui-hangou-605`（隋代邗沟）、`sui-canal-611`（隋唐大运河贯通）
+  两个工程节点标 `routeEvent: false`；
+- `sui-tang`：开元盛世、两税法、玄武门之变、贞观之治、武则天称帝、神龙政变、
+  甘露之变、朱温灭唐、隋灭陈、辽东之役 10 个时期/战役级事件标 false；
+  文成公主入藏、唐灭西突厥、归义军收复伊州 3 个年级事件补 `datePrecision: "year"`；
+  10 条战役路线结束日改为事件当天。
+
+### Notes
+- `check:route-time`：grand-canal 2→0、sui-tang 23→0；全项目 **250 → 225**；
+- `check:heads` / `check:routes` 两专题全绿；
+- 史料核对：`docs/research/2026-12-08-P4a大运河与隋唐清零.md`；
+- 纯数据改动，不升代码版本，仍为 `1.0.327`。
 
 ## [数据更新] 2026-12-08 · P3 航行与旅程线清零（郑和、玄奘、徐霞客、西路军）
 

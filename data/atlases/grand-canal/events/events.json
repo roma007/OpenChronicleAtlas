@@ -213,7 +213,10 @@
     "relatedIds": [
       "tang-canal-730"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "tang-canal-730",
@@ -1964,7 +1967,10 @@
     "relatedIds": [
       "tongji-canal-605",
       "jiangnan-canal-610"
-    ]
+    ],
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "atlasId": "grand-canal",
