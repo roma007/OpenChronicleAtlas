@@ -10,8 +10,12 @@ on:
       - 'apps/web/**'
       - 'docs/**'
       - 'scripts/**'
+      - '.github/**'
       - '.githooks/**'
       - '**/*.md'
+    # 安装包 tag 必须产出 APK/AAB（与 build-installers 的 Release 同一批）
+    tags:
+      - 'v*'
 
 permissions:
   contents: read

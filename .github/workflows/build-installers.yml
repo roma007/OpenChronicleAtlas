@@ -11,6 +11,7 @@ on:
       - 'apps/web/**'
       - 'docs/**'
       - 'scripts/**'
+      - '.github/**'
       - '.githooks/**'
       - '**/*.md'
     # 1.0.X 是安装包版本（AGENTS.md 第 1 节），tag 推送必须产出 Release；

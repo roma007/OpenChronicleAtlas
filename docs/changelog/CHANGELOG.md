@@ -9,6 +9,18 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [工程与文档] 2026-12-07 · Android 包跟随 tag 构建，CI 自身改动不再触发安装包流水线
+
+### Fixed
+- `v1.0.324` 的三端安装包里缺 Android：`build-android.yml` 只监听 main 推送，而 main 推送按设计**不上传**
+  产物（只在 tag / 手动触发时留 APK、AAB），于是 tag 出来时根本没有 Android 任务。补 `tags: ['v*']`，
+  以后打 `v1.0.X` 会同时产出 APK/AAB，和 `build-installers` 的 Release 是同一批。
+- 两个安装包工作流的 `paths-ignore` 都加上 `.github/**`：只改 CI 的提交不该再跑一遍 macOS/Windows/Android 构建。
+
+### Notes
+- `v1.0.324` 的 Android 包用 `gh workflow run build-android.yml --ref v1.0.324` 手动补跑后挂到 Release。
+- 只改工作流，不升代码版本，仍为 `1.0.324`。
+
 ## [v1.0.324] 2026-12-07 · 讲解时高亮当前主体，其余部队的路线退成灰线
 
 ### Changed
