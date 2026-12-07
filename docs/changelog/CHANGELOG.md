@@ -44,6 +44,8 @@
 - P2-a 新增的 7 段日军推进线使用了 `401—407`，与 `japanese-invasion` 已有的
   法属印度支那、马来亚、菲律宾、缅甸、香港等航线 order 重号，导致同一实体出现
   两个相同 order 的路线。现改为 `500—506`，`check:heads` / `check:routes` 复检通过。
+- 重新生成 `anti-japanese-war/region-index.json`，给新分段补 `regionIds` / `endpointRegionIds`；
+  `validate:data` 的「路线缺少地区」复检通过。
 - 仅数据修正，不升代码版本，仍为 `1.0.327`。
 
 ## [v1.0.327] 2026-12-08 · 抗战 P2-a：拆分 9 条日军推进线，长期线标 area
