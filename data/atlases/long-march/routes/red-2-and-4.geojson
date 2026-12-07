@@ -71,7 +71,67 @@
           [
             102.489,
             31.49
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1935-06-19",
+        "endDate": "1935-06-26",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "懋功—两河口（红四方面军北上）",
+          "en": "Maogong–Lianghekou (Fourth Front Army northward)"
+        },
+        "description": {
+          "zh": "1935 年 6 月 19 日懋功会师后，红四方面军一部随中央北上，6 月 26 日到两河口。",
+          "en": "After the Maogong link-up on 19 June 1935, part of the Fourth Front Army moved north with the Central Committee and reached Lianghekou on 26 June."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.489,
+            31.49
           ],
+          [
+            102.291,
+            31.869
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1935-06-26",
+        "endDate": "1935-06-29",
+        "order": 10,
+        "segmentType": "advance",
+        "name": {
+          "zh": "两河口—卓克基",
+          "en": "Lianghekou–Zhuokeji"
+        },
+        "description": {
+          "zh": "两河口会议后，红四方面军一部随中央翻越梦笔山，6 月 29 日进占卓克基。",
+          "en": "After the Lianghekou meeting part of the Fourth Front Army crossed Mengbi Mountain with the Central Committee and occupied Zhuokeji on 29 June."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             102.291,
             31.869
@@ -79,7 +139,67 @@
           [
             102.98887,
             32.06539
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1935-06-29",
+        "endDate": "1935-07-10",
+        "order": 11,
+        "segmentType": "advance",
+        "name": {
+          "zh": "卓克基—芦花",
+          "en": "Zhuokeji–Luhua"
+        },
+        "description": {
+          "zh": "红四方面军一部由卓克基北上，7 月中旬进至黑水芦花。",
+          "en": "Part of the Fourth Front Army moved north from Zhuokeji and reached Luhua, Heishui, in mid-July."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.98887,
+            32.06539
           ],
+          [
+            103.063,
+            32.601
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1935-07-22",
+        "endDate": "1935-08-20",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "芦花—毛儿盖",
+          "en": "Luhua–Maoergai"
+        },
+        "description": {
+          "zh": "芦花会议后，红四方面军主力随中央机关北上毛儿盖；8 月混编为左、右两路军，8 月 20 日参加毛儿盖会议。",
+          "en": "After the Luhua meeting the main Fourth Front Army force moved north with the Central Committee to Maoergai; in August it was reorganized into the Left and Right Route Armies and attended the Maoergai meeting on 20 August."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             103.063,
             32.601
@@ -100,17 +220,17 @@
       },
       "properties": {
         "entityId": "red-4-army",
-        "startDate": "1935-06-19",
+        "startDate": "1935-08-21",
         "endDate": "1935-09-14",
-        "order": 2,
+        "order": 13,
         "segmentType": "advance",
         "name": {
-          "zh": "懋功—两河口—卓克基—毛儿盖—班佑—巴西—包座（红四方面军北上）",
-          "en": "Maogong–Lianghekou–Zhuokeji–Maoergai–Banyou–Baxi–Baozuo (Fourth Front Army northward)"
+          "zh": "毛儿盖—班佑—巴西—包座",
+          "en": "Maoergai–Banyou–Baxi–Baozuo"
         },
         "description": {
-          "zh": "1935 年 6 月 19 日懋功会师后，红四方面军一部随中央北上：6 月 26 日两河口会议，6 月底攻占卓克基，7 月中旬进至黑水芦花，下旬抵毛儿盖。8 月混编为左、右两路军后，右路军红 30 军、红 4 军为右翼由洞哑、腊子山入草地，红 1 军为左翼由毛儿盖经曲定桥入草地；8 月 24—27 日先后出草地到班佑、巴西，8 月 29—31 日发起包座战役；9 月上旬右路军在巴西、包座地区休整待命，至 9 月中旬奉命南下。原线把 1936 年甘南—会宁段并入同一条线，现拆分。路线为示意。",
-          "en": "After the Maogong link-up on 19 June 1935 part of the Fourth Front Army moved north with the centre: the Lianghekou meeting on 26 June, Zhuokeji taken at the end of June, Luhua in mid-July and Maoergai later that month. After the two front armies were regrouped into left and right columns in August, the right column’s 30th and 4th Corps entered the grasslands via Dongya and Lazishan while the 1st Corps went via Maoergai; by 24–27 August they reached Banyou and Baxi and on 29–31 August fought the Baozuo battle; in early September the right column rested at Baxi and Baozuo until ordered south in mid-September. The former line merged the 1936 Gannan–Huining leg into the same route and has now been split. The line is schematic."
+          "zh": "8 月 21 日右路军由毛儿盖出发过草地，8 月 24—27 日先后到班佑、巴西，8 月 29—31 日发起包座战役；9 月上旬在巴西、包座地区休整待命。",
+          "en": "On 21 August the Right Route Army left Maoergai across the grasslands, reached Banyou and Baxi on 24–27 August, and fought the Baozuo campaign on 29–31 August; in early September it rested at Baxi and Baozuo."
         },
         "extensions": {
           "precision": "schematic"
@@ -191,6 +311,36 @@
           [
             101.883,
             30.879
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-02-15",
+        "endDate": "1936-02-27",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "名山—宝兴—丹巴（红四方面军西进康北）",
+          "en": "Mingshan–Baoxing–Danba (Fourth Front Army west to Kham)"
+        },
+        "description": {
+          "zh": "1936 年 2 月中旬，红四方面军撤离天全、芦山、宝兴地区，再次翻越夹金山，经达维、懋功、丹巴向西转移。",
+          "en": "In mid-February 1936 the Fourth Front Army withdrew from Tianquan, Lushan and Baoxing, crossed Jiajin Mountain again, and moved west via Dawei, Maogong and Danba."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.883,
+            30.879
           ],
           [
             101.319,
@@ -199,7 +349,67 @@
           [
             101.124,
             30.979
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-02-27",
+        "endDate": "1936-03-15",
+        "order": 14,
+        "segmentType": "advance",
+        "name": {
+          "zh": "丹巴—党岭山—道孚",
+          "en": "Danba–Dangling Mountain–Daofu"
+        },
+        "description": {
+          "zh": "2 月 27—28 日先遣军翻越党岭山夏羌涅阿垭口，3 月 1 日占道孚；方面军总部 3 月 15 日翻越同垭口抵道孚。",
+          "en": "On 27–28 February the advance guard crossed the Xiaqiangniea pass of Dangling Mountain and took Daofu on 1 March; the front army headquarters crossed the same pass and reached Daofu on 15 March."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.124,
+            30.979
           ],
+          [
+            100.675,
+            31.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-03-15",
+        "endDate": "1936-03-15",
+        "order": 15,
+        "segmentType": "advance",
+        "name": {
+          "zh": "道孚—炉霍",
+          "en": "Daofu–Luhuo"
+        },
+        "description": {
+          "zh": "3 月 15 日红四方面军进占炉霍。",
+          "en": "On 15 March the Fourth Front Army occupied Luhuo."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             100.675,
             31.4
@@ -212,17 +422,17 @@
       },
       "properties": {
         "entityId": "red-4-army",
-        "startDate": "1936-02-15",
-        "endDate": "1936-07-05",
-        "order": 4,
+        "startDate": "1936-03-15",
+        "endDate": "1936-07-02",
+        "order": 16,
         "segmentType": "advance",
         "name": {
-          "zh": "名山—宝兴—丹巴—道孚—炉霍—甘孜（红四方面军西进康北）",
-          "en": "Mingshan–Baoxing–Danba–Daofu–Luhuo–Ganzi (Fourth Front Army moves west to Kham)"
+          "zh": "炉霍—甘孜",
+          "en": "Luhuo–Garze"
         },
         "description": {
-          "zh": "红四方面军由天全、芦山、宝兴经懋功、丹巴西进，翻越党岭山夏羌涅阿垭口，经道孚、炉霍进抵甘孜。路线为示意，待按行军日志细化。",
-          "en": "The Fourth Front Army moved west from Tianquan, Lushan, and Baoxing via Maogong and Danba, crossed the Xiaqiangniea Pass of Dangling Mountain, and advanced through Daofu and Luhuo to Garzê. The route is schematic and awaits refinement from march logs."
+          "zh": "红四方面军由炉霍西进甘孜，7 月 2 日与红二、红六军团在甘孜会师。",
+          "en": "The Fourth Front Army moved west from Luhuo to Garze and joined the Second and Sixth Army Groups there on 2 July."
         },
         "extensions": {
           "precision": "schematic"
@@ -423,6 +633,36 @@
           [
             109.55,
             27.45
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-2-army",
+        "startDate": "1935-11-19",
+        "endDate": "1936-01-06",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "桑植—便水",
+          "en": "Sangzhi–Bianshui"
+        },
+        "description": {
+          "zh": "1935 年 11 月 19 日红二、红六军团从桑植出发，经湘中打破国民党军追堵，1936 年 1 月 5—6 日在芷江便水伏击湘军第十六师。",
+          "en": "The Second and Sixth Army Groups left Sangzhi on 19 November 1935, moved through central Hunan, and ambushed the 16th Hunan Division at Bianshui, Zhijiang, on 5–6 January 1936."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.55,
+            27.45
           ],
           [
             108.23,
@@ -431,30 +671,60 @@
           [
             106.15,
             26.9
-          ],
-          [
-            105.29,
-            27.3
-          ],
-          [
-            104.73,
-            27.12
           ]
         ]
       },
       "properties": {
         "entityId": "red-2-army",
-        "startDate": "1935-11-19",
-        "endDate": "1936-02-27",
-        "order": 6,
+        "startDate": "1936-01-06",
+        "endDate": "1936-02-02",
+        "order": 24,
         "segmentType": "advance",
         "name": {
-          "zh": "桑植—便水—石阡—鸭池河—乌蒙山",
-          "en": "Sangzhi–Bianshui–Shiqian–Yachihe–Wumeng Mountains"
+          "zh": "便水—石阡—鸭池河",
+          "en": "Bianshui–Shiqian–Yachihe"
         },
         "description": {
-          "zh": "红二、红六军团从桑植出发，经便水、石阡、鸭池河进入黔西北，再转进乌蒙山。",
-          "en": "The Second and Sixth Army Corps moved from Sangzhi through Bianshui, Shiqian, and Yachihe into northwestern Guizhou, then into the Wumeng Mountains."
+          "zh": "便水战斗后，红军经石阡西进，2 月 2 日奔袭鸭池河渡口，1.8 万余人渡过乌江上游，进占黔西、大定、毕节。",
+          "en": "After Bianshui the Red Army moved west via Shiqian and rushed the Yachihe ferry on 2 February; more than 18,000 troops crossed the upper Wu River and entered Qianxi, Dading and Bijie."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.15,
+            26.9
+          ],
+          [
+            105.51,
+            27.15
+          ],
+          [
+            105.29,
+            27.3
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-2-army",
+        "startDate": "1936-02-02",
+        "endDate": "1936-02-27",
+        "order": 25,
+        "segmentType": "advance",
+        "name": {
+          "zh": "鸭池河—将军山—毕节",
+          "en": "Yachihe–Jiangjunshan–Bijie"
+        },
+        "description": {
+          "zh": "红军渡鸭池河后进占黔西、大定、毕节，2 月 19—26 日在将军山阻击万耀煌纵队，掩护毕节休整；2 月 27 日由毕节转进乌蒙山。",
+          "en": "After crossing the Yachi River the Red Army entered Qianxi, Dading and Bijie; on 19–26 February it blocked Wan Yaohuang’s column at Jiangjunshan to cover the rest at Bijie, then moved into the Wumeng Mountains on 27 February."
         },
         "extensions": {
           "precision": "schematic"
@@ -1327,15 +1597,173 @@
           [
             103.36805,
             33.47688
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-07-05",
+        "endDate": "1936-08-05",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "甘孜—阿坝—包座（红四方面军北上甘南）",
+          "en": "Garze–Aba–Baozuo (Fourth Front Army north to southern Gansu)"
+        },
+        "description": {
+          "zh": "1936 年 7 月上旬红四方面军从甘孜出发，经阿坝、包座，第三次穿越草地，8 月上旬到达班佑、包座和甘南。",
+          "en": "In early July 1936 the Fourth Front Army left Garze via Aba and Baozuo, crossed the grasslands for the third time, and reached Banyou, Baozuo and southern Gansu in early August."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.36805,
+            33.47688
           ],
           [
-            103.22,
-            34.06
+            103.6,
+            34.1
           ],
           [
             104.39,
             34.23
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-08-05",
+        "endDate": "1936-08-10",
+        "order": 17,
+        "segmentType": "advance",
+        "name": {
+          "zh": "包座—腊子口—哈达铺",
+          "en": "Baozuo–Lazikou–Hadapu"
+        },
+        "description": {
+          "zh": "8 月 8—9 日夜袭腊子口，随后进抵哈达铺，发起岷洮西固战役。",
+          "en": "The Red Army took Lazikou by night on 8–9 August and then reached Hadapu, opening the Min–Tao–Xigu campaign."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.39,
+            34.23
           ],
+          [
+            103.59318,
+            34.67271
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-08-10",
+        "endDate": "1936-08-20",
+        "order": 18,
+        "segmentType": "advance",
+        "name": {
+          "zh": "哈达铺—临潭",
+          "en": "Hadapu–Lintan"
+        },
+        "description": {
+          "zh": "8 月中旬红四方面军由哈达铺西进，8 月 20—23 日进行临潭旧城战斗。",
+          "en": "In mid-August the Fourth Front Army moved west from Hadapu and fought at Lintan old town on 20–23 August."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.59318,
+            34.67271
+          ],
+          [
+            104.04,
+            34.43
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-08-20",
+        "endDate": "1936-09-16",
+        "order": 19,
+        "segmentType": "advance",
+        "name": {
+          "zh": "临潭—岷州",
+          "en": "Lintan–Minzhou"
+        },
+        "description": {
+          "zh": "岷洮西固战役期间，红四方面军转战临潭、岷州一带；9 月 16—18 日在岷州召开岷州会议。",
+          "en": "During the Min–Tao–Xigu campaign the Fourth Front Army operated around Lintan and Minzhou; the Minzhou meeting was held on 16–18 September."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.04,
+            34.43
+          ],
+          [
+            103.59318,
+            34.67271
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-09-16",
+        "endDate": "1936-09-27",
+        "order": 20,
+        "segmentType": "advance",
+        "name": {
+          "zh": "岷州—临潭（洮州）",
+          "en": "Minzhou–Lintan (Taozhou)"
+        },
+        "description": {
+          "zh": "岷州会议后，红四方面军一部西进临潭（洮州），9 月 27 日召开洮州会议，重申北上。",
+          "en": "After the Minzhou meeting part of the Fourth Front Army moved west to Lintan (Taozhou), where the Taozhou meeting of 27 September reaffirmed the northward move."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             103.59318,
             34.67271
@@ -1352,17 +1780,17 @@
       },
       "properties": {
         "entityId": "red-4-army",
-        "startDate": "1936-07-05",
+        "startDate": "1936-09-27",
         "endDate": "1936-10-02",
-        "order": 7,
+        "order": 21,
         "segmentType": "advance",
         "name": {
-          "zh": "甘孜—阿坝—包座—腊子口—哈达铺—岷州—临潭—通渭（红四方面军北上甘南）",
-          "en": "Ganzi–Aba–Baozuo–Lazikou–Hadapu–Minxian–Lintan–Tongwei (Fourth Front Army north to southern Gansu)"
+          "zh": "临潭—岷州—通渭（红四方面军北上）",
+          "en": "Lintan–Minzhou–Tongwei (Fourth Front Army northward)"
         },
         "description": {
-          "zh": "1936 年 7 月上旬红二、红四方面军从甘孜出发，经阿坝、包座，第三次穿越草地，8 月上旬到达班佑、包座和甘南；随后发起岷洮西固战役（8 月 5 日—9 月 7 日），9 月上旬先后占领漳县、临潭、渭源、通渭、岷县、陇西、临洮、武山等地。9 月 16—18 日岷州会议后一部西进临潭（洮州），27 日洮州会议决定北上，红四方面军主力北上通渭一带，10 月上旬进入通渭，随后经青江驿、界石铺转往会宁。路线为示意，班佑、哈达铺至岷州间的具体经行只入正文。",
-          "en": "In early July 1936 the Second and Fourth Front Armies set out from Ganzi, passed Aba and Baozuo and crossed the grasslands for the third time, reaching Banyou, Baozuo and southern Gansu in early August. They then fought the Min–Tao–Xigu campaign (5 August–7 September) and in early September took Zhangxian, Lintan, Weiyuan, Tongwei, Minxian, Longxi, Lintao and Wushan. After the Minzhou meeting of 16–18 September part of the force moved west to Lintan (Taozhou), where the Taozhou meeting of 27 September decided to go north; the main force then moved to the Tongwei area in early October and then via Qingjiangyi and Jieshipu towards Huining. The line is schematic; the exact tracks between Banyou, Hadapu and Minxian appear only in the text."
+          "zh": "洮州会议后，红四方面军主力经岷州北上通渭，10 月上旬进入通渭，随后转往会宁。",
+          "en": "After the Taozhou meeting the main Fourth Front Army force moved north via Minzhou to Tongwei in early October and then headed for Huining."
         },
         "extensions": {
           "precision": "schematic"

@@ -161,6 +161,21 @@ describe('checkDatasetRouteTime', () => {
     ).toEqual([]);
   });
 
+  it('月精度事件按 31 天容忍', () => {
+    const route = makeRoute([
+      [0, 0],
+      [0, 1],
+    ]);
+    const event = makeEvent({
+      id: 'month',
+      date: '1935-01-31',
+      location: { lng: 0, lat: 1 },
+      extensions: { datePrecision: 'month' },
+    });
+    // 路线 1 月 11 日到达，事件只写到月，20 天的差在月精度内。
+    expect(checkDatasetRouteTime(makeDataset([route], [event]))).toEqual([]);
+  });
+
   it('路线日期与事件完全不相交时不报', () => {
     const route = makeRoute(
       [

@@ -123,9 +123,12 @@
      ```bash
      pnpm check:heads                # 默认检查 long-march
      pnpm check:heads --atlas <id>   # 改动其它专题时
+     pnpm check:route-time --atlas <id>   # 事件日期 ↔ 路线到达日期
      ```
 
-     必须输出 `0 个无来由端点` 才允许提交。
+     `check:heads` 必须输出 `0 个无来由端点`；`check:route-time` 在 long-march
+     已作为提交钩子硬门槛（`--fail --days 15`），其它专题按
+     `docs/plans/2026-12-08-路线时间一致性排查-plan.md` 分批纳入。
    - 新加事件时同步检查事件锚点：事件正文写到的后续行动、会师、撤离，若已有路线经过，必须让路线接上或补线，不能只在正文里写。
 9. **海路铁律：船不能走大陆。** `segmentType` 为 `naval` 的航线必须走水面，不能是两点直线。
    - 每次改动海运航线后必须运行 `pnpm check:land`（默认查 `zheng-he`，`--atlas <id>` 查其它专题，`--all` 查全部）。

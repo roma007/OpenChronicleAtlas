@@ -87,9 +87,73 @@
             36.4
           ],
           [
+            108.2,
+            36.1
+          ],
+          [
+            108.02,
+            35.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "shaanxi-red-army",
+        "startDate": "1934-03-01",
+        "endDate": "1934-04-11",
+        "order": 2,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "南梁—三道川—西华池（第一次反“围剿”外线）",
+          "en": "Nanliang–Sandaochuan–Xihuachi (first counter-encirclement outer line)"
+        },
+        "description": {
+          "zh": "1934 年 3 月红四十二师主力由南梁北上，直捣三道川，经蔺家砭、李家梁等战斗歼敌 4 个连；4 月 11 日在西华池歼陇东警备第二旅第五团团部及 2 个营。",
+          "en": "In March 1934 the 42nd Division moved north from Nanliang to Sandaochuan, defeating four enemy companies at Linjiabian and Lijialiang, and on 11 April destroyed the headquarters and two battalions of the 5th Regiment at Xihuachi."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             108.02,
             35.82
           ],
+          [
+            108.4765,
+            34.8984
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "shaanxi-red-army",
+        "startDate": "1934-04-11",
+        "endDate": "1934-05-01",
+        "order": 12,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "西华池—三里塬",
+          "en": "Xihuachi–Sanliyuan"
+        },
+        "description": {
+          "zh": "西华池战斗后，红四十二师南下，5 月上旬在淳化三里塬遭遇战中歼陕西游击支队 2 个连。",
+          "en": "After Xihuachi the 42nd Division moved south and in early May destroyed two companies of the Shaanxi guerrilla detachment at Sanliyuan, Chunhua."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             108.4765,
             34.8984
@@ -102,17 +166,17 @@
       },
       "properties": {
         "entityId": "shaanxi-red-army",
-        "startDate": "1934-03-01",
+        "startDate": "1934-05-01",
         "endDate": "1934-05-31",
-        "order": 2,
+        "order": 13,
         "segmentType": "counterattack",
         "name": {
-          "zh": "南梁—西华池—三里塬—南梁（第一次反“围剿”外线）",
-          "en": "Nanliang–Xihuachi–Sanliyuan–Nanliang (exterior lines, first counter-encirclement)"
+          "zh": "三里塬—南梁（回师）",
+          "en": "Sanliyuan–Nanliang (return)"
         },
         "description": {
-          "zh": "1934 年 2 月国民党西安绥署调集万余人分路合击南梁。3 月红四十二师主力由南梁北上，直捣陕西警备骑兵旅第二团后方吴起以南的三道川，经蔺家砭、李家梁等战斗歼其 4 个连；随后折转南下，4 月 11 日在西华池（今合水县城）歼陇东警备第二旅第五团团部及 2 个营 700 余人；5 月上旬在淳化三里塬遭遇战中歼陕西游击支队 2 个连；5 月下旬北返南梁。路线为示意，三道川、蔺家砭、李家梁段未逐点落位；三里塬取今淳化县十里塬镇三里塬村一带代表点。",
-          "en": "In February 1934 the Xi’an garrison headquarters concentrated over 10,000 troops against Nanliang. In March the main force of the 42nd Division moved north to the Sandaochan area south of Wuqi, behind the 2nd Regiment of the Shaanxi Security Cavalry Brigade, destroying four of its companies at Linjiabian and Lijialiang; it then turned south, annihilating the headquarters and two battalions of the 5th Regiment, 2nd Security Brigade, at Xihuachi (today’s Heshui county town) on 11 April, and two companies of the Shaanxi guerrilla detachment at Sanliyuan, Chunhua, in early May, returning north to Nanliang in late May. The line is schematic; the Sandaochan–Linjiabian–Lijialiang leg is not plotted point by point, and Sanliyuan uses the Sanliyuan village area of Shilixiang town, Chunhua."
+          "zh": "5 月下旬红四十二师北返南梁，第一次反“围剿”外线作战结束。",
+          "en": "In late May the 42nd Division returned north to Nanliang, ending the outer-line operations of the first counter-encirclement."
         },
         "extensions": {
           "precision": "schematic"
@@ -169,6 +233,36 @@
           [
             109.6,
             37.15
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "shaanxi-red-army",
+        "startDate": "1934-11-06",
+        "endDate": "1935-01-30",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "南梁—白庙岔",
+          "en": "Nanliang–Baimiaocha"
+        },
+        "description": {
+          "zh": "1934 年 11 月陕甘边区苏维埃政府成立后，陕北红军北上；1935 年 1 月 25—31 日陕北省苏维埃政府成立，1 月 30 日在安定白庙岔将陕北游击队各支队合编为红二十七军第八十四师。",
+          "en": "After the Shaanxi-Gansu border Soviet government was founded in November 1934, the northern Shaanxi Red Army moved north; the northern Shaanxi provincial Soviet was established on 25–31 January 1935, and on 30 January the guerrilla detachments were reorganized into the 84th Division of the 27th Red Army at Baimiaocha, Anding."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.6,
+            37.15
           ],
           [
             110,
@@ -178,17 +272,17 @@
       },
       "properties": {
         "entityId": "shaanxi-red-army",
-        "startDate": "1934-11-06",
+        "startDate": "1935-01-30",
         "endDate": "1935-02-05",
-        "order": 4,
+        "order": 14,
         "segmentType": "advance",
         "name": {
-          "zh": "南梁—白庙岔—周家硷",
-          "en": "Nanliang–Baimiaocha–Zhoujiachan"
+          "zh": "白庙岔—周家硷",
+          "en": "Baimiaocha–Zhoujiajian"
         },
         "description": {
-          "zh": "1934 年 11 月陕甘边区苏维埃政府成立后，陕北红军北上。1935 年 1 月 30 日在安定白庙岔将陕北游击队各支队合编为红二十七军第八十四师；2 月 5 日陕甘边特委与陕北特委在子洲周家硷召开联席会议，成立中共西北工作委员会和西北革命军事委员会，统一两根据地党政军领导。路线为示意。",
-          "en": "After the Shaanxi-Gansu Border Soviet Government was founded in November 1934 the northern Shaanxi Red Army moved north. On 30 January 1935 the northern Shaanxi guerrilla detachments were reorganized at Baimiaocha, Anding, into the 84th Division of the 27th Red Army; on 5 February the border and northern Shaanxi special committees met at Zhoujiachan, Zizhou, creating the Northwest Working Committee and the Northwest Revolutionary Military Commission. The line is schematic."
+          "zh": "2 月 5 日陕甘边特委与陕北特委在子洲周家硷召开联席会议，成立中共西北工作委员会和西北革命军事委员会。",
+          "en": "On 5 February the Shaanxi-Gansu border and northern Shaanxi committees met at Zhoujiajian, Zizhou, and formed the Northwest Working Committee and Northwest Revolutionary Military Commission."
         },
         "extensions": {
           "precision": "schematic"

@@ -9,6 +9,61 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [v1.0.326] 2026-12-08 · 会员权益模型、atlas-api 骨架与 Web 讲解鉴权
+
+### Added
+- `packages/shared/src/membership.ts`：会员快照、计划（月/年）、`voice` feature 与有效期判断；
+  以后新增收费功能只需追加 feature key。
+- `packages/shared/src/story.ts`：故事级 `access: free|members`、段级 `preview`、
+  `isStorySegmentFree` / `isStorySegmentUnlocked`；缺省仍为免费，旧数据不受影响。
+- `services/atlas-api`：零运行时依赖的 Node 服务骨架，含 SQLite（WAL）账号/会话/会员表、
+  开发期手机号登录与后台发会员、`/api/v1/playback` 鉴权、本地媒体短时签名 URL（支持 Range）。
+- `apps/web/src/data/api.ts`、`membership.ts`、`stores/useMembershipStore.ts`：
+  Web/桌面共用 API 客户端与会员状态；`VITE_MEMBERSHIP_ENABLED=1` 时才启用鉴权。
+- `apps/mobile/src/data/membership.ts`、`stores/useMembershipStore.ts`：
+  移动端会员状态与播放地址解析；AsyncStorage 存会话，`EXPO_PUBLIC_MEMBERSHIP_ENABLED=1` 时启用。
+- `apps/web/src/components/story/VoicePaywall.tsx`、`apps/mobile/src/components/story/VoicePaywallSheet.tsx`：
+  会员锁定占位弹层。
+- `apps/web/src/pages/MembershipPage.tsx`：`/membership` 会员中心；开发环境可手机号登录，
+  显示会员状态、到期日、权益和月/年计划（内购接入中）。
+- 首页与专题页在 `VITE_MEMBERSHIP_ENABLED=1` 时显示「会员」入口。
+- 会员/故事访问单测：`membership.test.ts`、`story.test.ts`、`atlas-api/src/__tests__/story-access.test.ts`。
+
+### Changed
+- Web 讲解播放改为可异步取播放地址；会员未接通或未开启 flag 时仍走原公开音频路径。
+- `pnpm-workspace.yaml` 纳入 `services/*`。
+
+### Notes
+- 本批**没有**把 `long-march` 标成 `members`，线上音频仍公开；等 Apple/华为内购与会员页完成后再切数据。
+- 本地 `node:sqlite` 仍会打印 experimental 警告；生产镜像使用 Node 24。
+- `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm --filter @atlas/web build` 全过。
+
+## [v1.0.326] 2026-12-08 · 长征 P1-b：拆分 8 条复合路线，时间错位清零
+
+### Changed
+- 长征专题按事件锚点拆分 8 条「一条线画完多段行动」的复合路线：
+  - 红二 #6 桑植—便水—鸭池河—毕节 → 3 段（桑植—便水、便水—鸭池河、鸭池河—将军山—毕节）；
+  - 中央红军 #28 懋功—毛儿盖 → 4 段（两河口、卓克基、芦花、毛儿盖）；
+  - 红四 #2 懋功—包座 → 5 段（两河口、卓克基、芦花、毛儿盖、包座）；
+  - 红四 #4 名山—甘孜 → 4 段（丹巴、党岭山—道孚、道孚—炉霍、炉霍—甘孜）；
+  - 红四 #7 甘孜—通渭 → 6 段（包座、腊子口—哈达铺、临潭、岷州、洮州、通渭）；
+  - 陕北红军 #2 南梁—西华池—三里塬—南梁 → 3 段；
+  - 陕北红军 #4 南梁—白庙岔—周家硷 → 2 段；
+  - 陕北红军 #5 苏区反“围剿”机动保留示意线（跨 7 个月，串联各作战方向）。
+- `nanliang-base-1933-11` 补 `endDate: 1934-02-25`；`maoergai-battle-1935-07` 与
+  `songpan-campaign-abort-1935-08` 标 `extensions.routeEvent: false`，说明先头部队/驻留会议
+  不是主线行军节点。
+
+### Added
+- `check:route-time` 对 `datePrecision: month/year` 的事件分别按 31/366 天容忍，
+  避免把只写到月/年的事件误判为时间错位；补对应单测。
+- `docs/research/2026-12-08-长征复合路线拆分-P1b.md`。
+
+### Notes
+- `pnpm check:route-time --atlas long-march --days 15`：13 → **0**。
+- 长征路线段 159 → 179，事件数不变（268）；全项目 1416 → 1436 段。
+- 数据版本随 `build:search-index` 重算；本批同时包含共享 QA 模块改动，代码版本升至 `1.0.326`。
+
 ## [v1.0.325] 2026-12-08 · 红二、红六军团普渡河段拆线，新增路线时间一致性检查
 
 ### Fixed

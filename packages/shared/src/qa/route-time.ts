@@ -204,6 +204,13 @@ export function checkDatasetRouteTime(
     if (event.extensions?.routeEvent === false) continue;
     const eventEndDate = event.endDate ?? event.date;
     const point: [number, number] = [event.location.lng, event.location.lat];
+    const precision = event.extensions?.datePrecision;
+    const effectiveToleranceDays =
+      precision === 'year'
+        ? Math.max(toleranceDays, 366)
+        : precision === 'month'
+          ? Math.max(toleranceDays, 31)
+          : toleranceDays;
 
     for (const entityId of event.entityIds) {
       const routes = routesByEntity.get(entityId);
@@ -220,7 +227,7 @@ export function checkDatasetRouteTime(
         if (isRouteTimeExempt(route)) continue;
         // 只考虑日期区间与事件重叠的路线；否则会把同一走廊上另一年的路线
         // 误判成「这条事件走错了时间」。
-        if (!isRouteDateRelevant(route, event, toleranceDays)) continue;
+        if (!isRouteDateRelevant(route, event, effectiveToleranceDays)) continue;
         const approaches = closestRouteApproaches(route, point, thresholdKm);
         for (const approach of approaches) {
           const { gapDays, direction } = dateGap(
@@ -238,7 +245,7 @@ export function checkDatasetRouteTime(
         }
       }
 
-      if (!best || best.gapDays <= toleranceDays) continue;
+      if (!best || best.gapDays <= effectiveToleranceDays) continue;
 
       issues.push({
         atlasId: dataset.manifest.id,
