@@ -618,6 +618,70 @@
     "importance": 2
   },
   {
+    "id": "ganxi-1934-10",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "甘溪遭遇战",
+      "en": "Ganxi ambush"
+    },
+    "aliases": [
+      {
+        "zh": "石阡甘溪战斗",
+        "en": "Battle at Ganxi, Shiqian"
+      }
+    ],
+    "date": "1934-10-07",
+    "location": {
+      "lng": 108.09,
+      "lat": 27.42,
+      "place": {
+        "zh": "贵州石阡甘溪",
+        "en": "Ganxi, Shiqian, Guizhou"
+      }
+    },
+    "entityIds": [
+      "red-6-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "红六军团在石阡甘溪遭桂军截击，部队被截成三段，损失过半。",
+      "en": "The Red Sixth Army Group was cut apart by Guangxi troops at Ganxi, Shiqian, losing more than half its strength."
+    },
+    "description": {
+      "zh": "1934 年 10 月 7 日，红六军团进至贵州石阡甘溪，遭桂军廖磊部截击，行军纵队被截成三段，伤亡严重，由西征出发时的九千七百余人减至不足四千人。余部在任弼时、萧克、王震率领下辗转进入黔东，10 月 24 日在印江木黄与红二军团会师。日期、兵力与部队番号为通行说法，待页码级核对。本坐标为甘溪乡代表点。",
+      "en": "On 7 October 1934 the Red Sixth Army Group reached Ganxi in Shiqian, Guizhou, where Liao Lei’s Guangxi troops cut its marching column into three, inflicting heavy losses: from some 9,700 men at the start of the westward expedition the force fell to fewer than 4,000. The survivors, under Ren Bishi, Xiao Ke and Wang Zhen, made their way into eastern Guizhou and met the Second Army Group at Muhuang, Yinjiang, on 24 October. Dates, strengths and unit designations follow conventional accounts and await page-level verification. The coordinate is a representative point in Ganxi township."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "用于核对红六军团西征与甘溪受挫的时间线"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对甘溪战斗、部队减员与转进黔东的经过"
+      },
+      {
+        "title": "《中国工农红军长征史料丛书》",
+        "author": "中国人民解放军历史资料丛书编审委员会",
+        "year": 2016,
+        "note": "用于核对红六军团与桂军、黔军的行动"
+      }
+    ],
+    "relatedIds": [
+      "red6-breakout-1934-08",
+      "muhuang-1934-10"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
     "id": "ruijin-1934-10",
     "atlasId": "long-march",
     "name": {
@@ -7486,6 +7550,12 @@
         "year": 2016,
         "note": "用于核对伏泉山、墩上、大垭口、千佛山主峰、5 月 14 日总攻土门、15 日占茂县与 22 日蒋令停止进攻",
         "url": "http://dangshi.people.com.cn/n1/2016/0919/c406450-28724537.html"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对红四方面军 5 月西进岷江流域、占领茂县与筹粮迎接近中央红军的经过"
       }
     ],
     "relatedIds": [

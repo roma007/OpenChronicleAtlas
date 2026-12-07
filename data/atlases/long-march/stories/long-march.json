@@ -205,10 +205,46 @@
     {
       "id": "ch2",
       "title": {
-        "zh": "二、1934 秋：突围",
-        "en": "II. Autumn 1934: Breakout"
+        "zh": "二、1934 秋—冬：四路突围",
+        "en": "II. Autumn–winter 1934: Four breakouts"
       },
       "segments": [
+        {
+          "id": "s25",
+          "eventIds": [
+            "red6-breakout-1934-08",
+            "ganxi-1934-10"
+          ],
+          "atlasTime": "1934-08-07",
+          "text": {
+            "zh": "一九三四年八月七日，江西遂川。红六军团九千七百余人从湘赣苏区突围西征，任弼时、萧克、王震率部，为中央红军的战略转移探路。十月七日，部队在贵州石阡甘溪遭桂军截击，纵队被截成三段，损失过半，剩下不到四千人，辗转进入黔东。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "red6-breakout-1934-08",
+                "zoom": 7,
+                "date": "1934-08-07"
+              },
+              {
+                "atMs": 14889,
+                "eventId": "ganxi-1934-10",
+                "zoom": 8,
+                "date": "1934-10-07"
+              }
+            ]
+          },
+          "audio": "audio/s25-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-6-army",
+            "startDate": "1934-08-07",
+            "endDate": "1934-10-07"
+          }
+        },
         {
           "id": "s02",
           "eventIds": [
@@ -244,6 +280,30 @@
           }
         },
         {
+          "id": "s26",
+          "eventIds": [
+            "muhuang-1934-10"
+          ],
+          "atlasTime": "1934-10-24",
+          "text": {
+            "zh": "十月二十四日，贵州印江木黄。红六军团与贺龙、关向应率领的红二军团会师。两支红军从此并肩作战，国民党军对湘鄂川黔的“围剿”就此开始。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "muhuang-1934-10",
+                "zoom": 8,
+                "date": "1934-10-24"
+              }
+            ]
+          },
+          "audio": "audio/s26-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
+        {
           "id": "s01c4",
           "eventIds": [
             "nanliang-1934-11"
@@ -266,6 +326,77 @@
             ]
           },
           "pauseAfterMs": 800
+        },
+        {
+          "id": "s27",
+          "eventIds": [
+            "shiwangping-1934-11"
+          ],
+          "atlasTime": "1934-11-07",
+          "text": {
+            "zh": "十一月，红二、六军团向湘西进军。十一月十六日，在永顺龙家寨十万坪伏击国民党军陈渠珍部，歼其两个旅大部，取得会师后第一个大胜仗，随后占领永顺、大庸一带，湘鄂川黔根据地初具规模。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "shiwangping-1934-11",
+                "zoom": 7,
+                "date": "1934-11-07"
+              },
+              {
+                "atMs": 4690,
+                "eventId": "shiwangping-1934-11",
+                "zoom": 8,
+                "date": "1934-11-16"
+              }
+            ]
+          },
+          "audio": "audio/s27-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-2-army",
+            "startDate": "1934-11-07",
+            "endDate": "1934-11-16"
+          }
+        },
+        {
+          "id": "s28",
+          "eventIds": [
+            "red25-depart-1934-11",
+            "dushuzhen-1934-11"
+          ],
+          "atlasTime": "1934-11-16",
+          "text": {
+            "zh": "一九三四年十一月十六日，河南罗山何家冲。红二十五军两千九百余人高举“中国工农红军北上抗日第二先遣队”的旗帜，离开鄂豫皖根据地，开始长征。十一月二十六日，在方城独树镇遭国民党军堵截，政委吴焕先率部死战，突出重围。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "red25-depart-1934-11",
+                "zoom": 7,
+                "date": "1934-11-16"
+              },
+              {
+                "atMs": 15156,
+                "eventId": "dushuzhen-1934-11",
+                "zoom": 8,
+                "date": "1934-11-26"
+              }
+            ]
+          },
+          "audio": "audio/s28-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-25-army",
+            "startDate": "1934-11-16",
+            "endDate": "1934-11-26"
+          }
         },
         {
           "id": "s03",
@@ -328,6 +459,30 @@
             "startDate": "1934-11-27",
             "endDate": "1934-12-01"
           }
+        },
+        {
+          "id": "s29",
+          "eventIds": [
+            "yujiahe-1934-12"
+          ],
+          "atlasTime": "1934-12-10",
+          "text": {
+            "zh": "十二月十日，陕西洛南庾家河。红二十五军遭国民党军突袭，副军长徐海东身负重伤，军长程子华双手致残，部队苦战突围，随后在鄂豫陕边站住脚。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 9,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "yujiahe-1934-12",
+                "zoom": 9,
+                "date": "1934-12-10"
+              }
+            ]
+          },
+          "audio": "audio/s29-yunjian.m4a",
+          "pauseAfterMs": 700
         },
         {
           "id": "s04",
@@ -713,6 +868,30 @@
           },
           "audio": "audio/s11-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s30",
+          "eventIds": [
+            "jialing-jiang-1935-03"
+          ],
+          "atlasTime": "1935-03-28",
+          "text": {
+            "zh": "一九三五年三月二十八日夜，四川苍溪塔子山。红四方面军离开川陕苏区，强渡嘉陵江，策应中央红军北上。从这一天起，红四方面军也开始长征。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "jialing-jiang-1935-03",
+                "zoom": 8,
+                "date": "1935-03-28"
+              }
+            ]
+          },
+          "audio": "audio/s30-yunjian.m4a",
+          "pauseAfterMs": 700
         }
       ]
     },
@@ -810,6 +989,42 @@
           "pauseAfterMs": 900
         },
         {
+          "id": "s31",
+          "eventIds": [
+            "chenjiahe-1935-04",
+            "sangzhi-recover-1935-04"
+          ],
+          "atlasTime": "1935-04-12",
+          "text": {
+            "zh": "四月十二日，湖南桑植陈家河。红二、六军团抓住国民党军第58师孤军深入的时机，两天之内在陈家河、桃子溪连打两仗，歼其师部及两个旅，收复桑植县城。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "chenjiahe-1935-04",
+                "zoom": 8,
+                "date": "1935-04-12"
+              },
+              {
+                "atMs": 4007,
+                "eventId": "sangzhi-recover-1935-04",
+                "zoom": 8,
+                "date": "1935-04-16"
+              }
+            ]
+          },
+          "audio": "audio/s31-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-2-army",
+            "startDate": "1935-04-12",
+            "endDate": "1935-04-16"
+          }
+        },
+        {
           "id": "s01d3a",
           "eventIds": [
             "xibei-command-1935-05"
@@ -881,6 +1096,43 @@
           },
           "audio": "audio/s13-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s32",
+          "eventIds": [
+            "qianfoshan-1935-05",
+            "tumen-1935-05",
+            "maoxian-1935-05"
+          ],
+          "atlasTime": "1935-05-10",
+          "text": {
+            "zh": "五月，四川北川。红四方面军发起土门战役，夺取伏泉山、千佛山和土门隘口，打开西入岷江的通道；十五日占领茂县，以此为中心筹粮备物，准备迎接中央红军。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "qianfoshan-1935-05",
+                "zoom": 8,
+                "date": "1935-05-10"
+              },
+              {
+                "atMs": 2455,
+                "eventId": "maoxian-1935-05",
+                "zoom": 7,
+                "date": "1935-05-15"
+              }
+            ]
+          },
+          "audio": "audio/s32-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1935-05-10",
+            "endDate": "1935-05-15"
+          }
         },
         {
           "id": "s14",
@@ -977,10 +1229,63 @@
     {
       "id": "ch5",
       "title": {
-        "zh": "五、1935 年夏秋：雪山草地",
-        "en": "V. Summer–autumn 1935: Snow and marsh"
+        "zh": "五、1935 年夏：雪山草地",
+        "en": "V. Summer 1935: Snow and marsh"
       },
       "segments": [
+        {
+          "id": "s33",
+          "eventIds": [
+            "maogong-occupy-1935-06"
+          ],
+          "atlasTime": "1935-06-08",
+          "text": {
+            "zh": "六月八日，四川懋功。红四方面军第三十军政委李先念率部攻占懋功，前出达维，扫清沿途敌军，筹备粮盐，等待中央红军。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "maogong-occupy-1935-06",
+                "zoom": 8,
+                "date": "1935-06-08"
+              }
+            ]
+          },
+          "audio": "audio/s33-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1935-06-08",
+            "endDate": "1935-06-12"
+          }
+        },
+        {
+          "id": "s34",
+          "eventIds": [
+            "zhongbao-1935-06"
+          ],
+          "atlasTime": "1935-06-12",
+          "text": {
+            "zh": "六月十二日，湖北咸丰忠堡。红二、六军团在忠堡围歼国民党军第41师，活捉师长张振汉，把湘鄂西的国民党军牢牢拖住。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "zhongbao-1935-06",
+                "zoom": 8,
+                "date": "1935-06-12"
+              }
+            ]
+          },
+          "audio": "audio/s34-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
         {
           "id": "s17",
           "eventIds": [
@@ -1116,6 +1421,59 @@
           "pauseAfterMs": 800
         },
         {
+          "id": "s35",
+          "eventIds": [
+            "luhua-meeting-1935-07"
+          ],
+          "atlasTime": "1935-07-18",
+          "text": {
+            "zh": "七月十八日，四川黑水芦花。中央政治局连续开会，解决红一、四方面军的统一指挥问题，张国焘接任红军总政治委员。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "luhua-meeting-1935-07",
+                "zoom": 8,
+                "date": "1935-07-18"
+              }
+            ]
+          },
+          "audio": "audio/s35-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1935-07-18",
+            "endDate": "1935-07-22"
+          }
+        },
+        {
+          "id": "s36",
+          "eventIds": [
+            "banliyuan-1935-08"
+          ],
+          "atlasTime": "1935-08-03",
+          "text": {
+            "zh": "八月三日，湖北宣恩板栗园。红二、六军团在板栗园、利福田设伏，歼灭国民党军第85师师部和两个团，击毙师长谢彬。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "banliyuan-1935-08",
+                "zoom": 8,
+                "date": "1935-08-03"
+              }
+            ]
+          },
+          "audio": "audio/s36-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
+        {
           "id": "s19",
           "eventIds": [
             "maoergai-1935-08",
@@ -1160,6 +1518,30 @@
           },
           "audio": "audio/s19-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s37",
+          "eventIds": [
+            "baxi-meeting-1935-09"
+          ],
+          "atlasTime": "1935-09-09",
+          "text": {
+            "zh": "九月九日，四川松潘巴西。张国焘电令右路军南下，中央在巴西召开紧急会议，决定率红一、红三军连夜北上。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "baxi-meeting-1935-09",
+                "zoom": 8,
+                "date": "1935-09-09"
+              }
+            ]
+          },
+          "audio": "audio/s37-yunjian.m4a",
+          "pauseAfterMs": 700
         },
         {
           "id": "s01e2",
@@ -1213,8 +1595,8 @@
     {
       "id": "ch6",
       "title": {
-        "zh": "六、1935 年秋—1936：落脚与会师",
-        "en": "VI. Autumn 1935–1936: Base and rendezvous"
+        "zh": "六、1935 年秋：落脚陕北与南下",
+        "en": "VI. Autumn 1935: A base in the north, a split to the south"
       },
       "segments": [
         {
@@ -1300,6 +1682,36 @@
           "pauseAfterMs": 800
         },
         {
+          "id": "s38",
+          "eventIds": [
+            "suichongdanmao-1935-10",
+            "maogong-1935-06"
+          ],
+          "atlasTime": "1935-10-08",
+          "text": {
+            "zh": "十月八日，红四方面军南下，发起绥崇丹懋战役，半个月内攻占绥靖、崇化、丹巴、懋功，重新回到川西。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "suichongdanmao-1935-10",
+                "zoom": 7,
+                "date": "1935-10-08"
+              }
+            ]
+          },
+          "audio": "audio/s38-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1935-10-08",
+            "endDate": "1935-10-20"
+          }
+        },
+        {
           "id": "s22",
           "eventIds": [
             "wuqi-1935-10",
@@ -1368,6 +1780,66 @@
           "pauseAfterMs": 800
         },
         {
+          "id": "s39",
+          "eventIds": [
+            "tianlumingya-1935-11",
+            "baizhangguan-1935-11"
+          ],
+          "atlasTime": "1935-10-24",
+          "text": {
+            "zh": "十月二十四日，红四方面军继续南下，发起天芦名雅邛大战役，先后攻占宝兴、天全、芦山、名山。十一月，在百丈关与川军决战七昼夜，伤亡近万，南下之路没有打开。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "tianlumingya-1935-11",
+                "zoom": 7,
+                "date": "1935-10-24"
+              },
+              {
+                "atMs": 10810,
+                "eventId": "baizhangguan-1935-11",
+                "zoom": 8,
+                "date": "1935-11-13"
+              }
+            ]
+          },
+          "audio": "audio/s39-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1935-10-24",
+            "endDate": "1935-11-21"
+          }
+        },
+        {
+          "id": "s40",
+          "eventIds": [
+            "sangzhi-1935-11"
+          ],
+          "atlasTime": "1935-11-19",
+          "text": {
+            "zh": "十一月十九日，湖南桑植刘家坪。红二、六军团一万七千余人誓师出发，开始长征，只留下少数部队在湘鄂川黔坚持。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "sangzhi-1935-11",
+                "zoom": 8,
+                "date": "1935-11-19"
+              }
+            ]
+          },
+          "audio": "audio/s40-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
+        {
           "id": "s23a",
           "eventIds": [
             "zhiluozhen-1935-11"
@@ -1428,16 +1900,322 @@
           },
           "audio": "audio/s23b-yunjian.m4a",
           "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "title": {
+        "zh": "七、1936 年：西进康北与甘孜会师",
+        "en": "VII. 1936: West to Kham, link-up at Garzê"
+      },
+      "segments": [
+        {
+          "id": "s41",
+          "eventIds": [
+            "bianshui-1936-01"
+          ],
+          "atlasTime": "1936-01-05",
+          "text": {
+            "zh": "一九三六年一月五日，湖南芷江便水。红二、六军团伏击尾追的湘军第十六师，掩护主力西进贵州。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "bianshui-1936-01",
+                "zoom": 8
+              }
+            ]
+          },
+          "audio": "audio/s41-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-2-army",
+            "startDate": "1936-01-05",
+            "endDate": "1936-01-06"
+          }
         },
         {
-          "id": "s24",
+          "id": "s42",
           "eventIds": [
-            "huining-1936-10",
-            "jiangtaibao-1936-10"
+            "yachihe-1936-02"
           ],
-          "atlasTime": "1936-10-09",
+          "atlasTime": "1936-02-02",
           "text": {
-            "zh": "一九三六年十月九日，甘肃会宁。朱德、张国焘、徐向前、陈昌浩率红军总部和第四军、第三十一军，与红一方面军会合，会宁会师实现。十月二十二日，红二方面军与红一方面军在宁夏西吉将台堡会师。三大主力会师完成，长征胜利结束。"
+            "zh": "二月二日，贵州黔西鸭池河。红二、六军团渡过乌江上游的鸭池河，进占黔西，把追兵甩在乌江东岸。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "yachihe-1936-02",
+                "zoom": 8,
+                "date": "1936-02-02"
+              }
+            ]
+          },
+          "audio": "audio/s42-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "s43",
+          "eventIds": [
+            "jiangjunshan-1936-02"
+          ],
+          "atlasTime": "1936-02-19",
+          "text": {
+            "zh": "二月十九日，贵州大定将军山。红十七师在将军山、七家田伏击万耀煌纵队的敢死队，歼其六个连，掩护主力转移。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 9,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "jiangjunshan-1936-02",
+                "zoom": 9,
+                "date": "1936-02-19"
+              }
+            ]
+          },
+          "audio": "audio/s43-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-6-army",
+            "startDate": "1936-02-19",
+            "endDate": "1936-02-26"
+          }
+        },
+        {
+          "id": "s44",
+          "eventIds": [
+            "dangling-shan-1936-02",
+            "red4-second-north-1936-02"
+          ],
+          "atlasTime": "1936-02-27",
+          "text": {
+            "zh": "二月，红四方面军撤离天全、芦山、宝兴，向西转移。先遣军翻越海拔近五千米的党岭山夏羌涅阿垭口，三月十五日进占道孚。山上风雪交加，许多战士倒在山口。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "dangling-shan-1936-02",
+                "zoom": 8,
+                "date": "1936-02-27"
+              }
+            ]
+          },
+          "audio": "audio/s44-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1936-02-27",
+            "endDate": "1936-03-15"
+          }
+        },
+        {
+          "id": "s45",
+          "eventIds": [
+            "wumeng-1936-02",
+            "yemachuan-meeting-1936-03",
+            "yizehe-1936-03",
+            "zhezhuangba-1936-03",
+            "laibinpu-1936-03"
+          ],
+          "atlasTime": "1936-02-27",
+          "text": {
+            "zh": "二月下旬，红二、六军团被五个纵队围在乌蒙山区。红军以赫章为中心回旋作战。三月八日折返五十里，在以则河伏击追兵。十二日在哲庄坝歼万耀煌第十三师两个团。二十三日在来宾铺与滇军激战。一个月里在乌蒙山转战千里，把追兵拖垮。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "wumeng-1936-02",
+                "zoom": 8,
+                "date": "1936-02-27"
+              },
+              {
+                "atMs": 6238,
+                "eventId": "yemachuan-meeting-1936-03",
+                "zoom": 8,
+                "date": "1936-03-02"
+              },
+              {
+                "atMs": 9984,
+                "eventId": "yizehe-1936-03",
+                "zoom": 8,
+                "date": "1936-03-08"
+              },
+              {
+                "atMs": 14874,
+                "eventId": "zhezhuangba-1936-03",
+                "zoom": 8,
+                "date": "1936-03-12"
+              },
+              {
+                "atMs": 19859,
+                "eventId": "laibinpu-1936-03",
+                "zoom": 8,
+                "date": "1936-03-23"
+              }
+            ]
+          },
+          "audio": "audio/s45-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-2-army",
+            "startDate": "1936-02-27",
+            "endDate": "1936-03-28"
+          }
+        },
+        {
+          "id": "s46",
+          "eventIds": [
+            "panxian-meeting-1936-03"
+          ],
+          "atlasTime": "1936-03-30",
+          "text": {
+            "zh": "三月三十日，贵州盘县九间楼。红二、六军团开会，决定放弃在滇黔边建立根据地的计划，北渡金沙江，与红四方面军会合。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "panxian-meeting-1936-03",
+                "zoom": 8,
+                "date": "1936-03-30"
+              }
+            ]
+          },
+          "audio": "audio/s46-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "s47",
+          "eventIds": [
+            "yalokuo-shan-1936-04",
+            "shayong-shan-1936-04",
+            "yiliea-shan-1936-04",
+            "zhabajia-shan-1936-04",
+            "zhanhua-1936-04"
+          ],
+          "atlasTime": "1936-04-01",
+          "text": {
+            "zh": "四月一日，四川道孚。红四军第十师从麻孜乡出发，四天之内翻越亚洛阔山、沙拥山、伊涅阿山、扎巴加山四座雪山，四月四日夜袭瞻化县城，打开北上甘南的通路。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "yalokuo-shan-1936-04",
+                "zoom": 8,
+                "date": "1936-04-01"
+              },
+              {
+                "atMs": 3028,
+                "eventId": "zhanhua-1936-04",
+                "zoom": 8,
+                "date": "1936-04-04"
+              }
+            ]
+          },
+          "audio": "audio/s47-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1936-04-01",
+            "endDate": "1936-04-04"
+          }
+        },
+        {
+          "id": "s48",
+          "eventIds": [
+            "puduhe-1936-04",
+            "liujia-defense-1936-04"
+          ],
+          "atlasTime": "1936-04-08",
+          "text": {
+            "zh": "四月八日，云南禄劝普渡河。红二军团抢占渡口，与滇军激战，渡河受阻；九日，红六师在六甲阻击追兵，掩护主力西进。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "puduhe-1936-04",
+                "zoom": 8,
+                "date": "1936-04-08"
+              },
+              {
+                "atMs": 3617,
+                "eventId": "liujia-defense-1936-04",
+                "zoom": 8,
+                "date": "1936-04-09"
+              }
+            ]
+          },
+          "audio": "audio/s48-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-2-army",
+            "startDate": "1936-04-08",
+            "endDate": "1936-04-09"
+          }
+        },
+        {
+          "id": "s49",
+          "eventIds": [
+            "shigu-1936-04"
+          ],
+          "atlasTime": "1936-04-25",
+          "text": {
+            "zh": "四月二十五日，云南丽江石鼓。红二、六军团一万七千余人在石鼓、巨甸一线渡过金沙江，把追兵甩在江东。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "shigu-1936-04",
+                "zoom": 8,
+                "date": "1936-04-25"
+              }
+            ]
+          },
+          "audio": "audio/s49-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "s50",
+          "eventIds": [
+            "yaha-xueshan-1936-04",
+            "daxueshan-1936-05",
+            "shaluli-shan-1936-05",
+            "zangbala-shan-1936-06",
+            "erela-shan-1936-06",
+            "maila-shan-1936-06",
+            "shengooula-shan-1936-06",
+            "ganzi-1936-06"
+          ],
+          "atlasTime": "1936-04-28",
+          "text": {
+            "zh": "渡江之后，红二、六军团进入中甸藏区，翻越一座又一座雪山。四月末过雅哈雪山。五月中过大、小雪山。接着翻过沙鲁里山。六月翻越藏巴拉山、恶热拉山、麦拉山。六月底过生欧拉山，到达甘孜绒巴岔。高原上缺粮缺氧，部队减员很大。"
           },
           "camera": {
             "mode": "event",
@@ -1445,24 +2223,298 @@
             "cues": [
               {
                 "atMs": 0,
-                "eventId": "huining-1936-10",
-                "zoom": 8
+                "eventId": "yaha-xueshan-1936-04",
+                "zoom": 7,
+                "date": "1936-04-28"
               },
               {
-                "atMs": 15000,
+                "atMs": 9680,
+                "eventId": "daxueshan-1936-05",
+                "zoom": 7,
+                "date": "1936-05-09"
+              },
+              {
+                "atMs": 12457,
+                "eventId": "shaluli-shan-1936-05",
+                "zoom": 7,
+                "date": "1936-05-20"
+              },
+              {
+                "atMs": 14772,
+                "eventId": "zangbala-shan-1936-06",
+                "zoom": 7,
+                "date": "1936-06-05"
+              },
+              {
+                "atMs": 18937,
+                "eventId": "shengooula-shan-1936-06",
+                "zoom": 7,
+                "date": "1936-06-30"
+              }
+            ]
+          },
+          "audio": "audio/s50-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-2-army",
+            "startDate": "1936-04-28",
+            "endDate": "1936-06-30"
+          }
+        },
+        {
+          "id": "s51",
+          "eventIds": [
+            "ganzi-1936-06",
+            "red2-front-1936-07"
+          ],
+          "atlasTime": "1936-07-02",
+          "text": {
+            "zh": "七月二日，西康甘孜。红二、六军团与红四方面军会师。七月五日，红二、六军团和红三十二军组成红二方面军，贺龙任总指挥，任弼时任政治委员。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "ganzi-1936-06",
+                "zoom": 8,
+                "date": "1936-07-02"
+              },
+              {
+                "atMs": 7105,
+                "eventId": "red2-front-1936-07",
+                "zoom": 7,
+                "date": "1936-07-05"
+              }
+            ]
+          },
+          "audio": "audio/s51-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-2-army",
+            "startDate": "1936-07-02",
+            "endDate": "1936-07-05"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch8",
+      "title": {
+        "zh": "八、1936 年秋：三大主力会师",
+        "en": "VIII. Autumn 1936: The three armies meet"
+      },
+      "segments": [
+        {
+          "id": "s52",
+          "eventIds": [
+            "minlaoxigu-1936-08",
+            "lazikou-1936-08"
+          ],
+          "atlasTime": "1936-08-05",
+          "text": {
+            "zh": "八月，红四方面军发起岷洮西固战役。八月八日夜，红三十军第八十八师夜袭腊子口，打开北上甘南的门户，随后攻占临潭、漳县、渭源等地。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "minlaoxigu-1936-08",
+                "zoom": 7,
+                "date": "1936-08-05"
+              },
+              {
+                "atMs": 4667,
+                "eventId": "lazikou-1936-08",
+                "zoom": 8,
+                "date": "1936-08-08"
+              }
+            ]
+          },
+          "audio": "audio/s52-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1936-08-05",
+            "endDate": "1936-08-20"
+          }
+        },
+        {
+          "id": "s53",
+          "eventIds": [
+            "chenghuiliangkang-1936-09",
+            "kangxian-1936-09"
+          ],
+          "atlasTime": "1936-09-11",
+          "text": {
+            "zh": "九月十一日，红二方面军从哈达铺出发，十天奔袭七百余里，攻占成县、徽县、两当、康县，在甘陕边打开一片新区。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "chenghuiliangkang-1936-09",
+                "zoom": 7,
+                "date": "1936-09-11"
+              }
+            ]
+          },
+          "audio": "audio/s53-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-2-army",
+            "startDate": "1936-09-11",
+            "endDate": "1936-09-20"
+          }
+        },
+        {
+          "id": "s54",
+          "eventIds": [
+            "minzhou-meeting-1936-09",
+            "taozhou-meeting-1936-09"
+          ],
+          "atlasTime": "1936-09-16",
+          "text": {
+            "zh": "九月十六日，甘肃岷州。中共中央西北局开会，否定张国焘西进的主张，通过《静会战役纲领》；二十七日，又在洮州重申北上，张国焘被迫同意三军会师。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "minzhou-meeting-1936-09",
+                "zoom": 8,
+                "date": "1936-09-16"
+              },
+              {
+                "atMs": 3206,
+                "eventId": "taozhou-meeting-1936-09",
+                "zoom": 8,
+                "date": "1936-09-27"
+              }
+            ]
+          },
+          "audio": "audio/s54-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1936-09-16",
+            "endDate": "1936-09-27"
+          }
+        },
+        {
+          "id": "s55",
+          "eventIds": [
+            "tongzhuangjinghui-1936-09",
+            "huining-1936-10"
+          ],
+          "atlasTime": "1936-09-28",
+          "text": {
+            "zh": "九月二十八日，红四方面军执行《通庄静会战役计划》，分五个纵队北上，十月五日占领通渭，向会宁、静宁前进。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "tongzhuangjinghui-1936-09",
+                "zoom": 7,
+                "date": "1936-09-28"
+              }
+            ]
+          },
+          "audio": "audio/s55-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1936-09-28",
+            "endDate": "1936-10-05"
+          }
+        },
+        {
+          "id": "s24a",
+          "eventIds": [
+            "huining-1936-10"
+          ],
+          "atlasTime": "1936-10-09",
+          "text": {
+            "zh": "一九三六年十月九日，甘肃会宁。朱德、张国焘、徐向前、陈昌浩率红军总部和第四军、第三十一军进城，与红一方面军会合。十月十日，两军在会宁举行庆祝联欢大会。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "huining-1936-10",
+                "zoom": 8,
+                "date": "1936-10-09"
+              }
+            ]
+          },
+          "audio": "audio/s24a-yunjian.m4a",
+          "pauseAfterMs": 700,
+          "routeAnimation": {
+            "entityId": "red-4-army",
+            "startDate": "1936-10-09",
+            "endDate": "1936-10-10"
+          }
+        },
+        {
+          "id": "s56",
+          "eventIds": [
+            "huajialing-1936-10"
+          ],
+          "atlasTime": "1936-10-22",
+          "text": {
+            "zh": "十月二十二日，甘肃通渭华家岭。红五军在大墩梁阻击追敌，副军长罗南辉和八百八十余名指战员牺牲，用生命掩护主力会师。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "huajialing-1936-10",
+                "zoom": 8,
+                "date": "1936-10-22"
+              }
+            ]
+          },
+          "audio": "audio/s56-yunjian.m4a",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "s24b",
+          "eventIds": [
+            "jiangtaibao-1936-10",
+            "huining-1936-10"
+          ],
+          "atlasTime": "1936-10-22",
+          "text": {
+            "zh": "十月二十二日，宁夏西吉将台堡。红二方面军与红一方面军会师。至此，红一、红二、红四三个方面军在会宁、将台堡地区全部会合，历时两年的长征胜利结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
                 "eventId": "jiangtaibao-1936-10",
                 "zoom": 8,
                 "date": "1936-10-22"
               }
             ]
           },
-          "routeAnimation": {
-            "entityId": "central-red-army",
-            "startDate": "1936-10-09",
-            "endDate": "1936-10-22"
-          },
-          "audio": "audio/s24-yunjian.m4a",
-          "pauseAfterMs": 900
+          "audio": "audio/s24b-yunjian.m4a",
+          "pauseAfterMs": 700
         }
       ]
     }
