@@ -38,6 +38,22 @@
 - 本地 `node:sqlite` 仍会打印 experimental 警告；生产镜像使用 Node 24。
 - `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm --filter @atlas/web build` 全过。
 
+## [数据更新] 2026-12-08 · 抗战 P2-b：anti-japanese-war 时间错位清零
+
+### Changed
+- 13 条华南游击队「进入/挺进」线的日期收束到事件当月（月级精度，不再拖到 1945-08-15）；
+- 广州—三水、随县—桐柏、芜湖—铜陵、新3军长沙—崇阳的结束日改为事件当天；
+  `郑州—洛阳` 保留洛阳沦陷日，进攻起点事件标 `routeEvent: false`；
+- 23 个战略/编制/驻防/战役起点事件标 `routeEvent: false`
+  （第九战区、第五战区、第二战区成立，第18集团军成立，第18军罗店战斗，
+  第74军驻防高安，第60军回滇，曼德勒沦陷，武汉失守，八路军大反攻等）。
+
+### Notes
+- `pnpm check:route-time --atlas anti-japanese-war --days 15`：**39 → 0**；
+- 全项目时间错位 **327 → 288**；`check:heads` / `check:routes` 对 anti-japanese-war 全绿；
+- 史料核对：`docs/research/2026-12-08-抗日战争路线P2b.md`；
+- 纯数据改动，不升代码版本，仍为 `1.0.327`。
+
 ## [数据更新] 2026-12-08 · 修正抗战 P2-a 新分段的 order 冲突
 
 ### Fixed
