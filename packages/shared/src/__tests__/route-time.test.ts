@@ -176,6 +176,37 @@ describe('checkDatasetRouteTime', () => {
     expect(checkDatasetRouteTime(makeDataset([route], [event]))).toEqual([]);
   });
 
+  it('area 路线不参与时间插值', () => {
+    const route = makeRoute(
+      [
+        [0, 0],
+        [0, 1],
+      ],
+      { extensions: { area: true } },
+    );
+    const event = makeEvent({
+      id: 'area',
+      date: '1935-01-31',
+      location: { lng: 0, lat: 1 },
+    });
+    expect(checkDatasetRouteTime(makeDataset([route], [event]))).toEqual([]);
+  });
+
+  it('跨度超过一个月的战役事件按 30 天容忍', () => {
+    const route = makeRoute([
+      [0, 0],
+      [0, 1],
+    ]);
+    const event = makeEvent({
+      id: 'campaign',
+      date: '1935-01-21',
+      endDate: '1935-02-20',
+      location: { lng: 0, lat: 1 },
+    });
+    // 路线 1 月 11 日到达，事件 1 月 21 日开始，差 10 天；仍在 30 天战役容忍内。
+    expect(checkDatasetRouteTime(makeDataset([route], [event]))).toEqual([]);
+  });
+
   it('路线日期与事件完全不相交时不报', () => {
     const route = makeRoute(
       [

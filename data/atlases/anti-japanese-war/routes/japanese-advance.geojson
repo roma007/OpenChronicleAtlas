@@ -179,8 +179,56 @@
             31.23
           ],
           [
-            120.5,
-            31.5
+            121.5,
+            31.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1937-08-13",
+        "endDate": "1937-11-12",
+        "order": 5,
+        "segmentType": "other",
+        "name": {
+          "zh": "上海淞沪会战（8—11 月）",
+          "en": "Battle of Shanghai (August–November 1937)"
+        },
+        "description": {
+          "zh": "1937 年 8 月 13 日日军进攻淞沪，至 11 月 12 日上海沦陷，战线长期胶着于上海及吴淞口一带。",
+          "en": "The Japanese attacked Shanghai on 13 August 1937; the front remained around Shanghai and Wusong until the city fell on 12 November."
+        },
+        "extensions": {
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            121.47,
+            31.23
+          ],
+          [
+            120.62,
+            31.3
+          ],
+          [
+            120.3,
+            31.57
+          ],
+          [
+            119.95,
+            31.79
+          ],
+          [
+            119.17,
+            31.95
           ],
           [
             118.8,
@@ -190,17 +238,17 @@
       },
       "properties": {
         "entityId": "japanese-invasion",
-        "startDate": "1937-08-13",
+        "startDate": "1937-11-12",
         "endDate": "1937-12-13",
-        "order": 5,
+        "order": 401,
         "segmentType": "advance",
         "name": {
-          "zh": "上海—南京",
-          "en": "Shanghai–Nanjing"
+          "zh": "上海—苏州—无锡—常州—句容—南京",
+          "en": "Shanghai–Suzhou–Wuxi–Changzhou–Jurong–Nanjing"
         },
         "description": {
-          "zh": "1937 年 8 月 13 日淞沪会战开始，11 月 12 日上海失守；日军随后沿京沪线西进，12 月 13 日攻陷南京。路线为示意简化。",
-          "en": "The battle of Shanghai opened on 13 August 1937; the city fell on 12 November, after which the Japanese advanced west along the Shanghai–Nanjing railway and took Nanjing on 13 December. The route is schematic."
+          "zh": "上海沦陷后，日军沿沪宁线西进：11 月 19 日苏州沦陷，25 日无锡沦陷，29 日常州沦陷，12 月 5 日句容沦陷，12 月 13 日南京沦陷。",
+          "en": "After Shanghai fell the Japanese advanced along the Shanghai–Nanjing line: Suzhou fell on 19 November, Wuxi on 25 November, Changzhou on 29 November, Jurong on 5 December and Nanjing on 13 December."
         },
         "extensions": {
           "precision": "schematic"
@@ -339,19 +387,55 @@
       "properties": {
         "entityId": "japanese-invasion",
         "startDate": "1938-01-10",
-        "endDate": "1938-04-19",
+        "endDate": "1938-03-14",
         "order": 9,
         "segmentType": "advance",
         "name": {
-          "zh": "青岛—临沂",
-          "en": "Qingdao–Linyi"
+          "zh": "青岛—临沂（1938 年春）",
+          "en": "Qingdao–Linyi (spring 1938)"
         },
         "description": {
-          "zh": "1938 年 1 月 10 日日军在青岛登陆，随后沿胶济路西进；3 月起第 5 师团自潍县南下进攻临沂，与守军激战至 4 月。原线起点青岛无前置，现补登陆一段。",
-          "en": "On 10 January 1938 the Japanese landed at Qingdao and moved west along the Jiaoji railway; from March the 5th Division advanced south from Weixian against Linyi, fighting until April. The former line began at Qingdao without a precedent; the landing is now included."
+          "zh": "1938 年 1 月 10 日日军登陆青岛，随后沿胶济线南下，3 月 14 日进攻临沂。",
+          "en": "The Japanese landed at Qingdao on 10 January 1938, moved south, and attacked Linyi on 14 March."
         },
         "extensions": {
           "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.35,
+            35.05
+          ],
+          [
+            118.4,
+            35.1
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1938-03-14",
+        "endDate": "1938-04-21",
+        "order": 403,
+        "segmentType": "other",
+        "name": {
+          "zh": "临沂围攻（3—4 月）",
+          "en": "Siege of Linyi (March–April 1938)"
+        },
+        "description": {
+          "zh": "3 月 14 日日军进攻临沂，中国守军顽强抵抗；4 月 21 日临沂沦陷。",
+          "en": "The Japanese attacked Linyi on 14 March; the Chinese defenders resisted until the city fell on 21 April."
+        },
+        "extensions": {
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
         }
       }
     },
@@ -604,17 +688,17 @@
       },
       "properties": {
         "entityId": "japanese-invasion",
-        "startDate": "1938-08-27",
-        "endDate": "1938-10-25",
+        "startDate": "1938-08-28",
+        "endDate": "1938-09-16",
         "order": 16,
         "segmentType": "advance",
         "name": {
           "zh": "六安—商城（大别山北麓）",
-          "en": "Lu’an–Shangcheng (northern Dabie mountains)"
+          "en": "Lu’an–Shangcheng (northern Dabie foothills)"
         },
         "description": {
-          "zh": "1938 年 8 月 27 日日军第 2 军自六安西进，沿大别山北麓攻商城、潢川，9 月 16 日占商城。原线终点作立煌（今金寨），但日军此路并未进攻立煌；现改为六安—商城。",
-          "en": "On 27 August 1938 the Japanese 2nd Army moved west from Lu’an along the northern Dabie foothills against Shangcheng and Huangchuan, taking Shangcheng on 16 September. The former line ended at Lihuang (Jinzhai), which this column did not attack; it is now Lu’an–Shangcheng."
+          "zh": "1938 年 8 月 28 日六安沦陷，日军沿大别山北麓西进，9 月 16 日占领商城。",
+          "en": "Lu’an fell on 28 August 1938; the Japanese moved west along the northern Dabie foothills and took Shangcheng on 16 September."
         },
         "extensions": {
           "precision": "schematic"
@@ -1027,16 +1111,16 @@
       "properties": {
         "entityId": "japanese-invasion",
         "startDate": "1939-12-19",
-        "endDate": "1940-01-31",
+        "endDate": "1939-12-19",
         "order": 28,
         "segmentType": "advance",
         "name": {
-          "zh": "归绥—包头",
-          "en": "GuiSui–Baotou"
+          "zh": "归绥—包头（1939 年冬）",
+          "en": "Guisui–Baotou (winter 1939)"
         },
         "description": {
-          "zh": "1939 年 12 月 19 日日军自归绥进攻包头。路线示意简化；经过据本专题事件校订。",
-          "en": "On 19 December 1939 the Japanese advanced from Guisui against Baotou. The route is schematic; the sequence of events is cross-checked against this atlas's event records."
+          "zh": "1939 年 12 月 19 日，日军自归绥进攻包头。",
+          "en": "On 19 December 1939 the Japanese attacked Baotou from Guisui."
         },
         "extensions": {
           "precision": "schematic"
@@ -1381,7 +1465,7 @@
       "properties": {
         "entityId": "japanese-invasion",
         "startDate": "1941-10-02",
-        "endDate": "1941-11-01",
+        "endDate": "1941-10-02",
         "order": 37,
         "segmentType": "advance",
         "name": {
@@ -1389,8 +1473,8 @@
           "en": "Kaifeng–Zhengzhou (autumn 1941)"
         },
         "description": {
-          "zh": "1941 年 10 月 2 日日军第 35 师团自开封、中牟一带进攻郑州，4 日占郑州，中国军队反攻，11 月初日军撤回。原线起点作中牟，无前置；现自开封出发，接「日军自开封进攻郑州」事件。",
-          "en": "On 2 October 1941 the Japanese 35th Division attacked Zhengzhou from the Kaifeng–Zhongmu area, taking it on the 4th; the Chinese counter-attacked and the Japanese withdrew in early November. The former line began at Zhongmu without a precedent; it now starts at Kaifeng, anchored by the departure event."
+          "zh": "1941 年 10 月 2 日，日军自开封进攻郑州。",
+          "en": "On 2 October 1941 the Japanese attacked Zhengzhou from Kaifeng."
         },
         "extensions": {
           "precision": "schematic"
@@ -1527,11 +1611,101 @@
           [
             119.65,
             29.08
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1942-05-15",
+        "endDate": "1942-05-28",
+        "order": 41,
+        "segmentType": "advance",
+        "name": {
+          "zh": "杭州—金华（浙赣会战）",
+          "en": "Hangzhou–Jinhua (Zhejiang–Jiangxi campaign)"
+        },
+        "description": {
+          "zh": "1942 年 5 月 15 日日军自杭州发动浙赣作战，5 月 28 日金华沦陷。",
+          "en": "On 15 May 1942 the Japanese launched the Zhejiang–Jiangxi campaign from Hangzhou; Jinhua fell on 28 May."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            119.65,
+            29.08
           ],
           [
             118.87,
             28.97
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1942-05-28",
+        "endDate": "1942-06-07",
+        "order": 405,
+        "segmentType": "advance",
+        "name": {
+          "zh": "金华—衢州",
+          "en": "Jinhua–Quzhou"
+        },
+        "description": {
+          "zh": "金华沦陷后，日军继续西进，6 月 7 日衢州沦陷。",
+          "en": "After Jinhua the Japanese moved west and took Quzhou on 7 June."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.87,
+            28.97
           ],
+          [
+            117.97,
+            28.45
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1942-06-07",
+        "endDate": "1942-06-14",
+        "order": 406,
+        "segmentType": "advance",
+        "name": {
+          "zh": "衢州—上饶",
+          "en": "Quzhou–Shangrao"
+        },
+        "description": {
+          "zh": "6 月 7 日衢州沦陷后，日军继续西进，6 月 14 日上饶沦陷。",
+          "en": "After Quzhou fell on 7 June the Japanese moved west and took Shangrao on 14 June."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             117.97,
             28.45
@@ -1544,17 +1718,17 @@
       },
       "properties": {
         "entityId": "japanese-invasion",
-        "startDate": "1942-05-15",
+        "startDate": "1942-06-14",
         "endDate": "1942-07-28",
-        "order": 41,
+        "order": 407,
         "segmentType": "advance",
         "name": {
-          "zh": "杭州—南昌",
-          "en": "Hangzhou–Nanchang"
+          "zh": "上饶—南昌（浙赣会战后期）",
+          "en": "Shangrao–Nanchang (late Zhejiang–Jiangxi campaign)"
         },
         "description": {
-          "zh": "1942 年 5 月 15 日日军自杭州发动浙赣作战：诸暨 5-17、义乌 5-21、金华与兰溪 5-28、衢州 6-07、上饶 6-14 相继沦陷。路线示意简化；经过据本专题事件校订。",
-          "en": "On 15 May 1942 the Japanese opened the Zhejiang–Jiangxi operation from Hangzhou: Zhuji fell on the 17th, Yiwu on the 21st, Jinhua and Lanxi on the 28th, Quzhou on 7 June and Shangrao on 14 June. The route is schematic; the sequence of events is cross-checked against this atlas's event records."
+          "zh": "上饶沦陷后，日军继续向南昌方向作战，7 月下旬浙赣会战结束。",
+          "en": "After Shangrao the Japanese continued toward Nanchang; the Zhejiang–Jiangxi campaign ended in late July."
         },
         "extensions": {
           "precision": "schematic"
@@ -2253,16 +2427,16 @@
       "properties": {
         "entityId": "japanese-invasion",
         "startDate": "1933-03-09",
-        "endDate": "1933-05-25",
+        "endDate": "1933-03-13",
         "order": 60,
         "segmentType": "advance",
         "name": {
           "zh": "山海关—喜峰口（长城东段）",
-          "en": "Shanhaiguan–Xifengkou (Eastern Great Wall)"
+          "en": "Shanhaiguan–Xifengkou (eastern Great Wall)"
         },
         "description": {
-          "zh": "1933 年 3 月 9 日第29军在喜峰口与日军激战，长城东段作战持续至 5 月下旬。路线示意简化；经过据本专题事件校订。",
-          "en": "On 9 March 1933 the Chinese 29th Army fought the Japanese at Xifengkou; the fighting along the eastern Great Wall continued into late May. The route is schematic; the sequence of events is cross-checked against this atlas's event records."
+          "zh": "1933 年 1 月榆关抗战后，日军转向长城东段；3 月 9—13 日第 29 军在喜峰口与日军激战。",
+          "en": "After the Shanhaiguan fighting in January 1933 the Japanese turned to the eastern Great Wall; the 29th Army fought them at Xifengkou on 9–13 March."
         },
         "extensions": {
           "precision": "schematic"
@@ -2424,7 +2598,8 @@
           "en": "After occupying Shilu the Japanese built the Shilu–Basuo railway and the Basuo harbour works to ship iron ore to Japan. This is a transport line, not an advance. The route is schematic; the sequence of events is cross-checked against this atlas's event records."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "area": true
         }
       },
       "type": "Feature"
@@ -3497,7 +3672,8 @@
           "en": "Japan built the roughly 187.9-km Yulin–Beili railway, basically completed in March 1943 and joined to the Shilu–Basuo line at Beili, linking Yulin, Sanya, Basuo and other ports. Schematic simplified route."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "area": true
         }
       }
     },
@@ -10843,6 +11019,36 @@
           [
             112.17,
             29.41
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1943-11-03",
+        "endDate": "1943-11-07",
+        "order": 279,
+        "segmentType": "advance",
+        "name": {
+          "zh": "南县—安乡",
+          "en": "Nanxian–Anxiang"
+        },
+        "description": {
+          "zh": "1943 年 11 月 3 日南县沦陷，11 月 7 日安乡沦陷。",
+          "en": "Nanxian fell on 3 November 1943 and Anxiang on 7 November."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.17,
+            29.41
           ],
           [
             111.69,
@@ -10852,17 +11058,17 @@
       },
       "properties": {
         "entityId": "japanese-invasion",
-        "startDate": "1943-11-03",
+        "startDate": "1943-11-07",
         "endDate": "1943-12-03",
-        "order": 279,
+        "order": 404,
         "segmentType": "advance",
         "name": {
-          "zh": "南县—安乡—常德",
-          "en": "Nanxian–Anxiang–Changde"
+          "zh": "安乡—常德",
+          "en": "Anxiang–Changde"
         },
         "description": {
-          "zh": "1943年11月3日日军占南县，7日占安乡，12月3日占常德。路线为示意简化。",
-          "en": "The Japanese took Nanxian on 3 November 1943, Anxiang on the 7th and Changde on 3 December. The route is schematic."
+          "zh": "日军由安乡西进，参加常德会战，12 月 3 日常德沦陷。",
+          "en": "The Japanese moved west from Anxiang in the Changde campaign; Changde fell on 3 December."
         },
         "extensions": {
           "precision": "schematic"
@@ -12605,6 +12811,36 @@
           [
             129.38,
             44.59
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1932-02-05",
+        "endDate": "1932-02-17",
+        "order": 326,
+        "segmentType": "advance",
+        "name": {
+          "zh": "哈尔滨—海林",
+          "en": "Harbin–Hailin"
+        },
+        "description": {
+          "zh": "1932 年 2 月 5 日哈尔滨沦陷，2 月 17 日日军进占海林。",
+          "en": "Harbin fell on 5 February 1932; the Japanese occupied Hailin on 17 February."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.38,
+            44.59
           ],
           [
             129.6,
@@ -12616,15 +12852,15 @@
         "entityId": "japanese-invasion",
         "startDate": "1932-02-17",
         "endDate": "1932-05-21",
-        "order": 326,
+        "order": 402,
         "segmentType": "advance",
         "name": {
-          "zh": "哈尔滨—海林—牡丹江",
-          "en": "Harbin–Hailin–Mudanjiang"
+          "zh": "海林—牡丹江",
+          "en": "Hailin–Mudanjiang"
         },
         "description": {
-          "zh": "1932年2月17日日军占海林，5月21日占牡丹江。路线为示意简化。",
-          "en": "The Japanese took Hailin on 17 February 1932 and Mudanjiang on 21 May. The route is schematic."
+          "zh": "海林沦陷后，日军继续东进，5 月 21 日牡丹江沦陷。",
+          "en": "After Hailin the Japanese moved east and took Mudanjiang on 21 May."
         },
         "extensions": {
           "precision": "schematic"
