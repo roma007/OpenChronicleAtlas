@@ -38,6 +38,34 @@
 - 本地 `node:sqlite` 仍会打印 experimental 警告；生产镜像使用 Node 24。
 - `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm --filter @atlas/web build` 全过。
 
+## [v1.0.327] 2026-12-08 · 抗战 P2-a：拆分 9 条日军推进线，长期线标 area
+
+### Changed
+- 拆分 `japanese-invasion` 9 条跨多日/多阶段的推进线：
+  - 上海—南京（淞沪会战段 + 沪宁线西进段）；
+  - 哈尔滨—海林—牡丹江；
+  - 山海关—喜峰口（收束到喜峰口战斗 3/9—13）；
+  - 归绥—包头、六安—商城、开封—郑州（按事件当天收束）；
+  - 青岛—临沂（加临沂围攻段）；
+  - 南县—安乡—常德；
+  - 杭州—金华—衢州—上饶—南昌（浙赣会战四段）。
+- 给 10 条长期驻防/活动区域/铁路线加 `extensions.area: true`，不参与路线时间插值：
+  远征军滇西防线、第74军长沙—常德/常德—芷江、第5军昆仑关—昆明、
+  第18军石牌—常德—沅陵/上海—罗店—武汉、六安—立煌、第33集团军台儿庄—襄樊、
+  石碌—八所港、榆林—北黎铁路。
+- `japanese-changde-1943-11`、`japanese-zhegan-1942-05`、`japanese-shangrao-1942-06`
+  标 `routeEvent: false`（战役级事件，不代表某段行军线）。
+
+### Added
+- `check:route-time` 跳过 `defense` / `naval` / `supply` 与 `extensions.area`；
+  跨度 ≥30 天的战役事件容忍放宽到 30 天。
+- `docs/research/2026-12-08-抗日战争路线拆分-P2a.md`。
+
+### Notes
+- `pnpm check:route-time --atlas anti-japanese-war --days 15`：104 → 57（工具改进后）→ **39**。
+- `check:heads` / `check:routes` 对 anti-japanese-war 全绿；路线段 594 → 601。
+- 剩余 39 项列入 P2-b，主要是游击队活动区域、部队调动线、南下支队长线。
+
 ## [v1.0.326] 2026-12-08 · 长征 P1-b：拆分 8 条复合路线，时间错位清零
 
 ### Changed

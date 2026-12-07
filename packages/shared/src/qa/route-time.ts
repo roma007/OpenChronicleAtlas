@@ -158,9 +158,24 @@ function dateGap(
 
 function isRouteTimeExempt(route: AtlasRouteFeature): boolean {
   if (route.properties.extensions?.static === true) return true;
+  // 部队驻防/活动区域/长期转战线：表示一段时期的存在范围，不是一次行军。
+  if (route.properties.extensions?.area === true) return true;
+  // 防线、航线、补给线不是行军线，和 check:heads 的豁免保持一致。
+  const segmentType = route.properties.segmentType;
+  if (segmentType === 'defense' || segmentType === 'naval' || segmentType === 'supply') {
+    return true;
+  }
   // 城市/关隘等「地点线」通常只有几百米，日期跨度却是整个朝代；
   // 它们不是行军路线，按时间插值没有意义。
-  return buildRouteGeometry(route).totalLength < 2_000;
+  if (buildRouteGeometry(route).totalLength < 2_000) return true;
+  // 跨年度的「活动区域 / 转战区域」线是长期存在范围，不是一次行军。
+  if (segmentType === 'other') {
+    const duration =
+      parseDateString(route.properties.endDate) -
+      parseDateString(route.properties.startDate);
+    if (duration > 365 * 86_400_000) return true;
+  }
+  return false;
 }
 
 /** 路线日期区间是否与事件区间（外扩容忍天数）重叠 */
@@ -205,12 +220,19 @@ export function checkDatasetRouteTime(
     const eventEndDate = event.endDate ?? event.date;
     const point: [number, number] = [event.location.lng, event.location.lat];
     const precision = event.extensions?.datePrecision;
-    const effectiveToleranceDays =
-      precision === 'year'
-        ? Math.max(toleranceDays, 366)
-        : precision === 'month'
-          ? Math.max(toleranceDays, 31)
-          : toleranceDays;
+    const precisionTolerance =
+      precision === 'year' ? 366 : precision === 'month' ? 31 : 0;
+    // 跨度超过一个月的战役/事件，事件点只是代表点，日期也常是区间，
+    // 用日级 15 天去卡会产生大量无意义的「早/晚十几天」。
+    const eventSpanDays = event.endDate
+      ? diffDays(parseDateString(event.endDate), parseDateString(event.date))
+      : 0;
+    const campaignTolerance = eventSpanDays >= 30 ? 30 : 0;
+    const effectiveToleranceDays = Math.max(
+      toleranceDays,
+      precisionTolerance,
+      campaignTolerance,
+    );
 
     for (const entityId of event.entityIds) {
       const routes = routesByEntity.get(entityId);
