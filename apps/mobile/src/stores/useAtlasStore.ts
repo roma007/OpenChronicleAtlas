@@ -76,6 +76,11 @@ interface MobileAtlasState {
   bubbleEventId: string | null;
 
   activeEntityIds: Set<string>;
+  /**
+   * 语音讲解当前段落所讲部队（段落事件的主体并集 + 本段动画实体）。
+   * 地图据此把「当前主体」的路线画实、其余主体退成灰线（与 Web 一致）。
+   */
+  storyEntityIds: ReadonlySet<string>;
   filters: AtlasFilters;
   showTerritories: boolean;
   showAdminBoundaries: boolean;
@@ -108,6 +113,7 @@ interface MobileAtlasState {
   setBubbleEvent(eventId: string | null): void;
   toggleEntity(entityId: string): void;
   setActiveEntities(ids: string[]): void;
+  setStoryEntityIds(ids: readonly string[]): void;
   setLocale(locale: Locale): void;
   hydrateLocale(): Promise<void>;
   setFilters(filters: AtlasFilters): void;
@@ -182,6 +188,7 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
   bubbleEventId: null,
 
   activeEntityIds: new Set(),
+  storyEntityIds: new Set(),
   filters: EMPTY_FILTERS,
   showTerritories: true,
   showAdminBoundaries: true,
@@ -272,6 +279,10 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
 
   setBubbleEvent(eventId) {
     set({ bubbleEventId: eventId });
+  },
+
+  setStoryEntityIds(ids) {
+    set({ storyEntityIds: new Set(ids) });
   },
 
   setActiveEntities(ids) {

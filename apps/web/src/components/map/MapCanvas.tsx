@@ -114,6 +114,12 @@ interface LineEntry {
   /** 原始线宽与透明度，缩放、聚焦时在此基础上调整 */
   baseWeight: number;
   baseOpacity: number;
+  /** 主体原色，聚焦切换后用于还原 */
+  color: string;
+  /** 淡出为灰线（非当前讲解主体） */
+  ghosted: boolean;
+  /** 当前讲解主体：线加粗、保持原色 */
+  emphasized: boolean;
   dimmed: boolean;
   /** 播放时非当前事件主体的线路：整体压暗，突出当前行动 */
   muted: boolean;
@@ -497,6 +503,32 @@ function applyLineZIndex(entry: LineEntry, active: boolean): void {
   for (const point of entry.strongpoints) point.marker.setzIndex(90 + boost);
 }
 
+/** 非当前讲解主体的路线统一退成浅灰，避免多支红军同色分不清。 */
+const GHOST_ROUTE_COLOR = '#A8A29E';
+
+/**
+ * 按「压暗 / 淡出 / 聚焦」三种状态重设线样式。
+ * 缩放与聚焦都改线宽，集中在一处算，避免两个 effect 互相覆盖。
+ */
+function applyLineStyle(entry: LineEntry, zoomScale: number): void {
+  if (entry.ghosted) {
+    entry.line.setOptions({
+      strokeColor: GHOST_ROUTE_COLOR,
+      strokeWeight: Math.max(1, entry.baseWeight * zoomScale * 0.8),
+      strokeOpacity: 0.22,
+    });
+    return;
+  }
+  entry.line.setOptions({
+    strokeColor: entry.color,
+    strokeWeight: entry.baseWeight * zoomScale * (entry.emphasized ? 1.25 : 1),
+    strokeOpacity:
+      entry.baseOpacity *
+      (entry.dimmed ? 0.32 : 1) *
+      (entry.muted ? 0.35 : 1),
+  });
+}
+
 interface TerritoryVisibilityState {
   activeEntityIds: ReadonlySet<string>;
   currentTime: number;
@@ -805,6 +837,7 @@ export function MapCanvas() {
   const playing = useAtlasStore((state) => state.playing);
   const scrubbing = useAtlasStore((state) => state.scrubbing);
   const focusEventIds = useAtlasStore((state) => state.focusEventIds);
+  const storyEntityIds = useAtlasStore((state) => state.storyEntityIds);
   const selectedEventId = useAtlasStore((state) => state.selectedEventId);
   const showTerritories = useAtlasStore((state) => state.showTerritories);
   const showAdminBoundaries = useAtlasStore((state) => state.showAdminBoundaries);
@@ -1332,9 +1365,9 @@ export function MapCanvas() {
           ? resolveLocalized(route.properties.label, locale)
           : undefined;
       const restore = () => {
+        const current = lineEntriesRef.current.get(key);
+        if (current) applyLineStyle(current, zoomScaleRef.current);
         line.setOptions({
-          strokeWeight: weight * zoomScaleRef.current,
-          strokeOpacity: opacity,
           zIndex:
             50 + (lineEntriesRef.current.get(key)?.active ? ACTIVE_ROUTE_Z_BOOST : 0),
         });
@@ -1441,6 +1474,9 @@ export function MapCanvas() {
         strongpoints,
         baseWeight: weight,
         baseOpacity: opacity,
+        color: entity.color,
+        ghosted: false,
+        emphasized: false,
         dimmed: false,
         muted: false,
         active: false,
@@ -1516,7 +1552,7 @@ export function MapCanvas() {
     const scale = zoom <= 5 ? 0.78 : zoom >= 9 ? 1.45 : 1;
     zoomScaleRef.current = scale;
     for (const entry of lineEntriesRef.current.values()) {
-      entry.line.setOptions({ strokeWeight: entry.baseWeight * scale });
+      applyLineStyle(entry, scale);
     }
   }, [zoom, ready, dataset]);
 
@@ -1692,12 +1728,19 @@ export function MapCanvas() {
       entry.line.show();
 
       // 未尽之路：整条路线淡墨虚线，已走部分被实线覆盖
-      entry.ghost?.[progress < 0.999 && zoom >= ROUTE_GHOST_MIN_ZOOM ? 'show' : 'hide']();
+      entry.ghost?.[
+        !entry.ghosted && progress < 0.999 && zoom >= ROUTE_GHOST_MIN_ZOOM
+          ? 'show'
+          : 'hide'
+      ]();
 
       // 线头尾迹：线头后方 14km 的光晕，跟着推进位置走
       if (entry.trail) {
         const trailVisible =
-          zoom >= ROUTE_HEAD_MIN_ZOOM && progress > 0.01 && progress < 0.999;
+          !entry.ghosted &&
+          zoom >= ROUTE_HEAD_MIN_ZOOM &&
+          progress > 0.01 &&
+          progress < 0.999;
         if (trailVisible) {
           entry.trail.setPath(trailPath(entry.geometry, progress).map(toGcjPoint));
           entry.trail.show();
@@ -1709,7 +1752,10 @@ export function MapCanvas() {
       // 线头：显示在路线当前推进位置，路线走完后收起
       if (entry.head) {
         const sample =
-          zoom >= ROUTE_HEAD_MIN_ZOOM && progress > 0.01 && progress < 0.999
+          !entry.ghosted &&
+          zoom >= ROUTE_HEAD_MIN_ZOOM &&
+          progress > 0.01 &&
+          progress < 0.999
             ? sampleRoute(entry.geometry, entry.geometry.totalLength * progress)
             : null;
         if (sample) {
@@ -1723,29 +1769,46 @@ export function MapCanvas() {
 
       // 防御齿线：只显示已经被时间轴“画到”的部分；缩放过小时退化为细实线
       for (const tick of entry.ticks) {
-        const visible = zoom >= DEFENSE_TICK_MIN_ZOOM && tick.progress <= progress + 0.001;
+        const visible =
+          !entry.ghosted &&
+          zoom >= DEFENSE_TICK_MIN_ZOOM &&
+          tick.progress <= progress + 0.001;
         tick.marker[visible ? 'show' : 'hide']();
       }
 
-      // 聚焦当前：播放或拖动时间轴时，压暗已经走完的路线；
-      // 同时把非当前事件主体的线路整体退到背景，让当前行动线浮出来
+      // 聚焦当前主体：讲解中把本段所讲部队的路线画实，其余主体退成灰线；
+      // 播放或拖动时间轴时，已经走完的路线再压暗一档。
       const shouldDim = (playing || scrubbing) && progress >= 0.999;
+      // 讲解中「主体」由 storyEntityIds 判定：灰线已经承担背景化，不再额外压暗主体
       const shouldMute =
-        focusing && !focusEntityIds.has(entry.feature.properties.entityId);
-      if (shouldDim !== entry.dimmed || shouldMute !== entry.muted) {
-        entry.line.setOptions({
-          strokeOpacity:
-            entry.baseOpacity *
-            (shouldDim ? 0.32 : 1) *
-            (shouldMute ? 0.35 : 1),
-        });
+        storyEntityIds.size === 0 &&
+        focusing &&
+        !focusEventIds.has(entry.feature.properties.entityId);
+      // 国民党军的追堵线本来就淡，继续按「压暗」处理；只把其它红军主体退成灰线
+      const shouldGhost =
+        storyEntityIds.size > 0 &&
+        !storyEntityIds.has(entry.feature.properties.entityId) &&
+        !entry.feature.properties.entityId.startsWith('kmt-');
+      const shouldEmphasize =
+        storyEntityIds.size > 0 && storyEntityIds.has(entry.feature.properties.entityId);
+      if (
+        shouldDim !== entry.dimmed ||
+        shouldMute !== entry.muted ||
+        shouldGhost !== entry.ghosted ||
+        shouldEmphasize !== entry.emphasized
+      ) {
         entry.dimmed = shouldDim;
         entry.muted = shouldMute;
+        entry.ghosted = shouldGhost;
+        entry.emphasized = shouldEmphasize;
+        applyLineStyle(entry, zoomScaleRef.current);
       }
 
       // 据点：起点在路线出现后显示，终点在路线走完后显示
       for (const point of entry.strongpoints) {
-        const visible = point.progress === 0 ? progress > 0 : progress >= 0.999;
+        const visible =
+          !entry.ghosted &&
+          (point.progress === 0 ? progress > 0 : progress >= 0.999);
         point.marker[visible ? 'show' : 'hide']();
       }
     }
@@ -1875,7 +1938,7 @@ export function MapCanvas() {
       const point = entry.labelPoint;
       if (!label) continue;
       // 退到背景的路线不再挂番号牌，避免无关标签压住本段内容
-      if (entry.muted) {
+      if (entry.muted || entry.ghosted) {
         label.hide();
         continue;
       }
@@ -1924,7 +1987,7 @@ export function MapCanvas() {
       routeHighlightRef.current.halo.setOptions({ zIndex: 78 + boost });
       routeHighlightRef.current.line.setOptions({ zIndex: 79 + boost });
     }
-  }, [currentTime, dataset, activeEntityIds, filters, focusEventIds, ready, showTerritories, showAdminBoundaries, showRegionLabels, selectedRoute, locale, zoom, playing, scrubbing, t]);
+  }, [currentTime, dataset, activeEntityIds, filters, focusEventIds, storyEntityIds, ready, showTerritories, showAdminBoundaries, showRegionLabels, selectedRoute, locale, zoom, playing, scrubbing, t]);
 
   // 进入「跟随路线」时至少抬到 50°，让行进方向有纵深感；退出时恢复原视角
   useEffect(() => {

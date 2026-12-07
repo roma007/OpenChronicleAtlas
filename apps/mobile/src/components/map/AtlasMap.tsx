@@ -134,6 +134,9 @@ function rectsOverlap(a: ScreenRect, b: ScreenRect): boolean {
   );
 }
 
+/** 非当前讲解主体的路线统一退成浅灰，避免多支红军同色分不清（与 Web 同一颜色）。 */
+const GHOST_ROUTE_COLOR = '#A8A29E';
+
 interface RouteShape {
   key: string;
   entityId: string;
@@ -272,6 +275,7 @@ export function AtlasMap() {
   );
   const playing = useAtlasStore((state) => state.playing);
   const activeEntityIds = useAtlasStore((state) => state.activeEntityIds);
+  const storyEntityIds = useAtlasStore((state) => state.storyEntityIds);
   const filters = useAtlasStore((state) => state.filters);
   const selectedEventId = useAtlasStore((state) => state.selectedEventId);
   const selectEvent = useAtlasStore((state) => state.selectEvent);
@@ -663,37 +667,54 @@ export function AtlasMap() {
         const progress = rawProgress === 0 ? 0.001 : rawProgress;
 
         const entity = dataset.entitiesById.get(route.properties.entityId);
-        const color = entity?.color ?? colors.cinnabar;
+        // 非当前讲解主体的线路退成灰线（国民党军追堵线保持原样，本来就淡）
+        const ghosted =
+          storyEntityIds.size > 0 &&
+          !storyEntityIds.has(route.properties.entityId) &&
+          !route.properties.entityId.startsWith('kmt-');
+        const emphasized =
+          storyEntityIds.size > 0 && storyEntityIds.has(route.properties.entityId);
+        const color = ghosted ? GHOST_ROUTE_COLOR : entity?.color ?? colors.cinnabar;
         // 当前事件的线路：同一实体且当前时间已开始绘制。抬高层级压过其它图层。
         const active = Boolean(latest?.entityIds.includes(route.properties.entityId));
         const style = routeStyleForSegmentType(route.properties.segmentType);
         const isDefense = route.properties.segmentType === 'defense';
         const isKmt = route.properties.entityId.startsWith('kmt-');
         const useDefenseSymbol = isDefense && Boolean(route.properties.label);
-        const weight = isKmt
+        const baseStrokeWeight = isKmt
           ? isDefense
             ? style.weight
             : Math.max(2, style.weight - 1)
           : style.weight;
+        const weight = ghosted
+          ? Math.max(1, baseStrokeWeight * 0.8)
+          : baseStrokeWeight * (emphasized ? 1.25 : 1);
         const baseOpacity = isKmt
           ? Math.min(style.opacity, isDefense ? 0.65 : 0.6)
           : style.opacity;
         // 播放时压暗已经走完的路线；非当前事件主体的线路整体退到背景；
         // 正在推进的主体也压暗一档，让发光线头与「走过之后」形成明暗对比
         const focused = Boolean(latest?.entityIds.includes(route.properties.entityId));
-        const muted = Boolean(playing && latest && !focused);
+        // 讲解中「主体」由 storyEntityIds 判定：灰线已经承担背景化，不再额外压暗主体
+        const muted =
+          storyEntityIds.size > 0
+            ? false
+            : Boolean(playing && latest && !focused);
         const tracing = Boolean(playing && active && progress > 0.001 && progress < 0.999);
-        const opacity =
-          baseOpacity *
-          (playing && progress >= 0.999 ? 0.32 : 1) *
-          (muted ? 0.35 : 1) *
-          (tracing ? 0.6 : 1);
+        const opacity = ghosted
+          ? 0.22
+          : baseOpacity *
+            (playing && progress >= 0.999 ? 0.32 : 1) *
+            (muted ? 0.35 : 1) *
+            (tracing ? 0.6 : 1);
 
         const signature = [
           dataset.manifest.id,
           Math.round(progress * 1000),
           active ? 1 : 0,
           muted ? 1 : 0,
+          ghosted ? 1 : 0,
+          emphasized ? 1 : 0,
           playing ? 1 : 0,
           zoom,
           locale,
@@ -706,7 +727,7 @@ export function AtlasMap() {
 
         // 未尽之路是整条路线，坐标与时间无关，缓存起来避免每个节拍重复转换
         let ghostPoints: MapPoint[] = [];
-        if (progress < 0.999 && zoom >= ROUTE_GHOST_MIN_ZOOM) {
+        if (!ghosted && progress < 0.999 && zoom >= ROUTE_GHOST_MIN_ZOOM) {
           const cachedGhost = ghostCacheRef.current.get(key);
           if (cachedGhost) {
             ghostPoints = cachedGhost;
@@ -716,7 +737,7 @@ export function AtlasMap() {
           }
         }
 
-        const label = route.properties.label
+        const label = route.properties.label && !ghosted
           ? {
               key: `route-label:${key}`,
               point: toGcjPoint(route.properties.labelPoint ?? routeLabelPoint(geometry)),
@@ -731,6 +752,7 @@ export function AtlasMap() {
         const ticks: RouteShape['ticks'] = [];
         if (
           useDefenseSymbol &&
+          !ghosted &&
           geometry.totalLength >= 30_000 &&
           zoom >= DEFENSE_TICK_MIN_ZOOM
         ) {
@@ -760,7 +782,7 @@ export function AtlasMap() {
         }
 
         const strongpoints: RouteShape['strongpoints'] = [];
-        if (useDefenseSymbol) {
+        if (useDefenseSymbol && !ghosted) {
           const first = geometry.coordinates[0];
           const last = geometry.coordinates.at(-1);
           if (first) {
@@ -806,6 +828,7 @@ export function AtlasMap() {
     zoom,
     playing,
     latest,
+    storyEntityIds,
   ]);
 
   const selectedShape = useMemo(

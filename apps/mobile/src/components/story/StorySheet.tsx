@@ -133,6 +133,7 @@ export function StorySheet({
   const requestView = useAtlasStore((state) => state.requestView);
   const selectEvent = useAtlasStore((state) => state.selectEvent);
   const setBubbleEvent = useAtlasStore((state) => state.setBubbleEvent);
+  const setStoryEntityIds = useAtlasStore((state) => state.setStoryEntityIds);
   const { locale, t, dateLocale } = useI18n();
 
   const [story, setStory] = useState<StoryFile | null>(null);
@@ -277,6 +278,16 @@ export function StorySheet({
       setCurrentTime(time);
       setDisplayTime(time);
       setFocusEventId(segment.eventIds[0] ?? null);
+      // 当前主体：本段事件的实体并集 + 本段动画实体（与 Web 同一规则）
+      const entityIds = new Set<string>();
+      const animated = segment.routeAnimation?.entityId;
+      if (animated) entityIds.add(animated);
+      for (const id of segment.eventIds) {
+        for (const entityId of dataset?.eventsById.get(id)?.entityIds ?? []) {
+          entityIds.add(entityId);
+        }
+      }
+      setStoryEntityIds([...entityIds]);
       cueIndexRef.current = -1;
 
       const event = dataset?.eventsById.get(segment.eventIds[0] ?? '');
@@ -289,7 +300,15 @@ export function StorySheet({
         });
       }
     },
-    [dataset, pause, requestView, selectEvent, setBubbleEvent, setCurrentTime],
+    [
+      dataset,
+      pause,
+      requestView,
+      selectEvent,
+      setBubbleEvent,
+      setCurrentTime,
+      setStoryEntityIds,
+    ],
   );
 
   // 切段：定位地图与时间，并清掉上一段遗留的自动播放/结束标记。
@@ -362,8 +381,10 @@ export function StorySheet({
     () => () => {
       if (advanceTimerRef.current) clearTimeout(advanceTimerRef.current);
       player.pause();
+      // 关闭讲解时收起主体高亮，地图回到普通浏览状态
+      setStoryEntityIds([]);
     },
-    [player],
+    [player, setStoryEntityIds],
   );
 
   const totalDuration = durations.reduce((sum, value) => sum + (value || 0), 0);

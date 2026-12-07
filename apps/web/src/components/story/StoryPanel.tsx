@@ -40,6 +40,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   const selectEvent = useAtlasStore((state) => state.selectEvent);
   const setBubbleEvent = useAtlasStore((state) => state.setBubbleEvent);
   const setFocusEventIds = useAtlasStore((state) => state.setFocusEventIds);
+  const setStoryEntityIds = useAtlasStore((state) => state.setStoryEntityIds);
   const { locale, t, dateLocale } = useI18n();
 
   const [story, setStory] = useState<StoryFile | null>(null);
@@ -69,7 +70,13 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   const atlasId = dataset?.manifest.id ?? 'long-march';
 
   // 关闭讲解时收起焦点事件，地图回到普通浏览状态
-  useEffect(() => () => setFocusEventIds([]), [setFocusEventIds]);
+  useEffect(
+    () => () => {
+      setFocusEventIds([]);
+      setStoryEntityIds([]);
+    },
+    [setFocusEventIds, setStoryEntityIds],
+  );
 
   useEffect(() => {
     let cancelled = false;
@@ -179,6 +186,16 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       setDisplayTime(time);
       setFocusEventId(segment.eventIds[0] ?? null);
       setFocusEventIds(focusIdsFor(segment.eventIds));
+      // 当前主体：本段事件的实体并集，加上本段动画实体（会师段因此同时点亮两支部队）。
+      const entityIds = new Set<string>();
+      const animated = segment.routeAnimation?.entityId;
+      if (animated) entityIds.add(animated);
+      for (const id of segment.eventIds) {
+        for (const entityId of dataset?.eventsById.get(id)?.entityIds ?? []) {
+          entityIds.add(entityId);
+        }
+      }
+      setStoryEntityIds([...entityIds]);
       cueIndexRef.current = -1;
 
       const event = dataset?.eventsById.get(segment.eventIds[0] ?? '');
@@ -200,6 +217,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       setBubbleEvent,
       setCurrentTime,
       setFocusEventIds,
+      setStoryEntityIds,
     ],
   );
 

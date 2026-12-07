@@ -167,6 +167,11 @@ interface AtlasState {
    * 地图据此把无关事件与路线退到背景；为空时不影响时间轴播放的行为。
    */
   focusEventIds: ReadonlySet<string>;
+  /**
+   * 语音讲解当前段落所讲部队（段落事件的主体并集 + 本段动画实体）。
+   * 地图据此把「当前主体」的路线画实、其余主体退成灰线，避免多支红军同色分不清。
+   */
+  storyEntityIds: ReadonlySet<string>;
 
   mapView: ShareView | null;
   viewRequest: ViewRequest | null;
@@ -222,6 +227,7 @@ interface AtlasState {
   resetPlayback(): void;
   setBubbleEvent(eventId: string | null): void;
   setFocusEventIds(eventIds: readonly string[]): void;
+  setStoryEntityIds(entityIds: readonly string[]): void;
 
   setMapView(view: ShareView): void;
   requestView(view: ShareView): void;
@@ -263,6 +269,7 @@ export const useAtlasStore = create<AtlasState>((set, get) => ({
   speed: 1,
   bubbleEventId: null,
   focusEventIds: new Set(),
+  storyEntityIds: new Set(),
 
   mapView: null,
   viewRequest: null,
@@ -303,6 +310,7 @@ export const useAtlasStore = create<AtlasState>((set, get) => ({
       filters: EMPTY_FILTERS,
       bubbleEventId: null,
       focusEventIds: new Set(),
+      storyEntityIds: new Set(),
       mapView: null,
       viewRequest: null,
       regionFocus: null,
@@ -693,6 +701,10 @@ export const useAtlasStore = create<AtlasState>((set, get) => ({
   setFocusEventIds(eventIds) {
     // 每次都换新 Set，保证订阅者一定收到变化（同一批事件重复设置也幂等）
     set({ focusEventIds: new Set(eventIds) });
+  },
+
+  setStoryEntityIds(entityIds) {
+    set({ storyEntityIds: new Set(entityIds) });
   },
 
   setMapView(view) {
