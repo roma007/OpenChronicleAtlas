@@ -1184,11 +1184,71 @@
           [
             102.489,
             31.49
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-06-19",
+        "endDate": "1935-06-26",
+        "order": 28,
+        "segmentType": "advance",
+        "name": {
+          "zh": "懋功—两河口",
+          "en": "Maogong–Lianghekou"
+        },
+        "description": {
+          "zh": "1935 年 6 月 18 日懋功会师后，中央红军于 6 月 25 日到两河口，26 日召开两河口会议。",
+          "en": "After the Maogong link-up on 18 June 1935, the Central Red Army reached Lianghekou on 25 June and held the Lianghekou meeting on 26 June."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.489,
+            31.49
           ],
           [
             102.313,
             31.707
           ],
+          [
+            102.28,
+            31.87
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-06-26",
+        "endDate": "1935-06-29",
+        "order": 110,
+        "segmentType": "advance",
+        "name": {
+          "zh": "两河口—梦笔山—卓克基",
+          "en": "Lianghekou–Mengbi Mountain–Zhuokeji"
+        },
+        "description": {
+          "zh": "两河口会议后，中央红军翻越梦笔山，6 月 29 日进占卓克基。",
+          "en": "After the Lianghekou meeting the Central Red Army crossed Mengbi Mountain and occupied Zhuokeji on 29 June."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             102.28,
             31.87
@@ -1201,6 +1261,36 @@
             102.598,
             32.233
           ],
+          [
+            102.99,
+            32.062
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-06-29",
+        "endDate": "1935-07-10",
+        "order": 111,
+        "segmentType": "advance",
+        "name": {
+          "zh": "卓克基—长板山—芦花",
+          "en": "Zhuokeji–Changban Mountain–Luhua"
+        },
+        "description": {
+          "zh": "中央红军由卓克基北上，7 月 2—9 日翻越长板山（雅克夏山），7 月 10 日中共中央进驻黑水芦花寨。",
+          "en": "The Central Red Army moved north from Zhuokeji, crossed Changban (Yakxia) Mountain on 2–9 July, and the Central Committee entered Luhua, Heishui, on 10 July."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             102.99,
             32.062
@@ -1225,17 +1315,17 @@
       },
       "properties": {
         "entityId": "central-red-army",
-        "startDate": "1935-06-19",
+        "startDate": "1935-07-22",
         "endDate": "1935-08-20",
-        "order": 28,
+        "order": 112,
         "segmentType": "advance",
         "name": {
-          "zh": "懋功—两河口—梦笔山—卓克基—长板山—芦花—昌德山—达古山—毛儿盖",
-          "en": "Maogong–Lianghekou–Mengbi Mountain–Zhuokeji–Changban Mountain–Luhua–Changde Mountain–Dagu Mountain–Maoergai"
+          "zh": "芦花—昌德山—达古山—毛儿盖",
+          "en": "Luhua–Changde Mountain–Dagu Mountain–Maoergai"
         },
         "description": {
-          "zh": "中央红军由懋功北上，经两河口、梦笔山、卓克基、长板山（雅克夏）、芦花、昌德山、达古山，进抵毛儿盖。路线为示意，待按行军日志细化。",
-          "en": "The Central Red Army moved north from Maogong through Lianghekou, Mengbi Mountain, Zhuokeji, Changban Mountain (Yakexia), Luhua, Changde Mountain, and Dagu Mountain to Maoergai. The route is schematic and awaits refinement from march logs."
+          "zh": "芦花会议后，中央机关 7 月下旬离开芦花，经昌德、打古翻越昌德山、达古山，8 月进抵毛儿盖；8 月 20 日召开毛儿盖会议。",
+          "en": "After the Luhua meeting the Central Committee left Luhua in late July, crossed Changde and Dagu Mountains via Changde and Dagu, and reached Maoergai in August; the Maoergai meeting was held on 20 August."
         },
         "extensions": {
           "precision": "schematic"
