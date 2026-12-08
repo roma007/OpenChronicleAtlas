@@ -95,6 +95,7 @@ fi
 echo
 echo "== 4. 构建 =="
 run pnpm -s build
+run pnpm -s --filter @atlas/api build
 if [ "$DRY" = 0 ]; then
   # build:search-index 会重写 generatedAt 与 dataVersion，属于构建副产物，还原成提交里的版本
   git checkout -- data/atlases/search-index.json data/atlases/index.json 2>/dev/null || true
@@ -107,6 +108,9 @@ run "ssh -o BatchMode=yes $HOST 'sudo rm -rf /srv/atlas.prev && sudo cp -a /srv/
 echo
 echo "== 6. 同步 =="
 run "rsync -az --delete apps/web/dist/ $HOST:/srv/atlas/"
+run "rsync -az services/atlas-api/dist/ $HOST:/srv/atlas-api/dist/"
+run "rsync -az services/atlas-api/package.json $HOST:/srv/atlas-api/package.json"
+run "ssh -o BatchMode=yes $HOST 'sudo systemctl restart atlas-api && sleep 1 && curl -fsS http://127.0.0.1:8090/api/health >/dev/null && echo \"  atlas-api OK\"'"
 
 echo
 echo "== 7. 自检 =="
@@ -116,7 +120,7 @@ else
   ok=1
   # 2026-11-24 起正式入口走 https（备案通过、TLS 上线）。tailnet 的 8081 只作排障，
   # 不作发布判据：它不校验证书、也不是用户看到的那个站。
-  for path in "/" "/search" "/atlas/three-kingdoms"; do
+  for path in "/" "/search" "/atlas/three-kingdoms" "/membership"; do
     code="$(curl -s -o /dev/null -w '%{http_code}' "$SITE$path" || echo 000)"
     printf '  %-24s %s\n' "$path" "$code"
     [ "$code" = "200" ] || ok=0
@@ -132,6 +136,10 @@ else
   icp="$(curl -s "$SITE/" | grep -c '粤ICP备2026058093号-2' || true)"
   printf '  %-24s %s\n' "ICP 备案号" "$([ "${icp:-0}" -gt 0 ] && echo 可见 || echo 缺失)"
   [ "${icp:-0}" -gt 0 ] || ok=0
+  # 会员 API 只监听本机 8090；公网 /api 由 nginx 反代（见 /srv/ops requests）
+  api_code="$(ssh -o BatchMode=yes "$HOST" "curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8090/api/health" || echo 000)"
+  printf '  %-24s %s\n' "/api/health (local)" "$api_code"
+  [ "$api_code" = "200" ] || ok=0
   [ "$ok" = 1 ] || fail "自检未通过。回滚：ssh $HOST 'sudo rsync -a --delete /srv/atlas.prev/ /srv/atlas/'"
 fi
 
