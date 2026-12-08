@@ -71,6 +71,16 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.332] 2026-12-08 · EAS 生产/预览构建启用会员入口
+
+### Changed
+- `apps/mobile/eas.json`：`preview` 与 `production` profile 注入
+  `EXPO_PUBLIC_MEMBERSHIP_ENABLED=1`，保证 TestFlight/内测包显示会员中心与 Apple IAP；
+  之前只有 `EXPO_PUBLIC_DATA_BASE_URL`，打出来的包会员入口会被关闭。
+
+### Notes
+- 本次不改运行时代码，只改 EAS 构建环境；Web/桌面仍由 `VITE_MEMBERSHIP_ENABLED` 控制。
+
 ## [v1.0.331] 2026-12-08 · 会员中心打开时自动同步 Apple 订阅
 
 ### Changed
