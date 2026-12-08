@@ -2,6 +2,7 @@ import { MEMBERSHIP_PLANS } from '@atlas/shared';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useEffect, useState } from 'react';
 import {
+  Linking,
   Platform,
   ScrollView,
   StyleSheet,
@@ -12,6 +13,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AnimatedPressable } from '../components/common/AnimatedPressable';
 import { LanguageToggle } from '../components/common/LanguageToggle';
+import { SITE_URL } from '../config';
 import { AppleIapButtons } from '../components/membership/AppleIapButtons';
 import { AppleSignInButton } from '../components/membership/AppleSignInButton';
 import { membershipEnabled } from '../data/membership';
@@ -199,6 +201,25 @@ export function MembershipScreen({ navigation }: Props) {
             </View>
           </>
         )}
+
+        {/* 订阅类 App 的合规披露：周期、自动续费、取消路径、隐私政策与使用条款 */}
+        <Text style={styles.legalText}>{t('member.subscriptionTerms')}</Text>
+        <View style={styles.legalLinks}>
+          <AnimatedPressable
+            onPress={() => {
+              void Linking.openURL(`${SITE_URL}/privacy`);
+            }}
+          >
+            <Text style={styles.legalLink}>{t('member.privacy')}</Text>
+          </AnimatedPressable>
+          <AnimatedPressable
+            onPress={() => {
+              void Linking.openURL('https://www.apple.com/legal/internet-services/itunes/dev/stdeula/');
+            }}
+          >
+            <Text style={styles.legalLink}>{t('member.terms')}</Text>
+          </AnimatedPressable>
+        </View>
       </ScrollView>
     </SafeAreaView>
   );
@@ -257,8 +278,7 @@ const styles = StyleSheet.create({
   cardTitle: { fontSize: 20, fontWeight: '700', color: colors.ink },
   userName: { fontSize: 12, color: colors.inkSoft },
   status: { marginTop: spacing.xs, fontSize: 24, fontWeight: '700', color: colors.ink },
-  statusActive: { color: colors.cinnabar },
-  muted: { fontSize: 13, lineHeight: 21, color: colors.inkSoft },
+  statusActive: { color: colors.cinnabar },  muted: { fontSize: 13, lineHeight: 21, color: colors.inkSoft },
   hint: { fontSize: 12, color: colors.inkSoft, opacity: 0.75 },
   input: {
     marginTop: spacing.sm,
@@ -325,4 +345,21 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   planButtonText: { fontSize: 11, color: colors.inkSoft + '99' },
+  legalText: {
+    marginTop: spacing.lg,
+    fontSize: 11,
+    lineHeight: 18,
+    color: colors.inkSoft + 'cc',
+  },
+  legalLinks: {
+    marginTop: spacing.xs,
+    marginBottom: spacing.xl,
+    flexDirection: 'row',
+    gap: spacing.lg,
+  },
+  legalLink: {
+    fontSize: 11,
+    color: colors.cinnabar,
+    textDecorationLine: 'underline',
+  },
 });

@@ -233,6 +233,9 @@ const zh = {
   'member.devHint': '开发环境：先登录，再用后台接口发放会员。',
   'member.loginHint': '登录后查看会员状态与有效期。',
   'member.appleSigningIn': '正在通过 Apple 登录…',
+  'member.subscriptionTerms': '订阅按所选周期自动续期，除非在当前周期结束前至少 24 小时取消。费用在确认购买时从 Apple 账户扣除，可在 App Store 账户设置中管理与取消。',
+  'member.privacy': '隐私政策',
+  'member.terms': '使用条款',
   'member.appleError': 'Apple 登录失败，请重试',
   'member.appleUnavailable': '当前设备不支持 Apple 登录',
 
@@ -581,6 +584,9 @@ const en: Record<keyof typeof zh, string> = {
   'member.devHint': 'Development: sign in, then grant membership through the admin API.',
   'member.loginHint': 'Sign in to view your membership and expiry.',
   'member.appleSigningIn': 'Signing in with Apple…',
+  'member.subscriptionTerms': 'Subscriptions renew automatically for the selected period unless cancelled at least 24 hours before the current period ends. Payment is charged to your Apple account; manage or cancel in your App Store account settings.',
+  'member.privacy': 'Privacy Policy',
+  'member.terms': 'Terms of Use',
   'member.appleError': 'Apple sign-in failed. Please try again.',
   'member.appleUnavailable': 'Apple sign-in is unavailable on this device',
 
