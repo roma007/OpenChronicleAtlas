@@ -71,6 +71,13 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.331] 2026-12-08 · 会员中心打开时自动同步 Apple 订阅
+
+### Changed
+- `AppleIapButtons` 在会员中心打开、已连接且已登录时静默执行一次
+  `restorePurchases` + `getAvailablePurchases`，把续费/换设备后的最新交易重新上报验签；
+  用户不必先手动点“恢复购买”。
+
 ## [v1.0.330] 2026-12-08 · Apple IAP 客户端、JWS 验签与订阅商品接入
 
 ### Added

@@ -136,6 +136,26 @@ export function AppleIapButtons() {
     }
   };
 
+  // 打开会员中心时静默同步一次当前订阅，续费/换设备后不用手动点“恢复购买”。
+  useEffect(() => {
+    if (!connected || !user || !token) return;
+    let cancelled = false;
+    void (async () => {
+      try {
+        const purchases = await restoreApplePurchases();
+        for (const purchase of purchases) {
+          await verifyAndFinishPurchase(purchase, token);
+        }
+        if (!cancelled) await useMembershipStore.getState().refresh();
+      } catch {
+        // 静默同步失败不覆盖页面；用户仍可手动恢复或重新购买。
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [connected, token, user?.id]);
+
   return (
     <View style={styles.root}>
       <Text style={styles.sectionTitle}>{t('member.plans')}</Text>
