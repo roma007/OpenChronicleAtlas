@@ -130,6 +130,31 @@ export async function fetchPlaybackUrl(
   }
 }
 
+export interface AppleVerifyResponse {
+  membership: MembershipSnapshot;
+  transaction: {
+    transactionId: string;
+    originalTransactionId: string;
+    productId: string;
+    environment: string;
+    expiresAt: string;
+  };
+}
+
+export async function verifyApplePurchase(
+  jws: string,
+  token: string,
+): Promise<AppleVerifyResponse> {
+  return request<AppleVerifyResponse>(
+    '/v1/iap/apple/verify',
+    {
+      method: 'POST',
+      body: JSON.stringify({ jws }),
+    },
+    token,
+  );
+}
+
 export async function logoutSession(token: string): Promise<void> {
   await request<{ ok: boolean }>('/v1/auth/logout', { method: 'POST' }, token);
 }

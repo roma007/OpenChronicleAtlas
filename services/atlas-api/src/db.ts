@@ -75,6 +75,27 @@ CREATE INDEX IF NOT EXISTS memberships_user_expiry
 
 CREATE INDEX IF NOT EXISTS sessions_user
   ON sessions(user_id);
+
+CREATE TABLE IF NOT EXISTS apple_transactions (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  transaction_id TEXT NOT NULL UNIQUE,
+  original_transaction_id TEXT NOT NULL,
+  product_id TEXT NOT NULL,
+  environment TEXT NOT NULL,
+  app_account_token TEXT,
+  purchase_at TEXT,
+  expires_at TEXT,
+  revocation_at TEXT,
+  signed_transaction TEXT NOT NULL,
+  created_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS apple_transactions_user
+  ON apple_transactions(user_id);
+
+CREATE INDEX IF NOT EXISTS apple_transactions_original
+  ON apple_transactions(original_transaction_id);
 `;
 
 let database: DatabaseSync | null = null;
@@ -273,6 +294,102 @@ export function grantMembership(
   );
 
   return getMembershipSnapshot(userId);
+}
+
+/**
+ * 商店订阅：以商店返回的到期日为准，不自行加天数。
+ * 同一 originalTransactionId 重复验单时更新到期日，保证续费/恢复购买幂等。
+ */
+export function applyStoreMembership(
+  userId: string,
+  plan: MembershipPlan,
+  source: string,
+  externalId: string,
+  expiresAt: string,
+  autoRenew: boolean,
+): MembershipSnapshot {
+  const db = openDatabase();
+  const existing = db
+    .prepare(
+      `SELECT id FROM memberships
+       WHERE user_id = ? AND source = ? AND external_id = ?
+       ORDER BY created_at DESC LIMIT 1`,
+    )
+    .get(userId, source, externalId) as { id: string } | undefined;
+
+  const now = new Date().toISOString();
+  if (existing) {
+    db.prepare(
+      `UPDATE memberships
+       SET plan = ?, status = 'active', expires_at = ?, auto_renew = ?
+       WHERE id = ?`,
+    ).run(plan, expiresAt, autoRenew ? 1 : 0, existing.id);
+  } else {
+    db.prepare(
+      `INSERT INTO memberships
+         (id, user_id, plan, source, status, starts_at, expires_at, auto_renew, external_id, created_at)
+       VALUES (?, ?, ?, ?, 'active', ?, ?, ?, ?, ?)`,
+    ).run(
+      randomUUID(),
+      userId,
+      plan,
+      source,
+      now,
+      expiresAt,
+      autoRenew ? 1 : 0,
+      externalId,
+      now,
+    );
+  }
+
+  return getMembershipSnapshot(userId);
+}
+
+export interface AppleTransactionRecord {
+  userId: string;
+  transactionId: string;
+  originalTransactionId: string;
+  productId: string;
+  environment: string;
+  appAccountToken: string | null;
+  purchaseAt: string | null;
+  expiresAt: string | null;
+  revocationAt: string | null;
+  signedTransaction: string;
+}
+
+export function recordAppleTransaction(record: AppleTransactionRecord): void {
+  openDatabase()
+    .prepare(
+      `INSERT INTO apple_transactions
+         (id, user_id, transaction_id, original_transaction_id, product_id, environment,
+          app_account_token, purchase_at, expires_at, revocation_at, signed_transaction, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(transaction_id) DO UPDATE SET
+         user_id = excluded.user_id,
+         original_transaction_id = excluded.original_transaction_id,
+         product_id = excluded.product_id,
+         environment = excluded.environment,
+         app_account_token = excluded.app_account_token,
+         purchase_at = excluded.purchase_at,
+         expires_at = excluded.expires_at,
+         revocation_at = excluded.revocation_at,
+         signed_transaction = excluded.signed_transaction`,
+    )
+    .run(
+      randomUUID(),
+      record.userId,
+      record.transactionId,
+      record.originalTransactionId,
+      record.productId,
+      record.environment,
+      record.appAccountToken,
+      record.purchaseAt,
+      record.expiresAt,
+      record.revocationAt,
+      record.signedTransaction,
+      new Date().toISOString(),
+    );
 }
 
 export function listSessions(userId: string): Array<{

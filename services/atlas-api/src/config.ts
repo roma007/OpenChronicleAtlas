@@ -36,6 +36,20 @@ export const config = {
   mediaSecret: env('MEDIA_SECRET', 'dev-only-media-secret-change-me'),
   adminToken: env('ADMIN_TOKEN', 'dev-only-admin-token-change-me'),
   devLoginEnabled: envBool('DEV_LOGIN_ENABLED', nodeEnv !== 'production'),
+  appleBundleId: env('APPLE_BUNDLE_ID', 'com.openchronicle.atlas'),
+  appleAppId: envInt('APPLE_APP_ID', 6_833_958_182),
+  appleRootCertDir: path.resolve(
+    env('APPLE_ROOT_CERT_DIR', path.join(serviceRoot, 'certs')),
+  ),
+  appleOnlineChecks: envBool('APPLE_ONLINE_CHECKS', nodeEnv === 'production'),
+  appleMonthlyProductId: env(
+    'APPLE_MONTHLY_PRODUCT_ID',
+    'com.openchronicle.atlas.member.monthly',
+  ),
+  appleYearlyProductId: env(
+    'APPLE_YEARLY_PRODUCT_ID',
+    'com.openchronicle.atlas.member.yearly',
+  ),
   corsOrigins: env(
     'CORS_ORIGINS',
     'http://127.0.0.1:5180,http://localhost:5180,https://atlas.openapp.asia,tauri://localhost',

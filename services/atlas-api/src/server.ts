@@ -3,6 +3,7 @@ import path from 'node:path';
 import { URL, fileURLToPath } from 'node:url';
 import { config, assertProductionSecrets } from './config.js';
 import {
+  applyStoreMembership,
   createSession,
   findSession,
   getMembershipSnapshot,
@@ -10,11 +11,13 @@ import {
   grantMembership,
   listSessions,
   openDatabase,
+  recordAppleTransaction,
   revokeAllSessions,
   revokeSession,
   type MembershipPlan,
   type SessionContext,
 } from './db.js';
+import { applePlanForProduct, isoFromAppleMs, verifyAppleTransaction } from './apple.js';
 import { createMediaUrl, serveMedia } from './media.js';
 import { getStorySegmentAccess } from './story-access.js';
 
@@ -217,6 +220,75 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
     const session = requireSession(req, res);
     if (!session) return;
     json(res, 200, mePayload(session.user));
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/iap/apple/verify') {
+    const session = requireSession(req, res);
+    if (!session) return;
+    const body = await readJson(req);
+    const signedTransaction = stringField(body, 'jws');
+
+    const transaction = await verifyAppleTransaction(signedTransaction);
+    const plan = applePlanForProduct(transaction.productId);
+    if (!plan) {
+      fail(res, 400, 'UNKNOWN_PRODUCT', '未知的 Apple 商品');
+      return;
+    }
+    if (transaction.revocationDate) {
+      fail(res, 403, 'REVOKED', '该交易已退款或撤销');
+      return;
+    }
+    const expiresAt = isoFromAppleMs(transaction.expiresDate);
+    if (!expiresAt) {
+      fail(res, 400, 'NO_EXPIRY', '订阅交易缺少到期时间');
+      return;
+    }
+    if (
+      transaction.appAccountToken &&
+      transaction.appAccountToken !== session.user.id
+    ) {
+      fail(res, 403, 'ACCOUNT_MISMATCH', '该购买属于其他账号');
+      return;
+    }
+
+    const originalTransactionId =
+      transaction.originalTransactionId ?? transaction.transactionId;
+    if (!transaction.transactionId || !originalTransactionId) {
+      fail(res, 400, 'BAD_TRANSACTION', '交易缺少 transactionId');
+      return;
+    }
+
+    const membership = applyStoreMembership(
+      session.user.id,
+      plan,
+      'apple',
+      originalTransactionId,
+      expiresAt,
+      true,
+    );
+    recordAppleTransaction({
+      userId: session.user.id,
+      transactionId: transaction.transactionId,
+      originalTransactionId,
+      productId: transaction.productId ?? '',
+      environment: transaction.environment ?? '',
+      appAccountToken: transaction.appAccountToken ?? null,
+      purchaseAt: isoFromAppleMs(transaction.purchaseDate),
+      expiresAt,
+      revocationAt: null,
+      signedTransaction,
+    });
+    json(res, 200, {
+      membership,
+      transaction: {
+        transactionId: transaction.transactionId,
+        originalTransactionId,
+        productId: transaction.productId,
+        environment: transaction.environment,
+        expiresAt,
+      },
+    });
     return;
   }
 

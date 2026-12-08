@@ -2,6 +2,7 @@ import { MEMBERSHIP_PLANS } from '@atlas/shared';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useEffect, useState } from 'react';
 import {
+  Platform,
   ScrollView,
   StyleSheet,
   Text,
@@ -11,6 +12,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AnimatedPressable } from '../components/common/AnimatedPressable';
 import { LanguageToggle } from '../components/common/LanguageToggle';
+import { AppleIapButtons } from '../components/membership/AppleIapButtons';
 import { membershipEnabled } from '../data/membership';
 import { useI18n } from '../hooks/useI18n';
 import type { RootStackParamList } from '../navigation/types';
@@ -171,22 +173,28 @@ export function MembershipScreen({ navigation }: Props) {
           </>
         ) : null}
 
-        <Text style={styles.sectionTitle}>{t('member.plans')}</Text>
-        <View style={styles.planGrid}>
-          {[MEMBERSHIP_PLANS.monthly, MEMBERSHIP_PLANS.yearly].map((plan) => (
-            <View key={plan.id} style={styles.plan}>
-              <Text style={styles.planTitle}>
-                {plan.id === 'monthly' ? t('member.plan.monthly') : t('member.plan.yearly')}
-              </Text>
-              <Text style={styles.hint}>
-                {t('member.plan.days', { days: plan.durationDays })}
-              </Text>
-              <View style={styles.planButtonDisabled}>
-                <Text style={styles.planButtonText}>{t('member.purchaseSoon')}</Text>
-              </View>
+        {Platform.OS === 'ios' && user ? (
+          <AppleIapButtons />
+        ) : (
+          <>
+            <Text style={styles.sectionTitle}>{t('member.plans')}</Text>
+            <View style={styles.planGrid}>
+              {[MEMBERSHIP_PLANS.monthly, MEMBERSHIP_PLANS.yearly].map((plan) => (
+                <View key={plan.id} style={styles.plan}>
+                  <Text style={styles.planTitle}>
+                    {plan.id === 'monthly' ? t('member.plan.monthly') : t('member.plan.yearly')}
+                  </Text>
+                  <Text style={styles.hint}>
+                    {t('member.plan.days', { days: plan.durationDays })}
+                  </Text>
+                  <View style={styles.planButtonDisabled}>
+                    <Text style={styles.planButtonText}>{t('member.purchaseSoon')}</Text>
+                  </View>
+                </View>
+              ))}
             </View>
-          ))}
-        </View>
+          </>
+        )}
       </ScrollView>
     </SafeAreaView>
   );
