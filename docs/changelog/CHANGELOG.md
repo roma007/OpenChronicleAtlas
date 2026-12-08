@@ -90,6 +90,10 @@
 ### Docs
 - `docs/plans/2026-12-08-会员内购配置.md`：App Store Connect 商品、价格、销售范围与待办。
 
+### Fixed
+- `scripts/deploy.sh` 同步 atlas-api 时排除服务器上的 `node/` 运行时目录，避免
+  `rsync --delete` 误删 Node 二进制导致 systemd `203/EXEC`。
+
 ### Notes
 - App Store Connect 两个订阅均为「准备提交」，未提交审核；首个订阅必须随新 iOS 版本一起提交。
 - 审核截图/备注、App Store Server Notifications、华为 IAP 仍待完成。
