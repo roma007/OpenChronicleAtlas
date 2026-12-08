@@ -359,11 +359,11 @@ function applyLabelPalette(element: HTMLElement, color: string): void {
 }
 
 /**
- * 找出「这个事件对应的路线段」：
- * 1. 优先日期区间包含事件日期的同主体路线；
- * 2. 其次取事件之前最近开始的一段；
- * 3. 再次取事件之后最先开始的一段。
- * 防线没有行进箭头，不参与；尚未走到（progress 为 0）的路线也不参与。
+ * 找出「这个事件对应的路线段」：只认「同主体、且事件日期落在行军时段内」的路线。
+ * 防线没有行进箭头，不参与；尚未开始（progress 为负）的路线也不参与。
+ * 事件日期不落在任何一段的时段内时返回 undefined，让标记停在事件原始坐标——
+ * 不能退而跟「之前最近开始的一段」，否则会把标记拖到无关旧路线的终点
+ * （例如滇军金沙江封锁被拖到上一段「驰援贵阳」的终点贵阳）。
  */
 function routeForEvent(
   event: AtlasEvent,
@@ -380,16 +380,16 @@ function routeForEvent(
     const properties = entry.feature.properties;
     if (properties.segmentType === 'defense') continue;
     if (!event.entityIds.includes(properties.entityId)) continue;
-    if (entry.progress <= 0) continue;
 
     const start = parseDateString(properties.startDate);
     const end = parseDateString(properties.endDate);
-    const inRange = time >= start && time <= end;
-    const distance = inRange ? 0 : time >= start ? time - start : start - time;
-    const rank = inRange ? 0 : time >= start ? 1 : 2;
+    if (time < start || time > end) continue;
+    // 事件日期恰为路线起点时 progress 为 0，此时线头就在起点，可以跟
+    if (entry.progress < 0) continue;
+
     // 多主体事件（如会师）优先跟事件的第一主体，避免跟到另一方
     const entityRank = properties.entityId === event.entityIds[0] ? 0 : 1;
-    const score = entityRank * 1e11 + rank * 1e12 + distance;
+    const score = entityRank * 1e11;
 
     if (score < bestScore) {
       best = entry;
