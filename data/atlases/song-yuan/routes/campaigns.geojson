@@ -227,7 +227,7 @@
       "properties": {
         "entityId": "northern-song",
         "startDate": "1041-02-01",
-        "endDate": "1041-03-31",
+        "endDate": "1041-02-28",
         "order": 7,
         "segmentType": "counterattack",
         "name": {
@@ -367,7 +367,7 @@
       "properties": {
         "entityId": "western-xia",
         "startDate": "1082-08-01",
-        "endDate": "1082-10-31",
+        "endDate": "1082-09-30",
         "order": 11,
         "segmentType": "counterattack",
         "name": {
@@ -423,6 +423,40 @@
         "type": "LineString",
         "coordinates": [
           [
+            119.4,
+            29.5
+          ],
+          [
+            120.15,
+            30.27
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "northern-song",
+        "startDate": "1120-10-01",
+        "endDate": "1120-12-29",
+        "order": 14,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "方腊起义：睦州—杭州",
+          "en": "Fang La revolt: Muzhou–Hangzhou"
+        },
+        "description": {
+          "zh": "1120 年十月方腊在睦州起义，十二月攻占杭州。",
+          "en": "Fang La rose at Muzhou in October 1120 and took Hangzhou in December."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             120.15,
             30.27
           ],
@@ -438,17 +472,17 @@
       },
       "properties": {
         "entityId": "northern-song",
-        "startDate": "1120-10-01",
-        "endDate": "1121-04-30",
-        "order": 14,
+        "startDate": "1120-12-29",
+        "endDate": "1121-04-24",
+        "order": 100,
         "segmentType": "counterattack",
         "name": {
-          "zh": "杭州—睦州—青溪（方腊之乱与官军进剿）",
-          "en": "Hangzhou–Muzhou–Qingxi (Fang La’s revolt and the Song counter-offensive)"
+          "zh": "官军进剿：杭州—睦州—青溪",
+          "en": "Government counter-offensive: Hangzhou–Muzhou–Qingxi"
         },
         "description": {
-          "zh": "宣和二年（1120）十月初九方腊起于睦州青溪帮源洞，十一月息坑大捷，十二月克睦州、歙州并攻入杭州；宣和三年（1121）正月童贯、谭稹率十五万南下，分王禀（自杭州趋睦州）、刘镇（趋歙州）两路，二月围杭州、三月复睦州与青溪、四月破帮源洞擒方腊。本段为整个战事的轴线，杭州—睦州—青溪三点依次对应官军反攻方向；原线作 1120 年九月杭州—睦州，方向与日期均误。路线为示意。",
-          "en": "On 9 October 1120 Fang La rose at Bangyuan cave in Qingxi, Muzhou; after the Xikeng victory in November he took Muzhou and Shezhou in the twelfth month and entered Hangzhou. In the first month of 1121 Tong Guan and Tan Zhen led 150,000 men south in two columns under Wang Bing (Hangzhou to Muzhou) and Liu Zhen (to Shezhou); Hangzhou was besieged in the second month, Muzhou and Qingxi recovered in the third and Bangyuan cave broken in the fourth with Fang La captured. The segment is the axis of the whole war, its three points following the government counter-offensive; the former line ran Hangzhou–Muzhou in the ninth month of 1120, wrong in both direction and date. The line is schematic."
+          "zh": "官军收复杭州、睦州后进逼青溪，1121 年四月攻破帮源洞。",
+          "en": "After retaking Hangzhou and Muzhou the government troops closed on Qingxi and stormed Bangyuan Cave in April 1121."
         },
         "extensions": {
           "precision": "schematic"
@@ -651,7 +685,7 @@
       "properties": {
         "entityId": "jin",
         "startDate": "1130-08-01",
-        "endDate": "1130-10-31",
+        "endDate": "1130-09-30",
         "order": 20,
         "segmentType": "counterattack",
         "name": {
@@ -685,7 +719,7 @@
       "properties": {
         "entityId": "jin",
         "startDate": "1140-04-01",
-        "endDate": "1140-06-30",
+        "endDate": "1140-05-31",
         "order": 21,
         "segmentType": "counterattack",
         "name": {
@@ -855,7 +889,7 @@
       "properties": {
         "entityId": "southern-song",
         "startDate": "1163-04-01",
-        "endDate": "1163-06-30",
+        "endDate": "1163-05-31",
         "order": 26,
         "segmentType": "counterattack",
         "name": {
@@ -893,7 +927,7 @@
       "properties": {
         "entityId": "mongol-yuan",
         "startDate": "1209-03-01",
-        "endDate": "1209-06-30",
+        "endDate": "1209-05-31",
         "order": 27,
         "segmentType": "advance",
         "name": {
