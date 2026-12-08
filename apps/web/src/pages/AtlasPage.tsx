@@ -15,6 +15,7 @@ import { MapCanvas } from '../components/map/MapCanvas';
 import { BasemapToggle } from '../components/map/BasemapToggle';
 import { useAtlasStore } from '../stores/useAtlasStore';
 import { LanguageToggle } from '../components/layout/LanguageToggle';
+import { membershipEnabled } from '../data/membership';
 import { useI18n } from '../hooks/useI18n';
 
 export function AtlasPage() {
@@ -138,6 +139,14 @@ export function AtlasPage() {
             >
               {t('nav.search')}
             </Link>
+            {membershipEnabled ? (
+              <Link
+                to="/membership"
+                className="shrink-0 rounded-full border border-cinnabar/30 px-3 py-1.5 text-xs text-cinnabar transition hover:bg-cinnabar hover:text-parchment"
+              >
+                {t('nav.membership')}
+              </Link>
+            ) : null}
             <div className="min-w-0">
               <h1 className="truncate font-serif text-lg font-semibold tracking-wider text-ink">
                 {manifest ? resolveLocalized(manifest.title, locale) : t('common.loading')}

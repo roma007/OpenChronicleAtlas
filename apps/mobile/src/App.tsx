@@ -22,6 +22,7 @@ import { ErrorBoundary } from './components/system/ErrorBoundary';
 import { StatusOverlay } from './components/system/StatusOverlay';
 import { AtlasScreen } from './screens/AtlasScreen';
 import { GalleryScreen } from './screens/GalleryScreen';
+import { MembershipScreen } from './screens/MembershipScreen';
 import { SearchScreen } from './screens/SearchScreen';
 import { colors, radii, spacing } from './theme';
 import { LanguageToggle } from './components/common/LanguageToggle';
@@ -170,6 +171,7 @@ export default function App() {
             <Stack.Screen name="Gallery" component={GalleryScreen} />
             <Stack.Screen name="Atlas" component={AtlasScreen} />
             <Stack.Screen name="Search" component={SearchScreen} />
+            <Stack.Screen name="Membership" component={MembershipScreen} />
           </Stack.Navigator>
         </NavigationContainer>
         <StatusOverlay />

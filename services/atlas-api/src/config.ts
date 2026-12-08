@@ -1,0 +1,56 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const serviceRoot = path.resolve(here, '..');
+const repoRoot = path.resolve(serviceRoot, '../..');
+
+function env(name: string, fallback: string): string {
+  const value = process.env[name];
+  return value && value.trim() ? value.trim() : fallback;
+}
+
+function envInt(name: string, fallback: number): number {
+  const value = Number(process.env[name]);
+  return Number.isFinite(value) && value > 0 ? Math.trunc(value) : fallback;
+}
+
+function envBool(name: string, fallback: boolean): boolean {
+  const value = process.env[name];
+  if (value === undefined) return fallback;
+  return value === '1' || value.toLowerCase() === 'true';
+}
+
+const nodeEnv = env('NODE_ENV', 'development');
+
+export const config = {
+  nodeEnv,
+  host: env('HOST', '127.0.0.1'),
+  port: envInt('PORT', 8090),
+  publicBaseUrl: env('PUBLIC_BASE_URL', 'http://127.0.0.1:8090').replace(/\/+$/, ''),
+  dbPath: path.resolve(env('DB_PATH', path.join(serviceRoot, '.data', 'atlas.sqlite'))),
+  dataDir: path.resolve(env('DATA_DIR', path.join(repoRoot, 'data', 'atlases'))),
+  mediaDir: path.resolve(env('MEDIA_DIR', path.join(repoRoot, 'data', 'atlases'))),
+  sessionTtlDays: envInt('SESSION_TTL_DAYS', 90),
+  mediaTokenTtlSeconds: envInt('MEDIA_TOKEN_TTL_SECONDS', 600),
+  mediaSecret: env('MEDIA_SECRET', 'dev-only-media-secret-change-me'),
+  adminToken: env('ADMIN_TOKEN', 'dev-only-admin-token-change-me'),
+  devLoginEnabled: envBool('DEV_LOGIN_ENABLED', nodeEnv !== 'production'),
+  corsOrigins: env(
+    'CORS_ORIGINS',
+    'http://127.0.0.1:5180,http://localhost:5180,https://atlas.openapp.asia,tauri://localhost',
+  )
+    .split(',')
+    .map((origin) => origin.trim())
+    .filter(Boolean),
+} as const;
+
+export function assertProductionSecrets(): void {
+  if (config.nodeEnv !== 'production') return;
+  if (config.mediaSecret === 'dev-only-media-secret-change-me') {
+    throw new Error('生产环境必须设置 MEDIA_SECRET');
+  }
+  if (config.adminToken === 'dev-only-admin-token-change-me') {
+    throw new Error('生产环境必须设置 ADMIN_TOKEN');
+  }
+}

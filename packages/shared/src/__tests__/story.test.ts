@@ -4,11 +4,16 @@ import {
   buildStorySubtitleParts,
   flattenStory,
   formatStoryClock,
+  isStorySegmentFree,
+  isStorySegmentUnlocked,
+  storyAccess,
   storyCameraCues,
   storyFileSchema,
+  storyRequiredFeature,
   storyTimingPath,
   type StoryFile,
 } from '../story';
+import type { MembershipSnapshot } from '../membership';
 
 const story: StoryFile = storyFileSchema.parse({
   schemaVersion: '1.0.0',
@@ -96,5 +101,45 @@ describe('story helpers', () => {
     expect(formatStoryClock(0)).toBe('0:00');
     expect(formatStoryClock(65.9)).toBe('1:05');
     expect(formatStoryClock(Number.NaN)).toBe('0:00');
+  });
+
+  it('缺省故事为免费，旧数据不受影响', () => {
+    expect(storyAccess(story)).toBe('free');
+    expect(storyRequiredFeature(story)).toBe('voice');
+    expect(isStorySegmentFree(story, story.chapters[0]!.segments[0]!)).toBe(true);
+  });
+
+  it('会员故事只有 preview 段免费', () => {
+    const paid = storyFileSchema.parse({
+      ...story,
+      access: 'members',
+      chapters: [
+        {
+          ...story.chapters[0]!,
+          segments: [
+            { ...story.chapters[0]!.segments[0]!, preview: true },
+            story.chapters[0]!.segments[1]!,
+          ],
+        },
+      ],
+    });
+    expect(storyAccess(paid)).toBe('members');
+    expect(isStorySegmentFree(paid, paid.chapters[0]!.segments[0]!)).toBe(true);
+    expect(isStorySegmentFree(paid, paid.chapters[0]!.segments[1]!)).toBe(false);
+
+    const active: MembershipSnapshot = {
+      status: 'active',
+      expiresAt: '2027-12-01T00:00:00.000Z',
+      features: ['voice'],
+    };
+    const expired: MembershipSnapshot = {
+      status: 'expired',
+      expiresAt: '2026-01-01T00:00:00.000Z',
+      features: ['voice'],
+    };
+    const now = Date.parse('2026-12-08T00:00:00.000Z');
+    expect(isStorySegmentUnlocked(paid, paid.chapters[0]!.segments[1]!, active, now)).toBe(true);
+    expect(isStorySegmentUnlocked(paid, paid.chapters[0]!.segments[1]!, expired, now)).toBe(false);
+    expect(isStorySegmentUnlocked(paid, paid.chapters[0]!.segments[0]!, expired, now)).toBe(true);
   });
 });

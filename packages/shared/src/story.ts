@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { hasMembershipFeature, type MembershipSnapshot } from './membership';
 import { dateStringSchema, localizedStringSchema } from './schema/atlas';
 
 /**
@@ -28,6 +29,15 @@ export const storyRouteAnimationSchema = z
     message: 'routeAnimation 的 endDate 不能早于 startDate',
   });
 
+/**
+ * 故事访问级别：
+ * - free：所有人可听；
+ * - members：需要对应会员功能，段级 `preview` 可免费试听。
+ * 缺省为 free，保证旧故事数据向后兼容。
+ */
+export const storyAccessSchema = z.enum(['free', 'members']);
+export type StoryAccess = z.infer<typeof storyAccessSchema>;
+
 export const storySegmentSchema = z.object({
   id: z.string().min(1),
   eventIds: z.array(z.string().min(1)).min(1),
@@ -42,6 +52,8 @@ export const storySegmentSchema = z.object({
   routeAnimation: storyRouteAnimationSchema.optional(),
   /** 音频结束后停顿多久再进下一段 */
   pauseAfterMs: z.number().min(0).max(10_000).optional(),
+  /** 付费故事中可免费试听的段；仅 access=members 时有意义 */
+  preview: z.boolean().optional(),
 });
 
 export const storyChapterSchema = z.object({
@@ -57,6 +69,10 @@ export const storyFileSchema = z
     atlasId: z.string().min(1),
     title: localizedStringSchema,
     subtitle: localizedStringSchema.optional(),
+    /** 缺省 free；付费故事设为 members。 */
+    access: storyAccessSchema.optional(),
+    /** 会员功能 key，缺省 voice；与 membership.ts 的 feature 对应。 */
+    requiredFeature: z.string().min(1).optional(),
     chapters: z.array(storyChapterSchema).min(1),
   })
   .superRefine((story, ctx) => {
@@ -147,6 +163,37 @@ export function flattenStory(story: StoryFile): FlatStorySegment[] {
       segmentIndex,
     })),
   );
+}
+
+/** 故事访问级别，缺省 free。 */
+export function storyAccess(story: Pick<StoryFile, 'access'>): StoryAccess {
+  return story.access ?? 'free';
+}
+
+/** 故事要求的会员功能，缺省 voice。 */
+export function storyRequiredFeature(
+  story: Pick<StoryFile, 'requiredFeature'>,
+): string {
+  return story.requiredFeature ?? 'voice';
+}
+
+/** 段是否免费（故事本身免费，或该段标记 preview）。 */
+export function isStorySegmentFree(
+  story: Pick<StoryFile, 'access'>,
+  segment: Pick<StorySegment, 'preview'>,
+): boolean {
+  return storyAccess(story) === 'free' || segment.preview === true;
+}
+
+/** 当前会员快照下，该段是否可播放。 */
+export function isStorySegmentUnlocked(
+  story: Pick<StoryFile, 'access' | 'requiredFeature'>,
+  segment: Pick<StorySegment, 'preview'>,
+  membership: MembershipSnapshot | null | undefined,
+  now: number = Date.now(),
+): boolean {
+  if (isStorySegmentFree(story, segment)) return true;
+  return hasMembershipFeature(membership, storyRequiredFeature(story), now);
 }
 
 /** camera.cues 在 schema 中是 passthrough，读取时再做一次类型收窄。 */

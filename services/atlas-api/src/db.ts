@@ -1,0 +1,308 @@
+import { createHash, randomBytes, randomUUID } from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { DatabaseSync } from 'node:sqlite';
+import { config } from './config.js';
+
+/** 与 packages/shared/src/membership.ts 保持一致；服务端只下发当前启用的收费功能。 */
+const MEMBERSHIP_FEATURES = ['voice'] as const;
+export type MembershipPlan = 'monthly' | 'yearly';
+
+const PLAN_DAYS: Record<MembershipPlan, number> = {
+  monthly: 30,
+  yearly: 365,
+};
+
+export interface UserRow {
+  id: string;
+  phone: string | null;
+  email: string | null;
+  display_name: string | null;
+  created_at: string;
+  deleted_at: string | null;
+}
+
+export interface MembershipSnapshot {
+  status: 'active' | 'grace' | 'expired' | 'none';
+  plan?: MembershipPlan;
+  startsAt?: string;
+  expiresAt?: string;
+  autoRenew?: boolean;
+  features: readonly string[];
+}
+
+export interface SessionContext {
+  user: UserRow;
+  sessionId: string;
+}
+
+const SCHEMA = `
+CREATE TABLE IF NOT EXISTS users (
+  id TEXT PRIMARY KEY,
+  phone TEXT UNIQUE,
+  email TEXT UNIQUE,
+  display_name TEXT,
+  created_at TEXT NOT NULL,
+  deleted_at TEXT
+);
+
+CREATE TABLE IF NOT EXISTS sessions (
+  id TEXT PRIMARY KEY,
+  token_hash TEXT NOT NULL UNIQUE,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  device_id TEXT,
+  platform TEXT,
+  created_at TEXT NOT NULL,
+  expires_at TEXT NOT NULL,
+  last_seen TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS memberships (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  plan TEXT NOT NULL CHECK (plan IN ('monthly', 'yearly')),
+  source TEXT NOT NULL,
+  status TEXT NOT NULL CHECK (status IN ('active', 'grace', 'expired', 'revoked')),
+  starts_at TEXT NOT NULL,
+  expires_at TEXT NOT NULL,
+  auto_renew INTEGER NOT NULL DEFAULT 0,
+  external_id TEXT,
+  created_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS memberships_user_expiry
+  ON memberships(user_id, expires_at DESC);
+
+CREATE INDEX IF NOT EXISTS sessions_user
+  ON sessions(user_id);
+`;
+
+let database: DatabaseSync | null = null;
+
+export function openDatabase(): DatabaseSync {
+  if (database) return database;
+  fs.mkdirSync(path.dirname(config.dbPath), { recursive: true });
+  const db = new DatabaseSync(config.dbPath);
+  db.exec('PRAGMA journal_mode = WAL;');
+  db.exec('PRAGMA foreign_keys = ON;');
+  db.exec(SCHEMA);
+  database = db;
+  return db;
+}
+
+export function closeDatabase(): void {
+  database?.close();
+  database = null;
+}
+
+function nowIso(): string {
+  return new Date().toISOString();
+}
+
+function addDaysIso(base: Date, days: number): string {
+  return new Date(base.getTime() + days * 86_400_000).toISOString();
+}
+
+function hashToken(token: string): string {
+  return createHash('sha256').update(token).digest('hex');
+}
+
+function newToken(): string {
+  return randomBytes(32).toString('hex');
+}
+
+export function normalizePhone(value: string): string {
+  const digits = value.replace(/[^\d+]/g, '');
+  if (!digits) throw new Error('手机号为空');
+  return digits.startsWith('+') ? digits : `+86${digits}`;
+}
+
+export function getOrCreateUserByPhone(phoneInput: string, displayName?: string): UserRow {
+  const db = openDatabase();
+  const phone = normalizePhone(phoneInput);
+  const existing = db
+    .prepare('SELECT * FROM users WHERE phone = ? AND deleted_at IS NULL')
+    .get(phone) as UserRow | undefined;
+  if (existing) return existing;
+
+  const now = nowIso();
+  const user: UserRow = {
+    id: randomUUID(),
+    phone,
+    email: null,
+    display_name: displayName ?? null,
+    created_at: now,
+    deleted_at: null,
+  };
+  db.prepare(
+    'INSERT INTO users (id, phone, email, display_name, created_at, deleted_at) VALUES (?, ?, ?, ?, ?, NULL)',
+  ).run(user.id, user.phone, user.email, user.display_name, user.created_at);
+  return user;
+}
+
+export function createSession(
+  userId: string,
+  deviceId: string | null,
+  platform: string | null,
+): { token: string; expiresAt: string } {
+  const db = openDatabase();
+  const token = newToken();
+  const now = new Date();
+  const expiresAt = addDaysIso(now, config.sessionTtlDays);
+  db.prepare(
+    `INSERT INTO sessions (id, token_hash, user_id, device_id, platform, created_at, expires_at, last_seen)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+  ).run(
+    randomUUID(),
+    hashToken(token),
+    userId,
+    deviceId,
+    platform,
+    now.toISOString(),
+    expiresAt,
+    now.toISOString(),
+  );
+  return { token, expiresAt };
+}
+
+export function findSession(token: string): SessionContext | null {
+  const db = openDatabase();
+  const row = db
+    .prepare(
+      `SELECT s.id AS session_id, u.*
+       FROM sessions s
+       JOIN users u ON u.id = s.user_id
+       WHERE s.token_hash = ? AND s.expires_at > ? AND u.deleted_at IS NULL`,
+    )
+    .get(hashToken(token), nowIso()) as (UserRow & { session_id: string }) | undefined;
+  if (!row) return null;
+
+  const { session_id: sessionId, ...user } = row;
+  db.prepare('UPDATE sessions SET last_seen = ? WHERE id = ?').run(nowIso(), sessionId);
+  return { user, sessionId };
+}
+
+export function revokeSession(sessionId: string): void {
+  openDatabase().prepare('DELETE FROM sessions WHERE id = ?').run(sessionId);
+}
+
+export function revokeAllSessions(userId: string): void {
+  openDatabase().prepare('DELETE FROM sessions WHERE user_id = ?').run(userId);
+}
+
+export function getMembershipSnapshot(userId: string): MembershipSnapshot {
+  const db = openDatabase();
+  const row = db
+    .prepare(
+      `SELECT plan, status, starts_at, expires_at, auto_renew
+       FROM memberships
+       WHERE user_id = ? AND status IN ('active', 'grace')
+       ORDER BY expires_at DESC
+       LIMIT 1`,
+    )
+    .get(userId) as
+    | {
+        plan: MembershipPlan;
+        status: 'active' | 'grace';
+        starts_at: string;
+        expires_at: string;
+        auto_renew: number;
+      }
+    | undefined;
+
+  if (!row) {
+    return { status: 'none', features: [] };
+  }
+
+  const active = Date.parse(row.expires_at) > Date.now();
+  if (!active) {
+    return {
+      status: 'expired',
+      plan: row.plan,
+      startsAt: row.starts_at,
+      expiresAt: row.expires_at,
+      autoRenew: Boolean(row.auto_renew),
+      features: [],
+    };
+  }
+
+  return {
+    status: row.status,
+    plan: row.plan,
+    startsAt: row.starts_at,
+    expiresAt: row.expires_at,
+    autoRenew: Boolean(row.auto_renew),
+    features: MEMBERSHIP_FEATURES,
+  };
+}
+
+export function isMember(userId: string): boolean {
+  const snapshot = getMembershipSnapshot(userId);
+  return snapshot.status === 'active' || snapshot.status === 'grace';
+}
+
+/** 后台赠送/测试发放：从当前到期日顺延，过期则从今天起算。 */
+export function grantMembership(
+  userId: string,
+  plan: MembershipPlan,
+  source: string,
+  externalId?: string,
+): MembershipSnapshot {
+  const db = openDatabase();
+  const current = getMembershipSnapshot(userId);
+  const base =
+    current.expiresAt && Date.parse(current.expiresAt) > Date.now()
+      ? new Date(current.expiresAt)
+      : new Date();
+  const startsAt = new Date().toISOString();
+  const expiresAt = addDaysIso(base, PLAN_DAYS[plan]);
+
+  db.prepare(
+    `INSERT INTO memberships
+       (id, user_id, plan, source, status, starts_at, expires_at, auto_renew, external_id, created_at)
+     VALUES (?, ?, ?, ?, 'active', ?, ?, 0, ?, ?)`,
+  ).run(
+    randomUUID(),
+    userId,
+    plan,
+    source,
+    startsAt,
+    expiresAt,
+    externalId ?? null,
+    new Date().toISOString(),
+  );
+
+  return getMembershipSnapshot(userId);
+}
+
+export function listSessions(userId: string): Array<{
+  id: string;
+  deviceId: string | null;
+  platform: string | null;
+  createdAt: string;
+  lastSeen: string;
+  expiresAt: string;
+}> {
+  const rows = openDatabase()
+    .prepare(
+      `SELECT id, device_id, platform, created_at, last_seen, expires_at
+       FROM sessions WHERE user_id = ? AND expires_at > ?
+       ORDER BY last_seen DESC`,
+    )
+    .all(userId, nowIso()) as Array<{
+    id: string;
+    device_id: string | null;
+    platform: string | null;
+    created_at: string;
+    last_seen: string;
+    expires_at: string;
+  }>;
+  return rows.map((row) => ({
+    id: row.id,
+    deviceId: row.device_id,
+    platform: row.platform,
+    createdAt: row.created_at,
+    lastSeen: row.last_seen,
+    expiresAt: row.expires_at,
+  }));
+}

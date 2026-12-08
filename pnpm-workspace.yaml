@@ -1,6 +1,7 @@
 packages:
   - apps/*
   - packages/*
+  - services/*
 
 patchedDependencies:
   expo-gaode-map@2.3.2: patches/expo-gaode-map@2.3.2.patch

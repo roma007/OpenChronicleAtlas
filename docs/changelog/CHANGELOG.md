@@ -36,6 +36,7 @@
 
 ### Notes
 - 本批**没有**把 `long-march` 标成 `members`，线上音频仍公开；等 Apple/华为内购与会员页完成后再切数据。
+- 本批会员代码在并行数据修复期间被工作区清理过一次，已恢复并重新验证后提交；不要对含未跟踪文件的工作区执行 `git clean`。
 - 本地 `node:sqlite` 仍会打印 experimental 警告；生产镜像使用 Node 24。
 - `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm --filter @atlas/web build` 全过。
 

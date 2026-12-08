@@ -12,6 +12,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { resolveDataImage } from '../data/client';
+import { membershipEnabled } from '../data/membership';
 import type { RootStackParamList } from '../navigation/types';
 import { useAtlasStore } from '../stores/useAtlasStore';
 import { colors, radii, spacing } from '../theme';
@@ -134,12 +135,22 @@ export function GalleryScreen({ navigation }: Props) {
             </View>
             <Text style={styles.title}>{t('app.title')}</Text>
             <Text style={styles.subtitle}>{t('app.tagline')}</Text>
-            <AnimatedPressable
-              style={styles.searchButton}
-              onPress={() => navigation.navigate('Search')}
-            >
-              <Text style={styles.searchButtonText}>{t('gallery.searchEvents')}</Text>
-            </AnimatedPressable>
+            <View style={styles.headerActions}>
+              <AnimatedPressable
+                style={styles.searchButton}
+                onPress={() => navigation.navigate('Search')}
+              >
+                <Text style={styles.searchButtonText}>{t('gallery.searchEvents')}</Text>
+              </AnimatedPressable>
+              {membershipEnabled ? (
+                <AnimatedPressable
+                  style={[styles.searchButton, styles.membershipButton]}
+                  onPress={() => navigation.navigate('Membership')}
+                >
+                  <Text style={styles.membershipButtonText}>{t('nav.membership')}</Text>
+                </AnimatedPressable>
+              ) : null}
+            </View>
             <Text style={styles.sectionTitle}>{t('gallery.subtitle')}</Text>
           </View>
         }
@@ -222,6 +233,12 @@ const styles = StyleSheet.create({
   kicker: { fontSize: 10, letterSpacing: 3, color: colors.cinnabar, fontWeight: '600' },
   title: { fontSize: 32, fontWeight: '700', color: colors.ink },
   subtitle: { fontSize: 14, lineHeight: 22, color: colors.inkSoft },
+  headerActions: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.sm,
+    marginTop: spacing.sm,
+  },
   searchButton: {
     alignSelf: 'flex-start',
     borderWidth: 1,
@@ -229,9 +246,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     paddingVertical: 8,
     borderRadius: radii.pill,
-    marginTop: spacing.sm,
   },
   searchButtonText: { color: colors.inkSoft, fontSize: 13 },
+  membershipButton: {
+    borderColor: colors.cinnabar + '66',
+  },
+  membershipButtonText: { color: colors.cinnabar, fontSize: 13 },
   sectionTitle: {
     marginTop: spacing.lg,
     fontSize: 18,

@@ -27,8 +27,11 @@ import {
   type ReactNode,
 } from 'react';
 import { dataUrl, fetchDataJson } from '../../data/client';
+import { MembershipRequiredError, membershipEnabled } from '../../data/membership';
 import { useI18n } from '../../hooks/useI18n';
 import { useAtlasStore } from '../../stores/useAtlasStore';
+import { useMembershipStore } from '../../stores/useMembershipStore';
+import { VoicePaywall } from './VoicePaywall';
 
 const SPEEDS = [0.75, 1, 1.25, 1.5] as const;
 
@@ -46,6 +49,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   const [story, setStory] = useState<StoryFile | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [paywallOpen, setPaywallOpen] = useState(false);
   const [index, setIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [progress, setProgress] = useState(0);
@@ -65,6 +69,10 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   const playAfterLoadRef = useRef(false);
   const advanceTimerRef = useRef<number | undefined>(undefined);
   const cueIndexRef = useRef(-1);
+  const speedRef = useRef(speed);
+  const tRef = useRef(t);
+  speedRef.current = speed;
+  tRef.current = t;
   timingsRef.current = timingCache;
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
@@ -77,6 +85,14 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     },
     [setFocusEventIds, setStoryEntityIds],
   );
+
+  // 打开讲解时同步一次会员状态；未接会员时不发请求。
+  useEffect(() => {
+    if (!membershipEnabled) return;
+    if (!useMembershipStore.getState().initialized) {
+      void useMembershipStore.getState().refresh();
+    }
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -270,14 +286,58 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     const segment = currentRef.current?.segment;
     if (!segment) return;
     const audio = audioRef.current;
-    if (audio) {
+    let cancelled = false;
+
+    const loadPublicAudio = () => {
+      if (!audio) return;
       audio.pause();
       audio.src = dataUrl(`${atlasId}/${segment.audio}`);
       audio.load();
-      audio.playbackRate = speed;
+      audio.playbackRate = speedRef.current;
+    };
+
+    if (!audio) {
+      setProgress(0);
+      seekMapToSegment(segment);
+      return;
     }
+
+    audio.pause();
     setProgress(0);
     seekMapToSegment(segment);
+
+    if (!membershipEnabled) {
+      loadPublicAudio();
+      return;
+    }
+
+    void useMembershipStore
+      .getState()
+      .playbackUrl(atlasId, segment.id)
+      .then((url) => {
+        if (cancelled) return;
+        audio.src = url;
+        audio.load();
+        audio.playbackRate = speedRef.current;
+        setPaywallOpen(false);
+      })
+      .catch((playbackError: unknown) => {
+        if (cancelled) return;
+        audio.removeAttribute('src');
+        audio.load();
+        setPlaying(false);
+        if (playbackError instanceof MembershipRequiredError) {
+          setPaywallOpen(true);
+        } else {
+          setError(
+            playbackError instanceof Error ? playbackError.message : tRef.current('story.error'),
+          );
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
     // speed 只影响播放速率，不触发重新加载
   }, [atlasId, current?.segment.id, seekMapToSegment]);
 
@@ -642,6 +702,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
           ))}
         </select>
       </div>
+      {paywallOpen ? <VoicePaywall onClose={() => setPaywallOpen(false)} /> : null}
     </StoryShell>
   );
 }

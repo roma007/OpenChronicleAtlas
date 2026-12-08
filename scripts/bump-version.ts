@@ -61,6 +61,7 @@ for (const file of [
   'apps/mobile/package.json',
   'packages/shared/package.json',
   'apps/desktop/package.json',
+  'services/atlas-api/package.json',
 ]) {
   updateJson(file, (json) => {
     json.version = next;
