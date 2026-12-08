@@ -114,10 +114,8 @@ changed_atlases="$(git diff --cached --name-only | sed -n 's#^data/atlases/\([^/
 if [ -n "$changed_atlases" ]; then
   for atlas in $changed_atlases; do
     pnpm -s check:heads --atlas "$atlas"
-    # 长征专题已清零，用硬门槛防止回归；其它专题按分期计划逐步纳入。
-    if [ "$atlas" = "long-march" ]; then
-      pnpm -s check:route-time --atlas long-march --fail --days 15
-    fi
+    # 全部专题已清零（P4 完成），时间错位硬门槛，防止回归；例外须登记 route-time.allow.json。
+    pnpm -s check:route-time --atlas "$atlas" --fail --days 15
   done
 fi
 
