@@ -3,6 +3,7 @@ import { FREE_MEMBERSHIP } from '@atlas/shared';
 import { create } from 'zustand';
 import {
   ApiError,
+  appleLogin,
   clearMembershipToken,
   devLogin,
   fetchMe,
@@ -23,6 +24,11 @@ interface MembershipState {
   initialize: () => Promise<void>;
   refresh: () => Promise<void>;
   loginDev: (phone: string) => Promise<void>;
+  loginApple: (params: {
+    identityToken: string;
+    nonce?: string;
+    displayName?: string | null;
+  }) => Promise<void>;
   logout: () => Promise<void>;
   playbackUrl: (atlasId: string, segmentId: string) => Promise<string>;
 }
@@ -103,6 +109,18 @@ export const useMembershipStore = create<MembershipState>((set, get) => ({
 
   loginDev: async (phone: string) => {
     const result = await devLogin(phone);
+    await writeMembershipToken(result.token);
+    set({
+      token: result.token,
+      user: result.user,
+      membership: result.membership,
+      initialized: true,
+      error: null,
+    });
+  },
+
+  loginApple: async (params) => {
+    const result = await appleLogin(params);
     await writeMembershipToken(result.token);
     set({
       token: result.token,

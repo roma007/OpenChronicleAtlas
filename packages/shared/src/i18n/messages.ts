@@ -232,6 +232,9 @@ const zh = {
   'member.error': '会员状态加载失败',
   'member.devHint': '开发环境：先登录，再用后台接口发放会员。',
   'member.loginHint': '登录后查看会员状态与有效期。',
+  'member.appleSigningIn': '正在通过 Apple 登录…',
+  'member.appleError': 'Apple 登录失败，请重试',
+  'member.appleUnavailable': '当前设备不支持 Apple 登录',
 
   'detail.title': '事件详情',
   'detail.close': '关闭详情',
@@ -577,6 +580,9 @@ const en: Record<keyof typeof zh, string> = {
   'member.error': 'Failed to load membership',
   'member.devHint': 'Development: sign in, then grant membership through the admin API.',
   'member.loginHint': 'Sign in to view your membership and expiry.',
+  'member.appleSigningIn': 'Signing in with Apple…',
+  'member.appleError': 'Apple sign-in failed. Please try again.',
+  'member.appleUnavailable': 'Apple sign-in is unavailable on this device',
 
   'detail.title': 'Event details',
   'detail.close': 'Close details',

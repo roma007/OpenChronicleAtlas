@@ -13,6 +13,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { AnimatedPressable } from '../components/common/AnimatedPressable';
 import { LanguageToggle } from '../components/common/LanguageToggle';
 import { AppleIapButtons } from '../components/membership/AppleIapButtons';
+import { AppleSignInButton } from '../components/membership/AppleSignInButton';
 import { membershipEnabled } from '../data/membership';
 import { useI18n } from '../hooks/useI18n';
 import type { RootStackParamList } from '../navigation/types';
@@ -106,6 +107,11 @@ export function MembershipScreen({ navigation }: Props) {
           <View style={styles.card}>
             <Text style={styles.cardTitle}>{t('member.loginTitle')}</Text>
             <Text style={styles.muted}>{t('member.loginHint')}</Text>
+            {Platform.OS === 'ios' ? (
+              <AppleSignInButton />
+            ) : (
+              <Text style={styles.muted}>{t('member.loginPending')}</Text>
+            )}
             {__DEV__ && membershipEnabled ? (
               <>
                 <Text style={styles.hint}>{t('member.devHint')}</Text>
@@ -126,9 +132,7 @@ export function MembershipScreen({ navigation }: Props) {
                 </AnimatedPressable>
                 {formError ? <Text style={styles.formError}>{formError}</Text> : null}
               </>
-            ) : (
-              <Text style={styles.muted}>{t('member.loginPending')}</Text>
-            )}
+            ) : null}
           </View>
         ) : null}
 
