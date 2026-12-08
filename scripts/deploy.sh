@@ -108,8 +108,17 @@ run "ssh -o BatchMode=yes $HOST 'sudo rm -rf /srv/atlas.prev && sudo cp -a /srv/
 echo
 echo "== 6. 同步 =="
 run "rsync -az --delete apps/web/dist/ $HOST:/srv/atlas/"
-run "rsync -az services/atlas-api/dist/ $HOST:/srv/atlas-api/dist/"
-run "rsync -az services/atlas-api/package.json $HOST:/srv/atlas-api/package.json"
+# atlas-api 依赖 @apple/app-store-server-library：先 deploy 成自包含 node_modules，
+# 再连同 dist/certs 一起同步；保留服务器上的 .env 和 data。
+if [ "$DRY" = 0 ]; then
+  API_STAGE="$(mktemp -d "${TMPDIR:-/tmp}/atlas-api.XXXXXX")"
+  pnpm -s --filter @atlas/api deploy --legacy --prod "$API_STAGE" >/dev/null
+  rsync -az services/atlas-api/dist/ "$API_STAGE/dist/"
+  rsync -az --delete --exclude=.env --exclude=data "$API_STAGE/" "$HOST:/srv/atlas-api/"
+  rm -rf "$API_STAGE"
+else
+  echo "  [dry-run] atlas-api: pnpm deploy --legacy --prod + rsync dist/certs/node_modules"
+fi
 run "ssh -o BatchMode=yes $HOST 'sudo systemctl restart atlas-api && sleep 1 && curl -fsS http://127.0.0.1:8090/api/health >/dev/null && echo \"  atlas-api OK\"'"
 
 echo

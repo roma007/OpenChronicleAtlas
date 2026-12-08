@@ -1,0 +1,199 @@
+import {
+  APPLE_MEMBERSHIP_PRODUCT_IDS,
+  type MembershipPlanId,
+} from '@atlas/shared';
+import {
+  ErrorCode,
+  useIAP,
+  type Product,
+  type Purchase,
+} from 'expo-iap';
+import { useEffect, useState } from 'react';
+import { StyleSheet, Text, View } from 'react-native';
+import { useI18n } from '../../hooks/useI18n';
+import { useMembershipStore } from '../../stores/useMembershipStore';
+import { colors, radii, spacing } from '../../theme';
+import { AnimatedPressable } from '../common/AnimatedPressable';
+import {
+  restoreApplePurchases,
+  verifyAndFinishPurchase,
+} from '../../data/iap';
+
+/** 仅 iOS 渲染；订阅购买、恢复购买和 JWS 上报都在这里。 */
+export function AppleIapButtons() {
+  const { t } = useI18n();
+  const user = useMembershipStore((state) => state.user);
+  const token = useMembershipStore((state) => state.token);
+  const [busy, setBusy] = useState<MembershipPlanId | 'restore' | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  const {
+    connected,
+    products,
+    fetchProducts,
+    requestPurchase,
+  } = useIAP({
+    onPurchaseSuccess: (purchase: Purchase) => {
+      void (async () => {
+        const sessionToken = useMembershipStore.getState().token;
+        if (!sessionToken) {
+          setError(t('member.loginPending'));
+          setBusy(null);
+          return;
+        }
+        try {
+          await verifyAndFinishPurchase(purchase, sessionToken);
+          await useMembershipStore.getState().refresh();
+        } catch (purchaseError) {
+          setError(
+            purchaseError instanceof Error
+              ? purchaseError.message
+              : t('member.error'),
+          );
+        } finally {
+          setBusy(null);
+        }
+      })();
+    },
+    onPurchaseError: (purchaseError) => {
+      setBusy(null);
+      if (purchaseError.code === ErrorCode.UserCancelled) return;
+      if (purchaseError.code === ErrorCode.AlreadyOwned) {
+        setError(t('member.restoreHint'));
+        return;
+      }
+      setError(purchaseError.message);
+    },
+  });
+
+  useEffect(() => {
+    if (!connected) return;
+    void fetchProducts({
+      skus: [
+        APPLE_MEMBERSHIP_PRODUCT_IDS.monthly,
+        APPLE_MEMBERSHIP_PRODUCT_IDS.yearly,
+      ],
+      type: 'subs',
+    }).catch((fetchError: unknown) => {
+      setError(fetchError instanceof Error ? fetchError.message : t('member.error'));
+    });
+  }, [connected, fetchProducts, t]);
+
+  const productList = (products ?? []) as Product[];
+  const priceFor = (plan: MembershipPlanId) =>
+    productList.find((product) => product.id === APPLE_MEMBERSHIP_PRODUCT_IDS[plan])
+      ?.displayPrice;
+
+  const buy = async (plan: MembershipPlanId) => {
+    if (!user || !token) {
+      setError(t('member.loginPending'));
+      return;
+    }
+    setBusy(plan);
+    setError(null);
+    try {
+      await requestPurchase({
+        request: {
+          apple: {
+            sku: APPLE_MEMBERSHIP_PRODUCT_IDS[plan],
+            appAccountToken: user.id,
+          },
+        },
+        type: 'subs',
+      });
+    } catch (purchaseError) {
+      setBusy(null);
+      setError(
+        purchaseError instanceof Error ? purchaseError.message : t('member.error'),
+      );
+    }
+  };
+
+  const restore = async () => {
+    const sessionToken = useMembershipStore.getState().token;
+    if (!sessionToken) {
+      setError(t('member.loginPending'));
+      return;
+    }
+    setBusy('restore');
+    setError(null);
+    try {
+      const purchases = await restoreApplePurchases();
+      if (purchases.length === 0) {
+        setError(t('member.noPurchase'));
+        return;
+      }
+      for (const purchase of purchases) {
+        await verifyAndFinishPurchase(purchase, sessionToken);
+      }
+      await useMembershipStore.getState().refresh();
+    } catch (restoreError) {
+      setError(
+        restoreError instanceof Error ? restoreError.message : t('member.error'),
+      );
+    } finally {
+      setBusy(null);
+    }
+  };
+
+  return (
+    <View style={styles.root}>
+      <Text style={styles.sectionTitle}>{t('member.plans')}</Text>
+      <View style={styles.grid}>
+        {(['monthly', 'yearly'] as const).map((plan) => (
+          <AnimatedPressable
+            key={plan}
+            style={[styles.plan, busy === plan && styles.planBusy]}
+            onPress={() => void buy(plan)}
+            disabled={!connected || busy !== null}
+          >
+            <Text style={styles.planTitle}>
+              {plan === 'monthly' ? t('member.plan.monthly') : t('member.plan.yearly')}
+            </Text>
+            <Text style={styles.price}>
+              {priceFor(plan) ?? (plan === 'monthly' ? '¥9.90' : '¥68.00')}
+            </Text>
+            <Text style={styles.planHint}>{t('member.autoRenew')}</Text>
+          </AnimatedPressable>
+        ))}
+      </View>
+      <AnimatedPressable
+        style={styles.restore}
+        onPress={() => void restore()}
+        disabled={busy !== null}
+      >
+        <Text style={styles.restoreText}>
+          {busy === 'restore' ? t('member.restoring') : t('member.restore')}
+        </Text>
+      </AnimatedPressable>
+      {error ? <Text style={styles.error}>{error}</Text> : null}
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  root: { marginTop: spacing.lg },
+  sectionTitle: {
+    fontSize: 17,
+    fontWeight: '600',
+    color: colors.ink,
+    letterSpacing: 1,
+    marginBottom: spacing.sm,
+  },
+  grid: { flexDirection: 'row', gap: spacing.md },
+  plan: {
+    flex: 1,
+    borderRadius: radii.lg,
+    borderWidth: 1,
+    borderColor: colors.cinnabar + '44',
+    backgroundColor: colors.cinnabar + '08',
+    padding: spacing.md,
+  },
+  planBusy: { opacity: 0.6 },
+  planTitle: { fontSize: 16, fontWeight: '600', color: colors.ink },
+  price: { marginTop: spacing.xs, fontSize: 24, fontWeight: '700', color: colors.cinnabar },
+  planHint: { marginTop: spacing.xs, fontSize: 11, color: colors.inkSoft },
+  restore: { marginTop: spacing.md, paddingVertical: spacing.sm },
+  restoreText: { fontSize: 12, color: colors.cinnabar, textDecorationLine: 'underline' },
+  error: { marginTop: spacing.sm, fontSize: 12, color: colors.cinnabar },
+});

@@ -26,6 +26,12 @@ export const MEMBERSHIP_PLANS: Record<MembershipPlanId, MembershipPlan> = {
   yearly: { id: 'yearly', durationDays: 365, features: MEMBERSHIP_FEATURES },
 };
 
+/** App Store Connect 商品 ID；与 services/atlas-api 的 APPLE_*_PRODUCT_ID 保持一致。 */
+export const APPLE_MEMBERSHIP_PRODUCT_IDS: Record<MembershipPlanId, string> = {
+  monthly: 'com.openchronicle.atlas.member.monthly',
+  yearly: 'com.openchronicle.atlas.member.yearly',
+};
+
 /**
  * 会员状态：
  * - active：正常有效；

@@ -71,6 +71,30 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.330] 2026-12-08 · Apple IAP 客户端、JWS 验签与订阅商品接入
+
+### Added
+- `apps/mobile` 接入 `expo-iap@6.7.2`，新增 `AppleIapButtons`：
+  - 月卡 `com.openchronicle.atlas.member.monthly`、年卡 `...yearly`
+  - 购买时把服务端 user UUID 作为 `appAccountToken`
+  - 购买成功后把 StoreKit JWS 上报服务端，验签成功才 `finishTransaction`
+  - 恢复购买走 `restorePurchases` + `getAvailablePurchases`
+- `services/atlas-api` 新增 Apple 验签：
+  - `@apple/app-store-server-library` + Apple Root CA G2/G3（`certs/`）
+  - `POST /api/v1/iap/apple/verify`：验 bundle/环境/商品/到期/撤销/appAccountToken
+  - `apple_transactions` 表记录交易，`memberships` 以商店到期日为准写会员
+  - 同一 `originalTransactionId` 重复验单幂等更新
+- `scripts/deploy.sh`：用 `pnpm deploy --legacy --prod` 生成自包含 node_modules，
+  连同 dist/certs 同步到 `/srv/atlas-api`，保留 `.env` 与 data。
+
+### Docs
+- `docs/plans/2026-12-08-会员内购配置.md`：App Store Connect 商品、价格、销售范围与待办。
+
+### Notes
+- App Store Connect 两个订阅均为「准备提交」，未提交审核；首个订阅必须随新 iOS 版本一起提交。
+- 审核截图/备注、App Store Server Notifications、华为 IAP 仍待完成。
+- `APPLE_ONLINE_CHECKS=1` 会在验签时做证书在线检查；如遇网络误判再降级。
+
 ## [工程与文档] 2026-12-08 · 发布脚本纳入 atlas-api 构建、同步与健康检查
 
 ### Changed
