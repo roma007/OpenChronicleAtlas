@@ -108,6 +108,23 @@ export async function devLogin(phone: string): Promise<MeResponse & { token: str
   });
 }
 
+/** Sign in with Apple：把 Apple 的 identityToken 交给服务端验签，换本服务会话。 */
+export async function appleLogin(params: {
+  identityToken: string;
+  nonce?: string;
+  displayName?: string | null;
+}): Promise<MeResponse & { token: string; expiresAt: string }> {
+  return request<MeResponse & { token: string; expiresAt: string }>('/v1/auth/apple', {
+    method: 'POST',
+    body: JSON.stringify({
+      identityToken: params.identityToken,
+      nonce: params.nonce,
+      displayName: params.displayName ?? undefined,
+      platform: 'ios',
+    }),
+  });
+}
+
 export async function fetchPlaybackUrl(
   atlasId: string,
   segmentId: string,

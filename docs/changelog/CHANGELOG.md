@@ -71,6 +71,27 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.333] 2026-12-08 · Sign in with Apple 上线，会员可真实登录
+
+### Added
+- `services/atlas-api`
+  - `POST /api/v1/auth/apple`：接收 `expo-apple-authentication` 的 `identityToken`，
+    用 Apple JWKS（`https://appleid.apple.com/auth/keys`，缓存 1 小时，轮换时自动重取）
+    验 RS256 签名，并校验 `iss` / `aud`（bundle id）/ `exp` / `iat` / `nonce`（SHA-256）。
+  - `users.apple_sub` 列 + 唯一索引（`migrate()` 按 `PRAGMA table_info` 补列，老库无痛升级）；
+    Apple 已验证邮箱若已有同邮箱账号则直接绑定，避免同一人两个会员账号。
+  - 单测覆盖合法令牌、受众/签发方/过期/篡改签名/nonce 六种情况。
+- `apps/mobile`
+  - `expo-apple-authentication` + `expo-crypto`，`AppleSignInButton`（原生 Apple 按钮）。
+  - 会员中心登录区改为：iOS 显示 Apple 登录；开发手机号登录只在 `__DEV__` 下出现。
+- App ID `com.openchronicle.atlas` 已启用 **Sign In with Apple** capability。
+
+### Notes
+- 生产 `DEV_LOGIN_ENABLED=0`，此前会员中心无法登录，Apple IAP 无法绑定
+  `appAccountToken`；本次是提交审核与 TestFlight 沙盒测试的前置条件。
+- 已开启 capability 会使既有 provisioning profile 失效，需重新 prebuild + 自动签名。
+- 华为/Android 登录与 Web 会员中心登录仍未接入。
+
 ## [v1.0.332] 2026-12-08 · EAS 生产/预览构建启用会员入口
 
 ### Changed

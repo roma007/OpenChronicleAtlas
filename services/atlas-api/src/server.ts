@@ -7,6 +7,7 @@ import {
   createSession,
   findSession,
   getMembershipSnapshot,
+  getOrCreateUserByAppleSub,
   getOrCreateUserByPhone,
   grantMembership,
   listSessions,
@@ -18,6 +19,7 @@ import {
   type SessionContext,
 } from './db.js';
 import { applePlanForProduct, isoFromAppleMs, verifyAppleTransaction } from './apple.js';
+import { verifyAppleIdentityToken } from './apple-auth.js';
 import { createMediaUrl, serveMedia } from './media.js';
 import { getStorySegmentAccess } from './story-access.js';
 
@@ -166,6 +168,28 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
         { id: 'yearly', durationDays: 365, features: ['voice'] },
       ],
       currentFeatures: ['voice'],
+    });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/auth/apple') {
+    const body = await readJson(req);
+    const identityToken = stringField(body, 'identityToken');
+    const identity = await verifyAppleIdentityToken(identityToken, optionalString(body, 'nonce'));
+    const user = getOrCreateUserByAppleSub(
+      identity.sub,
+      identity.email,
+      optionalString(body, 'displayName'),
+    );
+    const session = createSession(
+      user.id,
+      optionalString(body, 'deviceId'),
+      optionalString(body, 'platform') ?? 'ios',
+    );
+    json(res, 200, {
+      token: session.token,
+      expiresAt: session.expiresAt,
+      ...mePayload(user),
     });
     return;
   }

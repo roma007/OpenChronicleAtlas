@@ -1,6 +1,6 @@
 {
   "name": "@atlas/mobile",
-  "version": "1.0.332",
+  "version": "1.0.333",
   "private": true,
   "main": "index.js",
   "scripts": {
@@ -27,9 +27,11 @@
     "@react-navigation/native-stack": "^7.21.0",
     "@shopify/react-native-skia": "2.14.0",
     "expo": "~58.0.22",
+    "expo-apple-authentication": "^58.0.3",
     "expo-asset": "58.0.19",
     "expo-audio": "~58.0.12",
     "expo-build-properties": "~58.0.12",
+    "expo-crypto": "^58.0.9",
     "expo-file-system": "58.0.13",
     "expo-gaode-map": "^2.3.2",
     "expo-iap": "6.7.2",

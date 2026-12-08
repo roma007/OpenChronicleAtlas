@@ -4,12 +4,12 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
   name: '史迹时空',
   slug: config.slug ?? 'openchronicle-atlas',
-  version: '1.0.332',
+  version: '1.0.333',
   scheme: 'atlas',
   ios: {
     ...config.ios,
     supportsTablet: true,
-    buildNumber: '10332',
+    buildNumber: '10333',
     bundleIdentifier: 'com.openchronicle.atlas',
     appleTeamId: 'R2TCRBA6NZ',
     infoPlist: {
@@ -23,7 +23,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   android: {
     ...config.android,
     package: 'com.openchronicle.atlas',
-    versionCode: 10332,
+    versionCode: 10333,
     blockedPermissions: [
       'android.permission.ACCESS_FINE_LOCATION',
       'android.permission.ACCESS_COARSE_LOCATION',
@@ -41,6 +41,13 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     './plugins/with-ipad-orientations',
     './plugins/with-android-gradle',
     'expo-iap',
+    [
+      'expo-apple-authentication',
+      {
+        // 给 iOS target 写成 com.apple.developer.applesignin entitlement
+        usesAppleSignIn: true,
+      },
+    ],
     [
       'expo-build-properties',
       { android: { usesCleartextTraffic: false }, ios: { deploymentTarget: '16.4' } },

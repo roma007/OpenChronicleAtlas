@@ -18,6 +18,7 @@ export interface UserRow {
   phone: string | null;
   email: string | null;
   display_name: string | null;
+  apple_sub: string | null;
   created_at: string;
   deleted_at: string | null;
 }
@@ -42,6 +43,7 @@ CREATE TABLE IF NOT EXISTS users (
   phone TEXT UNIQUE,
   email TEXT UNIQUE,
   display_name TEXT,
+  apple_sub TEXT,
   created_at TEXT NOT NULL,
   deleted_at TEXT
 );
@@ -107,8 +109,23 @@ export function openDatabase(): DatabaseSync {
   db.exec('PRAGMA journal_mode = WAL;');
   db.exec('PRAGMA foreign_keys = ON;');
   db.exec(SCHEMA);
+  migrate(db);
   database = db;
   return db;
+}
+
+/**
+ * 轻量迁移：`CREATE TABLE IF NOT EXISTS` 不会给已存在的表补列，
+ * 所以新增字段要单独判断一次。只做加法，不改已有数据。
+ */
+function migrate(db: DatabaseSync): void {
+  const columns = db.prepare('PRAGMA table_info(users)').all() as { name: string }[];
+  if (!columns.some((column) => column.name === 'apple_sub')) {
+    db.exec('ALTER TABLE users ADD COLUMN apple_sub TEXT');
+  }
+  db.exec(
+    'CREATE UNIQUE INDEX IF NOT EXISTS users_apple_sub ON users(apple_sub) WHERE apple_sub IS NOT NULL',
+  );
 }
 
 export function closeDatabase(): void {
@@ -152,12 +169,54 @@ export function getOrCreateUserByPhone(phoneInput: string, displayName?: string)
     phone,
     email: null,
     display_name: displayName ?? null,
+    apple_sub: null,
     created_at: now,
     deleted_at: null,
   };
   db.prepare(
     'INSERT INTO users (id, phone, email, display_name, created_at, deleted_at) VALUES (?, ?, ?, ?, ?, NULL)',
   ).run(user.id, user.phone, user.email, user.display_name, user.created_at);
+  return user;
+}
+
+/**
+ * Sign in with Apple 登录：以 Apple `sub` 作为稳定主键。
+ * Apple 已验证邮箱时，若该邮箱已有账号则直接绑定到同一用户，避免同一个人出现两个会员账号。
+ */
+export function getOrCreateUserByAppleSub(
+  appleSub: string,
+  email: string | null,
+  displayName?: string | null,
+): UserRow {
+  const db = openDatabase();
+  const linked = db
+    .prepare('SELECT * FROM users WHERE apple_sub = ? AND deleted_at IS NULL')
+    .get(appleSub) as UserRow | undefined;
+  if (linked) return linked;
+
+  const byEmail = email
+    ? (db
+        .prepare('SELECT * FROM users WHERE email = ? AND deleted_at IS NULL')
+        .get(email) as UserRow | undefined)
+    : undefined;
+  if (byEmail) {
+    db.prepare('UPDATE users SET apple_sub = ? WHERE id = ?').run(appleSub, byEmail.id);
+    return { ...byEmail, apple_sub: appleSub };
+  }
+
+  const user: UserRow = {
+    id: randomUUID(),
+    phone: null,
+    email,
+    display_name: displayName ?? null,
+    apple_sub: appleSub,
+    created_at: nowIso(),
+    deleted_at: null,
+  };
+  db.prepare(
+    `INSERT INTO users (id, phone, email, display_name, apple_sub, created_at, deleted_at)
+     VALUES (?, ?, ?, ?, ?, ?, NULL)`,
+  ).run(user.id, user.phone, user.email, user.display_name, user.apple_sub, user.created_at);
   return user;
 }
 
