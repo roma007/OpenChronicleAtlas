@@ -59,7 +59,9 @@
   `systemctl restart atlas-api`，并在自检里检查本机 `http://127.0.0.1:8090/api/health`。
 - Web 自检新增 `/membership` 路径。
 - 说明：`atlas-api` 由 systemd 托管，只监听 `127.0.0.1:8090`；公网 `/api`、`/media`
-  仍需 QuizGo 按 `/srv/ops/requests/2026-12-08-atlas-api-proxy.md` 同步 nginx。
+  由 QuizGo 按 `/srv/ops/requests/2026-12-08-atlas-api-proxy.md` 同步 nginx 后接通。
+- `atlas-api` 不再自行设置 `X-Content-Type-Options`，统一由 nginx server 级添加，
+  避免响应里出现两次同名头。
 
 ## [v1.0.328] 2026-12-08 · 会员权益模型、atlas-api 骨架与会员中心
 
