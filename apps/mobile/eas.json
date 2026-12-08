@@ -13,6 +13,10 @@
       "distribution": "internal",
       "android": {
         "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_DATA_BASE_URL": "https://atlas.openapp.asia/data/atlases",
+        "EXPO_PUBLIC_MEMBERSHIP_ENABLED": "1"
       }
     },
     "production": {
@@ -24,7 +28,8 @@
         "simulator": false
       },
       "env": {
-        "EXPO_PUBLIC_DATA_BASE_URL": "https://atlas.openapp.asia/data/atlases"
+        "EXPO_PUBLIC_DATA_BASE_URL": "https://atlas.openapp.asia/data/atlases",
+        "EXPO_PUBLIC_MEMBERSHIP_ENABLED": "1"
       }
     }
   },
