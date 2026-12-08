@@ -71,6 +71,20 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.334] 2026-12-08 · 会员页补齐订阅合规披露
+
+### Added
+- 移动端会员中心底部新增订阅披露与链接：
+  - 「订阅按所选周期自动续期，除非在当前周期结束前至少 24 小时取消」
+  - 计费说明（从 Apple 账户扣除）与取消路径（App Store 账户设置）
+  - 「隐私政策」（`https://atlas.openapp.asia/privacy`）与「使用条款」
+    （Apple 标准 EULA）
+- 中英文 `member.subscriptionTerms` / `member.privacy` / `member.terms`。
+
+### Notes
+- 对应 App Store 审核指南 3.1.2：自动续期订阅必须在 App 内明确周期、价格、
+  自动续费与取消方式，并提供隐私政策与使用条款入口。
+
 ## [v1.0.333] 2026-12-08 · Sign in with Apple 上线，会员可真实登录
 
 ### Added
