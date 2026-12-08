@@ -111,7 +111,6 @@ export function serveMedia(
     'Accept-Ranges': 'bytes',
     'Cache-Control': 'private, max-age=0, must-revalidate',
     'Content-Length': length,
-    'X-Content-Type-Options': 'nosniff',
   };
   if (range) {
     headers['Content-Range'] = `bytes ${start}-${end}/${size}`;
