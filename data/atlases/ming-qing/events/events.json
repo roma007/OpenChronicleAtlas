@@ -117,7 +117,10 @@
     "relatedIds": [
       "capital-beijing-1421"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "capital-beijing-1421",
@@ -177,7 +180,10 @@
     "relatedIds": [
       "tumu-1449"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "tumu-1449",
@@ -237,7 +243,10 @@
     "relatedIds": [
       "longqing-1571"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "wang-yangming-1519",
@@ -517,7 +526,10 @@
     "relatedIds": [
       "tumu-1449"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "zhang-juzheng-1572",
@@ -1022,7 +1034,10 @@
     "relatedIds": [
       "shanhaiguan-1644"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "jiashen-1644",
@@ -1137,7 +1152,10 @@
     "relatedIds": [
       "taiwan-1683"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "hongguang-1644",
@@ -2417,7 +2435,8 @@
     "relatedIds": [
       "nerchinsk-1689"
     ],
-    "importance": 2
+    "importance": 2,
+    "endDate": "1685-07-31"
   },
   {
     "id": "nerchinsk-1689",
@@ -2477,7 +2496,10 @@
     "relatedIds": [
       "dzungar-1755"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "ulangbudong-1690",
@@ -2599,7 +2621,10 @@
       "ulangbudong-1690",
       "zhaomodo-1696"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "zhaomodo-1696",
@@ -2780,7 +2805,10 @@
     "relatedIds": [
       "junji-1729"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "gaituguiliu-1726",
@@ -2961,7 +2989,8 @@
     "relatedIds": [
       "gurkha-1792"
     ],
-    "importance": 2
+    "importance": 2,
+    "endDate": "1749-12-31"
   },
   {
     "id": "dzungar-1755",
@@ -3021,7 +3050,8 @@
     "relatedIds": [
       "opium-1840"
     ],
-    "importance": 2
+    "importance": 2,
+    "endDate": "1755-06-30"
   },
   {
     "id": "canton-1757",
@@ -3142,7 +3172,8 @@
     "relatedIds": [
       "dzungar-1755"
     ],
-    "importance": 2
+    "importance": 2,
+    "endDate": "1759-02-28"
   },
   {
     "id": "siku-1773",
@@ -3263,7 +3294,10 @@
     "relatedIds": [
       "jinchuan-1747"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "macartney-1793",
@@ -4163,7 +4197,10 @@
     "relatedIds": [
       "taiwan-province-1885"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "kaiping-1878",
@@ -4223,7 +4260,10 @@
     "relatedIds": [
       "hanyang-1890"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "tianjin-naval-1880",
@@ -6446,7 +6486,8 @@
     "relatedIds": [
       "xinzheng-1901"
     ],
-    "importance": 3
+    "importance": 3,
+    "endDate": "1900-08-31"
   },
   {
     "id": "mutual-protection-1900",
@@ -6506,7 +6547,10 @@
     "relatedIds": [
       "boxer-1900"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "xinzheng-1901",
@@ -7358,7 +7402,10 @@
       "zizhengyuan-1910",
       "royal-cabinet-1911"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "royal-cabinet-1911",
@@ -8699,7 +8746,10 @@
     "relatedIds": [
       "wuchang-1911"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "seoul-1593",
@@ -8746,7 +8796,10 @@
       "imjin-war-1592",
       "pyongyang-1593"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "dashun-1644",
@@ -8884,7 +8937,8 @@
     "relatedIds": [
       "sanfan-1673"
     ],
-    "importance": 2
+    "importance": 2,
+    "endDate": "1678-08-31"
   },
   {
     "id": "aihun-chushi-1685",
@@ -9114,7 +9168,8 @@
     "relatedIds": [
       "zheng-jing-fujian-1674"
     ],
-    "importance": 2
+    "importance": 2,
+    "endDate": "1674-12-31"
   },
   {
     "id": "rasuwagadhi-1792",

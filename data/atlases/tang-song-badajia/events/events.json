@@ -333,7 +333,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -6108,7 +6109,8 @@
     "importance": 3,
     "extensions": {
       "datePrecision": "month"
-    }
+    },
+    "endDate": "0815-02-20"
   },
   {
     "id": "liuzongyuan-hengyang-0815",
@@ -7967,7 +7969,8 @@
     "importance": 2,
     "extensions": {
       "datePrecision": "month"
-    }
+    },
+    "endDate": "0820-11-30"
   },
   {
     "id": "hanyu-liuzhouluochi-0821",
@@ -8922,7 +8925,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -9148,7 +9152,8 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -9207,7 +9212,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -9636,7 +9642,8 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -10070,7 +10077,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -10346,7 +10354,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -10641,7 +10650,8 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -11907,7 +11917,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -12688,7 +12699,7 @@
     "importance": 2,
     "extensions": {
       "datePrecision": "month",
-      "routeEvent": true
+      "routeEvent": false
     },
     "relatedIds": [
       "wanganshi-baochanshanji-1054"
@@ -13610,7 +13621,8 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -15484,7 +15496,7 @@
     "importance": 2,
     "extensions": {
       "datePrecision": "year",
-      "routeEvent": true
+      "routeEvent": false
     }
   },
   {
@@ -15967,7 +15979,8 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -16083,7 +16096,8 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -17174,7 +17188,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -17727,7 +17742,8 @@
     ],
     "importance": 1,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -18074,7 +18090,8 @@
     ],
     "importance": 1,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -18208,7 +18225,7 @@
     "date": "1069-06-01",
     "location": {
       "lng": 120.58,
-      "lat": 30.0,
+      "lat": 30,
       "place": {
         "zh": "越州（今浙江绍兴）",
         "en": "Yuezhou (modern Shaoxing, Zhejiang)"
@@ -18305,7 +18322,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -18318,7 +18336,7 @@
     "date": "1069-09-01",
     "location": {
       "lng": 120.58,
-      "lat": 30.0,
+      "lat": 30,
       "place": {
         "zh": "越州（今浙江绍兴）",
         "en": "Yuezhou (modern Shaoxing)"
@@ -18488,7 +18506,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -18501,7 +18520,7 @@
     "date": "1070-03-01",
     "location": {
       "lng": 120.58,
-      "lat": 30.0,
+      "lat": 30,
       "place": {
         "zh": "越州（今浙江绍兴）",
         "en": "Yuezhou (modern Shaoxing)"
@@ -18685,7 +18704,7 @@
     "date": "1070-06-01",
     "location": {
       "lng": 120.58,
-      "lat": 30.0,
+      "lat": 30,
       "place": {
         "zh": "越州（今浙江绍兴）",
         "en": "Yuezhou (modern Shaoxing)"
@@ -19177,7 +19196,7 @@
     },
     "date": "1071-06-01",
     "location": {
-      "lng": 117.0,
+      "lng": 117,
       "lat": 36.67,
       "place": {
         "zh": "齐州（今山东济南）",
@@ -19213,7 +19232,7 @@
     "importance": 3,
     "extensions": {
       "datePrecision": "year",
-      "routeEvent": true
+      "routeEvent": false
     },
     "relatedIds": [
       "zenggong-beishuimen-1072"
@@ -19552,7 +19571,7 @@
     },
     "date": "1072-05-01",
     "location": {
-      "lng": 117.0,
+      "lng": 117,
       "lat": 36.67,
       "place": {
         "zh": "齐州（今山东济南）",
@@ -19607,7 +19626,7 @@
     },
     "date": "1072-06-01",
     "location": {
-      "lng": 117.0,
+      "lng": 117,
       "lat": 36.67,
       "place": {
         "zh": "齐州（今山东济南）",
@@ -19748,7 +19767,7 @@
     },
     "date": "1072-07-01",
     "location": {
-      "lng": 117.0,
+      "lng": 117,
       "lat": 36.67,
       "place": {
         "zh": "齐州（今山东济南）",
@@ -19933,7 +19952,7 @@
     },
     "date": "1073-03-01",
     "location": {
-      "lng": 117.0,
+      "lng": 117,
       "lat": 36.67,
       "place": {
         "zh": "齐州（今山东济南）",
@@ -20205,7 +20224,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -21429,7 +21449,7 @@
     "importance": 2,
     "extensions": {
       "datePrecision": "year",
-      "routeEvent": true
+      "routeEvent": false
     }
   },
   {
@@ -21717,7 +21737,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -22358,7 +22379,8 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -23104,7 +23126,7 @@
     "importance": 1,
     "extensions": {
       "datePrecision": "year",
-      "routeEvent": true
+      "routeEvent": false
     }
   },
   {
@@ -23152,7 +23174,7 @@
     "importance": 2,
     "extensions": {
       "datePrecision": "year",
-      "routeEvent": true
+      "routeEvent": false
     },
     "relatedIds": [
       "zenggong-yijiangfei-1081"
@@ -24839,7 +24861,8 @@
     ],
     "importance": 2,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
@@ -24996,7 +25019,8 @@
     "importance": 3,
     "extensions": {
       "datePrecision": "day"
-    }
+    },
+    "endDate": "1085-10-20"
   },
   {
     "id": "sushi-dida-jing-1085",
@@ -25475,7 +25499,8 @@
     ],
     "importance": 3,
     "extensions": {
-      "datePrecision": "year"
+      "datePrecision": "year",
+      "routeEvent": false
     }
   },
   {
