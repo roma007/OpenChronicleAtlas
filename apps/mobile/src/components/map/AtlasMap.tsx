@@ -208,7 +208,12 @@ function projectToScreen(
   };
 }
 
-/** 与 Web 端相同的「事件 → 路线段」匹配：同主体、日期覆盖优先，其次最近开始。 */
+/**
+ * 与 Web 端相同的「事件 → 路线段」匹配：同主体、且事件日期落在这段路线的
+ * 行军时段内才跟随。防御线没有行进方向，不参与；事件不落在任何一段的时段内
+ * 时返回 undefined，让标记停在事件原始坐标，而不是被拖到无关旧路线的终点
+ * （例如滇军金沙江封锁被拖到上一段「驰援贵阳」的终点贵阳）。
+ */
 function routeForEvent(
   event: AtlasEvent,
   shapes: RouteShape[],
@@ -221,17 +226,13 @@ function routeForEvent(
   let bestScore = Number.POSITIVE_INFINITY;
 
   for (const shape of shapes) {
-    if (shape.progress <= 0) continue;
+    if (shape.defense) continue;
     if (!event.entityIds.includes(shape.entityId)) continue;
-    const inRange = time >= shape.startDate && time <= shape.endDate;
-    const distance = inRange
-      ? 0
-      : time >= shape.startDate
-        ? time - shape.startDate
-        : shape.startDate - time;
-    const rank = inRange ? 0 : time >= shape.startDate ? 1 : 2;
+    if (shape.progress < 0) continue;
+    if (time < shape.startDate || time > shape.endDate) continue;
+
     const entityRank = shape.entityId === event.entityIds[0] ? 0 : 1;
-    const score = entityRank * 1e11 + rank * 1e12 + distance;
+    const score = entityRank * 1e11;
     if (score < bestScore) {
       best = shape;
       bestScore = score;
