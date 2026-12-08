@@ -9,6 +9,15 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [工程与文档] 2026-12-08 · 发布脚本纳入 atlas-api 构建、同步与健康检查
+
+### Changed
+- `scripts/deploy.sh`：每次发布额外构建 `services/atlas-api`，rsync `dist/` 到 `/srv/atlas-api`，
+  `systemctl restart atlas-api`，并在自检里检查本机 `http://127.0.0.1:8090/api/health`。
+- Web 自检新增 `/membership` 路径。
+- 说明：`atlas-api` 由 systemd 托管，只监听 `127.0.0.1:8090`；公网 `/api`、`/media`
+  仍需 QuizGo 按 `/srv/ops/requests/2026-12-08-atlas-api-proxy.md` 同步 nginx。
+
 ## [v1.0.328] 2026-12-08 · 会员权益模型、atlas-api 骨架与会员中心
 
 ### Added
