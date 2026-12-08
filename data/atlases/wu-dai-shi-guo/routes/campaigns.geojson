@@ -93,18 +93,37 @@
         "coordinates": [
           [114.34, 34.80],
           [118.00, 32.00],
+          [118.47, 31.66]
+        ]
+      },
+      "properties": {
+        "entityId": "song",
+        "startDate": "0974-10-01",
+        "endDate": "0974-11-01",
+        "order": 5,
+        "name": { "zh": "灭南唐：汴州→采石", "en": "Conquest of Southern Tang: Bianzhou → Caishi" },
+        "segmentType": "advance",
+        "description": { "zh": "974 年十月宋军自汴州南下，十一月在采石矶架浮桥渡江。", "en": "In October 974 the Song army moved south from Bianzhou and crossed the Yangtze on a pontoon bridge at Caishi in November." }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [118.47, 31.66],
           [118.78, 32.06]
         ]
       },
       "properties": {
         "entityId": "song",
-        "startDate": "0974-10-01",
+        "startDate": "0974-11-01",
         "endDate": "0975-11-27",
-        "order": 5,
-        "name": { "zh": "灭南唐：汴州→采石→金陵", "en": "Conquest of Southern Tang: Bianzhou → Caishi → Jinling" },
+        "order": 101,
+        "name": { "zh": "围金陵", "en": "Siege of Jinling" },
         "segmentType": "advance",
-        "description": { "zh": "曹彬军南下，沿淮河、长江东进，在采石矶架浮桥渡江，围金陵。", "en": "Cao Bin's army advanced east along the Huai and Yangtze, crossed on a pontoon bridge at Caishiji and besieged Jinling." }
+        "description": { "zh": "曹彬水陆合围金陵，李煜坚守一年，975 年十一月城破。", "en": "Cao Bin besieged Jinling by land and water for a year; the city fell in November 975." },
+        "extensions": { "static": true, "staticUntilEnd": true }
       }
     },
     {

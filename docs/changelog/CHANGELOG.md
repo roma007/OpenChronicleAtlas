@@ -49,6 +49,24 @@
 - 本地 `node:sqlite` 仍会打印 experimental 警告；生产镜像使用 Node 24。
 - `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm --filter @atlas/web build` 全过。
 
+## [数据更新] 2026-12-08 · P4-b 五代十国、宋元时间错位清零
+
+### Changed
+- `wu-dai-shi-guo`（22 → 0）：9 条战事路线终点收束到事件当天；围建州改 `staticUntilEnd`；
+  后蜀秦凤防线改 `segmentType: defense`；灭南汉、后梁潞州相持补 `endDate`；
+  假途灭虢/刘言复湖南标月精度、南唐攻福州标年精度；高梁河之战日期与宋元专题统一；
+  辽军北撤、灭南唐各拆两段（围金陵 `staticUntilEnd`）；
+- `song-yuan`（28 → 0）：22 个只到月的事件补 `datePrecision: "month"`；
+  6 条跨月战役路线终点收束到决战当月；西夏立国、庆历和议、绍兴和议、岳飞之死
+  标 `routeEvent: false`；方腊之乱拆为「起义—攻杭州」与「官军进剿—帮源洞」两段。
+
+### Notes
+- 全项目时间错位 **225 → 175**；路线段 1461 → 1483；
+- `check:heads` / `check:routes` 两专题全绿；
+- 南汉仍按专题既有 970 年疆域切片模型，未改史实 971 年，详见研究笔记；
+- 史料核对：`docs/research/2026-12-08-P4b五代十国与宋元清零.md`；
+- 纯数据改动，代码版本保持 `1.0.328`。
+
 ## [数据更新] 2026-12-08 · P4-a 大运河、隋唐时间错位清零
 
 ### Changed

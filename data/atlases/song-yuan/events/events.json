@@ -177,7 +177,10 @@
     "relatedIds": [
       "chanyuan-song-1004"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "chanyuan-liao-1004",
@@ -237,7 +240,10 @@
     "relatedIds": [
       "chanyuan-song-1004"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "chanyuan-song-1004",
@@ -297,7 +303,10 @@
     "relatedIds": [
       "chanyuan-liao-1004"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "xixia-founded-1038",
@@ -357,7 +366,10 @@
     "relatedIds": [
       "xixia-fall-1227"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "haoshuichuan-1040",
@@ -410,7 +422,8 @@
     ],
     "importance": 3,
     "extensions": {
-      "locationPrecision": "approx"
+      "locationPrecision": "approx",
+      "datePrecision": "month"
     }
   },
   {
@@ -471,7 +484,10 @@
     "relatedIds": [
       "haoshuichuan-1040"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "wanganshi-1069",
@@ -651,7 +667,10 @@
     "relatedIds": [
       "lingzhou-1081"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "dali-gao-1096",
@@ -951,7 +970,10 @@
     "relatedIds": [
       "jingkang-1127"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "taiyuan-1126",
@@ -1011,7 +1033,10 @@
     "relatedIds": [
       "jingkang-1127"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "jingkang-1127",
@@ -1071,7 +1096,10 @@
     "relatedIds": [
       "huangtiandang-1130"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "huangtiandang-1130",
@@ -1191,7 +1219,10 @@
     "relatedIds": [
       "shunchang-1140"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "shunchang-1140",
@@ -1251,7 +1282,10 @@
     "relatedIds": [
       "yancheng-1140"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "yancheng-1140",
@@ -1311,7 +1345,10 @@
     "relatedIds": [
       "caishi-song-1161"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "shaoxing-1141",
@@ -1371,7 +1408,10 @@
     "relatedIds": [
       "yuefei-death-1142"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "yuefei-death-1142",
@@ -1431,7 +1471,10 @@
     "relatedIds": [
       "shaoxing-1141"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
   },
   {
     "id": "caishi-jin-1161",
@@ -1491,7 +1534,10 @@
     "relatedIds": [
       "caishi-song-1161"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "caishi-song-1161",
@@ -1611,7 +1657,10 @@
     "relatedIds": [
       "shaoxing-1141"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "mongol-xixia-1209",
@@ -1671,7 +1720,10 @@
     "relatedIds": [
       "xixia-fall-1227"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "yehuling-1211",
@@ -1791,7 +1843,10 @@
     "relatedIds": [
       "caizhou-1234"
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "xixia-fall-1227",
@@ -1851,7 +1906,10 @@
     "relatedIds": [
       "mongol-xixia-1209"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "sanfengshan-1231",
@@ -1911,7 +1969,10 @@
     "relatedIds": [
       "caizhou-1234"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "caizhou-1234",
@@ -2031,7 +2092,10 @@
     "relatedIds": [
       "xiangyang-1273"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "dali-fall-1253",
@@ -2211,7 +2275,10 @@
     "relatedIds": [
       "xiangyang-1273"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "xiangyang-1273",
@@ -2271,7 +2338,10 @@
     "relatedIds": [
       "linan-1276"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "ezhou-1274",
@@ -2331,7 +2401,10 @@
     "relatedIds": [
       "dingjiazhou-1275"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "dingjiazhou-1275",
@@ -2511,7 +2584,10 @@
     "relatedIds": [
       "linan-1276"
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "zhenrong-1041",

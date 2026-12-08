@@ -15,7 +15,7 @@
       "properties": {
         "entityId": "liao",
         "startDate": "0946-12-01",
-        "endDate": "0947-03-31",
+        "endDate": "0947-01-10",
         "order": 1,
         "name": { "zh": "辽太宗入汴：契丹南下灭后晋", "en": "Liao Emperor Taizong enters Bianzhou" },
         "segmentType": "advance",
@@ -30,6 +30,25 @@
         "coordinates": [
           [114.34, 34.80],
           [114.50, 37.07],
+          [114.65, 37.90]
+        ]
+      },
+      "properties": {
+        "entityId": "liao",
+        "startDate": "0947-04-01",
+        "endDate": "0947-05-15",
+        "order": 2,
+        "name": { "zh": "辽军北撤：汴州→栾城", "en": "Liao retreat: Bianzhou → Luancheng" },
+        "segmentType": "retreat",
+        "label": { "zh": "北撤", "en": "Retreat" },
+        "description": { "zh": "947 年四月辽太宗自汴州北撤，五月至栾城杀胡林病逝。", "en": "In April 947 Emperor Taizong withdrew north from Bianzhou and died at Luancheng in May." }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [114.65, 37.90],
           [114.99, 38.52],
           [116.40, 39.90],
@@ -38,13 +57,13 @@
       },
       "properties": {
         "entityId": "liao",
-        "startDate": "0947-04-01",
+        "startDate": "0947-05-15",
         "endDate": "0947-05-31",
-        "order": 2,
-        "name": { "zh": "辽军北撤：汴州→栾城→幽州→临潢", "en": "Liao retreat: Bianzhou → Luancheng → Youzhou → Linhuang" },
+        "order": 100,
+        "name": { "zh": "栾城—幽州—临潢（灵柩北归）", "en": "Luancheng → Youzhou → Linhuang (coffin returns north)" },
         "segmentType": "retreat",
-        "label": { "zh": "北撤", "en": "Retreat" },
-        "description": { "zh": "辽太宗北撤，经邢州、栾城杀胡林病逝，余部经幽州退回临潢。", "en": "Emperor Taizong retreated north, fell ill and died at Shahulin in Luancheng; the army returned via Youzhou to Linhuang." }
+        "label": { "zh": "灵柩北归", "en": "Coffin returns" },
+        "description": { "zh": "辽太宗死后，随行将灵柩经幽州送回临潢。", "en": "After the emperor's death his retinue carried the coffin back to Linhuang via Youzhou." }
       }
     }
   ]

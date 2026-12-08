@@ -639,7 +639,7 @@
     "date": "0959-04-01",
     "endDate": "0959-05-30",
     "location": {
-      "lng": 116.0,
+      "lng": 116,
       "lat": 38.9,
       "place": {
         "zh": "关南",
@@ -764,7 +764,10 @@
         "year": 1678
       }
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "song-destroyed-hou-shu-965",
@@ -854,7 +857,8 @@
         "year": 1678
       }
     ],
-    "importance": 3
+    "importance": 3,
+    "endDate": "0970-11-01"
   },
   {
     "id": "song-destroyed-nan-tang-975",
@@ -1338,8 +1342,8 @@
     "atlasId": "wu-dai-shi-guo",
     "date": "0936-11-01",
     "location": {
-      "lng": 116.0,
-      "lat": 40.0,
+      "lng": 116,
+      "lat": 40,
       "place": {
         "zh": "燕云十六州",
         "en": "Sixteen Prefectures of Yan-Yun"
@@ -2034,7 +2038,7 @@
       "en": "Battle of Gaoliang River, Song-Liao standoff"
     },
     "atlasId": "wu-dai-shi-guo",
-    "date": "0979-06-15",
+    "date": "0979-07-01",
     "location": {
       "lng": 116.2,
       "lat": 39.95,
@@ -2070,7 +2074,10 @@
         "note": "卷二十"
       }
     ],
-    "importance": 3
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "liang-chengde-915",
@@ -2109,7 +2116,8 @@
         "year": 1084,
         "note": "卷二百六十八"
       }
-    ]
+    ],
+    "endDate": "0916-12-31"
   },
   {
     "id": "tang-gulang-hu",
@@ -2557,7 +2565,8 @@
         "author": "吴任臣",
         "year": 1678
       }
-    ]
+    ],
+    "endDate": "0970-11-01"
   },
   {
     "id": "song-jiangling-jingnan",
@@ -3550,8 +3559,8 @@
     "atlasId": "wu-dai-shi-guo",
     "date": "0950-01-01",
     "location": {
-      "lng": 122.0,
-      "lat": 49.0,
+      "lng": 122,
+      "lat": 49,
       "place": {
         "zh": "黑龙江流域",
         "en": "Amur River Basin"
@@ -3619,7 +3628,10 @@
         "year": 1053
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
   },
   {
     "id": "liu-congxiao-945",
@@ -3703,7 +3715,10 @@
         "year": 1678
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "year"
+    }
   },
   {
     "id": "wuyue-fuzhou-947",
