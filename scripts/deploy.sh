@@ -114,7 +114,7 @@ if [ "$DRY" = 0 ]; then
   API_STAGE="$(mktemp -d "${TMPDIR:-/tmp}/atlas-api.XXXXXX")"
   pnpm -s --filter @atlas/api deploy --legacy --prod "$API_STAGE" >/dev/null
   rsync -az services/atlas-api/dist/ "$API_STAGE/dist/"
-  rsync -az --delete --exclude=.env --exclude=data "$API_STAGE/" "$HOST:/srv/atlas-api/"
+  rsync -az --delete --exclude=.env --exclude=data --exclude=node "$API_STAGE/" "$HOST:/srv/atlas-api/"
   rm -rf "$API_STAGE"
 else
   echo "  [dry-run] atlas-api: pnpm deploy --legacy --prod + rsync dist/certs/node_modules"
