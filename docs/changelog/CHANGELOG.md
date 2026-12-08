@@ -9,6 +9,14 @@
 - `## [数据更新]`：只改 `data/atlases/**` 的数据发布，代码版本不变，只更新 `dataVersion`。
 - `## [工程与文档]`：钩子、CI、脚本、文档等不影响安装包的改动，不升代码版本。
 
+## [工程与文档] 2026-12-08 · 路线时间一致性纳入全专题提交硬门槛
+
+### Changed
+- `.githooks/pre-commit`：改动的专题一律执行 `pnpm check:route-time --atlas <id> --fail --days 15`，
+  不再只卡 long-march；确属史实限制的例外须登记该专题 `route-time.allow.json` 并写 `reason`。
+- `AGENTS.md` 第 4 节第 8 条同步更新为「全部专题硬门槛 + allowlist 登记」。
+- 背景：P1—P4 已把全 14 个专题的时间错位从 225 清零（战国 1 条已登记例外）。
+
 ## [数据更新] 2026-12-08 · P4-c 三国、战国时间错位清零（全项目归零）
 
 ### Changed
