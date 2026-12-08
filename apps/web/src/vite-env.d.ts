@@ -7,6 +7,8 @@ interface ImportMetaEnv {
   readonly VITE_AMAP_DESKTOP_SECURITY_CODE?: string;
   readonly VITE_AMAP_STYLE_ID?: string;
   readonly VITE_DATA_BASE_URL?: string;
+  readonly VITE_API_BASE_URL?: string;
+  readonly VITE_MEMBERSHIP_ENABLED?: string;
   readonly VITE_SHARE_BASE_URL?: string;
 }
 

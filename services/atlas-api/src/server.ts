@@ -1,0 +1,343 @@
+import http, { type IncomingMessage, type ServerResponse } from 'node:http';
+import path from 'node:path';
+import { URL, fileURLToPath } from 'node:url';
+import { config, assertProductionSecrets } from './config.js';
+import {
+  createSession,
+  findSession,
+  getMembershipSnapshot,
+  getOrCreateUserByPhone,
+  grantMembership,
+  listSessions,
+  openDatabase,
+  revokeAllSessions,
+  revokeSession,
+  type MembershipPlan,
+  type SessionContext,
+} from './db.js';
+import { createMediaUrl, serveMedia } from './media.js';
+import { getStorySegmentAccess } from './story-access.js';
+
+const MAX_BODY_BYTES = 1024 * 1024;
+
+interface JsonBody {
+  [key: string]: unknown;
+}
+
+function json(res: ServerResponse, status: number, body: unknown): void {
+  const text = JSON.stringify(body);
+  res.writeHead(status, {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store',
+    'X-Content-Type-Options': 'nosniff',
+  });
+  res.end(text);
+}
+
+function fail(res: ServerResponse, status: number, code: string, message: string): void {
+  json(res, status, { error: { code, message } });
+}
+
+function cors(req: IncomingMessage, res: ServerResponse): boolean {
+  const origin = req.headers.origin;
+  if (origin && config.corsOrigins.includes(origin)) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+    res.setHeader('Vary', 'Origin');
+    res.setHeader('Access-Control-Allow-Credentials', 'true');
+  }
+  res.setHeader('Access-Control-Allow-Methods', 'GET,POST,DELETE,OPTIONS');
+  res.setHeader(
+    'Access-Control-Allow-Headers',
+    'Authorization, Content-Type, X-Admin-Token, X-Device-Id, X-Platform',
+  );
+  res.setHeader('Access-Control-Max-Age', '86400');
+  if (req.method === 'OPTIONS') {
+    res.writeHead(204);
+    res.end();
+    return true;
+  }
+  return false;
+}
+
+async function readJson(req: IncomingMessage): Promise<JsonBody> {
+  let size = 0;
+  const chunks: Buffer[] = [];
+  for await (const chunk of req) {
+    const buffer = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
+    size += buffer.length;
+    if (size > MAX_BODY_BYTES) throw new Error('请求体过大');
+    chunks.push(buffer);
+  }
+  if (size === 0) return {};
+  const text = Buffer.concat(chunks).toString('utf8');
+  const parsed: unknown = JSON.parse(text);
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    throw new Error('请求体必须是 JSON 对象');
+  }
+  return parsed as JsonBody;
+}
+
+function stringField(body: JsonBody, key: string): string {
+  const value = body[key];
+  if (typeof value !== 'string' || !value.trim()) throw new Error(`缺少 ${key}`);
+  return value.trim();
+}
+
+function optionalString(body: JsonBody, key: string): string | null {
+  const value = body[key];
+  return typeof value === 'string' && value.trim() ? value.trim() : null;
+}
+
+function bearer(req: IncomingMessage): string | null {
+  const header = req.headers.authorization;
+  if (!header?.startsWith('Bearer ')) return null;
+  const token = header.slice('Bearer '.length).trim();
+  return token || null;
+}
+
+function requireSession(req: IncomingMessage, res: ServerResponse): SessionContext | null {
+  const token = bearer(req);
+  if (!token) {
+    fail(res, 401, 'UNAUTHORIZED', '请先登录');
+    return null;
+  }
+  const session = findSession(token);
+  if (!session) {
+    fail(res, 401, 'UNAUTHORIZED', '登录已过期');
+    return null;
+  }
+  return session;
+}
+
+function requireAdmin(req: IncomingMessage, res: ServerResponse): boolean {
+  const token = req.headers['x-admin-token'];
+  if (typeof token !== 'string' || token !== config.adminToken) {
+    fail(res, 403, 'FORBIDDEN', '需要管理员令牌');
+    return false;
+  }
+  return true;
+}
+
+function publicUser(user: SessionContext['user']) {
+  return {
+    id: user.id,
+    phoneMasked: user.phone ? `${user.phone.slice(0, 3)}****${user.phone.slice(-4)}` : null,
+    email: user.email,
+    displayName: user.display_name,
+    createdAt: user.created_at,
+  };
+}
+
+function mePayload(user: SessionContext['user']) {
+  return {
+    user: publicUser(user),
+    membership: getMembershipSnapshot(user.id),
+    serverNow: new Date().toISOString(),
+  };
+}
+
+function parsePlan(value: unknown): MembershipPlan {
+  if (value === 'monthly' || value === 'yearly') return value;
+  throw new Error('plan 必须是 monthly 或 yearly');
+}
+
+async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> {
+  if (cors(req, res)) return;
+
+  const url = new URL(req.url ?? '/', config.publicBaseUrl);
+  const pathname = decodeURIComponent(url.pathname);
+
+  if (req.method === 'GET' && pathname === '/api/health') {
+    json(res, 200, {
+      ok: true,
+      service: 'atlas-api',
+      time: new Date().toISOString(),
+      media: 'local',
+    });
+    return;
+  }
+
+  if (req.method === 'GET' && pathname === '/api/v1/plans') {
+    json(res, 200, {
+      plans: [
+        { id: 'monthly', durationDays: 30, features: ['voice'] },
+        { id: 'yearly', durationDays: 365, features: ['voice'] },
+      ],
+      currentFeatures: ['voice'],
+    });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/dev/login') {
+    if (!config.devLoginEnabled) {
+      fail(res, 404, 'NOT_FOUND', '接口不存在');
+      return;
+    }
+    const body = await readJson(req);
+    const phone = stringField(body, 'phone');
+    const user = getOrCreateUserByPhone(phone, optionalString(body, 'displayName') ?? undefined);
+    const session = createSession(
+      user.id,
+      optionalString(body, 'deviceId'),
+      optionalString(body, 'platform'),
+    );
+    json(res, 200, {
+      token: session.token,
+      expiresAt: session.expiresAt,
+      ...mePayload(user),
+    });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/dev/grant') {
+    if (!config.devLoginEnabled) {
+      fail(res, 404, 'NOT_FOUND', '接口不存在');
+      return;
+    }
+    if (!requireAdmin(req, res)) return;
+    const body = await readJson(req);
+    const phone = stringField(body, 'phone');
+    const plan = parsePlan(body.plan);
+    const user = getOrCreateUserByPhone(phone, optionalString(body, 'displayName') ?? undefined);
+    const membership = grantMembership(user.id, plan, 'admin', optionalString(body, 'note') ?? undefined);
+    const session = createSession(
+      user.id,
+      optionalString(body, 'deviceId'),
+      optionalString(body, 'platform'),
+    );
+    json(res, 200, {
+      token: session.token,
+      expiresAt: session.expiresAt,
+      user: publicUser(user),
+      membership,
+    });
+    return;
+  }
+
+  if (req.method === 'GET' && pathname === '/api/v1/me') {
+    const session = requireSession(req, res);
+    if (!session) return;
+    json(res, 200, mePayload(session.user));
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/auth/logout') {
+    const session = requireSession(req, res);
+    if (!session) return;
+    revokeSession(session.sessionId);
+    json(res, 200, { ok: true });
+    return;
+  }
+
+  if (req.method === 'GET' && pathname === '/api/v1/sessions') {
+    const session = requireSession(req, res);
+    if (!session) return;
+    json(res, 200, { sessions: listSessions(session.user.id) });
+    return;
+  }
+
+  if (req.method === 'DELETE' && pathname.startsWith('/api/v1/sessions/')) {
+    const session = requireSession(req, res);
+    if (!session) return;
+    const id = pathname.slice('/api/v1/sessions/'.length);
+    if (!id) {
+      fail(res, 400, 'BAD_REQUEST', '缺少会话 id');
+      return;
+    }
+    revokeSession(id);
+    json(res, 200, { ok: true });
+    return;
+  }
+
+  if (req.method === 'DELETE' && pathname === '/api/v1/sessions') {
+    const session = requireSession(req, res);
+    if (!session) return;
+    revokeAllSessions(session.user.id);
+    json(res, 200, { ok: true });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/playback') {
+    const body = await readJson(req);
+    const atlasId = stringField(body, 'atlasId');
+    const segmentId = stringField(body, 'segmentId');
+    const access = getStorySegmentAccess(atlasId, segmentId);
+    if (!access) {
+      fail(res, 404, 'NOT_FOUND', '讲解段不存在');
+      return;
+    }
+
+    if (!access.free) {
+      const session = requireSession(req, res);
+      if (!session) return;
+      const membership = getMembershipSnapshot(session.user.id);
+      if (!membership.features.includes(access.requiredFeature)) {
+        fail(res, 403, 'MEMBERSHIP_REQUIRED', '该段需要会员');
+        return;
+      }
+    }
+
+    json(res, 200, {
+      url: createMediaUrl(access.atlasId, access.audio),
+      expiresIn: config.mediaTokenTtlSeconds,
+      free: access.free,
+      requiredFeature: access.requiredFeature,
+    });
+    return;
+  }
+
+  if ((req.method === 'GET' || req.method === 'HEAD') && pathname.startsWith('/media/')) {
+    const parts = pathname
+      .slice('/media/'.length)
+      .split('/')
+      .filter(Boolean);
+    const atlasId = parts.shift();
+    const audio = parts.join('/');
+    if (!atlasId || !audio) {
+      fail(res, 400, 'BAD_REQUEST', '媒体路径不完整');
+      return;
+    }
+    serveMedia(req, res, atlasId, audio, url.searchParams);
+    return;
+  }
+
+  fail(res, 404, 'NOT_FOUND', '接口不存在');
+}
+
+export function createServer() {
+  return http.createServer((req, res) => {
+    void handle(req, res).catch((error: unknown) => {
+      const message = error instanceof Error ? error.message : '服务器错误';
+      if (!res.headersSent) {
+        fail(res, 400, 'BAD_REQUEST', message);
+      } else {
+        res.destroy();
+      }
+    });
+  });
+}
+
+export function startServer(): ReturnType<typeof createServer> {
+  assertProductionSecrets();
+  openDatabase();
+  const server = createServer();
+  server.listen(config.port, config.host, () => {
+    console.log(
+      `[atlas-api] listening on http://${config.host}:${config.port} (${config.nodeEnv})`,
+    );
+  });
+
+  const shutdown = () => {
+    server.close(() => process.exit(0));
+  };
+  process.once('SIGINT', shutdown);
+  process.once('SIGTERM', shutdown);
+  return server;
+}
+
+if (
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)
+) {
+  startServer();
+}

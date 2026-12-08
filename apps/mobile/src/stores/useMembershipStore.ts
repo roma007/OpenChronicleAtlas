@@ -1,0 +1,133 @@
+import type { MembershipSnapshot } from '@atlas/shared';
+import { FREE_MEMBERSHIP } from '@atlas/shared';
+import { create } from 'zustand';
+import {
+  ApiError,
+  clearMembershipToken,
+  devLogin,
+  fetchMe,
+  fetchPlaybackUrl,
+  logoutSession,
+  readMembershipToken,
+  writeMembershipToken,
+  type MembershipUser,
+} from '../data/membership';
+
+interface MembershipState {
+  user: MembershipUser | null;
+  membership: MembershipSnapshot;
+  token: string | null;
+  loading: boolean;
+  initialized: boolean;
+  error: string | null;
+  initialize: () => Promise<void>;
+  refresh: () => Promise<void>;
+  loginDev: (phone: string) => Promise<void>;
+  logout: () => Promise<void>;
+  playbackUrl: (atlasId: string, segmentId: string) => Promise<string>;
+}
+
+export const useMembershipStore = create<MembershipState>((set, get) => ({
+  user: null,
+  membership: FREE_MEMBERSHIP,
+  token: null,
+  loading: false,
+  initialized: false,
+  error: null,
+
+  initialize: async () => {
+    if (get().initialized || get().loading) return;
+    const token = await readMembershipToken();
+    if (!token) {
+      set({ initialized: true, membership: FREE_MEMBERSHIP });
+      return;
+    }
+    set({ token, loading: true, error: null });
+    try {
+      const me = await fetchMe(token);
+      set({
+        user: me.user,
+        membership: me.membership,
+        loading: false,
+        initialized: true,
+      });
+    } catch (error) {
+      if (error instanceof ApiError && error.status === 401) {
+        await clearMembershipToken();
+        set({
+          token: null,
+          user: null,
+          membership: FREE_MEMBERSHIP,
+          loading: false,
+          initialized: true,
+        });
+        return;
+      }
+      set({
+        loading: false,
+        initialized: true,
+        error: error instanceof Error ? error.message : '会员状态加载失败',
+      });
+    }
+  },
+
+  refresh: async () => {
+    const token = get().token;
+    if (!token) {
+      set({ user: null, membership: FREE_MEMBERSHIP, initialized: true });
+      return;
+    }
+    set({ loading: true, error: null });
+    try {
+      const me = await fetchMe(token);
+      set({ user: me.user, membership: me.membership, loading: false, initialized: true });
+    } catch (error) {
+      if (error instanceof ApiError && error.status === 401) {
+        await clearMembershipToken();
+        set({
+          token: null,
+          user: null,
+          membership: FREE_MEMBERSHIP,
+          loading: false,
+          initialized: true,
+        });
+        return;
+      }
+      set({
+        loading: false,
+        initialized: true,
+        error: error instanceof Error ? error.message : '会员状态加载失败',
+      });
+    }
+  },
+
+  loginDev: async (phone: string) => {
+    const result = await devLogin(phone);
+    await writeMembershipToken(result.token);
+    set({
+      token: result.token,
+      user: result.user,
+      membership: result.membership,
+      initialized: true,
+      error: null,
+    });
+  },
+
+  logout: async () => {
+    const token = get().token;
+    if (token) {
+      try {
+        await logoutSession(token);
+      } catch {
+        // 本地清理优先
+      }
+    }
+    await clearMembershipToken();
+    set({ token: null, user: null, membership: FREE_MEMBERSHIP, error: null });
+  },
+
+  playbackUrl: async (atlasId: string, segmentId: string) => {
+    const result = await fetchPlaybackUrl(atlasId, segmentId, get().token);
+    return result.url;
+  },
+}));

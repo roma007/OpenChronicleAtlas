@@ -19,4 +19,5 @@ export type RootStackParamList = {
         regionLabel?: string;
       }
     | undefined;
+  Membership: undefined;
 };

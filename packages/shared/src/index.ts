@@ -2,6 +2,7 @@ export * from './types';
 export * from './schema/atlas';
 export * from './schema/validate';
 export * from './story';
+export * from './membership';
 export * from './data/source';
 export * from './data/loader';
 export * from './data/version';

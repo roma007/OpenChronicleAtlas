@@ -30,11 +30,14 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { dataUrl, fetchDataJson } from '../../data/client';
+import { MembershipRequiredError, membershipEnabled } from '../../data/membership';
 import { useI18n } from '../../hooks/useI18n';
 import { useAtlasStore } from '../../stores/useAtlasStore';
+import { useMembershipStore } from '../../stores/useMembershipStore';
 import { colors, radii, spacing } from '../../theme';
 import { AnimatedPressable } from '../common/AnimatedPressable';
 import { OptionSheet } from '../common/OptionSheet';
+import { VoicePaywallSheet } from './VoicePaywallSheet';
 
 const SPEEDS = [0.75, 1, 1.25, 1.5] as const;
 
@@ -148,6 +151,8 @@ export function StorySheet({
   const [seekPreview, setSeekPreview] = useState<number | null>(null);
   const [chapterOpen, setChapterOpen] = useState(false);
   const [speedOpen, setSpeedOpen] = useState(false);
+  const [audioUri, setAudioUri] = useState<string | null>(null);
+  const [paywallOpen, setPaywallOpen] = useState(false);
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
 
@@ -157,14 +162,51 @@ export function StorySheet({
   );
   const current = flat[index];
 
-  const audioSource = useMemo(
-    () =>
-      current
-        ? { uri: dataUrl(`${atlasId}/${current.segment.audio}`) }
-        : null,
-    [atlasId, current?.segment.id],
+  useEffect(() => {
+    if (!membershipEnabled) return;
+    void useMembershipStore.getState().initialize();
+  }, []);
+
+  useEffect(() => {
+    const segment = current?.segment;
+    if (!segment) {
+      setAudioUri(null);
+      return;
+    }
+    let cancelled = false;
+
+    if (!membershipEnabled) {
+      setAudioUri(dataUrl(`${atlasId}/${segment.audio}`));
+      return;
+    }
+
+    setAudioUri(null);
+    void useMembershipStore
+      .getState()
+      .playbackUrl(atlasId, segment.id)
+      .then((url) => {
+        if (cancelled) return;
+        setAudioUri(url);
+        setPaywallOpen(false);
+      })
+      .catch((playbackError: unknown) => {
+        if (cancelled) return;
+        if (playbackError instanceof MembershipRequiredError) {
+          setPaywallOpen(true);
+        } else {
+          setError(playbackError instanceof Error ? playbackError.message : String(playbackError));
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [atlasId, current?.segment.id]);
+
+  const player = useAudioPlayer(
+    audioUri ? { uri: audioUri } : undefined,
+    { updateInterval: 200 },
   );
-  const player = useAudioPlayer(audioSource, { updateInterval: 200 });
   const status = useAudioPlayerStatus(player);
 
   // expo-audio 换源后的一两帧里仍会返回上一段播放器的状态（status.id 属于旧实例）。
@@ -531,7 +573,7 @@ export function StorySheet({
   };
 
   const toggle = () => {
-    if (!current) return;
+    if (!current || !audioUri) return;
     if (isPlaying) {
       autoPlayRef.current = false;
       player.pause();
@@ -547,6 +589,7 @@ export function StorySheet({
   };
 
   const seekAudio = (segment: StorySegment, value: number) => {
+    if (!audioUri) return;
     void player.seekTo(Math.max(0, value));
     setSeekPreview(Math.max(0, value));
     if (segment.routeAnimation && duration > 0) {
@@ -743,6 +786,11 @@ export function StorySheet({
         value={speed}
         onSelect={setSpeed}
         onClose={() => setSpeedOpen(false)}
+      />
+
+      <VoicePaywallSheet
+        visible={paywallOpen}
+        onClose={() => setPaywallOpen(false)}
       />
     </StoryShell>
   );

@@ -81,6 +81,13 @@ export default defineConfig(({ mode }) => {
       port: Number(process.env.VITE_DEV_PORT ?? 5180),
       // 端口被占用时直接报错，不静默换号，避免打开的是别的项目。
       strictPort: true,
+      // 本地联调会员 API；生产环境由 nginx 反代 /api。
+      proxy: {
+        '/api': {
+          target: process.env.VITE_API_PROXY ?? 'http://127.0.0.1:8090',
+          changeOrigin: true,
+        },
+      },
     },
   };
 });

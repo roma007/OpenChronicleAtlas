@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useAtlasStore } from '../stores/useAtlasStore';
 import { AtlasCard } from '../components/atlas/AtlasCard';
 import { LanguageToggle } from '../components/layout/LanguageToggle';
+import { membershipEnabled } from '../data/membership';
 import { useI18n } from '../hooks/useI18n';
 import { SITE_ICP, SITE_PSB } from '../config/site';
 
@@ -33,7 +34,15 @@ export function AtlasGalleryPage() {
                 {t('app.tagline')}
               </p>
             </div>
-            <div className="flex flex-col items-start gap-3 md:items-end">
+            <div className="flex flex-wrap items-start gap-3 md:justify-end">
+              {membershipEnabled ? (
+                <Link
+                  to="/membership"
+                  className="rounded-full border border-cinnabar/30 px-4 py-2 text-sm text-cinnabar transition hover:bg-cinnabar hover:text-parchment"
+                >
+                  {t('nav.membership')}
+                </Link>
+              ) : null}
               <Link
                 to="/search"
                 className="rounded-full border border-ink/15 px-4 py-2 text-sm text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"

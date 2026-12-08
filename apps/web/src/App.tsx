@@ -5,6 +5,7 @@ import { DataUpdatePrompt } from './components/layout/DataUpdatePrompt';
 import { AboutPage } from './pages/AboutPage';
 import { AtlasGalleryPage } from './pages/AtlasGalleryPage';
 import { AtlasPage } from './pages/AtlasPage';
+import { MembershipPage } from './pages/MembershipPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { SearchPage } from './pages/SearchPage';
 
@@ -20,6 +21,7 @@ export function App() {
         <Route path="/search" element={<SearchPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
         <Route path="/about" element={<AboutPage />} />
+        <Route path="/membership" element={<MembershipPage />} />
         <Route path="/atlas/:atlasId" element={<AtlasPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
