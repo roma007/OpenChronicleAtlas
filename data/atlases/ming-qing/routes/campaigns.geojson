@@ -991,7 +991,7 @@
       "properties": {
         "entityId": "ming-zheng",
         "startDate": "1659-06-01",
-        "endDate": "1659-09-30",
+        "endDate": "1659-08-01",
         "order": 29,
         "segmentType": "advance",
         "name": {
@@ -1453,7 +1453,7 @@
       "properties": {
         "entityId": "qing",
         "startDate": "1690-08-01",
-        "endDate": "1690-09-30",
+        "endDate": "1690-09-03",
         "order": 43,
         "segmentType": "advance",
         "name": {
@@ -1521,7 +1521,7 @@
       "properties": {
         "entityId": "qing",
         "startDate": "1696-05-01",
-        "endDate": "1696-06-30",
+        "endDate": "1696-06-12",
         "order": 45,
         "segmentType": "advance",
         "name": {
@@ -1601,7 +1601,8 @@
           "en": "Illustrative simplified route, pending historical review."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "static": true
         }
       }
     },
@@ -1919,7 +1920,7 @@
       "properties": {
         "entityId": "qing",
         "startDate": "1793-08-01",
-        "endDate": "1793-10-31",
+        "endDate": "1793-09-14",
         "order": 56,
         "segmentType": "other",
         "name": {
@@ -2814,7 +2815,7 @@
       },
       "properties": {
         "entityId": "qing",
-        "startDate": "1894-10-01",
+        "startDate": "1894-10-24",
         "endDate": "1894-11-30",
         "order": 82,
         "segmentType": "advance",
@@ -3045,6 +3046,40 @@
             25.03
           ],
           [
+            120.82,
+            24.56
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "qing",
+        "startDate": "1895-05-25",
+        "endDate": "1895-08-14",
+        "order": 89,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "台北—苗栗（乙未战争前期）",
+          "en": "Taipei → Miaoli (early 1895 war)"
+        },
+        "description": {
+          "zh": "日军自台北南下，攻占苗栗。",
+          "en": "Japanese forces moved south from Taipei and took Miaoli."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.82,
+            24.56
+          ],
+          [
             120.8,
             24.2
           ],
@@ -3056,17 +3091,17 @@
       },
       "properties": {
         "entityId": "qing",
-        "startDate": "1895-05-25",
+        "startDate": "1895-08-14",
         "endDate": "1895-10-31",
-        "order": 89,
+        "order": 200,
         "segmentType": "retreat",
         "name": {
-          "zh": "台北—台南",
-          "en": "Taipei–Tainan"
+          "zh": "苗栗—台南（乙未战争后期）",
+          "en": "Miaoli → Tainan (late 1895 war)"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "日军继续南下，经台中、嘉义至台南，台湾民主国覆亡。",
+          "en": "Japanese forces continued south through Taichung and Chiayi to Tainan, ending the Republic of Formosa."
         },
         "extensions": {
           "precision": "schematic"
@@ -4165,7 +4200,8 @@
           "en": "Illustrative simplified route, pending historical review."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "static": true
         }
       }
     },
@@ -4267,7 +4303,8 @@
           "en": "Illustrative simplified route, pending historical review."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "static": true
         }
       }
     },
@@ -4879,7 +4916,8 @@
           "en": "Illustrative simplified route, pending historical review."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "static": true
         }
       }
     },
@@ -4901,7 +4939,7 @@
       "properties": {
         "entityId": "qing",
         "startDate": "1792-05-13",
-        "endDate": "1792-05-31",
+        "endDate": "1792-05-15",
         "order": 144,
         "segmentType": "advance",
         "name": {
