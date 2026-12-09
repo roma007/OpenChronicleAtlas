@@ -101,6 +101,14 @@
 - `scripts/deploy.sh`：atlas-api 同步时排除 `certs/AuthKey_*.p8`。该私钥只存在于服务器，
   `rsync --delete` 曾把刚上传的 AuthKey 删掉，导致 `/api/v1/auth/apple/web` 报 ENOENT。
 
+### Verified（真实浏览器，2026-12-09）
+- 网页点「通过 Apple 继续」→ 落到与 iOS 完全相同的账号：
+  `7b55a85c…` / `apple_sub 000195.cfd4d…` / 同一个 Apple 隐藏邮箱，`users` 仅 1 条
+- 用一条 2 小时测试会员（`source=test`）验证：
+  - 已登录会员：网页可播放第二章（会员内容）
+  - 退出登录：同一段落被拒（付费墙 + `/api/v1/playback` 鉴权同时生效）
+  - 测试记录已删除，账号恢复为未开通
+
 ### Notes
 - 用户路径：iPhone 上购买 → 网页/桌面点「通过 Apple 继续」→ 同一账号同一会员，
   无需重复购买；网页与桌面始终不出现支付入口
