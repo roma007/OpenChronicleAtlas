@@ -5,6 +5,7 @@ import { config, assertProductionSecrets } from './config.js';
 import {
   applyStoreMembership,
   createSession,
+  deleteUserAccount,
   findSession,
   getMembershipSnapshot,
   getOrCreateUserByAppleSub,
@@ -244,6 +245,14 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
     const session = requireSession(req, res);
     if (!session) return;
     json(res, 200, mePayload(session.user));
+    return;
+  }
+
+  if (req.method === 'DELETE' && pathname === '/api/v1/me') {
+    const session = requireSession(req, res);
+    if (!session) return;
+    deleteUserAccount(session.user.id);
+    json(res, 200, { deleted: true });
     return;
   }
 
