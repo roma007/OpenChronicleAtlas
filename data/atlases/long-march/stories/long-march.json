@@ -2,6 +2,8 @@
   "schemaVersion": "1.0.0",
   "id": "long-march-story",
   "atlasId": "long-march",
+  "access": "members",
+  "requiredFeature": "voice",
   "title": {
     "zh": "长征：从瑞金到会宁",
     "en": "The Long March: From Ruijin to Huining"
@@ -20,6 +22,7 @@
       "segments": [
         {
           "id": "s01a",
+          "preview": true,
           "eventIds": [
             "zhaojin-1933-10",
             "kmt-encircle-zhaojin-1933-10",
@@ -55,6 +58,7 @@
         },
         {
           "id": "s01b",
+          "preview": true,
           "eventIds": [
             "baojiazhai-1933-11",
             "nanliang-base-1933-11"
@@ -97,6 +101,7 @@
         },
         {
           "id": "s01c1",
+          "preview": true,
           "eventIds": [
             "nanliang-base-1933-11",
             "zhaojin-1934-02",
@@ -134,6 +139,7 @@
         },
         {
           "id": "s01c2",
+          "preview": true,
           "eventIds": [
             "nanliang-committee-1934-02"
           ],
@@ -158,6 +164,7 @@
         },
         {
           "id": "s01c3",
+          "preview": true,
           "eventIds": [
             "sandaochuan-1934-03",
             "xihuachi-1934-04",
