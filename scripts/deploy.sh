@@ -114,7 +114,8 @@ if [ "$DRY" = 0 ]; then
   API_STAGE="$(mktemp -d "${TMPDIR:-/tmp}/atlas-api.XXXXXX")"
   pnpm -s --filter @atlas/api deploy --legacy --prod "$API_STAGE" >/dev/null
   rsync -az services/atlas-api/dist/ "$API_STAGE/dist/"
-  rsync -az --delete --exclude=.env --exclude=data --exclude=node "$API_STAGE/" "$HOST:/srv/atlas-api/"
+  # certs/AuthKey_*.p8 是只在服务器上的 Apple 私钥，不能被仓库产物覆盖删除
+  rsync -az --delete --exclude=.env --exclude=data --exclude=node --exclude='certs/AuthKey_*.p8' "$API_STAGE/" "$HOST:/srv/atlas-api/"
   rm -rf "$API_STAGE"
 else
   echo "  [dry-run] atlas-api: pnpm deploy --legacy --prod + rsync dist/certs/node_modules"
