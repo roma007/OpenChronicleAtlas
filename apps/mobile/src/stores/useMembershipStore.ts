@@ -11,6 +11,7 @@ import {
   devLogin,
   fetchMe,
   fetchPlaybackUrl,
+  huaweiLogin,
   logoutSession,
   readMembershipToken,
   writeMembershipToken,
@@ -32,6 +33,7 @@ interface MembershipState {
     nonce?: string;
     displayName?: string | null;
   }) => Promise<void>;
+  loginHuawei: (params: { accessToken: string; displayName?: string | null }) => Promise<void>;
   logout: () => Promise<void>;
   deleteAccount: () => Promise<void>;
   generateLinkCode: () => Promise<{ code: string; expiresAt: string }>;
@@ -148,6 +150,18 @@ export const useMembershipStore = create<MembershipState>((set, get) => ({
     if (!token) throw new Error('请先登录');
     const me = await consumeLinkCode(code, token);
     set({ user: me.user, membership: me.membership, error: null });
+  },
+
+  loginHuawei: async (params) => {
+    const result = await huaweiLogin(params);
+    await writeMembershipToken(result.token);
+    set({
+      token: result.token,
+      user: result.user,
+      membership: result.membership,
+      initialized: true,
+      error: null,
+    });
   },
 
   deleteAccount: async () => {

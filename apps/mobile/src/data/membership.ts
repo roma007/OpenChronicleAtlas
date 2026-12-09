@@ -130,6 +130,32 @@ export async function appleLogin(params: {
   });
 }
 
+export async function huaweiLogin(params: {
+  accessToken: string;
+  displayName?: string | null;
+}): Promise<MeResponse & { token: string; expiresAt: string }> {
+  return request<MeResponse & { token: string; expiresAt: string }>('/v1/auth/huawei', {
+    method: 'POST',
+    body: JSON.stringify({
+      accessToken: params.accessToken,
+      displayName: params.displayName ?? undefined,
+      platform: 'android',
+    }),
+  });
+}
+
+/** 华为订单上报：服务端验单通过后返回最新会员状态。 */
+export async function verifyHuaweiPurchase(
+  purchaseToken: string,
+  token: string,
+): Promise<MeResponse> {
+  return request<MeResponse>(
+    '/v1/iap/huawei/verify',
+    { method: 'POST', body: JSON.stringify({ purchaseToken }) },
+    token,
+  );
+}
+
 /** 生成跨设备绑定码（10 分钟一次性）。 */
 export async function createLinkCode(
   token: string,

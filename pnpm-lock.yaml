@@ -52,6 +52,12 @@ importers:
       '@expo/dom-webview':
         specifier: 58.0.2
         version: 58.0.2(expo@58.0.22)(react-native@0.88.1(@babel/core@7.29.7)(@react-native/metro-config@0.88.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.0))(react@19.3.0)
+      '@hmscore/react-native-hms-account':
+        specifier: 6.12.0-306
+        version: 6.12.0-306(react-native@0.88.1(@babel/core@7.29.7)(@react-native/metro-config@0.88.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.0))(react@19.3.0)
+      '@hmscore/react-native-hms-iap':
+        specifier: 6.13.0-306
+        version: 6.13.0-306(react-native@0.88.1(@babel/core@7.29.7)(@react-native/metro-config@0.88.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.0))(react@19.3.0)
       '@react-native-async-storage/async-storage':
         specifier: ^2.2.0
         version: 2.2.0(react-native@0.88.1(@babel/core@7.29.7)(@react-native/metro-config@0.88.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.0))
@@ -1156,6 +1162,18 @@ packages:
   '@expo/xcpretty@4.4.7':
     resolution: {integrity: sha512-EbxYllZ7/ozONVZd425cm4XnolfW+AmSFT5aP7Jdno6oc3WrYQcHz2CO20z/2rwWwYgztmV2PXvYH+BQ8YFjqg==}
     hasBin: true
+
+  '@hmscore/react-native-hms-account@6.12.0-306':
+    resolution: {integrity: sha512-6e+ZxTN9GCgod4ciCDpWBZIjvHEh7ahNdq26gMMJZk+QVfOGCrqOSEYvbHHQi9gbeRg+jtvnO8hzJTWHAadD2A==}
+    peerDependencies:
+      react: '>=16.6.0'
+      react-native: '>=0.60.0 <1.0.x'
+
+  '@hmscore/react-native-hms-iap@6.13.0-306':
+    resolution: {integrity: sha512-4ugxUO0ZIAbUctPz++ueDymdDnBicc+lSPaTkj/8OerI7wGwyD7M5L4WFdY/qqJ1W+EMDhjitAHqYhjqYJ8AiA==}
+    peerDependencies:
+      react: '>=16.6.0'
+      react-native: '>=0.60.0 <1.0.x'
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -5530,6 +5548,16 @@ snapshots:
       '@babel/code-frame': 7.29.7
       chalk: 4.1.2
       js-yaml: 4.3.2
+
+  '@hmscore/react-native-hms-account@6.12.0-306(react-native@0.88.1(@babel/core@7.29.7)(@react-native/metro-config@0.88.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      react: 19.3.0
+      react-native: 0.88.1(@babel/core@7.29.7)(@react-native/metro-config@0.88.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.0)
+
+  '@hmscore/react-native-hms-iap@6.13.0-306(react-native@0.88.1(@babel/core@7.29.7)(@react-native/metro-config@0.88.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.0))(react@19.3.0)':
+    dependencies:
+      react: 19.3.0
+      react-native: 0.88.1(@babel/core@7.29.7)(@react-native/metro-config@0.88.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.0)
 
   '@humanfs/core@0.19.2':
     dependencies:
