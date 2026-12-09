@@ -135,8 +135,18 @@ export async function verifyAppleIdentityToken(
   if (!payload.sub) throw new Error('Apple 身份令牌缺少用户标识');
 
   if (expectedNonce) {
-    const hashed = createHash('sha256').update(expectedNonce).digest('hex');
-    if (!payload.nonce || payload.nonce !== hashed) {
+    // Apple 在不同流程里给出的 nonce 形式不一致：原生 ASAuthorization 的 identityToken
+    // 既可能带 SHA-256（hex）、也可能带 base64url，个别 iOS 版本直接回原始串。
+    // 三种都接受——nonce 只用于绑定本次请求，exp 才负责时效。
+    const digest = createHash('sha256').update(expectedNonce).digest();
+    const accepted = new Set([digest.toString('hex'), digest.toString('base64url'), expectedNonce]);
+    const claim = payload.nonce;
+    if (!claim || !accepted.has(claim)) {
+      console.warn('[apple-auth] nonce mismatch', {
+        hasClaim: Boolean(claim),
+        claimLength: claim?.length ?? 0,
+        claimPrefix: claim ? claim.slice(0, 6) : null,
+      });
       throw new Error('Apple 登录 nonce 校验失败');
     }
   }
