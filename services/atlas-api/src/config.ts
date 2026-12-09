@@ -50,6 +50,11 @@ export const config = {
     'APPLE_YEARLY_PRODUCT_ID',
     'com.openchronicle.atlas.member.yearly',
   ),
+  /** 网页版 Sign in with Apple：Service ID 的 Primary App ID 必须是 com.openchronicle.atlas */
+  appleWebClientId: env('APPLE_WEB_CLIENT_ID', 'com.openchronicle.atlas.web'),
+  appleWebTeamId: env('APPLE_WEB_TEAM_ID', 'R2TCRBA6NZ'),
+  appleWebKeyId: env('APPLE_WEB_KEY_ID', ''),
+  appleWebKeyPath: path.resolve(env('APPLE_WEB_KEY_PATH', path.join(serviceRoot, 'certs', 'AuthKey.p8'))),
   corsOrigins: env(
     'CORS_ORIGINS',
     'http://127.0.0.1:5180,http://localhost:5180,https://atlas.openapp.asia,tauri://localhost',

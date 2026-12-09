@@ -21,6 +21,7 @@ import {
 } from './db.js';
 import { applePlanForProduct, isoFromAppleMs, verifyAppleTransaction } from './apple.js';
 import { verifyAppleIdentityToken } from './apple-auth.js';
+import { exchangeAppleWebCode } from './apple-web.js';
 import { createMediaUrl, serveMedia } from './media.js';
 import { getStorySegmentAccess } from './story-access.js';
 
@@ -186,6 +187,26 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
       user.id,
       optionalString(body, 'deviceId'),
       optionalString(body, 'platform') ?? 'ios',
+    );
+    json(res, 200, {
+      token: session.token,
+      expiresAt: session.expiresAt,
+      ...mePayload(user),
+    });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/auth/apple/web') {
+    // 网页/桌面版：Apple JS popup 拿到的 authorization code 换成 id_token
+    const body = await readJson(req);
+    const code = stringField(body, 'code');
+    const idToken = await exchangeAppleWebCode(code);
+    const identity = await verifyAppleIdentityToken(idToken, null, config.appleWebClientId);
+    const user = getOrCreateUserByAppleSub(identity.sub, identity.email, null);
+    const session = createSession(
+      user.id,
+      optionalString(body, 'deviceId'),
+      optionalString(body, 'platform') ?? 'web',
     );
     json(res, 200, {
       token: session.token,

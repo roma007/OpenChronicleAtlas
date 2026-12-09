@@ -71,6 +71,37 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.339] 2026-12-09 · 网页/桌面支持「通过 Apple 继续」登录，手机购买的会员各端通用
+
+### Added
+- `services/atlas-api`
+  - `POST /api/v1/auth/apple/web`：收 Apple JS 的 authorization code，
+    用 .p8 私钥签 `client_secret`（ES256）向 Apple 换取 `id_token`，
+    再用与 iOS 相同的 JWKS 验签（aud = Service ID），按 `sub` 落到同一账号
+  - `apple-web.ts`：client_secret 缓存 150 天，签名用 `dsaEncoding: ieee-p1363`
+  - `verifyAppleIdentityToken` 增加 `expectedAudience` 参数（iOS 用 bundle id，网页用 Service ID）
+- `apps/web`
+  - 会员页新增「通过 Apple 继续」按钮（Apple JS SDK，popup 模式）
+  - `appleSignIn.ts`：懒加载 SDK、初始化 clientId / redirectURI、返回授权码
+  - 登录后写入既有 token 存储，付费墙与 `/api/v1/playback` 自动生效
+  - `membershipEnabled` 默认开启（仅 `VITE_MEMBERSHIP_ENABLED=0` 关闭），
+    与移动端一致：网页/桌面不做支付，但必须能登录读已购内容
+- Apple 后台
+  - Services ID `com.openchronicle.atlas.web`，Primary App ID = `com.openchronicle.atlas`
+    （保证网页与 iOS 的 `sub` 一致），域名 `atlas.openapp.asia`，
+    Return URL `https://atlas.openapp.asia/`、`https://atlas.openapp.asia/membership`
+  - Key `XD4K9V7929`（Sign in with Apple），私钥保存在服务器
+    `/srv/atlas-api/certs/AuthKey_XD4K9V7929.p8`（600，不进仓库）
+
+### Verified
+- 用伪造 code 调 Apple token 接口返回 `invalid_grant`，说明 client_secret 被 Apple 接受
+  （`invalid_client` 才是密钥错误）
+
+### Notes
+- 用户路径：iPhone 上购买 → 网页/桌面点「通过 Apple 继续」→ 同一账号同一会员，
+  无需重复购买；网页与桌面始终不出现支付入口
+- 真实网页登录需在浏览器里点一次 Apple 账号授权，由用户完成
+
 ## [工程与文档] 2026-12-09 · 1.0.338 已提交 App 审核（含订阅）
 
 ### Submitted

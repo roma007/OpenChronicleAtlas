@@ -5,6 +5,7 @@ import { LanguageToggle } from '../components/layout/LanguageToggle';
 import { membershipEnabled } from '../data/membership';
 import { useI18n } from '../hooks/useI18n';
 import { useMembershipStore } from '../stores/useMembershipStore';
+import { signInWithApple } from '../lib/appleSignIn';
 
 function formatExpiry(value: string | undefined, dateLocale: string): string {
   if (!value) return '—';
@@ -26,10 +27,12 @@ export function MembershipPage() {
   const error = useMembershipStore((state) => state.error);
   const refresh = useMembershipStore((state) => state.refresh);
   const loginDev = useMembershipStore((state) => state.loginDev);
+  const loginApple = useMembershipStore((state) => state.loginApple);
   const logout = useMembershipStore((state) => state.logout);
 
   const [phone, setPhone] = useState('');
   const [submitting, setSubmitting] = useState(false);
+  const [appleBusy, setAppleBusy] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -42,6 +45,20 @@ export function MembershipPage() {
     : membership.status === 'expired'
       ? t('member.status.expired')
       : t('member.status.none');
+
+  const handleAppleLogin = async () => {
+    if (appleBusy) return;
+    setAppleBusy(true);
+    setFormError(null);
+    try {
+      const code = await signInWithApple();
+      await loginApple(code);
+    } catch (appleError) {
+      setFormError(appleError instanceof Error ? appleError.message : t('member.appleError'));
+    } finally {
+      setAppleBusy(false);
+    }
+  };
 
   const handleLogin = async (event: FormEvent) => {
     event.preventDefault();
@@ -126,9 +143,19 @@ export function MembershipPage() {
                   <p className="mt-3 text-xs text-cinnabar">{formError}</p>
                 ) : null}
               </>
-            ) : (
-              <p className="mt-4 text-sm text-ink-soft">{t('member.webPurchaseOnly')}</p>
-            )}
+            ) : null}
+            <div className="mt-5 flex flex-col gap-3">
+              <button
+                type="button"
+                onClick={() => void handleAppleLogin()}
+                disabled={appleBusy}
+                className="flex items-center justify-center gap-2 rounded-xl bg-ink px-5 py-3 text-sm font-medium text-parchment transition hover:bg-ink/90 disabled:opacity-60"
+              >
+                {appleBusy ? t('member.appleSigningIn') : t('member.appleLogin')}
+              </button>
+              <p className="text-xs leading-5 text-ink-soft/80">{t('member.webPurchaseOnly')}</p>
+              {formError ? <p className="text-xs text-cinnabar">{formError}</p> : null}
+            </div>
           </section>
         ) : null}
 
