@@ -71,6 +71,20 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.335] 2026-12-09 · 会员入口默认开启（修复 Xcode 本地构建不显示会员）
+
+### Fixed
+- `apps/mobile/src/data/membership.ts`：`membershipEnabled` 从
+  `EXPO_PUBLIC_MEMBERSHIP_ENABLED === '1'` 改为 `!== '0'`。
+  之前该变量只写在 `eas.json` 的 `production`/`preview` env 里，
+  用 **Xcode 本地 Archive** 构建时读不到，打出的 1.0.334 (10334) 会员入口整块消失，
+  导致 TestFlight 包无法登录、无法购买。
+- `apps/mobile/.env.example`：同步说明改为「默认开启，设 0 才关闭」。
+
+### Notes
+- 1.0.334 (10334) 已上传但不可用于测试与审核，需重新出 1.0.335 (10335)。
+- 之后 EAS 与 Xcode 两条构建路径行为一致，不再依赖构建环境的 env。
+
 ## [v1.0.334] 2026-12-08 · 会员页补齐订阅合规披露
 
 ### Added
