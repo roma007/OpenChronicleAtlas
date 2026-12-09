@@ -27,6 +27,17 @@ export function AppleIapButtons() {
   const [busy, setBusy] = useState<MembershipPlanId | 'restore' | null>(null);
   const [error, setError] = useState<string | null>(null);
 
+  /**
+   * StoreKit 的报错文案是系统本地化的（例如统一显示「请求已取消」），
+   * 只看文案无法定位问题；把 code / nativeCode 一起显示，便于真机排查。
+   */
+  const describeError = (error: unknown): string => {
+    if (!(error instanceof Error)) return t('member.error');
+    const detail = error as Error & { code?: string | number; nativeCode?: string | number };
+    const code = detail.code ?? detail.nativeCode;
+    return code ? `${error.message} · ${String(code)}` : error.message;
+  };
+
   const {
     connected,
     products,
@@ -57,12 +68,12 @@ export function AppleIapButtons() {
     },
     onPurchaseError: (purchaseError) => {
       setBusy(null);
-      if (purchaseError.code === ErrorCode.UserCancelled) return;
       if (purchaseError.code === ErrorCode.AlreadyOwned) {
         setError(t('member.restoreHint'));
         return;
       }
-      setError(purchaseError.message);
+      // 不再默默吞掉 UserCancelled：沙盒环境里「取消」往往就是失败原因本身。
+      setError(describeError(purchaseError));
     },
   });
 
@@ -103,9 +114,7 @@ export function AppleIapButtons() {
       });
     } catch (purchaseError) {
       setBusy(null);
-      setError(
-        purchaseError instanceof Error ? purchaseError.message : t('member.error'),
-      );
+      setError(describeError(purchaseError));
     }
   };
 
