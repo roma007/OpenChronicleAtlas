@@ -50,6 +50,17 @@ export const config = {
     'APPLE_YEARLY_PRODUCT_ID',
     'com.openchronicle.atlas.member.yearly',
   ),
+  /** 华为 IAP：消耗型商品 + 服务端按天累加（华为自动续期订阅需联运商务，个人开发者不可用） */
+  huaweiAppId: env('HUAWEI_APP_ID', ''),
+  huaweiClientId: env('HUAWEI_CLIENT_ID', ''),
+  huaweiClientSecret: env('HUAWEI_CLIENT_SECRET', ''),
+  huaweiIapPublicKey: env('HUAWEI_IAP_PUBLIC_KEY', ''),
+  huaweiMonthlyProductId: env(
+    'HUAWEI_PRODUCT_MONTHLY',
+    'com.openchronicle.atlas.member.monthly',
+  ),
+  huaweiYearlyProductId: env('HUAWEI_PRODUCT_YEARLY', 'com.openchronicle.atlas.member.yearly'),
+
   /** 网页版 Sign in with Apple：Service ID 的 Primary App ID 必须是 com.openchronicle.atlas */
   appleWebClientId: env('APPLE_WEB_CLIENT_ID', 'com.openchronicle.atlas.web'),
   appleWebTeamId: env('APPLE_WEB_TEAM_ID', 'R2TCRBA6NZ'),

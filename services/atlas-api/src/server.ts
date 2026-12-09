@@ -3,6 +3,7 @@ import path from 'node:path';
 import { URL, fileURLToPath } from 'node:url';
 import { config, assertProductionSecrets } from './config.js';
 import {
+  applyHuaweiPurchase,
   applyStoreMembership,
   consumeLinkCode,
   createLinkCode,
@@ -25,6 +26,7 @@ import {
 import { applePlanForProduct, isoFromAppleMs, verifyAppleTransaction } from './apple.js';
 import { verifyAppleIdentityToken } from './apple-auth.js';
 import { exchangeAppleWebCode } from './apple-web.js';
+import { verifyHuaweiPurchase } from './huawei.js';
 import { createMediaUrl, serveMedia } from './media.js';
 import { getStorySegmentAccess } from './story-access.js';
 
@@ -298,6 +300,41 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
     if (!session) return;
     deleteUserAccount(session.user.id);
     json(res, 200, { deleted: true });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/iap/huawei/verify') {
+    const session = requireSession(req, res);
+    if (!session) return;
+    const body = await readJson(req);
+    const purchaseToken = stringField(body, 'purchaseToken');
+
+    const verified = await verifyHuaweiPurchase(purchaseToken);
+    const plan =
+      verified.productId === config.huaweiYearlyProductId
+        ? 'yearly'
+        : verified.productId === config.huaweiMonthlyProductId
+          ? 'monthly'
+          : null;
+    if (!plan) {
+      fail(res, 400, 'UNKNOWN_PRODUCT', '未知的华为商品');
+      return;
+    }
+
+    const result = applyHuaweiPurchase({
+      userId: session.user.id,
+      orderId: verified.orderId,
+      productId: verified.productId,
+      plan,
+      purchaseTime: verified.purchaseTime
+        ? new Date(verified.purchaseTime).toISOString()
+        : null,
+      amount: verified.price === undefined ? null : String(verified.price),
+      currency: verified.currency ?? null,
+      raw: verified.raw,
+    });
+
+    json(res, 200, { ...mePayload(session.user), membership: result.membership });
     return;
   }
 
