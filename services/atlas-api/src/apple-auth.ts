@@ -80,14 +80,16 @@ async function getKeys(force: boolean): Promise<Map<string, KeyObject>> {
   return keys;
 }
 
-function audienceMatches(aud: unknown): boolean {
+function audienceMatches(aud: unknown, expected: string): boolean {
   const list = Array.isArray(aud) ? aud : [aud];
-  return list.some((item) => item === config.appleBundleId);
+  return list.some((item) => item === expected);
 }
 
 export async function verifyAppleIdentityToken(
   identityToken: string,
   expectedNonce?: string | null,
+  /** 受众：iOS 为 bundle id，网页版为 Service ID */
+  expectedAudience: string = config.appleBundleId,
 ): Promise<AppleIdentity> {
   const parts = identityToken.split('.');
   if (parts.length !== 3) throw new Error('Apple 身份令牌格式错误');
@@ -125,7 +127,9 @@ export async function verifyAppleIdentityToken(
   }>(payloadB64);
 
   if (payload.iss !== APPLE_ISSUER) throw new Error('Apple 身份令牌签发方不匹配');
-  if (!audienceMatches(payload.aud)) throw new Error('Apple 身份令牌受众不匹配');
+  if (!audienceMatches(payload.aud, expectedAudience)) {
+    throw new Error('Apple 身份令牌受众不匹配');
+  }
   const nowSeconds = Math.floor(Date.now() / 1000);
   if (typeof payload.exp !== 'number') throw new Error('Apple 身份令牌缺少有效期');
   if (payload.exp + LEEWAY_SECONDS < nowSeconds) throw new Error('Apple 身份令牌已过期');

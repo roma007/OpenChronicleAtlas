@@ -3,6 +3,7 @@ import { FREE_MEMBERSHIP } from '@atlas/shared';
 import { create } from 'zustand';
 import {
   ApiError,
+  appleWebLogin,
   clearMembershipToken,
   devLogin,
   fetchMe,
@@ -21,6 +22,7 @@ interface MembershipState {
   initialized: boolean;
   error: string | null;
   refresh: () => Promise<void>;
+  loginApple: (code: string) => Promise<void>;
   loginDev: (phone: string) => Promise<void>;
   logout: () => Promise<void>;
   playbackUrl: (atlasId: string, segmentId: string) => Promise<string>;
@@ -68,6 +70,18 @@ export const useMembershipStore = create<MembershipState>((set, get) => ({
         error: error instanceof Error ? error.message : '会员状态加载失败',
       });
     }
+  },
+
+  loginApple: async (code: string) => {
+    const result = await appleWebLogin(code);
+    writeMembershipToken(result.token);
+    set({
+      token: result.token,
+      user: result.user,
+      membership: result.membership,
+      initialized: true,
+      error: null,
+    });
   },
 
   loginDev: async (phone: string) => {

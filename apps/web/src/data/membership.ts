@@ -3,7 +3,12 @@ import { apiFetch } from './api';
 
 const TOKEN_KEY = 'atlas.member.token';
 
-export const membershipEnabled = import.meta.env.VITE_MEMBERSHIP_ENABLED === '1';
+/**
+ * 会员入口默认开启，只有显式 `VITE_MEMBERSHIP_ENABLED=0` 才关闭。
+ * 网页与桌面端不做支付，但必须能登录查看会员状态、播放已购语音，
+ * 所以默认值和移动端保持一致（默认可读，不默认可买）。
+ */
+export const membershipEnabled = import.meta.env.VITE_MEMBERSHIP_ENABLED !== '0';
 
 export interface MembershipUser {
   id: string;
@@ -91,6 +96,15 @@ async function request<T>(path: string, init: RequestInit = {}, token?: string |
   const response = await apiFetch(path, { ...init, headers });
   if (!response.ok) throw await readError(response);
   return (await response.json()) as T;
+}
+
+export async function appleWebLogin(
+  code: string,
+): Promise<MeResponse & { token: string; expiresAt: string }> {
+  return request<MeResponse & { token: string; expiresAt: string }>('/v1/auth/apple/web', {
+    method: 'POST',
+    body: JSON.stringify({ code, platform: 'web' }),
+  });
 }
 
 export async function fetchMe(token: string): Promise<MeResponse> {
