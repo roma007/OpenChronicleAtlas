@@ -24,6 +24,7 @@ export function AppleIapButtons() {
   const { t } = useI18n();
   const user = useMembershipStore((state) => state.user);
   const token = useMembershipStore((state) => state.token);
+  const membership = useMembershipStore((state) => state.membership);
   const [busy, setBusy] = useState<MembershipPlanId | 'restore' | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -145,9 +146,18 @@ export function AppleIapButtons() {
     }
   };
 
-  // 打开会员中心时静默同步一次当前订阅，续费/换设备后不用手动点“恢复购买”。
+  /**
+   * 会员已有效时才在打开页面后静默核对一次交易（例如续费、换设备）。
+   * 未开通时不做任何自动恢复：`restorePurchases` 会要求登录 App Store 账号，
+   * 一进页面就弹账号登录框非常像故障，用户和审核员都会误以为出错。
+   */
   useEffect(() => {
     if (!connected || !user || !token) return;
+    const active =
+      membership.status === 'active' ||
+      membership.status === 'grace' ||
+      membership.status === 'expired';
+    if (!active) return;
     let cancelled = false;
     void (async () => {
       try {
@@ -163,7 +173,7 @@ export function AppleIapButtons() {
     return () => {
       cancelled = true;
     };
-  }, [connected, token, user?.id]);
+  }, [connected, token, user?.id, membership.status]);
 
   return (
     <View style={styles.root}>
