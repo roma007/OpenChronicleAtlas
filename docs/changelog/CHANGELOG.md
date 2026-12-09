@@ -90,8 +90,12 @@
 - App 隐私、描述、隐私政策 URL、审核备注、订阅审核截屏/备注 全部更新
 
 ### 待办（不影响本次审核，但需跟进）
-- [ ] `www.openapp.asia` 营销站的隐私政策页仍是旧文案（「不要求注册账号、不收集邮箱」），
-  该站属 OpenApp 仓库，需另行更新；ASC 的隐私政策 URL 已指向 `atlas.openapp.asia/privacy`
+- [x] `www.openapp.asia` 营销站已同步（2026-12-09）：
+  - `legal/privacy/openchronicle-atlas.md` 补齐账号/会员收集范围、Apple 支付、删除账号章节，
+    `updatedAt` → 2026-12-09
+  - 产品页 FAQ「免费使用，没有广告，也没有内购」改为会员订阅说明；
+    SEO description 里过时的「2326 条事件 / 1363 段路线」更新为 2680 / 1466，并注明可选会员
+  - 用该仓库 `scripts/deploy.sh` 发布（备份 → 同步 → 自检 → 登记），线上已验证
 - [ ] 真实沙盒购买仍未在本机走通（iOS 18.7 + 沙盒账号报「不允许创建 iTunes 账户」），
   审核期间以审核员侧结果为准；若被拒需优先排查
 - [ ] 审核通过后手动发布，并复核线上 `/membership`、`/api/health`、付费墙
