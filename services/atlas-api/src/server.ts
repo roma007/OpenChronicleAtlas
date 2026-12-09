@@ -4,6 +4,8 @@ import { URL, fileURLToPath } from 'node:url';
 import { config, assertProductionSecrets } from './config.js';
 import {
   applyStoreMembership,
+  consumeLinkCode,
+  createLinkCode,
   createSession,
   deleteUserAccount,
   findSession,
@@ -12,6 +14,7 @@ import {
   getOrCreateUserByPhone,
   grantMembership,
   listSessions,
+  mergeUsers,
   openDatabase,
   recordAppleTransaction,
   revokeAllSessions,
@@ -171,6 +174,27 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
       ],
       currentFeatures: ['voice'],
     });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/link/code') {
+    // 已登录设备生成一次性绑定码（10 分钟），供另一平台账号并入
+    const session = requireSession(req, res);
+    if (!session) return;
+    const { code, expiresAt } = createLinkCode(session.user.id);
+    json(res, 200, { code, expiresAt });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/link/consume') {
+    // 输入绑定码：把当前账号并入生成方，当前会话自动跟过去
+    const session = requireSession(req, res);
+    if (!session) return;
+    const body = await readJson(req);
+    const code = stringField(body, 'code');
+    const targetId = consumeLinkCode(code, session.user.id);
+    const merged = mergeUsers(session.user.id, targetId);
+    json(res, 200, mePayload(merged));
     return;
   }
 

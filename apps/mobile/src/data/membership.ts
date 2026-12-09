@@ -130,6 +130,22 @@ export async function appleLogin(params: {
   });
 }
 
+/** 生成跨设备绑定码（10 分钟一次性）。 */
+export async function createLinkCode(
+  token: string,
+): Promise<{ code: string; expiresAt: string }> {
+  return request<{ code: string; expiresAt: string }>(
+    '/v1/link/code',
+    { method: 'POST' },
+    token,
+  );
+}
+
+/** 输入绑定码：把当前账号并入生成方，返回合并后的账号。 */
+export async function consumeLinkCode(code: string, token: string): Promise<MeResponse> {
+  return request<MeResponse>('/v1/link/consume', { method: 'POST', body: JSON.stringify({ code }) }, token);
+}
+
 export async function fetchPlaybackUrl(
   atlasId: string,
   segmentId: string,

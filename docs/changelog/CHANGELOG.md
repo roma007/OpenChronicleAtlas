@@ -71,6 +71,26 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.340] 2026-12-09 · 跨端账号绑定码（方案 C）
+
+### Added
+- `services/atlas-api`
+  - `POST /api/v1/link/code`：已登录设备生成 8 位一次性绑定码，10 分钟有效
+  - `POST /api/v1/link/consume`：输入码后把**当前账号并入生成方**，会员、交易、会话一并转移
+  - `mergeUsers()`：事务内迁移 `memberships` / `apple_transactions` / `sessions`，
+    补全缺失的 email / phone / apple_sub / huawei_sub / 昵称，再删除被并入账号
+  - `users.huawei_sub` 列 + 唯一索引，为华为账号登录预留
+- `apps/mobile` 会员页新增「跨设备同步」：生成绑定码 / 输入绑定码
+
+### Verified（本地 atlas-api 实测）
+- A（已发会员）生成码 → B 登录后输入 → B 的 token 直接解析为 A，会员可见
+- `users` 仅剩 1 条，`memberships` 已迁移，绑定码一次性（重复使用报「已被使用」）
+
+### Why
+- iPhone 用 Apple 账号、华为手机用华为账号，天然是两个身份。
+  绑定码让「手机已购会员」在另一平台登录后并入同一人，满足各端通用，
+  且不需要短信通道或第三方账号合并。
+
 ## [v1.0.339] 2026-12-09 · 网页/桌面支持「通过 Apple 继续」登录，手机购买的会员各端通用
 
 ### Added

@@ -5,6 +5,8 @@ import {
   ApiError,
   appleLogin,
   clearMembershipToken,
+  consumeLinkCode,
+  createLinkCode,
   deleteAccount as deleteAccountApi,
   devLogin,
   fetchMe,
@@ -32,6 +34,8 @@ interface MembershipState {
   }) => Promise<void>;
   logout: () => Promise<void>;
   deleteAccount: () => Promise<void>;
+  generateLinkCode: () => Promise<{ code: string; expiresAt: string }>;
+  linkAccount: (code: string) => Promise<void>;
   playbackUrl: (atlasId: string, segmentId: string) => Promise<string>;
 }
 
@@ -131,6 +135,19 @@ export const useMembershipStore = create<MembershipState>((set, get) => ({
       initialized: true,
       error: null,
     });
+  },
+
+  generateLinkCode: async () => {
+    const token = get().token;
+    if (!token) throw new Error('请先登录');
+    return createLinkCode(token);
+  },
+
+  linkAccount: async (code: string) => {
+    const token = get().token;
+    if (!token) throw new Error('请先登录');
+    const me = await consumeLinkCode(code, token);
+    set({ user: me.user, membership: me.membership, error: null });
   },
 
   deleteAccount: async () => {
