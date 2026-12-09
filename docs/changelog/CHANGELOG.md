@@ -71,6 +71,23 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [数据] 2026-12-09 · 长征语音改为会员内容，首章 5 段试听
+
+### Changed
+- `data/atlases/long-march/stories/long-march.json`：
+  - 故事级 `access: members`、`requiredFeature: voice`
+  - 第一章 5 段（`s01a` / `s01b` / `s01c1` / `s01c2` / `s01c3`）标 `preview: true` 免费试听
+  - `manifest.updatedAt` → 2026-12-09，`dataVersion` → `2026-12-09-420d2fba95d9`
+
+### Why
+- 提交审核前必须让会员权益真实生效，否则会被判「订阅未提供对应内容」（2.3.1 / 3.1.2）。
+  改前 73 段全部 `free`，买会员看不到任何变化。
+
+### Verified（本地 atlas-api 实测）
+- 预览段 `s01a` 未登录 → 200 `free: true`
+- 会员段 `s02` 未登录 → 401；已登录非会员 → 403 `MEMBERSHIP_REQUIRED`
+- 同一账号发会员后 → 200 `free: false`，返回 `media/` 短时签名地址
+
 ## [v1.0.338] 2026-12-09 · 会员上架前的账号与隐私合规补齐
 
 ### Added
