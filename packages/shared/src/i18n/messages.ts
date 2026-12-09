@@ -208,6 +208,16 @@ const zh = {
   'member.devLogin': '开发登录',
   'member.loginPending': '登录功能即将开放',
   'member.logout': '退出登录',
+  'member.deleteAccount': '删除账号',
+  'member.deleteAccountTitle': '删除账号？',
+  'member.deleteAccountBody':
+    '将永久删除服务器上的账号、会员记录、历史交易号与登录会话，无法恢复。\n如果你有进行中的订阅，请先到 App Store →「订阅」中取消，否则仍会继续扣费。',
+  'member.deleteAccountConfirm': '删除',
+  'member.deleteAccountCancel': '取消',
+  'member.deleteFailed': '删除失败，请稍后再试',
+  'member.loginToBuy': '登录后可购买',
+  'member.webPurchaseOnly': '会员购买仅支持 iOS 端，网页版可查看会员状态。',
+  'member.webOnlyShort': '请在 iOS App 内购买',
   'member.status.active': '会员有效',
   'member.status.expired': '会员已到期',
   'member.status.none': '尚未开通会员',
@@ -293,11 +303,11 @@ const zh = {
   'language.toggle': '切换语言',
 
   'privacy.title': '隐私政策',
-  'privacy.updated': '更新日期：2026-12-04',
+  'privacy.updated': '更新日期：2026-12-09',
   'privacy.back': '← 返回',
   'privacy.s1.title': '1. 我们收集什么',
   'privacy.s1.body':
-    '本应用不要求注册账号，不收集姓名、手机号、邮箱、通讯录、照片等个人身份信息。服务器访问日志可能包含 IP 地址，见第五节。\n专题数据为静态历史资料，不含用户个人信息。',
+    '本应用的核心功能（地图、时间轴、事件详情、搜索）无需注册即可使用。\n\n当你使用「通过 Apple 继续」登录以购买会员时，我们会保存：\n• Apple 提供的用户标识（用于识别你的账号，不包含密码）\n• 你在 Apple 登录界面选择分享的邮箱地址（可能是 Apple 的隐藏转发邮箱；选择不分享时为空）\n• 你的会员状态、套餐与到期时间\n• 购买凭证中的交易标识、商品标识与购买/到期日期（不包含银行卡号或账单地址）\n\n我们不收集姓名、手机号、通讯录、照片等与功能无关的信息。服务器访问日志可能包含 IP 地址，见第五节。\n专题数据为静态历史资料，不含用户个人信息。',
   'privacy.s2.title': '2. 高德地图 SDK 与 JS API',
   'privacy.s2.body':
     '本应用使用高德地图 SDK（移动端）与高德地图 JS API（网页版、桌面端）提供地图展示服务。高德开放平台的运营主体为北京高德图强科技有限公司（以其最新隐私政策为准）。\n为提供地图渲染、服务鉴权、网络判断、故障诊断与服务统计，高德可能收集设备品牌与型号、操作系统、应用名与版本、屏幕分辨率、运营商、传感器信息、设备信号强度、网络类型、Wi-Fi 状态与 IP 地址等信息；在开发者启用时，还可能收集 OAID（Android）或 IDFA（iOS）。高德是独立的个人信息处理者，具体处理规则见其隐私政策（https://lbs.amap.com/pages/privacy/）。\n本版本不申请系统定位权限，也不会主动调用定位接口。iOS 端因高德 SDK 链接系统定位库，Info.plist 保留了定位用途说明，但应用不会请求或使用定位权限。',
@@ -312,7 +322,7 @@ const zh = {
     '为保障服务安全、排查故障并满足备案要求，服务器会记录访问日志，可能包含 IP 地址、访问时间、请求地址与状态、来源页面（Referer）、浏览器/设备标识（User-Agent）及请求耗时。\n日志仅用于安全防护、故障排查与法定留存，不用于广告、用户画像或出售。当前保留期限约为 200 天，到期后按日志轮转策略删除。',
   'privacy.s6.title': '6. 数据存储与第三方',
   'privacy.s6.body':
-    '三端的专题数据均从 https://atlas.openapp.asia 加载，需要保持网络连接，不提供离线浏览，也不会在本机缓存专题内容。应用只在本机保存语言、底图、地图视角等偏好，不缓存专题数据、封面或地图瓦片，这些内容不会上传到我们的服务器；卸载应用或清除浏览器数据会删除。地图瓦片由高德联网提供；WGS-84 到 GCJ-02 的坐标转换在本地完成。\n除高德地图 SDK / JS API 外，本应用不集成广告、统计或用户画像类第三方 SDK。除高德按其隐私政策独立处理，以及法律法规另有要求外，我们不会出售、出租或向第三方提供你的个人信息。',
+    '三端的专题数据均从 https://atlas.openapp.asia 加载，需要保持网络连接，不提供离线浏览，也不会在本机缓存专题内容。应用只在本机保存语言、底图、地图视角等偏好，不缓存专题数据、封面或地图瓦片，这些内容不会上传到我们的服务器；卸载应用或清除浏览器数据会删除。地图瓦片由高德联网提供；WGS-84 到 GCJ-02 的坐标转换在本地完成。\n会员账号与会员状态保存在我们的服务器（位于中国内地），只用于登录、会员判定与购买凭证核对。\n除高德地图 SDK / JS API 外，本应用不集成广告、统计或用户画像类第三方 SDK。登录与内购由 Apple 提供：支付由 App Store 处理，我们不接触你的支付卡信息；登录凭证由 Apple 签发，我们在服务端校验后只保存上述标识与会员数据。除高德按其隐私政策独立处理，以及法律法规另有要求外，我们不会出售、出租或向第三方提供你的个人信息。',
   'privacy.s7.title': '7. AI 生成内容',
   'privacy.s7.body':
     '本应用不提供用户可触发的生成式 AI 功能。\n部分专题封面为 AI 生成的示意插画，不是史实图像；应用内保留生成标识与说明，封面仅用于专题入口展示。部分专题文本由 AI 辅助起草，并经人工校订。',
@@ -321,7 +331,7 @@ const zh = {
     '本应用不针对未成年人设计，不会有意收集未成年人的个人信息。',
   'privacy.s9.title': '9. 数据保留与你的权利',
   'privacy.s9.body':
-    '• 本机偏好：通过卸载应用或清除浏览器数据删除；不提供应用内缓存清理入口。\n• 服务器访问日志：按上一节所述期限保留。\n你可以通过下方邮箱联系我们，请求查询、更正或删除与你相关的信息，或撤回同意。我们会在合理期限内处理。\n高德地图 SDK / JS API 处理的信息，请同时参照高德隐私政策向其提出请求。',
+    '• 本机偏好：通过卸载应用或清除浏览器数据删除；不提供应用内缓存清理入口。\n• 账号与会员数据：保存在我们的服务器；你可以在会员页点「删除账号」立即物理删除账号、会员记录、历史交易号与登录会话。删除账号不会自动取消已在 App Store 生效的订阅，请在 iOS「设置 → Apple 账户 → 订阅」中取消。\n• 服务器访问日志：按上一节所述期限保留。\n你也可以通过下方邮箱联系我们，请求查询、更正或删除与你相关的信息，或撤回同意。我们会在合理期限内处理。\n高德地图 SDK / JS API 处理的信息，请同时参照高德隐私政策向其提出请求。',
   'privacy.s10.title': '10. 政策更新',
   'privacy.s10.body':
     '本政策更新时会同步修改本页顶部的更新日期；涉及收集范围变化的重大变更，会在本页与应用内隐私政策中说明。',
@@ -559,6 +569,16 @@ const en: Record<keyof typeof zh, string> = {
   'member.devLogin': 'Dev sign in',
   'member.loginPending': 'Sign-in is coming soon',
   'member.logout': 'Sign out',
+  'member.deleteAccount': 'Delete account',
+  'member.deleteAccountTitle': 'Delete account?',
+  'member.deleteAccountBody':
+    'This permanently deletes your account, membership records, transaction ids and sessions on our server. It cannot be undone.\nIf you have an active subscription, cancel it in App Store → Subscriptions first, otherwise you will keep being charged.',
+  'member.deleteAccountConfirm': 'Delete',
+  'member.deleteAccountCancel': 'Cancel',
+  'member.deleteFailed': 'Deletion failed. Please try again.',
+  'member.loginToBuy': 'Sign in to purchase',
+  'member.webPurchaseOnly': 'Purchases are available in the iOS app; the web version can show your membership status.',
+  'member.webOnlyShort': 'Purchase in the iOS app',
   'member.status.active': 'Membership active',
   'member.status.expired': 'Membership expired',
   'member.status.none': 'No membership yet',
@@ -644,11 +664,11 @@ const en: Record<keyof typeof zh, string> = {
   'language.toggle': 'Switch language',
 
   'privacy.title': 'Privacy Policy',
-  'privacy.updated': 'Updated: 2026-12-04',
+  'privacy.updated': 'Updated: 2026-12-09',
   'privacy.back': '← Back',
   'privacy.s1.title': '1. What we collect',
   'privacy.s1.body':
-    'This app does not require an account and does not collect names, phone numbers, email addresses, contacts, photos, or other personal identifiers. Server access logs may contain IP addresses; see section 5.\nAtlas data consists of static historical materials and contains no personal information.',
+    'The core features (maps, timeline, event details, search) work without an account.\n\nIf you sign in with “Continue with Apple” to buy a membership, we store:\n• The user identifier provided by Apple (used to identify your account; no password)\n• The email address you choose to share during Apple sign-in (which may be Apple\'s private relay address; empty if you choose not to share)\n• Your membership status, plan and expiry date\n• Transaction id, product id and purchase/expiry dates from the purchase receipt (no card number or billing address)\n\nWe do not collect names, phone numbers, contacts, photos or other information unrelated to the features. Server access logs may contain IP addresses; see section 5.\nAtlas data consists of static historical materials and contains no personal information.',
   'privacy.s2.title': '2. AMap SDK and JS API',
   'privacy.s2.body':
     'This app uses the AMap SDK (mobile) and the AMap JS API (web and desktop) to provide map display. The operator of the AMap Open Platform is Beijing AutoNavi Tuxiang Technology Co., Ltd. (北京高德图强科技有限公司), subject to its latest privacy policy.\nTo provide map rendering, service authentication, network detection, troubleshooting, and service statistics, AMap may collect device brand and model, operating system, app name and version, screen resolution, carrier, sensor information, signal strength, network type, Wi-Fi status, and IP address; when enabled by the developer, it may also collect OAID (Android) or IDFA (iOS). AMap is an independent personal information processor; see its privacy policy for the specific processing rules at https://lbs.amap.com/pages/privacy/.\nThis version does not request system location permission and does not call location APIs. On iOS, because the AMap SDK links the system location library, Info.plist retains a location purpose string, but the app never requests or uses location permission.',
@@ -663,7 +683,7 @@ const en: Record<keyof typeof zh, string> = {
     'To protect service security, troubleshoot failures, and meet filing requirements, the server records access logs that may include IP address, access time, request URL and status, referrer, browser/device identifier (User-Agent), and request duration.\nLogs are used only for security protection, troubleshooting, and legally required retention; they are not used for advertising, profiling, or sale. The current retention period is about 200 days, after which logs are deleted according to the rotation policy.',
   'privacy.s6.title': '6. Data storage and third parties',
   'privacy.s6.body':
-    'The atlas data on all platforms is loaded from https://atlas.openapp.asia and requires a network connection. The app does not offer offline browsing and does not cache atlas content on the device. Only preferences such as language, basemap and map view are stored locally, and atlas data, covers and map tiles are not cached; this content is not uploaded to our servers and is deleted when you uninstall the app or clear browser data. Map tiles are provided by AMap over the network; WGS-84 to GCJ-02 coordinate conversion is performed locally.\nApart from the AMap SDK / JS API, this app does not integrate advertising, analytics, or profiling SDKs. Except where AMap processes data independently under its privacy policy, or as required by laws and regulations, we do not sell, rent, or provide your personal information to third parties.',
+    'The atlas data on all platforms is loaded from https://atlas.openapp.asia and requires a network connection. The app does not offer offline browsing and does not cache atlas content on the device. Only preferences such as language, basemap and map view are stored locally, and atlas data, covers and map tiles are not cached; this content is not uploaded to our servers and is deleted when you uninstall the app or clear browser data. Map tiles are provided by AMap over the network; WGS-84 to GCJ-02 coordinate conversion is performed locally.\nMembership accounts and status are stored on our servers (located in mainland China) and are used only for sign-in, membership checks and purchase-receipt reconciliation.\nApart from the AMap SDK / JS API, this app does not integrate advertising, analytics, or profiling SDKs. Sign-in and in-app purchase are provided by Apple: payments are handled by the App Store and we never see your card details; the sign-in credential is issued by Apple and, after server-side verification, we store only the identifier and membership data described above. Except where AMap processes data independently under its privacy policy, or as required by laws and regulations, we do not sell, rent, or provide your personal information to third parties.',
   'privacy.s7.title': '7. AI-generated content',
   'privacy.s7.body':
     'This app does not provide user-triggered generative AI features.\nSome atlas covers are AI-generated illustrative images, not historical photographs; generation labels and explanations are kept in the app, and the covers are used only for atlas entry display. Some atlas text is drafted with AI assistance and manually reviewed.',
@@ -672,7 +692,7 @@ const en: Record<keyof typeof zh, string> = {
     'This app is not designed for minors and does not intentionally collect personal information from minors.',
   'privacy.s9.title': '9. Retention and your rights',
   'privacy.s9.body':
-    '• Device preferences: deleted by uninstalling the app or clearing browser data; no in-app cache-clearing entry is provided.\n• Server access logs: retained for the period described in the previous section.\nYou may contact us at the email below to request access, correction, or deletion of information related to you, or to withdraw consent. We will handle requests within a reasonable period.\nFor information processed by the AMap SDK / JS API, please also direct requests to AMap under its privacy policy.',
+    '• Device preferences: deleted by uninstalling the app or clearing browser data; no in-app cache-clearing entry is provided.\n• Account and membership data: stored on our servers; you can tap “Delete account” on the membership page to immediately and permanently delete the account, membership records, transaction ids and sessions. Deleting the account does not cancel a subscription that is active in the App Store; cancel it in iOS Settings → Apple Account → Subscriptions.\n• Server access logs: retained for the period described in the previous section.\nYou may also contact us at the email below to request access, correction, or deletion of information related to you, or to withdraw consent. We will handle requests within a reasonable period.\nFor information processed by the AMap SDK / JS API, please also direct requests to AMap under its privacy policy.',
   'privacy.s10.title': '10. Policy updates',
   'privacy.s10.body':
     'When this policy is updated, the date at the top of this page is updated accordingly. Significant changes affecting the scope of collection will be explained on this page and in the in-app privacy policy.',

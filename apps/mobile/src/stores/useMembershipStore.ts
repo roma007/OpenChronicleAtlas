@@ -5,6 +5,7 @@ import {
   ApiError,
   appleLogin,
   clearMembershipToken,
+  deleteAccount as deleteAccountApi,
   devLogin,
   fetchMe,
   fetchPlaybackUrl,
@@ -30,6 +31,7 @@ interface MembershipState {
     displayName?: string | null;
   }) => Promise<void>;
   logout: () => Promise<void>;
+  deleteAccount: () => Promise<void>;
   playbackUrl: (atlasId: string, segmentId: string) => Promise<string>;
 }
 
@@ -129,6 +131,15 @@ export const useMembershipStore = create<MembershipState>((set, get) => ({
       initialized: true,
       error: null,
     });
+  },
+
+  deleteAccount: async () => {
+    const token = get().token;
+    if (token) {
+      await deleteAccountApi(token);
+    }
+    await clearMembershipToken();
+    set({ token: null, user: null, membership: FREE_MEMBERSHIP, error: null });
   },
 
   logout: async () => {

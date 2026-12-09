@@ -81,7 +81,7 @@ export function MembershipPage() {
 
         {!membershipEnabled ? (
           <div className="mt-8 rounded-2xl border border-ink/10 bg-parchment-deep/40 p-6 text-sm text-ink-soft">
-            {t('member.disabled')}
+            {t('member.webPurchaseOnly')}
           </div>
         ) : null}
 
@@ -127,7 +127,7 @@ export function MembershipPage() {
                 ) : null}
               </>
             ) : (
-              <p className="mt-4 text-sm text-ink-soft">{t('member.loginPending')}</p>
+              <p className="mt-4 text-sm text-ink-soft">{t('member.webPurchaseOnly')}</p>
             )}
           </section>
         ) : null}
@@ -208,7 +208,7 @@ export function MembershipPage() {
                   disabled
                   className="mt-4 w-full rounded-full border border-ink/15 px-4 py-2 text-sm text-ink-soft/60"
                 >
-                  {t('member.purchaseSoon')}
+                  {t('member.webOnlyShort')}
                 </button>
               </div>
             ))}

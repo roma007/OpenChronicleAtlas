@@ -270,6 +270,25 @@ export function revokeAllSessions(userId: string): void {
   openDatabase().prepare('DELETE FROM sessions WHERE user_id = ?').run(userId);
 }
 
+/**
+ * 删除账号（App Store 5.1.1(v)）：把用户与所有关联数据一并物理删除。
+ * 订阅本身由 Apple 管理，删除账号不会自动退订，前端已提示用户自行取消。
+ */
+export function deleteUserAccount(userId: string): void {
+  const db = openDatabase();
+  db.exec('BEGIN');
+  try {
+    db.prepare('DELETE FROM apple_transactions WHERE user_id = ?').run(userId);
+    db.prepare('DELETE FROM memberships WHERE user_id = ?').run(userId);
+    db.prepare('DELETE FROM sessions WHERE user_id = ?').run(userId);
+    db.prepare('DELETE FROM users WHERE id = ?').run(userId);
+    db.exec('COMMIT');
+  } catch (error) {
+    db.exec('ROLLBACK');
+    throw error;
+  }
+}
+
 export function getMembershipSnapshot(userId: string): MembershipSnapshot {
   const db = openDatabase();
   const row = db

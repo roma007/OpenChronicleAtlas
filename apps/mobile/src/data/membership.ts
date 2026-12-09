@@ -181,6 +181,11 @@ export async function logoutSession(token: string): Promise<void> {
   await request<{ ok: boolean }>('/v1/auth/logout', { method: 'POST' }, token);
 }
 
+/** 删除账号：服务端会物理删除用户、会员记录、历史交易号与会话。 */
+export async function deleteAccount(token: string): Promise<void> {
+  await request<{ deleted: boolean }>('/v1/me', { method: 'DELETE' }, token);
+}
+
 export async function grantDevMembership(
   adminToken: string,
   phone: string,

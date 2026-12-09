@@ -2,6 +2,7 @@ import { MEMBERSHIP_PLANS } from '@atlas/shared';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useEffect, useState } from 'react';
 import {
+  Alert,
   Linking,
   Platform,
   ScrollView,
@@ -45,6 +46,7 @@ export function MembershipScreen({ navigation }: Props) {
   const refresh = useMembershipStore((state) => state.refresh);
   const loginDev = useMembershipStore((state) => state.loginDev);
   const logout = useMembershipStore((state) => state.logout);
+  const removeAccount = useMembershipStore((state) => state.deleteAccount);
 
   const [phone, setPhone] = useState('');
   const [submitting, setSubmitting] = useState(false);
@@ -73,6 +75,25 @@ export function MembershipScreen({ navigation }: Props) {
     } finally {
       setSubmitting(false);
     }
+  };
+
+  const handleDeleteAccount = () => {
+    Alert.alert(t('member.deleteAccountTitle'), t('member.deleteAccountBody'), [
+      { text: t('member.deleteAccountCancel'), style: 'cancel' },
+      {
+        text: t('member.deleteAccountConfirm'),
+        style: 'destructive',
+        onPress: () => {
+          void (async () => {
+            try {
+              await removeAccount();
+            } catch {
+              Alert.alert(t('member.deleteFailed'));
+            }
+          })();
+        },
+      },
+    ]);
   };
 
   return (
@@ -167,6 +188,9 @@ export function MembershipScreen({ navigation }: Props) {
                   <Text style={styles.secondaryText}>{t('member.logout')}</Text>
                 </AnimatedPressable>
               </View>
+              <AnimatedPressable onPress={handleDeleteAccount} style={styles.deleteAccount}>
+                <Text style={styles.deleteAccountText}>{t('member.deleteAccount')}</Text>
+              </AnimatedPressable>
             </View>
 
             <Text style={styles.sectionTitle}>{t('member.benefits')}</Text>
@@ -194,7 +218,9 @@ export function MembershipScreen({ navigation }: Props) {
                     {t('member.plan.days', { days: plan.durationDays })}
                   </Text>
                   <View style={styles.planButtonDisabled}>
-                    <Text style={styles.planButtonText}>{t('member.purchaseSoon')}</Text>
+                    <Text style={styles.planButtonText}>
+                      {Platform.OS === 'ios' ? t('member.loginToBuy') : t('member.purchaseSoon')}
+                    </Text>
                   </View>
                 </View>
               ))}
@@ -310,6 +336,12 @@ const styles = StyleSheet.create({
     paddingVertical: 7,
   },
   secondaryText: { fontSize: 12, color: colors.inkSoft },
+  deleteAccount: { marginTop: spacing.sm, alignSelf: 'flex-start' },
+  deleteAccountText: {
+    fontSize: 12,
+    color: colors.cinnabar,
+    textDecorationLine: 'underline',
+  },
   sectionTitle: {
     marginTop: spacing.lg,
     fontSize: 17,
