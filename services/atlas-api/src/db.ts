@@ -19,6 +19,7 @@ export interface UserRow {
   email: string | null;
   display_name: string | null;
   apple_sub: string | null;
+  huawei_sub: string | null;
   created_at: string;
   deleted_at: string | null;
 }
@@ -44,6 +45,7 @@ CREATE TABLE IF NOT EXISTS users (
   email TEXT UNIQUE,
   display_name TEXT,
   apple_sub TEXT,
+  huawei_sub TEXT,
   created_at TEXT NOT NULL,
   deleted_at TEXT
 );
@@ -98,6 +100,16 @@ CREATE INDEX IF NOT EXISTS apple_transactions_user
 
 CREATE INDEX IF NOT EXISTS apple_transactions_original
   ON apple_transactions(original_transaction_id);
+
+-- 跨端账号绑定码：一端生成，另一端输入后把「输入方」并入「生成方」
+CREATE TABLE IF NOT EXISTS link_codes (
+  code TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  created_at TEXT NOT NULL,
+  expires_at TEXT NOT NULL,
+  consumed_at TEXT,
+  consumed_by TEXT
+);
 `;
 
 let database: DatabaseSync | null = null;
@@ -125,6 +137,12 @@ function migrate(db: DatabaseSync): void {
   }
   db.exec(
     'CREATE UNIQUE INDEX IF NOT EXISTS users_apple_sub ON users(apple_sub) WHERE apple_sub IS NOT NULL',
+  );
+  if (!columns.some((column) => column.name === 'huawei_sub')) {
+    db.exec('ALTER TABLE users ADD COLUMN huawei_sub TEXT');
+  }
+  db.exec(
+    'CREATE UNIQUE INDEX IF NOT EXISTS users_huawei_sub ON users(huawei_sub) WHERE huawei_sub IS NOT NULL',
   );
 }
 
@@ -170,6 +188,7 @@ export function getOrCreateUserByPhone(phoneInput: string, displayName?: string)
     email: null,
     display_name: displayName ?? null,
     apple_sub: null,
+    huawei_sub: null,
     created_at: now,
     deleted_at: null,
   };
@@ -210,14 +229,127 @@ export function getOrCreateUserByAppleSub(
     email,
     display_name: displayName ?? null,
     apple_sub: appleSub,
+    huawei_sub: null,
     created_at: nowIso(),
     deleted_at: null,
   };
   db.prepare(
-    `INSERT INTO users (id, phone, email, display_name, apple_sub, created_at, deleted_at)
-     VALUES (?, ?, ?, ?, ?, ?, NULL)`,
-  ).run(user.id, user.phone, user.email, user.display_name, user.apple_sub, user.created_at);
+    `INSERT INTO users (id, phone, email, display_name, apple_sub, huawei_sub, created_at, deleted_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, NULL)`,
+  ).run(
+    user.id,
+    user.phone,
+    user.email,
+    user.display_name,
+    user.apple_sub,
+    user.huawei_sub,
+    user.created_at,
+  );
   return user;
+}
+
+/**
+ * 跨端账号绑定码：已登录设备生成，另一台设备输入后把「输入方」并入「生成方」。
+ * 目的：iPhone 上买的会员，在华为/安卓账号登录后并入同一人，不必重复购买。
+ */
+const LINK_CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+
+function randomLinkCode(): string {
+  const bytes = randomBytes(8);
+  let code = '';
+  for (const byte of bytes) code += LINK_CODE_ALPHABET[byte % LINK_CODE_ALPHABET.length];
+  return code;
+}
+
+export function createLinkCode(
+  userId: string,
+  ttlMinutes = 10,
+): { code: string; expiresAt: string } {
+  const db = openDatabase();
+  const now = new Date();
+  const expiresAt = new Date(now.getTime() + ttlMinutes * 60_000).toISOString();
+  // 清理过期码，避免表膨胀
+  db.prepare('DELETE FROM link_codes WHERE expires_at < ?').run(now.toISOString());
+
+  for (let attempt = 0; attempt < 5; attempt += 1) {
+    const code = randomLinkCode();
+    try {
+      db.prepare(
+        'INSERT INTO link_codes (code, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)',
+      ).run(code, userId, now.toISOString(), expiresAt);
+      return { code, expiresAt };
+    } catch {
+      // code 冲突，重试
+    }
+  }
+  throw new Error('绑定码生成失败，请重试');
+}
+
+/** 把 source 账号并入 target：会员、交易、会话转移，身份字段补全，然后删除 source。 */
+export function mergeUsers(sourceId: string, targetId: string): UserRow {
+  if (sourceId === targetId) throw new Error('不能绑定到本机账号');
+  const db = openDatabase();
+  const source = db
+    .prepare('SELECT * FROM users WHERE id = ? AND deleted_at IS NULL')
+    .get(sourceId) as UserRow | undefined;
+  const target = db
+    .prepare('SELECT * FROM users WHERE id = ? AND deleted_at IS NULL')
+    .get(targetId) as UserRow | undefined;
+  if (!source) throw new Error('当前账号不存在');
+  if (!target) throw new Error('目标账号不存在');
+
+  db.exec('BEGIN');
+  try {
+    db.prepare('UPDATE memberships SET user_id = ? WHERE user_id = ?').run(targetId, sourceId);
+    db.prepare('UPDATE apple_transactions SET user_id = ? WHERE user_id = ?').run(
+      targetId,
+      sourceId,
+    );
+    db.prepare('UPDATE sessions SET user_id = ? WHERE user_id = ?').run(targetId, sourceId);
+
+    const patch: Record<string, string> = {};
+    if (!target.email && source.email) patch.email = source.email;
+    if (!target.phone && source.phone) patch.phone = source.phone;
+    if (!target.apple_sub && source.apple_sub) patch.apple_sub = source.apple_sub;
+    if (!target.huawei_sub && source.huawei_sub) patch.huawei_sub = source.huawei_sub;
+    if (!target.display_name && source.display_name) patch.display_name = source.display_name;
+
+    const columns = Object.keys(patch);
+    if (columns.length > 0) {
+      db.prepare(
+        `UPDATE users SET ${columns.map((column) => `${column} = ?`).join(', ')} WHERE id = ?`,
+      ).run(...columns.map((column) => patch[column] as string), targetId);
+    }
+
+    db.prepare('DELETE FROM users WHERE id = ?').run(sourceId);
+    db.exec('COMMIT');
+  } catch (error) {
+    db.exec('ROLLBACK');
+    throw error;
+  }
+
+  return db.prepare('SELECT * FROM users WHERE id = ?').get(targetId) as unknown as UserRow;
+}
+
+/** 消费绑定码：返回生成方 user id；码一次性、10 分钟有效。 */
+export function consumeLinkCode(code: string, currentUserId: string): string {
+  const db = openDatabase();
+  const row = db
+    .prepare('SELECT * FROM link_codes WHERE code = ?')
+    .get(code.toUpperCase()) as
+    | { code: string; user_id: string; expires_at: string; consumed_at: string | null }
+    | undefined;
+  if (!row) throw new Error('绑定码不存在');
+  if (row.consumed_at) throw new Error('绑定码已被使用');
+  if (row.expires_at < new Date().toISOString()) throw new Error('绑定码已过期，请重新生成');
+  if (row.user_id === currentUserId) throw new Error('不能绑定到本机账号');
+
+  db.prepare('UPDATE link_codes SET consumed_at = ?, consumed_by = ? WHERE code = ?').run(
+    new Date().toISOString(),
+    currentUserId,
+    row.code,
+  );
+  return row.user_id;
 }
 
 export function createSession(

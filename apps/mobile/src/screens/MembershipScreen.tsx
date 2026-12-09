@@ -47,10 +47,17 @@ export function MembershipScreen({ navigation }: Props) {
   const loginDev = useMembershipStore((state) => state.loginDev);
   const logout = useMembershipStore((state) => state.logout);
   const removeAccount = useMembershipStore((state) => state.deleteAccount);
+  const generateLinkCode = useMembershipStore((state) => state.generateLinkCode);
+  const linkAccount = useMembershipStore((state) => state.linkAccount);
 
   const [phone, setPhone] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
+  const [linkCode, setLinkCode] = useState<string | null>(null);
+  const [linkExpires, setLinkExpires] = useState<string | null>(null);
+  const [linkBusy, setLinkBusy] = useState(false);
+  const [linkInput, setLinkInput] = useState('');
+  const [linkMessage, setLinkMessage] = useState<string | null>(null);
 
   useEffect(() => {
     if (membershipEnabled && !initialized) void refresh();
@@ -74,6 +81,39 @@ export function MembershipScreen({ navigation }: Props) {
       setFormError(loginError instanceof Error ? loginError.message : t('member.error'));
     } finally {
       setSubmitting(false);
+    }
+  };
+
+  const handleGenerateLink = async () => {
+    if (linkBusy) return;
+    setLinkBusy(true);
+    setLinkMessage(null);
+    try {
+      const result = await generateLinkCode();
+      setLinkCode(result.code);
+      setLinkExpires(result.expiresAt);
+    } catch (error) {
+      setLinkMessage(error instanceof Error ? error.message : t('member.linkError'));
+    } finally {
+      setLinkBusy(false);
+    }
+  };
+
+  const handleLinkSubmit = async () => {
+    const code = linkInput.trim().toUpperCase();
+    if (!code || linkBusy) return;
+    setLinkBusy(true);
+    setLinkMessage(null);
+    try {
+      await linkAccount(code);
+      setLinkInput('');
+      setLinkCode(null);
+      setLinkExpires(null);
+      setLinkMessage(t('member.linkDone'));
+    } catch {
+      setLinkMessage(t('member.linkError'));
+    } finally {
+      setLinkBusy(false);
     }
   };
 
@@ -191,6 +231,56 @@ export function MembershipScreen({ navigation }: Props) {
               <AnimatedPressable onPress={handleDeleteAccount} style={styles.deleteAccount}>
                 <Text style={styles.deleteAccountText}>{t('member.deleteAccount')}</Text>
               </AnimatedPressable>
+            </View>
+
+            <Text style={styles.sectionTitle}>{t('member.linkTitle')}</Text>
+            <View style={styles.card}>
+              <Text style={styles.muted}>{t('member.linkHint')}</Text>
+              <AnimatedPressable
+                style={[styles.secondary, linkBusy && styles.disabled]}
+                onPress={() => void handleGenerateLink()}
+                disabled={linkBusy}
+              >
+                <Text style={styles.secondaryText}>
+                  {linkBusy && !linkCode ? t('member.linkPending') : t('member.linkGenerate')}
+                </Text>
+              </AnimatedPressable>
+              {linkCode ? (
+                <View style={styles.linkCodeBox}>
+                  <Text style={styles.linkCodeLabel}>{t('member.linkCode')}</Text>
+                  <Text style={styles.linkCodeValue} selectable>
+                    {linkCode}
+                  </Text>
+                  {linkExpires ? (
+                    <Text style={styles.hint}>
+                      {t('member.linkExpires', {
+                        time: new Date(linkExpires).toLocaleTimeString(
+                          locale === 'zh' ? 'zh-CN' : 'en-US',
+                          { hour: '2-digit', minute: '2-digit' },
+                        ),
+                      })}
+                    </Text>
+                  ) : null}
+                </View>
+              ) : null}
+              <TextInput
+                value={linkInput}
+                onChangeText={setLinkInput}
+                placeholder={t('member.linkInputPlaceholder')}
+                placeholderTextColor={colors.inkSoft + '88'}
+                autoCapitalize="characters"
+                style={styles.input}
+              />
+              <AnimatedPressable
+                style={[styles.primary, (!linkInput.trim() || linkBusy) && styles.disabled]}
+                onPress={() => void handleLinkSubmit()}
+                disabled={!linkInput.trim() || linkBusy}
+              >
+                <Text style={styles.primaryText}>
+                  {linkBusy ? t('member.linkMerging') : t('member.linkSubmit')}
+                </Text>
+              </AnimatedPressable>
+              {linkMessage ? <Text style={styles.hint}>{linkMessage}</Text> : null}
             </View>
 
             <Text style={styles.sectionTitle}>{t('member.benefits')}</Text>
@@ -336,6 +426,21 @@ const styles = StyleSheet.create({
     paddingVertical: 7,
   },
   secondaryText: { fontSize: 12, color: colors.inkSoft },
+  linkCodeBox: {
+    marginTop: spacing.sm,
+    padding: spacing.md,
+    borderRadius: radii.md,
+    backgroundColor: colors.parchmentDeep + '88',
+    alignItems: 'center',
+  },
+  linkCodeLabel: { fontSize: 11, color: colors.inkSoft },
+  linkCodeValue: {
+    marginTop: 2,
+    fontSize: 26,
+    letterSpacing: 6,
+    fontWeight: '700',
+    color: colors.ink,
+  },
   deleteAccount: { marginTop: spacing.sm, alignSelf: 'flex-start' },
   deleteAccountText: {
     fontSize: 12,
