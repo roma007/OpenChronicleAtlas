@@ -71,6 +71,18 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [工程与文档] 2026-12-09 · Apple 登录 nonce 兼容 hex / base64url / 原串
+
+### Fixed
+- `services/atlas-api/src/apple-auth.ts`：`identityToken` 的 `nonce` claim 在原生
+  ASAuthorization 流程里不保证是 SHA-256 hex（实测 1.0.335 真机返回「nonce 校验失败」），
+  现同时接受 `sha256(hex)`、`sha256(base64url)` 与原始 nonce，并在不匹配时打印
+  `hasClaim / claimLength / claimPrefix` 便于定位。
+- 单测补充 base64url 与原串两种形态。
+
+### Notes
+- 只改服务端，客户端无需重新出包；`1.0.335 (10335)` 仍为当前 TestFlight 构建。
+
 ## [v1.0.335] 2026-12-09 · 会员入口默认开启（修复 Xcode 本地构建不显示会员）
 
 ### Fixed
