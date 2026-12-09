@@ -97,6 +97,10 @@
 - 用伪造 code 调 Apple token 接口返回 `invalid_grant`，说明 client_secret 被 Apple 接受
   （`invalid_client` 才是密钥错误）
 
+### Fixed
+- `scripts/deploy.sh`：atlas-api 同步时排除 `certs/AuthKey_*.p8`。该私钥只存在于服务器，
+  `rsync --delete` 曾把刚上传的 AuthKey 删掉，导致 `/api/v1/auth/apple/web` 报 ENOENT。
+
 ### Notes
 - 用户路径：iPhone 上购买 → 网页/桌面点「通过 Apple 继续」→ 同一账号同一会员，
   无需重复购买；网页与桌面始终不出现支付入口
