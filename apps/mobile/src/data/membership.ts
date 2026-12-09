@@ -7,7 +7,12 @@ const API_BASE = (
 
 const TOKEN_KEY = 'atlas.member.token';
 
-export const membershipEnabled = process.env.EXPO_PUBLIC_MEMBERSHIP_ENABLED === '1';
+/**
+ * 会员入口默认开启：只有显式设置 `EXPO_PUBLIC_MEMBERSHIP_ENABLED=0` 才关闭。
+ * 之前是 `=== '1'`，而该变量只写在 `eas.json` 里，用 Xcode 本地 Archive
+ * 时读不到，打出来的包会员入口会整块消失——线上必须默认开。
+ */
+export const membershipEnabled = process.env.EXPO_PUBLIC_MEMBERSHIP_ENABLED !== '0';
 
 export interface MembershipUser {
   id: string;
