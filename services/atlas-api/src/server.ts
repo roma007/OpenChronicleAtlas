@@ -12,6 +12,7 @@ import {
   findSession,
   getMembershipSnapshot,
   getOrCreateUserByAppleSub,
+  getOrCreateUserByHuaweiOpenId,
   getOrCreateUserByPhone,
   grantMembership,
   listSessions,
@@ -26,6 +27,7 @@ import {
 import { applePlanForProduct, isoFromAppleMs, verifyAppleTransaction } from './apple.js';
 import { verifyAppleIdentityToken } from './apple-auth.js';
 import { exchangeAppleWebCode } from './apple-web.js';
+import { verifyHuaweiAccessToken } from './huawei-auth.js';
 import { verifyHuaweiPurchase } from './huawei.js';
 import { createMediaUrl, serveMedia } from './media.js';
 import { getStorySegmentAccess } from './story-access.js';
@@ -213,6 +215,29 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
       user.id,
       optionalString(body, 'deviceId'),
       optionalString(body, 'platform') ?? 'ios',
+    );
+    json(res, 200, {
+      token: session.token,
+      expiresAt: session.expiresAt,
+      ...mePayload(user),
+    });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/auth/huawei') {
+    // 安卓/华为：Account Kit 的 accessToken 交给华为校验，换 open_id 后建会话
+    const body = await readJson(req);
+    const accessToken = stringField(body, 'accessToken');
+    const identity = await verifyHuaweiAccessToken(accessToken);
+    const user = getOrCreateUserByHuaweiOpenId(
+      identity.openId,
+      optionalString(body, 'displayName') ?? identity.displayName,
+      identity.email,
+    );
+    const session = createSession(
+      user.id,
+      optionalString(body, 'deviceId'),
+      optionalString(body, 'platform') ?? 'android',
     );
     json(res, 200, {
       token: session.token,

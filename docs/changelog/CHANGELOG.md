@@ -71,6 +71,29 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.342] 2026-12-10 · 华为帐号登录与华为 IAP 客户端接入
+
+### Added
+- Android 工程
+  - `plugins/with-huawei.js`：华为 maven 仓库、`agcp`、`hwid`/`iap` 依赖、
+    `agconnect-services.json` 复制、`allowBackup=false` 与 `tools:replace` 覆盖
+  - 依赖：`@hmscore/react-native-hms-account` 6.12.0-306、`@hmscore/react-native-hms-iap` 6.13.0-306
+  - 实测 `./gradlew :app:assembleDebug` 通过（AGP 9.2.1 / Gradle 9.4.1）
+- 服务端
+  - `POST /api/v1/auth/huawei`：用 Account Kit 的 accessToken 调华为 getTokenInfo，
+    以 `open_id` 建/取用户（`users.huawei_sub`），发会话
+- 移动端
+  - `data/huawei.ts`：华为登录、拉商品价格、购买、消耗、恢复购买
+  - `HuaweiSignInButton` / `HuaweiIapButtons`：Android 会员页登录与购买；
+    顺序为「购买 → 服务端验单 → consume」，避免付了钱没写会员
+
+### Notes
+- 三个踩过的坑已固化进插件：AGP 版本需显式、`hwid` 6.15.0.300 在华为仓库 404、
+  HMS IAP 强制 `allowBackup=false`
+- `agconnect-services.json` 含 client_secret，已加入 `.gitignore`，
+  换机构建需重新从 AGC 下载
+- 华为自动续期订阅需「应用联运商务」，故用消耗型 + 服务端按天累加
+
 ## [v1.0.341] 2026-12-10 · 华为 IAP 服务端验单（消耗型 + 按天累加）
 
 ### Added

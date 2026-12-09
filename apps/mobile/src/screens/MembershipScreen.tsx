@@ -17,6 +17,8 @@ import { LanguageToggle } from '../components/common/LanguageToggle';
 import { SITE_URL } from '../config';
 import { AppleIapButtons } from '../components/membership/AppleIapButtons';
 import { AppleSignInButton } from '../components/membership/AppleSignInButton';
+import { HuaweiIapButtons } from '../components/membership/HuaweiIapButtons';
+import { HuaweiSignInButton } from '../components/membership/HuaweiSignInButton';
 import { membershipEnabled } from '../data/membership';
 import { useI18n } from '../hooks/useI18n';
 import type { RootStackParamList } from '../navigation/types';
@@ -170,11 +172,8 @@ export function MembershipScreen({ navigation }: Props) {
           <View style={styles.card}>
             <Text style={styles.cardTitle}>{t('member.loginTitle')}</Text>
             <Text style={styles.muted}>{t('member.loginHint')}</Text>
-            {Platform.OS === 'ios' ? (
-              <AppleSignInButton />
-            ) : (
-              <Text style={styles.muted}>{t('member.loginPending')}</Text>
-            )}
+            {Platform.OS === 'ios' ? <AppleSignInButton /> : null}
+            {Platform.OS === 'android' ? <HuaweiSignInButton /> : null}
             {__DEV__ && membershipEnabled ? (
               <>
                 <Text style={styles.hint}>{t('member.devHint')}</Text>
@@ -293,9 +292,9 @@ export function MembershipScreen({ navigation }: Props) {
           </>
         ) : null}
 
-        {Platform.OS === 'ios' && user ? (
-          <AppleIapButtons />
-        ) : (
+        {Platform.OS === 'ios' && user ? <AppleIapButtons /> : null}
+        {Platform.OS === 'android' && user ? <HuaweiIapButtons /> : null}
+        {(Platform.OS !== 'ios' && Platform.OS !== 'android') || !user ? (
           <>
             <Text style={styles.sectionTitle}>{t('member.plans')}</Text>
             <View style={styles.planGrid}>
@@ -316,7 +315,7 @@ export function MembershipScreen({ navigation }: Props) {
               ))}
             </View>
           </>
-        )}
+        ) : null}
 
         {/* 订阅类 App 的合规披露：周期、自动续费、取消路径、隐私政策与使用条款 */}
         <Text style={styles.legalText}>{t('member.subscriptionTerms')}</Text>

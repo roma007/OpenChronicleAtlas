@@ -213,6 +213,35 @@ export function getOrCreateUserByPhone(phoneInput: string, displayName?: string)
   return user;
 }
 
+/** 华为帐号登录：以 open_id 作为稳定主键。 */
+export function getOrCreateUserByHuaweiOpenId(
+  openId: string,
+  displayName?: string | null,
+  email?: string | null,
+): UserRow {
+  const db = openDatabase();
+  const linked = db
+    .prepare('SELECT * FROM users WHERE huawei_sub = ? AND deleted_at IS NULL')
+    .get(openId) as UserRow | undefined;
+  if (linked) return linked;
+
+  const user: UserRow = {
+    id: randomUUID(),
+    phone: null,
+    email: email ?? null,
+    display_name: displayName ?? null,
+    apple_sub: null,
+    huawei_sub: openId,
+    created_at: nowIso(),
+    deleted_at: null,
+  };
+  db.prepare(
+    `INSERT INTO users (id, phone, email, display_name, apple_sub, huawei_sub, created_at, deleted_at)
+     VALUES (?, ?, ?, ?, NULL, ?, ?, NULL)`,
+  ).run(user.id, user.phone, user.email, user.display_name, user.huawei_sub, user.created_at);
+  return user;
+}
+
 /**
  * Sign in with Apple 登录：以 Apple `sub` 作为稳定主键。
  * Apple 已验证邮箱时，若该邮箱已有账号则直接绑定到同一用户，避免同一个人出现两个会员账号。
