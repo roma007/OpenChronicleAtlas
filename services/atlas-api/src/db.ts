@@ -101,6 +101,21 @@ CREATE INDEX IF NOT EXISTS apple_transactions_user
 CREATE INDEX IF NOT EXISTS apple_transactions_original
   ON apple_transactions(original_transaction_id);
 
+CREATE TABLE IF NOT EXISTS huawei_transactions (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  order_id TEXT NOT NULL UNIQUE,
+  product_id TEXT NOT NULL,
+  purchase_time TEXT,
+  amount TEXT,
+  currency TEXT,
+  raw TEXT NOT NULL,
+  created_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS huawei_transactions_user
+  ON huawei_transactions(user_id);
+
 -- 跨端账号绑定码：一端生成，另一端输入后把「输入方」并入「生成方」
 CREATE TABLE IF NOT EXISTS link_codes (
   code TEXT PRIMARY KEY,
@@ -305,6 +320,10 @@ export function mergeUsers(sourceId: string, targetId: string): UserRow {
       targetId,
       sourceId,
     );
+    db.prepare('UPDATE huawei_transactions SET user_id = ? WHERE user_id = ?').run(
+      targetId,
+      sourceId,
+    );
     db.prepare('UPDATE sessions SET user_id = ? WHERE user_id = ?').run(targetId, sourceId);
 
     const patch: Record<string, string> = {};
@@ -350,6 +369,85 @@ export function consumeLinkCode(code: string, currentUserId: string): string {
     row.code,
   );
   return row.user_id;
+}
+
+/**
+ * 记录华为订单并延长会员。
+ *
+ * 华为侧是「消耗型商品」，没有到期日，所以我们按购买时长累加：
+ * 新的到期日 = max(now, 当前到期日) + 30/365 天。
+ * 同一 orderId 重复上报只记一次（幂等）。
+ */
+export function applyHuaweiPurchase(params: {
+  userId: string;
+  orderId: string;
+  productId: string;
+  plan: MembershipPlan;
+  purchaseTime: string | null;
+  amount: string | null;
+  currency: string | null;
+  raw: string;
+}): { duplicate: boolean; membership: MembershipSnapshot } {
+  const db = openDatabase();
+  const existing = db
+    .prepare('SELECT id FROM huawei_transactions WHERE order_id = ?')
+    .get(params.orderId) as { id: string } | undefined;
+  if (existing) {
+    return { duplicate: true, membership: getMembershipSnapshot(params.userId) };
+  }
+
+  const now = new Date();
+  const current = db
+    .prepare(
+      `SELECT expires_at FROM memberships
+       WHERE user_id = ? AND status IN ('active', 'grace')
+       ORDER BY expires_at DESC LIMIT 1`,
+    )
+    .get(params.userId) as { expires_at: string } | undefined;
+
+  const currentExpiry = current ? Date.parse(current.expires_at) : Number.NaN;
+  const base = Number.isFinite(currentExpiry) && currentExpiry > now.getTime() ? currentExpiry : now.getTime();
+  const expiresAt = new Date(base + PLAN_DAYS[params.plan] * 86_400_000).toISOString();
+
+  db.exec('BEGIN');
+  try {
+    db.prepare(
+      `INSERT INTO huawei_transactions
+         (id, user_id, order_id, product_id, purchase_time, amount, currency, raw, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    ).run(
+      randomUUID(),
+      params.userId,
+      params.orderId,
+      params.productId,
+      params.purchaseTime,
+      params.amount,
+      params.currency,
+      params.raw,
+      now.toISOString(),
+    );
+
+    db.prepare(
+      `INSERT INTO memberships
+         (id, user_id, plan, source, status, starts_at, expires_at, auto_renew, external_id, created_at)
+       VALUES (?, ?, ?, 'huawei', 'active', ?, ?, 0, ?, ?)`,
+    ).run(
+      randomUUID(),
+      params.userId,
+      params.plan,
+      now.toISOString(),
+      expiresAt,
+      params.orderId,
+      now.toISOString(),
+    );
+
+    db.exec('COMMIT');
+  } catch (error) {
+    db.exec('ROLLBACK');
+    throw error;
+  }
+
+  return { duplicate: false, membership: getMembershipSnapshot(params.userId) };
 }
 
 export function createSession(
@@ -411,6 +509,7 @@ export function deleteUserAccount(userId: string): void {
   db.exec('BEGIN');
   try {
     db.prepare('DELETE FROM apple_transactions WHERE user_id = ?').run(userId);
+    db.prepare('DELETE FROM huawei_transactions WHERE user_id = ?').run(userId);
     db.prepare('DELETE FROM memberships WHERE user_id = ?').run(userId);
     db.prepare('DELETE FROM sessions WHERE user_id = ?').run(userId);
     db.prepare('DELETE FROM users WHERE id = ?').run(userId);

@@ -71,6 +71,24 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.341] 2026-12-10 · 华为 IAP 服务端验单（消耗型 + 按天累加）
+
+### Added
+- `services/atlas-api`
+  - `POST /api/v1/iap/huawei/verify`：收 `purchaseToken` → 换 access_token → 调华为
+    verify 接口 → 用 AGC「支付公钥」验 `purchaseDataSignature`（SHA256withRSA）→ 写会员
+  - `huawei.ts`：access_token 缓存（过期前 5 分钟刷新）、签名校验、订单解析
+  - `huawei_transactions` 表（`order_id` 唯一，幂等）+ `applyHuaweiPurchase()`：
+    到期日按 `max(now, 当前到期日) + 30/365 天` 累加
+  - 删除账号、账号合并时同步迁移/清理华为交易
+- 单测：合法签名、篡改数据、伪造密钥、字段解析、缺字段报错（5 例）
+
+### 华为后台（已完成）
+- 应用内支付服务：已开通；支付公钥/Client ID/Secret 写入服务器 `.env`（600，不进仓库）
+- 商品（自动续期订阅需「应用联运商务」，个人开发者不可用，故改消耗型）：
+  - `com.openchronicle.atlas.member.monthly` · 月卡 · CNY 9.90 · 183 国 · 有效
+  - `com.openchronicle.atlas.member.yearly` · 年卡 · CNY 68.00 · 183 国 · 有效
+
 ## [v1.0.340] 2026-12-09 · 跨端账号绑定码（方案 C）
 
 ### Added
