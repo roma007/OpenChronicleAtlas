@@ -71,6 +71,25 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.343] 2026-12-10 · Android 正式签名与 R8 规则，release AAB 构建通过
+
+### Added
+- `plugins/with-android-signing.js`：release 签名读 `apps/mobile/keystore.properties`
+  （位于 `android/` 之外，`expo prebuild` 不会清掉），keystore 为 `atlas-release.jks`
+- `plugins/with-proguard.js`：华为 HMS 与高德 SDK 的 keep / dontwarn 规则，
+  解决 release R8 的 Missing class（iapfull / hianalytics / libcore / net.jafama）
+
+### Verified
+- `./gradlew :app:bundleRelease` 成功，`app-release.aab` 133 MB
+- `jarsigner -verify` 通过；证书 `CN=OpenChronicle Atlas, …, C=CN`
+- ABI：arm64-v8a / armeabi-v7a / x86 / x86_64；内含 `agconnect-core.properties`
+
+### Notes
+- keystore SHA-256 `2F:8E:99:78:…:E3:C7:6D` 必须登记到 AGC「证书指纹」，
+  否则华为登录报 6003 / 907135701（签名不匹配）
+- 密钥备份到 `~/Desktop/atlas-android-keystore/`（jks + 口令 + 说明）
+- 磁盘曾满导致编译失败，清理 DerivedData / Gradle transforms / playwright 释放 12G
+
 ## [v1.0.342] 2026-12-10 · 华为帐号登录与华为 IAP 客户端接入
 
 ### Added
