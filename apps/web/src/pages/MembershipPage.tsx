@@ -28,11 +28,18 @@ export function MembershipPage() {
   const refresh = useMembershipStore((state) => state.refresh);
   const loginDev = useMembershipStore((state) => state.loginDev);
   const loginApple = useMembershipStore((state) => state.loginApple);
+  const loginWithLinkCode = useMembershipStore((state) => state.loginWithLinkCode);
+  const createLinkCode = useMembershipStore((state) => state.createLinkCode);
   const logout = useMembershipStore((state) => state.logout);
 
   const [phone, setPhone] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [appleBusy, setAppleBusy] = useState(false);
+  const [linkInput, setLinkInput] = useState('');
+  const [linkBusy, setLinkBusy] = useState(false);
+  const [linkCode, setLinkCode] = useState<string | null>(null);
+  const [linkExpires, setLinkExpires] = useState<string | null>(null);
+  const [linkMessage, setLinkMessage] = useState<string | null>(null);
   const [formError, setFormError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -45,6 +52,36 @@ export function MembershipPage() {
     : membership.status === 'expired'
       ? t('member.status.expired')
       : t('member.status.none');
+
+  const handleLinkLogin = async () => {
+    const code = linkInput.trim().toUpperCase();
+    if (!code || linkBusy) return;
+    setLinkBusy(true);
+    setFormError(null);
+    try {
+      await loginWithLinkCode(code);
+      setLinkInput('');
+    } catch (linkError) {
+      setFormError(linkError instanceof Error ? linkError.message : t('member.linkError'));
+    } finally {
+      setLinkBusy(false);
+    }
+  };
+
+  const handleGenerateLink = async () => {
+    if (linkBusy) return;
+    setLinkBusy(true);
+    setLinkMessage(null);
+    try {
+      const result = await createLinkCode();
+      setLinkCode(result.code);
+      setLinkExpires(result.expiresAt);
+    } catch (linkError) {
+      setLinkMessage(linkError instanceof Error ? linkError.message : t('member.linkError'));
+    } finally {
+      setLinkBusy(false);
+    }
+  };
 
   const handleAppleLogin = async () => {
     if (appleBusy) return;
@@ -155,6 +192,27 @@ export function MembershipPage() {
               </button>
               <p className="text-xs leading-5 text-ink-soft/80">{t('member.webPurchaseOnly')}</p>
               {formError ? <p className="text-xs text-cinnabar">{formError}</p> : null}
+
+              <div className="mt-2 border-t border-ink/10 pt-4">
+                <p className="text-sm text-ink-soft">{t('member.linkLoginHint')}</p>
+                <div className="mt-3 flex flex-col gap-3 sm:flex-row">
+                  <input
+                    value={linkInput}
+                    onChange={(event) => setLinkInput(event.target.value.toUpperCase())}
+                    placeholder={t('member.linkInputPlaceholder')}
+                    autoCapitalize="characters"
+                    className="min-w-0 flex-1 rounded-xl border border-ink/15 bg-parchment px-4 py-2.5 text-sm tracking-widest text-ink outline-none transition focus:border-cinnabar/50"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => void handleLinkLogin()}
+                    disabled={linkBusy || !linkInput.trim()}
+                    className="rounded-xl border border-cinnabar/40 px-5 py-2.5 text-sm text-cinnabar transition hover:bg-cinnabar/5 disabled:opacity-40"
+                  >
+                    {linkBusy ? t('member.linkMerging') : t('member.linkLogin')}
+                  </button>
+                </div>
+              </div>
             </div>
           </section>
         ) : null}
@@ -212,6 +270,32 @@ export function MembershipPage() {
                   {t('member.benefit.future')}
                 </li>
               </ul>
+            </section>
+
+            <section className="mt-8 rounded-2xl border border-ink/10 bg-parchment/60 p-6">
+              <h2 className="font-serif text-lg text-ink">{t('member.linkTitle')}</h2>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{t('member.linkHint')}</p>
+              <div className="mt-4 flex flex-wrap items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => void handleGenerateLink()}
+                  disabled={linkBusy}
+                  className="rounded-xl border border-ink/20 px-4 py-2 text-sm text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar disabled:opacity-40"
+                >
+                  {linkBusy && !linkCode ? t('member.linkPending') : t('member.linkGenerate')}
+                </button>
+                {linkCode ? (
+                  <span className="select-all font-mono text-2xl tracking-[0.3em] text-cinnabar">
+                    {linkCode}
+                  </span>
+                ) : null}
+              </div>
+              {linkExpires ? (
+                <p className="mt-2 text-xs text-ink-soft/80">
+                  {t('member.linkExpires', { time: new Date(linkExpires).toLocaleTimeString() })}
+                </p>
+              ) : null}
+              {linkMessage ? <p className="mt-2 text-xs text-cinnabar">{linkMessage}</p> : null}
             </section>
           </>
         ) : null}

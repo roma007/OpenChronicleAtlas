@@ -388,6 +388,29 @@ export function mergeUsers(sourceId: string, targetId: string): UserRow {
   return db.prepare('SELECT * FROM users WHERE id = ?').get(targetId) as unknown as UserRow;
 }
 
+/**
+ * 用绑定码「登录」：不需要已有会话，直接把码所属账号的会话发给新设备。
+ * 与 consumeLinkCode 的区别：不做账号合并，只做跨设备登录授权。
+ */
+export function consumeLinkCodeForLogin(code: string): string {
+  const db = openDatabase();
+  const row = db
+    .prepare('SELECT * FROM link_codes WHERE code = ?')
+    .get(code.toUpperCase()) as
+    | { code: string; user_id: string; expires_at: string; consumed_at: string | null }
+    | undefined;
+  if (!row) throw new Error('绑定码不存在');
+  if (row.consumed_at) throw new Error('绑定码已被使用');
+  if (row.expires_at < new Date().toISOString()) throw new Error('绑定码已过期，请重新生成');
+
+  db.prepare('UPDATE link_codes SET consumed_at = ?, consumed_by = ? WHERE code = ?').run(
+    new Date().toISOString(),
+    'login',
+    row.code,
+  );
+  return row.user_id;
+}
+
 /** 消费绑定码：返回生成方 user id；码一次性、10 分钟有效。 */
 export function consumeLinkCode(code: string, currentUserId: string): string {
   const db = openDatabase();
@@ -539,6 +562,14 @@ export function updateStoreMembershipStatus(
       `UPDATE memberships SET status = ? WHERE user_id = ? AND source = ? AND external_id = ?`,
     )
     .run(status, userId, source, externalId);
+}
+
+/** 按 id 取用户（绑定码登录、通知处理等场景用）。 */
+export function findUserById(id: string): UserRow | null {
+  const row = openDatabase()
+    .prepare('SELECT * FROM users WHERE id = ? AND deleted_at IS NULL')
+    .get(id) as UserRow | undefined;
+  return row ?? null;
 }
 
 export function createSession(

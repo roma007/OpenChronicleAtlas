@@ -4,6 +4,8 @@ import { create } from 'zustand';
 import {
   ApiError,
   appleWebLogin,
+  generateLinkCode,
+  linkLogin,
   clearMembershipToken,
   devLogin,
   fetchMe,
@@ -23,6 +25,8 @@ interface MembershipState {
   error: string | null;
   refresh: () => Promise<void>;
   loginApple: (code: string) => Promise<void>;
+  loginWithLinkCode: (code: string) => Promise<{ code: string; expiresAt: string }>;
+  createLinkCode: () => Promise<{ code: string; expiresAt: string }>;
   loginDev: (phone: string) => Promise<void>;
   logout: () => Promise<void>;
   playbackUrl: (atlasId: string, segmentId: string) => Promise<string>;
@@ -82,6 +86,25 @@ export const useMembershipStore = create<MembershipState>((set, get) => ({
       initialized: true,
       error: null,
     });
+  },
+
+  loginWithLinkCode: async (code: string) => {
+    const result = await linkLogin(code);
+    writeMembershipToken(result.token);
+    set({
+      token: result.token,
+      user: result.user,
+      membership: result.membership,
+      initialized: true,
+      error: null,
+    });
+    return { code: '', expiresAt: result.expiresAt };
+  },
+
+  createLinkCode: async () => {
+    const token = get().token;
+    if (!token) throw new Error('请先登录');
+    return generateLinkCode(token);
   },
 
   loginDev: async (phone: string) => {
