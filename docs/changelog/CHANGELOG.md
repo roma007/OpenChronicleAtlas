@@ -1,3 +1,22 @@
+## [发布] 2026-12-10 · 1.0.338 通过审核并发布，会员订阅正式上线
+
+### Released
+- App Store `1.0.338 (10338)` 审核通过，已手动发布（状态：可分发）
+- 订阅商品状态：
+  - `com.openchronicle.atlas.member.monthly` 月卡 ¥9.90  **已批准**
+  - `com.openchronicle.atlas.member.yearly` 年卡 ¥68.00  **已批准**
+- 商品页已切换新描述、新截图（iPhone 6.1/6.3 + iPad 13 英寸）、
+  隐私政策 URL `https://atlas.openapp.asia/privacy`、App 隐私声明（邮箱/用户 ID/购买历史）
+
+### Verified
+- `https://atlas.openapp.asia/` 首页、`/search`、`/atlas/long-march`、`/membership`、`/privacy` 全 200
+- `/api/health` 200；`/api/v1/playback` 预览段 200（返回短时签名音频地址）
+- iTunes lookup 仍返回 1.0.304，属 App Store CDN 传播延迟，稍后复核
+
+### Notes
+- 这是首个含内购的正式版本；Reviewer 侧已通过，说明订阅配置、会员页、条款链接均被接受
+- 真实交易验证（¥9.90）待用户在自己的 Apple ID 上完成，服务端会写 `memberships(source='apple')`
+
 # Changelog
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 结构与 [语义化版本](https://semver.org/lang/zh-CN/)。
