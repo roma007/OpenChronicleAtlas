@@ -11,7 +11,7 @@ import type {
 } from '@atlas/shared';
 import {
   applyEventFilters,
-  buildRouteGeometry,
+  buildRouteDisplayGeometry,
   clusterEvents,
   eventStart,
   latestEventAt,
@@ -843,6 +843,7 @@ export function MapCanvas() {
   const showAdminBoundaries = useAtlasStore((state) => state.showAdminBoundaries);
   const showRegionLabels = useAtlasStore((state) => state.showRegionLabels);
   const basemap = useAtlasStore((state) => state.basemap);
+  const routeCurve = useAtlasStore((state) => state.routeCurve);
   const mapAngle = useAtlasStore((state) => state.mapAngle);
   const cinematicFollow = useAtlasStore((state) => state.cinematicFollow);
   const cinematicOrbit = useAtlasStore((state) => state.cinematicOrbit);
@@ -1227,7 +1228,7 @@ export function MapCanvas() {
         continue;
       }
 
-      const geometry = buildRouteGeometry(route);
+      const geometry = buildRouteDisplayGeometry(route, routeCurve);
       const key = `${route.properties.entityId}:${route.properties.order}:${route.properties.startDate}`;
       const style = routeStyleForSegmentType(route.properties.segmentType);
       const isDefense = route.properties.segmentType === 'defense';
@@ -1239,7 +1240,7 @@ export function MapCanvas() {
       const opacity = isKmt ? Math.min(style.opacity, isDefense ? 0.65 : 0.6) : style.opacity;
 
       const line = new AMap.Polyline({
-        path: route.geometry.coordinates.map(toGcjPoint),
+        path: geometry.coordinates.map(toGcjPoint),
         strokeColor: entity.color,
         strokeWeight: weight,
         strokeOpacity: opacity,
@@ -1267,7 +1268,7 @@ export function MapCanvas() {
 
       // 未尽之路：整条路线先铺一层淡墨虚线，已走部分由实线盖上去
       const ghost = new AMap.Polyline({
-        path: route.geometry.coordinates.map(toGcjPoint),
+        path: geometry.coordinates.map(toGcjPoint),
         strokeColor: entity.color,
         strokeWeight: Math.max(1.5, weight * 0.55),
         strokeOpacity: 0.2,
@@ -1285,7 +1286,7 @@ export function MapCanvas() {
       let trail: any | null = null;
       if (!isDefense) {
         trail = new AMap.Polyline({
-          path: route.geometry.coordinates.slice(0, 2).map(toGcjPoint),
+          path: geometry.coordinates.slice(0, 2).map(toGcjPoint),
           strokeColor: entity.color,
           strokeWeight: weight + 4,
           strokeOpacity: 0.28,
@@ -1343,7 +1344,7 @@ export function MapCanvas() {
         ping.className = 'atlas-route-head__ping';
         element.append(core, ping);
         const marker = new AMap.Marker({
-          position: toGcjPoint(route.geometry.coordinates.at(-1) ?? route.geometry.coordinates[0]!),
+          position: toGcjPoint(geometry.coordinates.at(-1) ?? geometry.coordinates[0]!),
           content: element,
           anchor: 'center',
           zIndex: 58,
@@ -1435,8 +1436,8 @@ export function MapCanvas() {
       const strongpoints: Array<{ marker: any; progress: number }> = [];
       if (useDefenseSymbol) {
         const endpoints: Array<[[number, number], number]> = [];
-        const first = route.geometry.coordinates[0];
-        const last = route.geometry.coordinates.at(-1);
+        const first = geometry.coordinates[0];
+        const last = geometry.coordinates.at(-1);
         if (first) endpoints.push([first, 0]);
         if (last) endpoints.push([last, 1]);
 
@@ -1493,7 +1494,7 @@ export function MapCanvas() {
       }
       fittedAtlasIdRef.current = dataset.manifest.id;
     }
-  }, [dataset, activeEntityIds, ready, locale, filters.regionIds]);
+  }, [dataset, activeEntityIds, ready, locale, filters.regionIds, routeCurve]);
 
   // 选中路线：叠一层高亮线 + 外层光晕
   useEffect(() => {
@@ -1512,7 +1513,7 @@ export function MapCanvas() {
         item.properties.order === selectedRoute.order,
     );
     if (!route) return;
-    const path = route.geometry.coordinates.map(toGcjPoint);
+    const path = buildRouteDisplayGeometry(route, routeCurve).coordinates.map(toGcjPoint);
     const halo = new AMap.Polyline({
       path,
       strokeColor: '#f3ead9',
@@ -1544,7 +1545,7 @@ export function MapCanvas() {
         routeHighlightRef.current = null;
       }
     };
-  }, [selectedRoute, dataset, ready]);
+  }, [selectedRoute, dataset, ready, routeCurve]);
 
   // 缩放变化时微调线宽：总览更细，放大更醒目
   useEffect(() => {
@@ -1987,7 +1988,7 @@ export function MapCanvas() {
       routeHighlightRef.current.halo.setOptions({ zIndex: 78 + boost });
       routeHighlightRef.current.line.setOptions({ zIndex: 79 + boost });
     }
-  }, [currentTime, dataset, activeEntityIds, filters, focusEventIds, storyEntityIds, ready, showTerritories, showAdminBoundaries, showRegionLabels, selectedRoute, locale, zoom, playing, scrubbing, t]);
+  }, [currentTime, dataset, activeEntityIds, filters, focusEventIds, storyEntityIds, ready, showTerritories, showAdminBoundaries, showRegionLabels, selectedRoute, locale, zoom, playing, scrubbing, t, routeCurve]);
 
   // 进入「跟随路线」时至少抬到 50°，让行进方向有纵深感；退出时恢复原视角
   useEffect(() => {

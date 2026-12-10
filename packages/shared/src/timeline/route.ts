@@ -36,6 +36,99 @@ export function buildRouteGeometry(feature: AtlasRouteFeature): RouteGeometry {
   };
 }
 
+/** 临时路线弧化强度：off / light / medium / strong */
+export type RouteCurveStrength = 'off' | 'light' | 'medium' | 'strong';
+
+const CURVE_BLEND: Record<RouteCurveStrength, number> = {
+  off: 0,
+  light: 0.3,
+  medium: 0.55,
+  strong: 0.8,
+};
+
+const CURVE_SAMPLES = 8;
+
+/** 只有陆上行军类路线参与弧化；防线、航线、补给线、运河与常驻/范围线保持折线。 */
+export function isRouteSmoothable(feature: AtlasRouteFeature): boolean {
+  const properties = feature.properties;
+  const segmentType = properties.segmentType;
+  if (
+    segmentType !== 'advance' &&
+    segmentType !== 'retreat' &&
+    segmentType !== 'counterattack' &&
+    segmentType !== 'detachment'
+  ) {
+    return false;
+  }
+  if (properties.extensions?.static === true || properties.extensions?.area === true) {
+    return false;
+  }
+  return feature.geometry.coordinates.length >= 3;
+}
+
+/** 用 Catmull-Rom 与原始折线做混合：端点固定，强度越大越接近弧线。 */
+export function smoothRouteCoordinates(
+  coordinates: [number, number][],
+  strength: RouteCurveStrength = 'medium',
+): [number, number][] {
+  const blend = CURVE_BLEND[strength] ?? 0;
+  if (blend <= 0 || coordinates.length < 3) return coordinates;
+
+  const result: [number, number][] = [coordinates[0]!];
+  for (let i = 0; i < coordinates.length - 1; i += 1) {
+    const p0 = coordinates[Math.max(0, i - 1)]!;
+    const p1 = coordinates[i]!;
+    const p2 = coordinates[i + 1]!;
+    const p3 = coordinates[Math.min(coordinates.length - 1, i + 2)]!;
+
+    for (let sample = 1; sample <= CURVE_SAMPLES; sample += 1) {
+      const t = sample / CURVE_SAMPLES;
+      const t2 = t * t;
+      const t3 = t2 * t;
+      const linear: [number, number] = [
+        p1[0] + (p2[0] - p1[0]) * t,
+        p1[1] + (p2[1] - p1[1]) * t,
+      ];
+      const curve: [number, number] = [
+        0.5 *
+          (2 * p1[0] +
+            (-p0[0] + p2[0]) * t +
+            (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 +
+            (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3),
+        0.5 *
+          (2 * p1[1] +
+            (-p0[1] + p2[1]) * t +
+            (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 +
+            (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3),
+      ];
+      result.push([
+        linear[0] + (curve[0] - linear[0]) * blend,
+        linear[1] + (curve[1] - linear[1]) * blend,
+      ]);
+    }
+  }
+
+  return result;
+}
+
+/** 渲染用几何：在原始数据不改的前提下，只对可平滑路线做弧化。 */
+export function buildRouteDisplayGeometry(
+  feature: AtlasRouteFeature,
+  strength: RouteCurveStrength = 'medium',
+): RouteGeometry {
+  if (!isRouteSmoothable(feature)) return buildRouteGeometry(feature);
+  const coordinates = smoothRouteCoordinates(feature.geometry.coordinates, strength);
+  const cumulative: number[] = [0];
+  for (let i = 1; i < coordinates.length; i += 1) {
+    cumulative.push(cumulative[i - 1]! + haversine(coordinates[i - 1]!, coordinates[i]!));
+  }
+  return {
+    coordinates,
+    cumulative,
+    totalLength: cumulative[cumulative.length - 1] ?? 0,
+  };
+}
+
 /**
  * 按进度 0..1 截断路线，返回从起点到当前点的坐标数组。
  * progress <= 0 返回空数组；>= 1 返回完整路线。

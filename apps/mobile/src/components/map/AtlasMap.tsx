@@ -1,7 +1,7 @@
 import type { AtlasRegion, RouteGeometry } from '@atlas/shared';
 import {
   applyEventFilters,
-  buildRouteGeometry,
+  buildRouteDisplayGeometry,
   clusterEvents,
   eventStart,
   latestEventAt,
@@ -285,6 +285,7 @@ export function AtlasMap() {
   const mapView = useAtlasStore((state) => state.mapView);
   const viewRequest = useAtlasStore((state) => state.viewRequest);
   const basemap = useAtlasStore((state) => state.basemap);
+  const routeCurve = useAtlasStore((state) => state.routeCurve);
   const mapAngle = useAtlasStore((state) => state.mapAngle);
   const setMapAngle = useAtlasStore((state) => state.setMapAngle);
   const cinematicFollow = useAtlasStore((state) => state.cinematicFollow);
@@ -309,10 +310,10 @@ export function AtlasMap() {
     return new Map(
       dataset.routes.map((route, index) => [
         `${route.properties.entityId}:${route.properties.order}:${index}`,
-        buildRouteGeometry(route),
+        buildRouteDisplayGeometry(route, routeCurve),
       ]),
     );
-  }, [dataset]);
+  }, [dataset, routeCurve]);
 
   const boundaryPeriod =
     currentTime < parseDateString('1932-01-01')
@@ -711,6 +712,7 @@ export function AtlasMap() {
 
         const signature = [
           dataset.manifest.id,
+          routeCurve,
           Math.round(progress * 1000),
           active ? 1 : 0,
           muted ? 1 : 0,

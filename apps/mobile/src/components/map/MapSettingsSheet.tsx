@@ -2,7 +2,7 @@ import type { MapViewRef } from 'expo-gaode-map';
 import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 import type { RefObject } from 'react';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { clampPitch, defaultAngleFor, normalizeRotation, type MapAngle } from '@atlas/shared';
+import { clampPitch, defaultAngleFor, normalizeRotation, type MapAngle, type RouteCurveStrength } from '@atlas/shared';
 import { AnimatedPressable } from '../common/AnimatedPressable';
 import { SegmentedTabs } from '../common/SegmentedTabs';
 import { useI18n } from '../../hooks/useI18n';
@@ -29,6 +29,8 @@ export function MapSettingsSheet({ visible, onClose, mapRef }: Props) {
   const insets = useSafeAreaInsets();
   const reducedMotion = useReducedMotion();
   const basemap = useAtlasStore((state) => state.basemap);
+  const routeCurve = useAtlasStore((state) => state.routeCurve);
+  const setRouteCurve = useAtlasStore((state) => state.setRouteCurve);
   const mapAngle = useAtlasStore((state) => state.mapAngle);
   const setBasemap = useAtlasStore((state) => state.setBasemap);
   const setMapAngle = useAtlasStore((state) => state.setMapAngle);
@@ -57,6 +59,13 @@ export function MapSettingsSheet({ visible, onClose, mapRef }: Props) {
   const basemapOptions: Array<{ id: BasemapMode; label: string }> = [
     { id: 'standard', label: t('atlas.basemap.standard') },
     { id: 'satellite', label: t('atlas.basemap.satellite') },
+  ];
+
+  const routeCurveOptions: Array<{ id: RouteCurveStrength; label: string }> = [
+    { id: 'off', label: t('map.routeCurve.off') },
+    { id: 'light', label: t('map.routeCurve.light') },
+    { id: 'medium', label: t('map.routeCurve.medium') },
+    { id: 'strong', label: t('map.routeCurve.strong') },
   ];
 
   return (
@@ -91,6 +100,17 @@ export function MapSettingsSheet({ visible, onClose, mapRef }: Props) {
             value={basemap}
             onChange={setBasemap}
             accessibilityLabel={t('atlas.basemap')}
+            fullWidth
+          />
+        </View>
+
+        <Text style={styles.label}>{t('map.routeCurve')}</Text>
+        <View style={styles.basemapTabs}>
+          <SegmentedTabs
+            items={routeCurveOptions}
+            value={routeCurve}
+            onChange={setRouteCurve}
+            accessibilityLabel={t('map.routeCurve')}
             fullWidth
           />
         </View>
