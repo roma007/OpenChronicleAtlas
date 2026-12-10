@@ -13,7 +13,6 @@ import { Timeline } from '../components/timeline/Timeline';
 import { StoryPanel } from '../components/story/StoryPanel';
 import { MapCanvas } from '../components/map/MapCanvas';
 import { BasemapToggle } from '../components/map/BasemapToggle';
-import { RouteCurveToggle } from '../components/map/RouteCurveToggle';
 import { useAtlasStore } from '../stores/useAtlasStore';
 import { LanguageToggle } from '../components/layout/LanguageToggle';
 import { membershipEnabled } from '../data/membership';
@@ -162,7 +161,6 @@ export function AtlasPage() {
 
           <div className="flex shrink-0 items-center gap-3">
             <BasemapToggle />
-            <RouteCurveToggle />
             <LanguageToggle />
             <button
               type="button"

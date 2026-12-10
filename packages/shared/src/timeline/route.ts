@@ -69,7 +69,7 @@ export function isRouteSmoothable(feature: AtlasRouteFeature): boolean {
 /** 用 Catmull-Rom 与原始折线做混合：端点固定，强度越大越接近弧线。 */
 export function smoothRouteCoordinates(
   coordinates: [number, number][],
-  strength: RouteCurveStrength = 'medium',
+  strength: RouteCurveStrength = 'strong',
 ): [number, number][] {
   const blend = CURVE_BLEND[strength] ?? 0;
   if (blend <= 0 || coordinates.length < 3) return coordinates;
@@ -114,7 +114,7 @@ export function smoothRouteCoordinates(
 /** 渲染用几何：在原始数据不改的前提下，只对可平滑路线做弧化。 */
 export function buildRouteDisplayGeometry(
   feature: AtlasRouteFeature,
-  strength: RouteCurveStrength = 'medium',
+  strength: RouteCurveStrength = 'strong',
 ): RouteGeometry {
   if (!isRouteSmoothable(feature)) return buildRouteGeometry(feature);
   const coordinates = smoothRouteCoordinates(feature.geometry.coordinates, strength);
