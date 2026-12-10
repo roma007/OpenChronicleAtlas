@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [104.68, 36.57],
+          [102.64, 37.47],
+          [101.97, 38.25],
+          [99.82, 39.38]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-11-11",
+        "endDate": "1937-01-31",
+        "order": 200,
+        "segmentType": "advance",
+        "name": {
+          "zh": "靖远—古浪—永昌—高台（西路军西进）",
+          "en": "Jingyuan–Gulang–Yongchang–Gaotai (West Road Army)"
+        },
+        "description": {
+          "zh": "1936 年 11 月 11 日，渡黄河的红四方面军第五、九、三十军及总部直属部队 21800 余人组成西路军，自靖远地区西进，经古浪、永昌，1937 年 1 月进至高台。路线为示意。",
+          "en": "On 11 November 1936 the Fifth, Ninth and Thirtieth Armies of the Fourth Front Army and headquarters troops — more than 21,800 men — crossed the Yellow River and formed the West Road Army. It advanced west from the Jingyuan area through Gulang and Yongchang and reached Gaotai in January 1937. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    }
+  ]
+}

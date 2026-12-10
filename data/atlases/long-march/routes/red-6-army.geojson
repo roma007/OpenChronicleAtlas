@@ -328,6 +328,44 @@
         "entityId": "red-6-army",
         "order": 5
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.16,
+            29.4
+          ],
+          [
+            110.5,
+            27.8
+          ],
+          [
+            110.18,
+            26.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1935-12-19",
+        "endDate": "1935-12-22",
+        "order": 200,
+        "segmentType": "advance",
+        "name": {
+          "zh": "桑植—瓦屋塘（红二、六军团长征）",
+          "en": "Sangzhi–Wawutang (Second and Sixth Army Groups)"
+        },
+        "description": {
+          "zh": "1935 年 12 月 21 日至 22 日，红二、六军团长征途中进至湖南绥宁瓦屋塘、鸡公坡一带，与国民党军陶广纵队第六十二师激战。路线为示意。",
+          "en": "On 21–22 December 1935 the Second and Sixth Army Groups reached Wawutang and Jigongpo in Suining, Hunan, and fought Tao Guang’s 62nd Division. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
