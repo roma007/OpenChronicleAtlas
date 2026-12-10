@@ -1,29 +1,46 @@
 import { config } from './config.js';
-import { revokeHuaweiOrder } from './db.js';
+import { revokeHuaweiByPurchaseToken, revokeHuaweiOrder } from './db.js';
+import { verifyHuaweiPurchase } from './huawei.js';
 
 /**
  * 华为应用内支付「订单/订阅关键事件通知」。
  *
- * 华为把订单状态变化（支付成功、退款、撤销）推送到我们配置的 URL。
- * 我们用它做**退款/撤销的会员回收**——正常购买仍以客户端上报 + 服务端验单为准。
+ * 华为把订单状态变化（购买成功、退款成功）推送到我们配置的 URL。
+ * 我们只关心**退款**：正常购买仍以客户端上报 + 服务端验单为准，
+ * 这里只做「收回会员」这一件事。
  *
- * 签名：华为使用 SHA256WithRSA/PSS 对参数串签名，但官方未公开稳定的拼接顺序且
- * 我们目前没有真实回调样本。因此采用两层保护：
- *   1. URL 上带一次性共享密钥（HUAWEI_NOTIFY_SECRET），挡住伪造请求；
- *   2. **只允许降级**：这个接口只能把会员标成 revoked，永远不会发放会员。
- *      （即使被伪造，最坏是错误地收回某个订单的会员，不会白送权益）
- * 若能拿到真实 `sign`，再按官方顺序补验签。
+ * 参考 v2 通知结构（eventType=ORDER）：
+ * {
+ *   "version": "v2", "eventType": "ORDER", "applicationId": "...",
+ *   "orderNotification": {
+ *     "version": "v2",
+ *     "notificationType": 1 | 2,   // 1 支付成功 / 2 退款成功
+ *     "purchaseToken": "...",      // 注意：v2 订单通知**没有** orderId
+ *     "productId": "..."
+ *   }
+ * }
+ *
+ * 安全策略：URL 上带一次性共享密钥（HUAWEI_NOTIFY_SECRET）挡住伪造请求，
+ * 且这个接口**只允许降级**（把会员标成 revoked），永远不会发放会员。
+ * 收回前还会调 IAP 服务器查一次订单状态，只有确实为「已退款」才动手。
  */
 
-interface HuaweiNotifyBody {
-  orderId?: string;
-  productId?: string;
+interface HuaweiOrderNotification {
+  version?: string;
+  notificationType?: number | string;
   purchaseToken?: string;
+  productId?: string;
+}
+
+interface HuaweiNotifyBody {
+  version?: string;
+  eventType?: string;
+  notifyTime?: number;
+  applicationId?: string;
+  orderNotification?: HuaweiOrderNotification;
+  /** v1 兼容字段 */
+  orderId?: string;
   purchaseState?: number | string;
-  consumptionState?: number | string;
-  purchaseTime?: number;
-  developerPayload?: string;
-  responseCode?: string;
   sign?: string;
   signType?: string;
   [key: string]: unknown;
@@ -34,23 +51,49 @@ export interface HuaweiNotifyResult {
   reason?: string;
 }
 
-/** purchaseState: 0 表示购买成功；其它值（常见为 1）视为已取消/退款。 */
-function isRefundState(body: HuaweiNotifyBody): boolean {
-  const raw = body.purchaseState;
-  if (raw === undefined || raw === null) return false;
-  const state = Number(raw);
-  return Number.isFinite(state) && state !== 0;
-}
+/** 华为 purchaseState：2 = 已退款（0 已购买 / 1 已取消）。 */
+const PURCHASE_STATE_REFUNDED = 2;
 
-export function handleHuaweiNotification(body: HuaweiNotifyBody): HuaweiNotifyResult {
-  const orderId = typeof body.orderId === 'string' ? body.orderId : null;
-  if (!orderId) return { handled: false, reason: '缺少 orderId' };
+export async function handleHuaweiNotification(
+  body: HuaweiNotifyBody,
+): Promise<HuaweiNotifyResult> {
+  const order = body.orderNotification;
 
-  if (!isRefundState(body)) {
-    return { handled: false, reason: '非退款/撤销事件，忽略' };
+  // 兼容 v1 结构（orderId + purchaseState）
+  if (!order) {
+    const orderId = typeof body.orderId === 'string' ? body.orderId : null;
+    if (!orderId) return { handled: false, reason: '缺少订单标识' };
+    const state = Number(body.purchaseState);
+    if (!Number.isFinite(state) || state === 0) {
+      return { handled: false, reason: '非退款事件，忽略' };
+    }
+    const result = revokeHuaweiOrder(orderId);
+    return {
+      handled: result.revoked,
+      reason: result.revoked ? '已收回会员（v1）' : '订单未记录',
+    };
   }
 
-  const result = revokeHuaweiOrder(orderId);
+  const purchaseToken = order.purchaseToken;
+  if (!purchaseToken) return { handled: false, reason: '缺少 purchaseToken' };
+  if (Number(order.notificationType) !== PURCHASE_STATE_REFUNDED) {
+    return { handled: false, reason: '非退款事件，忽略' };
+  }
+
+  // 通知仅作事件提示，以 IAP 服务器的最新订单状态为准；查不到（已退款常见）再按通知降级
+  try {
+    const verified = await verifyHuaweiPurchase(purchaseToken);
+    if (verified.purchaseState !== PURCHASE_STATE_REFUNDED) {
+      return {
+        handled: false,
+        reason: `通知为退款，但订单状态=${verified.purchaseState}，忽略`,
+      };
+    }
+  } catch {
+    // 退款后的订单可能已无法查询，继续按通知执行（只会降级，不会发放）
+  }
+
+  const result = revokeHuaweiByPurchaseToken(purchaseToken);
   return { handled: result.revoked, reason: result.revoked ? '已收回会员' : '订单未记录' };
 }
 

@@ -20,6 +20,8 @@ const TOKEN_SAFETY_MS = 5 * 60 * 1000;
 
 export interface HuaweiPurchase {
   orderId: string;
+  /** 购买令牌：v2 关键事件通知只带这个，用来关联本地订单并做退款回收 */
+  purchaseToken: string;
   productId: string;
   packageName: string;
   purchaseTime: number;
@@ -90,6 +92,7 @@ export function parseHuaweiPurchase(purchaseData: string): HuaweiPurchase {
   if (!orderId || !productId) throw new Error('华为订单数据缺少 orderId 或 productId');
   return {
     orderId,
+    purchaseToken: (raw.purchaseToken as string | undefined) ?? '',
     productId,
     packageName: (raw.packageName as string | undefined) ?? '',
     purchaseTime: Number(raw.purchaseTime ?? 0),

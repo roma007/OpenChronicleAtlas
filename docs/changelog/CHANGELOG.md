@@ -1,3 +1,25 @@
+## 2026-12-10 · 华为退款通知按 v2 实装（此前字段假设有误）
+
+### Fixed
+- **关键修复**：v2 订单通知结构里**没有 `orderId`**，退款是
+  `eventType=ORDER` + `orderNotification.notificationType=2` + `purchaseToken`。
+  上一版按 `orderId` / `purchaseState` 解析，真实回调永远命中不了 → 退款不会收回会员。
+- `huawei_transactions` 新增 `purchase_token` 列（含老库 `ALTER TABLE` 迁移与索引），
+  验单时写入，退款通知按令牌定位订单
+- `revokeHuaweiByPurchaseToken()`：按令牌收回到期会员（`status='revoked'`）
+- 退款前先用 IAP 服务器查一次订单状态，只有 `purchaseState=2`（已退款）才收回；
+  查不到（退款后常见）再按通知降级，仍**只降不发**
+
+### Verified（本地）
+- 收款通知（type=1）→ `handled:false`，会员不变
+- 退款通知（type=2，已记录令牌）→ `handled:true`，会员 `active` → `none`
+- 退款通知（type=2，未记录令牌）→ `handled:false`
+
+### AGC
+- 「订单/订阅关键事件通知」已开启，版本 **v2**，
+  地址 `https://atlas.openapp.asia/api/v1/iap/huawei/notifications?token=<secret>`，
+  保存回显「更新成功」
+
 ## [v1.0.345] 2026-12-10 · Apple 冷启动同步 + 华为退款回收通知
 
 ### Added
