@@ -1,3 +1,33 @@
+## 2026-12-11 · 数据：长征专题新增苏区（根据地）示意覆盖层试点
+
+### Added
+- `long-march` 新增 `territories/base-areas.geojson`，为地图增加随时间变化的根据地覆盖层，
+  复用「时代疆域遮罩」开关与时间轴显隐；Web 与移动端同时生效。
+- 试点 3 块根据地、8 个时间帧：
+  - 中央苏区：1933-10-12—1934-10-10（1933 秋鼎盛，4 省约 60 县、8.4 万 km²、453 万人）。
+  - 西北革命根据地：1934 三块、1935 连片、1936 东征前后、1936 下半年收缩、1937 陕甘宁边区筹建，共 5 帧。
+  - 湘鄂川黔苏区：1934 初创、1935 扩大，共 2 帧。
+- 新增 3 个纯覆盖层实体（`central-soviet-area`、`northwest-soviet-area`、
+  `xiang-e-chuan-qian-soviet-area`），`extensions.legend = false`，只用于配色，不进图例。
+- 新增生成脚本 `scripts/build-long-march-base-areas.py`。
+
+### Changed
+- `manifest.territories` 增加 `territories/base-areas.geojson`。
+- 数据版本 `2026-12-11-0849f9dbc533` → 由 `pnpm build:search-index` 重新生成。
+
+### Compatibility
+- 只新增文件、实体与 `territories` 字段，不删除、不重命名既有事件、路线、实体或文件。
+- `territories` 字段在 schema 1.1 已存在，旧客户端可忽略。
+- 未改事件、路线、故事与音频。
+
+### Notes
+- 1930 年代苏区没有可再分发的精确边界数据，全部为按县治坐标生成的**示意凸包**，
+  标 `precision: schematic`，不是实际控制线。
+- 长征专题时间范围为 1933-10—1937-05，因此按 1933—1937 切片；
+  1937—1945 的抗日根据地属抗日战争专题，若要做需另开一批。
+- 史料核对与逐帧依据见 `docs/research/long-march-base-area-overlay-2026-12-11.md`，
+  设计取舍见 `docs/decisions/ADR-0017-根据地示意覆盖层.md`。
+
 ## 2026-12-11 · 数据：长征补入道县政治命令与湘江战役前敌情
 
 ### Added

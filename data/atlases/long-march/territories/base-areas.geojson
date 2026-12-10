@@ -1,0 +1,649 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              114.17,
+              26.32
+            ],
+            [
+              114.31,
+              25.69
+            ],
+            [
+              115.65,
+              24.95
+            ],
+            [
+              116.73,
+              24.72
+            ],
+            [
+              117.02,
+              25.08
+            ],
+            [
+              118.32,
+              27.03
+            ],
+            [
+              118.54,
+              27.92
+            ],
+            [
+              116.24,
+              27.55
+            ],
+            [
+              115.44,
+              27.32
+            ],
+            [
+              114.17,
+              26.32
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-soviet-area",
+        "startDate": "1933-10-12",
+        "endDate": "1934-10-10",
+        "name": {
+          "zh": "中央苏区（1933 秋鼎盛）",
+          "en": "Central Soviet Area (autumn 1933, at its height)"
+        },
+        "description": {
+          "zh": "1933 年秋中央苏区鼎盛时期，辖江西、福建、闽赣、粤赣四个省级苏维埃政权、约 60 个行政县，总面积约 8.4 万平方公里，人口约 453 万。此面按 24 个长期占有的县及闽赣省县份示意，不代表实际控制线。1934 年 10 月主力红军出发后苏区各县陆续失守。",
+          "en": "At its height in autumn 1933 the Central Soviet Area held four provincial soviet governments (Jiangxi, Fujian, Min-Gan and Yue-Gan), about 60 counties, some 84,000 km² and a population of about 4.53 million. The polygon is schematic, based on the 24 long-held counties and the Min-Gan counties, and is not a control line. After the main Red Army left in October 1934 the counties fell one by one."
+        },
+        "label": {
+          "zh": "中央苏区",
+          "en": "Central Soviet Area"
+        },
+        "labelPoint": [
+          116.03,
+          25.89
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                107.64,
+                35.71
+              ],
+              [
+                108.58,
+                34.8
+              ],
+              [
+                108.98,
+                34.91
+              ],
+              [
+                109.26,
+                35.58
+              ],
+              [
+                109.35,
+                36.28
+              ],
+              [
+                109.33,
+                36.86
+              ],
+              [
+                108.77,
+                36.82
+              ],
+              [
+                107.99,
+                36.46
+              ],
+              [
+                107.64,
+                35.71
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                108.79,
+                37.6
+              ],
+              [
+                109.49,
+                36.59
+              ],
+              [
+                110.01,
+                36.58
+              ],
+              [
+                110.74,
+                37.45
+              ],
+              [
+                110.49,
+                38.02
+              ],
+              [
+                109.29,
+                37.96
+              ],
+              [
+                108.79,
+                37.6
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                110.49,
+                38.02
+              ],
+              [
+                111.07,
+                39.03
+              ],
+              [
+                110.5,
+                38.84
+              ],
+              [
+                110.49,
+                38.02
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "northwest-soviet-area",
+        "startDate": "1933-10-12",
+        "endDate": "1934-12-31",
+        "name": {
+          "zh": "西北革命根据地（陕甘边、陕北，1934）",
+          "en": "Northwest Revolutionary Base Area, 1934"
+        },
+        "description": {
+          "zh": "1933 年 11 月包家寨会议后，陕甘边以华池南梁为中心；陕北以安定（今子长）为中心，另有神府苏区。1934 年 11 月陕甘边区苏维埃政府成立时辖 18 个县级政权，面积约 2.3 万平方公里；陕北省苏维埃政府 1935 年 1 月成立。此帧按三块示意，尚未连成一片。",
+          "en": "After the Baojiazha meeting of November 1933 the Shaanxi–Gansu Border base centred on Nanliang in Huachi, while the Northern Shaanxi base centred on Anding (modern Zichang), with the Shenmu–Fugu area separate. In November 1934 the Shaanxi–Gansu Border Soviet government held 18 county-level regimes over about 23,000 km²; the Northern Shaanxi provincial soviet was formed in January 1935. This frame shows three schematic lobes, not yet joined."
+        },
+        "label": {
+          "zh": "陕甘边 / 陕北",
+          "en": "Shaanxi–Gansu Border / Northern Shaanxi"
+        },
+        "labelPoint": [
+          108.6,
+          36.2
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.31,
+              36.57
+            ],
+            [
+              107.64,
+              35.71
+            ],
+            [
+              108.58,
+              34.8
+            ],
+            [
+              108.98,
+              34.91
+            ],
+            [
+              110.74,
+              37.45
+            ],
+            [
+              111.07,
+              39.03
+            ],
+            [
+              110.5,
+              38.84
+            ],
+            [
+              107.6,
+              37.59
+            ],
+            [
+              107.31,
+              36.57
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "northwest-soviet-area",
+        "startDate": "1935-01-01",
+        "endDate": "1935-12-31",
+        "name": {
+          "zh": "西北革命根据地（1935 连片）",
+          "en": "Northwest Revolutionary Base Area, 1935"
+        },
+        "description": {
+          "zh": "1935 年 2 月周家硷会议统一陕甘边、陕北两块根据地，粉碎第二次“围剿”后解放安定、延长、延川、安塞、靖边、保安六座县城，两块苏区连成一片。全盛时东临黄河、西至环县、南达淳化耀县、北迄长城，共 30 余县。此面为示意凸包。",
+          "en": "In February 1935 the Zhoujiajian meeting unified the Shaanxi–Gansu Border and Northern Shaanxi bases. After breaking the second encirclement the Red Army took Anding, Yanchang, Yanchuan, Ansai, Jingbian and Bao'an, joining the two areas. At its height the base ran from the Yellow River in the east to Huanxian in the west, from Chunhua and Yaoxian in the south to the Great Wall in the north, over more than 30 counties. The polygon is a schematic convex hull."
+        },
+        "label": {
+          "zh": "西北革命根据地",
+          "en": "Northwest Revolutionary Base Area"
+        },
+        "labelPoint": [
+          108.9,
+          36.9
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.91,
+              36.98
+            ],
+            [
+              106.24,
+              36.02
+            ],
+            [
+              108.58,
+              34.8
+            ],
+            [
+              108.98,
+              34.91
+            ],
+            [
+              110.74,
+              37.45
+            ],
+            [
+              111.07,
+              39.03
+            ],
+            [
+              110.5,
+              38.84
+            ],
+            [
+              107.4,
+              37.78
+            ],
+            [
+              105.91,
+              36.98
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "northwest-soviet-area",
+        "startDate": "1936-01-01",
+        "endDate": "1936-06-30",
+        "name": {
+          "zh": "西北革命根据地（1936 东征前后）",
+          "en": "Northwest Base Area around the 1936 Eastern Expedition"
+        },
+        "description": {
+          "zh": "1936 年 2—5 月红军东征，晋绥军东撤，绥德、米脂、葭县、吴堡与神府苏区恢复；5 月起西征，先后占领定边、盐池、豫旺、同心，扩大原有苏区约三分之一。此帧取西征第一步完成后的最大示意范围。",
+          "en": "From February to May 1936 the Eastern Expedition forced the Shanxi–Suiyuan army to withdraw, recovering Suide, Mizhi, Jiaxian, Wubu and the Shenmu–Fugu area. From May the Western Expedition took Dingbian, Yanchi, Yuwang and Tongxin, expanding the base by about a third. This frame shows the maximum schematic extent after the first stage of the Western Expedition."
+        },
+        "label": {
+          "zh": "西北根据地",
+          "en": "Northwest Base Area"
+        },
+        "labelPoint": [
+          108.0,
+          36.9
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                108.77,
+                36.82
+              ],
+              [
+                109.35,
+                36.28
+              ],
+              [
+                109.49,
+                36.59
+              ],
+              [
+                109.33,
+                36.86
+              ],
+              [
+                108.77,
+                36.82
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                105.91,
+                36.98
+              ],
+              [
+                107.4,
+                36.4
+              ],
+              [
+                108.79,
+                37.6
+              ],
+              [
+                107.4,
+                37.78
+              ],
+              [
+                105.91,
+                36.98
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "northwest-soviet-area",
+        "startDate": "1936-07-01",
+        "endDate": "1936-12-31",
+        "name": {
+          "zh": "西北革命根据地（1936 下半年收缩）",
+          "en": "Northwest Base Area, second half of 1936"
+        },
+        "description": {
+          "zh": "1936 年 6 月东北军、杨虎城部进逼，中共中央撤离瓦窑堡，陕北原苏区仅余保安、安塞等二三县；西征新开辟的环县、曲子、盐池等县政权仍存续。此帧分两块示意收缩后的态势。",
+          "en": "In June 1936 the Northeast Army and Yang Hucheng's forces closed in; the CPC Central Committee left Wayaobao and the original Northern Shaanxi base was reduced to Bao'an, Ansai and one or two other counties, while the Western Expedition counties of Huanxian, Quzi and Yanchi survived. This frame shows the contracted situation in two lobes."
+        },
+        "label": {
+          "zh": "陕北核心 / 西征新区",
+          "en": "Northern Shaanxi core / Western Expedition area"
+        },
+        "labelPoint": [
+          107.0,
+          36.9
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.31,
+              36.57
+            ],
+            [
+              107.64,
+              35.71
+            ],
+            [
+              108.58,
+              34.8
+            ],
+            [
+              108.98,
+              34.91
+            ],
+            [
+              110.74,
+              37.45
+            ],
+            [
+              110.49,
+              38.02
+            ],
+            [
+              109.29,
+              37.96
+            ],
+            [
+              107.4,
+              37.78
+            ],
+            [
+              107.31,
+              36.57
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "northwest-soviet-area",
+        "startDate": "1937-01-01",
+        "endDate": "1937-05-07",
+        "name": {
+          "zh": "陕甘宁边区筹建（1937）",
+          "en": "Shaanxi–Gansu–Ningxia Border Region in formation, 1937"
+        },
+        "description": {
+          "zh": "西安事变和平解决后，红军南下接防，恢复旧苏区并扩展统战区。1937 年 5 月成立中共陕甘宁边区委员会，开始使用“陕甘宁边区”名称；9 月改西北办事处为边区政府（已在长征专题时段之外）。此帧按当时实际驻防的陕北、陇东各县示意。",
+          "en": "After the peaceful settlement of the Xi'an Incident the Red Army moved south, restored the old soviet areas and expanded into united-front counties. In May 1937 the CPC Shaanxi–Gansu–Ningxia Border Region Committee was formed and the name came into use; in September the Northwest Office became the Border Region Government (outside this atlas's time range). This frame is schematic for the counties actually garrisoned at the time."
+        },
+        "label": {
+          "zh": "陕甘宁边区",
+          "en": "Shaanxi–Gansu–Ningxia Border Region"
+        },
+        "labelPoint": [
+          108.6,
+          36.6
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              109.44,
+              29.46
+            ],
+            [
+              109.48,
+              28.71
+            ],
+            [
+              109.95,
+              28.62
+            ],
+            [
+              111.12,
+              29.43
+            ],
+            [
+              109.44,
+              29.46
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xiang-e-chuan-qian-soviet-area",
+        "startDate": "1934-11-26",
+        "endDate": "1934-12-31",
+        "name": {
+          "zh": "湘鄂川黔苏区（1934 初创）",
+          "en": "Xiang–E–Chuan–Qian Soviet Area, 1934"
+        },
+        "description": {
+          "zh": "1934 年 10 月红二、红六军团在贵州印江木黄会师，11 月 26 日在湖南大庸成立中共湘鄂川黔省委、省革命委员会和省军区。初创时以永顺、大庸、桑植、龙山为中心，另有保靖、古丈、慈利等县部分地区。",
+          "en": "The Second and Sixth Army Groups met at Muhuang, Yinjiang, Guizhou in October 1934; on 26 November the CPC Xiang–E–Chuan–Qian Provincial Committee, Revolutionary Committee and Military District were founded at Dayong, Hunan. The initial base centred on Yongshun, Dayong, Sangzhi and Longshan, with parts of Baojing, Guzhang and Cili."
+        },
+        "label": {
+          "zh": "湘鄂川黔苏区",
+          "en": "Xiang–E–Chuan–Qian Soviet Area"
+        },
+        "labelPoint": [
+          110.0,
+          29.2
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              109.15,
+              29.68
+            ],
+            [
+              109.48,
+              28.71
+            ],
+            [
+              109.95,
+              28.62
+            ],
+            [
+              111.49,
+              28.9
+            ],
+            [
+              111.76,
+              29.63
+            ],
+            [
+              109.49,
+              29.99
+            ],
+            [
+              109.15,
+              29.68
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xiang-e-chuan-qian-soviet-area",
+        "startDate": "1935-01-01",
+        "endDate": "1935-11-18",
+        "name": {
+          "zh": "湘鄂川黔苏区（1935 扩大）",
+          "en": "Xiang–E–Chuan–Qian Soviet Area, 1935"
+        },
+        "description": {
+          "zh": "至 1935 年 1 月苏区初步建成，东西 200 余公里、南北 120 余公里，人口约 50 万；湘西攻势后一度扩展到慈利、石门、临澧、澧县、桃源及鄂西宣恩、来凤、咸丰、鹤峰等县部分地区。1935 年 11 月 19 日红二、六军团撤离，开始长征。",
+          "en": "By January 1935 the base ran about 200 km east–west and 120 km north–south with some 500,000 people; after the Western Hunan offensive it briefly extended into parts of Cili, Shimen, Linli, Lixian, Taoyuan and the western Hubei counties of Xuan'en, Laifeng, Xianfeng and Hefeng. On 19 November 1935 the Second and Sixth Army Groups withdrew and began their Long March."
+        },
+        "label": {
+          "zh": "湘鄂川黔苏区",
+          "en": "Xiang–E–Chuan–Qian Soviet Area"
+        },
+        "labelPoint": [
+          110.0,
+          29.3
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    }
+  ]
+}

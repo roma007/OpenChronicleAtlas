@@ -43,6 +43,9 @@
   "events": [
     "events/events.json"
   ],
+  "territories": [
+    "territories/base-areas.geojson"
+  ],
   "entities": [
     {
       "id": "central-red-army",
@@ -341,6 +344,54 @@
       "description": {
         "zh": "国民党第十九路军，1932 年一二八淞沪抗战后调入福建“剿共”；1933 年 11 月 20 日联合李济深、陈铭枢等发动反蒋抗日的福建事变，成立中华共和国人民革命政府；1934 年 1 月失败，番号被取消。",
         "en": "The KMT 19th Route Army was transferred to Fujian after the 1932 Shanghai resistance. On 20 November 1933 it joined Li Jishen, Chen Mingshu and others in the anti-Chiang Fujian Incident and set up the People’s Revolutionary Government of the Republic of China; it failed in January 1934 and the army was disbanded."
+      }
+    },
+    {
+      "id": "central-soviet-area",
+      "name": {
+        "zh": "中央苏区（根据地范围）",
+        "en": "Central Soviet Area (base-area extent)"
+      },
+      "color": "#B23A2E",
+      "order": 8.1,
+      "description": {
+        "zh": "中央苏区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。边界据史料所载县份手绘，标 precision=schematic，非实际控制线。",
+        "en": "Schematic extent layer for the Central Soviet Area, used only for the base-area overlay and not for event or route attribution. The boundary is hand-drawn from the counties recorded in the sources and marked precision=schematic; it is not a control line."
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "northwest-soviet-area",
+      "name": {
+        "zh": "西北革命根据地（根据地范围）",
+        "en": "Northwest Revolutionary Base Area (base-area extent)"
+      },
+      "color": "#C97C1E",
+      "order": 8.2,
+      "description": {
+        "zh": "陕甘边、陕北与陕甘宁根据地的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。边界据史料所载县份手绘，标 precision=schematic，非实际控制线。",
+        "en": "Schematic extent layer for the Shaanxi–Gansu Border, Northern Shaanxi and Shaanxi–Gansu–Ningxia bases, used only for the base-area overlay and not for event or route attribution. The boundary is hand-drawn from the counties recorded in the sources and marked precision=schematic; it is not a control line."
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "xiang-e-chuan-qian-soviet-area",
+      "name": {
+        "zh": "湘鄂川黔苏区（根据地范围）",
+        "en": "Xiang–E–Chuan–Qian Soviet Area (base-area extent)"
+      },
+      "color": "#7A4E9B",
+      "order": 8.3,
+      "description": {
+        "zh": "湘鄂川黔苏区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。边界据史料所载县份手绘，标 precision=schematic，非实际控制线。",
+        "en": "Schematic extent layer for the Xiang–E–Chuan–Qian Soviet Area, used only for the base-area overlay and not for event or route attribution. The boundary is hand-drawn from the counties recorded in the sources and marked precision=schematic; it is not a control line."
+      },
+      "extensions": {
+        "legend": false
       }
     }
   ],
