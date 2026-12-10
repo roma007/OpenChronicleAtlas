@@ -6,10 +6,12 @@ import {
   applyHuaweiPurchase,
   applyStoreMembership,
   consumeLinkCode,
+  consumeLinkCodeForLogin,
   createLinkCode,
   createSession,
   deleteUserAccount,
   findSession,
+  findUserById,
   getMembershipSnapshot,
   getOrCreateUserByAppleSub,
   getOrCreateUserByHuaweiOpenId,
@@ -188,6 +190,29 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
     if (!session) return;
     const { code, expiresAt } = createLinkCode(session.user.id);
     json(res, 200, { code, expiresAt });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/link/login') {
+    // 网页/新设备：拿手机生成的绑定码直接换会话（无需已登录）
+    const body = await readJson(req);
+    const code = stringField(body, 'code');
+    const userId = consumeLinkCodeForLogin(code);
+    const user = findUserById(userId);
+    if (!user) {
+      fail(res, 404, 'NOT_FOUND', '账号不存在');
+      return;
+    }
+    const session = createSession(
+      user.id,
+      optionalString(body, 'deviceId'),
+      optionalString(body, 'platform') ?? 'web',
+    );
+    json(res, 200, {
+      token: session.token,
+      expiresAt: session.expiresAt,
+      ...mePayload(user),
+    });
     return;
   }
 

@@ -98,6 +98,21 @@ async function request<T>(path: string, init: RequestInit = {}, token?: string |
   return (await response.json()) as T;
 }
 
+export async function linkLogin(
+  code: string,
+): Promise<MeResponse & { token: string; expiresAt: string }> {
+  return request<MeResponse & { token: string; expiresAt: string }>('/v1/link/login', {
+    method: 'POST',
+    body: JSON.stringify({ code, platform: 'web' }),
+  });
+}
+
+export async function generateLinkCode(
+  token: string,
+): Promise<{ code: string; expiresAt: string }> {
+  return request<{ code: string; expiresAt: string }>('/v1/link/code', { method: 'POST' }, token);
+}
+
 export async function appleWebLogin(
   code: string,
 ): Promise<MeResponse & { token: string; expiresAt: string }> {
