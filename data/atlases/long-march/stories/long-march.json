@@ -5,8 +5,8 @@
   "access": "members",
   "requiredFeature": "voice",
   "title": {
-    "zh": "长征：从瑞金到会宁",
-    "en": "The Long March: From Ruijin to Huining"
+    "zh": "长征：从瑞金到会师之后",
+    "en": "The Long March: From Ruijin to the Aftermath"
   },
   "subtitle": {
     "zh": "地图 · 时间轴 · 语音讲解",
@@ -206,6 +206,41 @@
             "startDate": "1934-03-01",
             "endDate": "1934-05-31"
           }
+        },
+        {
+          "id": "s00a",
+          "eventIds": [
+            "fujian-incident-1933-11",
+            "second-soviet-congress-1934-01",
+            "guangchang-defense-1934-04"
+          ],
+          "atlasTime": "1934-04-10",
+          "text": {
+            "zh": "一九三三年十一月，十九路军在福州反蒋抗日，成立中华共和国人民革命政府。蒋介石从围剿前线抽调兵力入闽，红军没有及时出兵支援，福建事变很快失败。一九三四年一月，第二次全国苏维埃代表大会在瑞金召开；四月，广昌保卫战打了十八天，红军伤亡五千余人，中央苏区北大门失守。第五次反围剿的败局，已经无法挽回。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "fujian-incident-1933-11",
+                "zoom": 7
+              },
+              {
+                "atMs": 9000,
+                "eventId": "second-soviet-congress-1934-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 17000,
+                "eventId": "guangchang-defense-1934-04",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s00a-yunjian.m4a",
+          "pauseAfterMs": 900
         }
       ]
     },
@@ -251,6 +286,47 @@
             "startDate": "1934-08-07",
             "endDate": "1934-10-07"
           }
+        },
+        {
+          "id": "s00b",
+          "eventIds": [
+            "red-7-departure-1934-07",
+            "huichang-qingpingyue-1934-07",
+            "red6-breakout-1934-08",
+            "lushan-iron-bucket-1934-09"
+          ],
+          "atlasTime": "1934-09-01",
+          "text": {
+            "zh": "一九三四年夏天，中央苏区已经撑不住了。七月，红七军团从瑞金出发，组成北上抗日先遣队，向闽浙皖赣挺进。七月二十三日，毛泽东在会昌登上岚山岭，写下《清平乐·会昌》：踏遍青山人未老，风景这边独好。八月，红六军团从遂川西征，为中央红军探路。九月，蒋介石在庐山部署铁桶合围。三路先遣、一首词、一份绝密计划，都在催促中央红军尽快转移。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "red-7-departure-1934-07",
+                "zoom": 7
+              },
+              {
+                "atMs": 7000,
+                "eventId": "huichang-qingpingyue-1934-07",
+                "zoom": 7
+              },
+              {
+                "atMs": 12000,
+                "eventId": "red6-breakout-1934-08",
+                "zoom": 7
+              },
+              {
+                "atMs": 20000,
+                "eventId": "lushan-iron-bucket-1934-09",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s00b-yunjian.m4a",
+          "pauseAfterMs": 900
         },
         {
           "id": "s02",
@@ -404,6 +480,35 @@
             "startDate": "1934-11-16",
             "endDate": "1934-11-26"
           }
+        },
+        {
+          "id": "s00c",
+          "eventIds": [
+            "soviet-central-bureau-1934-10",
+            "xiefang-ambush-1934-11"
+          ],
+          "atlasTime": "1934-11-22",
+          "text": {
+            "zh": "一九三四年十月，中央红军主力出发后，项英、陈毅等留在中央苏区，成立中央分局、中央政府办事处和中央军区，红二十四师、独立团和地方游击队约一万六千人继续坚守。十一月二十二日，红二十四师在会昌谢坊伏击国民党东路第三师，歼其半个旅，这是留守部队打的第一个大胜仗，却也让敌人加紧清剿。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "soviet-central-bureau-1934-10",
+                "zoom": 7
+              },
+              {
+                "atMs": 9000,
+                "eventId": "xiefang-ambush-1934-11",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s00c-yunjian.m4a",
+          "pauseAfterMs": 900
         },
         {
           "id": "s03",
@@ -701,6 +806,49 @@
           "pauseAfterMs": 900
         },
         {
+          "id": "s00d",
+          "eventIds": [
+            "red-7-departure-1934-07",
+            "red-7-luoyuan-1934-08",
+            "red-7-chongxi-1934-11",
+            "red-10-established-1934-11",
+            "tanqiao-battle-1934-12",
+            "huaiyushan-1935-01"
+          ],
+          "atlasTime": "1935-01-29",
+          "text": {
+            "zh": "红七军团东出福建后，一路转战闽东、浙南、皖南。一九三四年十一月，在德兴重溪与红十军合编为红十军团；十二月十四日，谭家桥伏击失利，十九师师长寻淮洲重伤牺牲；一九三五年一月，红十军团在怀玉山被围，方志敏、刘畴西被俘，北上抗日先遣队失败。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "red-7-luoyuan-1934-08",
+                "zoom": 8
+              },
+              {
+                "atMs": 6000,
+                "eventId": "red-7-chongxi-1934-11",
+                "zoom": 8
+              },
+              {
+                "atMs": 11000,
+                "eventId": "tanqiao-battle-1934-12",
+                "zoom": 8
+              },
+              {
+                "atMs": 18000,
+                "eventId": "huaiyushan-1935-01",
+                "zoom": 8
+              }
+            ]
+          },
+          "audio": "audio/s00d-yunjian.m4a",
+          "pauseAfterMs": 900
+        },
+        {
           "id": "s01d2",
           "eventIds": [
             "zhoujiachan-1935-02"
@@ -756,6 +904,35 @@
             "endDate": "1935-02-21"
           },
           "audio": "audio/s08-yunjian.m4a",
+          "pauseAfterMs": 900
+        },
+        {
+          "id": "s08b",
+          "eventIds": [
+            "jiming-sansheng-1935-02",
+            "zhaxi-meeting-1935-02"
+          ],
+          "atlasTime": "1935-02-17",
+          "text": {
+            "zh": "一九三五年二月五日，中央红军一渡赤水后，在川滇黔交界的鸡鸣三省召开政治局常委会。会议决定张闻天接替博古负中央总责，毛泽东作为周恩来在军事指挥上的帮助者；随后红军放弃北渡长江，转向云南扎西。遵义会议之后的中央领导交接，在这里完成。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "jiming-sansheng-1935-02",
+                "zoom": 7
+              },
+              {
+                "atMs": 9000,
+                "eventId": "zhaxi-meeting-1935-02",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s08b-yunjian.m4a",
           "pauseAfterMs": 900
         },
         {
@@ -1030,6 +1207,57 @@
             "startDate": "1935-04-12",
             "endDate": "1935-04-16"
           }
+        },
+        {
+          "id": "s31b",
+          "eventIds": [
+            "nine-routes-decision-1935-02",
+            "qu-qiubai-he-shuheng-1935-02",
+            "liu-bojian-captured-1935-03",
+            "tianmenzhang-battle-1935-03",
+            "liu-bojian-executed-1935-03",
+            "chen-tanqiu-minxi-1935-03",
+            "youshan-linkup-1935-04",
+            "chizhai-meeting-1935-04",
+            "changling-meeting-1935-04"
+          ],
+          "atlasTime": "1935-04-15",
+          "text": {
+            "zh": "一九三五年二月，中央分局决定分九路突围。瞿秋白、何叔衡在长汀水口被围，何叔衡牺牲，瞿秋白被俘后就义；刘伯坚在信丰被俘；贺昌在会昌天门嶂血战自尽；刘伯坚在大余就义。项英、陈毅突围到信丰油山，与李乐天、杨尚奎会合；陈潭秋、谭震林转到永定，闽西成立闽西南军政委员会；四月，项英、陈毅在大余长岭开会，把赣粤边分成五块游击区。南方三年游击战争，就从这里开始。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "nine-routes-decision-1935-02",
+                "zoom": 7
+              },
+              {
+                "atMs": 6000,
+                "eventId": "qu-qiubai-he-shuheng-1935-02",
+                "zoom": 7
+              },
+              {
+                "atMs": 11000,
+                "eventId": "tianmenzhang-battle-1935-03",
+                "zoom": 7
+              },
+              {
+                "atMs": 16000,
+                "eventId": "youshan-linkup-1935-04",
+                "zoom": 7
+              },
+              {
+                "atMs": 22000,
+                "eventId": "changling-meeting-1935-04",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s31b-yunjian.m4a",
+          "pauseAfterMs": 900
         },
         {
           "id": "s01d3a",
@@ -1665,6 +1893,35 @@
           "pauseAfterMs": 800
         },
         {
+          "id": "s21b",
+          "eventIds": [
+            "aba-meeting-1935-09",
+            "tongwei-qilv-changzheng-1935-09"
+          ],
+          "atlasTime": "1935-09-29",
+          "text": {
+            "zh": "一九三五年九月，张国焘在阿坝格尔登寺召开会议，攻击中央北上方针，坚持南下；朱德、刘伯承被围攻。九月二十九日，陕甘支队到达通渭县城，毛泽东在文庙街小学干部会上首次朗诵《七律·长征》：红军不怕远征难，万水千山只等闲。此时中央已经决定落脚陕北，但张国焘的分裂还没有结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "aba-meeting-1935-09",
+                "zoom": 7
+              },
+              {
+                "atMs": 12000,
+                "eventId": "tongwei-qilv-changzheng-1935-09",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s21b-yunjian.m4a",
+          "pauseAfterMs": 900
+        },
+        {
           "id": "s01f2",
           "eventIds": [
             "laoshan-1935-10"
@@ -1717,6 +1974,35 @@
             "startDate": "1935-10-08",
             "endDate": "1935-10-20"
           }
+        },
+        {
+          "id": "s39b",
+          "eventIds": [
+            "gongchu-defection-1935-05",
+            "beishan-incident-1935-10"
+          ],
+          "atlasTime": "1935-10-13",
+          "text": {
+            "zh": "一九三五年五月，中央军区参谋长龚楚在湘南叛变，被国民党任为剿共游击司令。十月十三日，他带人化装成红军游击队回到北山，诱使何长林叛变，在龙狮石诱杀游击队员五十余人，企图诱捕项英、陈毅。项英、陈毅脱险，但北山游击区遭受重创。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "gongchu-defection-1935-05",
+                "zoom": 7
+              },
+              {
+                "atMs": 9000,
+                "eventId": "beishan-incident-1935-10",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s39b-yunjian.m4a",
+          "pauseAfterMs": 900
         },
         {
           "id": "s22",
@@ -1907,6 +2193,35 @@
           },
           "audio": "audio/s23b-yunjian.m4a",
           "pauseAfterMs": 1000
+        },
+        {
+          "id": "s23c",
+          "eventIds": [
+            "december-9th-movement-1935-12",
+            "wawutang-battle-1935-12"
+          ],
+          "atlasTime": "1935-12-22",
+          "text": {
+            "zh": "一九三五年十二月九日，北平学生走上街头，反对华北自治，要求停止内战、一致对外，一二·九运动迅速席卷全国。十二月二十二日，红二、六军团在湖南绥宁瓦屋塘、鸡公坡与国民党军激战，红五师师长贺炳炎右臂重伤，在无麻药条件下截肢。一个在北平，一个在湘西南，抗日救亡的呼声和红军的牺牲，汇到一起。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "december-9th-movement-1935-12",
+                "zoom": 7
+              },
+              {
+                "atMs": 11000,
+                "eventId": "wawutang-battle-1935-12",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s23c-yunjian.m4a",
+          "pauseAfterMs": 900
         }
       ]
     },
@@ -2185,6 +2500,35 @@
           }
         },
         {
+          "id": "s48b",
+          "eventIds": [
+            "gaofuyuan-luochuan-1936-01",
+            "yanan-meeting-1936-04"
+          ],
+          "atlasTime": "1936-04-09",
+          "text": {
+            "zh": "一九三五年十月，东北军团长高福源在榆林桥被俘。红军为他治伤，送他进瓦窑堡学习。一九三六年一月，高福源回到洛川，见到王以哲和张学良，转达红军停止内战、共同抗日的主张。四月九日，周恩来与张学良在延安一座教堂秘密会谈，双方就停止内战、组织国防政府和抗日联军达成共识。西北抗日民族统一战线，由此打开缺口。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "gaofuyuan-luochuan-1936-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 11000,
+                "eventId": "yanan-meeting-1936-04",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s48b-yunjian.m4a",
+          "pauseAfterMs": 900
+        },
+        {
           "id": "s49",
           "eventIds": [
             "shigu-1936-04"
@@ -2303,6 +2647,29 @@
             "startDate": "1936-07-02",
             "endDate": "1936-07-05"
           }
+        },
+        {
+          "id": "s51b",
+          "eventIds": [
+            "liangguang-incident-1936-06"
+          ],
+          "atlasTime": "1936-07-02",
+          "text": {
+            "zh": "一九三六年六月一日，广东陈济棠联合广西李宗仁、白崇禧，以北上抗日为名通电反蒋，两广事变爆发。蒋介石调兵堵截、分化粤军，七月陈济棠下野，九月蒋桂妥协，事变和平收场。两广事变虽然失败，却让蒋介石的攘外必先安内政策更加不得人心，也为此后的西安事变埋下伏笔。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "liangguang-incident-1936-06",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s51b-yunjian.m4a",
+          "pauseAfterMs": 900
         }
       ]
     },
@@ -2522,6 +2889,55 @@
           },
           "audio": "audio/s24b-yunjian.m4a",
           "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "ch9",
+      "title": {
+        "zh": "九、1936 冬—1937 初：会师之后"
+      },
+      "segments": [
+        {
+          "id": "s57a",
+          "eventIds": [
+            "west-road-army-1936-11",
+            "kmt-qinghai-block-west-road-1936-11",
+            "shanchengbao-battle-1936-11",
+            "xian-incident-1936-12"
+          ],
+          "atlasTime": "1936-12-12",
+          "text": {
+            "zh": "一九三六年十月，三大主力会师后，蒋介石调集胡宗南部继续进攻。十一月十一日，渡黄河的红四方面军部队组成西路军，向河西走廊西进；十一月十七日至二十二日，红军三大主力在山城堡歼灭胡宗南部一个多旅。十二月十二日，张学良、杨虎城在西安发动兵谏，扣留蒋介石，西安事变爆发。会师不是终点，长征的尾声，直接通向抗日民族统一战线。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "west-road-army-1936-11",
+                "zoom": 7
+              },
+              {
+                "atMs": 7000,
+                "eventId": "kmt-qinghai-block-west-road-1936-11",
+                "zoom": 7
+              },
+              {
+                "atMs": 13000,
+                "eventId": "shanchengbao-battle-1936-11",
+                "zoom": 7
+              },
+              {
+                "atMs": 20000,
+                "eventId": "xian-incident-1936-12",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s57a-yunjian.m4a",
+          "pauseAfterMs": 900
         }
       ]
     }
