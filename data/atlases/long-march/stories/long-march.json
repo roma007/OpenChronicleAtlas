@@ -2895,20 +2895,22 @@
     {
       "id": "ch9",
       "title": {
-        "zh": "九、1936 冬—1937 初：会师之后"
+        "zh": "九、1936 冬—1937 春：会师之后",
+        "en": "IX. Winter 1936 – Spring 1937: After the Link-up"
       },
       "segments": [
         {
           "id": "s57a",
           "eventIds": [
-            "west-road-army-1936-11",
-            "kmt-qinghai-block-west-road-1936-11",
-            "shanchengbao-battle-1936-11",
-            "xian-incident-1936-12"
+            "huining-1936-10",
+            "jiangtaibao-1936-10",
+            "hexi-crossing-1936-10",
+            "yitiaoshan-1936-11",
+            "west-road-army-1936-11"
           ],
-          "atlasTime": "1936-12-12",
+          "atlasTime": "1936-11-11",
           "text": {
-            "zh": "一九三六年十月，三大主力会师后，蒋介石调集胡宗南部继续进攻。十一月十一日，渡黄河的红四方面军部队组成西路军，向河西走廊西进；十一月十七日至二十二日，红军三大主力在山城堡歼灭胡宗南部一个多旅。十二月十二日，张学良、杨虎城在西安发动兵谏，扣留蒋介石，西安事变爆发。会师不是终点，长征的尾声，直接通向抗日民族统一战线。"
+            "zh": "一九三六年十月，三大主力在会宁、将台堡会师后，中共中央决定执行宁夏战役计划。十月二十四日夜，红四方面军第三十军在靖远虎豹口强渡黄河；到三十日，第九军、第五军和方面军总部相继过河，共两万一千八百余人。十一月十一日，过河部队奉命组成西路军，陈昌浩任军政委员会主席，徐向前任总指挥，向河西走廊西进。先头部队在景泰一条山与马步芳、马步青部激战三昼夜，歼敌一千余人，打开了西进通道。"
           },
           "camera": {
             "mode": "event",
@@ -2916,28 +2918,193 @@
             "cues": [
               {
                 "atMs": 0,
+                "eventId": "huining-1936-10",
+                "zoom": 7
+              },
+              {
+                "atMs": 4500,
+                "eventId": "jiangtaibao-1936-10",
+                "zoom": 7
+              },
+              {
+                "atMs": 8747,
+                "eventId": "hexi-crossing-1936-10",
+                "zoom": 7
+              },
+              {
+                "atMs": 23126,
                 "eventId": "west-road-army-1936-11",
                 "zoom": 7
               },
               {
-                "atMs": 7000,
-                "eventId": "kmt-qinghai-block-west-road-1936-11",
-                "zoom": 7
-              },
-              {
-                "atMs": 13000,
-                "eventId": "shanchengbao-battle-1936-11",
-                "zoom": 7
-              },
-              {
-                "atMs": 20000,
-                "eventId": "xian-incident-1936-12",
+                "atMs": 33954,
+                "eventId": "yitiaoshan-1936-11",
                 "zoom": 7
               }
             ]
           },
           "audio": "audio/s57a-yunjian.m4a",
+          "pauseAfterMs": 900,
+          "routeAnimation": {
+            "entityId": "xi-lu-jun",
+            "startDate": "1936-10-24",
+            "endDate": "1936-11-11"
+          }
+        },
+        {
+          "id": "s57b",
+          "eventIds": [
+            "gulang-1936-11",
+            "kmt-qinghai-block-west-road-1936-11",
+            "shanchengbao-battle-1936-11",
+            "yongchang-shandan-1936-11"
+          ],
+          "atlasTime": "1936-11-22",
+          "text": {
+            "zh": "河西走廊是马步芳、马步青的地盘。十一月十一日至十八日，红九军在古浪与马家军血战，干柴洼、横梁山、古浪城三战，毙伤敌两千余人，自身伤亡两千四百余人，排以上干部损失严重，有“古浪三战，九军折半”之说。与此同时，河东的红军三大主力在山城堡歼灭胡宗南部一个多旅，这是长征最后一战，迫使国民党军停止对陕甘苏区的进攻。西路军则在永昌、山丹建立临时根据地，苦战四十天，歼敌六千余人，自身减员到一万五千人。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kmt-qinghai-block-west-road-1936-11",
+                "zoom": 7
+              },
+              {
+                "atMs": 4204,
+                "eventId": "gulang-1936-11",
+                "zoom": 7
+              },
+              {
+                "atMs": 22288,
+                "eventId": "shanchengbao-battle-1936-11",
+                "zoom": 7
+              },
+              {
+                "atMs": 35052,
+                "eventId": "yongchang-shandan-1936-11",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s57b-yunjian.m4a",
+          "pauseAfterMs": 900,
+          "routeAnimation": {
+            "entityId": "xi-lu-jun",
+            "startDate": "1936-11-11",
+            "endDate": "1936-11-18"
+          }
+        },
+        {
+          "id": "s57c",
+          "eventIds": [
+            "xian-incident-1936-12"
+          ],
+          "atlasTime": "1936-12-12",
+          "text": {
+            "zh": "一九三六年十二月十二日凌晨，张学良、杨虎城在西安发动兵谏。东北军包围临潼华清池，扣留蒋介石；第十七路军控制西安城。张、杨通电全国，提出停止内战、共同抗日等八项主张。中共中央派周恩来、叶剑英赴西安调停，主张和平解决。十二月二十四日，蒋介石接受停止内战、联共抗日等条件，二十五日获释。西安事变和平解决，成为时局转换的枢纽。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xian-incident-1936-12",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s57c-yunjian.m4a",
           "pauseAfterMs": 900
+        },
+        {
+          "id": "s57d",
+          "eventIds": [
+            "gaotai-1937-01",
+            "xidongbao-1937-01",
+            "longqu-meeting-1937-01",
+            "nijia-yingzi-1937-01"
+          ],
+          "atlasTime": "1937-01-31",
+          "text": {
+            "zh": "一九三七年一月一日，红五军攻占高台。一月十二日，马家军重兵包围，红军苦战九昼夜，二十日高台失守，军长董振堂、政治部主任杨克明等两千余人牺牲。一月二十七日，红三十军在西洞堡、龙首堡全歼马步芳青海宪兵团，毙敌八百余人，这是西路军进入河西后最大的一次胜利。第二天，军政委员会在龙渠开会，决定重返倪家营子。一月三十一日起，西路军在倪家营子的四十三个堡寨与马家军血战四十昼夜，歼敌近万人，自身伤亡严重，二月二十七日被迫突围。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 4640,
+                "eventId": "gaotai-1937-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 16886,
+                "eventId": "xidongbao-1937-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 29432,
+                "eventId": "longqu-meeting-1937-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 35161,
+                "eventId": "nijia-yingzi-1937-01",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s57d-yunjian.m4a",
+          "pauseAfterMs": 900,
+          "routeAnimation": {
+            "entityId": "xi-lu-jun",
+            "startDate": "1937-01-01",
+            "endDate": "1937-01-31"
+          }
+        },
+        {
+          "id": "s57e",
+          "eventIds": [
+            "liyuankou-1937-03",
+            "shiwo-meeting-1937-03",
+            "xingxingxia-1937-04"
+          ],
+          "atlasTime": "1937-04-30",
+          "text": {
+            "zh": "一九三七年三月十二日，西路军在临泽梨园口与马家军激战，红九军余部和妇女独立团一部几乎全部牺牲，掩护主力进入祁连山。三月十四日，军政委员会在肃南石窝山召开紧急会议，决定徐向前、陈昌浩回陕北汇报，余部编为左、右、机动三个支队，李先念率左支队向新疆方向转战。四月底，左支队四百余人到达甘新交界的星星峡，陈云、滕代远前来接应；五月七日到达乌鲁木齐，整编为“新兵营”。西路军两万一千八百余人，最后走到星星峡的只有四百余人。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 6,
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liyuankou-1937-03",
+                "zoom": 6
+              },
+              {
+                "atMs": 13002,
+                "eventId": "shiwo-meeting-1937-03",
+                "zoom": 6
+              },
+              {
+                "atMs": 28834,
+                "eventId": "xingxingxia-1937-04",
+                "zoom": 6
+              }
+            ]
+          },
+          "audio": "audio/s57e-yunjian.m4a",
+          "pauseAfterMs": 900,
+          "routeAnimation": {
+            "entityId": "xi-lu-jun",
+            "startDate": "1937-03-12",
+            "endDate": "1937-05-07"
+          }
         }
       ]
     }
