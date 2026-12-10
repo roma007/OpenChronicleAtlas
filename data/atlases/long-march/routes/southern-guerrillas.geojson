@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [115.6, 25.78],
+          [114.9, 25.55],
+          [114.7, 25.41],
+          [114.1, 25.3],
+          [113.35, 25.13],
+          [112.56, 25.28]
+        ]
+      },
+      "properties": {
+        "entityId": "gongchu-column",
+        "startDate": "1935-02-28",
+        "endDate": "1935-03-15",
+        "order": 1,
+        "segmentType": "advance",
+        "name": {
+          "zh": "禾丰—油山—湘南（龚楚部突围）",
+          "en": "Hefeng–Youshan–Southern Hunan (Gong Chu column breakout)"
+        },
+        "description": {
+          "zh": "1935 年 2 月，中央军区参谋长龚楚、红 24 师 71 团政委石友生率 9 个连约 1200 人，从于都突围，经信丰油山、粤北转至湘南，收容湘江战役中失散的红 34 师人员；3 月中旬到达郴县、临武一带。路线为示意。",
+          "en": "In February 1935 Gong Chu, chief of staff of the Central Military Area, and Shi Yousheng, commissar of the 71st Regiment, led nine companies (about 1,200 men) out of Yudu, moved via Youshan in Xinfeng and northern Guangdong to southern Hunan to rally survivors of the 34th Division from the Xiang River battle, and reached the Chenzhou–Linwu area in mid-March. Route is schematic."
+        },
+        "label": {
+          "zh": "龚楚部",
+          "en": "Gong Chu column"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.7, 25.41],
+          [114.4, 25.45],
+          [114.16, 25.53],
+          [114.1, 25.3]
+        ]
+      },
+      "properties": {
+        "entityId": "ganyuebian-guerrillas",
+        "startDate": "1935-04-01",
+        "endDate": "1936-10-22",
+        "order": 1,
+        "segmentType": "other",
+        "name": {
+          "zh": "赣粤边游击区（油山—长岭—北山）",
+          "en": "Gan-Yue Border Guerrilla Area (Youshan–Changling–Beishan)"
+        },
+        "description": {
+          "zh": "1935 年 4 月油山会师后，项英、陈毅以油山、北山为中心，将赣粤边划分为油山、北山、信康赣、信南、上（犹）崇（义）五个游击区，坚持三年游击战争。本线为活动范围示意。",
+          "en": "After the Youshan link-up in April 1935, Xiang Ying and Chen Yi centred the Jiangxi-Guangdong border base on Youshan and Beishan and divided it into five guerrilla zones: Youshan, Beishan, Xinkanggan, Xinnan and Shangyou-Chongyi. This line is an area-of-operations sketch."
+        },
+        "label": {
+          "zh": "赣粤边游击队",
+          "en": "Gan-Yue guerrillas"
+        },
+        "extensions": {
+          "precision": "schematic",
+          "area": true
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [116.7, 24.75],
+          [116.55, 24.95],
+          [116.42, 25.05],
+          [117.02, 25.08]
+        ]
+      },
+      "properties": {
+        "entityId": "minxi-guerrillas",
+        "startDate": "1935-04-01",
+        "endDate": "1936-10-22",
+        "order": 1,
+        "segmentType": "other",
+        "name": {
+          "zh": "闽西游击区（永定—上杭—龙岩）",
+          "en": "Western Fujian Guerrilla Area (Yongding–Shanghang–Longyan)"
+        },
+        "description": {
+          "zh": "1935 年 4 月赤寨会议成立闽西南军政委员会后，张鼎丞、邓子恢、谭震林在永定、上杭、龙岩一带坚持游击战争。本线为活动范围示意。",
+          "en": "After the Chizhai meeting established the Southwest Fujian Military-Government Committee in April 1935, Zhang Dingcheng, Deng Zihui and Tan Zhenlin held out around Yongding, Shanghang and Longyan. This line is an area-of-operations sketch."
+        },
+        "label": {
+          "zh": "闽西游击队",
+          "en": "Western Fujian guerrillas"
+        },
+        "extensions": {
+          "precision": "schematic",
+          "area": true
+        }
+      }
+    }
+  ]
+}
