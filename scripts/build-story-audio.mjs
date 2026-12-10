@@ -31,6 +31,14 @@ const pitch = process.env.STORY_PITCH ?? '-2Hz';
 const edgeBin = process.env.EDGE_TTS_BIN ?? 'edge-tts';
 const sayVoice = process.env.STORY_SAY_VOICE ?? 'Tingting';
 const sayRate = process.env.STORY_SAY_RATE ?? '165';
+// 只重录指定段（逗号分隔），避免全量重生成导致无关音频抖动。
+const only = process.env.STORY_ONLY
+  ? new Set(
+      process.env.STORY_ONLY.split(',')
+        .map((id) => id.trim())
+        .filter(Boolean),
+    )
+  : null;
 
 const story = JSON.parse(fs.readFileSync(storyPath, 'utf8'));
 const atlasDir = path.dirname(path.dirname(path.resolve(storyPath)));
@@ -38,6 +46,7 @@ const atlasDir = path.dirname(path.dirname(path.resolve(storyPath)));
 let count = 0;
 for (const chapter of story.chapters ?? []) {
   for (const segment of chapter.segments ?? []) {
+    if (only && !only.has(segment.id)) continue;
     const text = segment.text?.zh;
     if (!text) {
       console.warn(`⚠️  ${segment.id} 缺少中文文本，跳过`);
