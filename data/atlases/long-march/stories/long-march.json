@@ -329,6 +329,76 @@
           "pauseAfterMs": 900
         },
         {
+          "id": "s00f",
+          "eventIds": [
+            "wenfang-battle-1934-09",
+            "songmaoling-battle-1934-09",
+            "shicheng-blocking-1934-09",
+            "xingguo-defense-1934-08"
+          ],
+          "atlasTime": "1934-09-30",
+          "text": {
+            "zh": "庐山会议之后，国民党军从四面压上来。九月一日夜，红一军团、红九军团和红二十四师在连城温坊设伏，两天之内打垮李延年纵队十个团，歼敌四千余人，这是第五次反“围剿”以来最大的一次胜仗。可这一仗救不了全局。九月二十三日，国民党军三个师在飞机大炮掩护下猛攻松毛岭，红九军团、红二十四师和闽西地方武装守了七天七夜，伤亡两千二百多人，二十九日撤出阵地。三十日，红九军团在长汀钟屋村观寿公祠前誓师，告别苏区，成为最早出发长征的中央红军部队。北线，红三军团和少共国际师在石城阻击，十月六日石城失守；西线，陈毅率部在兴国老营盘死守，八月二十八日身负重伤，十月十四日兴国失守。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "wenfang-battle-1934-09",
+                "zoom": 8
+              },
+              {
+                "atMs": 22916,
+                "eventId": "songmaoling-battle-1934-09",
+                "zoom": 8
+              },
+              {
+                "atMs": 48688,
+                "eventId": "shicheng-blocking-1934-09",
+                "zoom": 7
+              },
+              {
+                "atMs": 54800,
+                "eventId": "xingguo-defense-1934-08",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s00f-yunjian.m4a",
+          "pauseAfterMs": 900
+        },
+        {
+          "id": "s00g",
+          "eventIds": [
+            "red-8-army-corps-1934-09",
+            "luotang-negotiation-1934-10"
+          ],
+          "atlasTime": "1934-10-05",
+          "text": {
+            "zh": "为了突围，红军也在悄悄准备。九月二十一日，中革军委在兴国古龙冈把红二十一师和红二十三师合编为红八军团，周昆任军团长，黄甦任政委，全军团八千人，多是新兵。更关键的是南线。十月初，潘汉年、何长工带着朱德的亲笔信，赶到寻乌罗塘，同粤军陈济棠部秘密谈判。谈了三天三夜，双方达成就地停战、解除封锁、互通情报、相互通商和必要时相互借道五项协议。南天王要保广东，红军要借一条西进的路。蒋介石的第一道封锁线，就这样被从内部撬开了一道口子。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "red-8-army-corps-1934-09",
+                "zoom": 8
+              },
+              {
+                "atMs": 20457,
+                "eventId": "luotang-negotiation-1934-10",
+                "zoom": 8
+              }
+            ]
+          },
+          "audio": "audio/s00g-yunjian.m4a",
+          "pauseAfterMs": 900
+        },
+        {
           "id": "s02",
           "eventIds": [
             "ruijin-1934-10",
