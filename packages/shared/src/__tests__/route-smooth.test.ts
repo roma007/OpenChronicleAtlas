@@ -84,4 +84,11 @@ describe('route smoothing', () => {
     const geometry = buildRouteDisplayGeometry(feature, 'strong');
     expect(geometry.coordinates).toBe(feature.geometry.coordinates);
   });
+
+  it('defaults to strong', () => {
+    const feature = route(line);
+    expect(buildRouteDisplayGeometry(feature).coordinates).toEqual(
+      buildRouteDisplayGeometry(feature, 'strong').coordinates,
+    );
+  });
 });
