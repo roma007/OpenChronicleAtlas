@@ -101,6 +101,15 @@ CREATE INDEX IF NOT EXISTS apple_transactions_user
 CREATE INDEX IF NOT EXISTS apple_transactions_original
   ON apple_transactions(original_transaction_id);
 
+-- App Store Server Notifications V2 幂等记录
+CREATE TABLE IF NOT EXISTS apple_notifications (
+  uuid TEXT PRIMARY KEY,
+  type TEXT NOT NULL,
+  subtype TEXT,
+  original_transaction_id TEXT,
+  received_at TEXT NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS huawei_transactions (
   id TEXT PRIMARY KEY,
   user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
@@ -477,6 +486,59 @@ export function applyHuaweiPurchase(params: {
   }
 
   return { duplicate: false, membership: getMembershipSnapshot(params.userId) };
+}
+
+/** 通知幂等：同一个 notificationUUID 只处理一次。 */
+export function hasAppleNotification(uuid: string): boolean {
+  const row = openDatabase()
+    .prepare('SELECT uuid FROM apple_notifications WHERE uuid = ?')
+    .get(uuid) as { uuid: string } | undefined;
+  return Boolean(row);
+}
+
+export function recordAppleNotification(params: {
+  uuid: string;
+  type: string;
+  subtype: string | null;
+  originalTransactionId: string | null;
+}): void {
+  openDatabase()
+    .prepare(
+      `INSERT OR IGNORE INTO apple_notifications
+         (uuid, type, subtype, original_transaction_id, received_at)
+       VALUES (?, ?, ?, ?, ?)`,
+    )
+    .run(
+      params.uuid,
+      params.type,
+      params.subtype,
+      params.originalTransactionId,
+      new Date().toISOString(),
+    );
+}
+
+/** 通过原始交易号反查用户（用于没有 appAccountToken 的通知）。 */
+export function findUserIdByOriginalTransaction(originalTransactionId: string): string | null {
+  const row = openDatabase()
+    .prepare(
+      'SELECT user_id FROM apple_transactions WHERE original_transaction_id = ? ORDER BY created_at DESC LIMIT 1',
+    )
+    .get(originalTransactionId) as { user_id: string } | undefined;
+  return row?.user_id ?? null;
+}
+
+/** 把某条订阅标为 expired / revoked（退款、过期、撤销时用）。 */
+export function updateStoreMembershipStatus(
+  userId: string,
+  source: string,
+  externalId: string,
+  status: 'expired' | 'revoked',
+): void {
+  openDatabase()
+    .prepare(
+      `UPDATE memberships SET status = ? WHERE user_id = ? AND source = ? AND external_id = ?`,
+    )
+    .run(status, userId, source, externalId);
 }
 
 export function createSession(

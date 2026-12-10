@@ -71,6 +71,22 @@
 - 史料核对与判定依据：`docs/research/2026-12-08-P4b明清与唐宋八大家清零.md`；
 - 纯数据改动，代码版本保持 `1.0.328`。
 
+## [v1.0.344] 2026-12-10 · App Store Server Notifications V2
+
+### Added
+- `POST /api/v1/iap/apple/notifications`：接收 Apple V2 通知
+  - `SUBSCRIBED` / `DID_RENEW` / `OFFER_REDEEMED` / `RENEWAL_EXTENDED` → 按新到期日续会员
+  - `DID_CHANGE_RENEWAL_STATUS` → 同步自动续费开关
+  - `EXPIRED` / `GRACE_PERIOD_EXPIRED` → 标记 expired
+  - `REFUND` / `REVOKE` → 标记 revoked
+  - `notificationUUID` 幂等（`apple_notifications` 表），重复推送只处理一次
+- 通知验签复用 `SignedDataVerifier`（Sandbox → Production），
+  用 `originalTransactionId` 反查用户，兜底 `appAccountToken`
+- Android release APK 产物（193MB 通用包，与 AAB 同签名）
+
+### Why
+- 之前只有客户端上报交易才更新会员，自动续费/退款/取消不打开 App 就不生效
+
 ## [v1.0.343] 2026-12-10 · Android 正式签名与 R8 规则，release AAB 构建通过
 
 ### Added
