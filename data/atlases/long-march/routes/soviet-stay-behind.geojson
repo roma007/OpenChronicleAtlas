@@ -1,0 +1,308 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [116.027, 25.886],
+          [115.786, 25.6],
+          [115.411, 25.952],
+          [116.01, 26.47],
+          [116.027, 25.886]
+        ]
+      },
+      "properties": {
+        "entityId": "soviet-stay-behind",
+        "startDate": "1934-10-22",
+        "endDate": "1935-02-17",
+        "order": 1,
+        "segmentType": "other",
+        "name": {
+          "zh": "中央苏区“三角地区”活动范围",
+          "en": "Central Soviet “Triangle” Area of Operations"
+        },
+        "description": {
+          "zh": "1934 年 10 月至 1935 年 2 月，留守红军收缩至瑞金、会昌、于都、宁都四县交界的“三角地区”。本线为活动范围示意，不是一次行军。",
+          "en": "From October 1934 to February 1935 the left-behind Red Army contracted into the “Triangle” where Ruijin, Huichang, Yudu and Ningdu meet. This is an area-of-operations sketch, not a single march."
+        },
+        "label": {
+          "zh": "中央苏区留守红军",
+          "en": "Left-behind Red Army"
+        },
+        "extensions": {
+          "precision": "schematic",
+          "area": true
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [116.027, 25.886],
+          [115.9, 25.8],
+          [115.78, 25.68]
+        ]
+      },
+      "properties": {
+        "entityId": "soviet-stay-behind",
+        "startDate": "1934-11-21",
+        "endDate": "1934-11-22",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "瑞金—谢坊（红 24 师伏击）",
+          "en": "Ruijin–Xiefang (24th Division ambush)"
+        },
+        "description": {
+          "zh": "1934 年 11 月 21 日红 24 师进至谢坊设伏，22 日伏击国民党东路第三师。路线为示意。",
+          "en": "On 21 November 1934 the 24th Division moved into ambush at Xiefang and attacked the KMT Eastern Route Third Division on 22 November. Route is schematic."
+        },
+        "label": {
+          "zh": "红 24 师",
+          "en": "24th Division"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [116.027, 25.886],
+          [116.1, 25.78],
+          [116.2, 25.55]
+        ]
+      },
+      "properties": {
+        "entityId": "soviet-stay-behind",
+        "startDate": "1935-02-11",
+        "endDate": "1935-02-24",
+        "order": 3,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "瑞金—长汀水口（瞿秋白、何叔衡化装转移）",
+          "en": "Ruijin–Shuikou, Changting (Qu Qiubai and He Shuheng’s disguised transfer)"
+        },
+        "description": {
+          "zh": "1935 年 2 月中旬，瞿秋白、何叔衡、邓子恢、张亮等化装成商人及眷属，从瑞金向闽西转移；24 日在长汀水口小迳被保安团包围。路线为示意。",
+          "en": "In mid-February 1935 Qu Qiubai, He Shuheng, Deng Zihui, Zhang Liang and others disguised themselves as merchants and families and moved from Ruijin toward western Fujian; on 24 February they were surrounded by security regiments at Xiaojing, Shuikou, Changting. Route is schematic."
+        },
+        "label": {
+          "zh": "瞿秋白、何叔衡",
+          "en": "Qu Qiubai, He Shuheng"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [115.6, 25.78],
+          [115.58, 25.58],
+          [115.55, 25.36]
+        ]
+      },
+      "properties": {
+        "entityId": "soviet-stay-behind",
+        "startDate": "1935-02-28",
+        "endDate": "1935-03-10",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "禾丰—天门嶂（项英、陈毅、贺昌一路）",
+          "en": "Hefeng–Tianmenzhang (Xiang Ying, Chen Yi and He Chang column)"
+        },
+        "description": {
+          "zh": "1935 年 2 月底，项英、陈毅、贺昌率中央分局机关和红 24 师 70 团等最后一路从于都禾丰出发，3 月 10 日在会昌天门嶂、归庄遭敌包围。路线为示意。",
+          "en": "In late February 1935 Xiang Ying, Chen Yi and He Chang led the last column — the Central Bureau, the 70th Regiment and others — out of Hefeng, Yudu; on 10 March they were surrounded at Tianmenzhang and Guizhuang, Huichang. Route is schematic."
+        },
+        "label": {
+          "zh": "项英、陈毅、贺昌",
+          "en": "Xiang Ying, Chen Yi, He Chang"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [115.6, 25.78],
+          [115.9, 25.9],
+          [116.15, 25.95],
+          [116.35, 25.7],
+          [116.55, 25.2],
+          [116.7, 24.75]
+        ]
+      },
+      "properties": {
+        "entityId": "soviet-stay-behind",
+        "startDate": "1935-02-28",
+        "endDate": "1935-03-31",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "禾丰—四都—永定（陈潭秋、谭震林一路）",
+          "en": "Hefeng–Sidu–Yongding (Chen Tanqiu and Tan Zhenlin column)"
+        },
+        "description": {
+          "zh": "1935 年 2 月底，陈潭秋、谭震林率红 24 师一部从于都突围，经长汀四都、河田等地转战，3 月底到达永定与张鼎丞部会合。路线为示意。",
+          "en": "In late February 1935 Chen Tanqiu and Tan Zhenlin led part of the 24th Division out of Yudu, moved through Sidu and Hetian in Changting, and reached Yongding at the end of March to join Zhang Dingcheng. Route is schematic."
+        },
+        "label": {
+          "zh": "陈潭秋、谭震林",
+          "en": "Chen Tanqiu, Tan Zhenlin"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [115.6, 25.78],
+          [115.45, 25.55],
+          [115.3, 25.28]
+        ]
+      },
+      "properties": {
+        "entityId": "soviet-stay-behind",
+        "startDate": "1935-02-28",
+        "endDate": "1935-03-04",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "禾丰—唐村（赣南省机关、独立六团一路）",
+          "en": "Hefeng–Tangcun (Gannan provincial organs and 6th Independent Regiment column)"
+        },
+        "description": {
+          "zh": "1935 年 2 月底，蔡会文、阮啸仙、刘伯坚率赣南省机关和独立六团从于都南部突围，3 月 4 日刘伯坚在信丰唐村负伤被俘。路线为示意。",
+          "en": "In late February 1935 Cai Huiwen, Ruan Xiaoxian and Liu Bojian led the Gannan provincial organs and the 6th Independent Regiment out of southern Yudu; on 4 March Liu Bojian was wounded and captured at Tangcun, Xinfeng. Route is schematic."
+        },
+        "label": {
+          "zh": "赣南省机关",
+          "en": "Gannan organs"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [115.6, 25.78],
+          [115.5, 25.45],
+          [115.39, 25.14]
+        ]
+      },
+      "properties": {
+        "entityId": "soviet-stay-behind",
+        "startDate": "1935-02-28",
+        "endDate": "1935-03-10",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "禾丰—安远（张凯、独立三团一路）",
+          "en": "Hefeng–Anyuan (Zhang Kai and 3rd Independent Regiment column)"
+        },
+        "description": {
+          "zh": "1935 年 2 月下旬，独立第三团团长徐鸿、政委张凯率部从于都南部突围，3 月上旬末张凯率 100 余人到达安远、寻乌南部。路线为示意。",
+          "en": "In late February 1935 the 3rd Independent Regiment under Xu Hong and Zhang Kai broke out of southern Yudu; by early March Zhang Kai reached southern Anyuan and Xunwu with about 100 men. Route is schematic."
+        },
+        "label": {
+          "zh": "张凯、独立三团",
+          "en": "Zhang Kai, 3rd Independent Regiment"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [115.3, 25.28],
+          [115.0, 25.35],
+          [114.7, 25.41]
+        ]
+      },
+      "properties": {
+        "entityId": "soviet-stay-behind",
+        "startDate": "1935-03-04",
+        "endDate": "1935-04-05",
+        "order": 8,
+        "segmentType": "advance",
+        "name": {
+          "zh": "唐村—油山（赣南省机关余部）",
+          "en": "Tangcun–Youshan (remnants of the Gannan organs)"
+        },
+        "description": {
+          "zh": "1935 年 3 月上旬赣南省机关和独立六团在信丰、安远边界被打散，余部约 300 人辗转于 4 月上旬到达油山。路线为示意。",
+          "en": "In early March 1935 the Gannan organs and 6th Independent Regiment were scattered along the Xinfeng–Anyuan border; about 300 survivors reached Youshan in early April. Route is schematic."
+        },
+        "label": {
+          "zh": "赣南省机关余部",
+          "en": "Gannan remnants"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [115.55, 25.36],
+          [115.15, 25.4],
+          [114.7, 25.41]
+        ]
+      },
+      "properties": {
+        "entityId": "soviet-stay-behind",
+        "startDate": "1935-03-10",
+        "endDate": "1935-04-05",
+        "order": 9,
+        "segmentType": "advance",
+        "name": {
+          "zh": "天门嶂—油山（项英、陈毅突围）",
+          "en": "Tianmenzhang–Youshan (Xiang Ying and Chen Yi break out)"
+        },
+        "description": {
+          "zh": "1935 年 3 月 10 日天门嶂战斗后，项英、陈毅率余部折向赣粤边，3 月底至 4 月初到达信丰油山。路线为示意。",
+          "en": "After the Tianmenzhang battle on 10 March 1935, Xiang Ying and Chen Yi turned toward the Jiangxi-Guangdong border and reached Youshan, Xinfeng, in late March–early April. Route is schematic."
+        },
+        "label": {
+          "zh": "项英、陈毅",
+          "en": "Xiang Ying, Chen Yi"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    }
+  ]
+}
