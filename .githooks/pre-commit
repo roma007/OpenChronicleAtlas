@@ -113,6 +113,8 @@ pnpm -s check:versions
 changed_atlases="$(git diff --cached --name-only | sed -n 's#^data/atlases/\([^/]*\)/routes/.*#\1#p' | sort -u)"
 if [ -n "$changed_atlases" ]; then
   for atlas in $changed_atlases; do
+    # 专题被整体删除时跳过（例如 2026-12-10 西路军并入长征）
+    [ -f "data/atlases/$atlas/manifest.json" ] || continue
     pnpm -s check:heads --atlas "$atlas"
     # 全部专题已清零（P4 完成），时间错位硬门槛，防止回归；例外须登记 route-time.allow.json。
     pnpm -s check:route-time --atlas "$atlas" --fail --days 15
