@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [116.33, 26.84],
+          [116.28, 26.55],
+          [116.34, 26.33]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1934-04-10",
+        "endDate": "1934-04-28",
+        "order": 200,
+        "segmentType": "defense",
+        "name": {
+          "zh": "广昌保卫战防御线（广昌—驿前—石城）",
+          "en": "Guangchang Defence Line (Guangchang–Yiqian–Shicheng)"
+        },
+        "description": {
+          "zh": "1934 年 4 月 10 日至 28 日，红一、红三、红五、红九军团等部在广昌县城以北旴江两岸构筑阵地，与国民党军进行阵地战；4 月 28 日广昌失守，红军退向广昌以南。路线为示意。",
+          "en": "From 10 to 28 April 1934 the First, Third, Fifth and Ninth Army Corps and others held positions along the Xu River north of Guangchang against the KMT army; Guangchang fell on 28 April and the Red Army withdrew south. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    }
+  ]
+}
