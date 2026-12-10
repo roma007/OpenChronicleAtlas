@@ -26,6 +26,7 @@ import {
 } from './db.js';
 import { applePlanForProduct, isoFromAppleMs, verifyAppleTransaction } from './apple.js';
 import { verifyAppleIdentityToken } from './apple-auth.js';
+import { handleAppleNotification, verifyAppleNotification } from './apple-notifications.js';
 import { exchangeAppleWebCode } from './apple-web.js';
 import { verifyHuaweiAccessToken } from './huawei-auth.js';
 import { verifyHuaweiPurchase } from './huawei.js';
@@ -325,6 +326,16 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
     if (!session) return;
     deleteUserAccount(session.user.id);
     json(res, 200, { deleted: true });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/iap/apple/notifications') {
+    // App Store Server Notifications V2：Apple 主动推送续费/退款/取消
+    const body = await readJson(req);
+    const signedPayload = stringField(body, 'signedPayload');
+    const notification = await verifyAppleNotification(signedPayload);
+    const result = await handleAppleNotification(notification);
+    json(res, 200, { ok: true, handled: result.handled });
     return;
   }
 

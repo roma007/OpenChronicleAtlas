@@ -21,7 +21,7 @@ function loadRootCertificates(): Buffer[] {
 
 let verifiers: SignedDataVerifier[] | null = null;
 
-function getVerifiers(): SignedDataVerifier[] {
+export function getVerifiers(): SignedDataVerifier[] {
   if (verifiers) return verifiers;
   const roots = loadRootCertificates();
   verifiers = [
