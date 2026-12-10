@@ -1,3 +1,21 @@
+## [v1.0.345] 2026-12-10 · Apple 冷启动同步 + 华为退款回收通知
+
+### Added
+- `apps/mobile/components/membership/ApplePurchaseSync.tsx`
+  - App 冷启动（iOS、已登录、会员功能开启）静默 `restorePurchases` + 上报验签
+  - 之前只有打开会员页才同步，自动续费在用户不进会员页时会漏
+  - 失败静默，不阻塞启动；复用 `restoreApplePurchases()`（内部已 initConnection，不抢 useIAP 连接）
+- `services/atlas-api`
+  - `POST /api/v1/iap/huawei/notifications?token=<secret>`：华为订单/订阅关键事件通知
+  - **只允许降级**：仅把会员标 revoked，永不发放；`purchaseState !== 0` 视为退款/撤销
+  - `revokeHuaweiOrder(orderId)` 按订单号收回会员
+  - 共享密钥 `HUAWEI_NOTIFY_SECRET` 校验（华为签名的拼接顺序未公开且无真实样本，
+    先用密钥 + 单向降级兜底，拿到真实 `sign` 后再补验签）
+
+### Verified（本地）
+- 错误密钥 → 401；正确密钥 + `purchaseState:0` → 200 `handled:false`（忽略）
+- 正确密钥 + `purchaseState:1`（未记录订单）→ 200 `handled:false`
+
 ## [v1.0.344] 2026-12-10 · 绑定码扩展为「跨设备登录」，网页/桌面支持华为用户
 
 ### Added
