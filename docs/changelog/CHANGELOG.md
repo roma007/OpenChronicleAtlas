@@ -1,3 +1,13 @@
+## [v1.0.346] 2026-12-10 · 关于页显示软件版本与数据版本
+
+### Changed
+- 网页「关于」页：软件版本沿用构建时 `__APP_VERSION__`，新增「数据版本」；
+  进入页面时加载数据索引，显示 `index.json` 的 `dataVersion`，加载失败显示 `—`。
+- 移动端「关于」弹层：软件版本沿用 `app.json` 的 `expo.version`，新增「数据版本」；
+  打开弹层时若尚未加载数据索引则拉取，显示当前 `dataVersion`。
+- i18n 文案调整：`about.version` 改为「软件版本 / Software version」，
+  新增 `about.dataVersion`「数据版本 / Data version」。
+
 ## 2026-12-10 · 数据：红七军团/红十军团（北上抗日先遣队）补入长征专题
 
 ### Added
