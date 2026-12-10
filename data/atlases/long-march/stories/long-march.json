@@ -675,6 +675,41 @@
           "pauseAfterMs": 900
         },
         {
+          "id": "s03a",
+          "eventIds": [
+            "daoxian-political-order-1934-11",
+            "kmt-pursuit-deployment-1934-11",
+            "kmt-xiangjiang-blockade-1934-11"
+          ],
+          "atlasTime": "1934-11-25",
+          "text": {
+            "zh": "十一月二十五日，中央红军刚过潇水，中共中央和红军总政治部就在道县发布政治命令：全军最英勇坚决而不顾一切地行动，粉碎前进道路上的一切抵抗，突破敌人最后的封锁线，全军向湘江前进。当天下午五时，朱德又发布作战命令，全军分四路纵队，向全州、兴安西北的湘江推进。可就在红军动身的时候，国民党军也在收口。二十六日，周浑元部占领道县，从背后压向红军后卫；刘建绪部由黄沙河抵达全州；薛岳部进到零陵、黄沙河一线；桂军第十五军从恭城调回灌阳，在新圩以南展开；第七军集结兴安。南北两路，一头一尾，口袋正在扎紧。李德却依旧坚持原定西渡湘江的计划不变。十一月二十七日，红军先头部队渡过湘江。可这场血战，已经躲不开了。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 7,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "daoxian-political-order-1934-11",
+                "zoom": 7
+              },
+              {
+                "atMs": 28474,
+                "eventId": "kmt-pursuit-deployment-1934-11",
+                "zoom": 6
+              },
+              {
+                "atMs": 60798,
+                "eventId": "kmt-xiangjiang-blockade-1934-11",
+                "zoom": 7
+              }
+            ]
+          },
+          "audio": "audio/s03a-yunjian.m4a",
+          "pauseAfterMs": 900
+        },
+        {
           "id": "s03",
           "eventIds": [
             "xiangjiang-1934-11",
