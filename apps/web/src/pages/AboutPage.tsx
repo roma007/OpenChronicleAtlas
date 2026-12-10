@@ -1,11 +1,19 @@
+import { useEffect } from 'react';
 import { dataUrl } from '../data/client';
 import { Link } from 'react-router-dom';
 import { LanguageToggle } from '../components/layout/LanguageToggle';
 import { useI18n } from '../hooks/useI18n';
+import { useAtlasStore } from '../stores/useAtlasStore';
 import { SITE_ICP, SITE_PSB } from '../config/site';
 
 export function AboutPage() {
   const { t } = useI18n();
+  const dataVersion = useAtlasStore((state) => state.dataVersion);
+  const loadIndex = useAtlasStore((state) => state.loadIndex);
+
+  useEffect(() => {
+    void loadIndex();
+  }, [loadIndex]);
 
   return (
     <div className="min-h-full bg-parchment">
@@ -32,6 +40,10 @@ export function AboutPage() {
             <div className="flex justify-between gap-4">
               <dt className="text-ink-soft/60">{t('about.version')}</dt>
               <dd className="font-medium text-ink">{__APP_VERSION__}</dd>
+            </div>
+            <div className="flex justify-between gap-4">
+              <dt className="shrink-0 text-ink-soft/60">{t('about.dataVersion')}</dt>
+              <dd className="break-all text-right font-medium text-ink">{dataVersion ?? '—'}</dd>
             </div>
             <div className="flex justify-between gap-4">
               <dt className="text-ink-soft/60">{t('about.icp')}</dt>

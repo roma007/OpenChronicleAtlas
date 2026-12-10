@@ -1,8 +1,10 @@
 import * as Linking from 'expo-linking';
+import { useEffect } from 'react';
 import { Modal, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import appJson from '../../../app.json';
 import { useI18n } from '../../hooks/useI18n';
+import { useAtlasStore } from '../../stores/useAtlasStore';
 import { colors, radii, spacing } from '../../theme';
 import { AnimatedPressable } from './AnimatedPressable';
 
@@ -18,6 +20,12 @@ const OFFICIAL_URL = 'https://www.openapp.asia/products/openchronicle-atlas/';
 /** App 内「关于」：版本、AI 生成内容说明与来源入口，应用内可读。 */
 export function AboutModal({ visible, onClose }: Props) {
   const { t } = useI18n();
+  const dataVersion = useAtlasStore((state) => state.dataVersion);
+  const loadIndex = useAtlasStore((state) => state.loadIndex);
+
+  useEffect(() => {
+    if (visible && !dataVersion) void loadIndex();
+  }, [visible, dataVersion, loadIndex]);
 
   return (
     <Modal visible={visible} animationType="slide" onRequestClose={onClose}>
@@ -35,6 +43,11 @@ export function AboutModal({ visible, onClose }: Props) {
           <View style={styles.row}>
             <Text style={styles.label}>{t('about.version')}</Text>
             <Text style={styles.value}>{appJson.expo.version}</Text>
+          </View>
+
+          <View style={styles.row}>
+            <Text style={styles.label}>{t('about.dataVersion')}</Text>
+            <Text style={styles.value}>{dataVersion ?? '—'}</Text>
           </View>
 
           <View style={styles.section}>
@@ -78,8 +91,8 @@ const styles = StyleSheet.create({
   kicker: { fontSize: 11, letterSpacing: 4, color: colors.cinnabar, fontWeight: '600' },
   title: { fontSize: 30, fontWeight: '700', color: colors.ink, marginTop: spacing.sm },
   row: { flexDirection: 'row', justifyContent: 'space-between', gap: spacing.md },
-  label: { fontSize: 13, color: colors.inkSoft, opacity: 0.7 },
-  value: { fontSize: 13, color: colors.ink, fontWeight: '600' },
+  label: { fontSize: 13, color: colors.inkSoft, opacity: 0.7, flexShrink: 0 },
+  value: { fontSize: 13, color: colors.ink, fontWeight: '600', flexShrink: 1, textAlign: 'right' },
   section: { gap: spacing.xs, marginTop: spacing.sm },
   sectionTitle: { fontSize: 16, fontWeight: '700', color: colors.ink },
   paragraph: { fontSize: 14, lineHeight: 23, color: colors.inkSoft },
