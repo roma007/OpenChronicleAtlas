@@ -84,6 +84,20 @@
   用 `originalTransactionId` 反查用户，兜底 `appAccountToken`
 - Android release APK 产物（193MB 通用包，与 AAB 同签名）
 
+### Config（ASC，2026-12-10）
+- App 信息 → App Store 服务器通知：
+  - 生产环境 URL `https://atlas.openapp.asia/api/v1/iap/apple/notifications` ✅
+  - 沙盒环境 URL 同上 ✅
+- 创建了两把密钥（私钥只在本地 `~/.config/openchronicle/`，600）：
+  - App Store Connect API 密钥 `25ZGKN9M9W`（`/v1/apps` 实测 200）
+  - App 内购买密钥 `2C62RQ8B39`（App Store Server API 用）
+
+### Blocked
+- `POST https://api.storekit.itunes.apple.com/inApps/v1/notifications/test` 始终 **401**
+  （两把密钥、生产/沙盒两个 host 都试过；JWT 结构、ES256 签名、issuer、kid 已逐项核对，
+  同一 issuer 的 App Store Connect API 能正常 200）。判断为 Apple 侧密钥激活延迟，
+  需隔一段时间重试；不影响 1.0.338 审核。
+
 ### Why
 - 之前只有客户端上报交易才更新会员，自动续费/退款/取消不打开 App 就不生效
 
