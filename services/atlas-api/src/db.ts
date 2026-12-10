@@ -115,6 +115,7 @@ CREATE TABLE IF NOT EXISTS huawei_transactions (
   user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
   order_id TEXT NOT NULL UNIQUE,
   product_id TEXT NOT NULL,
+  purchase_token TEXT,
   purchase_time TEXT,
   amount TEXT,
   currency TEXT,
@@ -167,6 +168,15 @@ function migrate(db: DatabaseSync): void {
   }
   db.exec(
     'CREATE UNIQUE INDEX IF NOT EXISTS users_huawei_sub ON users(huawei_sub) WHERE huawei_sub IS NOT NULL',
+  );
+  const txColumns = db.prepare('PRAGMA table_info(huawei_transactions)').all() as {
+    name: string;
+  }[];
+  if (!txColumns.some((column) => column.name === 'purchase_token')) {
+    db.exec('ALTER TABLE huawei_transactions ADD COLUMN purchase_token TEXT');
+  }
+  db.exec(
+    'CREATE INDEX IF NOT EXISTS huawei_transactions_token ON huawei_transactions(purchase_token)',
   );
 }
 
@@ -442,6 +452,7 @@ export function consumeLinkCode(code: string, currentUserId: string): string {
 export function applyHuaweiPurchase(params: {
   userId: string;
   orderId: string;
+  purchaseToken?: string | null;
   productId: string;
   plan: MembershipPlan;
   purchaseTime: string | null;
@@ -474,13 +485,14 @@ export function applyHuaweiPurchase(params: {
   try {
     db.prepare(
       `INSERT INTO huawei_transactions
-         (id, user_id, order_id, product_id, purchase_time, amount, currency, raw, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+         (id, user_id, order_id, product_id, purchase_token, purchase_time, amount, currency, raw, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     ).run(
       randomUUID(),
       params.userId,
       params.orderId,
       params.productId,
+      params.purchaseToken ?? null,
       params.purchaseTime,
       params.amount,
       params.currency,
@@ -583,6 +595,23 @@ export function revokeHuaweiOrder(orderId: string): { revoked: boolean; userId: 
     `UPDATE memberships SET status = 'revoked'
      WHERE user_id = ? AND source = 'huawei' AND external_id = ?`,
   ).run(row.user_id, orderId);
+  return { revoked: true, userId: row.user_id };
+}
+
+/** 华为退款/撤销（v2 通知只带 purchaseToken）：按令牌收回会员。 */
+export function revokeHuaweiByPurchaseToken(purchaseToken: string): {
+  revoked: boolean;
+  userId: string | null;
+} {
+  const db = openDatabase();
+  const row = db
+    .prepare('SELECT user_id, order_id FROM huawei_transactions WHERE purchase_token = ?')
+    .get(purchaseToken) as { user_id: string; order_id: string } | undefined;
+  if (!row) return { revoked: false, userId: null };
+  db.prepare(
+    `UPDATE memberships SET status = 'revoked'
+     WHERE user_id = ? AND source = 'huawei' AND external_id = ?`,
+  ).run(row.user_id, row.order_id);
   return { revoked: true, userId: row.user_id };
 }
 

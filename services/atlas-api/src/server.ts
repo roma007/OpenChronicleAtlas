@@ -362,7 +362,7 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
       return;
     }
     const body = await readJson(req);
-    const result = handleHuaweiNotification(body);
+    const result = await handleHuaweiNotification(body);
     console.log('[huawei-notify]', JSON.stringify({ type: body.purchaseState, result }));
     json(res, 200, { ok: true, handled: result.handled });
     return;
@@ -399,6 +399,7 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
     const result = applyHuaweiPurchase({
       userId: session.user.id,
       orderId: verified.orderId,
+      purchaseToken,
       productId: verified.productId,
       plan,
       purchaseTime: verified.purchaseTime
