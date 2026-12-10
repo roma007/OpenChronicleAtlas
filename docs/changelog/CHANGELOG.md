@@ -1,3 +1,14 @@
+## 2026-12-10 · 数据：龚楚部与闽西游击队并入中央苏区留守红军主体
+
+### Changed
+- 移除独立实体 `gongchu-column`（红 24 师 71 团/龚楚部）与 `minxi-guerrillas`
+  （闽西红军游击队/闽西南军政委员会），主体并入 `soviet-stay-behind`。
+- 龚楚部禾丰—油山—湘南线改挂 `soviet-stay-behind`（order 11）；闽西永定—上杭—龙岩
+  活动范围线改挂 `soviet-stay-behind`（order 12）。
+- 赤寨会议、龚楚转湘南、龚楚叛变同步改属该主体；事件正文中的部队区分保留。
+- `long-march` 仅保留一个「中央苏区留守红军」新主体；`check:routes`、`check:heads`、
+  `check:route-time` 均为 0 问题。
+
 ## 2026-12-10 · 数据：赣粤边红军游击队并入中央苏区留守红军主体
 
 ### Changed
