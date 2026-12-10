@@ -18,6 +18,7 @@ import {
   View,
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import { ApplePurchaseSync } from './components/membership/ApplePurchaseSync';
 import { PrivacyPolicyModal } from './components/common/PrivacyPolicyModal';
 import { AnimatedPressable } from './components/common/AnimatedPressable';
 import { ErrorBoundary } from './components/system/ErrorBoundary';
@@ -236,6 +237,7 @@ export default function App() {
             <Stack.Screen name="Membership" component={MembershipScreen} />
           </Stack.Navigator>
         </NavigationContainer>
+        <ApplePurchaseSync />
         <StatusOverlay />
       </ErrorBoundary>
     </SafeAreaProvider>

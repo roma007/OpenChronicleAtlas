@@ -60,6 +60,8 @@ export const config = {
     'com.openchronicle.atlas.member.monthly',
   ),
   huaweiYearlyProductId: env('HUAWEI_PRODUCT_YEARLY', 'com.openchronicle.atlas.member.yearly'),
+  /** 华为订单/订阅关键事件通知：URL 上的共享密钥（华为不签名时用于鉴权） */
+  huaweiNotifySecret: env('HUAWEI_NOTIFY_SECRET', ''),
 
   /** 网页版 Sign in with Apple：Service ID 的 Primary App ID 必须是 com.openchronicle.atlas */
   appleWebClientId: env('APPLE_WEB_CLIENT_ID', 'com.openchronicle.atlas.web'),

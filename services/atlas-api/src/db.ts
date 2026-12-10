@@ -572,6 +572,20 @@ export function findUserById(id: string): UserRow | null {
   return row ?? null;
 }
 
+/** 华为退款/撤销：按订单号收回会员。 */
+export function revokeHuaweiOrder(orderId: string): { revoked: boolean; userId: string | null } {
+  const db = openDatabase();
+  const row = db
+    .prepare('SELECT user_id FROM huawei_transactions WHERE order_id = ?')
+    .get(orderId) as { user_id: string } | undefined;
+  if (!row) return { revoked: false, userId: null };
+  db.prepare(
+    `UPDATE memberships SET status = 'revoked'
+     WHERE user_id = ? AND source = 'huawei' AND external_id = ?`,
+  ).run(row.user_id, orderId);
+  return { revoked: true, userId: row.user_id };
+}
+
 export function createSession(
   userId: string,
   deviceId: string | null,

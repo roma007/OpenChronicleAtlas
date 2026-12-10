@@ -32,6 +32,7 @@ import { handleAppleNotification, verifyAppleNotification } from './apple-notifi
 import { exchangeAppleWebCode } from './apple-web.js';
 import { verifyHuaweiAccessToken } from './huawei-auth.js';
 import { verifyHuaweiPurchase } from './huawei.js';
+import { handleHuaweiNotification, huaweiNotifyAuthorized } from './huawei-notify.js';
 import { createMediaUrl, serveMedia } from './media.js';
 import { getStorySegmentAccess } from './story-access.js';
 
@@ -351,6 +352,19 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
     if (!session) return;
     deleteUserAccount(session.user.id);
     json(res, 200, { deleted: true });
+    return;
+  }
+
+  if (req.method === 'POST' && pathname === '/api/v1/iap/huawei/notifications') {
+    // 华为订单/订阅关键事件通知：URL 上带共享密钥，只允许「降级」（回收会员）
+    if (!huaweiNotifyAuthorized(url.searchParams.get('token'))) {
+      fail(res, 401, 'UNAUTHORIZED', '通知密钥不匹配');
+      return;
+    }
+    const body = await readJson(req);
+    const result = handleHuaweiNotification(body);
+    console.log('[huawei-notify]', JSON.stringify({ type: body.purchaseState, result }));
+    json(res, 200, { ok: true, handled: result.handled });
     return;
   }
 
