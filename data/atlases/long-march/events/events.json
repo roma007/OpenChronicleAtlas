@@ -17723,6 +17723,202 @@
     }
   },
   {
+    "id": "kmt-capture-central-soviet-1934-11",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "国民党军占领中央苏区各县城",
+      "en": "KMT Forces Capture the County Towns of the Central Soviet Area"
+    },
+    "date": "1934-10-06",
+    "endDate": "1934-12-01",
+    "location": {
+      "lng": 116.027,
+      "lat": 25.886,
+      "place": {
+        "zh": "江西瑞金（中央苏区首府，各县城相继失陷）",
+        "en": "Ruijin, Jiangxi (capital of the Central Soviet Area; county towns fell in succession)"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "主力红军西进后，国民党军二十余万人向中央苏区腹地推进，至十二月初占领全部县城。",
+      "en": "After the main Red Army moved west, more than 200,000 KMT troops pushed into the heart of the Central Soviet Area and by early December had taken every county town."
+    },
+    "description": {
+      "zh": "中央红军主力撤离后，国民党军除薛岳、周浑元两部追击主力外，以陈诚、顾祝同、蒋鼎文等部二十余万人继续向中央苏区腹地进攻。十月六日石城失守，十四日兴国失守，二十六日宁都失守；十一月一日长汀失守，十日红都瑞金失守，十七日于都失守，二十三日会昌失守。至十一月三十日（一说十二月一日）宁化失守，中央苏区所有县城均告沦陷，仅剩偏远山区。国民党军随即依托堡垒封锁线，将苏区分割包围，转入分区“清剿”。",
+      "en": "After the main Central Red Army withdrew, KMT forces other than the Xue Yue and Zhou Hunyuan columns pursuing the main force — more than 200,000 men under Chen Cheng, Gu Zhutong and Jiang Dingwen — pressed on into the heart of the Central Soviet Area. Shicheng fell on 6 October, Xingguo on 14 October and Ningdu on 26 October; Changting fell on 1 November, the Red capital Ruijin on 10 November, Yudu on 17 November and Huichang on 23 November. With the fall of Ninghua on 30 November (some sources say 1 December), every county town of the Central Soviet Area was lost and only remote mountain areas remained. The KMT forces then used blockhouse cordons to divide and encircle the area and turned to “mopping-up” by district."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "中央红军长征的决策和部署",
+        "author": "钟燕林、黄云、苏春生（《百年潮》2024 年第 5 期）",
+        "year": 2024,
+        "url": "https://www.dswxyjy.org.cn/n1/2024/0626/c427167-40264857.html",
+        "note": "10 月下旬北路军占领宁都后确知红军主力西进；11 月底中央苏区最终沦陷；国民党军采碉堡围困、经济封锁、移民并村、保甲连坐、大肆烧杀"
+      },
+      {
+        "title": "福建作为中央红军长征出发地的历史地位",
+        "author": "中共福建省委党史研究和地方志编纂办公室（福建日报）",
+        "year": 2026,
+        "url": "https://www.fujian.gov.cn/xwdt/fjyw/202610/t20261012_7223526.htm",
+        "note": "11 月 1 日进占长汀，11 月 10 日占领瑞金；石城 10 月 6 日失陷；宁化 12 月 1 日（另说 11 月 30 日）为中央苏区最后失陷的县城"
+      },
+      {
+        "title": "党的高级领导人李才莲遇害之谜",
+        "author": "福州晚报（中央党史和文献研究院转载）",
+        "year": 2015,
+        "url": "https://www.dswxyjy.org.cn/n/2015/0105/c244523-26325575.html",
+        "note": "1934 年 10 月 26 日至 11 月 23 日，陈诚部相继占领宁都、瑞金、于都、会昌等中央苏区中心区域县城"
+      },
+      {
+        "title": "《中国共产党历史》第一卷上册",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "url": "https://www.qstheory.cn/books/2019-07/31/c_1119408590_12.htm",
+        "note": "10 月初国民党军推进到中央根据地腹地；留守红军 1.6 万余人坚持斗争"
+      }
+    ],
+    "relatedIds": [
+      "soviet-central-bureau-1934-10",
+      "xiefang-ambush-1934-11",
+      "kmt-clearance-central-soviet-1934-12"
+    ],
+    "importance": 3,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "kmt-clearance-central-soviet-1934-12",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "国民党军“清剿”中央苏区与保甲连坐",
+      "en": "KMT “Mopping-Up” of the Central Soviet Area and the Baojia System"
+    },
+    "date": "1934-12-01",
+    "location": {
+      "lng": 116.027,
+      "lat": 25.886,
+      "place": {
+        "zh": "江西瑞金及中央苏区各县",
+        "en": "Ruijin and the counties of the Central Soviet Area, Jiangxi"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "国民党军占领苏区后划区“清剿”，推行保甲连坐、移民并村、经济封锁与烧杀。",
+      "en": "After occupying the Soviet Area the KMT forces carried out district “mopping-up”, imposing the baojia collective-punishment system, village consolidation, economic blockade and burning and killing."
+    },
+    "description": {
+      "zh": "1934 年底至 1935 年春，国民党军将闽赣两省划为十二个“绥靖区”，以碉堡围困、经济封锁、移民并村、保甲连坐、大肆烧杀等手段，对留守红军和游击队实行反复“清剿”，企图把红军困死、饿死、斩尽杀绝。国民党军所到之处，血流遍地，一片废墟。十二月二十九日，项英在瑞西、瑞金两县活动分子会议上作《目前敌人“清剿”形势与党的紧急任务》报告，号召“一切工作为着开展游击战争”。",
+      "en": "From late 1934 to spring 1935 the KMT divided Jiangxi and Fujian into twelve “pacification districts” and repeatedly “mopped up” the Red Army and guerrillas left behind, using blockhouse encirclement, economic blockade, village consolidation, the baojia collective-punishment system, and wholesale burning and killing in an attempt to starve and annihilate them. Everywhere the KMT troops went they left bloodshed and ruins. On 29 December Xiang Ying delivered a report, “The Present Enemy ‘Mopping-Up’ Situation and the Party’s Urgent Tasks”, at a meeting of activists in Ruixi and Ruijin counties, calling for “all work to be devoted to developing guerrilla warfare”."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "中央红军长征的决策和部署",
+        "author": "钟燕林、黄云、苏春生（《百年潮》2024 年第 5 期）",
+        "year": 2024,
+        "url": "https://www.dswxyjy.org.cn/n1/2024/0626/c427167-40264857.html",
+        "note": "国民党军采碉堡围困、经济封锁、移民并村、保甲连坐、大肆烧杀等最残酷手段，实行反复“清剿”"
+      },
+      {
+        "title": "遵义会议后的党中央与中央苏区的战略转变",
+        "author": "姜廷玉（中央党史和文献研究院）",
+        "year": 2025,
+        "url": "https://www.dswxyjy.org.cn/n1/2025/0110/c427167-40399588.html",
+        "note": "1934 年 12 月 29 日项英作《目前敌人“清剿”形势与党的紧急任务》报告；国民党军加紧对“三角地区”清剿"
+      },
+      {
+        "title": "九十三事述征程第二十五集：开国元勋回顾南方三年游击战争",
+        "author": "人民网",
+        "year": 2020,
+        "url": "https://mil.sina.cn/ls/2020-07-28/detail-iivhuipn5584324.d.html?vt=4",
+        "note": "1934 年底至 1935 年春，国民党将闽赣两省划为 12 个“绥靖区”，分区“清剿”"
+      }
+    ],
+    "relatedIds": [
+      "kmt-capture-central-soviet-1934-11",
+      "nine-routes-decision-1935-02"
+    ],
+    "importance": 3,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "niuling-battle-1935-01",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "牛岭战斗",
+      "en": "Battle of Niuling"
+    },
+    "date": "1935-01-28",
+    "location": {
+      "lng": 115.1,
+      "lat": 25.92,
+      "place": {
+        "zh": "江西赣县牛岭（今赣州市赣县区）",
+        "en": "Niuling, Ganxian, Jiangxi (now Ganxian District, Ganzhou)"
+      }
+    },
+    "entityIds": [
+      "soviet-stay-behind"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "红 24 师等 5 个团在赣县牛岭进攻粤军第 2 师，遭重大损失，是中央苏区正规战的最后一仗。",
+      "en": "Five regiments including the 24th Division attacked the KMT Guangdong Second Division at Niuling, Ganxian, and suffered heavy losses — the last regular battle in the Central Soviet Area."
+    },
+    "description": {
+      "zh": "1935 年 1 月 28 日，红 24 师和独立第 3 团、第 11 团共 5 个团约 5000 人，进攻驻守赣县牛岭的国民党粤军第 2 师一部。部队长途行军疲惫，指挥员求战心切，未及周密侦察部署即发起攻击，反被敌军火力冲垮，师长周建屏负伤，伤亡失踪约千人，损失枪支 400 余支。项英称其为“不应有的惨败，而且是不应有的战斗”。此战后中央分局放弃坚守“三角地区”，开始酝酿分九路突围、转入游击战争。",
+      "en": "On 28 January 1935 the 24th Division with the 3rd and 11th Independent Regiments — five regiments, about 5,000 men — attacked part of the KMT Guangdong Second Division at Niuling, Ganxian. The troops were exhausted from a long march, and the commanders, eager for battle, attacked without thorough reconnaissance or deployment. They were broken by enemy fire; divisional commander Zhou Jianping was wounded and about 1,000 men were killed, wounded or missing, with more than 400 rifles lost. Xiang Ying called it “a defeat that should not have happened, and a battle that should not have been fought.” Afterwards the Central Bureau abandoned the defence of the “triangle area” and began preparing the nine-column breakout into guerrilla warfare."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "遵义会议后的党中央与中央苏区的战略转变",
+        "author": "姜廷玉（中央党史和文献研究院）",
+        "year": 2025,
+        "url": "https://www.dswxyjy.org.cn/n1/2025/0110/c427167-40399588.html",
+        "note": "1935 年 1 月 28 日红 24 师及独立第 3、第 11 团共 5 个团进攻赣县牛岭粤军第 2 师；中央苏区正规战“最后一仗”；项英称“不应有的惨败”"
+      },
+      {
+        "title": "党的高级领导人李才莲遇害之谜",
+        "author": "福州晚报（中央党史和文献研究院转载）",
+        "year": 2015,
+        "url": "https://www.dswxyjy.org.cn/n/2015/0105/c244523-26325575.html",
+        "note": "牛岭一战是主力红军转移后最大的一次惨败；此后项英同意分散转入游击战争"
+      },
+      {
+        "title": "《中国共产党历史》第一卷上册",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "url": "https://www.qstheory.cn/books/2019-07/31/c_1119408590_12.htm",
+        "note": "1935 年 1 月下旬牛岭战斗失利，红 24 师和部分独立团遭重大损失，形势更趋恶化"
+      }
+    ],
+    "relatedIds": [
+      "xiefang-ambush-1934-11",
+      "kmt-capture-central-soviet-1934-11",
+      "nine-routes-decision-1935-02"
+    ],
+    "importance": 3,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "nine-routes-decision-1935-02",
     "atlasId": "long-march",
     "name": {

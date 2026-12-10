@@ -511,6 +511,35 @@
           "pauseAfterMs": 900
         },
         {
+          "id": "s00e",
+          "eventIds": [
+            "kmt-capture-central-soviet-1934-11",
+            "kmt-clearance-central-soviet-1934-12"
+          ],
+          "atlasTime": "1934-12-01",
+          "text": {
+            "zh": "主力红军西进前后，国民党军二十余万人从北、东、南三面压向中央苏区腹地。一九三四年十月六日石城失守，十四日兴国失守，二十六日宁都失守；十一月一日长汀失守，十日红都瑞金失守，十七日于都失守，二十三日会昌失守。到十二月初宁化失守，中央苏区所有县城尽落敌手。国民党军随即划区清剿，修碉堡、搞封锁，移民并村、保甲连坐，大肆烧杀，苏区陷入白色恐怖。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 6,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "kmt-capture-central-soviet-1934-11",
+                "zoom": 6
+              },
+              {
+                "atMs": 15000,
+                "eventId": "kmt-clearance-central-soviet-1934-12",
+                "zoom": 6
+              }
+            ]
+          },
+          "audio": "audio/s00e-yunjian.m4a",
+          "pauseAfterMs": 900
+        },
+        {
           "id": "s03",
           "eventIds": [
             "xiangjiang-1934-11",
@@ -1207,6 +1236,29 @@
             "startDate": "1935-04-12",
             "endDate": "1935-04-16"
           }
+        },
+        {
+          "id": "s31c",
+          "eventIds": [
+            "niuling-battle-1935-01"
+          ],
+          "atlasTime": "1935-01-28",
+          "text": {
+            "zh": "一九三五年一月，中央分局仍想集中兵力打正规战。二十八日，红二十四师和独立第三团、第十一团共五个团，在赣县牛岭进攻粤军第二师一部。部队长途行军疲惫，又求战心切，未及周密部署就发起攻击，反被敌人冲垮，师长周建屏负伤，伤亡失踪近千人。这是中央苏区正规战的最后一仗，项英称之为「不应有的惨败」。此后，中央分局才下定决心，分九路突围，转入游击战。"
+          },
+          "camera": {
+            "mode": "event",
+            "zoom": 8,
+            "cues": [
+              {
+                "atMs": 0,
+                "eventId": "niuling-battle-1935-01",
+                "zoom": 8
+              }
+            ]
+          },
+          "audio": "audio/s31c-yunjian.m4a",
+          "pauseAfterMs": 900
         },
         {
           "id": "s31b",

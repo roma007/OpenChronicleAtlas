@@ -15,11 +15,15 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
 
 import edge_tts
+
+# 只处理指定段（逗号分隔），避免全量重写时间戳。
+ONLY = {part.strip() for part in os.environ.get("STORY_ONLY", "").split(",") if part.strip()}
 
 VOICE = "zh-CN-YunjianNeural"
 RATE = "-8%"
@@ -77,6 +81,8 @@ async def build(story_path: Path) -> None:
     total = 0
     for chapter in story.get("chapters", []):
         for segment in chapter.get("segments", []):
+            if ONLY and segment.get("id") not in ONLY:
+                continue
             text = segment.get("text", {}).get("zh", "")
             if not text:
                 continue

@@ -1,3 +1,31 @@
+## 2026-12-10 · 数据：长征补入中央苏区沦陷与国民党军“清剿”
+
+### Added
+- `long-march` 新增 3 个事件：
+  - `kmt-capture-central-soviet-1934-11`：1934-10-06—12-01，国民党军相继占领石城、兴国、宁都、
+    长汀、瑞金、于都、会昌、宁化等县城，中央苏区全部县城失陷。
+  - `kmt-clearance-central-soviet-1934-12`：国民党军划 12 个“绥靖区”，推行保甲连坐、移民并村、
+    经济封锁与烧杀，反复“清剿”留守红军和游击队。
+  - `niuling-battle-1935-01`：1935-01-28，红 24 师等 5 个团在赣县牛岭遭重创，是中央苏区正规战的最后一仗。
+- 故事新增 2 段语音：
+  - `s00e`（第二章，1934-12-01）：中央苏区各县城失陷与“清剿”。
+  - `s31c`（第四章，1935-01-28）：牛岭战斗与中央分局转向游击战。
+- `scripts/build-story-audio.mjs`、`scripts/build-story-timing.py` 支持 `STORY_ONLY`，
+  只重录/重算指定段，避免全量重生成导致无关音频抖动。
+
+### Changed
+- `long-march` 事件 321 → 324；故事 89 → 91 段。
+- 数据版本 `2026-12-10-b845d1948ff1` → `2026-12-10-51d35bac9aab`。
+
+### Compatibility
+- 只新增事件 ID 与故事段，不改既有事件/路线字段、不删任何内容。
+- 三个新事件均 `routeEvent: false`，不新增路线，旧客户端可忽略。
+
+### Notes
+- 史料核对见 `docs/research/long-march-central-soviet-fall-2026-12-10.md`。
+- `validate:data`、`check:routes`、`check:heads`、`check:route-time --fail`、`typecheck`、
+  `lint`、`test` 通过。
+
 ## 2026-12-10 · 文档：新增「语音同步铁律」
 
 ### Added
