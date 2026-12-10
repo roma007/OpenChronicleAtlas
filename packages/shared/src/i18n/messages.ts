@@ -363,6 +363,13 @@ const zh = {
   'consent.amapPolicy': '查看《高德地图开放平台隐私权政策》',
   'consent.ourPolicy': '查看本应用隐私政策',
   'consent.agree': '同意并继续',
+  'consent.checkbox': '我已阅读并同意《本应用隐私政策》与《高德地图开放平台隐私权政策》',
+  'consent.reject': '拒绝',
+  'consent.declinedTitle': '已拒绝隐私政策',
+  'consent.declinedBody': '不同意隐私政策将无法使用地图与专题内容。你可以随时返回重新阅读并同意。',
+  'consent.declinedBack': '返回重新同意',
+  'consent.exit': '退出应用',
+
   'consent.rejectNote': '拒绝将无法加载地图，但可返回退出应用。',
 } as const;
 
@@ -739,6 +746,15 @@ const en: Record<keyof typeof zh, string> = {
   'consent.amapPolicy': 'View AMap Open Platform Privacy Policy',
   'consent.ourPolicy': "View this app's Privacy Policy",
   'consent.agree': 'Agree and continue',
+  'consent.checkbox':
+    'I have read and agree to this app\'s Privacy Policy and the AMap Open Platform Privacy Policy',
+  'consent.reject': 'Decline',
+  'consent.declinedTitle': 'Privacy policy declined',
+  'consent.declinedBody':
+    'Without consent the map and atlas content cannot be used. You can come back and agree at any time.',
+  'consent.declinedBack': 'Review and agree',
+  'consent.exit': 'Exit app',
+
   'consent.rejectNote':
     'If you decline, maps cannot load, but you can go back and exit the app.',
 };

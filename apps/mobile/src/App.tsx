@@ -8,7 +8,9 @@ import * as Linking from 'expo-linking';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, useState } from 'react';
 import {
+  BackHandler,
   Linking as RNLinking,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -72,6 +74,8 @@ function parseDeepLink(
 export default function App() {
   const [privacyReady, setPrivacyReady] = useState(false);
   const [privacyOpen, setPrivacyOpen] = useState(false);
+  const [consentChecked, setConsentChecked] = useState(false);
+  const [consentDeclined, setConsentDeclined] = useState(false);
   const { t } = useI18n();
   const hydrateLocale = useAtlasStore((state) => state.hydrateLocale);
   const hydrateMapPreferences = useAtlasStore(
@@ -127,6 +131,40 @@ export default function App() {
     }
   };
 
+  if (consentDeclined) {
+    return (
+      <SafeAreaProvider>
+        <SafeAreaView style={styles.safe}>
+          <ScrollView contentContainerStyle={styles.privacyContent}>
+            <View style={styles.privacyHeader}>
+              <Text style={styles.kicker}>OPENCHRONICLE ATLAS</Text>
+              <LanguageToggle />
+            </View>
+            <Text style={styles.title}>{t('consent.declinedTitle')}</Text>
+            <Text style={styles.paragraph}>{t('consent.declinedBody')}</Text>
+            <AnimatedPressable
+              style={styles.primaryButton}
+              onPress={() => setConsentDeclined(false)}
+            >
+              <Text style={styles.primaryButtonText}>{t('consent.declinedBack')}</Text>
+            </AnimatedPressable>
+            <Pressable
+              style={styles.secondaryButton}
+              onPress={() => {
+                // 安卓直接退出；iOS 不允许程序退出，保留页面即可
+                if (Platform.OS === 'android') {
+                  BackHandler.exitApp();
+                }
+              }}
+            >
+              <Text style={styles.secondaryButtonText}>{t('consent.exit')}</Text>
+            </Pressable>
+          </ScrollView>
+        </SafeAreaView>
+      </SafeAreaProvider>
+    );
+  }
+
   if (!privacyReady) {
     return (
       <SafeAreaProvider>
@@ -150,9 +188,33 @@ export default function App() {
             <Pressable onPress={() => setPrivacyOpen(true)}>
               <Text style={styles.link}>{t('consent.ourPolicy')}</Text>
             </Pressable>
-            <AnimatedPressable style={styles.primaryButton} onPress={agreePrivacy}>
+            <Pressable
+              style={styles.consentRow}
+              onPress={() => setConsentChecked((value) => !value)}
+              accessibilityRole="checkbox"
+              accessibilityState={{ checked: consentChecked }}
+            >
+              <View style={[styles.checkbox, consentChecked && styles.checkboxChecked]}>
+                {consentChecked ? <Text style={styles.checkboxMark}>✓</Text> : null}
+              </View>
+              <Text style={styles.consentText}>{t('consent.checkbox')}</Text>
+            </Pressable>
+            <AnimatedPressable
+              style={[
+                styles.primaryButton,
+                !consentChecked && styles.primaryButtonDisabled,
+              ]}
+              disabled={!consentChecked}
+              onPress={agreePrivacy}
+            >
               <Text style={styles.primaryButtonText}>{t('consent.agree')}</Text>
             </AnimatedPressable>
+            <Pressable
+              style={styles.secondaryButton}
+              onPress={() => setConsentDeclined(true)}
+            >
+              <Text style={styles.secondaryButtonText}>{t('consent.reject')}</Text>
+            </Pressable>
             <Text style={styles.note}>{t('consent.rejectNote')}</Text>
           </ScrollView>
         </SafeAreaView>
@@ -196,5 +258,34 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   primaryButtonText: { color: colors.parchment, fontSize: 15, fontWeight: '600' },
+  consentRow: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    gap: spacing.sm,
+    marginTop: spacing.md,
+  },
+  checkbox: {
+    width: 20,
+    height: 20,
+    borderRadius: 4,
+    borderWidth: 1.5,
+    borderColor: colors.inkSoft,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: 2,
+  },
+  checkboxChecked: { backgroundColor: colors.cinnabar, borderColor: colors.cinnabar },
+  checkboxMark: { color: colors.parchment, fontSize: 13, fontWeight: '700' },
+  consentText: { flex: 1, fontSize: 13, lineHeight: 20, color: colors.inkSoft },
+  primaryButtonDisabled: { opacity: 0.45 },
+  secondaryButton: {
+    marginTop: spacing.sm,
+    borderRadius: radii.pill,
+    borderWidth: 1,
+    borderColor: colors.ink + '33',
+    paddingVertical: 12,
+    alignItems: 'center',
+  },
+  secondaryButtonText: { fontSize: 14, color: colors.inkSoft },
   note: { fontSize: 12, color: colors.inkSoft, opacity: 0.7 },
 });
