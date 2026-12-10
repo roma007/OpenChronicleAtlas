@@ -1,3 +1,13 @@
+## 2026-12-10 · 数据：赣粤边红军游击队并入中央苏区留守红军主体
+
+### Changed
+- 移除独立实体 `ganyuebian-guerrillas`（赣粤边红军游击队），其主体并入
+  `soviet-stay-behind`（中央苏区留守红军/红 24 师/中央分局）。
+- 油山—长岭—北山活动范围线改挂 `soviet-stay-behind`（order 10）；油山会师、长岭会议、
+  北山事件同步改属该主体。闽西红军游击队（`minxi-guerrillas`）仍单列。
+- 数据版本更新为 `2026-12-10-233f7642c32d`；`check:routes`、`check:heads`、
+  `check:route-time` 均为 0 问题。
+
 ## 2026-12-10 · 数据：留守苏区与南方三年游击战争补入长征专题
 
 ### Added
