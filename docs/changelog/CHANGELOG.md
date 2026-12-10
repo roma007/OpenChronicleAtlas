@@ -17,7 +17,7 @@
 ### Notes
 - 13 个专题 / 2722 事件 / 1489 路线段；故事 9 章 / 89 段。
 - `validate:data`、`check:routes`、`check:heads`、`check:route-time`、`typecheck`、
-  `lint`、`test` 通过；数据版本 `2026-12-10-3ac8ec6bad42`。
+  `lint`、`test` 通过；数据版本 `2026-12-10-aa5da675b57b`。
 - `.githooks/pre-commit` 跳过已整体删除专题的路线检查，避免删除专题时提交被自身钩子误拦。
 
 ## 2026-12-10 · 数据：长征语音讲解补入 12 段新事件
