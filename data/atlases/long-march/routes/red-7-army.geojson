@@ -1,0 +1,218 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [116.027, 25.886],
+          [116.357, 25.833],
+          [116.756, 25.71],
+          [117.365, 25.941]
+        ]
+      },
+      "properties": {
+        "entityId": "red-7-army",
+        "startDate": "1934-07-06",
+        "endDate": "1934-07-20",
+        "order": 1,
+        "segmentType": "advance",
+        "name": {
+          "zh": "瑞金—长汀—连城—永安（红七军团入闽）",
+          "en": "Ruijin–Changting–Liancheng–Yongan (7th Corps enters Fujian)"
+        },
+        "description": {
+          "zh": "1934 年 7 月 6 日晚，红七军团 6000 余人组成的北上抗日先遣队从瑞金出发，经长汀、连城进入永安一带。路线为示意。",
+          "en": "On the evening of 6 July 1934 the Northward Anti-Japanese Advance Detachment — more than 6,000 men of the 7th Army Corps — set out from Ruijin, moved through Changting and Liancheng and entered the Yongan area. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [117.365, 25.941],
+          [117.849, 25.692],
+          [118.19, 26.17],
+          [118.75, 26.44]
+        ]
+      },
+      "properties": {
+        "entityId": "red-7-army",
+        "startDate": "1934-07-20",
+        "endDate": "1934-08-01",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "永安—大田—尤溪—古田水口",
+          "en": "Yongan–Datian–Youxi–Shuikou, Gutian"
+        },
+        "description": {
+          "zh": "先遣队经大田、尤溪向闽江上游推进，8 月 1 日攻占古田县水口镇，在此公开打出“中国工农红军北上抗日先遣队”旗号。路线为示意。",
+          "en": "The detachment advanced through Datian and Youxi toward the upper Min River and on 1 August captured Shuikou town in Gutian county, where it publicly raised the banner of the “Chinese Workers’ and Peasants’ Red Army Northward Anti-Japanese Advance Detachment”. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [118.75, 26.44],
+          [119.539, 26.201],
+          [119.549, 26.489]
+        ]
+      },
+      "properties": {
+        "entityId": "red-7-army",
+        "startDate": "1934-08-01",
+        "endDate": "1934-08-14",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "水口—连江—罗源",
+          "en": "Shuikou–Lianjiang–Luoyuan"
+        },
+        "description": {
+          "zh": "先遣队由水口东进连江、罗源，8 月 14 日由参谋长粟裕指挥攻克罗源县城。路线为示意。",
+          "en": "From Shuikou the detachment moved east through Lianjiang to Luoyuan; on 14 August, commanded by chief of staff Su Yu, it captured Luoyuan county town. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [119.549, 26.489],
+          [119.548, 26.665],
+          [119.647, 27.088]
+        ]
+      },
+      "properties": {
+        "entityId": "red-7-army",
+        "startDate": "1934-08-14",
+        "endDate": "1934-08-20",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "罗源—宁德—福安",
+          "en": "Luoyuan–Ningde–Fu’an"
+        },
+        "description": {
+          "zh": "攻克罗源后，先遣队转战宁德、福安一带，发动群众、安置伤病员，继续向闽东推进。路线为示意。",
+          "en": "After taking Luoyuan the detachment moved through Ningde and Fu’an, mobilised the population, sheltered the wounded and continued into eastern Fujian. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [119.647, 27.088],
+          [119.504, 27.459],
+          [119.062, 27.619],
+          [119.141, 28.074],
+          [119.266, 28.592],
+          [119.172, 29.028],
+          [118.511, 28.901],
+          [118.415, 29.137],
+          [117.861, 29.248],
+          [117.578, 28.946],
+          [117.68, 28.86]
+        ]
+      },
+      "properties": {
+        "entityId": "red-7-army",
+        "startDate": "1934-08-20",
+        "endDate": "1934-11-04",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "福安—寿宁—庆元—龙泉—遂昌—龙游—常山—开化—婺源—德兴重溪",
+          "en": "Fu’an–Shouning–Qingyuan–Longquan–Suichang–Longyou–Changshan–Kaihua–Wuyuan–Chongxi, Dexing"
+        },
+        "description": {
+          "zh": "1934 年 8 月下旬起，先遣队经寿宁进入浙南，转战庆元、龙泉、遂昌、龙游、常山、开化，再折向赣东北婺源、德兴，11 月初到达重溪。路线为示意。",
+          "en": "From late August 1934 the detachment moved through Shouning into southern Zhejiang, fought through Qingyuan, Longquan, Suichang, Longyou, Changshan and Kaihua, turned into northeastern Jiangxi via Wuyuan and Dexing, and reached Chongxi in early November. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [117.68, 28.86],
+          [118.0, 29.5],
+          [118.18, 30.12]
+        ]
+      },
+      "properties": {
+        "entityId": "red-7-army",
+        "startDate": "1934-11-24",
+        "endDate": "1934-12-14",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "德兴重溪—太平谭家桥（红十军团北上）",
+          "en": "Chongxi, Dexing–Tanqiao, Taiping (10th Corps moves north)"
+        },
+        "description": {
+          "zh": "1934 年 11 月 24 日，红十军团军团部和红二十师从德兴重溪出发，向皖南进军，12 月 14 日在太平县谭家桥地区与国民党军交战。路线为示意。",
+          "en": "On 24 November 1934 the headquarters and 20th Division of the 10th Army Corps left Chongxi, Dexing, for southern Anhui and on 14 December fought KMT forces at Tanqiao, Taiping county. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [118.18, 30.12],
+          [118.0, 29.5],
+          [117.95, 28.85]
+        ]
+      },
+      "properties": {
+        "entityId": "red-7-army",
+        "startDate": "1934-12-14",
+        "endDate": "1935-01-29",
+        "order": 7,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "谭家桥—怀玉山（红十军团失败）",
+          "en": "Tanqiao–Huaiyu Mountain (10th Corps defeated)"
+        },
+        "description": {
+          "zh": "谭家桥战斗失利后，红十军团撤返赣东北，1935 年 1 月在怀玉山地区被国民党军重兵合围，1 月 29 日方志敏、刘畴西等被俘。路线为示意。",
+          "en": "After the defeat at Tanqiao the 10th Army Corps withdrew toward northeastern Jiangxi; in January 1935 it was encircled by strong KMT forces in the Huaiyu Mountain area, and on 29 January Fang Zhimin, Liu Chouxie and others were captured. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    }
+  ]
+}
