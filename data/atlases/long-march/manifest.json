@@ -37,7 +37,8 @@
     "routes/southern-guerrillas.geojson",
     "routes/red-7-army.geojson",
     "routes/prelude-1934.geojson",
-    "routes/phase3-1936.geojson"
+    "routes/phase3-1936.geojson",
+    "routes/west-road-1936.geojson"
   ],
   "events": [
     "events/events.json"
@@ -288,6 +289,19 @@
       "description": {
         "zh": "甘肃、宁夏、青海地方部队，含鲁大昌新编第 14 师、马鸿逵与马鸿宾等部，防守腊子口、堵截西征。部队番号与指挥关系为通行说法，待页码级核对。",
         "en": "Gansu, Ningxia and Qinghai provincial forces, including Lu Dachang’s New 14th Division and the forces of Ma Hongkui and Ma Hongbin, which held Lazikou and blocked the Western Expedition. Unit designations follow conventional accounts and await page-level verification."
+      }
+    },
+    {
+      "id": "kmt-qinghai-army",
+      "name": {
+        "zh": "青海马家军（马步芳、马步青）",
+        "en": "Qinghai Ma Clique (Ma Bufang and Ma Buqing)"
+      },
+      "color": "#334155",
+      "order": 19.5,
+      "description": {
+        "zh": "青海、河西地方军阀马步芳、马步青部，1936 年 11 月起在河西走廊堵截红军西路军，兵力含正规军与民团。",
+        "en": "The Qinghai and Hexi warlord forces of Ma Bufang and Ma Buqing, which from November 1936 blocked the Red West Road Army in the Hexi Corridor with regular troops and militia."
       }
     },
     {
