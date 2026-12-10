@@ -4,20 +4,21 @@
 - 删除独立专题 `xi-lu-jun`（manifest、events、routes、封面、索引条目）。
 - 11 条西路军事件原 ID 迁入 `long-march`：渡黄河、一条山、古浪、永昌山丹、高台、
   西洞堡、龙渠会议、倪家营子、梨园口、石窝会议、星星峡会合。
-- `routes/west-road-1936.geojson` 路径不变，内容由 1 段示意线扩充为 7 段详细路线。
-- `long-march` 新增主体 `xi-lu-jun`，时间范围延至 `1937-05-07`。
+- `routes/west-road-1936.geojson` 路径不变，内容由 1 段示意线扩充为 7 段详细路线（order 30—36）。
+- **不单列西路军主体**：事件与路线沿用红四方面军 `red-4-army`，图例不新增条目；
+  `long-march` 时间范围延至 `1937-05-07`。
 - 第九章扩为 5 段（`s57a`—`s57e`）：会师与渡河、古浪/山城堡/永昌、西安事变、
   高台/西洞堡/倪家营子、梨园口/石窝/星星峡；新增 4 段音频并重录 `s57a`。
 
 ### Compatibility
-- 未删除既有事件 ID、字段或路线文件路径；`west-road-army-1936-11` 保留并改挂新主体。
+- 未删除既有事件 ID、字段或路线文件路径；`west-road-army-1936-11` 保留并继续挂 `red-4-army`。
 - 旧客户端收藏 `/atlas/xi-lu-jun` 将失效，内容可在 `long-march` 查看；已按用户明确要求
   删除并在 `docs/decisions/2026-12-10-撤销西路军专题.md` 记录影响与兜底。
 
 ### Notes
 - 13 个专题 / 2722 事件 / 1489 路线段；故事 9 章 / 89 段。
 - `validate:data`、`check:routes`、`check:heads`、`check:route-time`、`typecheck`、
-  `lint`、`test` 通过；数据版本 `2026-12-10-aa5da675b57b`。
+  `lint`、`test` 通过；数据版本 `2026-12-10-b845d1948ff1`。
 - `.githooks/pre-commit` 跳过已整体删除专题的路线检查，避免删除专题时提交被自身钩子误拦。
 
 ## 2026-12-10 · 数据：长征语音讲解补入 12 段新事件
