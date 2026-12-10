@@ -102,6 +102,11 @@ const zh = {
   'atlas.basemap.standard': '标准',
   'atlas.basemap.satellite': '卫星',
   'atlas.basemap.satelliteHint': '高德卫星影像 · 可右键倾斜旋转',
+  'map.routeCurve': '路线弧度',
+  'map.routeCurve.off': '直',
+  'map.routeCurve.light': '轻',
+  'map.routeCurve.medium': '中',
+  'map.routeCurve.strong': '强',
   'atlas.draft': '数据初稿 · 待史料校订',
   'atlas.filters': '筛选',
 
@@ -482,6 +487,11 @@ const en: Record<keyof typeof zh, string> = {
   'atlas.basemap.standard': 'Standard',
   'atlas.basemap.satellite': 'Satellite',
   'atlas.basemap.satelliteHint': 'AMap satellite · right-drag to tilt and rotate',
+  'map.routeCurve': 'Route curve',
+  'map.routeCurve.off': 'Straight',
+  'map.routeCurve.light': 'Light',
+  'map.routeCurve.medium': 'Medium',
+  'map.routeCurve.strong': 'Strong',
   'atlas.draft': 'Illustrative draft · pending historical review',
   'atlas.filters': 'Filters',
 

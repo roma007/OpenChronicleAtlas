@@ -7,6 +7,7 @@ import type {
   SearchIndexFile,
   ShareView,
   Timeline,
+  RouteCurveStrength,
 } from '@atlas/shared';
 import {
   EMPTY_FILTERS,
@@ -90,6 +91,8 @@ interface MobileAtlasState {
   viewRequest: ViewRequest | null;
   /** 底图：高德标准矢量 / 高德卫星影像 */
   basemap: BasemapMode;
+  /** 临时设置：路线弧化强度；确认效果后移除并固定 */
+  routeCurve: RouteCurveStrength;
   mapAngle: MapAngle;
   mapAngles: MapAngles;
   cinematicFollow: boolean;
@@ -137,6 +140,7 @@ interface MobileAtlasState {
   setMapView(view: ShareView): void;
   requestView(view: ShareView): void;
   setBasemap(mode: BasemapMode): void;
+  setRouteCurve(strength: RouteCurveStrength): void;
   setMapAngle(angle: Partial<MapAngle>, persist?: boolean): void;
   hydrateMapPreferences(): Promise<void>;
   setCinematicFollow(enabled: boolean): void;
@@ -197,6 +201,7 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
   mapView: null,
   viewRequest: null,
   basemap: 'standard',
+  routeCurve: 'medium',
   mapAngle: DEFAULT_ANGLES.standard,
   mapAngles: DEFAULT_ANGLES,
   cinematicFollow: false,
@@ -483,6 +488,10 @@ export const useAtlasStore = create<MobileAtlasState>((set, get) => ({
         : {}),
     });
     persistMapPreferences(mode, mapAngles);
+  },
+
+  setRouteCurve(strength) {
+    set({ routeCurve: strength });
   },
 
   setMapAngle(angle, persist = true) {

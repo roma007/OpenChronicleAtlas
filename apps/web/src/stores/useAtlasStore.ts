@@ -8,6 +8,7 @@ import type {
   SearchIndexFile,
   ShareView,
   Timeline,
+  RouteCurveStrength,
 } from '@atlas/shared';
 import {
   EMPTY_FILTERS,
@@ -142,6 +143,8 @@ interface AtlasState {
   showRegionLabels: boolean;
   /** 底图：高德标准矢量 / 高德卫星影像（3D 倾斜） */
   basemap: BasemapMode;
+  /** 临时设置：路线弧化强度；确认效果后移除并固定 */
+  routeCurve: RouteCurveStrength;
   /** 当前底图的俯仰与旋转角 */
   mapAngle: MapAngle;
   /** 两种底图分别记住自己的角度 */
@@ -200,6 +203,7 @@ interface AtlasState {
   setShowAdminBoundaries(value: boolean): void;
   setShowTerritories(value: boolean): void;
   setBasemap(mode: BasemapMode): void;
+  setRouteCurve(strength: RouteCurveStrength): void;
   setMapAngle(angle: Partial<MapAngle>): void;
   setCinematicFollow(enabled: boolean): void;
   setCinematicOrbit(enabled: boolean): void;
@@ -254,6 +258,7 @@ export const useAtlasStore = create<AtlasState>((set, get) => ({
   showAdminBoundaries: true,
   showRegionLabels: true,
   basemap: initialBasemapMode,
+  routeCurve: 'medium',
   mapAngle: initialAngles[initialBasemapMode],
   mapAngles: initialAngles,
   cinematicFollow: false,
@@ -478,6 +483,10 @@ export const useAtlasStore = create<AtlasState>((set, get) => ({
     } catch {
       // 忽略隐私模式下的写入失败
     }
+  },
+
+  setRouteCurve(strength) {
+    set({ routeCurve: strength });
   },
 
   setMapAngle(angle) {

@@ -1,3 +1,20 @@
+## [v1.0.347] 2026-12-10 · 路线弧化（临时强度设置）
+
+### Added
+- `packages/shared`：`RouteCurveStrength`、`smoothRouteCoordinates()`、
+  `buildRouteDisplayGeometry()`；Catmull-Rom 与原始折线按强度混合，端点固定。
+- Web 顶栏与移动端地图设置临时加入「路线弧度：直 / 轻 / 中 / 强」，默认「中」。
+- Web/移动端路线绘制、未尽之路、尾迹、线头、番号牌、齿线/据点、流光改用
+  弧化后的 display geometry。
+- 新增 `route-smooth.test.ts` 6 项测试。
+
+### Notes
+- 只弧化 `advance`、`retreat`、`counterattack`、`detachment`；
+  防线、航线、补给线、运河、常驻线、活动范围线保持折线。
+- `data/atlases` 未改，`check:heads`、`check:routes`、`check:route-time`
+  仍校验原始折线，历史锚点与日期不受影响。
+- 临时设置待用户确认强度后移除并固定。
+
 ## 2026-12-10 · 数据：《伟大的长征》第四期：收尾补漏
 
 ### Added
