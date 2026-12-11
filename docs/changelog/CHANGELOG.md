@@ -1,3 +1,30 @@
+## 2026-12-11 · 数据：长征专题补入第三批根据地覆盖层（鄂豫陕、湘鄂赣、川滇黔、黔东、闽东）
+
+### Added
+- `long-march` 根据地覆盖层由 8 块扩至 13 块、27 个时间帧，新增：
+  - 鄂豫陕苏区：1934-12—1935-07 鼎盛、1935-07—1937-05 红 74 师游击区两帧。
+  - 湘鄂赣苏区：1933—1934 苏区、1934—1937 湘鄂赣边游击区两帧。
+  - 川滇黔苏区：1936-02—1936-03 黔大毕单帧。
+  - 黔东苏区：1934-05—1934-10 单帧。
+  - 闽东苏区：1934—1935 苏区、1935—1937 闽东游击区两帧。
+- 新增 5 个纯覆盖层实体：`e-yu-shan-soviet-area`、`xiang-e-gan-soviet-area`、
+  `chuan-dian-qian-soviet-area`、`qian-dong-soviet-area`、`min-dong-soviet-area`，
+  均 `extensions.legend = false`。
+
+### Changed
+- `scripts/build-long-march-base-areas.py` 增补 5 块根据地的县治坐标与时间帧。
+- 数据版本 `2026-12-11-39b50d5f42aa` → 由 `pnpm build:search-index` 重新生成。
+
+### Compatibility
+- 只新增实体与时间帧，不删除、不重命名既有事件、路线、实体或文件。
+- 所有面仍为示意凸包，标 `precision: schematic`，不是实际控制线。
+- 未改事件、路线、故事与音频。
+
+### Notes
+- 史料与逐帧依据见 `docs/research/long-march-base-area-overlay-2026-12-11.md`。
+- 长征专题时段内与主力红军行动直接相关的苏区已基本覆盖；闽西/闽粤边、皖浙赣边、
+  闽北等游击区暂并入相邻根据地或留待后续。
+
 ## 2026-12-11 · 数据：长征专题补入第二批根据地覆盖层（闽浙赣、湘赣、川陕、鄂豫皖、琼崖）
 
 ### Added
