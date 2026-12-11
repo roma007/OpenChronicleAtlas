@@ -1,3 +1,15 @@
+## 2026-12-11 · iOS 1.0.349 提审（WAITING_FOR_REVIEW）+ 审核材料就绪
+
+- 版本 `1.0.349` 已提交审核，提交时间 2026-12-11 21:14 CST，构建 `10349`
+- 审核备注重写（ASC 单字段上限 4000 字，原 3720 → 现 3655）：
+  - 逐条说明本次三处改动：隐私同意（空白复选框 + 拒绝）、启动同步订阅、付费墙重写
+  - 给出「不购买也能看到付费墙」的复现路径，降低审核员判「功能不完整」的概率
+  - 保留原有功能说明、商品 ID 与价格、外部服务与大陆合规说明
+- 新建沙盒测试员 `atlas.sbx@openapp.asia`（ASC 原测试员密码不可查看），
+  用于 TestFlight 真机沙盒购买验证：`memberships(source='apple')` +
+  `apple_transactions(environment='Sandbox')`
+- 备注字段解释：登录仅 Sign in with Apple，无密码体系，`demoAccountRequired=false`
+
 ## 2026-12-11 · iOS build 10349（1.0.349）上传并补齐版本记录
 
 - 用户 Xcode 归档上传 build `10349`（marketing `1.0.349`），`processingState VALID`
