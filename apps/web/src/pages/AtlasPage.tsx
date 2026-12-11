@@ -114,7 +114,10 @@ export function AtlasPage() {
     ? `${resolveLocalized(manifest.title, locale)} · 史迹时空`
     : undefined;
   const metaDescription = manifest?.description
-    ? resolveLocalized(manifest.description, locale).replace(/\s+/g, ' ').slice(0, 120)
+    ? resolveLocalized(manifest.description, locale)
+        .replace(/[>`]/g, '')
+        .replace(/\s+/g, ' ')
+        .slice(0, 120)
     : undefined;
   const metaImage = manifest?.cover
     ? `/data/atlases/${manifest.id}/${manifest.cover}`
