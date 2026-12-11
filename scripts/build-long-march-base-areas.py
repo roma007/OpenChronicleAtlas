@@ -5,7 +5,8 @@
 ----
 长征专题此前只有事件与路线，没有「根据地范围」这一层。本脚本把
 中央苏区、西北革命根据地（陕甘边/陕北/陕甘宁）、湘鄂川黔苏区、
-闽浙赣苏区、湘赣苏区、川陕苏区、鄂豫皖苏区、琼崖苏区
+闽浙赣苏区、湘赣苏区、川陕苏区、鄂豫皖苏区、琼崖苏区、
+鄂豫陕苏区、湘鄂赣苏区、川滇黔苏区、黔东苏区、闽东苏区
 按时间切片画成示意面，供地图「时代疆域遮罩」随时间轴显隐。
 
 数据性质
@@ -223,6 +224,84 @@ C = {
     "儋县": (109.58, 19.52),
     "陵水": (110.04, 18.51),
     "崖县": (109.51, 18.25),
+    # 鄂豫陕
+    "商州": (109.94, 33.87),
+    "洛南": (110.15, 34.09),
+    "丹凤": (110.33, 33.70),
+    "商南": (110.88, 33.53),
+    "山阳": (109.88, 33.53),
+    "镇安": (109.15, 33.42),
+    "柞水": (109.11, 33.69),
+    "蓝田": (109.32, 34.15),
+    "长安": (108.94, 34.16),
+    "宁陕": (108.31, 33.31),
+    "佛坪": (107.99, 33.52),
+    "洋县": (107.55, 33.22),
+    "旬阳": (109.36, 32.83),
+    "郧西": (110.43, 32.99),
+    "郧县": (110.81, 32.84),
+    "卢氏": (111.05, 34.05),
+    "西峡": (111.47, 33.30),
+    "淅川": (111.49, 33.14),
+    # 湘鄂赣
+    "平江": (113.58, 28.71),
+    "浏阳": (113.64, 28.16),
+    "修水": (114.55, 29.03),
+    "铜鼓": (114.37, 28.52),
+    "万载": (114.45, 28.10),
+    "宜丰": (114.78, 28.39),
+    "上高": (114.92, 28.24),
+    "奉新": (115.39, 28.69),
+    "高安": (115.38, 28.42),
+    "武宁": (115.10, 29.26),
+    "瑞昌": (115.68, 29.67),
+    "阳新": (115.21, 29.84),
+    "大冶": (114.98, 30.10),
+    "通山": (114.48, 29.60),
+    "崇阳": (114.04, 29.55),
+    "通城": (113.82, 29.25),
+    "咸宁": (114.32, 29.85),
+    "蒲圻": (113.90, 29.72),
+    "鄂城": (114.89, 30.40),
+    "临湘": (113.45, 29.48),
+    "岳阳": (113.13, 29.36),
+    "湘阴": (112.91, 28.68),
+    # 川滇黔
+    "黔西": (106.03, 27.01),
+    "大方": (105.61, 27.14),
+    "毕节": (105.29, 27.30),
+    "金沙": (106.22, 27.46),
+    "纳雍": (105.38, 26.78),
+    "水城": (104.96, 26.59),
+    "织金": (105.77, 26.66),
+    # 黔东
+    "沿河": (108.50, 28.56),
+    "印江": (108.41, 28.00),
+    "德江": (108.12, 28.26),
+    "松桃": (109.20, 28.16),
+    "酉阳": (108.77, 28.84),
+    "秀山": (108.99, 28.45),
+    "石阡": (108.23, 27.52),
+    "江口": (108.85, 27.70),
+    # 闽东
+    "福安": (119.65, 27.09),
+    "宁德": (119.55, 26.66),
+    "霞浦": (120.00, 26.89),
+    "福鼎": (120.22, 27.34),
+    "寿宁": (119.50, 27.46),
+    "周宁": (119.34, 27.12),
+    "柘荣": (119.90, 27.24),
+    "连江": (119.54, 26.20),
+    "罗源": (119.55, 26.49),
+    "古田": (118.75, 26.58),
+    "屏南": (118.99, 26.91),
+    "泰顺": (119.72, 27.56),
+    "庆元": (119.06, 27.62),
+    "景宁": (119.64, 27.97),
+    "龙泉": (119.13, 28.07),
+    "云和": (119.57, 28.11),
+    "青田": (120.29, 28.14),
+    "平阳": (120.43, 27.53),
 }
 
 
@@ -297,6 +376,11 @@ XIANG_GAN = "xiang-gan-soviet-area"
 CHUAN_SHAN = "chuan-shan-soviet-area"
 E_YU_WAN = "e-yu-wan-soviet-area"
 QIONG_YA = "qiong-ya-soviet-area"
+E_YU_SHAN = "e-yu-shan-soviet-area"
+XIANG_E_GAN = "xiang-e-gan-soviet-area"
+CHUAN_DIAN_QIAN = "chuan-dian-qian-soviet-area"
+QIAN_DONG = "qian-dong-soviet-area"
+MIN_DONG = "min-dong-soviet-area"
 
 features = [
     # 中央苏区：1933 秋鼎盛 → 1934-10 主力出发后丧失
@@ -624,6 +708,140 @@ features = [
         {"type": "Polygon", "coordinates": polygon([
             "琼山", "文昌", "琼海", "万宁", "定安", "澄迈", "临高", "儋县",
             "陵水", "崖县",
+        ])},
+    ),
+    # 鄂豫陕苏区
+    feature(
+        E_YU_SHAN,
+        "1934-12-10",
+        "1935-07-15",
+        {"zh": "鄂豫陕苏区（1934—1935 鼎盛）", "en": "E-Yu-Shan Soviet Area, 1934–1935"},
+        {"zh": "鄂豫陕苏区", "en": "E-Yu-Shan Soviet Area"},
+        [109.8, 33.7],
+        {
+            "zh": "1934 年 12 月 10 日庾家河会议决定在鄂豫陕边创建苏区，改鄂豫皖省委为鄂豫陕省委。至 1935 年 5 月，以商洛为中心，东起卢氏、西峡、淅川边，西至佛坪、洋县边，南起郧县、郧西和旬阳边，北至长安、蓝田边，人口近 50 万、耕地 90 多万亩，是红军长征途中唯一建立的根据地。",
+            "en": "On 10 December 1934 the Yujiahe meeting decided to create a soviet in the E-Yu-Shan border area and renamed the E-Yu-Wan provincial committee the E-Yu-Shan provincial committee. By May 1935, centred on Shangluo, it ran from the Lushi–Xixia–Xichuan border in the east to the Foping–Yangxian border in the west, and from the Yunxian–Yunxi–Xunyang border in the south to the Chang'an–Lantian border in the north, with nearly 500,000 people and over 900,000 mu of farmland — the only base area established during the Long March.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "商州", "洛南", "丹凤", "商南", "山阳", "镇安", "柞水", "蓝田",
+            "长安", "宁陕", "佛坪", "洋县", "旬阳", "郧西", "郧县", "卢氏",
+            "西峡", "淅川",
+        ])},
+    ),
+    feature(
+        E_YU_SHAN,
+        "1935-07-16",
+        "1937-05-07",
+        {"zh": "鄂豫陕边游击区（1935—1937 红 74 师）", "en": "E-Yu-Shan Border Guerrilla Area, 1935–1937"},
+        {"zh": "鄂豫陕边游击区", "en": "E-Yu-Shan Border Guerrilla Area"},
+        [109.7, 33.5],
+        {
+            "zh": "1935 年 7 月红二十五军主力西征北上后，鄂陕、豫陕两特委合并为陕南特委，组建红 74 师，在鄂豫陕边 20 余县坚持游击战争，直至 1937 年 4 月奉命离开商洛整训。此帧去掉主力北上后放弃的北部蓝田、长安与东部卢氏、西峡、淅川边缘。",
+            "en": "After the main force of the 25th Army left in July 1935, the E-Shan and Yu-Shan committees merged into the Shannan committee and formed the 74th Division, which waged guerrilla war across more than 20 counties of the E-Yu-Shan border until April 1937, when it was ordered to leave Shangluo for training. This frame drops the northern Lantian–Chang'an and eastern Lushi–Xixia–Xichuan edges abandoned after the main force left.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "商州", "洛南", "丹凤", "商南", "山阳", "镇安", "柞水",
+            "宁陕", "佛坪", "洋县", "旬阳", "郧西", "郧县",
+        ])},
+    ),
+    # 湘鄂赣苏区
+    feature(
+        XIANG_E_GAN,
+        "1933-10-12",
+        "1934-06-30",
+        {"zh": "湘鄂赣苏区（1933—1934）", "en": "Xiang-E-Gan Soviet Area, 1933–1934"},
+        {"zh": "湘鄂赣苏区", "en": "Xiang-E-Gan Soviet Area"},
+        [114.3, 28.9],
+        {
+            "zh": "湘鄂赣苏区横跨湘东北、鄂东南、赣西北，以平江、浏阳、修水、铜鼓、万载为中心，鼎盛时包括湘鄂赣三省边界 20 余县的大部或一部。1933 年 7 月红十六军缩编为红十六师，继续坚持苏区斗争。",
+            "en": "The Xiang-E-Gan Soviet Area straddled north-eastern Hunan, south-eastern Hubei and north-western Jiangxi, centred on Pingjiang, Liuyang, Xiushui, Tonggu and Wanzai. At its height it covered most or part of more than 20 counties along the three-province border. In July 1933 the 16th Army was reduced to the 16th Division, which continued to hold the base.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "平江", "浏阳", "修水", "铜鼓", "万载", "宜丰", "上高", "奉新",
+            "高安", "武宁", "瑞昌", "阳新", "大冶", "通山", "崇阳", "通城",
+            "咸宁", "蒲圻", "鄂城", "临湘", "岳阳", "湘阴", "萍乡", "分宜", "宜春",
+        ])},
+    ),
+    feature(
+        XIANG_E_GAN,
+        "1934-07-01",
+        "1937-05-07",
+        {"zh": "湘鄂赣边游击区（1934—1937）", "en": "Xiang-E-Gan Border Guerrilla Area, 1934–1937"},
+        {"zh": "湘鄂赣边游击区", "en": "Xiang-E-Gan Border Guerrilla Area"},
+        [114.2, 28.7],
+        {
+            "zh": "1934 年六七月事件后，湘鄂赣苏区大部被国民党军占领，苏区被分割成十一块，红十六师率先转入南方三年游击战争。此后以平江为中心，游击区包括平江、浏阳、修水、铜鼓、万载、宜丰、武宁、通城、崇阳、通山、阳新、大冶、瑞昌、临湘、岳阳等县大部或一部，直至 1937 年改编为新四军第一支队第一团。",
+            "en": "After the June–July 1934 incident most of the Xiang-E-Gan base was taken by the KMT and split into eleven pieces; the 16th Division was among the first to turn to the three-year guerrilla war in the south. Centred on Pingjiang, the guerrilla area covered most or part of Pingjiang, Liuyang, Xiushui, Tonggu, Wanzai, Yifeng, Wuning, Tongcheng, Chongyang, Tongshan, Yangxin, Daye, Ruichang, Linxiang and Yueyang until it became the 1st Regiment of the New Fourth Army's 1st Detachment in 1937.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "平江", "浏阳", "修水", "铜鼓", "万载", "宜丰", "武宁", "通城",
+            "崇阳", "通山", "阳新", "大冶", "瑞昌", "临湘", "岳阳",
+        ])},
+    ),
+    # 川滇黔苏区
+    feature(
+        CHUAN_DIAN_QIAN,
+        "1936-02-05",
+        "1936-03-31",
+        {"zh": "川滇黔苏区（1936 黔大毕）", "en": "Chuan-Dian-Qian Soviet Area, 1936"},
+        {"zh": "川滇黔苏区", "en": "Chuan-Dian-Qian Soviet Area"},
+        [105.7, 27.0],
+        {
+            "zh": "1936 年 2 月 5 日红二、红六军团在黔西开会，决定在黔西、大定（今大方）、毕节建立根据地；2 月 8 日中华苏维埃人民共和国川滇黔省革命委员会在大定成立，随后迁毕节。红军在黔西北建立 8 个区、95 个乡苏维埃，2 月 27 日撤离。这是红二方面军长征途中建立的唯一一块根据地。",
+            "en": "On 5 February 1936 the Second and Sixth Army Groups met at Qianxi and decided to build a base at Qianxi, Dading (modern Dafang) and Bijie. On 8 February the Chuan-Dian-Qian Provincial Revolutionary Committee was founded at Dading and later moved to Bijie. The Reds set up eight district and 95 township soviets in north-western Guizhou before withdrawing on 27 February. It was the only base area the Second Front Army established during the Long March.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "黔西", "大方", "毕节", "金沙", "纳雍", "水城", "织金",
+        ])},
+    ),
+    # 黔东苏区
+    feature(
+        QIAN_DONG,
+        "1934-05-01",
+        "1934-10-31",
+        {"zh": "黔东苏区（1934）", "en": "Qian-Dong Soviet Area, 1934"},
+        {"zh": "黔东苏区", "en": "Qian-Dong Soviet Area"},
+        [108.6, 28.2],
+        {
+            "zh": "1934 年 5 月红三军进入黔东，6 月 19 日枫香溪会议决定创建黔东特区，7 月 21 日黔东特区革命委员会在沿河铅厂坝成立。苏区包括沿河、印江、德江、松桃、酉阳、秀山等县毗连地区，纵横 200 余里、人口 10 万以上，至 9 月扩大到石阡、江口边缘。10 月红六军团与红三军在木黄会师后，主力东进湘西。",
+            "en": "The Third Army entered eastern Guizhou in May 1934; the Fengxiangxi meeting of 19 June decided to create the Qian-Dong special district, and on 21 July its revolutionary committee was founded at Yanhe. The base covered the adjoining parts of Yanhe, Yinjiang, Dejiang, Songtao, Youyang and Xiushan — over 200 li across and more than 100,000 people — and by September extended to the edges of Shiqian and Jiangkou. After the Sixth Army Group met the Third Army at Muhuang in October, the main force moved east into western Hunan.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "沿河", "印江", "德江", "松桃", "酉阳", "秀山", "石阡", "江口",
+        ])},
+    ),
+    # 闽东苏区
+    feature(
+        MIN_DONG,
+        "1934-01-01",
+        "1935-01-31",
+        {"zh": "闽东苏区（1934）", "en": "Min-Dong Soviet Area, 1934"},
+        {"zh": "闽东苏区", "en": "Min-Dong Soviet Area"},
+        [119.7, 27.0],
+        {
+            "zh": "1934 年 2 月闽东工农兵第一次代表大会在福安柏柱洋召开，成立闽东苏维埃政府，马立峰任主席。全盛时辖福霞、安德、福寿、霞鼎、宁德、安福、连江、罗源、周墩等县苏，42 个区、800 多个乡苏维埃，方圆 1.1 万平方公里、人口近百万，是中央红军长征前全国八大根据地之一。1934 年 10 月国民党重兵“围剿”，1935 年 1 月转为游击区。",
+            "en": "In February 1934 the first workers', peasants' and soldiers' congress of eastern Fujian met at Baizhuyang in Fu'an and founded the Min-Dong Soviet Government under Ma Lifeng. At its height it held county soviets including Fuxia, Ande, Fushou, Xiading, Ningde, Anfu, Lianjiang, Luoyuan and Zhoudun — 42 districts and over 800 township soviets, some 11,000 km² and nearly a million people — one of the eight major base areas before the Central Red Army's Long March. A heavy KMT encirclement began in October 1934 and the area became a guerrilla zone in January 1935.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "福安", "宁德", "霞浦", "福鼎", "寿宁", "周宁", "柘荣", "连江",
+            "罗源", "古田", "屏南", "政和", "泰顺",
+        ])},
+    ),
+    feature(
+        MIN_DONG,
+        "1935-02-01",
+        "1937-05-07",
+        {"zh": "闽东游击区（1935—1937）", "en": "Min-Dong Guerrilla Area, 1935–1937"},
+        {"zh": "闽东游击区", "en": "Min-Dong Guerrilla Area"},
+        [119.8, 27.2],
+        {
+            "zh": "1935 年 1 月洋面山会议决定变苏区为游击区，闽东独立师转入外围。5 月重建闽东特委，采取“一面向外发展新区，一面恢复老区”的方针，游击区扩展到闽东与浙南边境 20 余县，包括泰顺、庆元、景宁、龙泉、云和、青田、平阳等县边界，直至 1937 年成立闽东人民抗日军政委员会。",
+            "en": "In January 1935 the Yangmianshan meeting decided to turn the soviet into a guerrilla zone and move the Min-Dong Independent Division to the periphery. The prefectural committee was rebuilt in May and adopted a policy of expanding outward while recovering the old areas; the guerrilla zone spread across more than 20 counties on the eastern Fujian–southern Zhejiang border, including the edges of Taishun, Qingyuan, Jingning, Longquan, Yunhe, Qingtian and Pingyang, until the Min-Dong People's Anti-Japanese Military and Political Committee was formed in 1937.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "福安", "宁德", "霞浦", "福鼎", "寿宁", "周宁", "柘荣", "连江",
+            "罗源", "古田", "屏南", "政和", "泰顺", "庆元", "景宁", "龙泉",
+            "云和", "青田", "平阳",
         ])},
     ),
 ]
