@@ -152,7 +152,12 @@ export async function fetchPlaybackUrl(
       token,
     );
   } catch (error) {
-    if (error instanceof ApiError && error.code === 'MEMBERSHIP_REQUIRED') {
+    // 未登录访问会员段：服务端先回 401，这里同样当作「需要会员」，
+    // 否则匿名用户只会看到一个语焉不详的加载失败，而不是开通引导。
+    if (
+      error instanceof ApiError &&
+      (error.code === 'MEMBERSHIP_REQUIRED' || error.status === 401)
+    ) {
       throw new MembershipRequiredError();
     }
     throw error;
