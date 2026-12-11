@@ -34,10 +34,13 @@
 
 ## 语音
 
-- 本轮只新增事件，不改故事段。
-- 已核对 `long-march` 全部 95 段：`s03` 讲湘江战役渡口与阻击战，未提到耳木洞；没有段落讲述耳木洞而与新事件冲突。
-- 按语音同步铁律判定：**已核对语音，无需调整**。
-- 若日后要为耳木洞补语音，可放在 `s03` 之后另立一段，需用户确认。
+- 新增故事段 `s03b`（第二章，`atlasTime: 1934-11-30`，插在 `s03` 与 `s29` 之间）。
+- 旁白稿约 200 字，44.6 秒，6 句；音频 `audio/s03b-yunjian.m4a`，时间戳
+  `audio/s03b-yunjian.timing.json`。
+- 内容：湘江战后伤员藏入板塘村耳木洞 → 敌人用硫磺辣椒烟熏 → 2019 年收殓 30 具遗骸、
+  3000 余块碎骨 → 小红军遗骸右手伸向瓷碗 → 板塘红军烈士陵园与肖春发守墓。
+- `camera.cues`：0ms 与 19302ms 均指向 `ermudong-1934-11`，后者拉近到 10 级。
+- 故事 95 → 96 段；`check:story` 对 `s03b` 无告警。
 
 ## 来源
 
@@ -61,4 +64,4 @@
 - `pnpm validate:data`：通过。
 - `pnpm check:routes --atlas long-march`、`pnpm check:heads --atlas long-march`、
   `pnpm check:route-time --atlas long-march --fail --days 15`、`pnpm check:story` 均通过。
-- 事件数 343 → 344，故事仍为 95 段。
+- 事件数 343 → 344，故事 95 → 96 段。
