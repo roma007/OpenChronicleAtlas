@@ -3963,7 +3963,10 @@
       "tongdao-1934-12",
       "houchang-1934-12",
       "red-army-jin-qian-1934-12",
-      "kmt-guizhou-redeployment-1934-12"
+      "kmt-guizhou-redeployment-1934-12",
+      "changde-qianzhi-1934-12",
+      "guangzhao-1935-01",
+      "shannan-1935-02"
     ],
     "importance": 2,
     "extensions": {
@@ -4105,6 +4108,218 @@
       "liping-military-order-1934-12",
       "red-army-jin-qian-1934-12",
       "wujiang-1935-01"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "changde-qianzhi-1934-12",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "红二、红六军团常德牵制",
+      "en": "The Second and Sixth Army Groups' Diversion toward Changde"
+    },
+    "aliases": [
+      {
+        "zh": "浯溪河战斗",
+        "en": "Wuxihe Battle"
+      }
+    ],
+    "date": "1934-12-15",
+    "endDate": "1934-12-30",
+    "location": {
+      "lng": 111.5,
+      "lat": 28.98,
+      "place": {
+        "zh": "湖南桃源浯溪河—常德",
+        "en": "Wuxihe, Taoyuan, to Changde, Hunan"
+      }
+    },
+    "entityIds": [
+      "red-2-army",
+      "red-6-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "红二、红六军团奔袭浯溪河、兵临常德，迫使湘军回援，策应中央红军西进；12 月 30 日回师湘西苏区。",
+      "en": "The Second and Sixth Army Groups raided Wuxihe and appeared before Changde, forcing the Hunan army to send troops back and supporting the Central Red Army's westward advance; on 30 December they returned to the western Hunan Soviet area."
+    },
+    "description": {
+      "zh": "1934 年 12 月中旬，红二、红六军团为策应中央红军西进，向常德、桃源方向发动攻势。12 月初国民党军独立第 34 旅移至常德、桃源布防，旅长罗启疆将 3 个团分散配置。红军抓住其弱点，12 月 15 日冒雨疾行百余里进抵浯溪河附近，16 日晨突然发起进攻，击溃守敌，残敌向常德败逃；红军一部猛追，主力直取河洑，兵临常德城下（浯溪河战斗日期另有 12 月 17 日之说）。何键急令在湘南围堵中央红军的湘军回援。12 月 24 日红军撤围常德，26 日占领慈利县城，30 日西返大庸、永顺地区休整，湘西攻势结束。此战迫使国民党军从「追剿」中央红军的部队中抽调兵力回援湘西，在战略上配合了中央红军向贵州的进军。红二、红六军团 1934 年 12 月并未进入贵州，1935 年 11 月才撤离湘鄂川黔苏区开始长征。",
+      "en": "In mid-December 1934 the Second and Sixth Army Groups attacked toward Changde and Taoyuan to support the Central Red Army's westward advance. In early December the KMT 34th Independent Brigade under Luo Qijiang had moved to Changde and Taoyuan and dispersed its three regiments. Exploiting this, on 15 December the Red Army marched over a hundred li through rain to Wuxihe; on the morning of 16 December it attacked suddenly, routed the defenders, and drove the remnants toward Changde, with part of the force pursuing while the main body took Huifu and appeared before Changde (some sources date the Wuxihe battle to 17 December). He Jian urgently ordered Hunan troops besieging the Central Red Army in southern Hunan to return. On 24 December the Red Army lifted the siege of Changde, took Cili on 26 December, and on 30 December returned to Dayong and Yongshun, ending the western Hunan offensive. The operation forced the KMT to draw troops away from the pursuit of the Central Red Army, strategically supporting its advance into Guizhou. The Second and Sixth Army Groups did not enter Guizhou in December 1934; they left the Hunan-Hubei-Sichuan-Guizhou Soviet area only in November 1935."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "湘鄂川黔革命根据地——「中国南部苏维埃运动发展中最重要的柱石」",
+        "author": "徐艳、李涛（《人民日报》2021-06-17，共产党员网转载）",
+        "year": 2021,
+        "url": "https://www.12371.cn/2021/06/17/ARTI1623892960799591.shtml",
+        "note": "12 月初独立第 34 旅移常德桃源；15 日进抵浯溪河、16 日晨进攻；24 日撤围常德、26 日占慈利；击溃 15 个团、歼近 5 个团，迫使从追剿部队抽调 4 个师"
+      },
+      {
+        "title": "风掣红旗卷潇湘——红军长征在湖南",
+        "author": "湖南省委党史研究院（中共中央党史和文献研究院转载）",
+        "year": 2026,
+        "url": "https://www.dswxyjy.org.cn/n1/2026/0904/c244516-40792612.html",
+        "note": "湘西攻势迫使湘敌从南线抽调 3 个师、鄂敌调 3 个师，蒋介石令赣敌 1 个师增援常德、4 个师转湘黔边；12 月 30 日西返大庸永顺，湘西攻势基本结束"
+      },
+      {
+        "title": "常德市党史学习教育地图（浯溪河战役遗址）",
+        "author": "常德市自然资源和规划局",
+        "year": 2021,
+        "url": "https://zrzyhghj.changde.gov.cn/xwzx/gzdt/content_830421",
+        "note": "浯溪河战役遗址记 1934 年 12 月 17 日激战，为 16 日之外的另一说"
+      },
+      {
+        "title": "反「围剿」：红军激战棉花山",
+        "author": "湖南政协新闻网",
+        "year": 2023,
+        "url": "https://www.xiangshengnet.com/info/32535.html",
+        "note": "1934 年 12 月 26 日攻克慈利县城，次年 1 月 1 日向大庸转移"
+      }
+    ],
+    "relatedIds": [
+      "liping-1934-12",
+      "liping-military-order-1934-12",
+      "xiangechuanqian-tawo-1934-12",
+      "sangzhi-1935-11"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "guangzhao-1935-01",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "广昭战役",
+      "en": "Guangyuan–Zhaohua Campaign"
+    },
+    "date": "1935-01-22",
+    "location": {
+      "lng": 105.84,
+      "lat": 32.44,
+      "place": {
+        "zh": "四川广元、昭化",
+        "en": "Guangyuan and Zhaohua, Sichuan"
+      }
+    },
+    "entityIds": [
+      "red-4-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "红四方面军发起广昭战役，包围广元、昭化，歼胡宗南部一部，为策应中央红军作准备。",
+      "en": "The Fourth Front Army launched the Guangyuan–Zhaohua campaign, besieging the two towns and destroying part of Hu Zongnan's forces in preparation for supporting the Central Red Army."
+    },
+    "description": {
+      "zh": "1935 年 1 月下旬，红四方面军为执行清江渡会议确定的「川陕甘」计划、策应中央红军，集中十几个团发起广（元）昭（化）战役，包围广元、昭化，歼灭胡宗南部一部，扫清两城外围。战役发起日期有 1 月 12 日与 1 月 22 日两说。战役期间接到中央政治局、中革军委 1 月 22 日电示，要求红四方面军「迅速集结部队完成进攻准备，于最近时期实行向嘉陵江以西进攻」；红四方面军随即在旺苍坝召开紧急会议，决定暂停对胡宗南的进攻，集中主力准备强渡嘉陵江，策应中央红军。",
+      "en": "In late January 1935 the Fourth Front Army, carrying out the 'Sichuan-Shaanxi-Gansu' plan adopted at the Qingjiangdu conference and seeking to support the Central Red Army, concentrated more than ten regiments for the Guangyuan–Zhaohua campaign. It besieged Guangyuan and Zhaohua, destroyed part of Hu Zongnan's forces and cleared the outskirts of both towns. Sources differ on the start date, giving either 12 or 22 January. During the campaign the Political Bureau and the Military Commission telegraphed on 22 January, urging the Fourth Front Army to 'rapidly assemble and complete preparations for an offensive toward the west of the Jialing River at the earliest opportunity.' The Fourth Front Army immediately held an emergency meeting at Wangcangba and decided to suspend the attack on Hu Zongnan and concentrate its main force on forcing the Jialing River to support the Central Red Army."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "第十三章 强渡嘉陵江，红四方面军开始长征",
+        "author": "曲爱国、张从田（人民网·党史频道）",
+        "year": 2016,
+        "url": "http://dangshi.people.com.cn/n1/2016/0818/c406330-28647251.html",
+        "note": "1935 年 1 月 12 日集中 18 个团发起广昭战役；1 月 22 日中央电示后旺苍坝会议决定暂停进攻、准备渡江"
+      },
+      {
+        "title": "试论红四方面军强渡嘉陵江战役的历史意义",
+        "author": "广元市地方志编纂中心（方志四川）",
+        "year": 2023,
+        "url": "https://m.thepaper.cn/newsDetail_forward_21448801",
+        "note": "1935 年 1 月 22 日主动出击发起广昭战役；战役第一天接到中央「全力向西进攻」电示"
+      },
+      {
+        "title": "嘉陵江战役：大规模强渡江河的模范战例",
+        "author": "中国国防报（人民周刊网）",
+        "year": 2023,
+        "url": "https://www.peopleweekly.cn/html/2023/wenshi_0324/162521.html",
+        "note": "1935 年 1 月 22 日发起广昭战役，决定吃掉相对孤立的胡宗南部"
+      },
+      {
+        "title": "强渡嘉陵江 迎接党中央——父亲徐向前长征中的一段故事",
+        "author": "徐小岩（中共中央党史和文献研究院转载）",
+        "year": 2017,
+        "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423732-30943576.html",
+        "note": "1 月下旬发起广昭战役，1 月 22 日战役打响，激战数日后奉中央电示暂停"
+      }
+    ],
+    "relatedIds": [
+      "liping-military-order-1934-12",
+      "shannan-1935-02",
+      "jialing-jiang-1935-03"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "shannan-1935-02",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "陕南战役",
+      "en": "Southern Shaanxi Campaign"
+    },
+    "date": "1935-02-03",
+    "endDate": "1935-02-09",
+    "location": {
+      "lng": 106.26,
+      "lat": 32.83,
+      "place": {
+        "zh": "陕西宁强（宁羌）、沔县、阳平关",
+        "en": "Ningqiang, Mianxian and Yangpingguan, southern Shaanxi"
+      }
+    },
+    "entityIds": [
+      "red-4-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "红四方面军以 12 个团出击陕南，连克宁羌、沔县、阳平关，调动沿江敌军北向，为强渡嘉陵江创造战机。",
+      "en": "The Fourth Front Army sent twelve regiments into southern Shaanxi, taking Ningqiang, Mianxian and Yangpingguan and drawing the river-line enemy northward, creating the opportunity to force the Jialing River."
+    },
+    "description": {
+      "zh": "1935 年 2 月上旬，红四方面军以 12 个团出击陕南，发起陕南战役，目的是迷惑和调动沿江国民党军北上，为在苍溪、阆中之间强渡嘉陵江创造有利条件。至 2 月 9 日，红军连克宁羌（今宁强）、沔县县城和阳平关，歼敌 4 个多团，俘敌 4000 余人，并吸收大批青壮年参军，随后围攻褒城、直抵汉中城郊。国民党军急忙调兵向川陕边境增援；战役目的达到后，红四方面军于 2 月中旬回师川北，全力投入渡江准备。",
+      "en": "In early February 1935 the Fourth Front Army sent twelve regiments into southern Shaanxi, launching the Southern Shaanxi campaign to deceive and draw the KMT river-line forces northward, creating favourable conditions for forcing the Jialing River between Cangxi and Langzhong. By 9 February the Red Army had taken Ningqiang (then Ningqiang/宁羌), Mianxian and Yangpingguan, destroyed more than four enemy regiments, captured over 4,000 troops and recruited many young men, then besieged Baocheng and reached the outskirts of Hanzhong. The KMT hastily moved troops toward the Sichuan–Shaanxi border; with the aim achieved, the Fourth Front Army returned to northern Sichuan in mid-February and threw itself into preparations for the river crossing."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "第十三章 强渡嘉陵江，红四方面军开始长征",
+        "author": "曲爱国、张从田（人民网·党史频道）",
+        "year": 2016,
+        "url": "http://dangshi.people.com.cn/n1/2016/0818/c406330-28647251.html",
+        "note": "2 月 3 日徐向前率部发起陕南战役；集中红 4 军 6 个团、红 30 军 4 个团、红 9 军 2 个团共 12 个团；至 2 月 9 日连克宁羌、沔县、阳平关，歼敌 4 个多团、俘 4000 余人"
+      },
+      {
+        "title": "试论红四方面军强渡嘉陵江战役的历史意义",
+        "author": "广元市地方志编纂中心（方志四川）",
+        "year": 2023,
+        "url": "https://m.thepaper.cn/newsDetail_forward_21448801",
+        "note": "陕南战役先后占领宁强、阳平关和沔县，围攻褒城、直抵汉中城郊，打乱敌军部署"
+      },
+      {
+        "title": "嘉陵江战役：大规模强渡江河的模范战例",
+        "author": "中国国防报（人民周刊网）",
+        "year": 2023,
+        "url": "https://www.peopleweekly.cn/html/2023/wenshi_0324/162521.html",
+        "note": "1935 年 2 月初以 12 个团出击陕南，迷惑调动敌军北上；2 月中旬回师川北"
+      }
+    ],
+    "relatedIds": [
+      "guangzhao-1935-01",
+      "jialing-jiang-1935-03"
     ],
     "importance": 2,
     "extensions": {
@@ -7029,6 +7244,8 @@
       }
     ],
     "relatedIds": [
+      "guangzhao-1935-01",
+      "shannan-1935-02",
       "maogong-1935-06",
       "kmt-red4-blockade-1935-05",
       "dawei-meeting-1935-06",
