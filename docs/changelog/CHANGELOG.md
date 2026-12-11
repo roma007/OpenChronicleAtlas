@@ -1,3 +1,12 @@
+## 2026-12-11 · iOS build 10349（1.0.349）上传并补齐版本记录
+
+- 用户 Xcode 归档上传 build `10349`（marketing `1.0.349`），`processingState VALID`
+- ASC 上传不自动建版本记录，用 ASC API 补建 `appStoreVersions`（IOS / 1.0.349）、
+  挂载 build 10349、写入 zh-Hans「此版本的新增内容」
+- 截图组（iPhone 6.1 / iPad Pro 12.9）、审核联系人信息已随版本继承
+- 该构建包含：隐私同意改版、Apple 冷启动静默补报、新版付费墙
+- 剩余：ASC 版本页「添加以供审核」→「提交审核」（用户点击）
+
 ## 2026-12-11 · 文档：决定不接入微信 JS-SDK 自定义分享卡片
 
 ### Notes
