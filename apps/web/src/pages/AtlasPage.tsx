@@ -9,6 +9,8 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { EventDetailPanel } from '../components/detail/EventDetailPanel';
 import { RouteDetailPanel } from '../components/detail/RouteDetailPanel';
 import { Legend } from '../components/layout/Legend';
+import { ShareButton } from '../components/layout/ShareButton';
+import { ShareToast } from '../components/layout/ShareToast';
 import { Timeline } from '../components/timeline/Timeline';
 import { StoryPanel } from '../components/story/StoryPanel';
 import { MapCanvas } from '../components/map/MapCanvas';
@@ -179,7 +181,7 @@ export function AtlasPage() {
               {membershipEnabled ? (
                 <Link
                   to="/membership"
-                  className="max-[359px]:hidden shrink-0 rounded-full border border-cinnabar/30 px-3 py-1.5 text-xs text-cinnabar transition hover:bg-cinnabar hover:text-parchment"
+                  className="hidden shrink-0 rounded-full border border-cinnabar/30 px-3 py-1.5 text-xs text-cinnabar transition hover:bg-cinnabar hover:text-parchment sm:inline-flex"
                 >
                   {t('nav.membership')}
                 </Link>
@@ -190,6 +192,7 @@ export function AtlasPage() {
               <div className="shrink-0">
                 <LanguageToggle />
               </div>
+              <ShareButton />
               <button
                 type="button"
                 onClick={() => setFiltersOpen(true)}
@@ -283,6 +286,8 @@ export function AtlasPage() {
           </div>
         </div>
       ) : null}
+
+      <ShareToast />
     </div>
   );
 }
