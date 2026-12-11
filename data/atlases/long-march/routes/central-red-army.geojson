@@ -2552,6 +2552,52 @@
           "en": "Red Army crossing the highway"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.735,
+            26.995
+          ],
+          [
+            107.466,
+            27.078
+          ],
+          [
+            107.3,
+            27.16
+          ],
+          [
+            106.95,
+            27.25
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1934-12-28",
+        "endDate": "1935-01-02",
+        "order": 113,
+        "segmentType": "advance",
+        "name": {
+          "zh": "黄平旧州—瓮安—茶山关（左路开进）",
+          "en": "Jiuzhou–Weng'an–Chashanguan (left column approach)"
+        },
+        "description": {
+          "zh": "1934 年 12 月 28 日中央红军在黄平旧州分兵后，红 3 军团经瓮安县城、中坪向开阳茶山关渡口开进，12 月 29 日晨攻占瓮安县城。路线为示意，具体过路点待考。",
+          "en": "After the Central Red Army divided at Jiuzhou in Huangping on 28 December 1934, the 3rd Army Corps advanced through Weng'an county town and Zhongping toward the Chashanguan ferry in Kaiyang, taking Weng'an at dawn on 29 December. The route is schematic; exact crossing points await verification."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 旧州—瓮安—茶山关",
+          "en": "Red Army: Jiuzhou–Weng'an–Chashanguan"
+        }
+      }
     }
   ]
 }
