@@ -5,6 +5,7 @@ import {
   resolveLocalized,
   segmentTypeLabel,
 } from '@atlas/shared';
+import { ShareButton } from '../layout/ShareButton';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 import { useI18n } from '../../hooks/useI18n';
 
@@ -90,14 +91,23 @@ export function RouteDetailPanel() {
         <span className="rounded-full bg-cinnabar/10 px-2.5 py-1 text-[11px] tracking-wider text-cinnabar">
           {segmentTypeLabel(route.properties.segmentType, locale)}
         </span>
-        <button
-          type="button"
-          aria-label={t('detail.close')}
-          onClick={() => selectRoute(null)}
-          className="grid h-8 w-8 place-items-center rounded-full border border-ink/10 text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
-        >
-          ✕
-        </button>
+        <div className="flex items-center gap-2">
+          <ShareButton
+            route={{
+              entityId: route.properties.entityId,
+              order: route.properties.order,
+            }}
+            className="rounded-full border border-ink/10 px-2.5 py-1 text-[11px] text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
+          />
+          <button
+            type="button"
+            aria-label={t('detail.close')}
+            onClick={() => selectRoute(null)}
+            className="grid h-8 w-8 place-items-center rounded-full border border-ink/10 text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
+          >
+            ✕
+          </button>
+        </div>
       </div>
 
       <h2 className="mt-3 font-serif text-2xl font-semibold leading-snug tracking-wide text-ink">

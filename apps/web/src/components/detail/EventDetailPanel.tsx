@@ -12,6 +12,7 @@ import {
 } from '@atlas/shared';
 import { lazy, Suspense, useCallback, useEffect, useRef } from 'react';
 import { dataUrl } from '../../data/client';
+import { ShareButton } from '../layout/ShareButton';
 import { useAtlasStore } from '../../stores/useAtlasStore';
 import { useI18n } from '../../hooks/useI18n';
 
@@ -128,6 +129,10 @@ export function EventDetailPanel() {
         </span>
 
         <div className="flex items-center gap-2">
+          <ShareButton
+            eventId={event.id}
+            className="rounded-full border border-ink/10 px-2.5 py-1 text-[11px] text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
+          />
           <button
             ref={closeButtonRef}
             type="button"
