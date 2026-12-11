@@ -16,6 +16,7 @@ import { BasemapToggle } from '../components/map/BasemapToggle';
 import { useAtlasStore } from '../stores/useAtlasStore';
 import { LanguageToggle } from '../components/layout/LanguageToggle';
 import { membershipEnabled } from '../data/membership';
+import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useI18n } from '../hooks/useI18n';
 
 export function AtlasPage() {
@@ -109,6 +110,21 @@ export function AtlasPage() {
   ]);
 
   const manifest = dataset && dataset.manifest.id === atlasId ? dataset.manifest : null;
+  const metaTitle = manifest
+    ? `${resolveLocalized(manifest.title, locale)} · 史迹时空`
+    : undefined;
+  const metaDescription = manifest?.description
+    ? resolveLocalized(manifest.description, locale).replace(/\s+/g, ' ').slice(0, 120)
+    : undefined;
+  const metaImage = manifest?.cover
+    ? `/data/atlases/${manifest.id}/${manifest.cover}`
+    : undefined;
+  useDocumentMeta({
+    title: metaTitle,
+    description: metaDescription,
+    image: metaImage,
+  });
+
   const storyAvailable = manifest?.id === 'long-march';
   const modeTabs = storyAvailable ? (
     <StoryModeTabs
@@ -121,62 +137,72 @@ export function AtlasPage() {
   ) : undefined;
 
   return (
-    <div id="main-content" tabIndex={-1} className="relative h-screen w-screen overflow-hidden bg-ink outline-none">
+    <div
+      id="main-content"
+      tabIndex={-1}
+      className="atlas-viewport relative w-full overflow-hidden bg-ink outline-none"
+    >
       <MapCanvas />
 
       <header className="pointer-events-none absolute inset-x-0 top-0 z-30">
-        <div className="pointer-events-auto flex items-center justify-between gap-4 border-b border-ink/10 bg-parchment/95 px-4 py-3 shadow-sm backdrop-blur md:px-6">
-          <div className="flex min-w-0 items-center gap-3">
-            <Link
-              to="/"
-              className="shrink-0 rounded-full border border-ink/10 px-3 py-1.5 text-xs text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
-            >
-              {t('nav.backToAtlases')}
-            </Link>
-            <Link
-              to="/search"
-              className="shrink-0 rounded-full border border-ink/10 px-3 py-1.5 text-xs text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
-            >
-              {t('nav.search')}
-            </Link>
-            {membershipEnabled ? (
+        <div className="pointer-events-auto border-b border-ink/10 bg-parchment/95 px-4 pb-2.5 pt-[calc(0.625rem+env(safe-area-inset-top))] shadow-sm backdrop-blur md:px-6 md:py-3">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2 md:flex-nowrap">
+            <div className="flex min-w-0 flex-1 items-center gap-3 md:flex-none">
               <Link
-                to="/membership"
-                className="shrink-0 rounded-full border border-cinnabar/30 px-3 py-1.5 text-xs text-cinnabar transition hover:bg-cinnabar hover:text-parchment"
+                to="/"
+                className="shrink-0 rounded-full border border-ink/10 px-3 py-1.5 text-xs text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
               >
-                {t('nav.membership')}
+                {t('nav.backToAtlases')}
               </Link>
-            ) : null}
-            <div className="min-w-0">
-              <h1 className="truncate font-serif text-lg font-semibold tracking-wider text-ink">
-                {manifest ? resolveLocalized(manifest.title, locale) : t('common.loading')}
-              </h1>
-              {manifest?.subtitle ? (
-                <p className="truncate text-[11px] tracking-wider text-ink-soft/70">
-                  {resolveLocalized(manifest.subtitle, locale)}
-                </p>
-              ) : null}
+              <div className="min-w-0 flex-1 md:flex-none">
+                <h1 className="truncate font-serif text-lg font-semibold tracking-wider text-ink">
+                  {manifest ? resolveLocalized(manifest.title, locale) : t('common.loading')}
+                </h1>
+                {manifest?.subtitle ? (
+                  <p className="truncate text-[11px] tracking-wider text-ink-soft/70">
+                    {resolveLocalized(manifest.subtitle, locale)}
+                  </p>
+                ) : null}
+              </div>
             </div>
-          </div>
 
-          <div className="flex shrink-0 items-center gap-3">
-            <BasemapToggle />
-            <LanguageToggle />
-            <button
-              type="button"
-              onClick={() => setFiltersOpen(true)}
-              className="rounded-full border border-ink/10 px-3 py-1.5 text-xs text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar md:hidden"
-            >
-              {t('atlas.filters')}
-            </button>
-            <div className="hidden text-right text-[11px] leading-5 text-ink-soft/60 md:block">
-              {t(
-                basemap === 'satellite'
-                  ? 'atlas.mapAttribution.satellite'
-                  : 'atlas.mapAttribution',
-              )}
-              <br />
-              {t('atlas.draft')}
+            <div className="flex w-full items-center gap-1.5 overflow-x-auto pb-0.5 sm:gap-2 md:ml-auto md:w-auto md:overflow-visible md:pb-0">
+              <Link
+                to="/search"
+                className="shrink-0 rounded-full border border-ink/10 px-3 py-1.5 text-xs text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
+              >
+                {t('nav.search')}
+              </Link>
+              {membershipEnabled ? (
+                <Link
+                  to="/membership"
+                  className="max-[359px]:hidden shrink-0 rounded-full border border-cinnabar/30 px-3 py-1.5 text-xs text-cinnabar transition hover:bg-cinnabar hover:text-parchment"
+                >
+                  {t('nav.membership')}
+                </Link>
+              ) : null}
+              <div className="shrink-0">
+                <BasemapToggle />
+              </div>
+              <div className="shrink-0">
+                <LanguageToggle />
+              </div>
+              <button
+                type="button"
+                onClick={() => setFiltersOpen(true)}
+                className="shrink-0 rounded-full border border-ink/10 px-3 py-1.5 text-xs text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar md:hidden"
+              >
+                {t('atlas.filters')}
+              </button>
+              <div className="hidden text-right text-[11px] leading-5 text-ink-soft/60 md:block">
+                {t(
+                  basemap === 'satellite'
+                    ? 'atlas.mapAttribution.satellite'
+                    : 'atlas.mapAttribution',
+                )}
+                <br />
+                {t('atlas.draft')}
+              </div>
             </div>
           </div>
         </div>
@@ -280,7 +306,7 @@ function StoryModeTabs({
     >
       <span
         aria-hidden
-        className="pointer-events-none absolute bottom-1 left-1 top-1 w-16 rounded-full bg-cinnabar shadow-[0_2px_8px_rgba(140,47,36,0.32)] transition-transform duration-300 ease-out motion-reduce:transition-none"
+        className="pointer-events-none absolute bottom-1 left-1 top-1 w-12 rounded-full bg-cinnabar shadow-[0_2px_8px_rgba(140,47,36,0.32)] transition-transform duration-300 ease-out motion-reduce:transition-none sm:w-16"
         style={{ transform: `translateX(${activeIndex * 100}%)` }}
       />
       {tabs.map((tab) => {
@@ -292,7 +318,7 @@ function StoryModeTabs({
             role="tab"
             aria-selected={active}
             onClick={() => onChange(tab.id)}
-            className={`relative z-10 w-16 rounded-full py-1 text-[11px] transition-colors duration-200 ${
+            className={`relative z-10 w-12 rounded-full py-1 text-[10px] transition-colors duration-200 sm:w-16 sm:text-[11px] ${
               active ? 'text-parchment' : 'text-ink-soft/70 hover:text-cinnabar'
             }`}
           >

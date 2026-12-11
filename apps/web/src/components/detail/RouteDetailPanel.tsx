@@ -84,7 +84,7 @@ export function RouteDetailPanel() {
       role="dialog"
       aria-modal="false"
       aria-label={t('route.detail')}
-      className="atlas-scrollbar absolute inset-x-0 bottom-0 z-40 max-h-[62vh] overflow-y-auto rounded-t-2xl border-t border-ink/10 bg-parchment p-5 shadow-panel md:inset-y-auto md:bottom-44 md:left-auto md:right-6 md:top-24 md:max-h-[calc(100vh-16rem)] md:w-[24rem] md:rounded-2xl md:border"
+      className="atlas-scrollbar absolute inset-x-0 bottom-0 z-40 max-h-[62vh] overflow-y-auto rounded-t-2xl border-t border-ink/10 bg-parchment p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-panel md:inset-y-auto md:bottom-44 md:left-auto md:right-6 md:top-24 md:max-h-[calc(100vh-16rem)] md:w-[24rem] md:rounded-2xl md:border md:p-5"
     >
       <div className="flex items-start justify-between gap-3">
         <span className="rounded-full bg-cinnabar/10 px-2.5 py-1 text-[11px] tracking-wider text-cinnabar">

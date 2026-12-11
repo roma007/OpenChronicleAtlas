@@ -1,3 +1,25 @@
+## 2026-12-11 · Apple App Store Server API 401 定位并打通（JWT 必须带 bid）
+
+### Fixed
+- **根因**：JWT payload 缺 `bid`（bundle ID）。补上 `bid: com.openchronicle.atlas` 后
+  测试通知接口由 401 变 200；Apple 文档把 `bid` 标为可选，本账号实际强制要求
+- 已排除项（记录以免重复排查）：密钥未激活、p8 与 kid 不匹配、issuer 不一致、
+  付费协议失效、`typ`/`exp`/HTTP 版本变体 —— 均非原因
+  - 判别特征：`kid` 与自己 p8 → 401 空 body；`kid` 与别人 p8 → `Unauthenticated`
+
+### Verified（线上实测）
+- `POST /inApps/v1/notifications/test` 生产与沙盒 host 均 200，返回 `testNotificationToken`
+- 服务器 `apple_notifications` 表新增 4 行 `TEST`，1–2 秒内到达
+  （07:43:05 / 07:43:06 / 07:44:08 / 07:44:10 UTC），说明
+  Apple 推送 → HTTPS 200 → **根证书 JWS 验签通过** → 落库，全链路成立
+
+### Changed
+- JWT 生成脚本从 `/tmp` 迁到 `~/.config/openchronicle/asc-iap-jwt.mjs`（600），
+  `bid` 写死为本 App，避免下一轮再丢脚本/再踩 `bid`
+
+### 兼容性
+- 纯文档 + 运维脚本，无代码/数据/接口变更；`1.0.338` 旧客户端不受影响
+
 ## 2026-12-11 · 数据：湘江战役前后毛泽东主张与通道会议表述校正
 
 ### Changed

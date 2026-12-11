@@ -286,7 +286,7 @@ export function Timeline({ tabs }: { tabs?: ReactNode }) {
   return (
     <section
       aria-label={t('timeline.label')}
-      className="pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 pb-3 md:px-6 md:pb-5"
+      className="pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 pb-safe md:px-6"
     >
       <div className="pointer-events-auto mx-auto h-[10.25rem] max-w-4xl rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
         <div className="relative mb-2 flex min-h-10 items-center gap-3">
@@ -308,7 +308,7 @@ export function Timeline({ tabs }: { tabs?: ReactNode }) {
                     {bubbleEntityName}
                   </span>
                 ) : null}
-                <span className="max-w-full truncate font-serif text-sm font-semibold text-ink">
+                <span className="block max-w-full truncate font-serif text-sm font-semibold text-ink">
                   {resolveLocalized(bubbleEvent.name, locale)}
                 </span>
               </>
@@ -341,7 +341,7 @@ export function Timeline({ tabs }: { tabs?: ReactNode }) {
             </span>
           </button>
 
-          <div className="flex shrink-0 items-center gap-1">
+          <div className="hidden shrink-0 items-center gap-1 sm:flex">
             <button
               type="button"
               aria-label={t('event.previous')}
@@ -375,7 +375,7 @@ export function Timeline({ tabs }: { tabs?: ReactNode }) {
           <div className="min-w-0 flex-1">
             <div className="relative h-5 text-[11px]">
               <span
-                className={`absolute left-0 top-0 -translate-x-1/2 whitespace-nowrap tabular-nums text-ink-soft/60 transition-opacity ${
+                className={`absolute left-0 top-0 hidden -translate-x-1/2 whitespace-nowrap tabular-nums text-ink-soft/60 transition-opacity sm:block ${
                   ratio < 0.06 ? 'opacity-0' : 'opacity-100'
                 }`}
               >
@@ -543,7 +543,7 @@ export function Timeline({ tabs }: { tabs?: ReactNode }) {
             aria-label={t('timeline.speed')}
             value={speed}
             onChange={(event) => setSpeed(Number(event.target.value) as PlaybackSpeed)}
-            className="shrink-0 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft"
+            className="w-14 shrink-0 rounded-md border border-ink/15 bg-parchment px-1 py-1 text-[11px] text-ink-soft max-[359px]:hidden sm:w-auto sm:px-2"
           >
             {SPEEDS.map((value) => (
               <option key={value} value={value}>
