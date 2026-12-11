@@ -4,12 +4,18 @@ import { useAtlasStore } from '../stores/useAtlasStore';
 import { AtlasCard } from '../components/atlas/AtlasCard';
 import { LanguageToggle } from '../components/layout/LanguageToggle';
 import { membershipEnabled } from '../data/membership';
+import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useI18n } from '../hooks/useI18n';
 import { SITE_ICP, SITE_PSB } from '../config/site';
 
 export function AtlasGalleryPage() {
   const { index, loading, error, loadIndex } = useAtlasStore();
   const { t } = useI18n();
+
+  useDocumentMeta({
+    title: t('app.title'),
+    description: t('app.tagline'),
+  });
 
   useEffect(() => {
     void loadIndex();

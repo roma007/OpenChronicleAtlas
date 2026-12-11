@@ -639,7 +639,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
             {playing ? '❚❚' : '▶'}
           </span>
         </button>
-        <div className="flex shrink-0 items-center gap-1">
+        <div className="hidden shrink-0 items-center gap-1 sm:flex">
           <button
             type="button"
             onClick={() => goTo(index - 1)}
@@ -671,7 +671,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
           className="min-w-0 flex-1 accent-cinnabar"
         />
 
-        <span className="shrink-0 text-[10px] tabular-nums text-ink-soft/70">
+        <span className="hidden shrink-0 text-[10px] tabular-nums text-ink-soft/70 sm:inline">
           {formatStoryClock(globalProgress)} / {formatStoryClock(totalDuration)}
         </span>
 
@@ -679,7 +679,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
           aria-label={t('story.chapter')}
           value={index}
           onChange={(changeEvent) => goTo(Number(changeEvent.target.value))}
-          className="max-w-[9rem] shrink-0 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft"
+          className="hidden max-w-[9rem] shrink-0 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft sm:block"
         >
           {flat.map((entry, entryIndex) => (
             <option key={entry.segment.id} value={entryIndex}>
@@ -693,7 +693,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
           aria-label={t('story.speed')}
           value={speed}
           onChange={(changeEvent) => changeSpeed(Number(changeEvent.target.value))}
-          className="shrink-0 rounded-md border border-ink/15 bg-parchment px-2 py-1 text-[11px] text-ink-soft"
+          className="w-14 shrink-0 rounded-md border border-ink/15 bg-parchment px-1 py-1 text-[11px] text-ink-soft max-[359px]:hidden sm:w-auto sm:px-2"
         >
           {SPEEDS.map((value) => (
             <option key={value} value={value}>
@@ -719,9 +719,9 @@ function StoryShell({
   return (
     <section
       aria-label="语音讲解"
-      className="pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 pb-3 md:px-6 md:pb-5"
+      className="pointer-events-none absolute inset-x-0 bottom-0 z-30 px-3 pb-safe md:px-6"
     >
-      <div className="pointer-events-auto mx-auto flex h-[10.25rem] max-w-4xl flex-col rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:px-4">
+      <div className="pointer-events-auto mx-auto flex min-h-[10.25rem] max-w-4xl flex-col rounded-2xl border border-ink/10 bg-parchment/95 px-3 py-3 shadow-panel backdrop-blur md:h-[10.25rem] md:px-4">
         {tabs || subtitle ? (
           <div className="relative mb-1 flex shrink-0 items-center gap-3 sm:min-h-16">
             {tabs ? <div className="shrink-0">{tabs}</div> : null}
