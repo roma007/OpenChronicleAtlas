@@ -1,3 +1,35 @@
+## [v1.0.349] 2026-12-11 · 语音付费墙友好化（APP + 网页/桌面）+ 多端一致铁律
+
+### Changed
+- 付费墙文案与结构重写（`VoicePaywallSheet` / `VoicePaywall`）：
+  - 标题从「会员专享」改为「这段语音需要会员」，正文说清免费范围与会员范围
+  - 新增三条权益清单（全部语音 / 新增专题自动包含 / 一个账号三端通用）
+  - 明示价格 `¥9.90 / 月 · ¥68 / 年（年卡约 ¥5.7/月）`
+  - 主按钮「开通会员」直达会员页，次按钮「先看看地图」可退出，附自动续费与取消路径说明
+  - 去掉过时文案「会员功能即将开放，请稍后再试」
+- 共享 i18n：新增 `story.paywall*` 7 条；修正 `member.purchaseSoon` /
+  `member.webPurchaseOnly` / `member.webOnlyShort`（原来还写着「仅支持 iOS 端」「内购接入中」）
+- 移动端会员页：未登录时统一提示「登录后可购买」，已登录且当前端不能收款才提示去手机购买
+
+### Fixed
+- **匿名用户看不到付费墙**：`fetchPlaybackUrl` 只映射 `MEMBERSHIP_REQUIRED`(403)，
+  未登录时服务端先回 401 → 用户看到「加载失败」。三端统一把 401 也视为需要会员
+- **网页遮罩只有 162px 高**：故事面板的 `backdrop-blur` 给 `fixed` 造了包含块，
+  付费墙被裁在面板内。改为 `createPortal(document.body)`，遮罩恢复整屏，
+  并让遮罩层可滚动，矮窗口（桌面端）也能滚到「开通会员」
+
+### Added
+- `AGENTS.md` **1.2 多端一致铁律（APP / 桌面 / 网页）**：需求默认三端生效；
+  只改一端必须写明平台理由；文案/常量只放 `packages/shared`；能力差异用文案说明而非删入口；
+  桌面按窄/矮窗口验收；提交前三端 typecheck/lint/build；回归清单进 `docs/conversations/`
+
+### Verified
+- 网页本地实测：匿名选锁定段 → 401 → 付费墙；1000×700 与 358px 卡片宽、中英各一次，
+  无溢出、CTA 可见
+- `pnpm typecheck` / `pnpm lint` / `pnpm --filter @atlas/web build` /
+  `pnpm --filter @atlas/desktop web:build` 全部通过
+- 未跑 APP 模拟器与 Tauri 窗口实机（同构改动，记入对话记录待办）
+
 ## 2026-12-11 · 华为 AppGallery 审核通过并上架（1.0.343）
 
 ### 结果

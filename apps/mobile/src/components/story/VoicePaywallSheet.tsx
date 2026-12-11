@@ -1,12 +1,18 @@
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useI18n } from '../../hooks/useI18n';
 import type { RootStackParamList } from '../../navigation/types';
 import { AnimatedPressable } from '../common/AnimatedPressable';
 import { colors, radii, spacing } from '../../theme';
 
-/** 会员付费墙占位；支付/登录接入后在这里替换为计划与内购入口。 */
+/**
+ * 语音付费墙。
+ *
+ * 免费用户播到收费段时弹出：说清「为什么被拦」「开会员能得到什么」「多少钱」，
+ * 主按钮直接进会员页，次按钮回地图，不把用户堵死在弹窗里。
+ * 卡片整体可滚动，避免小屏 + 长文案（英文）被截断。
+ */
 export function VoicePaywallSheet({
   visible,
   onClose,
@@ -17,26 +23,54 @@ export function VoicePaywallSheet({
   const { t } = useI18n();
   const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>();
 
+  const benefits = [
+    t('story.paywallBenefitAll'),
+    t('story.paywallBenefitNew'),
+    t('story.paywallBenefitDevices'),
+  ];
+
   return (
     <Modal visible={visible} transparent animationType="fade" onRequestClose={onClose}>
       <View style={styles.root}>
         <Pressable style={StyleSheet.absoluteFill} onPress={onClose} />
         <View style={styles.card} onStartShouldSetResponder={() => true}>
-          <Text style={styles.kicker}>{t('story.aiVoice')}</Text>
-          <Text style={styles.title}>{t('story.membershipTitle')}</Text>
-          <Text style={styles.body}>{t('story.membershipBody')}</Text>
-          <AnimatedPressable
-            style={styles.button}
-            onPress={() => {
-              onClose();
-              navigation.navigate('Membership');
-            }}
+          <ScrollView
+            contentContainerStyle={styles.cardContent}
+            showsVerticalScrollIndicator={false}
           >
-            <Text style={styles.buttonText}>{t('nav.membership')}</Text>
-          </AnimatedPressable>
-          <AnimatedPressable style={styles.closeButton} onPress={onClose}>
-            <Text style={styles.closeButtonText}>{t('story.membershipClose')}</Text>
-          </AnimatedPressable>
+            <Text style={styles.kicker}>{t('story.paywallKicker')}</Text>
+            <Text style={styles.title}>{t('story.membershipTitle')}</Text>
+            <Text style={styles.body}>{t('story.membershipBody')}</Text>
+
+            <View style={styles.benefits}>
+              {benefits.map((benefit) => (
+                <View key={benefit} style={styles.benefitRow}>
+                  <Text style={styles.check}>✓</Text>
+                  <Text style={styles.benefitText}>{benefit}</Text>
+                </View>
+              ))}
+            </View>
+
+            <Text style={styles.price}>{t('story.paywallPrice')}</Text>
+
+            <AnimatedPressable
+              style={styles.button}
+              onPress={() => {
+                onClose();
+                navigation.navigate('Membership');
+              }}
+              accessibilityRole="button"
+              accessibilityLabel={t('story.paywallCta')}
+            >
+              <Text style={styles.buttonText}>{t('story.paywallCta')}</Text>
+            </AnimatedPressable>
+
+            <AnimatedPressable style={styles.closeButton} onPress={onClose}>
+              <Text style={styles.closeButtonText}>{t('story.membershipClose')}</Text>
+            </AnimatedPressable>
+
+            <Text style={styles.note}>{t('story.paywallNote')}</Text>
+          </ScrollView>
         </View>
       </View>
     </Modal>
@@ -51,8 +85,11 @@ const styles = StyleSheet.create({
     backgroundColor: colors.overlay,
   },
   card: {
+    maxHeight: '86%',
     borderRadius: radii.lg,
     backgroundColor: colors.parchment,
+  },
+  cardContent: {
     padding: spacing.lg,
   },
   kicker: {
@@ -72,16 +109,42 @@ const styles = StyleSheet.create({
     lineHeight: 22,
     color: colors.inkSoft,
   },
+  benefits: {
+    marginTop: spacing.md,
+    gap: 6,
+  },
+  benefitRow: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    gap: 8,
+  },
+  check: {
+    fontSize: 13,
+    lineHeight: 20,
+    color: colors.cinnabar,
+  },
+  benefitText: {
+    flex: 1,
+    fontSize: 13,
+    lineHeight: 20,
+    color: colors.ink,
+  },
+  price: {
+    marginTop: spacing.md,
+    fontSize: 15,
+    fontWeight: '600',
+    color: colors.cinnabar,
+  },
   button: {
-    marginTop: spacing.lg,
+    marginTop: spacing.md,
     borderRadius: 999,
     backgroundColor: colors.cinnabar,
-    paddingVertical: 11,
+    paddingVertical: 12,
     alignItems: 'center',
   },
   buttonText: {
     color: colors.parchment,
-    fontSize: 14,
+    fontSize: 15,
     fontWeight: '600',
   },
   closeButton: {
@@ -95,5 +158,11 @@ const styles = StyleSheet.create({
   closeButtonText: {
     color: colors.inkSoft,
     fontSize: 13,
+  },
+  note: {
+    marginTop: spacing.sm,
+    fontSize: 11,
+    lineHeight: 16,
+    color: colors.inkSoft + 'cc',
   },
 });

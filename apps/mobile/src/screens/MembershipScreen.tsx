@@ -308,7 +308,8 @@ export function MembershipScreen({ navigation }: Props) {
                   </Text>
                   <View style={styles.planButtonDisabled}>
                     <Text style={styles.planButtonText}>
-                      {Platform.OS === 'ios' ? t('member.loginToBuy') : t('member.purchaseSoon')}
+                      {/* 未登录先引导登录；已登录但当前端不能收款（网页/桌面）才提示去手机买 */}
+                      {!user ? t('member.loginToBuy') : t('member.purchaseSoon')}
                     </Text>
                   </View>
                 </View>
