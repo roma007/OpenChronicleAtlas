@@ -4,7 +4,8 @@
 背景
 ----
 长征专题此前只有事件与路线，没有「根据地范围」这一层。本脚本把
-中央苏区、西北革命根据地（陕甘边/陕北/陕甘宁）、湘鄂川黔苏区
+中央苏区、西北革命根据地（陕甘边/陕北/陕甘宁）、湘鄂川黔苏区、
+闽浙赣苏区、湘赣苏区、川陕苏区、鄂豫皖苏区、琼崖苏区
 按时间切片画成示意面，供地图「时代疆域遮罩」随时间轴显隐。
 
 数据性质
@@ -122,6 +123,106 @@ C = {
     "来凤": (109.41, 29.49),
     "咸丰": (109.15, 29.68),
     "鹤峰": (110.03, 29.89),
+    # 闽浙赣
+    "弋阳": (117.43, 28.38),
+    "横峰": (117.60, 28.41),
+    "德兴": (117.58, 28.95),
+    "贵溪": (117.24, 28.29),
+    "万年": (117.06, 28.69),
+    "余江": (116.82, 28.20),
+    "乐平": (117.13, 28.96),
+    "上饶": (117.97, 28.45),
+    "玉山": (118.24, 28.68),
+    "余干": (116.69, 28.70),
+    "婺源": (117.86, 29.25),
+    "浮梁": (117.22, 29.27),
+    "广丰": (118.19, 28.44),
+    "铅山": (117.71, 28.32),
+    "资溪": (117.07, 27.71),
+    "金溪": (116.76, 27.92),
+    "东乡": (116.61, 28.25),
+    "休宁": (118.18, 29.79),
+    "歙县": (118.44, 29.87),
+    "祁门": (117.72, 29.86),
+    "太平": (118.14, 30.30),
+    "石埭": (117.49, 30.21),
+    "青阳": (117.85, 30.64),
+    "绩溪": (118.60, 30.07),
+    "泾县": (118.42, 30.69),
+    "贵池": (117.49, 30.66),
+    "秋浦": (117.03, 30.10),
+    "松溪": (118.78, 27.53),
+    "政和": (118.86, 27.37),
+    "开化": (118.42, 29.14),
+    "江山": (118.63, 28.74),
+    # 湘赣
+    "永新": (114.24, 26.94),
+    "莲花": (113.96, 27.13),
+    "宁冈": (114.17, 26.75),
+    "泰和": (114.91, 26.79),
+    "吉安": (114.99, 27.11),
+    "安福": (114.62, 27.39),
+    "萍乡": (113.85, 27.62),
+    "分宜": (114.69, 27.82),
+    "新余": (114.93, 27.82),
+    "峡江": (115.32, 27.58),
+    "吉水": (115.14, 27.21),
+    "茶陵": (113.54, 26.79),
+    "攸县": (113.35, 27.00),
+    "酃县": (113.77, 26.49),
+    "宜春": (114.42, 27.80),
+    "桂东": (113.94, 26.08),
+    "资兴": (113.24, 25.98),
+    "郴县": (113.01, 25.77),
+    "宜章": (112.95, 25.40),
+    "耒阳": (112.86, 26.42),
+    "安仁": (113.27, 26.71),
+    # 川陕
+    "通江": (107.24, 31.91),
+    "南江": (106.84, 32.35),
+    "巴中": (106.75, 31.86),
+    "平昌": (107.10, 31.68),
+    "达县": (107.47, 31.21),
+    "宣汉": (107.73, 31.35),
+    "万源": (108.04, 32.07),
+    "城口": (108.66, 31.95),
+    "渠县": (106.97, 30.84),
+    "营山": (106.57, 31.08),
+    "仪陇": (106.30, 31.27),
+    "苍溪": (105.94, 31.73),
+    "阆中": (105.97, 31.58),
+    "广元": (105.84, 32.44),
+    "旺苍": (106.29, 32.23),
+    "宁强": (106.26, 32.83),
+    "镇巴": (107.90, 32.54),
+    "南郑": (106.94, 33.00),
+    # 鄂豫皖
+    "红安": (114.62, 31.29),
+    "麻城": (115.03, 31.18),
+    "新县": (114.88, 31.64),
+    "光山": (114.92, 32.01),
+    "罗山": (114.53, 32.20),
+    "黄陂": (114.38, 30.88),
+    "孝感": (113.92, 30.92),
+    "大悟": (114.12, 31.56),
+    "金寨": (115.93, 31.73),
+    "六安": (116.50, 31.75),
+    "霍山": (116.33, 31.39),
+    "英山": (115.68, 30.73),
+    "商城": (115.41, 31.80),
+    "固始": (115.65, 32.17),
+    "霍邱": (116.28, 32.35),
+    # 琼崖
+    "定安": (110.35, 19.68),
+    "琼海": (110.47, 19.26),
+    "文昌": (110.80, 19.61),
+    "琼山": (110.35, 20.00),
+    "万宁": (110.39, 18.80),
+    "澄迈": (110.10, 19.74),
+    "临高": (109.69, 19.91),
+    "儋县": (109.58, 19.52),
+    "陵水": (110.04, 18.51),
+    "崖县": (109.51, 18.25),
 }
 
 
@@ -191,19 +292,25 @@ def feature(entity_id, start, end, name, label, label_point, description, geomet
 CENTRAL = "central-soviet-area"
 NORTHWEST = "northwest-soviet-area"
 XIANG_E = "xiang-e-chuan-qian-soviet-area"
+MIN_ZHE_GAN = "min-zhe-gan-soviet-area"
+XIANG_GAN = "xiang-gan-soviet-area"
+CHUAN_SHAN = "chuan-shan-soviet-area"
+E_YU_WAN = "e-yu-wan-soviet-area"
+QIONG_YA = "qiong-ya-soviet-area"
 
 features = [
     # 中央苏区：1933 秋鼎盛 → 1934-10 主力出发后丧失
+    # 1933-04 闽北、信抚两分区划归闽赣省（属中央苏区）；1934-01 闽北分区重归闽浙赣省。
     feature(
         CENTRAL,
         "1933-10-12",
-        "1934-10-10",
-        {"zh": "中央苏区（1933 秋鼎盛）", "en": "Central Soviet Area (autumn 1933, at its height)"},
+        "1933-12-31",
+        {"zh": "中央苏区（1933 秋鼎盛，含闽赣省）", "en": "Central Soviet Area, autumn 1933 (including Min-Gan)"},
         {"zh": "中央苏区", "en": "Central Soviet Area"},
         [116.03, 25.89],
         {
-            "zh": "1933 年秋中央苏区鼎盛时期，辖江西、福建、闽赣、粤赣四个省级苏维埃政权、约 60 个行政县，总面积约 8.4 万平方公里，人口约 453 万。此面按 24 个长期占有的县及闽赣省县份示意，不代表实际控制线。1934 年 10 月主力红军出发后苏区各县陆续失守。",
-            "en": "At its height in autumn 1933 the Central Soviet Area held four provincial soviet governments (Jiangxi, Fujian, Min-Gan and Yue-Gan), about 60 counties, some 84,000 km² and a population of about 4.53 million. The polygon is schematic, based on the 24 long-held counties and the Min-Gan counties, and is not a control line. After the main Red Army left in October 1934 the counties fell one by one.",
+            "zh": "1933 年秋中央苏区鼎盛时期，辖江西、福建、闽赣、粤赣四个省级苏维埃政权、约 60 个行政县，总面积约 8.4 万平方公里，人口约 453 万。此时闽北、信抚两分区已划归闽赣省，故此帧含闽北县份。此面按 24 个长期占有的县及闽赣省县份示意，不代表实际控制线。",
+            "en": "At its height in autumn 1933 the Central Soviet Area held four provincial soviet governments (Jiangxi, Fujian, Min-Gan and Yue-Gan), about 60 counties, some 84,000 km² and a population of about 4.53 million. The northern Fujian and Xin-Fu sub-districts had by then been transferred to Min-Gan Province, so this frame includes the northern Fujian counties. The polygon is schematic, based on the 24 long-held counties and the Min-Gan counties, and is not a control line.",
         },
         {"type": "Polygon", "coordinates": polygon([
             "瑞金", "会昌", "于都", "兴国", "宁都", "石城", "广昌", "黎川",
@@ -211,6 +318,24 @@ features = [
             "清流", "明溪", "武平", "寻乌", "安远", "信丰", "上犹", "崇义",
             "南丰", "宜黄", "乐安", "永丰", "万安", "遂川", "光泽", "邵武",
             "崇安", "建阳", "浦城", "将乐", "沙县", "建瓯",
+        ])},
+    ),
+    feature(
+        CENTRAL,
+        "1934-01-01",
+        "1934-10-10",
+        {"zh": "中央苏区（1934，闽北已划回闽浙赣）", "en": "Central Soviet Area, 1934 (northern Fujian returned to Min-Zhe-Gan)"},
+        {"zh": "中央苏区", "en": "Central Soviet Area"},
+        [116.03, 25.89],
+        {
+            "zh": "1934 年 1 月闽北分区重归闽浙赣省，中央苏区范围相应收缩。此帧去掉崇安、浦城、光泽、邵武、建阳、建瓯等闽北县份，保留赣南、闽西与建宁、泰宁、黎川等闽赣省县份。1934 年 10 月主力红军出发后苏区各县陆续失守。",
+            "en": "In January 1934 the northern Fujian sub-district returned to Min-Zhe-Gan Province and the Central Soviet Area contracted accordingly. This frame removes the northern Fujian counties of Chong'an, Pucheng, Guangze, Shaowu, Jianyang and Jian'ou, retaining southern Jiangxi, western Fujian and the Min-Gan counties of Jianning, Taining and Lichuan. After the main Red Army left in October 1934 the counties fell one by one.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "瑞金", "会昌", "于都", "兴国", "宁都", "石城", "广昌", "黎川",
+            "建宁", "泰宁", "长汀", "上杭", "龙岩", "永定", "连城", "宁化",
+            "清流", "明溪", "武平", "寻乌", "安远", "信丰", "上犹", "崇义",
+            "南丰", "宜黄", "乐安", "永丰", "万安", "遂川", "将乐", "沙县",
         ])},
     ),
     # 西北革命根据地：陕甘边 + 陕北，1934 年两块尚未完全连片
@@ -332,6 +457,173 @@ features = [
         {"type": "Polygon", "coordinates": polygon([
             "永顺", "大庸", "桑植", "龙山", "保靖", "古丈", "慈利",
             "石门", "临澧", "澧县", "桃源", "宣恩", "来凤", "咸丰", "鹤峰",
+        ])},
+    ),
+    # 闽浙赣（赣东北）苏区：1933 年闽北、信抚已划归闽赣省；1934-01 闽北划回
+    feature(
+        MIN_ZHE_GAN,
+        "1933-10-12",
+        "1933-12-31",
+        {"zh": "闽浙赣苏区（1933，赣东北与皖浙边）", "en": "Min-Zhe-Gan Soviet Area, 1933"},
+        {"zh": "闽浙赣苏区", "en": "Min-Zhe-Gan Soviet Area"},
+        [117.6, 28.6],
+        {
+            "zh": "1932 年底赣东北省改称闽浙赣省，方志敏任省苏维埃主席，省会横峰葛源。鼎盛时地跨闽浙皖赣四省边区，赣东北中心区含横峰、弋阳、德兴、贵溪、万年、余江、乐平、上饶、玉山、余干等县，另有皖南、浙西苏区。1933 年 4 月闽北、信抚两分区划归闽赣省，故此帧不含闽北。",
+            "en": "At the end of 1932 the Gan-Dongbei Province was renamed Min-Zhe-Gan, with Fang Zhimin as soviet chairman and GE Yuan in Hengfeng as its capital. At its height it straddled the Fujian–Zhejiang–Anhui–Jiangxi border: the Gan-Dongbei core covered Hengfeng, Yiyang, Dexing, Guixi, Wannian, Yujiang, Leping, Shangrao, Yushan and Yugan, with sub-districts in southern Anhui and western Zhejiang. In April 1933 the northern Fujian and Xin-Fu sub-districts were transferred to Min-Gan Province, so this frame excludes northern Fujian.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "弋阳", "横峰", "德兴", "贵溪", "万年", "余江", "乐平", "上饶",
+            "玉山", "余干", "婺源", "浮梁", "休宁", "歙县", "祁门", "太平",
+            "石埭", "青阳", "绩溪", "泾县", "贵池", "秋浦", "开化", "江山",
+        ])},
+    ),
+    feature(
+        MIN_ZHE_GAN,
+        "1934-01-01",
+        "1934-11-30",
+        {"zh": "闽浙赣苏区（1934，闽北划回）", "en": "Min-Zhe-Gan Soviet Area, 1934"},
+        {"zh": "闽浙赣苏区", "en": "Min-Zhe-Gan Soviet Area"},
+        [117.8, 28.4],
+        {
+            "zh": "1934 年 1 月闽北分区重归闽浙赣省，苏区范围恢复到赣东北、闽北、皖南、浙西。1934 年 11 月红十军团离开赣东北，同月底国民党军占领葛源，苏区转入三年游击战争。此帧止于 1934 年 11 月底。",
+            "en": "In January 1934 the northern Fujian sub-district returned to Min-Zhe-Gan, restoring the base to Gan-Dongbei, northern Fujian, southern Anhui and western Zhejiang. In November 1934 the Red Tenth Army Corps left Gan-Dongbei and the KMT took GE Yuan at the end of the month, after which the area became a three-year guerrilla zone. This frame ends in late November 1934.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "弋阳", "横峰", "德兴", "贵溪", "万年", "余江", "乐平", "上饶",
+            "玉山", "余干", "婺源", "浮梁", "休宁", "歙县", "祁门", "太平",
+            "石埭", "青阳", "绩溪", "泾县", "贵池", "秋浦", "开化", "江山",
+            "崇安", "浦城", "光泽", "邵武", "建阳", "铅山", "广丰", "建瓯",
+            "松溪", "政和",
+        ])},
+    ),
+    # 湘赣苏区
+    feature(
+        XIANG_GAN,
+        "1933-10-12",
+        "1934-08-06",
+        {"zh": "湘赣苏区（1933—1934）", "en": "Xiang-Gan Soviet Area, 1933–1934"},
+        {"zh": "湘赣苏区", "en": "Xiang-Gan Soviet Area"},
+        [114.2, 26.9],
+        {
+            "zh": "以永新为中心的湘赣苏区，鼎盛时包括赣江以西、株萍铁路和袁水以南、粤汉铁路以东、大余以北的湘赣两省 25 个县，约 2.8 万平方公里、100 万基本苏区人口。1934 年 7 月中心区域被国民党军占领，红六军团退至永新牛田、泰和津洞一线。",
+            "en": "The Xiang-Gan Soviet Area centred on Yongxin. At its height it covered 25 counties in Jiangxi and Hunan west of the Gan River, south of the Zhuzhou–Pingxiang railway and the Yuan River, east of the Canton–Hankou railway and north of Dayu — about 28,000 km² with a million people in the core. In July 1934 the KMT took the central area and the Sixth Army Group withdrew to Niutian in Yongxin and Jindong in Taihe.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "永新", "莲花", "宁冈", "遂川", "泰和", "万安", "吉安", "安福",
+            "萍乡", "分宜", "新余", "峡江", "吉水", "茶陵", "攸县", "酃县",
+            "宜春", "上犹", "崇义", "桂东", "资兴", "郴县", "宜章", "耒阳", "安仁",
+        ])},
+    ),
+    feature(
+        XIANG_GAN,
+        "1934-08-07",
+        "1937-05-07",
+        {"zh": "湘赣边游击区（1934—1937）", "en": "Xiang-Gan Border Guerrilla Area, 1934–1937"},
+        {"zh": "湘赣边游击区", "en": "Xiang-Gan Border Guerrilla Area"},
+        [114.1, 26.9],
+        {
+            "zh": "1934 年 8 月 7 日红六军团从遂川横石、新江口西征后，湘赣省委、省军区率留守部队于 10 月转入武功山，以安福、永新、莲花、萍乡、茶陵、攸县、酃县、宜春边界坚持游击战争，直至 1937 年抗战爆发。此帧为游击区示意。",
+            "en": "After the Sixth Army Group left from Hengshi and Xinjiangkou in Suichuan on 7 August 1934, the Xiang-Gan provincial committee and military district moved into the Wugong Mountains in October and waged guerrilla war along the borders of Anfu, Yongxin, Lianhua, Pingxiang, Chaling, Youxian, Lingxian and Yichun until the war of resistance broke out in 1937. This frame is schematic for the guerrilla area.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "安福", "永新", "莲花", "萍乡", "茶陵", "攸县", "酃县", "宜春",
+        ])},
+    ),
+    # 川陕苏区
+    feature(
+        CHUAN_SHAN,
+        "1933-10-12",
+        "1935-04-21",
+        {"zh": "川陕苏区（1933—1935 鼎盛）", "en": "Chuan-Shan Soviet Area, 1933–1935"},
+        {"zh": "川陕苏区", "en": "Chuan-Shan Soviet Area"},
+        [107.2, 31.9],
+        {
+            "zh": "红四方面军 1932 年底入川北，以通江、南江、巴中为中心创建川陕苏区。1933 年 8—10 月仪南、营渠、宣达三次进攻战役后进入鼎盛：东起城口、西至嘉陵江、北抵镇巴宁强、南控营山渠县，约 4.2 万平方公里、500 余万人口，建 23 县 1 市苏维埃政权，是仅次于中央苏区的第二大苏区。1935 年 3—4 月红四方面军西渡嘉陵江，苏区结束。",
+            "en": "The Fourth Front Army entered northern Sichuan at the end of 1932 and built the Chuan-Shan Soviet Area around Tongjiang, Nanjiang and Bazhong. After the Yinan, Yingqu and Xuanda campaigns of August–October 1933 it reached its height: from Chengkou in the east to the Jialing River in the west, from Zhenba and Ningqiang in the north to Yingshan and Quxian in the south — about 42,000 km² and more than five million people, with 23 county and one city soviet, second only to the Central Soviet Area. In March–April 1935 the Fourth Front Army crossed the Jialing River and the base ended.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "通江", "南江", "巴中", "平昌", "达县", "宣汉", "万源", "城口",
+            "渠县", "营山", "仪陇", "苍溪", "阆中", "广元", "旺苍", "宁强", "镇巴",
+        ])},
+    ),
+    feature(
+        CHUAN_SHAN,
+        "1935-04-22",
+        "1937-05-07",
+        {"zh": "巴山游击区（1935—1937）", "en": "Bashan Guerrilla Area, 1935–1937"},
+        {"zh": "巴山游击区", "en": "Bashan Guerrilla Area"},
+        [107.0, 32.4],
+        {
+            "zh": "1935 年 4 月红四方面军西渡嘉陵江后，留下的巴山游击队在通江、南江北部与川陕边坚持斗争，直至 1937 年。此帧为游击区示意，不代表巩固的苏区。",
+            "en": "After the Fourth Front Army crossed the Jialing River in April 1935, the Bashan guerrillas left behind held out in northern Tongjiang and Nanjiang and along the Sichuan–Shaanxi border until 1937. This frame is schematic for a guerrilla area, not a consolidated soviet.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "南江", "通江", "南郑", "宁强",
+        ])},
+    ),
+    # 鄂豫皖苏区
+    feature(
+        E_YU_WAN,
+        "1933-10-12",
+        "1934-11-15",
+        {"zh": "鄂豫皖苏区（1933—1934 残存）", "en": "E-Yu-Wan Soviet Area, 1933–1934"},
+        {"zh": "鄂豫皖苏区", "en": "E-Yu-Wan Soviet Area"},
+        [115.2, 31.4],
+        {
+            "zh": "1932 年 10 月红四方面军主力西征后，鄂豫皖省委以留下的红二十五军坚持斗争。1933 年 7 月七里坪战役失利，苏区大为缩小；10 月紫云寨会议后转为游击战，在天台山、老君山恢复两小块根据地，皖西北亦保有部分苏区。此帧分鄂东北、皖西北两块示意。",
+            "en": "After the Fourth Front Army left in October 1932 the E-Yu-Wan provincial committee held on with the re-formed 25th Army. The failure at Qiliping in July 1933 greatly reduced the base; after the Ziyunzhai meeting in October the Reds turned to guerrilla war, recovering two small areas in Tiantai and Laojun mountains while retaining part of north-western Anhui. This frame shows the E-Dongbei and Wan-Xibei lobes.",
+        },
+        {"type": "MultiPolygon", "coordinates": multipolygon([
+            ["红安", "麻城", "新县", "光山", "罗山", "黄陂", "孝感", "大悟"],
+            ["金寨", "六安", "霍山", "英山", "商城", "固始", "霍邱"],
+        ])},
+    ),
+    feature(
+        E_YU_WAN,
+        "1934-11-16",
+        "1937-05-07",
+        {"zh": "鄂豫皖边游击区（1934—1937）", "en": "E-Yu-Wan Border Guerrilla Area, 1934–1937"},
+        {"zh": "鄂豫皖边游击区", "en": "E-Yu-Wan Border Guerrilla Area"},
+        [115.6, 31.3],
+        {
+            "zh": "1934 年 11 月 16 日红二十五军从罗山何家冲出发长征，鄂豫皖省委常委高敬亭奉命重建红二十八军，在大别山区坚持三年游击战争，直至 1937 年改编为新四军第四支队。此帧为大别山游击区示意。",
+            "en": "On 16 November 1934 the 25th Army left Hejiachong in Luoshan on the Long March. Gao Jingting, a provincial standing committee member, re-formed the 28th Army and waged three years of guerrilla war in the Dabie Mountains until it became the 4th Detachment of the New Fourth Army in 1937. This frame is schematic for the Dabie Mountain guerrilla area.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "红安", "麻城", "新县", "光山", "罗山", "黄陂", "孝感", "大悟",
+            "金寨", "六安", "霍山", "英山", "商城", "固始", "霍邱",
+        ])},
+    ),
+    # 琼崖苏区
+    feature(
+        QIONG_YA,
+        "1933-10-12",
+        "1936-04-30",
+        {"zh": "琼崖苏区（1933—1936 母瑞山—琼文）", "en": "Qiong-Ya Soviet Area, 1933–1936"},
+        {"zh": "琼崖苏区", "en": "Qiong-Ya Soviet Area"},
+        [110.4, 19.6],
+        {
+            "zh": "1932 年国民党陈汉光旅“围剿”后，琼崖苏区大部分丧失；冯白驹率 100 余人在母瑞山坚持 8 个多月，1933 年 4 月 25 人突围回琼山，随后在琼文地区恢复党组织与红军。此帧以母瑞山、琼文两块示意，范围远小于 1931 年鼎盛时期。",
+            "en": "After Chen Hanguang's 1932 encirclement most of the Qiong-Ya base was lost. Feng Baiju held out on Mount Murui with about 100 men for over eight months; in April 1933 25 survivors reached Qiongshan and rebuilt the party and Red Army in the Qiong-Wen area. This frame shows the Murui and Qiong-Wen lobes, far smaller than the 1931 peak.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "定安", "琼海", "万宁", "文昌", "琼山",
+        ])},
+    ),
+    feature(
+        QIONG_YA,
+        "1936-05-01",
+        "1937-05-07",
+        {"zh": "琼崖红军游击队活动区（1936—1937）", "en": "Qiong-Ya Red Army Guerrilla Area, 1936–1937"},
+        {"zh": "琼崖红军游击队", "en": "Qiong-Ya Red Army Guerrillas"},
+        [109.9, 19.4],
+        {
+            "zh": "1936 年 5 月琼崖特委四届五次扩大会议决定成立琼崖红军游击队司令部，下辖 7 个支队，活动范围扩展到琼山、文昌、琼东、乐会、万宁、定安、澄迈、临高、儋县、陵水、崖县等县部分地区。此帧为游击活动区示意。",
+            "en": "In May 1936 the Qiong-Ya prefectural committee decided to form a Red Army guerrilla headquarters with seven detachments, extending activity into parts of Qiongshan, Wenchang, Qiongdong, Lehui, Wanning, Ding'an, Chengmai, Lingao, Danxian, Lingshui and Yaoxian. This frame is schematic for the guerrilla area.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "琼山", "文昌", "琼海", "万宁", "定安", "澄迈", "临高", "儋县",
+            "陵水", "崖县",
         ])},
     ),
 ]

@@ -393,6 +393,86 @@
       "extensions": {
         "legend": false
       }
+    },
+    {
+      "id": "min-zhe-gan-soviet-area",
+      "name": {
+        "zh": "闽浙赣苏区（根据地范围）",
+        "en": "Min-Zhe-Gan Soviet Area (base-area extent)"
+      },
+      "color": "#8E3B46",
+      "order": 8.4,
+      "description": {
+        "zh": "闽浙赣（赣东北）苏区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。边界据史料所载县份手绘，标 precision=schematic，非实际控制线。",
+        "en": "Schematic extent layer for the Min-Zhe-Gan (Gan-Dongbei) Soviet Area, used only for the base-area overlay and not for event or route attribution. The boundary is hand-drawn from the counties recorded in the sources and marked precision=schematic; it is not a control line."
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "xiang-gan-soviet-area",
+      "name": {
+        "zh": "湘赣苏区（根据地范围）",
+        "en": "Xiang-Gan Soviet Area (base-area extent)"
+      },
+      "color": "#2F6F6B",
+      "order": 8.5,
+      "description": {
+        "zh": "湘赣苏区与湘赣边游击区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。边界据史料所载县份手绘，标 precision=schematic，非实际控制线。",
+        "en": "Schematic extent layer for the Xiang-Gan Soviet Area and its guerrilla successor, used only for the base-area overlay and not for event or route attribution. The boundary is hand-drawn from the counties recorded in the sources and marked precision=schematic; it is not a control line."
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "chuan-shan-soviet-area",
+      "name": {
+        "zh": "川陕苏区（根据地范围）",
+        "en": "Chuan-Shan Soviet Area (base-area extent)"
+      },
+      "color": "#A0522D",
+      "order": 8.6,
+      "description": {
+        "zh": "川陕苏区与巴山游击区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。边界据史料所载县份手绘，标 precision=schematic，非实际控制线。",
+        "en": "Schematic extent layer for the Chuan-Shan Soviet Area and the Bashan guerrilla area, used only for the base-area overlay and not for event or route attribution. The boundary is hand-drawn from the counties recorded in the sources and marked precision=schematic; it is not a control line."
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "e-yu-wan-soviet-area",
+      "name": {
+        "zh": "鄂豫皖苏区（根据地范围）",
+        "en": "E-Yu-Wan Soviet Area (base-area extent)"
+      },
+      "color": "#4C6B8A",
+      "order": 8.7,
+      "description": {
+        "zh": "鄂豫皖苏区与鄂豫皖边游击区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。边界据史料所载县份手绘，标 precision=schematic，非实际控制线。",
+        "en": "Schematic extent layer for the E-Yu-Wan Soviet Area and its guerrilla successor, used only for the base-area overlay and not for event or route attribution. The boundary is hand-drawn from the counties recorded in the sources and marked precision=schematic; it is not a control line."
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "qiong-ya-soviet-area",
+      "name": {
+        "zh": "琼崖苏区（根据地范围）",
+        "en": "Qiong-Ya Soviet Area (base-area extent)"
+      },
+      "color": "#6B8E23",
+      "order": 8.8,
+      "description": {
+        "zh": "琼崖苏区与琼崖红军游击队活动区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。边界据史料所载县份手绘，标 precision=schematic，非实际控制线。",
+        "en": "Schematic extent layer for the Qiong-Ya Soviet Area and the Qiong-Ya guerrilla area, used only for the base-area overlay and not for event or route attribution. The boundary is hand-drawn from the counties recorded in the sources and marked precision=schematic; it is not a control line."
+      },
+      "extensions": {
+        "legend": false
+      }
     }
   ],
   "tags": [
