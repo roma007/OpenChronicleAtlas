@@ -1,3 +1,16 @@
+## 2026-12-12 · 事件详情导航固定到底部栏（Web / 桌面 / APP）
+
+### Changed
+- Web/桌面 `EventDetailPanel`：面板改为「可滚动内容 + 固定底部导航」两段式，
+  上一事件/下一事件不再随正文滚走，正文仍可独立滚动。
+- APP `EventSheet`：导航从 `ScrollView` 末尾移到 `ScrollView` 之外，作为固定底栏，
+  正文滚动时按钮常驻。
+- 未新增文案与共享常量，沿用 `event.previous` / `event.next`。
+
+### Compatibility
+- 纯 UI 布局调整，数据、接口、分享链接与深链不变。
+- 桌面端与 Web 同源，构建路径已复验。
+
 ## 2026-12-12 · 数据：长征左路支线改用共用锚点
 
 ### Fixed

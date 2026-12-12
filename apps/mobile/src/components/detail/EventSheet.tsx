@@ -72,7 +72,7 @@ export function EventSheet() {
           </View>
         </View>
 
-        <ScrollView contentContainerStyle={styles.content}>
+        <ScrollView style={styles.scroll} contentContainerStyle={styles.content}>
           <Text style={styles.title}>{resolveLocalized(event.name, locale)}</Text>
 
           <View style={styles.meta}>
@@ -182,27 +182,28 @@ export function EventSheet() {
             </View>
           ) : null}
 
-          <View style={styles.navRow}>
-            <AnimatedPressable
-              style={[styles.navButton, !neighbors.previous && styles.navButtonDisabled]}
-              disabled={!neighbors.previous}
-              onPress={() => goToEvent(neighbors.previous)}
-              accessibilityRole="button"
-              accessibilityLabel={t('event.previous')}
-            >
-              <Text style={styles.navText}>← {t('event.previous')}</Text>
-            </AnimatedPressable>
-            <AnimatedPressable
-              style={[styles.navButton, !neighbors.next && styles.navButtonDisabled]}
-              disabled={!neighbors.next}
-              onPress={() => goToEvent(neighbors.next)}
-              accessibilityRole="button"
-              accessibilityLabel={t('event.next')}
-            >
-              <Text style={styles.navText}>{t('event.next')} →</Text>
-            </AnimatedPressable>
-          </View>
         </ScrollView>
+
+        <View style={styles.navRow}>
+          <AnimatedPressable
+            style={[styles.navButton, !neighbors.previous && styles.navButtonDisabled]}
+            disabled={!neighbors.previous}
+            onPress={() => goToEvent(neighbors.previous)}
+            accessibilityRole="button"
+            accessibilityLabel={t('event.previous')}
+          >
+            <Text style={styles.navText}>← {t('event.previous')}</Text>
+          </AnimatedPressable>
+          <AnimatedPressable
+            style={[styles.navButton, !neighbors.next && styles.navButtonDisabled]}
+            disabled={!neighbors.next}
+            onPress={() => goToEvent(neighbors.next)}
+            accessibilityRole="button"
+            accessibilityLabel={t('event.next')}
+          >
+            <Text style={styles.navText}>{t('event.next')} →</Text>
+          </AnimatedPressable>
+        </View>
       </SafeAreaView>
     </Modal>
   );
@@ -237,7 +238,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   closeText: { color: colors.inkSoft, fontSize: 13 },
-  content: { padding: spacing.lg, paddingBottom: 40, gap: spacing.sm },
+  scroll: { flex: 1 },
+  content: { padding: spacing.lg, paddingBottom: spacing.lg, gap: spacing.sm },
   title: { fontSize: 26, fontWeight: '700', color: colors.ink },
   meta: { flexDirection: 'row', gap: spacing.md, marginTop: 2 },
   metaLabel: { width: 40, fontSize: 12, color: colors.inkSoft, opacity: 0.7 },
@@ -304,10 +306,12 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     gap: spacing.sm,
-    marginTop: spacing.lg,
-    paddingTop: spacing.md,
     borderTopWidth: 1,
     borderTopColor: colors.ink + '14',
+    backgroundColor: colors.parchment,
+    paddingHorizontal: spacing.lg,
+    paddingTop: spacing.md,
+    paddingBottom: spacing.md,
   },
   navButton: {
     borderWidth: 1,
