@@ -1,3 +1,37 @@
+## 2026-12-12 · APP：应用内评分引导（iOS 系统评分卡 / 安卓跳转应用市场）
+
+### Added
+- `apps/mobile/src/data/review.ts`：评分引导门槛与平台分支。
+  参与度信号（打开 3 个不同专题，或完整听完 1 段语音）、安装 ≥ 2 天、两次引导间隔 ≥ 90 天；
+  计数走 AsyncStorage `atlas.review.v1`，读改写串行化，只存专题 id 与次数。
+- `AtlasScreen` 在专题载入后记录 `recordAtlasOpened()`；
+  `StorySheet` 在 `didJustFinish` 分支记录 `recordVoiceSegmentFinished()`。
+- `GalleryScreen` 在 `focus` 时判断：iOS 请求系统评分卡；安卓在页脚显示评分卡片
+  （「去评分」跳 `appmarket://details?id=com.openchronicle.atlas`，打不开退回官网商店页）。
+- 共享 i18n 新增 `review.android.title/body/rate/later`（中英各一份）。
+
+### Changed
+- 依赖新增 `expo-store-review@~58.0.3`、`expo-constants@~58.0.16`（后者是前者的隐式依赖，
+  pnpm 严格布局下必须显式声明）；`apps/mobile/ios/Podfile.lock` 已 `pod install`。
+
+### Fixed
+- 动态 `await import('expo-store-review')` 而非顶层 import：原生模块缺席时（本地未重跑
+  `pod install`）只是不弹评分卡，不会让应用启动即崩。
+
+### 兼容性
+- 仅 `apps/mobile/**` 与共享文案：数据、接口、分享链接、深链格式均未改；
+  Web / 桌面不引入 `expo-store-review`，不受影响。
+- 安卓包会编入 Google Play Core（`expo-store-review` 的平台级依赖），代码路径在安卓不调用；
+  若华为审核提出异议，改为自写 iOS-only 模块 + 安卓零依赖。
+- 下一版原生构建需要 `pod install` / `prebuild`；EAS 会自动重新生成。
+
+### Notes
+- 为什么不用「一启动就弹」：Apple 不建议打断用户，且系统一年最多显示 3 次，滥用等于白弹。
+- 安卓没有 Google Play，`expo-store-review` 的安卓实现依赖 Play Core，华为设备不可用；
+  HMS AppService 的评论接口无 RN 官方封装，本轮先做卡片跳转。
+- 实现在 `docs/conversations/2026-12-12-应用内评分引导.md`；
+  方案第 6.3 节记录取舍，原「仍欠」清单相应顺延。
+
 ## 2026-12-12 · 推广方案 + Web 下载承接与 1200×630 分享卡
 
 ### Added

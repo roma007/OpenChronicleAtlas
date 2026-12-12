@@ -97,6 +97,11 @@ const zh = {
   'download.memberNote':
     '会员在手机 App 内购买（iOS 用 App Store，安卓用华为应用市场），网页与桌面登录同一账号即可查看权益。',
 
+  'review.android.title': '用得还顺手吗？',
+  'review.android.body': '去华为应用市场给个评分，能让更多人在商店里找到它。',
+  'review.android.rate': '去评分',
+  'review.android.later': '以后再说',
+
   'search.title': '检索',
   'search.subtitle': '按事件名、地名、类型或日期查找，点击结果直接跳到对应时间点。',
   'search.placeholder': '例如：遵义、zunyi、1935',
@@ -508,6 +513,12 @@ const en: Record<keyof typeof zh, string> = {
   'download.web.cta': 'Open the web version',
   'download.memberNote':
     'Membership is purchased in the mobile app (App Store on iOS, Huawei AppGallery on Android). Sign in with the same account on web and desktop to see your benefits.',
+
+  'review.android.title': 'Finding it useful?',
+  'review.android.body':
+    'A rating on Huawei AppGallery helps more people find it in the store.',
+  'review.android.rate': 'Rate it',
+  'review.android.later': 'Not now',
 
   'search.title': 'Search',
   'search.subtitle':

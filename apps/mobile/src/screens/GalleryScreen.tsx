@@ -12,6 +12,12 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { resolveDataImage } from '../data/client';
+import {
+  isManualReviewEligible,
+  markManualReviewShown,
+  openStoreReviewPage,
+  requestNativeReviewIfEligible,
+} from '../data/review';
 import { membershipEnabled } from '../data/membership';
 import type { RootStackParamList } from '../navigation/types';
 import { useAtlasStore } from '../stores/useAtlasStore';
@@ -108,6 +114,7 @@ export function GalleryScreen({ navigation }: Props) {
   const loadIndex = useAtlasStore((state) => state.loadIndex);
   const [privacyOpen, setPrivacyOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [reviewCardOpen, setReviewCardOpen] = useState(false);
   const { locale, t } = useI18n();
   const { width } = useWindowDimensions();
   const columns = width >= 1000 ? 3 : width >= 680 ? 2 : 1;
@@ -117,6 +124,31 @@ export function GalleryScreen({ navigation }: Props) {
   useEffect(() => {
     void loadIndex();
   }, [loadIndex]);
+
+  // 评分引导只在「回到专题首页」这个停顿点判断：
+  // iOS 交给系统评分卡（讲解自动续播时弹会挡住内容）；安卓没有可用的内评接口，
+  // 改为在页脚显示一张卡片，由用户自己点进华为应用市场评分。
+  useEffect(() => {
+    const check = () => {
+      void requestNativeReviewIfEligible();
+      void isManualReviewEligible().then((eligible) => {
+        if (eligible) setReviewCardOpen(true);
+      });
+    };
+    check();
+    return navigation.addListener('focus', check);
+  }, [navigation]);
+
+  const dismissReviewCard = () => {
+    setReviewCardOpen(false);
+    void markManualReviewShown();
+  };
+
+  const rateInStore = () => {
+    setReviewCardOpen(false);
+    void markManualReviewShown();
+    void openStoreReviewPage();
+  };
 
   return (
     <SafeAreaView style={styles.safe} edges={['top', 'left', 'right']}>
@@ -156,13 +188,29 @@ export function GalleryScreen({ navigation }: Props) {
         }
         ListFooterComponent={
           index && index.length > 0 ? (
-            <View style={styles.footerLinks}>
-              <AnimatedPressable style={styles.privacyLink} onPress={() => setPrivacyOpen(true)}>
-                <Text style={styles.privacyLinkText}>{t('privacy.title')}</Text>
-              </AnimatedPressable>
-              <AnimatedPressable style={styles.privacyLink} onPress={() => setAboutOpen(true)}>
-                <Text style={styles.privacyLinkText}>{t('about.title')}</Text>
-              </AnimatedPressable>
+            <View style={styles.footer}>
+              {reviewCardOpen ? (
+                <View style={styles.reviewCard}>
+                  <Text style={styles.reviewTitle}>{t('review.android.title')}</Text>
+                  <Text style={styles.reviewBody}>{t('review.android.body')}</Text>
+                  <View style={styles.reviewActions}>
+                    <AnimatedPressable style={styles.reviewRate} onPress={rateInStore}>
+                      <Text style={styles.reviewRateText}>{t('review.android.rate')}</Text>
+                    </AnimatedPressable>
+                    <AnimatedPressable style={styles.reviewLater} onPress={dismissReviewCard}>
+                      <Text style={styles.reviewLaterText}>{t('review.android.later')}</Text>
+                    </AnimatedPressable>
+                  </View>
+                </View>
+              ) : null}
+              <View style={styles.footerLinks}>
+                <AnimatedPressable style={styles.privacyLink} onPress={() => setPrivacyOpen(true)}>
+                  <Text style={styles.privacyLinkText}>{t('privacy.title')}</Text>
+                </AnimatedPressable>
+                <AnimatedPressable style={styles.privacyLink} onPress={() => setAboutOpen(true)}>
+                  <Text style={styles.privacyLinkText}>{t('about.title')}</Text>
+                </AnimatedPressable>
+              </View>
             </View>
           ) : undefined
         }
@@ -227,7 +275,27 @@ const styles = StyleSheet.create({
   cardGrid: { flex: 1, minWidth: 0 },
   header: { gap: spacing.sm, marginBottom: spacing.sm },
   headerTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  footerLinks: { flexDirection: 'row', gap: spacing.lg, paddingTop: spacing.md },
+  footer: { gap: spacing.md, paddingTop: spacing.md },
+  footerLinks: { flexDirection: 'row', gap: spacing.lg },
+  reviewCard: {
+    borderWidth: 1,
+    borderColor: colors.cinnabar + '33',
+    borderRadius: radii.md,
+    padding: spacing.md,
+    gap: spacing.sm,
+  },
+  reviewTitle: { fontSize: 14, fontWeight: '600', color: colors.ink },
+  reviewBody: { fontSize: 12, lineHeight: 19, color: colors.inkSoft },
+  reviewActions: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+  reviewRate: {
+    backgroundColor: colors.cinnabar,
+    paddingHorizontal: 14,
+    paddingVertical: 7,
+    borderRadius: radii.pill,
+  },
+  reviewRateText: { fontSize: 13, color: colors.parchment },
+  reviewLater: { paddingVertical: 7 },
+  reviewLaterText: { fontSize: 13, color: colors.inkSoft },
   privacyLink: { paddingTop: spacing.sm },
   privacyLinkText: { fontSize: 12, color: colors.cinnabar, textDecorationLine: 'underline' },
   kicker: { fontSize: 10, letterSpacing: 3, color: colors.cinnabar, fontWeight: '600' },
