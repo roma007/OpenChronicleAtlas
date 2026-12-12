@@ -30,6 +30,7 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { dataUrl, fetchDataJson } from '../../data/client';
+import { recordVoiceSegmentFinished } from '../../data/review';
 import { MembershipRequiredError, membershipEnabled } from '../../data/membership';
 import { useI18n } from '../../hooks/useI18n';
 import { useAtlasStore } from '../../stores/useAtlasStore';
@@ -512,6 +513,8 @@ export function StorySheet({
     if (appliedPlayerRef.current !== player.id) return;
     if (finishedSegmentRef.current === current.segment.id) return;
     finishedSegmentRef.current = current.segment.id;
+    // 参与度信号：完整听完一段，作为评分引导的门槛之一。
+    void recordVoiceSegmentFinished();
     if (index >= flat.length - 1) return;
     const wait = current.segment.pauseAfterMs ?? 600;
     advanceTimerRef.current = setTimeout(() => {

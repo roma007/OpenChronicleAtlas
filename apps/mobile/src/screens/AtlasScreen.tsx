@@ -18,6 +18,7 @@ import { AtlasMap } from '../components/map/AtlasMap';
 import { StorySheet } from '../components/story/StorySheet';
 import { Timeline } from '../components/timeline/Timeline';
 import type { RootStackParamList } from '../navigation/types';
+import { recordAtlasOpened } from '../data/review';
 import { useAtlasStore } from '../stores/useAtlasStore';
 import { colors, radii, spacing } from '../theme';
 import { LanguageToggle } from '../components/common/LanguageToggle';
@@ -59,6 +60,11 @@ export function AtlasScreen({ route, navigation }: Props) {
   useEffect(() => {
     void loadAtlas(atlasId);
   }, [atlasId, loadAtlas]);
+
+  // 评分引导的参与度信号：按专题去重计数，不记录任何内容（见 data/review.ts）。
+  useEffect(() => {
+    if (dataset?.manifest.id === atlasId) void recordAtlasOpened(atlasId);
+  }, [dataset, atlasId]);
 
   useEffect(() => {
     appliedRef.current = false;
