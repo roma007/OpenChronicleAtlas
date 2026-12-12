@@ -25,6 +25,15 @@
   若华为审核提出异议，改为自写 iOS-only 模块 + 安卓零依赖。
 - 下一版原生构建需要 `pod install` / `prebuild`；EAS 会自动重新生成。
 
+### Verified（Android 模拟器 `atlas-api34`）
+- `./gradlew assembleDebug` 成功（623 tasks / 11m29s），说明 `expo-store-review` 引入的
+  Play Core 依赖不影响安卓构建；`expo export --platform ios/android` 均通过。
+- 全新安装：隐私同意 → 专题墙正常，评分卡**不出现**（首日未满 2 天，门槛生效）。
+- 把 `atlas.review.v1` 改为「3 天前 + 3 个专题 + 1 段语音」后重启：页脚出现卡片
+  「用得还顺手吗？／去华为应用市场给个评分，能让更多人在商店里找到它。／去评分 · 以后再说」。
+- 点「以后再说」：写入 `lastPromptAt`，重启后卡片不再出现（90 天冷却生效）。
+- 点「去评分」：模拟器无华为应用市场，按设计退回网页 `appgallery.huawei.com`，不崩。
+
 ### Notes
 - 为什么不用「一启动就弹」：Apple 不建议打断用户，且系统一年最多显示 3 次，滥用等于白弹。
 - 安卓没有 Google Play，`expo-store-review` 的安卓实现依赖 Play Core，华为设备不可用；
