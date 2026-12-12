@@ -121,8 +121,9 @@ export function EventDetailPanel() {
       aria-modal="false"
       aria-labelledby="event-detail-title"
       aria-label={t('a11y.eventDialog')}
-      className="atlas-scrollbar absolute inset-x-0 bottom-0 z-40 max-h-[72vh] overflow-y-auto rounded-t-2xl border-t border-ink/10 bg-parchment p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-panel md:inset-y-auto md:bottom-44 md:left-auto md:right-6 md:top-24 md:max-h-[calc(100vh-16rem)] md:w-[26rem] md:rounded-2xl md:border md:p-5"
+      className="absolute inset-x-0 bottom-0 z-40 flex max-h-[72vh] flex-col overflow-hidden rounded-t-2xl border-t border-ink/10 bg-parchment shadow-panel md:inset-y-auto md:bottom-44 md:left-auto md:right-6 md:top-24 md:max-h-[calc(100vh-16rem)] md:w-[26rem] md:rounded-2xl md:border"
     >
+      <div className="atlas-scrollbar min-h-0 flex-1 overflow-y-auto p-5 md:p-5">
       <div className="flex items-start justify-between gap-4">
         <span className="rounded-full bg-cinnabar/10 px-2.5 py-1 text-[11px] tracking-wider text-cinnabar">
           {categoryLabel(event.category, locale)}
@@ -289,35 +290,6 @@ export function EventDetailPanel() {
         </div>
       ) : null}
 
-      <div className="mt-5 flex items-center justify-between gap-2 border-t border-ink/10 pt-4">
-        <button
-          type="button"
-          disabled={!neighbors.previous}
-          onClick={() => goToEvent(neighbors.previous)}
-          title={
-            neighbors.previous
-              ? `${t('event.previous')}: ${resolveLocalized(neighbors.previous.name, locale)} (Alt+←)`
-              : undefined
-          }
-          className="rounded-full border border-ink/10 px-3 py-1 text-xs text-ink-soft transition enabled:hover:border-cinnabar/40 enabled:hover:text-cinnabar disabled:opacity-35"
-        >
-          ← {t('event.previous')}
-        </button>
-        <button
-          type="button"
-          disabled={!neighbors.next}
-          onClick={() => goToEvent(neighbors.next)}
-          title={
-            neighbors.next
-              ? `${t('event.next')}: ${resolveLocalized(neighbors.next.name, locale)} (Alt+→)`
-              : undefined
-          }
-          className="rounded-full border border-ink/10 px-3 py-1 text-xs text-ink-soft transition enabled:hover:border-cinnabar/40 enabled:hover:text-cinnabar disabled:opacity-35"
-        >
-          {t('event.next')} →
-        </button>
-      </div>
-
       {event.sources && event.sources.length > 0 ? (
         <div className="mt-5 border-t border-ink/10 pt-4">
           <h3 className="text-xs tracking-[0.2em] text-ink-soft/60">{t('common.sources')}</h3>
@@ -346,6 +318,36 @@ export function EventDetailPanel() {
           </ul>
         </div>
       ) : null}
+      </div>
+
+      <div className="flex shrink-0 items-center justify-between gap-2 border-t border-ink/10 bg-parchment px-5 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3">
+        <button
+          type="button"
+          disabled={!neighbors.previous}
+          onClick={() => goToEvent(neighbors.previous)}
+          title={
+            neighbors.previous
+              ? `${t('event.previous')}: ${resolveLocalized(neighbors.previous.name, locale)} (Alt+←)`
+              : undefined
+          }
+          className="rounded-full border border-ink/10 px-3 py-1 text-xs text-ink-soft transition enabled:hover:border-cinnabar/40 enabled:hover:text-cinnabar disabled:opacity-35"
+        >
+          ← {t('event.previous')}
+        </button>
+        <button
+          type="button"
+          disabled={!neighbors.next}
+          onClick={() => goToEvent(neighbors.next)}
+          title={
+            neighbors.next
+              ? `${t('event.next')}: ${resolveLocalized(neighbors.next.name, locale)} (Alt+→)`
+              : undefined
+          }
+          className="rounded-full border border-ink/10 px-3 py-1 text-xs text-ink-soft transition enabled:hover:border-cinnabar/40 enabled:hover:text-cinnabar disabled:opacity-35"
+        >
+          {t('event.next')} →
+        </button>
+      </div>
     </aside>
   );
 }
