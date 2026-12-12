@@ -1,0 +1,147 @@
+<!--
+  分享卡片源文件：apps/web/public/og/atlas-share.png 由这张页面渲染而来。
+
+  重新生成（专题数量或副标题变化时改下方 .meta 文案）：
+    node scripts/og-card/capture.mjs
+
+  为什么要单独做这张图：以前 og:image 用 512×512 的方形图标，
+  微信/朋友圈卡片会缩成一个小方块，点击率明显吃亏；1200×630 是各平台通用的大图比例。
+-->
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { background: #ddd; }
+      body {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #card {
+        flex: none;
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #f3ead9;
+        font-family: 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+        color: #231c15;
+      }
+      #grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(to right, rgba(35, 28, 21, 0.055) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(35, 28, 21, 0.055) 1px, transparent 1px);
+        background-size: 50px 50px;
+      }
+      #glow {
+        position: absolute;
+        right: -140px;
+        top: -160px;
+        width: 780px;
+        height: 780px;
+        border-radius: 999px;
+        background: radial-gradient(circle, rgba(184, 134, 59, 0.22), rgba(184, 134, 59, 0) 70%);
+      }
+      #route { position: absolute; right: 0; top: 0; width: 760px; height: 630px; }
+      #content {
+        position: absolute;
+        left: 84px;
+        top: 150px;
+        width: 620px;
+      }
+      .eyebrow {
+        font-size: 15px;
+        letter-spacing: 0.42em;
+        color: #8c2f24;
+        font-weight: 600;
+      }
+      h1 {
+        margin-top: 26px;
+        font-family: 'Songti SC', 'STSong', 'Noto Serif SC', serif;
+        font-size: 92px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        line-height: 1.06;
+      }
+      .rule {
+        margin-top: 34px;
+        width: 92px;
+        height: 3px;
+        background: #8c2f24;
+      }
+      .tagline {
+        margin-top: 30px;
+        font-size: 27px;
+        line-height: 1.62;
+        color: #4a3d30;
+      }
+      .meta {
+        margin-top: 40px;
+        font-size: 19px;
+        letter-spacing: 0.02em;
+        color: #4a3d30;
+        opacity: 0.72;
+      }
+      .domain {
+        position: absolute;
+        left: 84px;
+        bottom: 52px;
+        font-size: 17px;
+        letter-spacing: 0.14em;
+        color: #8c2f24;
+        opacity: 0.85;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="card">
+      <div id="grid"></div>
+      <div id="glow"></div>
+      <svg id="route" viewBox="0 0 760 630" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path
+          d="M40 470 L150 400 L210 440 L320 330 L400 360 L470 250 L560 290 L640 190 L720 220"
+          fill="none"
+          stroke="#8c2f24"
+          stroke-width="4.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          opacity="0.55"
+        />
+        <path
+          d="M120 560 L210 520 L300 548 L390 470 L470 505 L560 430 L650 460 L730 400"
+          fill="none"
+          stroke="#b8863b"
+          stroke-width="3"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-dasharray="10 9"
+          opacity="0.6"
+        />
+        <g fill="#f3ead9" stroke="#8c2f24" stroke-width="4">
+          <circle cx="150" cy="400" r="9" />
+          <circle cx="320" cy="330" r="9" />
+          <circle cx="470" cy="250" r="9" />
+          <circle cx="640" cy="190" r="9" />
+        </g>
+        <g fill="#b8863b" opacity="0.85">
+          <circle cx="300" cy="548" r="6" />
+          <circle cx="470" cy="505" r="6" />
+          <circle cx="650" cy="460" r="6" />
+        </g>
+      </svg>
+      <div id="content">
+        <p class="eyebrow">OPENCHRONICLE ATLAS</p>
+        <h1>史迹时空</h1>
+        <div class="rule"></div>
+        <p class="tagline">拖动时间轴<br />看历史在地图上生长</p>
+        <p class="meta">13 个历史专题 · 每条事件附史料来源</p>
+      </div>
+      <p class="domain">atlas.openapp.asia</p>
+    </div>
+  </body>
+</html>

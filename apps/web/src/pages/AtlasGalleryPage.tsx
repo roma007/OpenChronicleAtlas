@@ -41,6 +41,12 @@ export function AtlasGalleryPage() {
               </p>
             </div>
             <div className="flex flex-wrap items-start gap-3 md:justify-end">
+              <Link
+                to="/download"
+                className="rounded-full bg-cinnabar px-4 py-2 text-sm text-parchment transition hover:bg-cinnabar/90"
+              >
+                {t('nav.download')}
+              </Link>
               {membershipEnabled ? (
                 <Link
                   to="/membership"
@@ -120,6 +126,13 @@ export function AtlasGalleryPage() {
           className="underline decoration-ink/20 underline-offset-2 hover:text-cinnabar"
         >
           {t('privacy.link')}
+        </Link>{' '}
+        ·{' '}
+        <Link
+          to="/download"
+          className="underline decoration-ink/20 underline-offset-2 hover:text-cinnabar"
+        >
+          {t('nav.download')}
         </Link>{' '}
         ·{' '}
         <Link

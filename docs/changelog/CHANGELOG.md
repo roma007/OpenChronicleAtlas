@@ -1,3 +1,43 @@
+## 2026-12-12 · 推广方案 + Web 下载承接与 1200×630 分享卡
+
+### Added
+- `docs/plans/2026-12-12-上线期推广方案.md`：上线期推广方案（渠道矩阵、12 条选题库、
+  指标口径、四周排期、复盘决策树），明确不买量、不做微博与公众号拉新，
+  安卓只覆盖华为市场 + 官网 APK（缺软著，小米/OPPO/vivo/应用宝不提交）。
+- `docs/marketing/copy/README.md`：对外文案存档规范（史实核对、主体核对、禁用词自查）。
+- Web `/download` 页（`apps/web/src/pages/DownloadPage.tsx`）：按平台高亮
+  iOS / Android / 桌面 / 网页四张卡；安卓写明其它市场需软著、只能官网 APK。
+- `apps/web/src/config/downloads.ts`（App Store `id6833958182`、华为市场 `C120126109`、
+  官网产品页、`MIN_IOS_VERSION`）与 `apps/web/src/lib/platform.ts`（`detectPlatform`）。
+- 分享卡 `apps/web/public/og/atlas-share.png`（1200×630，245 KB），
+  源文件 `scripts/og-card/atlas-share.html`，`node scripts/og-card/capture.mjs` 重新生成。
+- `<meta name="apple-itunes-app" content="app-id=6833958182">`：iPhone 的 Safari 打开分享链接时
+  由系统给出「在 App Store 打开」，不占网页 UI。
+
+### Changed
+- 首页页头主按钮「下载 App」+ 页脚链接；桌面端 App 内该页改为「你已经装好了」提示。
+- `og:image` 由 512×512 方形图标换成 1200×630 品牌卡，补 `og:image:width/height/alt`、
+  `og:locale`、`og:locale:alternate`；`twitter:card` 由 `summary` 改 `summary_large_image`。
+- `og:title` / `og:description` / `meta description` 换成钩子句（「拖动时间轴，看历史在地图上生长」），
+  不再用「以地图与时间轴浏览历史专题」这类功能描述。
+- 共享 i18n 新增 `nav.download` 与 `download.*` 共 19 键（中英各一份）。
+
+### Fixed
+- 专题页头**没有**加下载按钮：390px 实测会把「筛选」挤出顶栏滚动区，
+  改用 `apple-itunes-app` 原生横幅承接分享落地的 iPhone 用户。
+
+### Compatibility
+- 三端行为不变：只新增路由与文案键，未改数据、接口、分享链接参数与深链格式；
+  `/download` 命中 nginx 既有的 SPA 回退，不需要改共享 nginx 配置。
+- 旧客户端（APP 1.0.349 及更早）不受影响：新文案键只被 Web/桌面读取。
+
+### Notes
+- 更正 2026-12-12 上一轮判断：iOS 并非「审核中无法下载」，
+  `1.0.349` 已于 2026-12-11 22:43 UTC 上架（`trackId 6833958182`），三端均可安装。
+- 卡片文案「13 个历史专题」按 `data/atlases/index.json` 核对（西路军专题已于 2026-12-10 撤销）。
+- 实现在 `docs/conversations/2026-12-12-下载承接与分享卡片.md`。
+- 遗留：APP 无锁屏评分引导（App Store 现有 0 条评价）；官网产品页仍显示 `1.0.309`，待 `../OpenApp` 更新。
+
 ## 2026-12-12 · 数据：长征补入高虎脑战役并校正广昌、松毛岭数字
 
 ### Added
