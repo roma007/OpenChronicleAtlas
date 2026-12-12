@@ -43,6 +43,7 @@ const zh = {
   'nav.backToAtlases': '← 专题',
   'nav.search': '搜索',
   'nav.membership': '会员',
+  'nav.download': '下载 App',
   'nav.filters': '筛选',
   'nav.closeFilters': '关闭筛选',
   'nav.retry': '重试',
@@ -72,6 +73,29 @@ const zh = {
   'gallery.searchEvents': '搜索事件 →',
   'gallery.empty': '还没有专题数据包。请按 docs/schema/atlas-schema-v1.2.0.md 添加。',
   'gallery.errorTitle': '专题索引加载失败',
+
+  'download.title': '下载史迹时空',
+  'download.back': '← 返回专题',
+  'download.lead':
+    '手机装 App 可以随手打开；网页版无需安装，功能一致。三端都从线上加载专题数据，需要联网，不提供离线浏览。',
+  'download.inDesktop': '你正在桌面端 App 内，不需要再下载桌面版。手机 App 的下载方式在下面。',
+  'download.ios.title': 'iPhone / iPad',
+  'download.ios.body': 'App Store 免费下载，需要 iOS {version} 及以上。',
+  'download.ios.cta': '在 App Store 打开',
+  'download.android.title': 'Android',
+  'download.android.body':
+    '已上架华为应用市场，华为手机可在「应用市场」搜索「史迹时空」。其它安卓市场需要软件著作权登记，暂时只能在官网下载 APK 安装，安装时需允许「安装未知来源应用」。',
+  'download.android.cta': '在华为应用市场打开',
+  'download.android.apk': '官网下载 APK',
+  'download.desktop.title': 'macOS / Windows',
+  'download.desktop.body':
+    '安装包由官网提供，与网页端同源。安装包未做代码签名：macOS 首次打开需在「系统设置 → 隐私与安全性」中允许，Windows 首次运行可能提示 SmartScreen。',
+  'download.desktop.cta': '前往官网下载',
+  'download.web.title': '网页版',
+  'download.web.body': '不用安装，浏览器直接打开。地图、时间轴、搜索、分享与语音讲解都在。',
+  'download.web.cta': '打开网页版',
+  'download.memberNote':
+    '会员在手机 App 内购买（iOS 用 App Store，安卓用华为应用市场），网页与桌面登录同一账号即可查看权益。',
 
   'search.title': '检索',
   'search.subtitle': '按事件名、地名、类型或日期查找，点击结果直接跳到对应时间点。',
@@ -428,6 +452,7 @@ const en: Record<keyof typeof zh, string> = {
   'nav.backToAtlases': '← Atlases',
   'nav.search': 'Search',
   'nav.membership': 'Membership',
+  'nav.download': 'Download',
   'nav.filters': 'Filters',
   'nav.closeFilters': 'Close filters',
   'nav.retry': 'Retry',
@@ -458,6 +483,31 @@ const en: Record<keyof typeof zh, string> = {
   'gallery.empty':
     'No atlas data packages yet. Add one following docs/schema/atlas-schema-v1.2.0.md.',
   'gallery.errorTitle': 'Failed to load atlas index',
+
+  'download.title': 'Download OpenChronicle Atlas',
+  'download.back': '← Back to atlases',
+  'download.lead':
+    'Install the app to open it from your home screen, or use the web version — same features, nothing to install. All three platforms load atlas data online and need a connection; there is no offline browsing.',
+  'download.inDesktop':
+    'You are already in the desktop app, so there is nothing to install here. Mobile downloads are below.',
+  'download.ios.title': 'iPhone / iPad',
+  'download.ios.body': 'Free on the App Store. Requires iOS {version} or later.',
+  'download.ios.cta': 'Open in the App Store',
+  'download.android.title': 'Android',
+  'download.android.body':
+    'Available on Huawei AppGallery — search for “史迹时空”. Other Chinese Android stores require a software copyright registration, so for now the APK can only be installed from the official site, which needs “install unknown apps” permission.',
+  'download.android.cta': 'Open in Huawei AppGallery',
+  'download.android.apk': 'Download the APK',
+  'download.desktop.title': 'macOS / Windows',
+  'download.desktop.body':
+    'Installers are published on the official site and share the same web build. They are not code-signed: on macOS you must allow the app in System Settings → Privacy & Security the first time, and Windows may show a SmartScreen prompt.',
+  'download.desktop.cta': 'Go to the downloads page',
+  'download.web.title': 'Web version',
+  'download.web.body':
+    'No install needed. Maps, the timeline, search, sharing and narration are all available in the browser.',
+  'download.web.cta': 'Open the web version',
+  'download.memberNote':
+    'Membership is purchased in the mobile app (App Store on iOS, Huawei AppGallery on Android). Sign in with the same account on web and desktop to see your benefits.',
 
   'search.title': 'Search',
   'search.subtitle':

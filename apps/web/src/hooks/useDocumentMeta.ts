@@ -1,7 +1,13 @@
 import { useEffect } from 'react';
 
 const SITE_TITLE = '史迹时空';
-const FALLBACK_IMAGE = '/icons/icon-512.png';
+/**
+ * 默认分享图：1200×630 的品牌卡（`apps/web/public/og/atlas-share.png`）。
+ * 以前用方形图标，朋友圈/微信卡片会缩成一个很小的正方形，点击率明显吃亏。
+ */
+const FALLBACK_IMAGE = '/og/atlas-share.png';
+const FALLBACK_DESCRIPTION =
+  '拖动时间轴，看长征、郑和下西洋、丝绸之路、抗日战争等 14 个历史专题的路线在地图上生长，每个事件都附史料来源。';
 
 export interface DocumentMeta {
   title?: string;
@@ -38,7 +44,7 @@ export function useDocumentMeta(meta: DocumentMeta) {
   useEffect(() => {
     const nextTitle = title?.trim() || SITE_TITLE;
     const nextDescription =
-      description?.trim() || '以地图与时间轴浏览历史专题的路线与事件。';
+      description?.trim() || FALLBACK_DESCRIPTION;
     const nextImage = absoluteUrl(image?.trim() || FALLBACK_IMAGE);
     const nextUrl = url?.trim() || window.location.href;
 
@@ -52,7 +58,7 @@ export function useDocumentMeta(meta: DocumentMeta) {
     upsertMeta('meta[property="og:description"]', 'property', 'og:description', nextDescription);
     upsertMeta('meta[property="og:image"]', 'property', 'og:image', nextImage);
     upsertMeta('meta[property="og:url"]', 'property', 'og:url', nextUrl);
-    upsertMeta('meta[name="twitter:card"]', 'name', 'twitter:card', 'summary');
+    upsertMeta('meta[name="twitter:card"]', 'name', 'twitter:card', 'summary_large_image');
     upsertMeta('meta[name="twitter:title"]', 'name', 'twitter:title', nextTitle);
     upsertMeta(
       'meta[name="twitter:description"]',
