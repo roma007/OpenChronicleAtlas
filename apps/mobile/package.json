@@ -1,6 +1,6 @@
 {
   "name": "@atlas/mobile",
-  "version": "1.0.352",
+  "version": "1.0.353",
   "private": true,
   "main": "index.js",
   "scripts": {
@@ -9,7 +9,8 @@
     "ios": "expo run:ios",
     "android:apk": "cd android && ./gradlew assembleRelease",
     "android:bundle": "cd android && ./gradlew bundleRelease",
-    "ios:release": "expo run:ios --configuration Release",
+    "native:doctor": "node ../../scripts/check-native-deps.mjs",
+    "ios:release": "pnpm native:doctor && expo run:ios --configuration Release",
     "eas:build:ios": "npx eas-cli@latest build --platform ios --profile production",
     "eas:build:android": "npx eas-cli@latest build --platform android --profile production",
     "eas:submit:ios": "npx eas-cli@latest submit --platform ios --profile production",

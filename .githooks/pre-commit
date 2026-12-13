@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 # OpenChronicle Atlas 提交前铁律执行者（AGENTS.md 第 1 节）
 #
-# 做六件事：
+# 做七件事：
 #   1. 版本文件有未暂存改动时拒绝提交（避免自增覆盖你正在写的内容）
 #   2. 本次提交没有暂存 CHANGELOG.md 时拒绝
 #   3. 判断是否影响安装包：只有 apps/mobile、apps/desktop、packages/shared 等才升 1.0.X；
 #      数据 / Web / 文档 / 脚本提交不升代码版本（scripts/version-scope.ts）
 #   4. pnpm check:versions，版本/构建号不一致直接拒绝
 #   5. 改动的专题路线必须过 pnpm check:heads（无来由线头 / 无后续线尾）
-#   6. 跨项目请求只提示、不阻塞
+#   6. 动了 apps/mobile 依赖就提示重装 Pods（AGENTS.md 第 3.1 节），只提示不阻塞
+#   7. 跨项目请求只提示、不阻塞
 #
 # 启用：pnpm install（prepare 脚本）或 git config core.hooksPath .githooks
 set -euo pipefail
@@ -121,7 +122,18 @@ if [ -n "$changed_atlases" ]; then
   done
 fi
 
-# 6. 跨项目：有发给 atlas 的未处理请求就提示（不阻塞；离线或没部署 /srv/ops 时静默跳过）
+# 6. 动了 apps/mobile 的依赖：提示造包前重装 Pods（AGENTS.md 第 3.1 节）
+#    只提示不阻塞：纯 JS 依赖变动不需要动原生工程，真正的一致性由 native:doctor 判定。
+if git diff --cached --name-only | grep -qx 'apps/mobile/package.json'; then
+  if git diff --cached -U0 -- apps/mobile/package.json |
+    grep -qE '^[+-] +"(@expo/|@hmscore/|@react-native[^"]*/|expo-|react-native-)[^"]*":'; then
+    echo "⚠️  apps/mobile 依赖有变动，造安装包前先跑：" >&2
+    echo "      pnpm --filter @atlas/mobile native:doctor" >&2
+    echo "    新增原生模块还要 prebuild 后重新构建；旧包不会被自动更新（AGENTS.md 第 3.1 节）。" >&2
+  fi
+fi
+
+# 7. 跨项目：有发给 atlas 的未处理请求就提示（不阻塞；离线或没部署 /srv/ops 时静默跳过）
 #    只提示不拦截：请求可能长期挂在对方那里，不能因此堵住本仓库的正常提交。
 if [ "${SKIP_OPS_INBOX:-0}" != "1" ] && command -v ssh >/dev/null 2>&1; then
   inbox="$(ssh -o BatchMode=yes -o ConnectTimeout=3 quizgo /srv/ops/bin/inbox.sh atlas 2>/dev/null || true)"

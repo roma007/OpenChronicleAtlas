@@ -1,3 +1,28 @@
+## 2026-12-13 · 原生依赖自检：把「记得 pod install」变成硬门槛
+
+### Added
+- `scripts/check-native-deps.mjs` + `pnpm --filter @atlas/mobile native:doctor`：
+  比对 `expo-modules-autolinking resolve` 的 pod 列表与 `ios/Podfile.lock` 实际锁定的 pod，
+  不一致退出 1 并打印 `prebuild` / `pod install` 两条修复命令；没有 `ios/` 目录时跳过。
+- `apps/mobile` 新增 `native:doctor` 脚本，并内置进 `ios:release`（检查不过直接中断，不浪费一次编译）。
+- `AGENTS.md` 新增 **3.1 APP 安装包：原生依赖自检**：为什么（`ios/`、`android/` 是生成目录，
+  旧 Pods 会导致包能打出来、装到手机上启动即崩）、跑什么、为什么用 `ios:release`、
+  以及「JS 变了不等于包变了，发旧包等于功能没上线」。
+- `.githooks/pre-commit` 增加第 6 段提示：提交动了 `apps/mobile` 的 `expo-*` / `@expo/*` /
+  `@hmscore/*` / `react-native-*` 依赖时，提示造包前跑 `native:doctor`（只提示不阻塞）。
+
+### Changed
+- 说明文字一律改为「跑脚本」而不是「记得做」：`docs/conversations/2026-12-12-应用内评分引导.md`
+  的「下一次原生构建前」改为指向 `AGENTS.md` 第 3.1 节与本次记录。
+
+### Notes
+- 为什么写进 `AGENTS.md` 而不是 `docs/`：本仓库规则明写「`AGENTS.md` 由 AI 代理自动加载，
+  `docs/` 下的文件不会」。留言如果落在 `docs/`，下一个会话的 AI 看不到，等于没写。
+- 顺带纠正 2026-12-12 的说法：`@expo/cli` 的 `maybePromptToSyncPodsAsync()` 会在依赖变动时
+  自动 `pod install`，EAS 也会从零生成；真正的坑是 Xcode 直接 Archive、复用旧 `ios/`、
+  以及「改了原生能力却发旧包」。
+- 实测：当前状态一致（116 个 pod，退出 0）；从 `Podfile.lock` 删掉 `ExpoStoreReview` 后退出 1。
+
 ## 2026-12-12 · APP：应用内评分引导（iOS 系统评分卡 / 安卓跳转应用市场）
 
 ### Added
