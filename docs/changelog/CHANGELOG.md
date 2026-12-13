@@ -140,7 +140,9 @@
 - `zhaxi-meeting-1935-02`：
   - 「会议决定由张闻天代替博古负总责」改为「继续落实石厢子会议已定的常委分工」；
   - 增加与 `jiming-sansheng-1935-02` 的互链。
-- 数据版本由 `pnpm build:search-index` 重新生成。
+- `central-red-army` 第 13 段「土城—古蔺—扎西」增加石厢子节点（105.4223, 27.7919），
+  路线现在经过会议地点；`jiming-sansheng-1935-02` 的 `routeEvent` 改为 `true`。
+- 数据版本由 `pnpm build:search-index` 重新生成：`2026-12-13-94e6676825e4`。
 
 ### Compatibility
 - 只修改既有事件的日期、坐标、正文与来源，不删除、不重命名事件 ID。
