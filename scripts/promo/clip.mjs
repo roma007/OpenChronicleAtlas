@@ -13,6 +13,7 @@
  *   node scripts/promo/clip.mjs --atlas long-march --time 1934-09-01 --view 107.5,27.5,4.6 --seconds 18
  *   node scripts/promo/clip.mjs --atlas zheng-he --time 1405-01-01 --view 95,12,3.2 --out ~/Desktop/zheng-he.mp4
  */
+import { Buffer } from 'node:buffer';
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
