@@ -175,6 +175,36 @@
 - GitHub Actions 只为影响安装包的提交构建安装包；安装包代码 tag 推送必须生成 GitHub Release。
 - 不跳过任何平台的构建；无法签名的平台必须在发布说明中标注原因。
 
+### 3.1 APP 安装包：原生依赖自检（造包前必须跑）
+
+> 给接手的 AI：这一节是**硬门槛**，不是提醒。`apps/mobile/ios` 与 `android` 是 gitignore 的生成目录，
+> 新增原生模块（如 `expo-store-review`）后，旧机器上的 Pods 里没有它，**包能打出来、装到手机上却在启动时崩**
+> （`Cannot find native module 'ExpoXxx'`），往往到用户手里才发现。
+
+1. 造 iOS 包前先跑：
+
+   ```bash
+   pnpm --filter @atlas/mobile native:doctor
+   ```
+
+   它比对「当前应该 autolink 的 pod」与 `ios/Podfile.lock` 实际锁定的 pod；
+   不一致时退出码 1 并打印修复命令。**不要跳过这一步。**
+
+2. 用 `pnpm --filter @atlas/mobile ios:release` 造包 —— 该脚本已内置 `native:doctor`，
+   直接裸跑 `expo run:ios` 或 Xcode Archive 会绕过检查。EAS 构建会自己重装 Pods，不受影响。
+
+3. 检查不通过时（二选一）：
+
+   ```bash
+   pnpm --filter @atlas/mobile prebuild          # 重新生成原生工程并装 Pods
+   cd apps/mobile/ios && pod install             # 只补装 Pods
+   ```
+
+4. **JS 变了不等于包变了**：评分引导这类新增原生能力只在新安装包里生效，
+   必须重新构建、上传、提审；旧安装包不会被自动更新，发旧包等于功能没上线。
+5. 改完这个流程要同步改三处，缺一处就会脱钩：本节、`scripts/check-native-deps.mjs`、
+   `.githooks/pre-commit` 里「动了 apps/mobile 依赖就提示」那段。
+
 ## 4. 数据铁律
 
 `data/atlases/**` 是唯一数据源：Web、移动端与桌面端共享同一份数据，**禁止在客户端维护副本或独立数据库**。
