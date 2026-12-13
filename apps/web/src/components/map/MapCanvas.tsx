@@ -861,6 +861,7 @@ export function MapCanvas() {
     let cancelled = false;
     let readyFrame = 0;
     let map: any;
+    let removeRouteLabelClick: (() => void) | undefined;
     const satellite = basemap === 'satellite';
     const savedView = useAtlasStore.getState().mapView;
 
@@ -883,11 +884,37 @@ export function MapCanvas() {
           showLabel: !satellite,
         });
         map.addControl(new AMap.Scale());
-        map.on('click', () => {
+        map.on('click', (mapEvent: any) => {
+          const target = mapEvent?.originEvent?.target as HTMLElement | null;
+          if (target?.closest?.('[data-route-order]')) return;
           const state = useAtlasStore.getState();
           state.selectEvent(null);
           state.selectRoute(null);
         });
+
+        // 路线番号牌点击：用事件委托，避免 AMap 复制 marker 内容节点后丢失直接监听
+        const onRouteLabelClick = (clickEvent: MouseEvent) => {
+          const target = (clickEvent.target as HTMLElement | null)?.closest<HTMLElement>(
+            '[data-route-order]',
+          );
+          if (!target) return;
+          const entityId = target.dataset.routeEntity;
+          const order = Number(target.dataset.routeOrder);
+          if (!entityId || !Number.isFinite(order)) return;
+          clickEvent.stopPropagation();
+          const state = useAtlasStore.getState();
+          state.selectEvent(null);
+          state.selectRoute({ entityId, order });
+          const entry = Array.from(lineEntriesRef.current.values()).find(
+            (item) =>
+              item.feature.properties.entityId === entityId &&
+              item.feature.properties.order === order,
+          );
+          if (entry) map.setFitView([entry.line], true, [80, 80, 120, 80]);
+        };
+        map.getContainer().addEventListener('click', onRouteLabelClick, true);
+        removeRouteLabelClick = () =>
+          map.getContainer().removeEventListener('click', onRouteLabelClick, true);
 
         const syncView = () => {
           const now = performance.now();
@@ -940,6 +967,7 @@ export function MapCanvas() {
     return () => {
       cancelled = true;
       window.cancelAnimationFrame(readyFrame);
+      removeRouteLabelClick?.();
       for (const timer of arrivalStateRef.current.timers) window.clearTimeout(timer);
       arrivalStateRef.current = { timers: [], active: 0, lastAt: -Infinity };
       map?.destroy();
@@ -1306,26 +1334,40 @@ export function MapCanvas() {
         labelPoint = toGcjPoint(rawPoint);
         labelText = resolveLocalized(route.properties.label, locale);
         const routePalette = labelPalette(entity.color);
-        label = new AMap.Text({
-          text: labelText,
+        const labelElement = document.createElement('span');
+        labelElement.textContent = labelText;
+        labelElement.dataset.routeEntity = route.properties.entityId;
+        labelElement.dataset.routeOrder = String(route.properties.order);
+        Object.assign(labelElement.style, {
+          fontSize: '11px',
+          fontFamily: '"Songti SC", "STSong", serif',
+          fontWeight: '600',
+          color: routePalette.accent,
+          backgroundColor: routePalette.tint,
+          border: `1px solid ${routePalette.border}`,
+          borderRadius: '999px',
+          padding: '1px 6px',
+          whiteSpace: 'nowrap',
+          cursor: 'pointer',
+          boxShadow: '0 1px 4px rgba(35, 28, 21, 0.18)',
+          lineHeight: '1.4',
+        });
+        labelElement.addEventListener('click', (clickEvent) => {
+          clickEvent.stopPropagation();
+          useAtlasStore.getState().selectEvent(null);
+          useAtlasStore.getState().selectRoute({
+            entityId: route.properties.entityId,
+            order: route.properties.order,
+          });
+          map.setFitView([line], true, [80, 80, 120, 80]);
+        });
+        label = new AMap.Marker({
           position: labelPoint,
+          content: labelElement,
           anchor: 'center',
           // 高于事件聚合气泡，避免番号牌被“2”“6”这类计数圆点盖住
           zIndex: 120,
-          bubble: true,
-          style: {
-            'font-size': '11px',
-            'font-family': '"Songti SC", "STSong", serif',
-            'font-weight': '600',
-            color: routePalette.accent,
-            'background-color': routePalette.tint,
-            border: `1px solid ${routePalette.border}`,
-            'border-radius': '999px',
-            padding: '1px 6px',
-            'white-space': 'nowrap',
-            'pointer-events': 'none',
-            'box-shadow': '0 1px 4px rgba(35, 28, 21, 0.18)',
-          },
+          bubble: false,
         });
         label.hide();
         map.add(label);
@@ -1395,6 +1437,7 @@ export function MapCanvas() {
         setRouteTip(null);
       });
       line.on('click', () => {
+        useAtlasStore.getState().selectEvent(null);
         useAtlasStore.getState().selectRoute({
           entityId: route.properties.entityId,
           order: route.properties.order,

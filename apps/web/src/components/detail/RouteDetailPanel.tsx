@@ -1,5 +1,5 @@
 import {
-  eventsNearPoint,
+  distancePointToRouteKm,
   formatDate,
   parseDateString,
   resolveLocalized,
@@ -48,8 +48,6 @@ export function RouteDetailPanel() {
     dateLocale,
     datePrecision,
   )}`;
-  const start = route.geometry.coordinates[0];
-  const end = route.geometry.coordinates.at(-1);
   const routeRegions = Array.from(
     new Set(
       (route.properties.regionIds ?? [])
@@ -72,13 +70,25 @@ export function RouteDetailPanel() {
         level === 'province' ? 0 : level === 'municipality' ? 1 : 2;
       return rank(a.level) - rank(b.level) || resolveLocalized(a.name, locale).localeCompare(resolveLocalized(b.name, locale));
     });
-  const startEvents = start ? eventsNearPoint(dataset.events, start, 20, 3) : [];
-  const startIds = new Set(startEvents.map((item) => item.event.id));
-  const endEvents = end
-    ? eventsNearPoint(dataset.events, end, 20, 3).filter(
-        (item) => !startIds.has(item.event.id),
-      )
-    : [];
+  const routeStart = parseDateString(route.properties.startDate);
+  const routeEnd = parseDateString(route.properties.endDate);
+  const dateMargin = 15 * 86_400_000;
+  const alongEvents = dataset.events
+    .filter((item) => item.entityIds.includes(route.properties.entityId))
+    .map((item) => ({
+      event: item,
+      distanceKm: distancePointToRouteKm(
+        [item.location.lng, item.location.lat],
+        route,
+      ),
+    }))
+    .filter((item) => item.distanceKm <= 12)
+    .filter((item) => {
+      const time = parseDateString(item.event.date);
+      return time >= routeStart - dateMargin && time <= routeEnd + dateMargin;
+    })
+    .sort((a, b) => a.event.date.localeCompare(b.event.date))
+    .slice(0, 8);
 
   return (
     <aside
@@ -168,13 +178,13 @@ export function RouteDetailPanel() {
         </div>
       ) : null}
 
-      {startEvents.length > 0 ? (
+      {alongEvents.length > 0 ? (
         <div className="mt-4">
           <h3 className="text-[10px] tracking-[0.18em] text-ink-soft/50">
-            {t('route.nearStart')}
+            {t('route.alongEvents')}
           </h3>
-          <div className="mt-1.5 flex flex-wrap gap-1.5">
-            {startEvents.map(({ event, distanceKm }) => (
+          <div className="mt-1.5 space-y-0.5">
+            {alongEvents.map(({ event, distanceKm }) => (
               <button
                 key={event.id}
                 type="button"
@@ -184,34 +194,12 @@ export function RouteDetailPanel() {
                   selectEvent(event.id);
                 }}
                 title={`${formatDate(parseDateString(event.date), dateLocale, datePrecision)} · ${distanceKm.toFixed(1)} km`}
-                className="rounded-full border border-ink/10 px-2 py-0.5 text-[10px] text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
+                className="flex w-full items-baseline justify-between gap-2 rounded-lg px-1.5 py-1 text-left text-[11px] text-ink-soft transition hover:bg-ink/[0.04] hover:text-cinnabar"
               >
-                {resolveLocalized(event.name, locale)}
-              </button>
-            ))}
-          </div>
-        </div>
-      ) : null}
-
-      {endEvents.length > 0 ? (
-        <div className="mt-3">
-          <h3 className="text-[10px] tracking-[0.18em] text-ink-soft/50">
-            {t('route.nearEnd')}
-          </h3>
-          <div className="mt-1.5 flex flex-wrap gap-1.5">
-            {endEvents.map(({ event, distanceKm }) => (
-              <button
-                key={event.id}
-                type="button"
-                onClick={() => {
-                  pause();
-                  setCurrentTime(parseDateString(event.date));
-                  selectEvent(event.id);
-                }}
-                title={`${formatDate(parseDateString(event.date), dateLocale, datePrecision)} · ${distanceKm.toFixed(1)} km`}
-                className="rounded-full border border-ink/10 px-2 py-0.5 text-[10px] text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
-              >
-                {resolveLocalized(event.name, locale)}
+                <span className="truncate">{resolveLocalized(event.name, locale)}</span>
+                <span className="shrink-0 text-[10px] text-ink-soft/50">
+                  {formatDate(parseDateString(event.date), dateLocale, datePrecision)}
+                </span>
               </button>
             ))}
           </div>
