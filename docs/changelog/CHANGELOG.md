@@ -1,3 +1,17 @@
+## 2026-12-13 · 长征素材换配音：edge-tts 男声 / 女声两版
+
+### Added
+- `视频-长征-v6-男声-23s.mp4`（`zh-CN-YunyangNeural`，新闻播报、稳重）与
+  `视频-长征-v6-女声-23s.mp4`（`zh-CN-XiaoxiaoNeural`，温暖、叙述感）：
+  画面沿用 v5，只换音轨，两句时长都落在既有分段空档里。
+- 混音加 `loudnorm=I=-16:TP=-1.5`，实测均值 -20.5 dB、峰值 -1.2 dB；
+  `silencedetect` 核对语音段落与画面分段对齐。
+
+### Notes
+- macOS `say` 只有 `Tingting` 可用（其余中文音色未下载，生成 0.01s 空音频），
+  改用 `edge-tts`（微软神经语音，无需 Key）：`python3 -m venv /tmp/ttsenv && pip install edge-tts`。
+- v5（系统音）降为备选，保留对比。
+
 ## 2026-12-13 · 推广素材第三版 v5：配音 + 五段式（23s）
 
 ### Added
