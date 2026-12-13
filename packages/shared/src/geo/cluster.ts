@@ -25,6 +25,12 @@ export function clusterEvents(events: AtlasEvent[], zoom: number): AtlasEventClu
   const groups = new Map<string, AtlasEvent[]>();
 
   for (const event of events) {
+    // 战役/会议等“范围事件”可标记 cluster: false，始终按精确坐标单独显示，
+    // 避免被并进附近城镇的聚合点，造成“遵义战役标在桐梓”这类错位。
+    if (event.extensions?.cluster === false) {
+      groups.set(`solo:${event.id}`, [event]);
+      continue;
+    }
     const { lng, lat } = event.location;
     const key = `${Math.floor((lng + 180) / cell)}:${Math.floor((lat + 90) / cell)}`;
     const group = groups.get(key);
