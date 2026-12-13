@@ -4076,6 +4076,71 @@
     }
   },
   {
+    "id": "jiuzhou-1934-12",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "黄平旧州分兵",
+      "en": "The Split at Jiuzhou, Huangping"
+    },
+    "date": "1934-12-28",
+    "location": {
+      "lng": 107.735,
+      "lat": 26.995,
+      "place": {
+        "zh": "贵州黄平旧州",
+        "en": "Jiuzhou, Huangping, Guizhou"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "行军",
+    "summary": {
+      "zh": "中央红军在黄平旧州分两路：一路向猴场、江界河，一路由红 3 军团向瓮安县城、茶山关。",
+      "en": "At Jiuzhou in Huangping the Central Red Army split: one force moved toward Houchang and Jiangjiehe, the other — the 3rd Army Corps — toward Weng'an county town and Chashanguan."
+    },
+    "description": {
+      "zh": "1934 年 12 月 28 日，中央红军右纵队红一军团第二师占领老黄平（旧州）后，在旧州分两路：红一军团第二师、军委纵队、中央机关和红五军团一路指向猴场、江界河渡口；红三军团一路指向瓮安县城、开阳茶山关渡口。29 日，一路前卫红一军团第二师第四团进占猴场，另一路前卫红四师第十团攻占瓮安县城。此次分兵把中央红军的进军方向从黔东南转向乌江南岸，为随后强渡乌江、进占遵义作准备。",
+      "en": "On 28 December 1934, after the 2nd Division of the First Army Corps took old Huangping (Jiuzhou), the Central Red Army split at Jiuzhou: the 2nd Division, the Military Commission Column, the central organs and the 5th Army Corps moved toward Houchang and the Jiangjiehe ferry, while the 3rd Army Corps moved toward Weng'an county town and the Chashanguan ferry in Kaiyang. On the 29th the vanguard of the first group, the 4th Regiment of the 2nd Division, entered Houchang, and the vanguard of the other, the 10th Regiment of the 4th Division, took Weng'an county town. The split turned the army's line of advance from southeast Guizhou toward the south bank of the Wu River, preparing the crossing and the move on Zunyi."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "猴场会议旧址（红军三过瓮安陈列）",
+        "author": "猴场会议纪念馆（红色华夏网转载）",
+        "year": 2024,
+        "url": "https://hongsehui.cn/service/org/article/382/",
+        "note": "12-28 左纵队在黄平旧州再分两路：右路红1军团2师、军委纵队、中央机关、红5军团指向猴场、江界河；左路红3军团指向瓮安县城、茶山关"
+      },
+      {
+        "title": "第四章 黎平转兵（《长征记》）",
+        "author": "曲爱国、张从田（人民网·党史频道）",
+        "year": 2016,
+        "url": "http://dangshi.people.com.cn/n1/2016/0808/c406330-28620384.html",
+        "note": "12-28 红1军团第1师第1团占余庆、第2师占老黄平；红3军团占黄平；29 日向乌江推进；31 日野战军总部到猴场"
+      },
+      {
+        "title": "遵义会议：中国共产党历史的伟大转折",
+        "author": "任伟（学习时报，共产党员网转载）",
+        "year": 2021,
+        "url": "https://www.12371.cn/2021/08/12/ARTI1628761880703772.shtml",
+        "note": "黎平会议后红军分两路向贵州挺进；12-28 攻占黄平县城，30 日攻占瓮安"
+      }
+    ],
+    "relatedIds": [
+      "red-army-jin-qian-1934-12",
+      "wengan-1934-12",
+      "houchang-1934-12",
+      "ferry-chashanguan-1935-01",
+      "wujiang-1935-01"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "wengan-1934-12",
     "atlasId": "long-march",
     "name": {
@@ -4975,7 +5040,7 @@
       "ferry-huilongchang-1935-01",
       "kmt-wujiang-defense-1935-01"
     ],
-    "importance": 1,
+    "importance": 2,
     "extensions": {
       "locationPrecision": "approx"
     }

@@ -166,6 +166,8 @@ interface RouteShape {
     priority: number;
     color: string;
     active: boolean;
+    entityId: string;
+    order: number;
   } | null;
   ticks: Array<{ key: string; points: [MapPoint, MapPoint]; progress: number }>;
   strongpoints: Array<{ key: string; point: MapPoint; progress: number }>;
@@ -747,6 +749,8 @@ export function AtlasMap() {
               priority: (active ? -10_000 : 0) + (useDefenseSymbol ? 0 : 1000) + route.properties.order,
               color,
               active,
+              entityId: route.properties.entityId,
+              order: route.properties.order,
             }
           : null;
 
@@ -1723,6 +1727,9 @@ export function AtlasMap() {
               position={label.point}
               cacheKey={`${label.key}:${label.text}`}
               zIndex={label.active ? 120 + ACTIVE_ROUTE_Z_BOOST : 120}
+              onMarkerPress={() =>
+                selectRoute({ entityId: label.entityId, order: label.order })
+              }
             >
               <View
                 style={[

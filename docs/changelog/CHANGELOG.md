@@ -106,6 +106,32 @@
 - 实现在 `docs/conversations/2026-12-12-下载承接与分享卡片.md`。
 - 遗留：APP 无锁屏评分引导（App Store 现有 0 条评价）；官网产品页仍显示 `1.0.309`，待 `../OpenApp` 更新。
 
+## 2026-12-13 · 地图：路线番号牌可点击，路线详情列出沿途事件
+
+### Added
+- `long-march` 新增 `jiuzhou-1934-12`（1934-12-28，贵州黄平旧州）「黄平旧州分兵」：
+  中央红军在旧州分两路，一路向猴场、江界河，红 3 军团一路向瓮安县城、茶山关；
+  29 日分别进占猴场、瓮安。
+- 路线详情（Web `RouteDetailPanel`、APP `RouteSheet`）新增「沿途事件」：
+  列出距路线 12km 内、日期在路线区间 ±15 天的事件，按日期排序，最多 8 条，可点击。
+- 共享文案 `route.alongEvents`（中「沿途事件」/英 `Events along the route`）。
+
+### Changed
+- Web/桌面路线番号牌由 `AMap.Text` 改为 `AMap.Marker` + DOM `span`，可点击打开路线详情并缩放到整条路线；
+  用事件委托监听 `[data-route-order]`，避免 AMap 复制内容节点后丢失监听。
+- APP 路线 `Marker` 增加 `onMarkerPress`，点击番号牌打开 `RouteSheet`。
+- `central-red-army` 第 113 段标签改为「中央红军 旧州分兵 → 瓮安 → 茶山关」，
+  `labelPoint` 移到瓮安；`ferry-chashanguan-1935-01` 重要度 1 → 2。
+- 事件 355 → 356，路线仍 210；数据版本 `2026-12-13-7a6d6ed046cd`；代码版本由钩子自动升级。
+
+### Compatibility
+- 只新增事件、路线标签文字与 UI 交互，不删除、不重命名既有事件、路线与字段。
+- 路线标签仍由数据驱动，旧客户端读取新数据时只是多一条事件，不影响解析。
+
+### Notes
+- 之前的番号牌 `pointer-events: none`，点击必然无响应；这次一并修正。
+- 核对见 `docs/conversations/2026-12-13-路线标签与沿途事件.md`。
+
 ## 2026-12-13 · 数据：长征补入土城战役前三次战斗并校正川军番号
 
 ### Added

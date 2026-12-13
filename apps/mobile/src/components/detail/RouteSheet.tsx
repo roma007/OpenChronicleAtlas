@@ -1,4 +1,9 @@
-import { eventsNearPoint, parseDateString, resolveLocalized, segmentTypeLabel } from '@atlas/shared';
+import {
+  distancePointToRouteKm,
+  parseDateString,
+  resolveLocalized,
+  segmentTypeLabel,
+} from '@atlas/shared';
 import { Modal, Platform, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useAtlasStore } from '../../stores/useAtlasStore';
@@ -32,8 +37,6 @@ export function RouteSheet() {
     resolveLocalized(entity?.name, locale) ||
     route.properties.entityId;
   const description = resolveLocalized(route.properties.description, locale);
-  const start = route.geometry.coordinates[0];
-  const end = route.geometry.coordinates.at(-1);
   const routeRegions = Array.from(
     new Set(
       (route.properties.regionIds ?? [])
@@ -59,13 +62,25 @@ export function RouteSheet() {
         resolveLocalized(a.name, locale).localeCompare(resolveLocalized(b.name, locale))
       );
     });
-  const startEvents = start ? eventsNearPoint(dataset.events, start, 20, 3) : [];
-  const startIds = new Set(startEvents.map((item) => item.event.id));
-  const endEvents = end
-    ? eventsNearPoint(dataset.events, end, 20, 3).filter(
-        (item) => !startIds.has(item.event.id),
-      )
-    : [];
+  const routeStart = parseDateString(route.properties.startDate);
+  const routeEnd = parseDateString(route.properties.endDate);
+  const dateMargin = 15 * 86_400_000;
+  const alongEvents = dataset.events
+    .filter((item) => item.entityIds.includes(route.properties.entityId))
+    .map((item) => ({
+      event: item,
+      distanceKm: distancePointToRouteKm(
+        [item.location.lng, item.location.lat],
+        route,
+      ),
+    }))
+    .filter((item) => item.distanceKm <= 12)
+    .filter((item) => {
+      const time = parseDateString(item.event.date);
+      return time >= routeStart - dateMargin && time <= routeEnd + dateMargin;
+    })
+    .sort((a, b) => a.event.date.localeCompare(b.event.date))
+    .slice(0, 8);
 
   return (
     <Modal
@@ -133,11 +148,11 @@ export function RouteSheet() {
             </View>
           ) : null}
 
-          {startEvents.length > 0 ? (
+          {alongEvents.length > 0 ? (
             <View style={styles.nearby}>
-              <Text style={styles.nearbyTitle}>{t('route.nearStart')}</Text>
+              <Text style={styles.nearbyTitle}>{t('route.alongEvents')}</Text>
               <View style={styles.nearbyRow}>
-                {startEvents.map(({ event, distanceKm }) => (
+                {alongEvents.map(({ event, distanceKm }) => (
                   <AnimatedPressable
                     key={event.id}
                     style={styles.nearbyChip}
@@ -148,30 +163,7 @@ export function RouteSheet() {
                     }}
                   >
                     <Text style={styles.nearbyText} numberOfLines={1}>
-                      {resolveLocalized(event.name, locale)} · {distanceKm.toFixed(0)}km
-                    </Text>
-                  </AnimatedPressable>
-                ))}
-              </View>
-            </View>
-          ) : null}
-
-          {endEvents.length > 0 ? (
-            <View style={styles.nearby}>
-              <Text style={styles.nearbyTitle}>{t('route.nearEnd')}</Text>
-              <View style={styles.nearbyRow}>
-                {endEvents.map(({ event, distanceKm }) => (
-                  <AnimatedPressable
-                    key={event.id}
-                    style={styles.nearbyChip}
-                    onPress={() => {
-                      pause();
-                      setCurrentTime(parseDateString(event.date));
-                      selectEvent(event.id);
-                    }}
-                  >
-                    <Text style={styles.nearbyText} numberOfLines={1}>
-                      {resolveLocalized(event.name, locale)} · {distanceKm.toFixed(0)}km
+                      {resolveLocalized(event.name, locale)} · {event.date} · {distanceKm.toFixed(0)}km
                     </Text>
                   </AnimatedPressable>
                 ))}
