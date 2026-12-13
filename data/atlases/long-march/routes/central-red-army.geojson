@@ -404,34 +404,23 @@
           ],
           [
             107.36,
-            27.28
-          ],
-          [
-            107.2,
-            27.4
-          ],
-          [
-            107,
-            27.5
-          ],
-          [
-            106.92,
-            27.72
+            27.24
           ]
         ]
       },
       "properties": {
         "entityId": "central-red-army",
         "startDate": "1935-01-01",
-        "endDate": "1935-01-15",
+        "endDate": "1935-01-02",
         "order": 10,
         "segmentType": "advance",
         "name": {
-          "zh": "猴场—遵义"
+          "zh": "猴场—江界河南岸（左路开进）",
+          "en": "Houchang–south bank of Jiangjiehe (left column approach)"
         },
         "description": {
-          "zh": "红军由猴场北上，经江界河渡口突破乌江，进抵遵义。",
-          "en": "The Red Army moved north from Houchang, crossed the Wu River at Jiangjiehe, and advanced to Zunyi."
+          "zh": "红军由猴场向江界河南岸开进，准备渡江。路线为示意。",
+          "en": "The Red Army moved from Houchang to the south bank of the Jiangjiehe ferry, preparing to cross. Route is schematic."
         },
         "extensions": {
           "precision": "schematic"
@@ -2608,6 +2597,196 @@
         "label": {
           "zh": "中央红军 旧州分兵 → 瓮安 → 茶山关",
           "en": "Red Army: Jiuzhou split → Weng'an → Chashanguan"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.47,
+            27.07
+          ],
+          [
+            107.55,
+            27.25
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-01-01",
+        "endDate": "1935-01-02",
+        "order": 114,
+        "segmentType": "advance",
+        "name": {
+          "zh": "猴场—回龙场南岸（右路开进）",
+          "en": "Houchang–south bank of Huilongchang (right column approach)"
+        },
+        "description": {
+          "zh": "红军由猴场向回龙场渡口南岸开进，准备渡江。路线为示意。",
+          "en": "The Red Army moved from Houchang to the south bank of the Huilongchang ferry, preparing to cross. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.36,
+            27.33
+          ],
+          [
+            107.2,
+            27.4
+          ],
+          [
+            107,
+            27.5
+          ],
+          [
+            106.92,
+            27.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-01-03",
+        "endDate": "1935-01-06",
+        "order": 115,
+        "segmentType": "advance",
+        "name": {
+          "zh": "江界河北岸—遵义南（左路）",
+          "en": "North bank of Jiangjiehe–south of Zunyi (left column)"
+        },
+        "description": {
+          "zh": "红二师、军委纵队等部在江界河渡江后，经珠藏、团溪方向南渡乌江后的北岸地带向遵义以南集结。路线为示意。",
+          "en": "After crossing at Jiangjiehe, the 2nd Division and the Military Commission Column moved through the north-bank area toward the assembly point south of Zunyi. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.55,
+            27.35
+          ],
+          [
+            107.4,
+            27.45
+          ],
+          [
+            107.2,
+            27.55
+          ],
+          [
+            106.92,
+            27.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-01-03",
+        "endDate": "1935-01-06",
+        "order": 116,
+        "segmentType": "advance",
+        "name": {
+          "zh": "回龙场北岸—遵义南（右路）",
+          "en": "North bank of Huilongchang–south of Zunyi (right column)"
+        },
+        "description": {
+          "zh": "红一军团第一师在回龙场渡江后，经湄潭方向向遵义以南集结。路线为示意。",
+          "en": "After crossing at Huilongchang, the 1st Division of the First Army Corps moved via the Meitan direction toward the assembly point south of Zunyi. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.95,
+            27.35
+          ],
+          [
+            106.95,
+            27.5
+          ],
+          [
+            106.92,
+            27.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-01-03",
+        "endDate": "1935-01-06",
+        "order": 117,
+        "segmentType": "advance",
+        "name": {
+          "zh": "茶山关北岸—遵义南（左路）",
+          "en": "North bank of Chashanguan–south of Zunyi (left column)"
+        },
+        "description": {
+          "zh": "红三军团在茶山关渡江后，经尚嵇、懒板凳方向向遵义以南集结。路线为示意。",
+          "en": "After crossing at Chashanguan, the Third Army Corps moved via Shangji and Landengban toward the assembly point south of Zunyi. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.92,
+            27.65
+          ],
+          [
+            106.92,
+            27.72
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-01-06",
+        "endDate": "1935-01-07",
+        "order": 118,
+        "segmentType": "advance",
+        "name": {
+          "zh": "遵义南—遵义（三路会合）",
+          "en": "South of Zunyi–Zunyi (convergence of the three columns)"
+        },
+        "description": {
+          "zh": "三路渡江部队在遵义以南会合后，进占遵义。路线为示意。",
+          "en": "The three crossing columns converged south of Zunyi and entered the city. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
         }
       }
     }

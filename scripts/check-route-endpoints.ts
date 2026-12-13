@@ -56,14 +56,14 @@ interface EndpointIssue {
 
 const KM_PER_DEG_LAT = 110.57;
 const KM_PER_DEG_LNG_AT_EQUATOR = 111.32;
-const DEFAULT_THRESHOLD_KM = 10;
+const DEFAULT_THRESHOLD_KM = 5;
 const DEFAULT_ATLAS = 'long-march';
 
 function printUsage(): void {
   console.log(`用法：pnpm check:heads [选项]
 
 检查路线端点是否「有来由的线头、有后续的线尾」：
-每个端点必须落在同实体另一段路线上、或同实体事件上（阈值默认 10km），
+每个端点必须落在同实体另一段路线上、或同实体事件上（阈值默认 5km），
 或是该实体的第一条路线起点 / 最后一条路线终点。
 防线、航线、补给线与国民党军追击/封锁线不适用。
 
