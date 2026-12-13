@@ -39,6 +39,7 @@
           [117.365, 25.941],
           [117.849, 25.692],
           [118.19, 26.17],
+          [118.5, 26.55],
           [118.75, 26.44]
         ]
       },
@@ -67,6 +68,8 @@
         "type": "LineString",
         "coordinates": [
           [118.75, 26.44],
+          [119.296, 26.074],
+          [119.28, 26.15],
           [119.539, 26.201],
           [119.549, 26.489]
         ]
@@ -97,6 +100,7 @@
         "coordinates": [
           [119.549, 26.489],
           [119.548, 26.665],
+          [119.55, 27.05],
           [119.647, 27.088]
         ]
       },
@@ -127,10 +131,66 @@
           [119.647, 27.088],
           [119.504, 27.459],
           [119.062, 27.619],
+          [118.86, 27.63],
+          [118.54, 27.92]
+        ]
+      },
+      "properties": {
+        "entityId": "red-7-army",
+        "startDate": "1934-08-20",
+        "endDate": "1934-09-05",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "福安—寿宁—庆元—竹口—浦城",
+          "en": "Fu’an–Shouning–Qingyuan–Zhukou–Pucheng"
+        },
+        "description": {
+          "zh": "1934 年 8 月下旬起，先遣队经寿宁进入浙南，转战庆元县城与竹口，9 月初进入闽北浦城。路线为示意。",
+          "en": "From late August 1934 the detachment moved through Shouning into southern Zhejiang, fought at Qingyuan and Zhukou, and entered Pucheng in northern Fujian in early September. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [118.54, 27.92],
           [119.141, 28.074],
           [119.266, 28.592],
-          [119.172, 29.028],
+          [118.63, 28.74],
           [118.511, 28.901],
+          [118.415, 29.137]
+        ]
+      },
+      "properties": {
+        "entityId": "red-7-army",
+        "startDate": "1934-09-05",
+        "endDate": "1934-09-18",
+        "order": 8,
+        "segmentType": "advance",
+        "name": {
+          "zh": "浦城—龙泉—遂昌—江山—常山—开化",
+          "en": "Pucheng–Longquan–Suichang–Jiangshan–Changshan–Kaihua"
+        },
+        "description": {
+          "zh": "1934 年 9 月上旬先遣队离开闽北，经龙泉、遂昌进入浙西，占清湖、袭常山、占遂安白马，随后向皖浙边转移。路线为示意。",
+          "en": "In early September 1934 the detachment left northern Fujian, moved through Longquan and Suichang into western Zhejiang, took Qinghu, raided Changshan and seized Baima in Sui'an, then shifted toward the Anhui–Zhejiang border. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [118.415, 29.137],
           [117.861, 29.248],
           [117.578, 28.946],
@@ -139,17 +199,17 @@
       },
       "properties": {
         "entityId": "red-7-army",
-        "startDate": "1934-08-20",
+        "startDate": "1934-09-18",
         "endDate": "1934-11-04",
-        "order": 5,
+        "order": 9,
         "segmentType": "advance",
         "name": {
-          "zh": "福安—寿宁—庆元—龙泉—遂昌—龙游—常山—开化—婺源—德兴重溪",
-          "en": "Fu’an–Shouning–Qingyuan–Longquan–Suichang–Longyou–Changshan–Kaihua–Wuyuan–Chongxi, Dexing"
+          "zh": "开化—婺源—德兴重溪",
+          "en": "Kaihua–Wuyuan–Chongxi, Dexing"
         },
         "description": {
-          "zh": "1934 年 8 月下旬起，先遣队经寿宁进入浙南，转战庆元、龙泉、遂昌、龙游、常山、开化，再折向赣东北婺源、德兴，11 月初到达重溪。路线为示意。",
-          "en": "From late August 1934 the detachment moved through Shouning into southern Zhejiang, fought through Qingyuan, Longquan, Suichang, Longyou, Changshan and Kaihua, turned into northeastern Jiangxi via Wuyuan and Dexing, and reached Chongxi in early November. Route is schematic."
+          "zh": "1934 年 9 月下旬至 10 月，先遣队转战皖浙赣边，10 月底从浮梁、婺源、德兴之间冲破两道封锁线，11 月初进入重溪。路线为示意。",
+          "en": "From late September to October 1934 the detachment operated on the Anhui–Zhejiang–Jiangxi border; at the end of October it broke through two blockade lines between Fuliang, Wuyuan and Dexing and entered Chongxi in early November. Route is schematic."
         },
         "extensions": {
           "precision": "schematic"
