@@ -56,12 +56,14 @@
 
 ### Added
 
+- `datian-1934-07` 攻占大田县城
 - `zhanghupan-1934-07` 樟湖坂战斗
 - `fuzhou-1934-08` 红七军团进攻福州
 - `xianghu-1934-08` 降虎战斗
 - `muyang-1934-08` 穆阳镇战斗
 - `qingyuan-1934-08` 攻占庆元县城
 - `zhukou-1934-08` 竹口战斗
+- `pucheng-1934-09` 浦城阻击战
 - `zhexi-1934-09` 浙西行动
 - `wangan-1934-10` 皖赣边突围
 - `kmt-pursuit-advance-guard-1934-08` 国民党军围追红七军团
@@ -108,4 +110,4 @@ pnpm check:route-time --atlas long-march
 pnpm check:story
 ```
 
-结果：368 事件 / 215 路线段；各项检查 0 问题；故事仍为 96 段。
+结果：370 事件 / 215 路线段；各项检查 0 问题；故事仍为 96 段。
