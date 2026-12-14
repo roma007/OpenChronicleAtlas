@@ -2464,23 +2464,25 @@
       "properties": {
         "entityId": "central-red-army",
         "startDate": "1935-03-29",
-        "endDate": "1935-04-01",
+        "endDate": "1935-03-30",
         "order": 106,
         "segmentType": "advance",
         "name": {
-          "zh": "江口渡口强渡",
-          "en": "Wu River crossing"
+          "zh": "先遣团抢占江口渡口",
+          "en": "Advanced regiment seizes Jiangkou ferry"
         },
         "description": {
-          "zh": "中央红军南渡乌江的渡口强渡段。渡口位置为示意，三个渡口待分别落位。",
-          "en": "Assault crossing of the Wu River during the southern crossing. The ferry positions are schematic; the three ferries await separate placement."
+          "zh": "1935 年 3 月 29 日夜，红 1 军团第 1 师第 3 团先遣队袭占江口渡口，工兵连夜架设浮桥，为主力 31 日渡江作准备。线段只表示渡口位置与夺口方向，不表示主力渡江过程。",
+          "en": "On the night of 29 March 1935 the advance regiment (3rd Regiment, 1st Division, 1st Army Corps) seized Jiangkou ferry, and engineers built a pontoon bridge overnight for the main crossing on 31 March. The segment shows the ferry position and the direction of the assault, not the main crossing."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
         },
         "label": {
-          "zh": "中央红军 江口渡口",
-          "en": "Red Army Wu River crossing"
+          "zh": "中央红军 先遣团 江口渡口",
+          "en": "Red Army advance regiment, Jiangkou"
         }
       }
     },
@@ -2502,23 +2504,25 @@
       "properties": {
         "entityId": "central-red-army",
         "startDate": "1935-03-29",
-        "endDate": "1935-04-01",
+        "endDate": "1935-03-30",
         "order": 107,
         "segmentType": "advance",
         "name": {
-          "zh": "大塘渡口强渡",
-          "en": "Wu River crossing"
+          "zh": "先遣团抢占大塘渡口",
+          "en": "Advanced regiment seizes Datang ferry"
         },
         "description": {
-          "zh": "中央红军南渡乌江的渡口强渡段。渡口位置为示意，三个渡口待分别落位。",
-          "en": "Assault crossing of the Wu River during the southern crossing. The ferry positions are schematic; the three ferries await separate placement."
+          "zh": "1935 年 3 月 29 日夜，红 1 军团第 1 师第 3 团先遣队袭占大塘渡口，工兵连夜架设浮桥，为主力 31 日渡江作准备。线段只表示渡口位置与夺口方向，不表示主力渡江过程。",
+          "en": "On the night of 29 March 1935 the advance regiment (3rd Regiment, 1st Division, 1st Army Corps) seized Datang ferry, and engineers built a pontoon bridge overnight for the main crossing on 31 March. The segment shows the ferry position and the direction of the assault, not the main crossing."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
         },
         "label": {
-          "zh": "中央红军 大塘渡口",
-          "en": "Red Army Wu River crossing"
+          "zh": "中央红军 先遣团 大塘渡口",
+          "en": "Red Army advance regiment, Datang"
         }
       }
     },
@@ -2540,23 +2544,25 @@
       "properties": {
         "entityId": "central-red-army",
         "startDate": "1935-03-29",
-        "endDate": "1935-04-01",
+        "endDate": "1935-03-30",
         "order": 108,
         "segmentType": "advance",
         "name": {
-          "zh": "梯子岩渡口强渡",
-          "en": "Wu River crossing"
+          "zh": "先遣团抢占梯子岩渡口",
+          "en": "Advanced regiment seizes Tiziyan ferry"
         },
         "description": {
-          "zh": "中央红军南渡乌江的渡口强渡段。渡口位置为示意，三个渡口待分别落位。",
-          "en": "Assault crossing of the Wu River during the southern crossing. The ferry positions are schematic; the three ferries await separate placement."
+          "zh": "1935 年 3 月 29 日夜，红 1 军团第 1 师第 3 团先遣队袭占梯子岩渡口，工兵连夜架设浮桥，为主力 31 日渡江作准备。线段只表示渡口位置与夺口方向，不表示主力渡江过程。",
+          "en": "On the night of 29 March 1935 the advance regiment (3rd Regiment, 1st Division, 1st Army Corps) seized Tiziyan ferry, and engineers built a pontoon bridge overnight for the main crossing on 31 March. The segment shows the ferry position and the direction of the assault, not the main crossing."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
         },
         "label": {
-          "zh": "中央红军 梯子岩渡口",
-          "en": "Red Army Wu River crossing"
+          "zh": "中央红军 先遣团 梯子岩渡口",
+          "en": "Red Army advance regiment, Tiziyan"
         }
       }
     },
@@ -2839,6 +2845,120 @@
         },
         "extensions": {
           "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.54,
+            27.25
+          ],
+          [
+            106.54,
+            27.29
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-03-31",
+        "endDate": "1935-04-01",
+        "order": 119,
+        "segmentType": "advance",
+        "name": {
+          "zh": "主力由江口渡口南渡乌江",
+          "en": "Main force crosses south at Jiangkou ferry"
+        },
+        "description": {
+          "zh": "1935 年 3 月 31 日，中央红军主力按朱德 2 时 30 分部署，由江口渡口浮桥南渡乌江，4 月 1 日红 5 军团渡江完毕。",
+          "en": "On 31 March 1935 the main Central Red Army force crossed south over the pontoon bridge at Jiangkou ferry under Zhu De’s 02:30 order; the 5th Army Corps finished on 1 April."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 主力 江口渡口",
+          "en": "Red Army main force, Jiangkou"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.58,
+            27.25
+          ],
+          [
+            106.58,
+            27.29
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-03-31",
+        "endDate": "1935-04-01",
+        "order": 120,
+        "segmentType": "advance",
+        "name": {
+          "zh": "主力由大塘渡口南渡乌江",
+          "en": "Main force crosses south at Datang ferry"
+        },
+        "description": {
+          "zh": "1935 年 3 月 31 日，中央红军主力按朱德 2 时 30 分部署，由大塘渡口浮桥南渡乌江，4 月 1 日红 5 军团渡江完毕。",
+          "en": "On 31 March 1935 the main Central Red Army force crossed south over the pontoon bridge at Datang ferry under Zhu De’s 02:30 order; the 5th Army Corps finished on 1 April."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 主力 大塘渡口",
+          "en": "Red Army main force, Datang"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.6,
+            27.25
+          ],
+          [
+            106.6,
+            27.29
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-03-31",
+        "endDate": "1935-04-01",
+        "order": 121,
+        "segmentType": "advance",
+        "name": {
+          "zh": "主力由梯子岩渡口南渡乌江",
+          "en": "Main force crosses south at Tiziyan ferry"
+        },
+        "description": {
+          "zh": "1935 年 3 月 31 日，中央红军主力按朱德 2 时 30 分部署，由梯子岩渡口浮桥南渡乌江，4 月 1 日红 5 军团渡江完毕。",
+          "en": "On 31 March 1935 the main Central Red Army force crossed south over the pontoon bridge at Tiziyan ferry under Zhu De’s 02:30 order; the 5th Army Corps finished on 1 April."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 主力 梯子岩渡口",
+          "en": "Red Army main force, Tiziyan"
         }
       }
     }
