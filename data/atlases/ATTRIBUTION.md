@@ -176,7 +176,7 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
 
 - 全部为正弦波、噪声与包络合成，**不采样任何第三方曲库**，无版权风险；
 - 生成参数（2026-12-14）：时长＝各章旁白总时长 + 2s，调性按章轮换 D/C/E/G 小调，
-  AAC 48kbps 单声道，音量在播放器中压到 0.12；
+  AAC 64kbps 立体声，音量在播放器中压到 0.12；
 - 文件：`data/atlases/long-march/audio/music/lm-00.m4a` … `lm-13.m4a`；
 - 可复现：`python3 scripts/promo/docu/score.py <时长秒> out.wav --key <d|c|e|g>`。
 
