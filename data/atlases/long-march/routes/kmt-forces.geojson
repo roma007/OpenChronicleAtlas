@@ -1896,6 +1896,262 @@
           "en": "陕军 第十七路军（洛川）"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.6664,
+            27.5825
+          ],
+          [
+            106.64,
+            27.59
+          ],
+          [
+            106.373,
+            27.86
+          ],
+          [
+            105.81,
+            28.18
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-03-17",
+        "endDate": "1935-03-22",
+        "order": 117,
+        "segmentType": "advance",
+        "name": {
+          "zh": "中央军吴奇伟纵队西追古蔺",
+          "en": "Wu Qiwei’s Central Army column pursues west to Gulin"
+        },
+        "description": {
+          "zh": "红军三渡赤水后，蒋介石令周浑元、吴奇伟纵队主力向古蔺追击。吴奇伟纵队由鸭溪经白腊坎、茅台向古蔺方向推进，红军已东渡赤水，敌军扑空。路线按城镇走廊补点，仍为示意。",
+          "en": "After the Red Army’s third crossing of the Chishui, Chiang Kai-shek ordered Zhou Hunyuan’s and Wu Qiwei’s columns to pursue toward Gulin. Wu Qiwei advanced from Yaxi via Bailakan and Maotai toward Gulin, but the Red Army had already crossed back east and the pursuit found nothing. The route is densified along town corridors but remains schematic."
+        },
+        "extensions": {
+          "precision": "corridor"
+        },
+        "label": {
+          "zh": "中央军 吴奇伟纵队",
+          "en": "Wu Qiwei’s Central Army column"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.311,
+            27.725
+          ],
+          [
+            106.373,
+            27.86
+          ],
+          [
+            105.81,
+            28.18
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-03-17",
+        "endDate": "1935-03-22",
+        "order": 118,
+        "segmentType": "advance",
+        "name": {
+          "zh": "中央军周浑元纵队西追古蔺",
+          "en": "Zhou Hunyuan’s Central Army column pursues west to Gulin"
+        },
+        "description": {
+          "zh": "周浑元纵队由鲁班场经茅台向古蔺追击，与吴奇伟纵队形成合围态势，但红军已先期东渡赤水。路线按城镇走廊补点，仍为示意。",
+          "en": "Zhou Hunyuan’s column pursued from Lubanchang via Maotai toward Gulin, forming an encirclement posture with Wu Qiwei’s column, but the Red Army had already crossed back east. The route is densified along town corridors but remains schematic."
+        },
+        "extensions": {
+          "precision": "corridor"
+        },
+        "label": {
+          "zh": "中央军 周浑元纵队",
+          "en": "Zhou Hunyuan’s Central Army column"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.3,
+            27.71
+          ],
+          [
+            106.311,
+            27.725
+          ],
+          [
+            106.33,
+            27.74
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-03-11",
+        "endDate": "1935-03-16",
+        "order": 119,
+        "segmentType": "defense",
+        "name": {
+          "zh": "周浑元纵队鲁班场防御",
+          "en": "Zhou Hunyuan’s defense at Lubanchang"
+        },
+        "description": {
+          "zh": "周浑元纵队三个师依托鲁班场白家坳、团标寺、凉水井、老坑嘴、白果寺、丁家山、羊角岭一线碉堡工事固守。路线为示意，具体阵地待实测。",
+          "en": "Three divisions of Zhou Hunyuan’s column held fortified positions around Baijia’ao, Tuanbiaosi, Liangshuijing, Laokengzui, Baiguosi, Dingjiashan, and Yangjiaoling at Lubanchang. The route is schematic and the exact positions await field verification."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 周浑元纵队 鲁班场守备",
+          "en": "Zhou Hunyuan’s Lubanchang garrison"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.63,
+            27.57
+          ],
+          [
+            106.64,
+            27.59
+          ],
+          [
+            106.66,
+            27.61
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-03-05",
+        "endDate": "1935-03-28",
+        "order": 120,
+        "segmentType": "defense",
+        "name": {
+          "zh": "鸭溪—白腊坎封锁线",
+          "en": "Yaxi–Bailakan blockade line"
+        },
+        "description": {
+          "zh": "国民党军在鸭溪、白腊坎之间构筑碉堡封锁线，企图阻止红军南进；3 月 28 日被中央红军主力突破。路线为示意，具体阵地待史料校订。",
+          "en": "KMT forces built a blockhouse line between Yaxi and Bailakan to stop the Red Army moving south; the main force of the Central Red Army broke through on 28 March. The route is schematic and the exact positions await documentary review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 鸭溪—白腊坎封锁线",
+          "en": "KMT Yaxi–Bailakan blockade"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.44,
+            28.87
+          ],
+          [
+            105.44,
+            28.17
+          ],
+          [
+            105.81,
+            28.18
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-sichuan-army",
+        "startDate": "1935-03-16",
+        "endDate": "1935-03-22",
+        "order": 121,
+        "segmentType": "advance",
+        "name": {
+          "zh": "川军潘文华部防堵叙永、古蔺",
+          "en": "Pan Wenhua’s Sichuan troops block Xuyong and Gulin"
+        },
+        "description": {
+          "zh": "川军潘文华部在叙永、古蔺地区防堵，企图堵住红军北渡长江通道；红军在镇龙山击溃川军魏楷部后佯攻古蔺，随后东渡赤水。路线为示意，具体番号与阵地待史料校订。",
+          "en": "Pan Wenhua’s Sichuan troops blocked the Xuyong and Gulin area to cut the Red Army’s route to the Yangtze; after defeating Wei Kai’s troops at Zhenlongshan, the Red Army feinted toward Gulin and then crossed back east. The route is schematic and unit positions await documentary review."
+        },
+        "extensions": {
+          "precision": "corridor"
+        },
+        "label": {
+          "zh": "川军 潘文华部",
+          "en": "Pan Wenhua’s Sichuan troops"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.29,
+            27.3
+          ],
+          [
+            105.61,
+            27.14
+          ],
+          [
+            106.03,
+            27.03
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-yunnan-army",
+        "startDate": "1935-03-16",
+        "endDate": "1935-03-22",
+        "order": 122,
+        "segmentType": "defense",
+        "name": {
+          "zh": "滇军孙渡纵队毕节、黔西截击",
+          "en": "Sun Du’s Yunnan column blocks at Bijie and Qianxi"
+        },
+        "description": {
+          "zh": "滇军孙渡纵队在毕节、大定、黔西一线截击，企图封闭红军西进云南通道；红军南渡乌江、佯攻贵阳后，孙渡纵队被调往贵阳。路线为示意，具体阵地待史料校订。",
+          "en": "Sun Du’s Yunnan column blocked the Bijie–Dading–Qianxi line to close the Red Army’s route into Yunnan; after the Red Army crossed the Wu River southward and feinted at Guiyang, Sun Du was drawn to Guiyang. The route is schematic and exact positions await documentary review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "滇军 孙渡纵队",
+          "en": "Sun Du’s Yunnan column"
+        }
+      }
     }
   ]
 }

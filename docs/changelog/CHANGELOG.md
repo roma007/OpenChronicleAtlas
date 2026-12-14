@@ -1,3 +1,38 @@
+## 2026-12-14 · 长征：二渡至南渡乌江补国民党军决策链与路线细节
+
+### Added
+- 新增 14 个事件，其中中央红军 7 个：`qianli-command-yaxi-1935-03`（3/4 鸭溪前敌司令部）、
+  `zhenlongshan-1935-03`（3/19 镇龙山奔袭）、`changgan-fengxiang-attempt-1935-03`
+  （3/26—27 长干山、枫香坝间突围未果与改道鸭溪）、`yaxi-bailakan-breakthrough-1935-03`
+  （3/28 突破封锁线）、`shatu-meeting-fake-telegram-1935-03`（3/30—31 沙土会议与假电调敌）、
+  `wujiang-rear-guard-1935-03`（3/31—4/1 红五军团苦茶园阻敌）、`qian-zhuangfei-death-1935-04`（4/1 钱壮飞牺牲）；
+  国民党军 7 个：`kmt-chongqing-command-1935-03`（3/2—9 蒋介石飞重庆）、
+  `kmt-yaxi-bailakan-blockade-1935-03`（遵仁封锁线）、`kmt-lubanchang-defense-1935-03`（周浑元固守鲁班场）、
+  `kmt-sichuan-gulin-blockade-1935-03`（川军防堵叙永古蔺）、`kmt-yunnan-bijie-blockade-1935-03`（滇军毕节黔西截击）、
+  `kmt-central-west-pursuit-1935-03`（中央军西追古蔺）、`kmt-guiyang-command-1935-03`（3/24 蒋介石飞贵阳）。
+- 新增 6 段国民党军路线（order 117—122）：吴奇伟纵队西追、周浑元纵队西追、鲁班场守备、
+  鸭溪—白腊坎封锁线、川军潘文华部防堵叙永古蔺、滇军孙渡纵队毕节—黔西截击。
+- 事件互链：苟坝、鲁班场、三渡、四渡、马鬃岭、南渡乌江、佯攻贵阳等既有事件补 `relatedIds`。
+
+### Changed
+- 中央红军路线补密：`order 17` 遵义→鸭溪→白腊坎→苟坝→长干山→鲁班场→茅台（4→8 点，鲁班场由偏离
+  12km 归零）；`order 18` 补镇龙山（5→6 点）；`order 19` 改为太平渡→仁怀→长干山→枫香坝→白腊坎→鸭溪
+  →沙土→安底→乌江→息烽→贵阳→惠水→长顺→紫云（13→14 点），补上 3/26—28 的改道与突破。
+- `sidu-chishui-1935-03` 补 3/20 朱德以红军总司令部名义发布东渡命令；`yaxi-bailakan-breakthrough-1935-03`
+  按 3/27 先头突破、3/28 主力通过改写，补偏岩河、底坝、木孔、沙土与潘文华 3/28 报告。
+- `kmt-guiyang-command-1935-03` 补东西南北四线部署与「红军东进湘西 / 西进大定黔西」的误判；
+  `kmt-lubanchang-defense-1935-03` 起点改 3/11，补川军 3 个旅进占遵义、周浑元退守不出。
+
+### Fixed
+- `xingguo-defense-1934-08` 的 `relatedIds` 误把实体 id `soviet-stay-behind` 当事件，
+  改为 `soviet-central-bureau-1934-10`，`validate:data` 告警清零。
+
+### Data
+- `dataVersion` `2026-12-14-c5ba5eadc59d`；long-march 384 事件 / 223 路线段。
+- 纯数据提交，不升 `1.0.X`。已核对 s10、s11 语音不涉及被删改事件，无需增减录音。
+- 核对表：`docs/research/2026-12-14-四渡赤水二渡至南渡乌江补漏.md`；
+  对话档案：`docs/conversations/2026-12-14-四渡赤水补漏.md`。
+
 ## 2026-12-13 · 长征素材 v8：去掉旁白，改用「736 天」计时
 
 ### Changed
