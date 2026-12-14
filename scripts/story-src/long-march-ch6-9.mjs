@@ -151,6 +151,15 @@ export const ch8 = {
   music: 'audio/music/lm-08.m4a',
   segments: [
     {
+      id: 'c8s1b',
+      atlasTime: '1935-08-01',
+      lines: [
+        { t: '八月一日，红军本来要打松潘，但胡宗南已经增兵，战机失去。', event: 'songpan-campaign-abort-1935-08' },
+        { t: '中革军委决定放弃松潘战役，改行《夏洮战役计划》，分左右两路北上。', event: 'songpan-campaign-abort-1935-08' },
+        { t: '前面，就是草地。', date: '1935-08-02' },
+      ],
+    },
+    {
       id: 'c8s1',
       atlasTime: '1935-08-04',
       lines: [
@@ -229,6 +238,14 @@ export const ch8 = {
         { t: '九月二十七日，榜罗镇会议决定：把长征的落脚点放在陕北。', event: 'bangluo-1935-09' },
         { t: '长征的方向，终于定了。', date: '1935-09-28' },
         { t: '陕北，就在前面。' },
+      ],
+    },
+    {
+      id: 'c8s8b',
+      atlasTime: '1935-09-29',
+      lines: [
+        { t: '九月二十九日，陕甘支队到达通渭。', event: 'tongwei-qilv-changzheng-1935-09' },
+        { t: '在通渭的干部会上，毛泽东第一次朗诵《七律·长征》：“红军不怕远征难，万水千山只等闲。”', event: 'tongwei-qilv-changzheng-1935-09' },
       ],
     },
   ],

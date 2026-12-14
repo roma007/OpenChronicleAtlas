@@ -1,7 +1,7 @@
 // 番外：南方三年游击
 export const ch14 = {
   id: 'c14',
-  title: { zh: '番外 南方的火种：三年游击', en: 'Extra: The Southern Flame' },
+  title: { zh: '附录 南方的火种：三年游击', en: 'Extra: The Southern Flame' },
   music: 'audio/music/lm-14.m4a',
   segments: [
     {

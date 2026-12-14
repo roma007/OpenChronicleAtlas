@@ -194,6 +194,37 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c1s3c",
+          "eventIds": [
+            "huichang-qingpingyue-1934-07"
+          ],
+          "atlasTime": "1934-07-23",
+          "audio": "audio/c1s3c-yunjian.m4a",
+          "text": {
+            "zh": "一九三四年七月二十三日，毛泽东在会昌登上岚山岭。第五次反“围剿”打成这样，他写下《清平乐·会昌》：“东方欲晓，莫道君行早。”他后来回忆：一九三四年，形势危急，准备长征，心情又是郁闷的。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huichang-qingpingyue-1934-07",
+                "date": "1934-07-23"
+              },
+              {
+                "atMs": 5440,
+                "eventId": "huichang-qingpingyue-1934-07",
+                "date": "1934-07-23"
+              },
+              {
+                "atMs": 13349,
+                "date": "1934-07-23"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c1s4",
           "eventIds": [
             "red6-breakout-1934-08",
@@ -399,7 +430,7 @@
           "atlasTime": "1934-11-18",
           "audio": "audio/c1s3b-yunjian.m4a",
           "text": {
-            "zh": "十一月，红七军团与红十军在德兴重溪合编为红十军团。十二月，谭家桥一战失利，寻淮洲牺牲；第二年一月，怀玉山被围，方志敏被俘，八月在南昌就义。这支偏师几乎全军覆没，却把敌人的视线，牢牢牵在东南方向。"
+            "zh": "再说回那支先遣队。一九三四年十一月，红七军团与红十军在德兴重溪合编为红十军团。十二月，谭家桥一战失利，寻淮洲牺牲；第二年一月，怀玉山被围，方志敏被俘，八月在南昌就义。这支偏师几乎全军覆没，却把敌人的视线，牢牢牵在东南方向。"
           },
           "camera": {
             "mode": "event",
@@ -410,12 +441,12 @@
                 "date": "1934-11-18"
               },
               {
-                "atMs": 6596,
+                "atMs": 10255,
                 "eventId": "tanqiao-battle-1934-12",
                 "date": "1934-12-14"
               },
               {
-                "atMs": 16776,
+                "atMs": 20428,
                 "eventId": "huaiyushan-1935-01",
                 "date": "1935-01-29"
               }
@@ -616,6 +647,37 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c2s8",
+          "eventIds": [
+            "ermudong-1934-11"
+          ],
+          "atlasTime": "1934-11-30",
+          "audio": "audio/c2s8-yunjian.m4a",
+          "text": {
+            "zh": "湘江边上，还有许多没能过江的人。全州两河镇板塘村的山崖下，藏着红军重伤员。敌人搜山，发现了耳木洞。他们用硫磺和辣椒熏洞。洞里的红军，没有一个人出来投降。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ermudong-1934-11",
+                "date": "1934-11-30"
+              },
+              {
+                "atMs": 3818,
+                "eventId": "ermudong-1934-11",
+                "date": "1934-11-30"
+              },
+              {
+                "atMs": 11973,
+                "date": "1934-12-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c2s6",
           "eventIds": [
             "xiangjiang-1934-11"
@@ -641,6 +703,39 @@
               {
                 "atMs": 11029,
                 "date": "1934-12-02"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2b",
+          "eventIds": [
+            "ferry-jieshou-1934-11",
+            "ferry-pingshan-1934-11"
+          ],
+          "atlasTime": "1934-12-01",
+          "audio": "audio/c2s2b-yunjian.m4a",
+          "text": {
+            "zh": "湘江防线上，红军控制的不止界首。屏山、大坪、凤凰嘴，几个渡口一字排开，一处接一处。十二月一日，界首的浮桥被工兵炸断，江面上漂着文件箱和印钞机。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ferry-jieshou-1934-11",
+                "date": "1934-11-27"
+              },
+              {
+                "atMs": 4133,
+                "eventId": "ferry-pingshan-1934-11",
+                "date": "1934-11-30"
+              },
+              {
+                "atMs": 10815,
+                "eventId": "ferry-jieshou-1934-11",
+                "date": "1934-11-30"
               }
             ]
           },
@@ -716,37 +811,6 @@
           },
           "preview": true,
           "pauseAfterMs": 2500
-        },
-        {
-          "id": "c2s8",
-          "eventIds": [
-            "ermudong-1934-11"
-          ],
-          "atlasTime": "1934-11-30",
-          "audio": "audio/c2s8-yunjian.m4a",
-          "text": {
-            "zh": "湘江边上，还有许多没能过江的人。全州两河镇板塘村的山崖下，藏着红军重伤员。敌人搜山，发现了耳木洞。他们用硫磺和辣椒熏洞。洞里的红军，没有一个人出来投降。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "ermudong-1934-11",
-                "date": "1934-11-30"
-              },
-              {
-                "atMs": 3818,
-                "eventId": "ermudong-1934-11",
-                "date": "1934-11-30"
-              },
-              {
-                "atMs": 11973,
-                "date": "1934-12-01"
-              }
-            ]
-          },
-          "pauseAfterMs": 700
         },
         {
           "id": "c2s9",
@@ -1338,6 +1402,34 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c4s6b",
+          "eventIds": [
+            "deng-ping-1935-02",
+            "laoyashan-1935-02"
+          ],
+          "atlasTime": "1935-02-27",
+          "audio": "audio/c4s6b-yunjian.m4a",
+          "text": {
+            "zh": "遵义城下，红三军团参谋长邓萍靠前指挥，被冷枪击中，牺牲时二十七岁。二月二十八日，老鸦山阵地反复易手，红军顶住了吴奇伟的进攻。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "deng-ping-1935-02",
+                "date": "1935-02-27"
+              },
+              {
+                "atMs": 7957,
+                "eventId": "laoyashan-1935-02",
+                "date": "1935-02-28"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c4s7",
           "eventIds": [
             "kmt-chongqing-command-1935-03",
@@ -1920,6 +2012,34 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c5s7b",
+          "eventIds": [
+            "huize-1935-05",
+            "jiaopingdu-command-1935-05"
+          ],
+          "atlasTime": "1935-05-02",
+          "audio": "audio/c5s7b-yunjian.m4a",
+          "text": {
+            "zh": "五月二日，红九军团攻克会泽，把追兵引向滇东。五月四日，刘伯承在皎平渡设立渡江指挥部，统一调度渡口和船只。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huize-1935-05",
+                "date": "1935-05-02"
+              },
+              {
+                "atMs": 5744,
+                "eventId": "jiaopingdu-command-1935-05",
+                "date": "1935-05-04"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c5s8",
           "eventIds": [
             "jinsha-1935-05",
@@ -2463,6 +2583,37 @@
       },
       "segments": [
         {
+          "id": "c8s1b",
+          "eventIds": [
+            "songpan-campaign-abort-1935-08"
+          ],
+          "atlasTime": "1935-08-01",
+          "audio": "audio/c8s1b-yunjian.m4a",
+          "text": {
+            "zh": "八月一日，红军本来要打松潘，但胡宗南已经增兵，战机失去。中革军委决定放弃松潘战役，改行《夏洮战役计划》，分左右两路北上。前面，就是草地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "songpan-campaign-abort-1935-08",
+                "date": "1935-08-01"
+              },
+              {
+                "atMs": 6640,
+                "eventId": "songpan-campaign-abort-1935-08",
+                "date": "1935-08-01"
+              },
+              {
+                "atMs": 14084,
+                "date": "1935-08-02"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c8s1",
           "eventIds": [
             "shawo-meeting-1935-08"
@@ -2731,6 +2882,33 @@
               {
                 "atMs": 18592,
                 "date": "1935-09-28"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s8b",
+          "eventIds": [
+            "tongwei-qilv-changzheng-1935-09"
+          ],
+          "atlasTime": "1935-09-29",
+          "audio": "audio/c8s8b-yunjian.m4a",
+          "text": {
+            "zh": "九月二十九日，陕甘支队到达通渭。在通渭的干部会上，毛泽东第一次朗诵《七律·长征》：“红军不怕远征难，万水千山只等闲。”"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tongwei-qilv-changzheng-1935-09",
+                "date": "1935-09-29"
+              },
+              {
+                "atMs": 3931,
+                "eventId": "tongwei-qilv-changzheng-1935-09",
+                "date": "1935-09-29"
               }
             ]
           },
@@ -3471,6 +3649,34 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c10s5b",
+          "eventIds": [
+            "yachihe-1936-02",
+            "yemachuan-meeting-1936-03"
+          ],
+          "atlasTime": "1936-03-02",
+          "audio": "audio/c10s5b-yunjian.m4a",
+          "text": {
+            "zh": "一九三六年二月，红二、六军团进到黔西、大定、毕节。三月二日，他们在赫章野马川开会，决定继续西进，到乌蒙山里去兜圈子。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yachihe-1936-02",
+                "date": "1936-02-02"
+              },
+              {
+                "atMs": 6656,
+                "eventId": "yemachuan-meeting-1936-03",
+                "date": "1936-03-02"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c10s7",
           "eventIds": [
             "panxian-meeting-1936-03",
@@ -3770,6 +3976,34 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c11s5b",
+          "eventIds": [
+            "zhabajia-shan-1936-04",
+            "zhanhua-1936-04"
+          ],
+          "atlasTime": "1936-04-04",
+          "audio": "audio/c11s5b-yunjian.m4a",
+          "text": {
+            "zh": "一九三六年四月，红四方面军先遣军翻越扎巴加山。四月四日夜，他们袭取瞻化，在川西高原上为北上会师做准备。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "zhabajia-shan-1936-04",
+                "date": "1936-04-04"
+              },
+              {
+                "atMs": 5749,
+                "eventId": "zhanhua-1936-04",
+                "date": "1936-04-04"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c11s6",
           "eventIds": [
             "minlaoxigu-1936-08",
@@ -3796,6 +4030,34 @@
               {
                 "atMs": 16010,
                 "date": "1936-08-09"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s6b",
+          "eventIds": [
+            "erlangshan-1936-08",
+            "lintan-jiucheng-1936-08"
+          ],
+          "atlasTime": "1936-08-10",
+          "audio": "audio/c11s6b-yunjian.m4a",
+          "text": {
+            "zh": "八月十日，红四方面军在二郎山与国民党军激战。八月二十日，又攻克临潭旧城，把甘南的门户打开。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "erlangshan-1936-08",
+                "date": "1936-08-10"
+              },
+              {
+                "atMs": 5618,
+                "eventId": "lintan-jiucheng-1936-08",
+                "date": "1936-08-20"
               }
             ]
           },
@@ -3880,6 +4142,40 @@
         "fadeMs": 2000
       },
       "segments": [
+        {
+          "id": "c12s2a",
+          "eventIds": [
+            "huining-attack-1936-10",
+            "qingjiangyi-huishi-1936-10",
+            "weishui-1936-10"
+          ],
+          "atlasTime": "1936-10-02",
+          "audio": "audio/c12s2a-yunjian.m4a",
+          "text": {
+            "zh": "十月二日，红十五军团攻克会宁城。十月七日，红四方面军一部在青江驿、界石铺与红一方面军会合。十月九日，红二方面军强渡渭河，向会宁、将台堡前进。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huining-attack-1936-10",
+                "date": "1936-10-02"
+              },
+              {
+                "atMs": 4362,
+                "eventId": "qingjiangyi-huishi-1936-10",
+                "date": "1936-10-07"
+              },
+              {
+                "atMs": 11844,
+                "eventId": "weishui-1936-10",
+                "date": "1936-10-09"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
         {
           "id": "c12s2",
           "eventIds": [
@@ -4421,7 +4717,7 @@
     {
       "id": "c14",
       "title": {
-        "zh": "番外 南方的火种：三年游击",
+        "zh": "附录 南方的火种：三年游击",
         "en": "Extra: The Southern Flame"
       },
       "music": {
