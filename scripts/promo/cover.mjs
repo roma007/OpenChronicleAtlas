@@ -35,7 +35,7 @@ const html = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><sty
 body{width:1080px;height:1440px;overflow:hidden;font-family:'PingFang SC',sans-serif}
 #c{position:relative;width:1080px;height:1440px;background:#f3ead9;overflow:hidden}
 #bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,17,12,0.80) 0%,rgba(22,17,12,0.30) 30%,rgba(22,17,12,0.10) 48%,rgba(22,17,12,0.55) 72%,rgba(22,17,12,0.92) 100%)}
+#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,17,12,0.90) 0%,rgba(22,17,12,0.52) 26%,rgba(22,17,12,0.16) 46%,rgba(22,17,12,0.60) 70%,rgba(22,17,12,0.95) 100%)}
 #top{position:absolute;left:64px;right:64px;top:56px;color:#f6eedf}
 .kicker{font-size:23px;letter-spacing:0.32em;font-weight:600;opacity:.9}
 h1{font-family:'Songti SC','STSong',serif;font-size:110px;line-height:1.08;margin-top:22px;letter-spacing:.04em;text-shadow:0 4px 24px rgba(0,0,0,.35)}

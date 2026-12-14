@@ -1,3 +1,20 @@
+## 2026-12-14 · 推广：长征竖屏微纪录片 10 集 + 可复现渲染管线
+
+### Added
+- 计划 `docs/plans/2026-12-14-长征微纪录片-短剧化推广-plan.md`：形态与规格、10 集分集、
+  短剧十步流程、地图/字幕/配乐实现、合规红线、发布排期与验收指标。
+- 分集脚本 `docs/marketing/copy/2026-12-14-长征微纪录片-分集脚本.md`：每集分镜时间码、
+  旁白全文、`eventId` + 主体 + 出处核对表、小红书/抖音/B 站文案与封面文案。
+- `scripts/promo/docu/series.mjs`（10 集定义与抖音裁剪点）、`render-episode.mjs`
+  （Playwright 抓帧 + 片头/日期幕/片尾 + 混音，一条命令出一集）、`score.py`（原创氛围音床）。
+- 对话记录 `docs/conversations/2026-12-14-长征微纪录片.md`（含七个踩坑与复现命令）。
+
+### Notes
+- 旁白全部复用既有 96 段讲解（已有 `sources`），不写新史、不改 `data/**`，`dataVersion` 不变。
+- 未改 `apps/**`、`packages/shared/**`，不升 `1.0.X`；无 APP/桌面/网页功能差异。
+- 抖音版用 `--platform douyin` 删两句战果评价；成片与封面输出到
+  `~/Desktop/atlas-promo-longmarch/`，不进仓库。
+
 ## 2026-12-14 · 长征：二渡至南渡乌江补国民党军决策链与路线细节
 
 ### Added

@@ -56,4 +56,20 @@ export default tseslint.config(
       },
     },
   },
+  {
+    // 推广脚本里的 page.evaluate 代码在浏览器上下文执行，需要浏览器全局
+    files: ['scripts/promo/**/*.mjs'],
+    languageOptions: {
+      globals: {
+        document: 'readonly',
+        window: 'readonly',
+        requestAnimationFrame: 'readonly',
+        HTMLSelectElement: 'readonly',
+        Event: 'readonly',
+        performance: 'readonly',
+        URLSearchParams: 'readonly',
+        Buffer: 'readonly',
+      },
+    },
+  },
 );
