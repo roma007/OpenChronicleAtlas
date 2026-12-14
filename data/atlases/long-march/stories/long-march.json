@@ -29,12 +29,12 @@
           "id": "c0s1",
           "eventIds": [
             "zhaojin-1933-10",
-            "baojiazhai-1933-11"
+            "kmt-first-encirclement-1934-02"
           ],
           "atlasTime": "1933-10-12",
           "audio": "audio/c0s1-yunjian.m4a",
           "text": {
-            "zh": "长征的终点，其实在三年前就埋下了种子。一九三三年十月，陕西照金。国民党军合围陕甘边苏区，薛家寨失守，红军向包家寨、南梁转移。包家寨会议决定恢复红二十六军，把根据地建在南梁。"
+            "zh": "长征的终点，其实在三年前就埋下了种子。一九三三年十月，国民党军合围陕西照金，薛家寨失守。红军向包家寨、南梁转移，恢复红二十六军，把根据地建在南梁。一九三四年二月，国民党军万余人合击南梁。红四十二师转到外线，在三道川、西华池连打胜仗，顶回了第一次“围剿”。"
           },
           "camera": {
             "mode": "event",
@@ -44,14 +44,14 @@
                 "date": "1933-10-12"
               },
               {
-                "atMs": 4879,
+                "atMs": 4876,
                 "eventId": "zhaojin-1933-10",
                 "date": "1933-10-12"
               },
               {
-                "atMs": 15823,
-                "eventId": "baojiazhai-1933-11",
-                "date": "1933-11-03"
+                "atMs": 18263,
+                "eventId": "kmt-first-encirclement-1934-02",
+                "date": "1934-02-01"
               }
             ]
           },
@@ -60,26 +60,58 @@
         {
           "id": "c0s2",
           "eventIds": [
-            "kmt-first-encirclement-1934-02",
-            "nanliang-1934-11"
+            "shaanbei-first-encirclement-1934-07",
+            "shaanbei-soviet-1935-01",
+            "six-counties-1935-06"
           ],
-          "atlasTime": "1934-02-01",
+          "atlasTime": "1934-07-08",
           "audio": "audio/c0s2-yunjian.m4a",
           "text": {
-            "zh": "一九三四年二月，国民党军万余人合击南梁。红四十二师转到外线，在三道川、西华池连打胜仗，顶回了第一次“围剿”。十一月，陕甘边区苏维埃政府在荔园堡成立。南梁，成了这片根据地的心脏。"
+            "zh": "一九三四年夏天，陕北苏区也遭到“围剿”。一九三五年一月，陕北省苏维埃政府和红二十七军成立；二月，周家硷会议统一两块苏区。五月，西北军委前敌总指挥部成立，刘志丹任总指挥；红军连克安定、安塞、靖边、延长、延川、保安六座县城，两块苏区连成一片。"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
                 "atMs": 100,
-                "eventId": "kmt-first-encirclement-1934-02",
-                "date": "1934-02-01"
+                "eventId": "shaanbei-first-encirclement-1934-07",
+                "date": "1934-07-08"
               },
               {
-                "atMs": 12360,
-                "eventId": "nanliang-1934-11",
-                "date": "1934-11-06"
+                "atMs": 4614,
+                "eventId": "shaanbei-soviet-1935-01",
+                "date": "1935-01-25"
+              },
+              {
+                "atMs": 14170,
+                "eventId": "six-counties-1935-06",
+                "date": "1935-06-30"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "xiangbizibay-1935-11"
+          ],
+          "atlasTime": "1935-11-06",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "中央红军到陕北后，纠正了这里的错误肃反，救出刘志丹等一批干部。陕北，从此成了长征的落脚点，也成了中国革命新的出发点。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xiangbizibay-1935-11",
+                "date": "1935-11-06"
+              },
+              {
+                "atMs": 7257,
+                "date": "1935-11-07"
               }
             ]
           },
@@ -160,34 +192,6 @@
               {
                 "atMs": 18052,
                 "date": "1934-01-15"
-              }
-            ]
-          },
-          "pauseAfterMs": 700
-        },
-        {
-          "id": "c1s3",
-          "eventIds": [
-            "red-7-departure-1934-07",
-            "red-7-advance-order-1934-07"
-          ],
-          "atlasTime": "1934-07-07",
-          "audio": "audio/c1s3-yunjian.m4a",
-          "text": {
-            "zh": "一九三四年七月，红七军团从瑞金出发，组成北上抗日先遣队，向闽浙皖赣挺进。他们的任务，一是宣传抗日，二是把国民党军的注意力引向东南，为主力转移争取时间。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "red-7-departure-1934-07",
-                "date": "1934-07-06"
-              },
-              {
-                "atMs": 8550,
-                "eventId": "red-7-advance-order-1934-07",
-                "date": "1934-08-01"
               }
             ]
           },
@@ -419,40 +423,6 @@
             ]
           },
           "pauseAfterMs": 700
-        },
-        {
-          "id": "c1s3b",
-          "eventIds": [
-            "red-10-established-1934-11",
-            "tanqiao-battle-1934-12",
-            "huaiyushan-1935-01"
-          ],
-          "atlasTime": "1934-11-18",
-          "audio": "audio/c1s3b-yunjian.m4a",
-          "text": {
-            "zh": "再说回那支先遣队。一九三四年十一月，红七军团与红十军在德兴重溪合编为红十军团。十二月，谭家桥一战失利，寻淮洲牺牲；第二年一月，怀玉山被围，方志敏被俘，八月在南昌就义。这支偏师几乎全军覆没，却把敌人的视线，牢牢牵在东南方向。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "red-10-established-1934-11",
-                "date": "1934-11-18"
-              },
-              {
-                "atMs": 10255,
-                "eventId": "tanqiao-battle-1934-12",
-                "date": "1934-12-14"
-              },
-              {
-                "atMs": 20428,
-                "eventId": "huaiyushan-1935-01",
-                "date": "1935-01-29"
-              }
-            ]
-          },
-          "pauseAfterMs": 700
         }
       ]
     },
@@ -678,37 +648,6 @@
           "pauseAfterMs": 700
         },
         {
-          "id": "c2s6",
-          "eventIds": [
-            "xiangjiang-1934-11"
-          ],
-          "atlasTime": "1934-12-01",
-          "audio": "audio/c2s6-yunjian.m4a",
-          "text": {
-            "zh": "十二月一日，湘江两岸的枪炮声渐渐稀疏。红军主力渡过湘江，却付出了出发以来最惨重的代价。八万六千人，锐减到三万余人。湘江的水，被鲜血染红。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "xiangjiang-1934-11",
-                "date": "1934-11-27"
-              },
-              {
-                "atMs": 5071,
-                "eventId": "xiangjiang-1934-11",
-                "date": "1934-11-27"
-              },
-              {
-                "atMs": 11029,
-                "date": "1934-12-02"
-              }
-            ]
-          },
-          "pauseAfterMs": 700
-        },
-        {
           "id": "c2s2b",
           "eventIds": [
             "ferry-jieshou-1934-11",
@@ -736,6 +675,37 @@
                 "atMs": 10815,
                 "eventId": "ferry-jieshou-1934-11",
                 "date": "1934-11-30"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s6",
+          "eventIds": [
+            "xiangjiang-1934-11"
+          ],
+          "atlasTime": "1934-12-01",
+          "audio": "audio/c2s6-yunjian.m4a",
+          "text": {
+            "zh": "十二月一日，湘江两岸的枪炮声渐渐稀疏。红军主力渡过湘江，却付出了出发以来最惨重的代价。八万六千人，锐减到三万余人。湘江的水，被鲜血染红。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xiangjiang-1934-11",
+                "date": "1934-11-27"
+              },
+              {
+                "atMs": 5071,
+                "eventId": "xiangjiang-1934-11",
+                "date": "1934-11-27"
+              },
+              {
+                "atMs": 11029,
+                "date": "1934-12-02"
               }
             ]
           },
@@ -4727,6 +4697,40 @@
       },
       "segments": [
         {
+          "id": "c14s0",
+          "eventIds": [
+            "niuling-battle-1935-01",
+            "nine-routes-decision-1935-02",
+            "tianmenzhang-battle-1935-03"
+          ],
+          "atlasTime": "1935-02-17",
+          "audio": "audio/c14s0-yunjian.m4a",
+          "text": {
+            "zh": "一九三五年一月二十八日，红二十四师在赣县牛岭进攻粤军，遭到重挫。二月，中央分局决定分九路突围。三月，天门嶂血战，突围的队伍被打散。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "niuling-battle-1935-01",
+                "date": "1935-01-28"
+              },
+              {
+                "atMs": 7639,
+                "eventId": "nine-routes-decision-1935-02",
+                "date": "1935-02-17"
+              },
+              {
+                "atMs": 11225,
+                "eventId": "tianmenzhang-battle-1935-03",
+                "date": "1935-03-10"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c14s1",
           "eventIds": [
             "qu-qiubai-he-shuheng-1935-02",
@@ -4762,6 +4766,228 @@
               {
                 "atMs": 28159,
                 "date": "1937-04-30"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c14s2",
+          "eventIds": [
+            "chen-tanqiu-minxi-1935-03",
+            "youshan-linkup-1935-04",
+            "chizhai-meeting-1935-04",
+            "changling-meeting-1935-04"
+          ],
+          "atlasTime": "1935-03-31",
+          "audio": "audio/c14s2-yunjian.m4a",
+          "text": {
+            "zh": "三月三十一日，陈潭秋、谭震林突围到永定。四月一日，各路余部在油山会师。四月十二日，赤寨会议成立闽西南军政委员会；十五日，长岭会议确定分散游击。从大部队作战，转到山里打游击。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chen-tanqiu-minxi-1935-03",
+                "date": "1935-03-31"
+              },
+              {
+                "atMs": 5475,
+                "eventId": "youshan-linkup-1935-04",
+                "date": "1935-04-01"
+              },
+              {
+                "atMs": 9234,
+                "eventId": "chizhai-meeting-1935-04",
+                "date": "1935-04-12"
+              },
+              {
+                "atMs": 18018,
+                "eventId": "changling-meeting-1935-04",
+                "date": "1935-04-16"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c14s3",
+          "eventIds": [
+            "gongchu-defection-1935-05",
+            "beishan-incident-1935-10"
+          ],
+          "atlasTime": "1935-05-02",
+          "audio": "audio/c14s3-yunjian.m4a",
+          "text": {
+            "zh": "一九三五年五月，中央军区参谋长龚楚在湘南叛变，被国民党任为“剿共游击司令”。十月十三日，他带人化装成红军游击队回到北山，诱使北山游击队到龙狮石，制造了北山事件。陈毅因为警惕，没有中计。南方的火种，继续在山里烧着。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "gongchu-defection-1935-05",
+                "date": "1935-05-02"
+              },
+              {
+                "atMs": 8011,
+                "eventId": "beishan-incident-1935-10",
+                "date": "1935-10-13"
+              },
+              {
+                "atMs": 17670,
+                "date": "1935-10-14"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "title": {
+        "zh": "附录 偏师：红七军团与红十军团",
+        "en": "Appendix: The 7th and 10th Army Corps"
+      },
+      "music": {
+        "src": "audio/music/lm-15.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c15s1",
+          "eventIds": [
+            "red-7-departure-1934-07",
+            "red-7-advance-order-1934-07"
+          ],
+          "atlasTime": "1934-07-07",
+          "audio": "audio/c15s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三四年七月，红七军团从瑞金出发，组成北上抗日先遣队，向闽浙皖赣挺进。他们的任务，一是宣传抗日，二是把国民党军的注意力引向东南，为主力转移争取时间。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "red-7-departure-1934-07",
+                "date": "1934-07-06"
+              },
+              {
+                "atMs": 8550,
+                "eventId": "red-7-advance-order-1934-07",
+                "date": "1934-08-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c15s2",
+          "eventIds": [
+            "datian-1934-07",
+            "fuzhou-1934-08",
+            "red-7-luoyuan-1934-08",
+            "qingyuan-1934-08"
+          ],
+          "atlasTime": "1934-07-21",
+          "audio": "audio/c15s2-yunjian.m4a",
+          "text": {
+            "zh": "七月二十一日，红七军团攻占福建大田县城。八月七日，他们进攻福州，没有打下，反而暴露了先遣队兵力有限。八月十四日，攻克罗源；八月底，又打下浙江庆元。一支六千人的队伍，在闽浙边来回穿插。蒋介石仍然调兵追击，先遣队的处境更艰难了。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "datian-1934-07",
+                "date": "1934-07-21"
+              },
+              {
+                "atMs": 4996,
+                "eventId": "fuzhou-1934-08",
+                "date": "1934-08-07"
+              },
+              {
+                "atMs": 11571,
+                "eventId": "red-7-luoyuan-1934-08",
+                "date": "1934-08-14"
+              },
+              {
+                "atMs": 21318,
+                "eventId": "qingyuan-1934-08",
+                "date": "1934-09-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c15s3",
+          "eventIds": [
+            "wangan-1934-10",
+            "red-7-chongxi-1934-11"
+          ],
+          "atlasTime": "1934-10-28",
+          "audio": "audio/c15s3-yunjian.m4a",
+          "text": {
+            "zh": "十月，红七军团在皖赣边被优势敌军包围，苦战突围。十一月四日，他们到达德兴重溪，与红十军会师。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wangan-1934-10",
+                "date": "1934-10-28"
+              },
+              {
+                "atMs": 6227,
+                "eventId": "red-7-chongxi-1934-11",
+                "date": "1934-11-04"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c15s4",
+          "eventIds": [
+            "red-10-established-1934-11",
+            "tanqiao-battle-1934-12",
+            "huaiyushan-1935-01",
+            "fang-zhimin-executed-1935-08"
+          ],
+          "atlasTime": "1934-11-18",
+          "audio": "audio/c15s4-yunjian.m4a",
+          "text": {
+            "zh": "十一月十八日，红七军团与红十军合编为红十军团。十二月，谭家桥一战失利，寻淮洲牺牲。第二年一月，怀玉山被围，方志敏被俘，八月在南昌就义。这支偏师几乎全军覆没，却把敌人的视线，牢牢牵在东南方向。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "red-10-established-1934-11",
+                "date": "1934-11-18"
+              },
+              {
+                "atMs": 5966,
+                "eventId": "tanqiao-battle-1934-12",
+                "date": "1934-12-14"
+              },
+              {
+                "atMs": 10556,
+                "eventId": "huaiyushan-1935-01",
+                "date": "1935-01-29"
+              },
+              {
+                "atMs": 16659,
+                "eventId": "fang-zhimin-executed-1935-08",
+                "date": "1935-08-06"
               }
             ]
           },
