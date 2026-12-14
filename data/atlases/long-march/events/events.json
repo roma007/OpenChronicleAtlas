@@ -1418,8 +1418,7 @@
     ],
     "relatedIds": [
       "shicheng-blocking-1934-09",
-      "kmt-capture-central-soviet-1934-11",
-      "soviet-stay-behind"
+      "kmt-capture-central-soviet-1934-11"
     ],
     "importance": 2,
     "extensions": {
@@ -7315,6 +7314,200 @@
     }
   },
   {
+    "id": "kmt-chongqing-command-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "蒋介石飞重庆统一指挥",
+      "en": "Chiang Kai-shek flies to Chongqing to take command"
+    },
+    "date": "1935-03-02",
+    "endDate": "1935-03-09",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "四川重庆（今重庆市）",
+        "en": "Chongqing, Sichuan (today Chongqing Municipality)"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "蒋介石由汉口飞重庆，统一指挥驻川黔各军，重新部署围歼中央红军。",
+      "en": "Chiang Kai-shek flew from Hankou to Chongqing, took unified command of the Sichuan and Guizhou armies, and redeployed to destroy the Central Red Army."
+    },
+    "description": {
+      "zh": "1935 年 3 月 2 日，蒋介石得知遵义、桐梓失守、吴奇伟纵队遭重创，由汉口飞抵重庆，向各部发出「凡我驻川黔各军，概由委员长统一指挥」的命令。他将薛岳兵团和滇黔两省敌军编为第二路军，以龙云为总司令、薛岳为前敌总指挥，辖吴奇伟、周浑元、孙渡、王家烈四个纵队，会同川军潘文华部，企图将中央红军围歼于叙永、古蔺以南，赤水河以西，仁怀、毕节以北地区。5 日，蒋介石发现红军西移，又改取堡垒主义，在遵义、鸭溪、白腊坎、长干山、枫香坝、茅台一线布防。红军主力在遵义地区机动一周，反使他产生错觉：「红军徘徊于此绝地，乃系大方针未定的表现……今后红军只有化整为零，在乌江以北打游击了。」9 日，他发布命令，令吴奇伟、周浑元、孙渡、郭勋祺各纵队采取「分进合击」战法，「务将该匪聚歼于遵义西南地区」。本坐标为重庆代表点，决策事件不画路线。",
+      "en": "On 2 March 1935, after learning that Zunyi and Tongzi had fallen and Wu Qiwei’s column had been badly mauled, Chiang Kai-shek flew from Hankou to Chongqing and ordered that “all our armies in Sichuan and Guizhou shall be under the unified command of the Chairman.” He formed the Second Route Army from Xue Yue’s corps and the Yunnan and Guizhou forces, with Long Yun as commander-in-chief and Xue Yue as front-line commander, comprising the columns of Wu Qiwei, Zhou Hunyuan, Sun Du, and Wang Jialie, together with Pan Wenhua’s Sichuan troops, intending to destroy the Central Red Army south of Xuyong and Gulin, west of the Chishui, and north of Renhuai and Bijie. On 5 March, finding the Red Army moving west, he switched to a blockhouse strategy and deployed along the Zunyi–Yaxi–Bailakan–Changqianshan–Fengxiangba–Maotai line. A week of Red Army manœuvre around Zunyi misled him: «the bandits’ wandering in this death ground shows their grand policy is undecided… henceforth they can only disperse into guerrilla bands north of the Wu River.» On 9 March he ordered the columns of Wu Qiwei, Zhou Hunyuan, Sun Du, and Guo Xunqi to attack «by converging columns» and «destroy the bandits southwest of Zunyi». The coordinate is a representative point for Chongqing; this decision event has no route."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《四渡赤水战役：中央红军战略转移的决定性胜利》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对 3 月 2 日蒋介石飞重庆、第二路军编成与「叙、蔺以南」围歼部署",
+        "url": "http://dangshi.people.com.cn/n1/2016/1008/c85037-28758648.html"
+      },
+      {
+        "title": "《解读长征（25）：中央红军是怎样四渡赤水河的》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对蒋介石 3 月 2 日飞重庆与 3 月 5 日改取堡垒主义",
+        "url": "http://dangshi.people.com.cn/n1/2016/0914/c85037-28714306-2.html"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对长征时间线与国民党军部署"
+      }
+    ],
+    "relatedIds": [
+      "kmt-wuqiwei-counterattack-1935-02",
+      "kmt-yaxi-bailakan-blockade-1935-03",
+      "kmt-central-west-pursuit-1935-03",
+      "kmt-guiyang-command-1935-03"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "qianli-command-yaxi-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "鸭溪前敌司令部成立",
+      "en": "Front Command established at Yaxi"
+    },
+    "aliases": [
+      {
+        "zh": "中革军委前敌司令部鸭溪会议",
+        "en": "Yaxi meeting of the CMC Front Command"
+      }
+    ],
+    "date": "1935-03-04",
+    "location": {
+      "lng": 106.6664,
+      "lat": 27.5825,
+      "place": {
+        "zh": "贵州遵义鸭溪镇",
+        "en": "Yaxi, Zunyi, Guizhou"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "建制",
+    "summary": {
+      "zh": "中革军委在鸭溪设前敌司令部，朱德任司令员、毛泽东任政治委员，统一指挥遵义战役后的作战。",
+      "en": "The CMC established a Front Command at Yaxi, with Zhu De as commander and Mao Zedong as political commissar, to unify command after the Zunyi campaign."
+    },
+    "description": {
+      "zh": "1935 年 3 月 4 日，中革军委在遵义鸭溪发布命令，特设前敌司令部，委托朱德为前敌司令员、毛泽东为前敌政治委员，统一指挥红军作战。这是毛泽东自 1932 年宁都会议后首次回到军事指挥岗位。3 月上旬，红军主力由遵义西进鸭溪、白腊坎、长干山一带，寻求打击周浑元纵队；3 月 10 日转入苟坝会议。前敌司令部的设立，与随后苟坝会议撤销进攻打鼓新场、成立新三人团，构成中央红军在遵义战役后调整军事指挥的关键环节。本坐标为鸭溪镇代表点。",
+      "en": "On 4 March 1935 the Central Military Commission issued an order at Yaxi in Zunyi establishing a Front Command, entrusting Zhu De with command and Mao Zedong with the political commissariat to unify the Red Army’s operational direction. It was Mao’s first return to a military command post since the Ningdu conference of 1932. In early March the main force moved west from Zunyi toward Yaxi, Bailakan, and Changqianshan to seek battle with Zhou Hunyuan’s column; on 10 March it turned to the Gouba meeting. The Front Command, together with the subsequent Gouba decision to cancel the attack on Daguxinchang and form the new three-man group, was a key step in the post-Zunyi readjustment of military command. The coordinate is a representative point for Yaxi town."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷上册",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "用于核对 3 月 4 日中革军委设前敌司令部、朱德为司令员、毛泽东为政治委员",
+        "url": "https://www.qstheory.cn/books/2019-07/31/c_1119408590_12.htm"
+      },
+      {
+        "title": "《党史百年·天天读》1935 年 3 月 4 日",
+        "author": "共产党员网",
+        "year": 2021,
+        "note": "用于核对前敌司令部成立日期与任职",
+        "url": "https://www.12371.cn/special/ds/3/4/index.shtml"
+      },
+      {
+        "title": "《中国共产党大事记·1935 年》",
+        "author": "人民网·资料中心",
+        "year": 2011,
+        "note": "用于核对前敌司令部与新三人团的先后关系",
+        "url": "https://cpc.people.com.cn/GB/64162/64164/4415983.html"
+      }
+    ],
+    "relatedIds": [
+      "zunyi-campaign-1935-02",
+      "gouba-meeting-1935-03",
+      "lubanchang-1935-03"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "kmt-yaxi-bailakan-blockade-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "国民党军鸭溪—白腊坎封锁线",
+      "en": "KMT blockade line between Yaxi and Bailakan"
+    },
+    "date": "1935-03-05",
+    "endDate": "1935-03-28",
+    "location": {
+      "lng": 106.64,
+      "lat": 27.59,
+      "place": {
+        "zh": "贵州遵义鸭溪、白腊坎之间",
+        "en": "Between Yaxi and Bailakan, Zunyi, Guizhou"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "国民党军在鸭溪、白腊坎之间构筑碉堡封锁线，企图阻止红军南进，3 月 28 日被红军突破。",
+      "en": "KMT forces built a blockhouse line between Yaxi and Bailakan to stop the Red Army moving south; the Red Army broke through on 28 March."
+    },
+    "description": {
+      "zh": "1935 年 3 月 5 日，蒋介石发现红军西移，改取堡垒主义，令中央军在遵义、鸭溪、白腊坎、长干山、枫香坝、茅台一线赶筑碉堡。24 日飞抵贵阳后，又在仁怀与遵义之间构筑「遵仁封锁线」，令周浑元先头部队日夜兼程赶赴鸭溪、白腊坎、枫香坝，企图把红军锁在封锁线以北聚歼。26、27 两日，周浑元部万耀煌第 13 师集中枫香坝，谢溥福第 5 师两团赶至枫香坝，萧致平第 96 师分驻枫香坝、白腊坎、鸭溪；红军向长干山、枫香坝攻击未能得手，原定由长干山、枫香坝之间突围的计划落空。27 日红一军团首先在白腊坎、鸭溪之间撕开缺口，28 日主力通过。本事件记封锁线防守一方；路线为示意，具体阵地与番号待史料校订。",
+      "en": "On 5 March 1935, finding the Red Army moving west, Chiang Kai-shek switched to a blockhouse strategy and ordered the Central Army to build fortified lines along Zunyi, Yaxi, Bailakan, Changganshan, Fengxiangba, and Maotai. After flying to Guiyang on 24 March he had a «Zunren blockade line» built between Renhuai and Zunyi and ordered Zhou Hunyuan’s leading troops to hurry to Yaxi, Bailakan, and Fengxiangba day and night, intending to lock the Red Army north of the line and destroy it. On 26–27 March Wan Yaohuang’s 13th Division concentrated at Fengxiangba, two regiments of Xie Pufu’s 5th Division came up, and Xiao Zhiping’s 96th Division was spread over Fengxiangba, Bailakan, and Yaxi; the Red Army’s attacks toward Changganshan and Fengxiangba failed and its plan to break out between them collapsed. On 27 March the First Army Corps tore the first gap between Bailakan and Yaxi, and the main force passed on 28 March. This event records the defending side; the route is schematic and exact positions and unit assignments await documentary review."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《南渡乌江国共双方档案文献汇编》",
+        "author": "双石 编",
+        "year": 2026,
+        "note": "用于核对鸭溪、白腊坎封锁线与万耀煌、萧致平部防守电文",
+        "url": "https://kunlunce.com/llyj/fl11111111111/2026-11-21/203510.html"
+      },
+      {
+        "title": "《四渡赤水出奇兵》",
+        "author": "中国网信网",
+        "year": 2016,
+        "note": "用于核对 3 月 28 日突破鸭溪至白腊坎封锁线、进至沙土安底",
+        "url": "https://www.cac.gov.cn/2016-08/22/c_1119430867.htm"
+      },
+      {
+        "title": "《通过国民党军第二道封锁线》",
+        "author": "贵州红色记忆",
+        "year": 2019,
+        "note": "用于核对突破封锁线后进入乌江北岸沙土、安底地区",
+        "url": "https://www.gzhongsejiyi.com/item/4162?dir=6"
+      }
+    ],
+    "relatedIds": [
+      "kmt-chongqing-command-1935-03",
+      "yaxi-bailakan-breakthrough-1935-03"
+    ],
+    "importance": 1,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
     "id": "gouba-meeting-1935-03",
     "atlasId": "long-march",
     "name": {
@@ -7379,10 +7572,73 @@
       "zunyi-campaign-1935-02",
       "lubanchang-1935-03",
       "sandu-chishui-1935-03",
-      "sidu-chishui-1935-03"
+      "sidu-chishui-1935-03",
+      "qianli-command-yaxi-1935-03"
     ],
     "endDate": "1935-03-12",
     "importance": 1,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "kmt-lubanchang-defense-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "周浑元纵队固守鲁班场",
+      "en": "Zhou Hunyuan’s column holds Lubanchang"
+    },
+    "date": "1935-03-11",
+    "endDate": "1935-03-16",
+    "location": {
+      "lng": 106.311,
+      "lat": 27.725,
+      "place": {
+        "zh": "贵州仁怀鲁班场（今鲁班街道黄家田村白家坳一带）",
+        "en": "Lubanchang, Renhuai, Guizhou (Baijia’ao area, Huangjiatian Village, Luban Subdistrict)"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "周浑元纵队三个师依托鲁班场碉堡工事固守，击退红军多次进攻，迫使红军转兵茅台。",
+      "en": "Three divisions of Zhou Hunyuan’s column held fortified positions at Lubanchang, repulsed repeated Red Army attacks, and forced the Red Army to turn toward Maotai."
+    },
+    "description": {
+      "zh": "1935 年 3 月 11 日，川军 3 个旅进占遵义，乌江南岸之敌第一纵队也以一部北渡乌江向鸭溪、遵义推进；周浑元纵队退至仁怀鲁班场坚守不出，吴奇伟纵队在鸭溪「不可随意轻进」。14 日，中央红军主力由遵义以西移师鲁班场，进攻周浑元纵队。周浑元以第 5 师、第 13 师、第 96 师等部依托白家坳、团标寺、凉水井、老坑嘴、白果寺、丁家山、羊角岭一带的碉堡工事固守，并有飞机助战。15 日，红军多次进攻未能突破，战至当晚主动撤出战斗，向茅台转移。周浑元部随后尾追。此役红军伤亡 489 人，歼敌 400 余人。本事件记国民党军防守一方；路线为示意，具体阵地待实测。",
+      "en": "On 11 March 1935 three Sichuan brigades occupied Zunyi, and part of the First Column north of the Wu River crossed north toward Yaxi and Zunyi; Zhou Hunyuan’s column withdrew to Lubanchang in Renhuai and held there, while Wu Qiwei’s column at Yaxi was ordered not to advance rashly. On 14 March the main force of the Central Red Army moved west of Zunyi to Lubanchang and attacked Zhou’s column. Zhou held with the 5th, 13th, and 96th divisions in fortified positions around Baijia’ao, Tuanbiaosi, Liangshuijing, Laokengzui, Baiguosi, Dingjiashan, and Yangjiaoling, supported by aircraft. On 15 March the Red Army’s repeated attacks failed to break through; that evening it withdrew toward Maotai, and Zhou’s troops followed. The Red Army suffered 489 casualties and killed or wounded more than 400 enemy soldiers. This event records the defending side; the route is schematic and the exact positions await field verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中央红军激战鲁班场》",
+        "author": "赵福超（《党史纵横》）",
+        "year": 2016,
+        "note": "用于核对鲁班场战斗的部署、白家坳等战场、红军伤亡 489 人与歼敌 400 余人",
+        "url": "https://library.ttcdw.com/libary/zhengzhililunsuyang/ddls/2017-05-03/132090.html"
+      },
+      {
+        "title": "《鲁班场战斗遗址》",
+        "author": "四渡赤水纪念馆",
+        "year": 2020,
+        "note": "用于核对鲁班场战斗遗址位于仁怀市鲁班镇黄家田村白家坳及主要战场",
+        "url": "https://www.sdcs1935.com/html/yanjiu/sdcsyz/202011/24ab98652d174792.shtml"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对鲁班场战斗与三渡赤水的时间线"
+      }
+    ],
+    "relatedIds": [
+      "lubanchang-1935-03",
+      "sandu-chishui-1935-03",
+      "qianli-command-yaxi-1935-03"
+    ],
+    "importance": 2,
     "extensions": {
       "locationPrecision": "approx"
     }
@@ -7447,7 +7703,9 @@
     ],
     "relatedIds": [
       "sandu-chishui-1935-03",
-      "ferry-maotai-1935"
+      "ferry-maotai-1935",
+      "kmt-lubanchang-defense-1935-03",
+      "qianli-command-yaxi-1935-03"
     ],
     "importance": 1,
     "extensions": {
@@ -7527,7 +7785,10 @@
       "erdu-chishui-1935-02",
       "sidu-chishui-1935-03",
       "lubanchang-1935-03",
-      "zunyi-campaign-1935-02"
+      "zunyi-campaign-1935-02",
+      "zhenlongshan-1935-03",
+      "kmt-central-west-pursuit-1935-03",
+      "kmt-sichuan-gulin-blockade-1935-03"
     ],
     "endDate": "1935-03-17"
   },
@@ -7593,6 +7854,266 @@
     }
   },
   {
+    "id": "kmt-sichuan-gulin-blockade-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "川军潘文华部防堵叙永、古蔺",
+      "en": "Pan Wenhua’s Sichuan troops block Xuyong and Gulin"
+    },
+    "date": "1935-03-16",
+    "endDate": "1935-03-22",
+    "location": {
+      "lng": 105.44,
+      "lat": 28.17,
+      "place": {
+        "zh": "四川叙永、古蔺地区",
+        "en": "Xuyong and Gulin, Sichuan"
+      }
+    },
+    "entityIds": [
+      "kmt-sichuan-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "川军潘文华部在叙永、古蔺地区布防，企图堵住红军北渡长江通道。",
+      "en": "Pan Wenhua’s Sichuan troops deployed around Xuyong and Gulin to block the Red Army’s route to the Yangtze."
+    },
+    "description": {
+      "zh": "1935 年 3 月 16 日红军三渡赤水后，川军潘文华部在叙永、古蔺地区防堵，另以郭勋祺部由茅台西渡尾追，并加强泸州东西长江防线。川军以第 13 旅在叙永建立防线，教导师第 2 旅等部在古蔺、土城方向堵截。红军在镇龙山击溃川军魏楷部后，佯攻古蔺，作出北渡长江姿态，随后于 21 日至 22 日东渡赤水，使川军防堵落空。本事件记川军防堵一方；路线为示意，具体番号与阵地待史料校订。",
+      "en": "After the Red Army’s third crossing of the Chishui on 16 March 1935, Pan Wenhua’s Sichuan troops blocked the Xuyong and Gulin area, while Guo Xunqi’s force crossed west at Maotai in pursuit and the Yangtze defenses around Luzhou were strengthened. The 13th Brigade established a line at Xuyong, and the 2nd Brigade of the Training Division and other units blocked toward Gulin and Tucheng. After the Red Army defeated Wei Kai’s Sichuan troops at Zhenlongshan and feinted toward Gulin to suggest a Yangtze crossing, it crossed back east on 21–22 March, leaving the blockade empty. This event records the blocking side; the route is schematic and unit assignments await documentary review."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《四渡赤水战役：中央红军战略转移的决定性胜利》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对川军潘文华部与第二路军的合围部署",
+        "url": "http://dangshi.people.com.cn/n1/2016/1008/c85037-28758648.html"
+      },
+      {
+        "title": "《四渡赤水中的无线电技术侦察》",
+        "author": "四渡赤水纪念馆",
+        "year": 2019,
+        "note": "用于核对蒋介石在古蔺地区聚歼红军的企图与川军防堵",
+        "url": "https://www.sdcs1935.com/html/yanjiu/sdcs/201901/0f99e5cb8040ad58.shtml"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对三渡赤水后川军堵截与红军东返"
+      }
+    ],
+    "relatedIds": [
+      "sandu-chishui-1935-03",
+      "zhenlongshan-1935-03",
+      "kmt-central-west-pursuit-1935-03",
+      "sidu-chishui-1935-03"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "kmt-yunnan-bijie-blockade-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "滇军孙渡纵队毕节、黔西截击",
+      "en": "Sun Du’s Yunnan column blocks at Bijie and Qianxi"
+    },
+    "date": "1935-03-16",
+    "endDate": "1935-03-22",
+    "location": {
+      "lng": 105.29,
+      "lat": 27.3,
+      "place": {
+        "zh": "贵州毕节、大定、黔西一线",
+        "en": "Bijie, Dading, and Qianxi, Guizhou"
+      }
+    },
+    "entityIds": [
+      "kmt-yunnan-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "滇军孙渡纵队在毕节、大定、黔西一线截击，企图封闭红军西进云南通道。",
+      "en": "Sun Du’s Yunnan column blocked the Bijie–Dading–Qianxi line to close the Red Army’s route into Yunnan."
+    },
+    "description": {
+      "zh": "1935 年 3 月 16 日红军三渡赤水后，蒋介石令滇军孙渡纵队在毕节、大定、黔西一线截击，与川军潘文华部、中央军周浑元、吴奇伟部及黔军王家烈部形成合围。红军佯攻古蔺、作出北渡长江姿态后，于 21 日至 22 日东渡赤水，随后南渡乌江、佯攻贵阳，反而将孙渡纵队调离滇黔边。本事件记滇军截击方向；路线为示意，具体番号与阵地待史料校订。",
+      "en": "After the Red Army’s third crossing of the Chishui on 16 March 1935, Chiang Kai-shek ordered Sun Du’s Yunnan column to block the Bijie–Dading–Qianxi line, forming an encirclement with Pan Wenhua’s Sichuan troops, Zhou Hunyuan’s and Wu Qiwei’s Central Army columns, and Wang Jialie’s Guizhou troops. After the Red Army feinted toward Gulin to suggest a Yangtze crossing, it crossed back east on 21–22 March, then crossed the Wu River southward and feinted at Guiyang, drawing Sun Du’s column away from the Yunnan–Guizhou border. This event records the blocking direction; the route is schematic and unit positions await documentary review."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《四渡赤水战役：中央红军战略转移的决定性胜利》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对孙渡纵队在毕节、黔西截击与第二路军编成",
+        "url": "http://dangshi.people.com.cn/n1/2016/1008/c85037-28758648.html"
+      },
+      {
+        "title": "《红军长征「佯攻贵阳」的来龙去脉》",
+        "author": "贵州政协报",
+        "year": 2022,
+        "note": "用于核对孙渡纵队由滇黔边被调往贵阳的过程",
+        "url": "https://www.gzszx.gov.cn/gzzxb/web/doc/detail/3224/A3"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对滇军截击与红军南渡乌江的时间线"
+      }
+    ],
+    "relatedIds": [
+      "kmt-central-west-pursuit-1935-03",
+      "kmt-sichuan-gulin-blockade-1935-03",
+      "guiyang-feint-1935-04",
+      "kmt-yunnan-relief-guiyang-1935-04"
+    ],
+    "importance": 1,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "kmt-central-west-pursuit-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "中央军西追古蔺",
+      "en": "Central Army pursues westward to Gulin"
+    },
+    "date": "1935-03-17",
+    "endDate": "1935-03-22",
+    "location": {
+      "lng": 105.81,
+      "lat": 28.18,
+      "place": {
+        "zh": "四川古蔺",
+        "en": "Gulin, Sichuan"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "蒋介石判断红军将北渡长江，令周浑元、吴奇伟纵队主力向古蔺追击。",
+      "en": "Chiang Kai-shek, judging that the Red Army would cross the Yangtze northward, ordered Zhou Hunyuan’s and Wu Qiwei’s columns to pursue toward Gulin."
+    },
+    "description": {
+      "zh": "1935 年 3 月 16 日红军三渡赤水后，蒋介石判断红军仍将北渡长江，令周浑元、吴奇伟纵队主力向古蔺追击，滇军孙渡纵队在毕节、黔军王家烈纵队在金沙以北截击，川军潘文华部在叙永、古蔺防堵，川军郭勋祺部由茅台西渡尾追，并加强泸州东西长江防线。中央军吴奇伟纵队由鸭溪经白腊坎、茅台西进，周浑元纵队由鲁班场经茅台西进，但红军已于 21 日至 22 日东渡赤水，敌军扑空。本事件记中央军追击方向；路线为示意，具体行军路线待史料校订。",
+      "en": "After the Red Army’s third crossing of the Chishui on 16 March 1935, Chiang Kai-shek judged that it would still cross the Yangtze northward and ordered Zhou Hunyuan’s and Wu Qiwei’s columns to pursue toward Gulin, Sun Du’s Yunnan column to block at Bijie, Wang Jialie’s Guizhou column to block north of Jinsha, Pan Wenhua’s Sichuan troops to hold Xuyong and Gulin, and Guo Xunqi’s Sichuan troops to cross west at Maotai in pursuit, while strengthening the Yangtze defenses around Luzhou. Wu Qiwei advanced west from Yaxi via Bailakan and Maotai, and Zhou Hunyuan from Lubanchang via Maotai, but the Red Army crossed back east on 21–22 March, leaving the pursuit empty. This event records the pursuit direction; the routes are schematic and await documentary review."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《四渡赤水战役：中央红军战略转移的决定性胜利》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对蒋介石判断红军北渡长江与各路敌军追击部署",
+        "url": "http://dangshi.people.com.cn/n1/2016/1008/c85037-28758648.html"
+      },
+      {
+        "title": "《红军四渡赤水后又出神来之笔，模仿蒋介石发了封电报，骗了敌军6个师》",
+        "author": "红色文化网",
+        "year": 2019,
+        "note": "用于核对周浑元、吴奇伟向古蔺追击，孙渡、王家烈、潘文华、郭勋祺各部位置",
+        "url": "https://kunlunce.com/llyj/fl11111111111/2019-12-07/138630.html"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对三渡赤水后国民党军追击与四渡赤水的时间线"
+      }
+    ],
+    "relatedIds": [
+      "sandu-chishui-1935-03",
+      "sidu-chishui-1935-03",
+      "zhenlongshan-1935-03",
+      "kmt-sichuan-gulin-blockade-1935-03",
+      "kmt-yunnan-bijie-blockade-1935-03"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "zhenlongshan-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "镇龙山奔袭战",
+      "en": "Raid on Zhenlongshan"
+    },
+    "aliases": [
+      {
+        "zh": "镇龙山战斗",
+        "en": "Battle of Zhenlongshan"
+      }
+    ],
+    "date": "1935-03-19",
+    "location": {
+      "lng": 105.94,
+      "lat": 27.9737,
+      "place": {
+        "zh": "四川古蔺龙山镇（旧称镇龙山）",
+        "en": "Longshan town (formerly Zhenlongshan), Gulin, Sichuan"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "红一军团以一团伪装主力奔袭镇龙山，击溃川军魏楷部，佯攻古蔺，诱使蒋介石误判红军将北渡长江。",
+      "en": "A regiment of the First Army Corps, disguised as the main force, raided Zhenlongshan, routed Wei Kai’s Sichuan troops, and feinted toward Gulin, leading Chiang Kai-shek to expect a Yangtze crossing."
+    },
+    "description": {
+      "zh": "1935 年 3 月 16 日至 18 日，中央红军三渡赤水后全部进入川南古蔺县。19 日晨，红一军团以第二师第五团一个团的兵力伪装主力，奔袭镇龙山、明科岭，与驻守此地的川军魏楷部廖九甫团遭遇，红军发起攻击，川军仓皇溃退。红军继续进入大村、铁厂、两河口地区，佯攻古蔺，作出北渡长江姿态。蒋介石判断红军将北渡长江，令周浑元、吴奇伟主力向古蔺追击，川军潘文华部在叙永、古蔺防堵，为红军四渡赤水创造了条件。本坐标为龙山镇（旧称镇龙山）代表点。",
+      "en": "From 16 to 18 March 1935 the Central Red Army completed its third crossing of the Chishui and entered Gulin county in southern Sichuan. On the morning of 19 March, the First Army Corps sent one regiment of the 5th Regiment, 2nd Division, disguised as the main force, to raid Zhenlongshan and Mingkeling. It encountered Liao Jiufu’s regiment of Wei Kai’s Sichuan troops, attacked, and routed it. The Red Army then entered the Dacun, Tiechang, and Lianghekou area, feinted toward Gulin, and posed as if crossing the Yangtze northward. Chiang Kai-shek concluded that the Red Army would cross the Yangtze and ordered Zhou Hunyuan’s and Wu Qiwei’s main forces to pursue toward Gulin and Pan Wenhua’s Sichuan troops to hold Xuyong and Gulin, creating the conditions for the fourth crossing. The coordinate is a representative point for Longshan town (formerly Zhenlongshan)."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《第九章 四渡赤水（下）》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对 3 月 19 日红军进到镇龙山、与川军魏楷部廖九甫团遭遇并击溃敌军",
+        "url": "http://dangshi.people.com.cn/BIG5/n1/2016/0814/c406330-28634785.html"
+      },
+      {
+        "title": "《红军在四川｜四渡赤水：以少胜多、被动变主动》",
+        "author": "川观新闻",
+        "year": 2019,
+        "note": "用于核对红一军团一个团伪装主力奔袭镇龙山、明科岭的部署",
+        "url": "https://cbgc.scol.com.cn/home/157728"
+      },
+      {
+        "title": "《龙山镇》",
+        "author": "古蔺县人民政府",
+        "year": 2020,
+        "note": "用于核对龙山镇俗称镇龙山、距古蔺县城 29 公里的地望",
+        "url": "http://gulin.gov.cn/hzqh/content_2087"
+      }
+    ],
+    "relatedIds": [
+      "sandu-chishui-1935-03",
+      "sidu-chishui-1935-03",
+      "kmt-central-west-pursuit-1935-03",
+      "kmt-sichuan-gulin-blockade-1935-03",
+      "changgan-fengxiang-attempt-1935-03"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
     "id": "sidu-chishui-1935-03",
     "atlasId": "long-march",
     "name": {
@@ -7623,8 +8144,8 @@
       "en": "The Red Army crosses the Chishui River eastward at Erlangtan, Taipingdu, Jiuxikou, and Lintan, escaping encirclement."
     },
     "description": {
-      "zh": "1935 年 3 月 21 日至 22 日，中央红军主力分路从二郎滩、太平渡、九溪口、淋滩等渡口秘密东渡赤水河，把敌军甩在赤水河西岸，随后南渡乌江、佯攻贵阳、西进云南。各军团具体渡口在不同史料中记载略有差异，本条目只列主要渡口，不把军团分配写成唯一结论。",
-      "en": "From 21 to 22 March 1935, the main force of the Central Red Army secretly crossed the Chishui River eastward in several columns at Erlangtan, Taipingdu, Jiuxikou, and Lintan, leaving enemy forces on the west bank; it then crossed the Wu River southward, feinted toward Guiyang, and moved west into Yunnan. Sources differ slightly on which corps used which ferry, so this entry lists the main ferries without asserting a single corps-to-ferry assignment."
+      "zh": "1935 年 3 月 20 日，朱德以红军总司令部名义发布东渡赤水河的命令。21 日至 22 日，中央红军主力分路从二郎滩、太平渡、九溪口、淋滩等渡口秘密东渡赤水河，把敌军甩在赤水河西岸，随后南渡乌江、佯攻贵阳、西进云南。各军团具体渡口在不同史料中记载略有差异，本条目只列主要渡口，不把军团分配写成唯一结论。",
+      "en": "On 20 March 1935 Zhu De issued the order to cross the Chishui eastward in the name of the Red Army General Headquarters. From 21 to 22 March the main force secretly crossed the Chishui River eastward in several columns at Erlangtan, Taipingdu, Jiuxikou, and Lintan, leaving enemy forces on the west bank; it then crossed the Wu River southward, feinted toward Guiyang, and moved west into Yunnan. Sources differ slightly on which corps used which ferry, so this entry lists the main ferries without asserting a single corps-to-ferry assignment."
     },
     "images": [],
     "sources": [
@@ -7677,9 +8198,142 @@
     ],
     "relatedIds": [
       "sandu-chishui-1935-03",
-      "erdu-chishui-1935-02"
+      "erdu-chishui-1935-02",
+      "zhenlongshan-1935-03",
+      "kmt-central-west-pursuit-1935-03",
+      "kmt-sichuan-gulin-blockade-1935-03",
+      "kmt-yunnan-bijie-blockade-1935-03",
+      "changgan-fengxiang-attempt-1935-03"
     ],
     "endDate": "1935-03-22"
+  },
+  {
+    "id": "kmt-guiyang-command-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "蒋介石飞贵阳督战",
+      "en": "Chiang Kai-shek flies to Guiyang to direct operations"
+    },
+    "date": "1935-03-24",
+    "endDate": "1935-03-31",
+    "location": {
+      "lng": 106.63,
+      "lat": 26.65,
+      "place": {
+        "zh": "贵州贵阳",
+        "en": "Guiyang, Guizhou"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "蒋介石由重庆飞贵阳坐镇指挥，调集各路敌军追堵红军。",
+      "en": "Chiang Kai-shek flew from Chongqing to Guiyang to direct the pursuit and blocking of the Red Army."
+    },
+    "description": {
+      "zh": "1935 年 3 月 24 日，蒋介石由重庆飞抵贵阳，靠前指挥。他判断红军或东去湘西与红二、红六军团会合，或西进大定、黔西再图渡金沙江，因此把新包围圈的重点放在东、西两线：东线以上官云相部裴昌会第 47 师及川军数旅严密封锁松坎、桐梓、遵义，湘军李韫珩第 53 师调至遵义、鸭溪与乌江刀靶水之间；西线以吴奇伟纵队主力在仁怀、周浑元纵队主力回仁怀附近、黔军王家烈纵队在打鼓新场及以北、滇军孙渡纵队由毕节赶向大定、黔西；南线以第 93 师、第 59 师、第 99 师一部及第 53 师一部守息烽、贵阳、清镇；北线川军郭勋祺部三个旅进至赤水河东岸土城一带。他严令不让红军越过遵仁封锁线。红军 27 日突破封锁线、31 日南渡乌江后，蒋介石急调滇军孙渡纵队东援贵阳，红军趁隙从贵阳、龙里间西进云南。本坐标为贵阳代表点，决策事件不画路线。",
+      "en": "On 24 March 1935 Chiang Kai-shek flew from Chongqing to Guiyang to direct operations forward. Judging that the Red Army would either go east to join the Second and Sixth Army Corps in western Hunan or move west through Dading and Qianxi toward the Jinsha River, he weighted the new encirclement on the eastern and western flanks: in the east Shangguan Yunxiang’s force under Pei Changhui (47th Division) and several Sichuan brigades sealed Songkan, Tongzi, and Zunyi, while Li Yunheng’s 53rd Division of the Hunan army moved between Zunyi, Yaxi, and Daobashui on the Wu River; in the west Wu Qiwei’s main force stood at Renhuai, Zhou Hunyuan’s main force returned to the Renhuai area, Wang Jialie’s Guizhou column held Daguxinchang and north of it, and Sun Du’s Yunnan column hurried from Bijie toward Dading and Qianxi; in the south the 93rd, 59th, and part of the 99th and 53rd Divisions held Xifeng, Guiyang, and Qingzhen; in the north three brigades of Guo Xunqi’s Sichuan troops reached the east bank of the Chishui at Tucheng. He ordered that the Red Army must not be allowed past the Zunren blockade line. After the Red Army broke through on 27 March and crossed the Wu River southward on 31 March, Chiang urgently called Sun Du’s Yunnan column east to relieve Guiyang, and the Red Army used the gap to move west between Guiyang and Longli into Yunnan. The coordinate is a representative point for Guiyang; this decision event has no route."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《四渡赤水：110 天的“得意之笔”》",
+        "author": "中共中央党史和文献研究院",
+        "year": 2026,
+        "note": "用于核对蒋介石 3 月 24 日由重庆飞贵阳坐镇指挥",
+        "url": "https://www.dswxyjy.org.cn/n1/2026/0512/c423724-40718269.html"
+      },
+      {
+        "title": "《毛泽东为什么称四渡赤水是他的“得意之笔”？》",
+        "author": "新华网",
+        "year": 2016,
+        "note": "用于核对红军南渡乌江、兵锋直指贵阳与蒋介石急调滇军",
+        "url": "http://news.xinhuanet.com/politics/2016-08/12/c_1119380984.htm"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对贵阳督战与佯攻贵阳的时间线"
+      }
+    ],
+    "relatedIds": [
+      "mazongling-feint-1935-03",
+      "yaxi-bailakan-breakthrough-1935-03",
+      "south-wujiang-1935-03",
+      "guiyang-feint-1935-04"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "changgan-fengxiang-attempt-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "长干山、枫香坝间突围未果与改道鸭溪",
+      "en": "Failed breakout between Changganshan and Fengxiangba"
+    },
+    "date": "1935-03-26",
+    "endDate": "1935-03-27",
+    "location": {
+      "lng": 106.48,
+      "lat": 27.638,
+      "place": {
+        "zh": "贵州仁怀长干山与遵义枫香坝之间",
+        "en": "Between Changganshan (Renhuai) and Fengxiangba (Zunyi), Guizhou"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "中革军委先定由长干山、枫香坝之间穿过封锁线，南移途中与周浑元部激战受阻，二十七日晨改令由鸭溪、白腊坎向西南转移。",
+      "en": "The CMC first chose to pierce the blockade between Changganshan and Fengxiangba, was checked in heavy fighting with Zhou Hunyuan’s troops, and on the morning of 27 March switched the breakout to Yaxi–Bailakan."
+    },
+    "description": {
+      "zh": "1935 年 3 月 25 日 22 时，红三军团军团长彭德怀、政治委员杨尚昆向中革军委建议：向西南寻求机动须先突破周浑元、吴奇伟、王家烈、孙渡各部防堵，战役上很难达成到黔西、大定的任务，转向东南乌江流域较为有利。26 日凌晨 1 时，朱德接受这一建议，决定红军「集结主力改经长干山与枫香坝中间地段南下」。当日部队南移途中即与已进据该线的周浑元部激战，行动受阻。26、27 两日，周浑元部万耀煌第 13 师集中枫香坝，谢溥福第 5 师两团赶至枫香坝，萧致平第 96 师分驻枫香坝、白腊坎、鸭溪，封锁线合拢。27 日晨，中革军委下达紧急电令：「野战军原定从长干山、枫香坝之间突围行动已不可能，决改从鸭溪、白腊坎地域向西南转移。」突破口遂东移数十公里；同日中革军委另电红九军团暂留马鬃岭一带伪装主力，钳制周浑元、吴奇伟两纵队。本坐标为长干山与枫香坝之间的代表点。",
+      "en": "At 22:00 on 25 March 1935, Peng Dehuai and Yang Shangkun of the Third Army Corps proposed to the CMC that seeking manœuvre to the southwest would first require breaking through the blocking forces of Zhou Hunyuan, Wu Qiwei, Wang Jialie, and Sun Du, and that the mission to reach Qianxi and Dading could hardly be achieved; turning southeast toward the Wu River basin would be more advantageous. At 01:00 on 26 March Zhu De accepted the proposal and decided that the Red Army would «concentrate its main force and move south through the sector between Changganshan and Fengxiangba». That day the southward move ran into heavy fighting with Zhou Hunyuan’s troops, who had already occupied the line, and was checked. On 26–27 March Wan Yaohuang’s 13th Division concentrated at Fengxiangba, two regiments of Xie Pufu’s 5th Division hurried there, and Xiao Zhiping’s 96th Division was spread over Fengxiangba, Bailakan, and Yaxi; the blockade closed. On the morning of 27 March the CMC issued an urgent order: «The original plan of breaking out between Changganshan and Fengxiangba is no longer possible; it is decided to shift southwest from the Yaxi–Bailakan area.» The breakthrough point was moved several tens of kilometres east, and the same day the CMC ordered the Ninth Army Corps to remain near Mazongling disguised as the main force to pin down Zhou Hunyuan’s and Wu Qiwei’s columns. The coordinate is a representative point between Changganshan and Fengxiangba."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《四渡赤水中的无线电技术侦察》",
+        "author": "四渡赤水纪念馆",
+        "year": 2019,
+        "note": "用于核对 26 日凌晨 1 时朱德接受彭、杨建议，决定「集结主力改经长干山与枫香坝中间地段南下」",
+        "url": "https://www.sdcs1935.com/html/yanjiu/sdcs/201901/0f99e5cb8040ad58.shtml"
+      },
+      {
+        "title": "《再论长征中新「三人团」成立的时间地点——答杨奎松教授质疑》",
+        "author": "孙果达",
+        "year": 2019,
+        "note": "用于核对 27 日「改从鸭溪、白腊坎地域向西南转移」的紧急电令原文与部队与敌激战受阻",
+        "url": "https://www.sohu.com/a/344980911_113767"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对四渡赤水后中央红军南下乌江的时间线"
+      }
+    ],
+    "relatedIds": [
+      "sidu-chishui-1935-03",
+      "kmt-guiyang-command-1935-03",
+      "kmt-yaxi-bailakan-blockade-1935-03",
+      "mazongling-feint-1935-03",
+      "yaxi-bailakan-breakthrough-1935-03"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
   },
   {
     "id": "jialing-jiang-1935-03",
@@ -7758,6 +8412,69 @@
     }
   },
   {
+    "id": "yaxi-bailakan-breakthrough-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "突破鸭溪—白腊坎封锁线",
+      "en": "Breakthrough between Yaxi and Bailakan"
+    },
+    "date": "1935-03-28",
+    "location": {
+      "lng": 106.64,
+      "lat": 27.59,
+      "place": {
+        "zh": "贵州遵义鸭溪、白腊坎之间",
+        "en": "Between Yaxi and Bailakan, Zunyi, Guizhou"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "中央红军主力由鸭溪、白腊坎之间突破国民党军封锁线，进至乌江北岸沙土、安底地区。",
+      "en": "The main force of the Central Red Army broke through the KMT blockade between Yaxi and Bailakan and reached the Shatu and Andi area north of the Wu River."
+    },
+    "description": {
+      "zh": "1935 年 3 月 27 日晨，中革军委改令由鸭溪、白腊坎地域向西南转移。当日红一军团首先突破白腊坎、鸭溪之间的国民党军封锁线，进至鸭溪底坝（今金钟村）地域；前卫红三团从泮水镇附近涉水过偏岩河，进入金沙县境内的安底、沙土地区。28 日下午，红一军团主力由底坝过偏岩河底水渡口，经木孔、湾子场进入沙土镇；红三军团进抵沙土、岚头、安底，红五军团过偏岩河后在木孔、茶园、安底一带阻敌。29 日，党中央和中革军委进抵沙土，在沙土街胡家大院设渡江指挥所。川军南岸总指挥潘文华 28 日已报「匪大部分由花苗田、白腊坎、枫香坝中间地区南下溃窜，先头已到达沙土」，但未引起国民党方面重视。红军随即于 29 日至 31 日经江口、大塘、梯子岩等渡口南渡乌江。本坐标为鸭溪、白腊坎之间代表点。",
+      "en": "On the morning of 27 March 1935 the CMC ordered the move southwest from the Yaxi–Bailakan area. That day the First Army Corps was the first to break through the KMT blockade between Bailakan and Yaxi and reached the Diba (today Jinzhong village) area of Yaxi; its leading 3rd Regiment waded the Pianyan River near Panshui and entered the Andi and Shatu area of Jinsha county. On the afternoon of 28 March the main body of the First Army Corps crossed the Pianyan River at the Dishui ferry from Diba and entered Shatu town via Mukong and Wanizichang; the Third Army Corps reached Shatu, Lantou, and Andi, while the Fifth Army Corps crossed the Pianyan and blocked the enemy around Mukong, Chayuan, and Andi. On 29 March the Party Centre and the CMC reached Shatu and set up the crossing command post in the Hu family compound on Shatu street. On 28 March Pan Wenhua, KMT commander south of the Yangtze, had already reported that «the bulk of the bandits moved south through the area between Huamiaotian, Bailakan, and Fengxiangba, their vanguard already at Shatu», but the report drew no serious attention. The Red Army then crossed the Wu River southward at Jiangkou, Datang, and Tiziyan on 29–31 March. The coordinate is a representative point between Yaxi and Bailakan."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《四渡赤水出奇兵》",
+        "author": "中国网信网",
+        "year": 2016,
+        "note": "用于核对 3 月 28 日突破鸭溪至白腊坎封锁线、进至沙土安底",
+        "url": "https://www.cac.gov.cn/2016-08/22/c_1119430867.htm"
+      },
+      {
+        "title": "《四渡赤水：三万红军与四十万敌军的生死较量》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对红九军团马鬃岭佯攻与主力突破封锁线",
+        "url": "http://dangshi.people.com.cn/n1/2016/0516/c85037-28352680-8.html"
+      },
+      {
+        "title": "《通过国民党军第二道封锁线》",
+        "author": "贵州红色记忆",
+        "year": 2019,
+        "note": "用于核对突破封锁线后进入乌江北岸沙土、安底地区",
+        "url": "https://www.gzhongsejiyi.com/item/4162?dir=6"
+      }
+    ],
+    "relatedIds": [
+      "mazongling-feint-1935-03",
+      "south-wujiang-1935-03",
+      "kmt-yaxi-bailakan-blockade-1935-03",
+      "kmt-guiyang-command-1935-03"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
     "id": "south-wujiang-1935-03",
     "atlasId": "long-march",
     "name": {
@@ -7821,10 +8538,217 @@
     "relatedIds": [
       "sidu-chishui-1935-03",
       "guiyang-feint-1935-04",
-      "jinsha-campaign-1935-05"
+      "jinsha-campaign-1935-05",
+      "yaxi-bailakan-breakthrough-1935-03",
+      "shatu-meeting-fake-telegram-1935-03",
+      "wujiang-rear-guard-1935-03",
+      "qian-zhuangfei-death-1935-04"
     ],
     "endDate": "1935-04-01",
     "importance": 1,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "shatu-meeting-fake-telegram-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "沙土会议与「假电调敌」",
+      "en": "Shatu meeting and the forged telegram"
+    },
+    "aliases": [
+      {
+        "zh": "曾希圣献计冒充蒋介石发电",
+        "en": "Zeng Xisheng’s proposal to impersonate Chiang Kai-shek by telegram"
+      }
+    ],
+    "date": "1935-03-30",
+    "endDate": "1935-03-31",
+    "location": {
+      "lng": 106.5919,
+      "lat": 27.3853,
+      "place": {
+        "zh": "贵州金沙沙土（今沙土镇）",
+        "en": "Shatu, Jinsha, Guizhou (today Shatu town)"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "重要会议",
+    "summary": {
+      "zh": "沙土会议上，军委二局建议冒充蒋介石电令周浑元、吴奇伟西开，假电生效，红军赢得南渡乌江的时间。",
+      "en": "At Shatu the CMC’s Second Bureau proposed forging a telegram in Chiang Kai-shek’s name to send Zhou Hunyuan and Wu Qiwei west; the ruse worked and bought time for the Wu River crossing."
+    },
+    "description": {
+      "zh": "1935 年 3 月 29 日，党中央和中革军委进抵金沙沙土，在沙土街胡家大院设渡江指挥所。30 日，军委二局侦悉周浑元、吴奇伟两纵队主力正南下，先头已抵泮水，有截击渡江部队之势；若其赶到乌江渡口，红军将陷于背水作战。沙土会议上，毛泽东、周恩来、王稼祥、朱德等判断敌主力南下可能性极大，采纳军委二局局长曾希圣的建议：利用已掌握的国民党军密码与电文格式，揣摩蒋介石的语气用词，冒充蒋介石电令周浑元、吴奇伟「星夜并程，限明日抵达泮水、新场，以力阻共军经黔西西进」。假电发出后，周、吴两部果然遵令西去，31 日抵打鼓新场（今金沙县城）地区，距红军渡江点约有一日之程。31 日 2 时 30 分，中革军委下达渡江命令，红军主力得以由江口、大塘、梯子岩渡过乌江。此事长期保密，档案与当事人回忆至 2016 年前后才逐步公开。本坐标为沙土镇代表点。",
+      "en": "On 29 March 1935 the Party Centre and the CMC reached Shatu in Jinsha and set up the crossing command post in the Hu family compound on Shatu street. On 30 March the CMC’s Second Bureau learned that the main forces of Zhou Hunyuan’s and Wu Qiwei’s columns were moving south, with their leading elements already at Panshui, and threatened to strike the crossing troops; should they reach the Wu River ferries, the Red Army would be fighting with its back to the water. At the Shatu meeting Mao Zedong, Zhou Enlai, Wang Jiaxiang, and Zhu De judged such a southward move highly likely and adopted the proposal of Zeng Xisheng, head of the Second Bureau: using the KMT codes and message formats already in hand and imitating Chiang’s wording, to send a forged order in Chiang’s name directing Zhou Hunyuan and Wu Qiwei to «march night and day and reach Panshui and Xinchang tomorrow to block the Communists’ westward move through Qianxi». The forged telegram worked: both columns moved west as ordered and on 31 March reached the Daguxinchang (today Jinsha county town) area, about a day’s march from the Red Army’s crossing point. At 02:30 on 31 March the CMC issued the crossing order, and the main force crossed the Wu River at Jiangkou, Datang, and Tiziyan. The affair remained secret for decades; the archives and participants’ recollections were only gradually made public around 2016. The coordinate is a representative point for Shatu town."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《长征中的科技力量｜他给敌人发了一封「假电」，红军过了乌江》",
+        "author": "光明网",
+        "year": 2026,
+        "note": "用于核对军委二局侦获周浑元、吴奇伟两部主力南下、先头抵泮水与假电内容",
+        "url": "https://topics.gmw.cn/2026-10/30/content_39077389.htm"
+      },
+      {
+        "title": "《四渡赤水与保密工作》",
+        "author": "国家保密局",
+        "year": 2017,
+        "note": "用于核对 3 月 30 日晚假电调敌、毛泽东周恩来当即同意",
+        "url": "https://www.gjbmj.gov.cn/n1/2017/0228/c409093-29114003.html"
+      },
+      {
+        "title": "《听风奇兵》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对假电将周浑元、吴奇伟调往泮水、新场、三重堰方向",
+        "url": "http://dangshi.people.com.cn/n1/2016/1021/c85037-28796996.html"
+      },
+      {
+        "title": "《南渡乌江：毛泽东四渡赤水「神来之笔」的点睛之笔》",
+        "author": "雷光旭（《党史博采》）",
+        "year": 2026,
+        "note": "用于核对沙土会议参加者、胡家大院渡江指挥所与 31 日 2 时 30 分渡江命令",
+        "url": "https://news.qq.com/rain/a/20260325A03JEM00"
+      }
+    ],
+    "relatedIds": [
+      "yaxi-bailakan-breakthrough-1935-03",
+      "south-wujiang-1935-03",
+      "wujiang-rear-guard-1935-03",
+      "kmt-central-west-pursuit-1935-03",
+      "mazongling-feint-1935-03"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "wujiang-rear-guard-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "红五军团苦茶园、安底阻敌",
+      "en": "Fifth Army Corps delays the KMT at Kuchayuan and Andi"
+    },
+    "date": "1935-03-31",
+    "endDate": "1935-04-01",
+    "location": {
+      "lng": 106.428,
+      "lat": 27.401,
+      "place": {
+        "zh": "贵州金沙安底、苦茶园一带",
+        "en": "Andi and Kuchayuan, Jinsha, Guizhou"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "红五军团在苦茶园、安底、沙土一线节节抗击周浑元、吴奇伟、王家烈各部，掩护主力南渡乌江，四月一日渡江完毕。",
+      "en": "The Fifth Army Corps fought a delaying action at Kuchayuan, Andi, and Shatu against Zhou Hunyuan, Wu Qiwei, and Wang Jialie, covering the main force’s crossing of the Wu River, and crossed on 1 April."
+    },
+    "description": {
+      "zh": "1935 年 3 月 30 日，中革军委电令红五军团在苦茶园及其附近构筑野战工事，31 日顽强扼阻可能南进之敌，并派游击部队分向泮水、西安寨、马蹄石方向侦察、迟滞敌军，严密戒备两翼，防敌迂回；如敌猛烈压迫，则节节抗击，最后扼守大南头（今岚头）、狗场（今沙土中心）、沙土地段，掩护主力渡河。31 日，红五军团军团部及直属队在苦茶园与经此西去「防匪西窜」的周浑元部别动队一部遭遇，接战不久该敌即径直西去，应是「假电」生效。同日 2 时 30 分中革军委下达渡江命令：红一军团限 8 时前渡完，红三军团于江口、大塘、梯子岩浮桥 14 时前渡完，军委纵队 10 时渡完，红五军团为后卫。4 月 1 日 11 时，红五军团过江完毕，中央红军主力全部南渡乌江。本坐标为安底代表点。",
+      "en": "On 30 March 1935 the CMC ordered the Fifth Army Corps to build field works at Kuchayuan and thereabouts, to hold off any southward advance on 31 March, to send guerrillas toward Panshui, Xi’anzhai, and Matishi to reconnoitre and delay the enemy, to guard both flanks against envelopment, and, if pressed hard, to fight a step-by-step delaying action and finally hold Danantou (today Lantou), Gaochang (today central Shatu), and Shatu to cover the main force’s crossing. On 31 March the corps headquarters and its direct units met a detachment of Zhou Hunyuan’s troops near Kuchayuan on its way west to «prevent the Communists from fleeing west»; after a brief exchange the enemy went straight on west, evidently because the forged telegram had worked. At 02:30 the same day the CMC issued the crossing order: the First Army Corps to finish by 08:00, the Third Army Corps to cross by the pontoon bridges at Jiangkou, Datang, and Tiziyan by 14:00, the CMC column by 10:00, with the Fifth Army Corps as rear guard. At 11:00 on 1 April the Fifth Army Corps finished crossing and the main force of the Central Red Army was wholly south of the Wu River. The coordinate is a representative point for Andi."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《南渡乌江：毛泽东四渡赤水「神来之笔」的点睛之笔》",
+        "author": "雷光旭（《党史博采》）",
+        "year": 2026,
+        "note": "用于核对红五军团苦茶园筑工、31 日与周浑元部别动队遭遇、各军团渡江时限与 4 月 1 日 11 时过江",
+        "url": "https://news.qq.com/rain/a/20260325A03JEM00"
+      },
+      {
+        "title": "《老木孔战斗：抓住绝境求生的战机》",
+        "author": "人民网·党史频道",
+        "year": 2026,
+        "note": "用于核对 3 月 30 日中革军委令红九军团佯动、主力渡江的部署与红五军团阻敌背景",
+        "url": "https://cpc.people.com.cn/n1/2026/1026/c443712-40821412.html"
+      },
+      {
+        "title": "《四渡赤水：三万红军与四十万敌军的生死较量》",
+        "author": "吴义国（人民网·党史频道）",
+        "year": 2016,
+        "note": "用于核对 31 日经江口、大塘、梯子岩南渡乌江",
+        "url": "http://dangshi.people.com.cn/n1/2016/0516/c85037-28352680-8.html"
+      }
+    ],
+    "relatedIds": [
+      "south-wujiang-1935-03",
+      "shatu-meeting-fake-telegram-1935-03",
+      "laomukong-1935-04",
+      "mazongling-feint-1935-03"
+    ],
+    "importance": 1,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "qian-zhuangfei-death-1935-04",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "钱壮飞牺牲",
+      "en": "Death of Qian Zhuangfei"
+    },
+    "date": "1935-04-01",
+    "location": {
+      "lng": 106.56,
+      "lat": 27.26,
+      "place": {
+        "zh": "贵州金沙后山乡梯子岩渡口附近（堰田岩）",
+        "en": "Near Tiziyan ferry, Houshan, Jinsha, Guizhou (Yantianyan)"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "牺牲",
+    "summary": {
+      "zh": "中央红军南渡乌江后，军委二局副局长钱壮飞掉队，在金沙后山乡梯子岩附近被当地土顽杀害。",
+      "en": "After the Central Red Army crossed the Wu River southward, Qian Zhuangfei, deputy head of the CMC Second Bureau, was left behind and killed by local militia near Tiziyan in Houshan, Jinsha."
+    },
+    "description": {
+      "zh": "1935 年 3 月底中央红军南渡乌江：3 月 31 日红一军团由大塘、红三军团由江口、中央纵队由梯子岩先后渡江。主力进至息烽流长一带时，发现军委二局副局长钱壮飞（遵义会议后任红军总政治部副秘书长，未到职）掉队失踪，当即派部队回寻未果。经中央党史研究室与国家安全部多方调查考证确认：钱壮飞于 1935 年 4 月 1 日在金沙县后山乡梯子岩渡口附近的堰田岩，被当地土顽分子聂丛山推下三十余米深崖并砸死，年仅 40 岁。此前曾有「在乌江南岸息烽境内牺牲」一说，现已由「金沙说」取代。钱壮飞与李克农、胡底并称「龙潭三杰」，长期打入国民党特务机关核心，为保卫党中央作出过关键贡献；其牺牲地点与时间以中央党史研究室、国家安全部的研究结论为准。本坐标为梯子岩渡口代表点。",
+      "en": "At the end of March 1935 the Central Red Army crossed the Wu River southward: on 31 March the First Army Corps crossed at Datang, the Third Army Corps at Jiangkou, and the CMC column at Tiziyan. When the main force reached the Liuchang area of Xifeng, it was found that Qian Zhuangfei, deputy head of the CMC Second Bureau (appointed deputy secretary-general of the Red Army’s General Political Department after the Zunyi conference but never taking up the post), had been left behind and was missing; troops were sent back to search without result. Investigations by the Party History Research Centre and the Ministry of State Security established that on 1 April 1935 Qian was pushed down a cliff more than thirty metres deep at Yantianyan near the Tiziyan ferry in Houshan township, Jinsha county, and killed with rocks by the local militia leader Nie Congshan; he was forty. An earlier account placed his death south of the Wu River in Xifeng, but the Jinsha account now prevails. Qian, Li Kenong, and Hu Di were known as the «Three Heroes of Longtan»; he had long operated inside the core of the KMT secret service and played a key role in protecting the Party Centre. The place and date of death follow the conclusions of the Party History Research Centre and the Ministry of State Security. The coordinate is a representative point for the Tiziyan ferry."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《冒死保护党中央，长征中神秘消失，他的「失踪之谜」真相大白》",
+        "author": "北京日报",
+        "year": 2022,
+        "note": "用于核对 1935 年 4 月 1 日在金沙县梯子岩渡口附近堰田岩被聂丛山杀害的结论",
+        "url": "https://news.bjd.com.cn/2022/07/04/10112639.shtml"
+      },
+      {
+        "title": "《钱壮飞：我军谍报史上的红色传奇》",
+        "author": "新华网",
+        "year": 2017,
+        "note": "用于核对在后山乡梯子岩口被推入岩底遇害的经过",
+        "url": "http://news.xinhuanet.com/politics/2017-07/11/c_1121302062.htm"
+      },
+      {
+        "title": "《探寻钱壮飞烈士牺牲真相》",
+        "author": "浙江省保密局",
+        "year": 2021,
+        "note": "用于核对 3 月 31 日各军团渡江与钱壮飞掉队失踪、党中央事后确认牺牲",
+        "url": "https://web.archive.org/web/20250325214015/https:/www.zjbm.gov.cn/art/2021/6/9/art_1229537167_58516108.html"
+      }
+    ],
+    "relatedIds": [
+      "south-wujiang-1935-03",
+      "wujiang-rear-guard-1935-03"
+    ],
+    "importance": 2,
     "extensions": {
       "locationPrecision": "approx"
     }
@@ -7899,7 +8823,9 @@
       "xuanwei-occupy-1935-04",
       "huize-1935-05",
       "beipanjiang-1935-04",
-      "kunming-feint-1935-04"
+      "kunming-feint-1935-04",
+      "kmt-guiyang-command-1935-03",
+      "shatu-meeting-fake-telegram-1935-03"
     ],
     "endDate": "1935-04-09",
     "importance": 1,
@@ -7966,7 +8892,8 @@
       "piaoerjing-1935-04",
       "south-wujiang-1935-03",
       "guiyang-feint-1935-04",
-      "xuanwei-occupy-1935-04"
+      "xuanwei-occupy-1935-04",
+      "wujiang-rear-guard-1935-03"
     ],
     "importance": 1,
     "extensions": {
@@ -18994,7 +19921,10 @@
       "sidu-chishui-1935-03",
       "gouba-meeting-1935-03",
       "south-wujiang-1935-03",
-      "laomukong-1935-04"
+      "laomukong-1935-04",
+      "yaxi-bailakan-breakthrough-1935-03",
+      "kmt-guiyang-command-1935-03",
+      "changgan-fengxiang-attempt-1935-03"
     ],
     "importance": 2,
     "extensions": {
@@ -19950,7 +20880,8 @@
       "zunyi-campaign-1935-02",
       "honghuagang-1935-02",
       "laoyashan-1935-02",
-      "zhongzhuangpu-1935-02"
+      "zhongzhuangpu-1935-02",
+      "kmt-chongqing-command-1935-03"
     ],
     "importance": 2
   },
