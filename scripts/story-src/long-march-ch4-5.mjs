@@ -91,6 +91,15 @@ export const ch4 = {
       ],
     },
     {
+      id: 'c4s7b',
+      atlasTime: '1935-03-03',
+      lines: [
+        { t: '四川王刘湘，既怕红军入川，也怕蒋介石的中央军进来。', bind: 'kmt-red4-blockade-1935-05' },
+        { t: '所以他一边派郭勋祺追击，一边留着自己的家底。', bind: 'kmt-chuan-tucheng-1935-01' },
+        { t: '国民党军几十万人，各有各的算盘。', date: '1935-03-03' },
+      ],
+    },
+    {
       id: 'c4s8',
       atlasTime: '1935-03-10',
       lines: [
