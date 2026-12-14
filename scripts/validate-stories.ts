@@ -53,6 +53,12 @@ for (const atlasId of atlasIds) {
       }
 
       for (const chapter of story.chapters) {
+        if (chapter.music?.src) {
+          const musicPath = path.join(root, atlasId, chapter.music.src);
+          if (!fs.existsSync(musicPath)) {
+            throw new Error(`章 ${chapter.id} 缺少背景音乐 ${chapter.music.src}`);
+          }
+        }
         for (const segment of chapter.segments) {
           for (const eventId of segment.eventIds) {
             if (!dataset.eventsById.has(eventId)) {
@@ -85,11 +91,12 @@ for (const atlasId of atlasIds) {
           const timing = JSON.parse(fs.readFileSync(timingPath, 'utf8')) as {
             cues?: Array<{ text?: string }>;
           };
-          const joinedCues = (timing.cues ?? [])
-            .map((cue) => cue.text ?? '')
-            .join('')
-            .replace(/\s+/g, '');
-          const narration = segment.text.zh.replace(/\s+/g, '');
+          const cleanNarration = (value: string) =>
+            value.replace(/\s+/g, '').replace(/[“”‘’"'「」『』]/g, '');
+          const joinedCues = cleanNarration(
+            (timing.cues ?? []).map((cue) => cue.text ?? '').join(''),
+          );
+          const narration = cleanNarration(segment.text.zh);
           if (joinedCues && joinedCues !== narration) {
             throw new Error(
               `段 ${segment.id} 的旁白文本与 ${path.relative(root, timingPath)} 不一致：` +
