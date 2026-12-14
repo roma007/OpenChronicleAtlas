@@ -21,6 +21,7 @@ import { ch4, ch5 } from './story-src/long-march-ch4-5.mjs';
 import { ch6, ch7, ch8, ch9 } from './story-src/long-march-ch6-9.mjs';
 import { ch9b } from './story-src/long-march-ch9b.mjs';
 import { ch10, ch11, ch12, ch13 } from './story-src/long-march-ch10-13.mjs';
+import { ch14 } from './story-src/long-march-ch14.mjs';
 
 const root = process.cwd();
 const atlasDir = path.join(root, 'data/atlases/long-march');
@@ -28,7 +29,7 @@ const events = JSON.parse(fs.readFileSync(path.join(atlasDir, 'events/events.jso
 const eventsById = new Map(events.map((e) => [e.id, e]));
 const manifest = JSON.parse(fs.readFileSync(path.join(atlasDir, 'manifest.json'), 'utf8'));
 
-const chapters = [ch0, ch1, ch2, ch3, ch4, ch5, ch6, ch7, ch8, ch9b, ch9, ch10, ch11, ch12, ch13];
+const chapters = [ch0, ch1, ch2, ch3, ch4, ch5, ch6, ch7, ch8, ch9b, ch9, ch10, ch11, ch12, ch13, ch14];
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
