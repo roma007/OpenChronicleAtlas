@@ -4,11 +4,11 @@ import { getStorySegmentAccess, resolveMediaPath } from '../story-access.js';
 
 describe('story access', () => {
   it('读取长征故事段并保留音频路径', () => {
-    const access = getStorySegmentAccess('long-march', 's01a');
+    const access = getStorySegmentAccess('long-march', 'c1s1');
     expect(access).toMatchObject({
       atlasId: 'long-march',
-      segmentId: 's01a',
-      audio: 'audio/s01a-yunjian.m4a',
+      segmentId: 'c1s1',
+      audio: 'audio/c1s1-yunjian.m4a',
       requiredFeature: 'voice',
     });
   });
@@ -22,8 +22,8 @@ describe('story access', () => {
   });
 
   it('签名链接包含有效期和签名', () => {
-    const url = createMediaUrl('long-march', 'audio/s01a-yunjian.m4a');
-    expect(url).toContain('/media/long-march/audio/s01a-yunjian.m4a');
+    const url = createMediaUrl('long-march', 'audio/c1s1-yunjian.m4a');
+    expect(url).toContain('/media/long-march/audio/c1s1-yunjian.m4a');
     expect(url).toContain('expires=');
     expect(url).toContain('sig=');
   });

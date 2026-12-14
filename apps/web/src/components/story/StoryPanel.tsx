@@ -122,6 +122,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
 
   const current = flat[index];
   const currentRef = useRef<FlatStorySegment | undefined>(current);
+  const musicRef = useRef<HTMLAudioElement>(null);
   currentRef.current = current;
 
   // 故事加载时一次性取回全部 timing.json：既校准全片时长，也缓存字幕时间戳，
@@ -345,6 +346,48 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     if (audioRef.current) audioRef.current.playbackRate = speed;
   }, [speed]);
 
+  // 章节背景音乐：按章换曲，跟随讲解播放/暂停，音量压得很低，只做底垫。
+  useEffect(() => {
+    const music = musicRef.current;
+    if (!music) return;
+    const config = current?.chapter.music;
+    if (!config?.src) {
+      music.pause();
+      music.removeAttribute('src');
+      music.load();
+      return;
+    }
+    if (!music.src.endsWith(config.src)) {
+      music.src = dataUrl(`${atlasId}/${config.src}`);
+      music.load();
+    }
+    const target = config.volume ?? 0.12;
+    if (!playing) {
+      music.pause();
+      return;
+    }
+    // 章节切换时淡入，避免硬切；暂停/继续不重复淡入。
+    const fadeMs = config.fadeMs ?? 1500;
+    music.volume = 0;
+    const startedAt = performance.now();
+    const timer = window.setInterval(() => {
+      const ratio = Math.min(1, (performance.now() - startedAt) / Math.max(1, fadeMs));
+      music.volume = target * ratio;
+      if (ratio >= 1) window.clearInterval(timer);
+    }, 50);
+    void music.play().catch(() => undefined);
+    return () => {
+      window.clearInterval(timer);
+      music.volume = target;
+    };
+  }, [
+    atlasId,
+    current?.chapter.id,
+    current?.chapter.music?.src,
+    current?.chapter.music?.volume,
+    playing,
+  ]);
+
   // 缓存里没有该段时间戳时补取一次（预取失败或缓存尚未到位的兜底）
   useEffect(() => {
     const segment = currentRef.current?.segment;
@@ -406,6 +449,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   useEffect(
     () => () => {
       audioRef.current?.pause();
+      musicRef.current?.pause();
       if (advanceTimerRef.current !== undefined) {
         window.clearTimeout(advanceTimerRef.current);
       }
@@ -627,6 +671,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
         onPause={() => setPlaying(false)}
         onError={() => setPlaying(false)}
       />
+      <audio ref={musicRef} loop preload="auto" aria-hidden />
 
       <div className="mt-0.5 flex shrink-0 items-center gap-3">
         <button
@@ -639,6 +684,11 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
             {playing ? '❚❚' : '▶'}
           </span>
         </button>
+        {current?.segment.preview && membershipEnabled ? (
+          <span className="rounded-full bg-cinnabar/10 px-2 py-0.5 text-[10px] text-cinnabar">
+            {t('story.preview')}
+          </span>
+        ) : null}
         <div className="hidden shrink-0 items-center gap-1 sm:flex">
           <button
             type="button"

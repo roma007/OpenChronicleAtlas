@@ -1,3 +1,30 @@
+## 2026-12-14 · 长征语音重做：15 章纪录片式讲解（50 分钟）
+
+### Added
+- 讲解重做为 **15 章 / 113 段 / 49.4 分钟**，覆盖：党中央决策链（通道—黎平—猴场—遵义—扎西—苟坝—会理—两河口—沙窝—毛儿盖—巴西—俄界—榜罗镇—瓦窑堡）、
+  中央红军各军团、红二十五军（独立成章）、红二十六/二十七军与陕北（序章：照金—南梁—劳山—榆林桥）、红二/六军团（红二方面军）、红四方面军、西路军；
+  国民党中央军与湘、桂、黔、川、滇、陕、甘宁青、东北军、晋绥军等各路军的部署与决策。
+- 新增分章脚本源 `scripts/story-src/long-march-ch*.mjs` 与生成器 `scripts/build-long-march-story.mjs`：
+  一句一行，按 `.timing.json` 字符位置生成 `camera.cues`，事件、日期、地图时钟同拍。
+- 新增 15 条原创背景音床 `audio/music/lm-00…13.m4a`（`score.py` 合成，无版权风险，AAC 48k 单声道，播放音量 0.22，2 秒淡入）。
+- 3 段免费试听：`c2s7` 陈树湘、`c6s5` 泸定桥、`c8s3` 草地。
+- 播放器支持章节音乐：Web/桌面端 `<audio loop>` 按章切换，移动端 `expo-audio` 第二路播放器。
+
+### Changed
+- 旧 9 章 96 段全部重写、重录（新 id `c1s1…c13s5`），旧音频与时间戳一并删除；
+  旁白、字幕、镜头 cue、路线动画由同一批脚本生成。
+- `scripts/audit-story-alignment.ts`：没有 `routeAnimation` 的段也用最近的 `camera.cue.date` 作为地图时钟；
+  日期差只核对「本句镜头正在看的事件」，`bind` 进来的地名引用不参与。
+- `scripts/validate-stories.ts`：新增硬校验「旁白文本 == 时间戳 cue 拼接」（忽略引号差异）与「章节音乐文件必须存在」。
+- `services/atlas-api` 的故事访问测试改用新段 id。
+
+### Data
+- `dataVersion` `2026-12-14-44e260d79497`；long-march 386 事件 / 227 路线段 / 15 章 113 段。
+- 涉及 `packages/shared`、`apps/web`、`apps/mobile`，版本升 `1.0.356`。
+- 对齐审计：0 未绑定地名、0 日期差、0 出框/压栏；114 段语音全部为 Edge TTS `zh-CN-YunjianNeural`，统一 loudnorm 到 -19 LUFS / 44.1kHz。
+- 方案：`docs/plans/2026-12-14-长征纪录片级讲解重做-plan.md`；
+  审听记录：`docs/research/2026-12-14-长征语音重做与多角色审听.md`。
+
 ## 2026-12-14 · 长征：重录 s12a 旁白，并把「语音同步」变成硬校验
 
 ### Changed

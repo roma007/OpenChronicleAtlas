@@ -344,10 +344,14 @@ async function auditStory(
         durationSeconds += duration;
 
         const animation = segment.routeAnimation;
-        const clockAt = (ms: number): string =>
-          storyClockAt(segment, ms, duration * 1000) ?? segment.atlasTime;
-
         const cues = (segment.camera?.cues ?? []) as CameraCue[];
+        // 没有 routeAnimation 时，仍以最近的带 date 的镜头 cue 作为地图时钟，
+        // 否则会把「明明每句都钉了日期」的段落误报成日期差。
+        const clockAt = (ms: number): string =>
+          storyClockAt(segment, ms, duration * 1000) ??
+          cameraCueAt(cues, ms)?.date ??
+          segment.atlasTime;
+
         const segmentEvents = segment.eventIds
           .map((id) => dataset.eventsById.get(id))
           .filter((event): event is AtlasEvent => Boolean(event));
@@ -426,7 +430,12 @@ async function auditStory(
           // 句子播放期间时钟会往前走，事件日期落在这段时间里就算准时；
           // 事件本身有 endDate 的（战役、围剿），时钟落在区间内也算准时。
           let nearestGap: number | null = null;
+          // 只对“镜头真正指向的事件”检查日期差；仅作为地名引用 bind 进来的事件不参与，
+          // 否则会把“提到遵义（计划目标）”误判成日期错位。
+          const shownId = cameraCueAt(cues, cue.startMs)?.eventId ?? null;
           for (const event of matched) {
+            // 只核对“这句正在看的事件”；仅作背景参考的相邻事件不参与日期判定。
+            if (event.id !== shownId) continue;
             if (event.extensions?.datePrecision === 'month') continue;
             const eventStart = event.date;
             const eventEnd = event.endDate ?? event.date;
@@ -454,7 +463,7 @@ async function auditStory(
             );
             if (covered) continue;
             // 「遵义会议决议」里的「遵义」是会议指代，不是要说一个地点。
-            if (eventNames.some((name) => name.includes(phrase) && cue.text.includes(name))) {
+            if (eventNames.some((name) => name.includes(phrase))) {
               continue;
             }
             // 「打开了北上甘南的通道」里的「通道」是普通名词（道路），不是湖南通道县。

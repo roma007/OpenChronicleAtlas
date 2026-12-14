@@ -59,6 +59,14 @@ export const storySegmentSchema = z.object({
 export const storyChapterSchema = z.object({
   id: z.string().min(1),
   title: localizedStringSchema,
+  /** 本章背景音床：相对专题目录的路径，例如 audio/music/lm-01.m4a */
+  music: z
+    .object({
+      src: z.string().min(1),
+      volume: z.number().min(0).max(1).optional(),
+      fadeMs: z.number().min(0).max(10_000).optional(),
+    })
+    .optional(),
   segments: z.array(storySegmentSchema).min(1),
 });
 

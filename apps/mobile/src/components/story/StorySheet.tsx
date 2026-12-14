@@ -153,6 +153,7 @@ export function StorySheet({
   const [chapterOpen, setChapterOpen] = useState(false);
   const [speedOpen, setSpeedOpen] = useState(false);
   const [audioUri, setAudioUri] = useState<string | null>(null);
+  const [musicUri, setMusicUri] = useState<string | null>(null);
   const [paywallOpen, setPaywallOpen] = useState(false);
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
@@ -210,6 +211,23 @@ export function StorySheet({
   );
   const status = useAudioPlayerStatus(player);
 
+  // 章节背景音乐：按章换曲，跟随讲解播放/暂停，音量低于旁白。
+  useEffect(() => {
+    const src = current?.chapter.music?.src;
+    setMusicUri(src ? dataUrl(`${atlasId}/${src}`) : null);
+  }, [atlasId, current?.chapter.id, current?.chapter.music?.src]);
+
+  const musicPlayer = useAudioPlayer(
+    musicUri ? { uri: musicUri } : undefined,
+    { updateInterval: 1000 },
+  );
+  const musicStatus = useAudioPlayerStatus(musicPlayer);
+
+  useEffect(() => {
+    musicPlayer.loop = true;
+    musicPlayer.volume = current?.chapter.music?.volume ?? 0.12;
+  }, [musicPlayer, current?.chapter.music?.volume]);
+
   // expo-audio 换源后的一两帧里仍会返回上一段播放器的状态（status.id 属于旧实例）。
   // 若直接使用，旧的 didJustFinish 会把新段瞬间跳过去（真机表现为「一闪而过、没有声音」）。
   // 这里只信任 id 与当前播放器一致的状态。
@@ -219,6 +237,15 @@ export function StorySheet({
   const duration = statusLive ? status.duration : 0;
   const currentTime = statusLive ? status.currentTime : 0;
   const didJustFinish = statusLive && status.didJustFinish;
+
+  useEffect(() => {
+    if (!isPlaying) {
+      musicPlayer.pause();
+      return;
+    }
+    if (musicStatus.isLoaded) musicPlayer.play();
+  }, [isPlaying, musicPlayer, musicStatus.isLoaded]);
+
 
   const cueIndexRef = useRef(-1);
   const pendingSeekRef = useRef<number | null>(null);
@@ -709,6 +736,11 @@ export function StorySheet({
         >
           <Text style={styles.playIcon}>{isPlaying ? '❚❚' : '▶'}</Text>
         </AnimatedPressable>
+        {current?.segment.preview && membershipEnabled ? (
+          <View style={styles.previewBadge}>
+            <Text style={styles.previewBadgeText}>{t('story.preview')}</Text>
+          </View>
+        ) : null}
 
         <View style={styles.stepGroup}>
           <AnimatedPressable
@@ -889,6 +921,18 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
+  previewBadge: {
+    marginLeft: 8,
+    paddingHorizontal: 8,
+    paddingVertical: 3,
+    borderRadius: 999,
+    backgroundColor: 'rgba(181, 74, 58, 0.1)',
+  },
+  previewBadgeText: {
+    fontSize: 10,
+    color: '#b54a3a',
+  },
+
   stepDisabled: { opacity: 0.35 },
   stepText: { fontSize: 15, color: colors.inkSoft, lineHeight: 18 },
   progressBlock: { flex: 1 },

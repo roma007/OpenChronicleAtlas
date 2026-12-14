@@ -170,6 +170,16 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
 - 隐式标识：m4a 元数据 `comment` 写入 `TC260:AIGC`；
 - 正式发布前：替换为可商用 TTS 或已授权真人配音，并在本文件登记工具、授权与生成日期。
 
+## 背景音乐（原创合成）
+
+长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：
+
+- 全部为正弦波、噪声与包络合成，**不采样任何第三方曲库**，无版权风险；
+- 生成参数（2026-12-14）：时长＝各章旁白总时长 + 2s，调性按章轮换 D/C/E/G 小调，
+  AAC 48kbps 单声道，音量在播放器中压到 0.12；
+- 文件：`data/atlases/long-march/audio/music/lm-00.m4a` … `lm-13.m4a`；
+- 可复现：`python3 scripts/promo/docu/score.py <时长秒> out.wav --key <d|c|e|g>`。
+
 ## 许可变更
 
 | 时间 | 项目自有数据 | 说明 |
