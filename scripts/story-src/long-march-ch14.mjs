@@ -5,6 +5,15 @@ export const ch14 = {
   music: 'audio/music/lm-14.m4a',
   segments: [
     {
+      id: 'c14s0',
+      atlasTime: '1935-02-17',
+      lines: [
+        { t: '一九三五年一月二十八日，红二十四师在赣县牛岭进攻粤军，遭到重挫。', event: 'niuling-battle-1935-01' },
+        { t: '二月，中央分局决定分九路突围。', event: 'nine-routes-decision-1935-02' },
+        { t: '三月，天门嶂血战，突围的队伍被打散。', event: 'tianmenzhang-battle-1935-03' },
+      ],
+    },
+    {
       id: 'c14s1',
       atlasTime: '1935-02-24',
       lines: [
@@ -13,6 +22,25 @@ export const ch14 = {
         { t: '三月，刘伯坚在信丰负伤被俘，在大余就义。', event: 'liu-bojian-executed-1935-03' },
         { t: '陈毅带着剩下的队伍，在赣粤边的梅岭一带坚持。他写下“此去泉台招旧部，旌旗十万斩阎罗”。', date: '1936-12-01', bind: 'soviet-central-bureau-1934-10' },
         { t: '他们没有走两万五千里，但他们也没有放下枪。', date: '1937-04-30' },
+      ],
+    },
+    {
+      id: 'c14s2',
+      atlasTime: '1935-03-31',
+      lines: [
+        { t: '三月三十一日，陈潭秋、谭震林突围到永定。', event: 'chen-tanqiu-minxi-1935-03' },
+        { t: '四月一日，各路余部在油山会师。', event: 'youshan-linkup-1935-04' },
+        { t: '四月十二日，赤寨会议成立闽西南军政委员会；十五日，长岭会议确定分散游击。', event: 'chizhai-meeting-1935-04' },
+        { t: '从大部队作战，转到山里打游击。', date: '1935-04-16', event: 'changling-meeting-1935-04' },
+      ],
+    },
+    {
+      id: 'c14s3',
+      atlasTime: '1935-05-02',
+      lines: [
+        { t: '一九三五年五月，中央军区参谋长龚楚在湘南叛变，被国民党任为“剿共游击司令”。', event: 'gongchu-defection-1935-05' },
+        { t: '十月十三日，他带人化装成红军游击队回到北山，诱使北山游击队到龙狮石，制造了北山事件。', event: 'beishan-incident-1935-10' },
+        { t: '陈毅因为警惕，没有中计。南方的火种，继续在山里烧着。', date: '1935-10-14', bind: 'beishan-incident-1935-10' },
       ],
     },
   ],

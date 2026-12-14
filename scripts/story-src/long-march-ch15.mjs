@@ -1,0 +1,44 @@
+// 偏师：红七军团与红十军团
+export const ch15 = {
+  id: 'c15',
+  title: { zh: '附录 偏师：红七军团与红十军团', en: 'Appendix: The 7th and 10th Army Corps' },
+  music: 'audio/music/lm-15.m4a',
+  segments: [
+    {
+      id: 'c15s1',
+      atlasTime: '1934-07-07',
+      lines: [
+        { t: '一九三四年七月，红七军团从瑞金出发，组成北上抗日先遣队，向闽浙皖赣挺进。', event: 'red-7-departure-1934-07' },
+        { t: '他们的任务，一是宣传抗日，二是把国民党军的注意力引向东南，为主力转移争取时间。', date: '1934-08-01', event: 'red-7-advance-order-1934-07' },
+      ],
+    },
+    {
+      id: 'c15s2',
+      atlasTime: '1934-07-21',
+      lines: [
+        { t: '七月二十一日，红七军团攻占福建大田县城。', event: 'datian-1934-07' },
+        { t: '八月七日，他们进攻福州，没有打下，反而暴露了先遣队兵力有限。', event: 'fuzhou-1934-08' },
+        { t: '八月十四日，攻克罗源；八月底，又打下浙江庆元。一支六千人的队伍，在闽浙边来回穿插。', event: 'red-7-luoyuan-1934-08' },
+        { t: '蒋介石仍然调兵追击，先遣队的处境更艰难了。', date: '1934-09-01', event: 'qingyuan-1934-08' },
+      ],
+    },
+    {
+      id: 'c15s3',
+      atlasTime: '1934-10-28',
+      lines: [
+        { t: '十月，红七军团在皖赣边被优势敌军包围，苦战突围。', event: 'wangan-1934-10' },
+        { t: '十一月四日，他们到达德兴重溪，与红十军会师。', event: 'red-7-chongxi-1934-11' },
+      ],
+    },
+    {
+      id: 'c15s4',
+      atlasTime: '1934-11-18',
+      lines: [
+        { t: '十一月十八日，红七军团与红十军合编为红十军团。', event: 'red-10-established-1934-11' },
+        { t: '十二月，谭家桥一战失利，寻淮洲牺牲。', event: 'tanqiao-battle-1934-12' },
+        { t: '第二年一月，怀玉山被围，方志敏被俘，八月在南昌就义。', event: 'huaiyushan-1935-01' },
+        { t: '这支偏师几乎全军覆没，却把敌人的视线，牢牢牵在东南方向。', date: '1935-08-06', event: 'fang-zhimin-executed-1935-08' },
+      ],
+    },
+  ],
+};
