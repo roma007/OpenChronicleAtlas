@@ -194,40 +194,6 @@
           "pauseAfterMs": 700
         },
         {
-          "id": "c1s3b",
-          "eventIds": [
-            "red-10-established-1934-11",
-            "tanqiao-battle-1934-12",
-            "huaiyushan-1935-01"
-          ],
-          "atlasTime": "1934-11-18",
-          "audio": "audio/c1s3b-yunjian.m4a",
-          "text": {
-            "zh": "十一月，红七军团与红十军在德兴重溪合编为红十军团。十二月，谭家桥一战失利，寻淮洲牺牲；第二年一月，怀玉山被围，方志敏被俘，八月在南昌就义。这支偏师几乎全军覆没，却把敌人的视线，牢牢牵在东南方向。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "red-10-established-1934-11",
-                "date": "1934-11-18"
-              },
-              {
-                "atMs": 6596,
-                "eventId": "tanqiao-battle-1934-12",
-                "date": "1934-12-14"
-              },
-              {
-                "atMs": 16776,
-                "eventId": "huaiyushan-1935-01",
-                "date": "1935-01-29"
-              }
-            ]
-          },
-          "pauseAfterMs": 700
-        },
-        {
           "id": "c1s4",
           "eventIds": [
             "red6-breakout-1934-08",
@@ -266,14 +232,12 @@
         {
           "id": "c1s5",
           "eventIds": [
-            "red-8-army-corps-1934-09",
-            "luotang-negotiation-1934-10",
-            "kmt-first-blockade-1934-10"
+            "red-8-army-corps-1934-09"
           ],
           "atlasTime": "1934-09-21",
           "audio": "audio/c1s5-yunjian.m4a",
           "text": {
-            "zh": "为了突围，红军也在悄悄准备。一九三四年九月二十一日，中革军委在兴国古龙冈，把红二十一师和红二十三师合编为红八军团。十月，红军与广东军阀陈济棠的代表在罗塘谈判，达成借道协议。后来红军能较快通过第一道封锁线，与这次秘密谈判分不开。"
+            "zh": "为了突围，红军也在悄悄准备。一九三四年九月二十一日，中革军委在兴国古龙冈，把红二十一师和红二十三师合编为红八军团。"
           },
           "camera": {
             "mode": "event",
@@ -284,17 +248,75 @@
                 "date": "1934-09-21"
               },
               {
-                "atMs": 3704,
+                "atMs": 3714,
                 "eventId": "red-8-army-corps-1934-09",
                 "date": "1934-09-21"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s5b",
+          "eventIds": [
+            "lushan-iron-bucket-1934-09",
+            "ruijin-1934-10"
+          ],
+          "atlasTime": "1934-09-25",
+          "audio": "audio/c1s5b-yunjian.m4a",
+          "text": {
+            "zh": "一九三四年九月，江西庐山牯岭。蒋介石召开军事会议，定下一个“铁桶计划”。以瑞金为中心，半径一百五十公里，修碉堡、拉铁丝网，调一百五十万兵力，一个月内把中央苏区箍死。据当时情报人员回忆，这份计划被地下党员项与年冒死送出。他敲掉自己的门牙，扮成乞丐，走了十几天，把情报送到瑞金。这份情报，促使中央把出发的时间提前。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lushan-iron-bucket-1934-09",
+                "date": "1934-09-01"
               },
               {
-                "atMs": 13697,
+                "atMs": 8655,
+                "eventId": "lushan-iron-bucket-1934-09",
+                "date": "1934-09-01",
+                "zoom": 6,
+                "lng": 116,
+                "lat": 27.7
+              },
+              {
+                "atMs": 18876,
+                "date": "1934-10-07"
+              },
+              {
+                "atMs": 31791,
+                "eventId": "ruijin-1934-10",
+                "date": "1934-10-08"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s5c",
+          "eventIds": [
+            "luotang-negotiation-1934-10",
+            "kmt-first-blockade-1934-10"
+          ],
+          "atlasTime": "1934-10-05",
+          "audio": "audio/c1s5c-yunjian.m4a",
+          "text": {
+            "zh": "十月，红军与广东军阀陈济棠的代表在罗塘谈判，达成借道协议。后来红军能较快通过第一道封锁线，与这次秘密谈判分不开。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
                 "eventId": "luotang-negotiation-1934-10",
                 "date": "1934-10-05"
               },
               {
-                "atMs": 21118,
+                "atMs": 7494,
                 "eventId": "kmt-first-blockade-1934-10",
                 "date": "1934-10-21"
               }
@@ -362,6 +384,40 @@
                 "atMs": 15284,
                 "eventId": "kmt-clearance-central-soviet-1934-12",
                 "date": "1934-12-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3b",
+          "eventIds": [
+            "red-10-established-1934-11",
+            "tanqiao-battle-1934-12",
+            "huaiyushan-1935-01"
+          ],
+          "atlasTime": "1934-11-18",
+          "audio": "audio/c1s3b-yunjian.m4a",
+          "text": {
+            "zh": "十一月，红七军团与红十军在德兴重溪合编为红十军团。十二月，谭家桥一战失利，寻淮洲牺牲；第二年一月，怀玉山被围，方志敏被俘，八月在南昌就义。这支偏师几乎全军覆没，却把敌人的视线，牢牢牵在东南方向。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "red-10-established-1934-11",
+                "date": "1934-11-18"
+              },
+              {
+                "atMs": 6596,
+                "eventId": "tanqiao-battle-1934-12",
+                "date": "1934-12-14"
+              },
+              {
+                "atMs": 16776,
+                "eventId": "huaiyushan-1935-01",
+                "date": "1935-01-29"
               }
             ]
           },
@@ -591,6 +647,39 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c2s6b",
+          "eventIds": [
+            "xiangjiang-1934-11",
+            "red-8-army-corps-1934-09",
+            "ferry-fenghuangzui-1934-11"
+          ],
+          "atlasTime": "1934-12-01",
+          "audio": "audio/c2s6b-yunjian.m4a",
+          "text": {
+            "zh": "湘江边，还有一支队伍几乎打光。红八军团，一九三四年九月才在兴国古龙冈成立，出发时八千余人。过湘江时，他们担任右翼后卫，在凤凰嘴一带被桂军截断。渡过江的，只剩一千余人。十二月中旬，红八军团番号撤销，余部并入红五军团。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xiangjiang-1934-11",
+                "date": "1934-12-01"
+              },
+              {
+                "atMs": 11070,
+                "eventId": "ferry-fenghuangzui-1934-11",
+                "date": "1934-12-01"
+              },
+              {
+                "atMs": 20684,
+                "date": "1934-12-13"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c2s7",
           "eventIds": [
             "red34-rearguard-1934-11",
@@ -662,32 +751,24 @@
         {
           "id": "c2s9",
           "eventIds": [
-            "xiangjiang-1934-11",
-            "tongdao-1934-12",
-            "liping-1934-12"
+            "xiangjiang-1934-11"
           ],
-          "atlasTime": "1934-12-12",
+          "atlasTime": "1934-12-10",
           "audio": "audio/c2s9-yunjian.m4a",
           "text": {
-            "zh": "湘江之后，红军只剩三万多人。十二月，湖南通道。中央召开紧急会议。毛泽东建议，放弃北上湘西的原定计划，转向敌人力量薄弱的贵州。通道只是改道；正式放弃湘西计划，是十二月十八日的黎平会议。这是长征路上第一次改变方向，也是转折的开始。前面是贵州。队伍里第一次有人公开问：我们到底要去哪？"
+            "zh": "湘江之后，红军只剩三万多人。前面是贵州。队伍里第一次有人公开问：我们到底要去哪？"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
-                "atMs": 100,
+                "atMs": 101,
                 "eventId": "xiangjiang-1934-11",
                 "date": "1934-11-27"
               },
               {
-                "atMs": 3919,
-                "eventId": "tongdao-1934-12",
+                "atMs": 3939,
                 "date": "1934-12-12"
-              },
-              {
-                "atMs": 16166,
-                "eventId": "liping-1934-12",
-                "date": "1934-12-18"
               }
             ]
           },
@@ -698,7 +779,7 @@
     {
       "id": "c3",
       "title": {
-        "zh": "第三章 转折：从黎平到遵义",
+        "zh": "第三章 转折：从通道到遵义",
         "en": "Chapter 3: The Turning Point"
       },
       "music": {
@@ -707,6 +788,42 @@
         "fadeMs": 2000
       },
       "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "tongdao-1934-12",
+            "liping-1934-12"
+          ],
+          "atlasTime": "1934-12-12",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三四年十二月，湖南通道。红军原定北上湘西，与红二、六军团会合。但蒋介石已经在路上布好了口袋。毛泽东提出：改向贵州，到敌人力量薄弱的地方去。会议没有完全采纳，但部队改向黎平前进。通道，是转兵的开始。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tongdao-1934-12",
+                "date": "1934-12-12"
+              },
+              {
+                "atMs": 3608,
+                "date": "1934-12-12"
+              },
+              {
+                "atMs": 12226,
+                "eventId": "tongdao-1934-12",
+                "date": "1934-12-12"
+              },
+              {
+                "atMs": 17658,
+                "date": "1934-12-14"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
         {
           "id": "c3s2",
           "eventIds": [
@@ -3226,6 +3343,68 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c10s4b",
+          "eventIds": [
+            "wawutang-battle-1935-12"
+          ],
+          "atlasTime": "1935-12-22",
+          "audio": "audio/c10s4b-yunjian.m4a",
+          "text": {
+            "zh": "一九三五年十二月二十二日，湖南绥宁瓦屋塘。红二、六军团与国民党军陶广纵队遭遇。红五师师长贺炳炎率部争夺东山制高点，右臂被炮弹炸伤。没有麻药，用木锯截去右臂。他成了红二军团有名的“独臂将军”。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wawutang-battle-1935-12",
+                "date": "1935-12-22"
+              },
+              {
+                "atMs": 4957,
+                "eventId": "wawutang-battle-1935-12",
+                "date": "1935-12-22"
+              },
+              {
+                "atMs": 16178,
+                "date": "1935-12-22"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s4c",
+          "eventIds": [
+            "bianshui-1936-01"
+          ],
+          "atlasTime": "1936-01-05",
+          "audio": "audio/c10s4c-yunjian.m4a",
+          "text": {
+            "zh": "一九三六年一月五日，湖南芷江便水。红二、六军团想伏击尾追的湘军第十六师，但敌人提前察觉，伏击打成了拉锯。红军毙伤俘敌近千人，自己也付出代价：红四师参谋长金承忠、十一团团长覃耀楚牺牲。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "bianshui-1936-01",
+                "date": "1936-01-05"
+              },
+              {
+                "atMs": 4415,
+                "eventId": "bianshui-1936-01",
+                "date": "1936-01-05"
+              },
+              {
+                "atMs": 12863,
+                "date": "1936-01-06"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c10s5",
           "eventIds": [
             "yachihe-1936-02",
@@ -3365,6 +3544,43 @@
                 "atMs": 23557,
                 "eventId": "red2-front-1936-07",
                 "date": "1936-07-05"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s8b",
+          "eventIds": [
+            "chenghuiliangkang-1936-09",
+            "wulongshan-1936-09"
+          ],
+          "atlasTime": "1936-09-11",
+          "audio": "audio/c10s8b-yunjian.m4a",
+          "text": {
+            "zh": "一九三六年九月，红二方面军走出草地后，发起成徽两康战役。十天奔袭七百余里，攻占成县、徽县、两当、康县，在甘陕边打开一片新区。九月二十七日，红三十二军和红二军第四、第六师在五龙山阻击追敌，掩护主力北上。这是红二方面军北上会师前的重要一战。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chenghuiliangkang-1936-09",
+                "date": "1936-09-11"
+              },
+              {
+                "atMs": 6701,
+                "eventId": "chenghuiliangkang-1936-09",
+                "date": "1936-09-11"
+              },
+              {
+                "atMs": 14955,
+                "eventId": "wulongshan-1936-09",
+                "date": "1936-09-27"
+              },
+              {
+                "atMs": 23850,
+                "date": "1936-09-28"
               }
             ]
           },
@@ -3763,6 +3979,37 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c12s4b",
+          "eventIds": [
+            "yitiaoshan-1936-11"
+          ],
+          "atlasTime": "1936-10-31",
+          "audio": "audio/c12s4b-yunjian.m4a",
+          "text": {
+            "zh": "一九三六年十月三十一日，甘肃景泰一条山。河西部队占领一条山大部分村寨。马步芳、马步青集中三个骑兵旅、两个步兵旅猛攻。红军激战三昼夜，歼敌一千余人，把敌人击退，为西进古浪、永昌打开通道。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yitiaoshan-1936-11",
+                "date": "1936-10-31"
+              },
+              {
+                "atMs": 4565,
+                "eventId": "yitiaoshan-1936-11",
+                "date": "1936-10-31"
+              },
+              {
+                "atMs": 14157,
+                "date": "1936-11-04"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c12s5",
           "eventIds": [
             "kmt-qinghai-block-west-road-1936-11",
@@ -3789,6 +4036,37 @@
               {
                 "atMs": 17933,
                 "date": "1936-11-19"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s5c",
+          "eventIds": [
+            "yongchang-shandan-1936-11"
+          ],
+          "atlasTime": "1936-11-18",
+          "audio": "audio/c12s5c-yunjian.m4a",
+          "text": {
+            "zh": "一九三六年十一月十八日到十二月二十八日，西路军占领永昌、山丹。他们在东起凉州、西至山丹的狭长地带建立根据地，与马家军反复激战，歼敌六千余人。自己也从两万一千八百人，减到一万五千人。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yongchang-shandan-1936-11",
+                "date": "1936-11-18"
+              },
+              {
+                "atMs": 6856,
+                "eventId": "yongchang-shandan-1936-11",
+                "date": "1936-11-18"
+              },
+              {
+                "atMs": 15662,
+                "date": "1936-12-28"
               }
             ]
           },
@@ -3856,6 +4134,43 @@
             ]
           },
           "pauseAfterMs": 2500
+        },
+        {
+          "id": "c12s6b",
+          "eventIds": [
+            "xidongbao-1937-01",
+            "longqu-meeting-1937-01"
+          ],
+          "atlasTime": "1937-01-27",
+          "audio": "audio/c12s6b-yunjian.m4a",
+          "text": {
+            "zh": "一九三七年一月二十七日，西洞堡、龙首堡。红三十军抓住战机，全歼马步芳青海宪兵团，击溃第一百师手枪团。毙敌八百余人，缴枪一千二百余支。这是西路军进入河西后最大的一次胜利。第二天，军政委员会在龙渠开会，决定重建骑兵师，重返倪家营子。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xidongbao-1937-01",
+                "date": "1937-01-27"
+              },
+              {
+                "atMs": 4941,
+                "eventId": "xidongbao-1937-01",
+                "date": "1937-01-27"
+              },
+              {
+                "atMs": 12482,
+                "date": "1937-01-27"
+              },
+              {
+                "atMs": 20773,
+                "eventId": "longqu-meeting-1937-01",
+                "date": "1937-01-28"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
         },
         {
           "id": "c12s7",
@@ -4096,6 +4411,61 @@
               {
                 "atMs": 27139,
                 "date": "1936-10-22"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "title": {
+        "zh": "番外 南方的火种：三年游击",
+        "en": "Extra: The Southern Flame"
+      },
+      "music": {
+        "src": "audio/music/lm-14.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c14s1",
+          "eventIds": [
+            "qu-qiubai-he-shuheng-1935-02",
+            "liu-bojian-executed-1935-03",
+            "soviet-central-bureau-1934-10"
+          ],
+          "atlasTime": "1935-02-24",
+          "audio": "audio/c14s1-yunjian.m4a",
+          "text": {
+            "zh": "南方的火种，烧得很苦。一九三五年二月，瞿秋白、何叔衡在长汀水口被围。何叔衡牺牲，瞿秋白被俘，六月在长汀就义。三月，刘伯坚在信丰负伤被俘，在大余就义。陈毅带着剩下的队伍，在赣粤边的梅岭一带坚持。他写下“此去泉台招旧部，旌旗十万斩阎罗”。他们没有走两万五千里，但他们也没有放下枪。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "date": "1935-02-24"
+              },
+              {
+                "atMs": 3076,
+                "eventId": "qu-qiubai-he-shuheng-1935-02",
+                "date": "1935-02-24"
+              },
+              {
+                "atMs": 13637,
+                "eventId": "liu-bojian-executed-1935-03",
+                "date": "1935-03-21"
+              },
+              {
+                "atMs": 18265,
+                "date": "1936-12-01"
+              },
+              {
+                "atMs": 28159,
+                "date": "1937-04-30"
               }
             ]
           },
