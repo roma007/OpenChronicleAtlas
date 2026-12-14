@@ -46,8 +46,9 @@ export const ch6 = {
     {
       id: 'c6s4',
       atlasTime: '1935-05-25',
+      routeAnimation: { entityId: 'central-red-army', startDate: '1935-05-24', endDate: '1935-05-29' },
       lines: [
-        { t: '但一条船，渡不完三万人。', event: 'dadu-campaign-1935-05' },
+        { t: '但一条船，渡不完三万人。', event: 'dadu-campaign-1935-05', zoom: 8 },
         { t: '中革军委决定：红一军团第一师继续在安顺场渡河，沿东岸北上；红二师第四团沿西岸急行军，夺取泸定桥。', event: 'dadu-campaign-1935-05', bind: 'luding-1935-05' },
         { t: '泸定桥离安顺场二百四十里，全是山路。红四团一昼夜赶到桥西。', date: '1935-05-28', bind: 'luding-1935-05' },
       ],
