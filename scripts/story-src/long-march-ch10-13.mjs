@@ -236,9 +236,10 @@ export const ch12 = {
     {
       id: 'c12s2',
       atlasTime: '1936-10-09',
+      routeAnimation: { entityId: 'central-red-army', startDate: '1936-10-09', endDate: '1936-10-22' },
       lines: [
         { t: '会师，是长征的终点；对西路军来说，却是另一场悲壮征程的起点。' },
-        { t: '一九三六年十月九日，甘肃会宁。红四方面军与红一方面军会师。', event: 'huining-1936-10' },
+        { t: '一九三六年十月九日，甘肃会宁。红四方面军与红一方面军会师。', event: 'huining-1936-10', zoom: 9 },
         { t: '十月二十二日，宁夏西吉将台堡，红二方面军与红一方面军会师。', event: 'jiangtaibao-1936-10' },
         { t: '至此，红一、红二、红四三个方面军全部会合。长征，胜利结束。', date: '1936-10-22', event: 'jiangtaibao-1936-10' },
       ],

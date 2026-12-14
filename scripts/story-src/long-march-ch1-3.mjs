@@ -123,8 +123,9 @@ export const ch2 = {
     {
       id: 'c2s2',
       atlasTime: '1934-11-27',
+      routeAnimation: { entityId: 'central-red-army', startDate: '1934-11-27', endDate: '1934-12-01' },
       lines: [
-        { t: '十一月二十七日，广西兴安、全州、灌阳之间，湘江。', event: 'xiangjiang-1934-11' },
+        { t: '十一月二十七日，广西兴安、全州、灌阳之间，湘江。', event: 'xiangjiang-1934-11', zoom: 8 },
         { t: '红军控制了屏山、大坪、凤凰嘴、界首等渡口，要在敌人合拢之前渡过湘江。', date: '1934-11-27', event: 'ferry-jieshou-1934-11' },
         { t: '湘军从北面压来，桂军从南面压来，飞机在江面上扫射。', date: '1934-11-28', event: 'kmt-xiangjiang-blockade-1934-11' },
         { t: '这是一场抢时间的战斗，也是一场用生命换时间的战斗。', date: '1934-11-29' },
@@ -178,8 +179,9 @@ export const ch2 = {
     {
       id: 'c2s6',
       atlasTime: '1934-12-01',
+      routeAnimation: { entityId: 'central-red-army', startDate: '1934-12-01', endDate: '1934-12-02' },
       lines: [
-        { t: '十二月一日，湘江两岸的枪炮声渐渐稀疏。', event: 'xiangjiang-1934-11' },
+        { t: '十二月一日，湘江两岸的枪炮声渐渐稀疏。', event: 'xiangjiang-1934-11', zoom: 8 },
         { t: '红军主力渡过湘江，却付出了出发以来最惨重的代价。', event: 'xiangjiang-1934-11' },
         { t: '八万六千人，锐减到三万余人。湘江的水，被鲜血染红。', date: '1934-12-02' },
       ],
@@ -264,11 +266,12 @@ export const ch3 = {
     {
       id: 'c3s5',
       atlasTime: '1934-12-29',
+      routeAnimation: { entityId: 'central-red-army', startDate: '1935-01-01', endDate: '1935-01-06' },
       lines: [
         { t: '一九三四年十二月二十九日，红一军团先遣队赶到乌江边。', date: '1934-12-29', bind: 'wujiang-1935-01' },
         { t: '十二月三十一日，右翼先头在回龙场与守敌隔河炮战。', date: '1934-12-31', event: 'ferry-huilongchang-1935-01' },
         
-        { t: '一九三五年一月一日到六日，红军分三路强渡：江界河、回龙场、茶山关。', date: '1935-01-01', event: 'wujiang-1935-01' },
+        { t: '一九三五年一月一日到六日，红军分三路强渡：江界河、回龙场、茶山关。', date: '1935-01-01', event: 'wujiang-1935-01', zoom: 9 },
         { t: '竹筏、浮桥、冷水、弹雨。红军击溃黔军四个团又两个营，约四千人，全部渡过乌江。', date: '1935-01-06' },
       ],
     },

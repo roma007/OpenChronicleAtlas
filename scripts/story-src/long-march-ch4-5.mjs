@@ -124,7 +124,7 @@ export const ch4 = {
       atlasTime: '1935-03-16',
       routeAnimation: { entityId: 'central-red-army', startDate: '1935-03-16', endDate: '1935-03-18' },
       lines: [
-        { t: '一九三五年三月十六日到十七日，红军在茅台的中渡口、下渡口、银滩，第三次西渡赤水。', event: 'sandu-chishui-1935-03' },
+        { t: '一九三五年三月十六日到十七日，红军在茅台的中渡口、下渡口、银滩，第三次西渡赤水。', event: 'sandu-chishui-1935-03', zoom: 9 },
         { t: '三渡是故意做大动作，好把国民党军主力引向川南。', date: '1935-03-16' },
         { t: '这一次，红军故意大张旗鼓：架浮桥、点灯火、白天渡河，让敌人看见。', date: '1935-03-16' },
         { t: '蒋介石果然判断红军又要北渡长江，令周浑元、吴奇伟主力向古蔺追击，川军潘文华部在叙永、古蔺防堵，滇军孙渡纵队在毕节截击。', date: '1935-03-17', event: 'kmt-central-west-pursuit-1935-03', bind: 'kmt-sichuan-gulin-blockade-1935-03' },
@@ -146,7 +146,7 @@ export const ch4 = {
       atlasTime: '1935-03-21',
       routeAnimation: { entityId: 'central-red-army', startDate: '1935-03-21', endDate: '1935-03-22' },
       lines: [
-        { t: '一九三五年三月二十一日到二十二日，红军从二郎滩、太平渡、九溪口、淋滩，第四次渡过赤水。', event: 'sidu-chishui-1935-03' },
+        { t: '一九三五年三月二十一日到二十二日，红军从二郎滩、太平渡、九溪口、淋滩，第四次渡过赤水。', event: 'sidu-chishui-1935-03', zoom: 8 },
         { t: '四渡是趁敌人西调，突然掉头南下，把追兵甩在赤水河两岸。', date: '1935-03-22' },
         { t: '四渡赤水，红军在川黔滇边境来回穿插，把几十万国民党军拖得晕头转向。', date: '1935-03-22' },
         { t: '等到敌人明白过来，红军已经直逼乌江。', date: '1935-03-24' },
@@ -214,6 +214,7 @@ export const ch5 = {
     {
       id: 'c5s3',
       atlasTime: '1935-04-02',
+      routeAnimation: { entityId: 'central-red-army', startDate: '1935-04-02', endDate: '1935-04-09' },
       lines: [
         { t: '过了乌江，红军直逼贵阳。', event: 'guiyang-feint-1935-04' },
         { t: '四月二日，红军逼近贵阳，佯攻龙里。', event: 'guiyang-feint-1935-04', bind: 'longli-feint-1935-04' },
@@ -251,6 +252,7 @@ export const ch5 = {
     {
       id: 'c5s7',
       atlasTime: '1935-04-28',
+      routeAnimation: { entityId: 'central-red-army', startDate: '1935-04-28', endDate: '1935-04-30' },
       lines: [
         { t: '四月二十八日，云南寻甸鲁口哨。中共中央、中革军委开会，决定立即北渡金沙江。', event: 'lukoushao-1935-04' },
         { t: '四月二十九日，中革军委发出《关于野战军速渡金沙江转入川西建立苏区的指示》。', event: 'lukoushao-1935-04' },
@@ -270,7 +272,7 @@ export const ch5 = {
       atlasTime: '1935-05-03',
       routeAnimation: { entityId: 'central-red-army', startDate: '1935-05-03', endDate: '1935-05-09' },
       lines: [
-        { t: '一九三五年五月三日，云南禄劝皎平渡。', event: 'jinsha-1935-05' },
+        { t: '一九三五年五月三日，云南禄劝皎平渡。', event: 'jinsha-1935-05', zoom: 9 },
         { t: '红军找到六条木船、三十七名船工，昼夜不停摆渡。', event: 'ferry-jiaopingdu-1935-05' },
         { t: '红五军团在石板河阻击追兵，守住渡口；红九军团从树桔渡过江。', event: 'shibanhe-defense-1935-05' },
         { t: '到五月九日，中央红军三万多人全部渡过金沙江。等追兵赶到，江边只剩下空船和丢弃的器材。', date: '1935-05-09', event: 'jinsha-campaign-1935-05' },
