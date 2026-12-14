@@ -78,6 +78,14 @@ export const ch10 = {
       ],
     },
     {
+      id: 'c10s5b',
+      atlasTime: '1936-03-02',
+      lines: [
+        { t: '一九三六年二月，红二、六军团进到黔西、大定、毕节。', event: 'yachihe-1936-02' },
+        { t: '三月二日，他们在赫章野马川开会，决定继续西进，到乌蒙山里去兜圈子。', event: 'yemachuan-meeting-1936-03' },
+      ],
+    },
+    {
       id: 'c10s7',
       atlasTime: '1936-03-30',
       lines: [
@@ -165,12 +173,28 @@ export const ch11 = {
       ],
     },
     {
+      id: 'c11s5b',
+      atlasTime: '1936-04-04',
+      lines: [
+        { t: '一九三六年四月，红四方面军先遣军翻越扎巴加山。', event: 'zhabajia-shan-1936-04' },
+        { t: '四月四日夜，他们袭取瞻化，在川西高原上为北上会师做准备。', event: 'zhanhua-1936-04' },
+      ],
+    },
+    {
       id: 'c11s6',
       atlasTime: '1936-08-05',
       lines: [
         { t: '一九三六年八月，红四方面军发起岷洮西固战役。', event: 'minlaoxigu-1936-08' },
         { t: '八月八日夜，红三十军第八十八师夜袭腊子口，打开北上甘南的门户，随后攻占临潭、漳县、渭源。', event: 'lazikou-1936-08' },
         { t: '一年前中央红军走过的腊子口，这一次换了红四方面军。', date: '1936-08-09' },
+      ],
+    },
+    {
+      id: 'c11s6b',
+      atlasTime: '1936-08-10',
+      lines: [
+        { t: '八月十日，红四方面军在二郎山与国民党军激战。', event: 'erlangshan-1936-08' },
+        { t: '八月二十日，又攻克临潭旧城，把甘南的门户打开。', event: 'lintan-jiucheng-1936-08' },
       ],
     },
     {
@@ -200,6 +224,15 @@ export const ch12 = {
   title: { zh: '第十三章 大会师与西路军', en: 'Chapter 13: Meeting and the West Road' },
   music: 'audio/music/lm-12.m4a',
   segments: [
+    {
+      id: 'c12s2a',
+      atlasTime: '1936-10-02',
+      lines: [
+        { t: '十月二日，红十五军团攻克会宁城。', event: 'huining-attack-1936-10' },
+        { t: '十月七日，红四方面军一部在青江驿、界石铺与红一方面军会合。', event: 'qingjiangyi-huishi-1936-10' },
+        { t: '十月九日，红二方面军强渡渭河，向会宁、将台堡前进。', event: 'weishui-1936-10' },
+      ],
+    },
     {
       id: 'c12s2',
       atlasTime: '1936-10-09',
