@@ -124,7 +124,7 @@ export const EPISODES = [
     subtitle: '1935.5 · 安顺场—泸定桥',
     segments: ['s15', 's16'],
     musicKey: 'c',
-    next: { no: '07', title: '雪山', line: '海拔四千多米的第一座大雪山。' },
+    next: { no: '07', title: '雪山', line: '海拔四千多米，翻过去是懋功。' },
     cover: {
       title: '飞夺泸定桥',
       sub: '1935.5.29',
