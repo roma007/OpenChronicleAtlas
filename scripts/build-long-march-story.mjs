@@ -28,7 +28,7 @@ const events = JSON.parse(fs.readFileSync(path.join(atlasDir, 'events/events.jso
 const eventsById = new Map(events.map((e) => [e.id, e]));
 const manifest = JSON.parse(fs.readFileSync(path.join(atlasDir, 'manifest.json'), 'utf8'));
 
-const chapters = [ch0, ch1, ch2, ch3, ch4, ch5, ch6, ch7, ch8, ch9, ch9b, ch10, ch11, ch12, ch13];
+const chapters = [ch0, ch1, ch2, ch3, ch4, ch5, ch6, ch7, ch8, ch9b, ch9, ch10, ch11, ch12, ch13];
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
@@ -120,6 +120,9 @@ for (const chapter of chapters) {
           atMs: msAtChar(timing, cursor),
           ...(line.event ? { eventId: line.event } : {}),
           ...(date ? { date } : {}),
+          ...(Number.isFinite(line.zoom) ? { zoom: line.zoom } : {}),
+          ...(Number.isFinite(line.lng) ? { lng: line.lng } : {}),
+          ...(Number.isFinite(line.lat) ? { lat: line.lat } : {}),
         };
         const last = cues[cues.length - 1];
         // 同一毫秒只留一条，优先保留带 eventId 的
