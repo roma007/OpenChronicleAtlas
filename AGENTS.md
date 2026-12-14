@@ -292,18 +292,34 @@
      并在 `docs/research/` 写本批次的史料核对表（事件 → 日期 → 出处 → 主体 → 存疑点）。
    - 这条铁律适用于每一个小任务，不因「只是补一个点」「只是改一条线」而豁免。
      **史实错误是政治问题，错了会死人；宁可少一条，不可错一条。**
-12. **语音同步铁律：删减事件或路线时，必须同步检查语音是否需要增减。**
-   - 删除、合并、改挂事件或路线后，立即跑 `pnpm check:story`，逐条核对故事段的
-     `eventIds`、`camera.cues`、`routeAnimation` 与 `atlasTime` 是否仍然成立。
-   - 事件被删除或合并后，若语音仍在讲它，必须改写该段、并入相邻段或删除整段；
-     **禁止只删数据、留下讲述不存在事件的语音**。
-   - 删除整段语音时，必须同时删除 `audio/<段id>-*.m4a` 与对应 `.timing.json`，
-     不能只删 JSON 引用；删除后重跑 `pnpm build:search-index` 更新 `dataVersion`。
-   - 事件改挂主体时，同步修改 `camera.cues` 与 `routeAnimation.entityId`；
-     路线被删除或改期时，同步修改 `routeAnimation` 的日期范围。
-   - 语音增删属于数据变更：必须与事件/路线同一次提交，并更新 `CHANGELOG.md`；
-     确属无需调整的，在提交说明或研究笔记中写明「已核对语音，无需调整」。
-   - 这条同样适用于「只是删一条线」「只是并一个事件」的小改动。
+12. **语音同步铁律：任何改动都要先问「旁白还对不对」，不对就同批改完、重录完。**
+   - **适用范围是所有改动**：新增、删除、合并、拆分、改日期、改地点、改主体/番号、改因果、改数字。
+     只要让任何一段旁白与数据对不上，就必须改；「大意差不多」「说得比较宽泛」不构成豁免。
+     判定标准是**旁白原句逐项对得上数据**（日期、先后、地点、部队、人数、事件是否存在）。
+   - 每次改完数据，先列出受影响段：在 `stories/*.json` 中检索引用该事件/路线/日期的 `segments`，
+     逐句贴出原句与对应数据，再决定改、删、并，或逐条说明为何不受影响。
+   - 需要改时必须一次做完，缺一不可：
+     1. 改 `text.zh`（必要时同步 `text.en`）；
+     2. 重录音频：`STORY_ONLY=<段id> node scripts/build-story-audio.mjs data/atlases/<专题>/stories/<专题>.json`；
+     3. 重生成时间戳：`STORY_ONLY=<段id> python3 scripts/build-story-timing.py data/atlases/<专题>/stories/<专题>.json`；
+     4. `pnpm validate:data` 与 `pnpm check:story` 通过；
+     5. `pnpm build:search-index` 更新音频摘要与 `dataVersion`；
+     6. 同一提交更新 `CHANGELOG.md` 与研究笔记。
+   - 正式音频统一用 Edge TTS `zh-CN-YunjianNeural`（或已授权的 Azure 同音色）；
+     **不得用 `STORY_ENGINE=say` 的本机音色交付正式内容**。没有 edge-tts 就当场装：
+     `python3 -m venv .venv-tts && .venv-tts/bin/pip install edge-tts`，用
+     `EDGE_TTS_BIN=.venv-tts/bin/edge-tts` 调脚本。
+   - **禁止把「待重录」「下次再改」写进提交**：没有 TTS 环境就先装好；确实无法完成时，
+     必须先取得用户明确同意并写进 `docs/decisions/`，否则视为未完成，不得提交/发布。
+   - `pnpm validate:data` 已硬校验「旁白文本 == `.timing.json` 的 cue 文本拼接」，
+     改了文案却没重录会在提交前直接报错；时间戳缺失同样报错。
+   - 删除整段语音时，必须同时删除 `audio/<段id>-*.m4a` 与 `.timing.json`，不能只删 JSON 引用；
+     删除后重跑 `pnpm build:search-index`。
+   - 事件改挂主体/改期时，同步修改 `camera.cues`、`routeAnimation.entityId` 与日期范围；
+     事件拆分时，`eventIds` 与首个 cue 必须指向真正对应的那一段。
+   - 提交说明必须写「改了哪些段 + 原句→新句」或「逐段核对后无需改，理由：…」；
+     不接受只写一句「已核对语音，无需调整」。
+   - 这条适用于每一次改动，包括「只是补一个事件」「只是改一天」。
 
 ## 5. 文档铁律
 
