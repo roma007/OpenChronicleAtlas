@@ -27,7 +27,7 @@ export const ch4 = {
       atlasTime: '1935-01-29',
       routeAnimation: { entityId: 'central-red-army', startDate: '1935-01-29', endDate: '1935-02-05' },
       lines: [
-        { t: '一月二十九日拂晓，红军从浑溪口、蔡家沱、沙沱、川祖庙等渡口西渡赤水河。', event: 'yidu-chishui-1935-01' },
+        { t: '一月二十九日拂晓，红军从浑溪口、蔡家沱、沙沱、川祖庙等渡口西渡赤水河。', event: 'yidu-chishui-1935-01', bind: ['ferry-tucheng-hunxikou-1935', 'ferry-tucheng-caijiatuo-1935', 'ferry-yuanhou-1935'] },
         { t: '这是第一次渡赤水。红军进入四川古蔺、叙永，随后转进云南扎西。', date: '1935-02-05', event: 'zhaxi-meeting-1935-02', bind: ['kmt-sichuan-gulin-blockade-1935-03', 'kmt-central-west-pursuit-1935-03'] },
         { t: '蒋介石以为红军要北渡长江，急令各路大军向川南合围。', date: '1935-02-05', bind: 'kmt-red4-blockade-1935-05' },
       ],
@@ -47,7 +47,7 @@ export const ch4 = {
       atlasTime: '1935-02-18',
       routeAnimation: { entityId: 'central-red-army', startDate: '1935-02-18', endDate: '1935-02-21' },
       lines: [
-        { t: '一九三五年二月十八日到二十一日，红军从太平渡、二郎滩、九溪口、淋滩东渡赤水。', event: 'erdu-chishui-1935-02' },
+        { t: '一九三五年二月十八日到二十一日，红军从太平渡、二郎滩、九溪口、淋滩东渡赤水。', event: 'erdu-chishui-1935-02', bind: ['ferry-taipingdu-1935', 'ferry-jiuxikou-1935', 'ferry-laoguatuo-1935', 'ferry-erlangtan-1935', 'ferry-lintan-1935'] },
         { t: '这是第二次渡赤水。敌人以为红军还在川南，红军却已经杀回黔北。', date: '1935-02-19' },
         { t: '这一次回师，是要打回遵义，把敌人从川南调回来。', date: '1935-02-19' },
         { t: '二月二十四日，红军攻占桐梓，直逼娄山关。', date: '1935-02-24', event: 'tongzi-1935-02' },
@@ -124,7 +124,7 @@ export const ch4 = {
       atlasTime: '1935-03-16',
       routeAnimation: { entityId: 'central-red-army', startDate: '1935-03-16', endDate: '1935-03-18' },
       lines: [
-        { t: '一九三五年三月十六日到十七日，红军在茅台的中渡口、下渡口、银滩，第三次西渡赤水。', event: 'sandu-chishui-1935-03', zoom: 9 },
+        { t: '一九三五年三月十六日到十七日，红军在茅台的中渡口、下渡口、银滩，第三次西渡赤水。', event: 'sandu-chishui-1935-03', zoom: 9, bind: 'ferry-maotai-1935' },
         { t: '三渡是故意做大动作，好把国民党军主力引向川南。', date: '1935-03-16' },
         { t: '这一次，红军故意大张旗鼓：架浮桥、点灯火、白天渡河，让敌人看见。', date: '1935-03-16' },
         { t: '蒋介石果然判断红军又要北渡长江，令周浑元、吴奇伟主力向古蔺追击，川军潘文华部在叙永、古蔺防堵，滇军孙渡纵队在毕节截击。', date: '1935-03-17', event: 'kmt-central-west-pursuit-1935-03', bind: 'kmt-sichuan-gulin-blockade-1935-03' },
@@ -256,7 +256,16 @@ export const ch5 = {
       lines: [
         { t: '四月二十八日，云南寻甸鲁口哨。中共中央、中革军委开会，决定立即北渡金沙江。', event: 'lukoushao-1935-04' },
         { t: '四月二十九日，中革军委发出《关于野战军速渡金沙江转入川西建立苏区的指示》。', event: 'lukoushao-1935-04' },
-        { t: '红一军团抢龙街渡，红三军团抢洪门渡，军委纵队直奔皎平渡。龙街、洪门架桥未成，先后转至皎平渡。', date: '1935-04-30' },
+        { t: '红一军团抢龙街渡，红三军团抢洪门渡，军委纵队直奔皎平渡。龙街、洪门架桥未成，先后转至皎平渡。', date: '1935-04-30', bind: ['ferry-longjie-1935-05', 'ferry-hongmendu-1935-05', 'ferry-jiaopingdu-1935-05'] },
+      ],
+    },
+    {
+      id: 'c5s7c',
+      atlasTime: '1935-04-29',
+      lines: [
+        { t: '四月三十日，军委纵队进驻柯渡丹桂村，部署皎平渡。', event: 'kedu-1935-04' },
+        { t: '五月一日，攻占禄劝；二日，攻占武定、元谋，摆出从龙街渡江的架势。', date: '1935-05-01', event: 'lujuan-occupy-1935-05', bind: ['wuding-occupy-1935-05', 'yuanmou-occupy-1935-05'] },
+        { t: '三路并进，只要一路成功，全军就能过江。', date: '1935-05-02', event: 'wuding-occupy-1935-05' },
       ],
     },
     {

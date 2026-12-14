@@ -935,6 +935,40 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c3s2b",
+          "eventIds": [
+            "red-army-jin-qian-1934-12",
+            "jiuzhou-1934-12",
+            "wengan-1934-12"
+          ],
+          "atlasTime": "1934-12-28",
+          "audio": "audio/c3s2b-yunjian.m4a",
+          "text": {
+            "zh": "黎平会议后，红军西进黔东南。十二月二十八日，黄平旧州分兵；二十九日，攻占瓮安县城。部队逼近乌江，准备北渡遵义。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "red-army-jin-qian-1934-12",
+                "date": "1934-12-20"
+              },
+              {
+                "atMs": 3940,
+                "eventId": "jiuzhou-1934-12",
+                "date": "1934-12-28"
+              },
+              {
+                "atMs": 10593,
+                "eventId": "wengan-1934-12",
+                "date": "1934-12-30"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c3s3",
           "eventIds": [
             "houchang-1934-12",
@@ -1007,7 +1041,9 @@
           "id": "c3s5",
           "eventIds": [
             "wujiang-1935-01",
-            "ferry-huilongchang-1935-01"
+            "ferry-huilongchang-1935-01",
+            "ferry-jiangjiehe-1935-01",
+            "ferry-chashanguan-1935-01"
           ],
           "atlasTime": "1934-12-29",
           "audio": "audio/c3s5-yunjian.m4a",
@@ -1259,6 +1295,9 @@
           "id": "c4s2",
           "eventIds": [
             "yidu-chishui-1935-01",
+            "ferry-tucheng-hunxikou-1935",
+            "ferry-tucheng-caijiatuo-1935",
+            "ferry-yuanhou-1935",
             "zhaxi-meeting-1935-02",
             "kmt-sichuan-gulin-blockade-1935-03",
             "kmt-central-west-pursuit-1935-03",
@@ -1336,6 +1375,11 @@
           "id": "c4s4",
           "eventIds": [
             "erdu-chishui-1935-02",
+            "ferry-taipingdu-1935",
+            "ferry-jiuxikou-1935",
+            "ferry-laoguatuo-1935",
+            "ferry-erlangtan-1935",
+            "ferry-lintan-1935",
             "tongzi-1935-02"
           ],
           "atlasTime": "1935-02-18",
@@ -1607,6 +1651,7 @@
           "id": "c4s10",
           "eventIds": [
             "sandu-chishui-1935-03",
+            "ferry-maotai-1935",
             "kmt-central-west-pursuit-1935-03",
             "kmt-sichuan-gulin-blockade-1935-03",
             "kmt-guo-xunqi-west-pursuit-1935-03"
@@ -2059,7 +2104,10 @@
         {
           "id": "c5s7",
           "eventIds": [
-            "lukoushao-1935-04"
+            "lukoushao-1935-04",
+            "ferry-longjie-1935-05",
+            "ferry-hongmendu-1935-05",
+            "ferry-jiaopingdu-1935-05"
           ],
           "atlasTime": "1935-04-28",
           "audio": "audio/c5s7-yunjian.m4a",
@@ -2089,6 +2137,41 @@
             "entityId": "central-red-army",
             "startDate": "1935-04-28",
             "endDate": "1935-04-30"
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s7c",
+          "eventIds": [
+            "kedu-1935-04",
+            "lujuan-occupy-1935-05",
+            "wuding-occupy-1935-05",
+            "yuanmou-occupy-1935-05"
+          ],
+          "atlasTime": "1935-04-29",
+          "audio": "audio/c5s7c-yunjian.m4a",
+          "text": {
+            "zh": "四月三十日，军委纵队进驻柯渡丹桂村，部署皎平渡。五月一日，攻占禄劝；二日，攻占武定、元谋，摆出从龙街渡江的架势。三路并进，只要一路成功，全军就能过江。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kedu-1935-04",
+                "date": "1935-04-30"
+              },
+              {
+                "atMs": 6095,
+                "eventId": "lujuan-occupy-1935-05",
+                "date": "1935-05-01"
+              },
+              {
+                "atMs": 13799,
+                "eventId": "wuding-occupy-1935-05",
+                "date": "1935-05-02"
+              }
+            ]
           },
           "pauseAfterMs": 700
         },
@@ -2233,6 +2316,40 @@
               {
                 "atMs": 7773,
                 "date": "1935-05-21"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s1b",
+          "eventIds": [
+            "lugu-fenbing-1935-05",
+            "lizhou-join-1935-05",
+            "dashubao-feint-1935-05"
+          ],
+          "atlasTime": "1935-05-21",
+          "audio": "audio/c6s1b-yunjian.m4a",
+          "text": {
+            "zh": "五月二十日，红军在泸沽分兵：主力走安顺场，一部佯攻大树堡。五月二十一日，红九军团在礼州归建。佯攻把川军的注意力引向大树堡，主力直奔安顺场。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lugu-fenbing-1935-05",
+                "date": "1935-05-20"
+              },
+              {
+                "atMs": 7470,
+                "eventId": "lizhou-join-1935-05",
+                "date": "1935-05-21"
+              },
+              {
+                "atMs": 11586,
+                "eventId": "dashubao-feint-1935-05",
+                "date": "1935-05-22"
               }
             ]
           },
@@ -2400,6 +2517,34 @@
           },
           "preview": true,
           "pauseAfterMs": 2500
+        },
+        {
+          "id": "c6s6b",
+          "eventIds": [
+            "moxi-meeting-1935-05",
+            "hualinping-1935-05"
+          ],
+          "atlasTime": "1935-05-29",
+          "audio": "audio/c6s6b-yunjian.m4a",
+          "text": {
+            "zh": "五月二十九日夜，中央在磨西开会，决定继续北上。五月三十日，红四团在化林坪击溃川军。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "moxi-meeting-1935-05",
+                "date": "1935-05-29"
+              },
+              {
+                "atMs": 5280,
+                "eventId": "hualinping-1935-05",
+                "date": "1935-05-30"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
         },
         {
           "id": "c6s6",
@@ -3172,6 +3317,40 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c9b3b",
+          "eventIds": [
+            "eyushan-1935-01",
+            "wengongling-1935-02",
+            "yuanjiagoukou-1935-07"
+          ],
+          "atlasTime": "1935-01-15",
+          "audio": "audio/c9b3b-yunjian.m4a",
+          "text": {
+            "zh": "一九三五年一月，红二十五军在鄂豫陕边创建新的根据地。二月，文公岭一战，打退陕军。七月二日，袁家沟口一战，全歼陕军警备第一旅，旅长唐嗣桐被俘。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "eyushan-1935-01",
+                "date": "1935-01-15"
+              },
+              {
+                "atMs": 6218,
+                "eventId": "wengongling-1935-02",
+                "date": "1935-02-05"
+              },
+              {
+                "atMs": 10213,
+                "eventId": "yuanjiagoukou-1935-07",
+                "date": "1935-07-02"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c9b4",
           "eventIds": [
             "red25-west-1935-07",
@@ -3262,6 +3441,7 @@
         {
           "id": "c9s1",
           "eventIds": [
+            "qingshizui-1935-10",
             "wuqi-1935-10",
             "qieweiba-1935-10",
             "yulinqiao-1935-10",
@@ -3270,33 +3450,38 @@
           "atlasTime": "1935-10-19",
           "audio": "audio/c9s1-yunjian.m4a",
           "text": {
-            "zh": "走了两万五千里，终于看见一块能落脚的地方。一九三五年十月十九日，中共中央率陕甘支队到达陕北吴起镇。这里已经是西北苏区。红军走了整整一年，终于看到了自己的根据地。十月二十一日，红军在吴起镇以西的切尾巴战役中，击溃尾追的东北军骑兵。十月二十五日，红十五军团在榆林桥歼灭东北军第一〇七师一部，俘团长高福源。十一月六日，在甘泉象鼻子湾，中央红军与红十五军团会师。"
+            "zh": "走了两万五千里，终于看见一块能落脚的地方。十月七日，红军在青石嘴歼灭东北军骑兵一部。一九三五年十月十九日，中共中央率陕甘支队到达陕北吴起镇。这里已经是西北苏区。红军走了整整一年，终于看到了自己的根据地。十月二十一日，红军在吴起镇以西的切尾巴战役中，击溃尾追的东北军骑兵。十月二十五日，红十五军团在榆林桥歼灭东北军第一〇七师一部，俘团长高福源。十一月六日，在甘泉象鼻子湾，中央红军与红十五军团会师。"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
-                "atMs": 4925,
+                "atMs": 4924,
+                "eventId": "qingshizui-1935-10",
+                "date": "1935-10-07"
+              },
+              {
+                "atMs": 10596,
                 "eventId": "wuqi-1935-10",
                 "date": "1935-10-19"
               },
               {
-                "atMs": 11577,
+                "atMs": 17248,
                 "eventId": "wuqi-1935-10",
                 "date": "1935-10-19"
               },
               {
-                "atMs": 18870,
+                "atMs": 24539,
                 "eventId": "qieweiba-1935-10",
                 "date": "1935-10-21"
               },
               {
-                "atMs": 26502,
+                "atMs": 32170,
                 "eventId": "yulinqiao-1935-10",
                 "date": "1935-10-25"
               },
               {
-                "atMs": 34774,
+                "atMs": 40440,
                 "eventId": "xiangbizibay-1935-11",
                 "date": "1935-11-06"
               }
@@ -3403,12 +3588,13 @@
           "eventIds": [
             "dongzheng-1936-02",
             "kmt-dongzheng-1936-02",
+            "guanshang-1936-02",
             "huishi-1936-05"
           ],
           "atlasTime": "1936-02-20",
           "audio": "audio/c9s4-yunjian.m4a",
           "text": {
-            "zh": "一九三六年二月，红军渡黄河东征。红一方面军以中国人民红军抗日先锋军的名义，进入山西，宣传抗日，扩大红军。阎锡山急调晋绥军堵截。红军在山西转战两个多月，歼敌七个团，扩红八千余人。五月，红军回师陕北。东征的目的不是占地盘，而是把抗日的旗帜打出去。"
+            "zh": "一九三六年二月，红军渡黄河东征。红一方面军以中国人民红军抗日先锋军的名义，进入山西，宣传抗日，扩大红军。阎锡山急调晋绥军堵截。红军在山西转战两个多月，歼敌七个团，扩红八千余人。东征期间，红军在关上村、兑九峪与晋绥军激战。五月，红军回师陕北。东征的目的不是占地盘，而是把抗日的旗帜打出去。"
           },
           "camera": {
             "mode": "event",
@@ -3424,12 +3610,17 @@
                 "date": "1936-02-20"
               },
               {
-                "atMs": 12483,
+                "atMs": 12484,
                 "eventId": "kmt-dongzheng-1936-02",
                 "date": "1936-02-20"
               },
               {
-                "atMs": 21644,
+                "atMs": 21647,
+                "eventId": "guanshang-1936-02",
+                "date": "1936-02-25"
+              },
+              {
+                "atMs": 27283,
                 "eventId": "huishi-1936-05",
                 "date": "1936-05-05"
               }
@@ -3464,12 +3655,13 @@
           "eventIds": [
             "xizheng-1936-05",
             "kmt-xizheng-1936-05",
+            "yanchi-1936-06",
             "xizheng-end-1936-07"
           ],
           "atlasTime": "1936-05-19",
           "audio": "audio/c9s5-yunjian.m4a",
           "text": {
-            "zh": "东征回师后，红军又发起西征。一九三六年五月，红一方面军向甘肃、宁夏进军，目标是打通与红二、红四方面军的联系。马鸿逵等部堵截，红军边走边打，先后占领环县、曲子、洪德城，开辟了陕甘宁边界的新区。七月，西征结束。三大主力会师的道路，被打开了。"
+            "zh": "东征回师后，红军又发起西征。一九三六年五月，红一方面军向甘肃、宁夏进军，目标是打通与红二、红四方面军的联系。马鸿逵等部堵截，红军边走边打，先后占领环县、曲子、洪德城，开辟了陕甘宁边界的新区。六月二十一日，西征红军解放盐池。七月，西征结束。三大主力会师的道路，被打开了。"
           },
           "camera": {
             "mode": "event",
@@ -3480,17 +3672,22 @@
                 "date": "1936-05-19"
               },
               {
-                "atMs": 3841,
+                "atMs": 3840,
                 "eventId": "xizheng-1936-05",
                 "date": "1936-05-19"
               },
               {
-                "atMs": 13253,
+                "atMs": 13249,
                 "eventId": "kmt-xizheng-1936-05",
                 "date": "1936-05-19"
               },
               {
-                "atMs": 22923,
+                "atMs": 22917,
+                "eventId": "yanchi-1936-06",
+                "date": "1936-06-21"
+              },
+              {
+                "atMs": 26717,
                 "eventId": "xizheng-end-1936-07",
                 "date": "1936-07-27"
               }
@@ -3601,6 +3798,34 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c10s2b",
+          "eventIds": [
+            "xiangechuanqian-tawo-1934-12",
+            "changde-qianzhi-1934-12"
+          ],
+          "atlasTime": "1934-12-10",
+          "audio": "audio/c10s2b-yunjian.m4a",
+          "text": {
+            "zh": "湘鄂川黔省委机关迁到塔卧，根据地继续经营。同月，红二、六军团出击常德，牵制湘军。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "xiangechuanqian-tawo-1934-12",
+                "date": "1934-12-10"
+              },
+              {
+                "atMs": 5633,
+                "eventId": "changde-qianzhi-1934-12",
+                "date": "1934-12-15"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c10s3",
           "eventIds": [
             "kmt-xiangechuanqian-1935-02",
@@ -3635,6 +3860,34 @@
                 "atMs": 27541,
                 "eventId": "banliyuan-1935-08",
                 "date": "1935-08-03"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s3b",
+          "eventIds": [
+            "sangzhi-recover-1935-04",
+            "longshan-siege-1935-06"
+          ],
+          "atlasTime": "1935-04-12",
+          "audio": "audio/c10s3b-yunjian.m4a",
+          "text": {
+            "zh": "四月十六日，红军收复桑植县城。六月，又围攻龙山县城，把湘军牢牢牵在湘鄂川黔。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "sangzhi-recover-1935-04",
+                "date": "1935-04-16"
+              },
+              {
+                "atMs": 4143,
+                "eventId": "longshan-siege-1935-06",
+                "date": "1935-06-18"
               }
             ]
           },
@@ -3770,6 +4023,7 @@
           "id": "c10s6",
           "eventIds": [
             "wumeng-1936-02",
+            "yizehe-1936-03",
             "zhezhuangba-1936-03"
           ],
           "atlasTime": "1936-02-27",
@@ -3828,6 +4082,28 @@
           "pauseAfterMs": 700
         },
         {
+          "id": "c10s6b",
+          "eventIds": [
+            "laibinpu-1936-03"
+          ],
+          "atlasTime": "1936-03-08",
+          "audio": "audio/c10s6b-yunjian.m4a",
+          "text": {
+            "zh": "三月二十三日，红军又在来宾铺打了一仗，随后转向盘县。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "laibinpu-1936-03",
+                "date": "1936-03-23"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
           "id": "c10s7",
           "eventIds": [
             "panxian-meeting-1936-03",
@@ -3861,6 +4137,50 @@
                 "atMs": 23328,
                 "eventId": "shigu-1936-04",
                 "date": "1936-04-25"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s8a",
+          "eventIds": [
+            "yaha-xueshan-1936-04",
+            "zangbala-shan-1936-06",
+            "daxueshan-1936-05",
+            "shaluli-shan-1936-05",
+            "erela-shan-1936-06",
+            "maila-shan-1936-06",
+            "shengooula-shan-1936-06"
+          ],
+          "atlasTime": "1936-04-30",
+          "audio": "audio/c10s8a-yunjian.m4a",
+          "text": {
+            "zh": "从四月到六月，红二、六军团翻过一座又一座雪山。雅哈、大雪山、沙鲁里、藏巴拉、恶热拉、麦拉、生欧拉，海拔一座比一座高。许多人倒下了，队伍没有停。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yaha-xueshan-1936-04",
+                "date": "1936-04-28",
+                "zoom": 6,
+                "lng": 99.8,
+                "lat": 28.8
+              },
+              {
+                "atMs": 5958,
+                "eventId": "zangbala-shan-1936-06",
+                "date": "1936-06-05",
+                "zoom": 6,
+                "lng": 99.8,
+                "lat": 28.8
+              },
+              {
+                "atMs": 14222,
+                "eventId": "shengooula-shan-1936-06",
+                "date": "1936-06-30"
               }
             ]
           },
@@ -3942,6 +4262,34 @@
             ]
           },
           "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s8c",
+          "eventIds": [
+            "niangniangba-1936-10",
+            "luojiabao-1936-10"
+          ],
+          "atlasTime": "1936-10-01",
+          "audio": "audio/c10s8c-yunjian.m4a",
+          "text": {
+            "zh": "十月，红二方面军北上途中，在娘娘坝、罗家堡与敌军激战。这是会师前的最后考验。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "niangniangba-1936-10",
+                "date": "1936-10-05"
+              },
+              {
+                "atMs": 6798,
+                "eventId": "luojiabao-1936-10",
+                "date": "1936-10-05"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
         }
       ]
     },
@@ -3957,6 +4305,34 @@
         "fadeMs": 2000
       },
       "segments": [
+        {
+          "id": "c11s1b",
+          "eventIds": [
+            "guangzhao-1935-01",
+            "shannan-1935-02"
+          ],
+          "atlasTime": "1935-01-22",
+          "audio": "audio/c11s1b-yunjian.m4a",
+          "text": {
+            "zh": "一九三五年一月，红四方面军发起广昭战役，未能拿下广元、昭化。二月，又打陕南战役，调动敌军，为嘉陵江渡江创造条件。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "guangzhao-1935-01",
+                "date": "1935-01-22"
+              },
+              {
+                "atMs": 7397,
+                "eventId": "shannan-1935-02",
+                "date": "1935-02-03"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
         {
           "id": "c11s1",
           "eventIds": [
@@ -4016,6 +4392,34 @@
                 "atMs": 13531,
                 "eventId": "maogong-occupy-1935-06",
                 "date": "1935-06-08"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s2b",
+          "eventIds": [
+            "qianfoshan-1935-05",
+            "maoxian-1935-05"
+          ],
+          "atlasTime": "1935-05-01",
+          "audio": "audio/c11s2b-yunjian.m4a",
+          "text": {
+            "zh": "五月，红四方面军在千佛山、伏泉山一线阻击川军，掩护主力西进。随后占领茂县，以此为中枢筹粮。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qianfoshan-1935-05",
+                "date": "1935-05-10"
+              },
+              {
+                "atMs": 7768,
+                "eventId": "maoxian-1935-05",
+                "date": "1935-05-15"
               }
             ]
           },
@@ -4130,23 +4534,26 @@
           "id": "c11s5b",
           "eventIds": [
             "zhabajia-shan-1936-04",
+            "yalokuo-shan-1936-04",
+            "shayong-shan-1936-04",
+            "yiliea-shan-1936-04",
             "zhanhua-1936-04"
           ],
           "atlasTime": "1936-04-04",
           "audio": "audio/c11s5b-yunjian.m4a",
           "text": {
-            "zh": "一九三六年四月，红四方面军先遣军翻越扎巴加山。四月四日夜，他们袭取瞻化，在川西高原上为北上会师做准备。"
+            "zh": "一九三六年四月，红四方面军先遣军翻越亚洛阔、沙拥、伊涅阿、扎巴加山。四月四日夜，他们袭取瞻化，在川西高原上为北上会师做准备。"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
-                "atMs": 101,
+                "atMs": 100,
                 "eventId": "zhabajia-shan-1936-04",
                 "date": "1936-04-04"
               },
               {
-                "atMs": 5749,
+                "atMs": 8298,
                 "eventId": "zhanhua-1936-04",
                 "date": "1936-04-04"
               }
