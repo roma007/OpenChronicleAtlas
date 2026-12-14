@@ -32,6 +32,15 @@ export const ch9b = {
       ],
     },
     {
+      id: 'c9b3b',
+      atlasTime: '1935-01-15',
+      lines: [
+        { t: '一九三五年一月，红二十五军在鄂豫陕边创建新的根据地。', event: 'eyushan-1935-01' },
+        { t: '二月，文公岭一战，打退陕军。', event: 'wengongling-1935-02' },
+        { t: '七月二日，袁家沟口一战，全歼陕军警备第一旅，旅长唐嗣桐被俘。', event: 'yuanjiagoukou-1935-07' },
+      ],
+    },
+    {
       id: 'c9b4',
       atlasTime: '1935-08-21',
       lines: [

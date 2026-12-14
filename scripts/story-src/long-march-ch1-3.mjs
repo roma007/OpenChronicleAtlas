@@ -245,6 +245,15 @@ export const ch3 = {
       ],
     },
     {
+      id: 'c3s2b',
+      atlasTime: '1934-12-28',
+      lines: [
+        { t: '黎平会议后，红军西进黔东南。', event: 'red-army-jin-qian-1934-12' },
+        { t: '十二月二十八日，黄平旧州分兵；二十九日，攻占瓮安县城。', event: 'jiuzhou-1934-12' },
+        { t: '部队逼近乌江，准备北渡遵义。', date: '1934-12-30', event: 'wengan-1934-12' },
+      ],
+    },
+    {
       id: 'c3s3',
       atlasTime: '1934-12-31',
       lines: [
@@ -271,7 +280,7 @@ export const ch3 = {
         { t: '一九三四年十二月二十九日，红一军团先遣队赶到乌江边。', date: '1934-12-29', bind: 'wujiang-1935-01' },
         { t: '十二月三十一日，右翼先头在回龙场与守敌隔河炮战。', date: '1934-12-31', event: 'ferry-huilongchang-1935-01' },
         
-        { t: '一九三五年一月一日到六日，红军分三路强渡：江界河、回龙场、茶山关。', date: '1935-01-01', event: 'wujiang-1935-01', zoom: 9 },
+        { t: '一九三五年一月一日到六日，红军分三路强渡：江界河、回龙场、茶山关。', date: '1935-01-01', event: 'wujiang-1935-01', zoom: 9, bind: ['ferry-jiangjiehe-1935-01', 'ferry-huilongchang-1935-01', 'ferry-chashanguan-1935-01'] },
         { t: '竹筏、浮桥、冷水、弹雨。红军击溃黔军四个团又两个营，约四千人，全部渡过乌江。', date: '1935-01-06' },
       ],
     },

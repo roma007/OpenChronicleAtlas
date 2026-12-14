@@ -23,6 +23,14 @@ export const ch10 = {
       ],
     },
     {
+      id: 'c10s2b',
+      atlasTime: '1934-12-10',
+      lines: [
+        { t: '湘鄂川黔省委机关迁到塔卧，根据地继续经营。', event: 'xiangechuanqian-tawo-1934-12' },
+        { t: '同月，红二、六军团出击常德，牵制湘军。', event: 'changde-qianzhi-1934-12' },
+      ],
+    },
+    {
       id: 'c10s3',
       atlasTime: '1935-04-12',
       lines: [
@@ -30,6 +38,14 @@ export const ch10 = {
         { t: '四月十二日，红二、六军团在桑植陈家河抓住敌军第五十八师孤军深入，两天之内连打陈家河、桃子溪两仗，歼其师部及两个旅。', event: 'chenjiahe-1935-04' },
         { t: '六月十二日，在湖北咸丰忠堡，红军围歼第四十一师，活捉师长张振汉。', event: 'zhongbao-1935-06' },
         { t: '八月三日，在宣恩板栗园，又歼灭第八十五师师部和两个团，击毙师长谢彬。', event: 'banliyuan-1935-08' },
+      ],
+    },
+    {
+      id: 'c10s3b',
+      atlasTime: '1935-04-12',
+      lines: [
+        { t: '四月十六日，红军收复桑植县城。', event: 'sangzhi-recover-1935-04' },
+        { t: '六月，又围攻龙山县城，把湘军牢牢牵在湘鄂川黔。', event: 'longshan-siege-1935-06' },
       ],
     },
     {
@@ -73,7 +89,7 @@ export const ch10 = {
       atlasTime: '1936-02-27',
       lines: [
         { t: '一九三六年二月下旬，红二、六军团被五个纵队围在乌蒙山区。', event: 'wumeng-1936-02' },
-        { t: '红军以赫章为中心，在乌蒙山里回旋。三月八日折返五十里，在以则河伏击追兵。', event: 'wumeng-1936-02' },
+        { t: '红军以赫章为中心，在乌蒙山里回旋。三月八日折返五十里，在以则河伏击追兵。', event: 'wumeng-1936-02', bind: 'yizehe-1936-03' },
         { t: '三月十二日，在哲庄坝伏击万耀煌纵队，歼其两个团。乌蒙山回旋战，走了一个多月，终于把敌人甩开。', event: 'zhezhuangba-1936-03' },
       ],
     },
@@ -86,6 +102,13 @@ export const ch10 = {
       ],
     },
     {
+      id: 'c10s6b',
+      atlasTime: '1936-03-08',
+      lines: [
+        { t: '三月二十三日，红军又在来宾铺打了一仗，随后转向盘县。', event: 'laibinpu-1936-03' },
+      ],
+    },
+    {
       id: 'c10s7',
       atlasTime: '1936-03-30',
       lines: [
@@ -93,6 +116,15 @@ export const ch10 = {
         { t: '红二、六军团开会，决定放弃在滇黔边建立根据地的计划，北渡金沙江，与红四方面军会合。', event: 'panxian-meeting-1936-03' },
         { t: '四月八日，红二军团抢占禄劝普渡河，与滇军激战；九日，红六师在六甲阻击追兵。', event: 'puduhe-1936-04' },
         { t: '四月二十五日，红二、六军团在丽江石鼓、巨甸一线渡过金沙江。', event: 'shigu-1936-04' },
+      ],
+    },
+    {
+      id: 'c10s8a',
+      atlasTime: '1936-04-30',
+      lines: [
+        { t: '从四月到六月，红二、六军团翻过一座又一座雪山。', event: 'yaha-xueshan-1936-04', lng: 99.8, lat: 28.8, zoom: 6 },
+        { t: '雅哈、大雪山、沙鲁里、藏巴拉、恶热拉、麦拉、生欧拉，海拔一座比一座高。', event: 'zangbala-shan-1936-06', lng: 99.8, lat: 28.8, zoom: 6, bind: ['yaha-xueshan-1936-04', 'daxueshan-1936-05', 'shaluli-shan-1936-05', 'erela-shan-1936-06', 'maila-shan-1936-06', 'shengooula-shan-1936-06'] },
+        { t: '许多人倒下了，队伍没有停。', date: '1936-06-30', event: 'shengooula-shan-1936-06' },
       ],
     },
     {
@@ -117,6 +149,14 @@ export const ch10 = {
         { t: '这是红二方面军北上会师前的重要一战。', date: '1936-09-28' },
       ],
     },
+    {
+      id: 'c10s8c',
+      atlasTime: '1936-10-01',
+      lines: [
+        { t: '十月，红二方面军北上途中，在娘娘坝、罗家堡与敌军激战。', event: 'niangniangba-1936-10' },
+        { t: '这是会师前的最后考验。', date: '1936-10-05', event: 'luojiabao-1936-10' },
+      ],
+    },
   ],
 };
 
@@ -125,6 +165,14 @@ export const ch11 = {
   title: { zh: '第十二章 红四方面军：南下与回头', en: 'Chapter 12: The Fourth Front Army' },
   music: 'audio/music/lm-11.m4a',
   segments: [
+    {
+      id: 'c11s1b',
+      atlasTime: '1935-01-22',
+      lines: [
+        { t: '一九三五年一月，红四方面军发起广昭战役，未能拿下广元、昭化。', event: 'guangzhao-1935-01' },
+        { t: '二月，又打陕南战役，调动敌军，为嘉陵江渡江创造条件。', event: 'shannan-1935-02' },
+      ],
+    },
     {
       id: 'c11s1',
       atlasTime: '1935-03-28',
@@ -142,6 +190,14 @@ export const ch11 = {
         { t: '渡过嘉陵江，红四方面军向西发展。', event: 'tumen-1935-05' },
         { t: '一九三五年五月，发起土门战役，夺取伏泉山、千佛山和土门隘口，打开西入岷江的通道。', event: 'tumen-1935-05' },
         { t: '六月八日，第三十军政委李先念率部攻占懋功，前出达维，筹备粮盐，等待中央红军。', event: 'maogong-occupy-1935-06' },
+      ],
+    },
+    {
+      id: 'c11s2b',
+      atlasTime: '1935-05-01',
+      lines: [
+        { t: '五月，红四方面军在千佛山、伏泉山一线阻击川军，掩护主力西进。', event: 'qianfoshan-1935-05' },
+        { t: '随后占领茂县，以此为中枢筹粮。', event: 'maoxian-1935-05' },
       ],
     },
     {
@@ -176,7 +232,7 @@ export const ch11 = {
       id: 'c11s5b',
       atlasTime: '1936-04-04',
       lines: [
-        { t: '一九三六年四月，红四方面军先遣军翻越扎巴加山。', event: 'zhabajia-shan-1936-04' },
+        { t: '一九三六年四月，红四方面军先遣军翻越亚洛阔、沙拥、伊涅阿、扎巴加山。', event: 'zhabajia-shan-1936-04', bind: ['yalokuo-shan-1936-04', 'shayong-shan-1936-04', 'yiliea-shan-1936-04'] },
         { t: '四月四日夜，他们袭取瞻化，在川西高原上为北上会师做准备。', event: 'zhanhua-1936-04' },
       ],
     },
