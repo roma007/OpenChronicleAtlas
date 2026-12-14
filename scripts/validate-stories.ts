@@ -74,6 +74,29 @@ for (const atlasId of atlasIds) {
             throw new Error(`段 ${segment.id} 缺少音频文件 ${segment.audio}`);
           }
 
+          // 文本与时间戳必须同批生成：改了旁白却没重录，cue 文本会对不上。
+          const timingPath = audioPath.replace(/\.[^./]+$/, '.timing.json');
+          if (!fs.existsSync(timingPath)) {
+            throw new Error(
+              `段 ${segment.id} 缺少时间戳 ${path.relative(root, timingPath)}；` +
+                `请运行 STORY_ONLY=${segment.id} python3 scripts/build-story-timing.py`,
+            );
+          }
+          const timing = JSON.parse(fs.readFileSync(timingPath, 'utf8')) as {
+            cues?: Array<{ text?: string }>;
+          };
+          const joinedCues = (timing.cues ?? [])
+            .map((cue) => cue.text ?? '')
+            .join('')
+            .replace(/\s+/g, '');
+          const narration = segment.text.zh.replace(/\s+/g, '');
+          if (joinedCues && joinedCues !== narration) {
+            throw new Error(
+              `段 ${segment.id} 的旁白文本与 ${path.relative(root, timingPath)} 不一致：` +
+                `改文案必须同批重录音频并重建时间戳（STORY_ONLY=${segment.id}）`,
+            );
+          }
+
           if (segment.route) {
             const exists = dataset.routes.some(
               (route) =>
