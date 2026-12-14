@@ -2152,6 +2152,52 @@
           "en": "Sun Du’s Yunnan column"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.92,
+            27.72
+          ],
+          [
+            106.6664,
+            27.5825
+          ],
+          [
+            106.373,
+            27.86
+          ],
+          [
+            105.81,
+            28.18
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-sichuan-army",
+        "startDate": "1935-03-11",
+        "endDate": "1935-03-22",
+        "order": 123,
+        "segmentType": "advance",
+        "name": {
+          "zh": "川军郭勋祺部遵义—茅台—古蔺（西渡尾追）",
+          "en": "Guo Xunqi’s Sichuan troops: Zunyi–Maotai–Gulin (westward pursuit)"
+        },
+        "description": {
+          "zh": "郭勋祺部 3 个旅 3 月 11 日进占遵义，红军三渡赤水后奉命由茅台西渡尾追，向古蔺方向推进；红军 21 日至 22 日东渡赤水，郭部扑空，24 日前后已回师赤水河东岸土城一带。路线按城镇走廊补点，仍为示意。",
+          "en": "Guo Xunqi’s three brigades occupied Zunyi on 11 March; after the Red Army’s third crossing they were ordered west across the Chishui at Maotai and advanced toward Gulin. The Red Army crossed back east on 21–22 March, the pursuit found nothing, and by about 24 March Guo’s force was back on the east bank around Tucheng. The route is densified along town corridors but remains schematic."
+        },
+        "extensions": {
+          "precision": "corridor"
+        },
+        "label": {
+          "zh": "川军 郭勋祺部",
+          "en": "Guo Xunqi’s Sichuan troops"
+        }
+      }
     }
   ]
 }
