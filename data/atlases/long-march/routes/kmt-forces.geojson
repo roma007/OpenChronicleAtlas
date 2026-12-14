@@ -315,39 +315,56 @@
         "type": "LineString",
         "coordinates": [
           [
-            107.89,
-            27.22
+            106.95,
+            27.31
           ],
           [
-            107.18,
-            27.18
+            106.98,
+            27.32
           ],
           [
-            106.8,
-            27.1
+            107.008,
+            27.3
+          ],
+          [
+            107.25,
+            27.36
+          ],
+          [
+            107.36,
+            27.29
+          ],
+          [
+            107.46,
+            27.33
+          ],
+          [
+            107.55,
+            27.31
           ]
         ]
       },
       "properties": {
         "entityId": "kmt-guizhou-army",
-        "startDate": "1935-01-01",
+        "startDate": "1934-12-20",
         "endDate": "1935-01-06",
         "order": 5,
         "segmentType": "defense",
         "name": {
-          "zh": "乌江防线（黔军）",
-          "en": "Wu River Defense Line (Guizhou Army)"
+          "zh": "乌江防线（黔军侯之担部，茶山关—回龙场）",
+          "en": "Wu River defence line (Hou Zhidan’s Guizhou troops, Chashanguan–Huilongchang)"
         },
         "description": {
-          "zh": "黔军王家烈第二十五军及侯之担等部依托乌江设防。路线为示意简化，待史料校订。",
-          "en": "Guizhou troops of Wang Jialie’s 25th Army and Hou Zhidan’s units defended the Wu River line. Route is schematic and awaits historical review."
+          "zh": "黔军侯之担部 5 个团又 1 个机炮营依托乌江北岸茶山关至回龙场 10 余处渡口设防，长约 200 里，焚船拆房、构筑工事。防线自 1934 年 12 月中旬即已存在，红军 1935 年 1 月 1—6 日由此突破。本段按渡口顺序连线表示防线位置，不表示逐日修筑过程。",
+          "en": "Hou Zhidan’s five regiments and one machine-gun/artillery battalion held more than ten ferries from Chashanguan to Huilongchang on the north bank, a line about 200 li long, burning boats and building fortifications. The line existed from mid-December 1934 and was breached by the Red Army on 1–6 January 1935. The geometry joins the ferries in order to show the line’s position, not a day-by-day construction sequence."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "sourced",
+          "staticUntilEnd": true
         },
         "label": {
-          "zh": "黔军 第25军",
-          "en": "Guizhou 25th Army"
+          "zh": "黔军 第25军 侯之担部",
+          "en": "Guizhou 25th Army (Hou Zhidan)"
         }
       }
     },
