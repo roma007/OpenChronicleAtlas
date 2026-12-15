@@ -2961,6 +2961,48 @@
           "en": "Red Army main force, Tiziyan"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.18,
+            26.9
+          ],
+          [
+            117.47,
+            26.73
+          ],
+          [
+            117.79,
+            26.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1934-01-05",
+        "endDate": "1934-01-25",
+        "order": 202,
+        "segmentType": "advance",
+        "name": {
+          "zh": "东方军由泰宁再入闽，围攻沙县",
+          "en": "Eastern Army re-enters Fujian from Taining and besieges Shaxian"
+        },
+        "description": {
+          "zh": "1934 年 1 月初，红三军团（东方军）由泰宁集结地再度入闽，经将乐进驻沙县，1 月 11 日包围县城，1 月 25 日攻克。路线为示意。",
+          "en": "In early January 1934 the Red 3rd Army Corps (Eastern Army) marched from its assembly area at Taining back into Fujian via Jiangle to Shaxian, besieged the town on 11 January and took it on 25 January. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红三军团 攻沙县",
+          "en": "Red 3rd Army Corps at Shaxian"
+        }
+      }
     }
   ]
 }

@@ -497,7 +497,7 @@
         "en": "Xiang-E-Gan Soviet Area (base-area extent)"
       },
       "color": "#A63A5B",
-      "order": 9.0,
+      "order": 9,
       "description": {
         "zh": "湘鄂赣苏区与湘鄂赣边游击区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。边界据史料所载县份手绘，标 precision=schematic，非实际控制线。",
         "en": "Schematic extent layer for the Xiang-E-Gan Soviet Area and its guerrilla successor, used only for the base-area overlay and not for event or route attribution. The boundary is hand-drawn from the counties recorded in the sources and marked precision=schematic; it is not a control line."
@@ -552,6 +552,32 @@
       },
       "extensions": {
         "legend": false
+      }
+    },
+    {
+      "id": "kmt-zhejiang-security",
+      "name": {
+        "zh": "浙江保安部队",
+        "en": "Zhejiang Security Troops"
+      },
+      "color": "#0E7490",
+      "order": 20.5,
+      "description": {
+        "zh": "浙江省保安处所属保安团、保安警察大队等地方武装，1934 年追击红七军团。",
+        "en": "Local security regiments and police battalions under the Zhejiang Security Department, which pursued the Red 7th Army Corps in 1934."
+      }
+    },
+    {
+      "id": "kmt-reserve-army",
+      "name": {
+        "zh": "国民党军预备军",
+        "en": "KMT Reserve Army"
+      },
+      "color": "#7C3AED",
+      "order": 21.5,
+      "description": {
+        "zh": "国民党军预备军（陈调元部），1934 年 10 月在皖赣边参与围剿红七军团。",
+        "en": "The KMT Reserve Army under Chen Diaoyuan, which took part in encircling the Red 7th Army Corps in the Anhui–Jiangxi border area in October 1934."
       }
     }
   ],

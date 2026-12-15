@@ -3149,10 +3149,10 @@
         ]
       },
       "properties": {
-        "entityId": "kmt-central-army",
+        "entityId": "kmt-zhejiang-security",
         "startDate": "1934-08-28",
         "endDate": "1934-09-10",
-        "order": 146,
+        "order": 1,
         "segmentType": "advance",
         "name": {
           "zh": "浙江保安第三团等部 回防庆元追击红七军团",
@@ -3191,10 +3191,10 @@
         ]
       },
       "properties": {
-        "entityId": "kmt-central-army",
+        "entityId": "kmt-reserve-army",
         "startDate": "1934-10-25",
         "endDate": "1934-11-05",
-        "order": 147,
+        "order": 1,
         "segmentType": "defense",
         "name": {
           "zh": "预备军陈调元部 皖赣边六路围剿封锁线",
@@ -3848,6 +3848,212 @@
         "label": {
           "zh": "十九路军 南撤",
           "en": "十九路军 南撤"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.18,
+            26.64
+          ],
+          [
+            117.98,
+            26.5
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1934-01-13",
+        "endDate": "1934-01-15",
+        "order": 146,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第4师由南平驰援沙县，青州受阻",
+          "en": "第4师由南平驰援沙县，青州受阻"
+        },
+        "description": {
+          "zh": "蒋介石主力第 4 师由南平向沙县驰援，1 月 15 日在青州附近遭红四师阻击，被歼团长以下 200 余人。 路线为示意。",
+          "en": "蒋介石主力第 4 师由南平向沙县驰援，1 月 15 日在青州附近遭红四师阻击，被歼团长以下 200 余人。 Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 第4师（南平驰援）",
+          "en": "中央军 第4师（南平驰援）"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.28,
+            26.86
+          ],
+          [
+            104.336,
+            27.332
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1936-03-01",
+        "endDate": "1936-03-10",
+        "order": 147,
+        "segmentType": "advance",
+        "name": {
+          "zh": "樊崧甫纵队 由威宁向以则河尾追",
+          "en": "樊崧甫纵队 由威宁向以则河尾追"
+        },
+        "description": {
+          "zh": "樊崧甫纵队（第二十八师）由威宁向赫章以则河方向尾追红军，3 月 8 日在以则河遭红二、六军团伏击。 路线为示意。",
+          "en": "樊崧甫纵队（第二十八师）由威宁向赫章以则河方向尾追红军，3 月 8 日在以则河遭红二、六军团伏击。 Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 樊崧甫纵队",
+          "en": "中央军 樊崧甫纵队"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.29,
+            27.3
+          ],
+          [
+            104.87,
+            27.44
+          ],
+          [
+            104.32,
+            27.35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1936-03-01",
+        "endDate": "1936-03-20",
+        "order": 148,
+        "segmentType": "advance",
+        "name": {
+          "zh": "郝梦龄纵队 由毕节向镇雄、奎香合围",
+          "en": "郝梦龄纵队 由毕节向镇雄、奎香合围"
+        },
+        "description": {
+          "zh": "郝梦龄纵队由毕节方向向镇雄、奎香推进，参与对乌蒙山区红二、六军团的合围。 路线为示意。",
+          "en": "郝梦龄纵队由毕节方向向镇雄、奎香推进，参与对乌蒙山区红二、六军团的合围。 Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 郝梦龄纵队",
+          "en": "中央军 郝梦龄纵队"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.72,
+            27.34
+          ],
+          [
+            104.28,
+            26.86
+          ],
+          [
+            104.73,
+            27.12
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1936-03-05",
+        "endDate": "1936-03-20",
+        "order": 149,
+        "segmentType": "advance",
+        "name": {
+          "zh": "郭汝栋纵队 由昭通向威宁、赫章追堵",
+          "en": "郭汝栋纵队 由昭通向威宁、赫章追堵"
+        },
+        "description": {
+          "zh": "郭汝栋纵队由昭通方向向威宁、赫章推进，3 月 13 日在财神塘与红军遭遇。 路线为示意。",
+          "en": "郭汝栋纵队由昭通方向向威宁、赫章推进，3 月 13 日在财神塘与红军遭遇。 Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 郭汝栋纵队",
+          "en": "中央军 郭汝栋纵队"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.03,
+            27.03
+          ],
+          [
+            105.6,
+            27.14
+          ],
+          [
+            105.29,
+            27.3
+          ],
+          [
+            104.28,
+            26.86
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-hunan-army",
+        "startDate": "1936-02-27",
+        "endDate": "1936-03-25",
+        "order": 33,
+        "segmentType": "advance",
+        "name": {
+          "zh": "李觉纵队 由黔西向毕节、威宁堵截",
+          "en": "李觉纵队 由黔西向毕节、威宁堵截"
+        },
+        "description": {
+          "zh": "湘军李觉纵队由黔西、大方向毕节、威宁方向堵截红军，企图与尾追各部夹击红二、六军团于乌蒙山区。 路线为示意。",
+          "en": "湘军李觉纵队由黔西、大方向毕节、威宁方向堵截红军，企图与尾追各部夹击红二、六军团于乌蒙山区。 Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "湘军 李觉纵队",
+          "en": "湘军 李觉纵队"
         }
       }
     }
