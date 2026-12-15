@@ -7,7 +7,7 @@ import {
   parseDateString,
   resolveLocalized,
   storyCameraCues,
-  storyClockAt,
+  storyClockMs,
   storyFileSchema,
   storyTimingPath,
   wgs84ToGcj02,
@@ -221,7 +221,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
         requestView({
           lng: point.lng,
           lat: point.lat,
-          zoom: segment.camera?.zoom ?? 7,
+          zoom: segment.camera?.zoom ?? 9,
         });
       }
     },
@@ -256,7 +256,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       requestView({
         lng: point.lng,
         lat: point.lat,
-        zoom: cue.zoom ?? segment.camera?.zoom ?? 7,
+        zoom: cue.zoom ?? segment.camera?.zoom ?? 9,
       });
     },
     [dataset, focusIdsFor, requestView, setFocusEventIds],
@@ -279,6 +279,30 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       if (nextCue) applyCameraCue(segment, nextCue);
     },
     [applyCameraCue],
+  );
+
+  /**
+   * 地图时钟：跟着旁白一句一句往前走。
+   * 每句 cue 有 date（开始）与 toDate（做完），整句时长里线性推进，
+   * 路线和箭头才会边讲边画出来，而不是所有要素都在句首「啪」地出现。
+   */
+  const clockTickRef = useRef(0);
+  const syncClock = useCallback(
+    (atMs: number) => {
+      const segment = currentRef.current?.segment;
+      const audio = audioRef.current;
+      if (!segment || !audio) return;
+      // 与时间轴播放同一节奏：约 30fps，避免每帧重画几百条路线
+      const now = performance.now();
+      if (now - clockTickRef.current < 33) return;
+      clockTickRef.current = now;
+      const next = storyClockMs(segment, atMs, audio.duration * 1000);
+      if (next === null) return;
+      setCurrentTime(next);
+      setDisplayTime(next);
+      applyCameraCueForTime(segment, atMs);
+    },
+    [applyCameraCueForTime, setCurrentTime],
   );
 
   // 切段：换音频、定位地图、复位进度。
@@ -432,18 +456,21 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     updateSubtitle((audioRef.current?.currentTime ?? 0) * 1000);
   }, [subtitleParts, updateSubtitle]);
 
-  // 播放时用 rAF 推进字幕；只在半句变化时 setState，避免每帧重渲染
+  // 播放时用 rAF 推进字幕与地图时钟；字幕只在半句变化时 setState，时钟节流到约 30fps
   useEffect(() => {
     if (!playing || subtitleParts.length === 0) return;
     let frame = 0;
     const tick = () => {
       const audio = audioRef.current;
-      if (audio) updateSubtitle(audio.currentTime * 1000);
+      if (audio) {
+        updateSubtitle(audio.currentTime * 1000);
+        syncClock(audio.currentTime * 1000);
+      }
       frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, [playing, subtitleParts, updateSubtitle]);
+  }, [playing, subtitleParts, syncClock, updateSubtitle]);
 
   // 卸载时停掉音频与定时器
   useEffect(
@@ -530,17 +557,8 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     if (!audio || !current) return;
     setProgress(audio.currentTime);
     updateSubtitle(audio.currentTime * 1000);
-    const clock = storyClockAt(
-      current.segment,
-      audio.currentTime * 1000,
-      audio.duration * 1000,
-    );
-    if (clock) {
-      const next = parseDateString(clock);
-      setCurrentTime(next);
-      setDisplayTime(next);
-    }
-    applyCameraCueForTime(current.segment, audio.currentTime * 1000);
+    clockTickRef.current = 0;
+    syncClock(audio.currentTime * 1000);
   };
 
   const onEnded = () => {
@@ -559,15 +577,8 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     audio.currentTime = value;
     setProgress(value);
     updateSubtitle(value * 1000);
-    const clock = current
-      ? storyClockAt(current.segment, value * 1000, audio.duration * 1000)
-      : null;
-    if (clock) {
-      const next = parseDateString(clock);
-      setCurrentTime(next);
-      setDisplayTime(next);
-    }
-    applyCameraCueForTime(current.segment, value * 1000);
+    clockTickRef.current = 0;
+    syncClock(value * 1000);
   };
 
   // 全片一条进度条：按总时长定位到某段音频的内部位置
