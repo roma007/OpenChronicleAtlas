@@ -2410,6 +2410,148 @@
           "en": "Eastern Route Army at Ruijin"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.77,
+            27.92
+          ],
+          [
+            117.06,
+            27.7
+          ],
+          [
+            117.33,
+            27.54
+          ],
+          [
+            117.49,
+            27.34
+          ],
+          [
+            117.81,
+            26.79
+          ],
+          [
+            118.18,
+            26.64
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1933-12-01",
+        "endDate": "1934-01-05",
+        "order": 125,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第五路军由赣东入闽（金溪—光泽—邵武—延平）",
+          "en": "5th Route Army enters Fujian from eastern Jiangxi"
+        },
+        "description": {
+          "zh": "第五路军四个师加总预备队一师由金溪、资溪入闽，1933 年 12 月 20 日左右集中光泽，经邵武、顺昌拊十九路军之背，1934 年 1 月 5 日攻占延平。路线为示意。",
+          "en": "Four divisions of the 5th Route Army plus one reserve division entered Fujian via Jinxi and Zixi, concentrated near Guangze around 20 December 1933, struck the 19th Route Army’s rear through Shaowu and Shunchang, and took Yanping on 5 January 1934. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "第五路军 由赣东入闽",
+          "en": "5th Route Army into Fujian"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.19,
+            28.44
+          ],
+          [
+            118.54,
+            27.92
+          ],
+          [
+            118.32,
+            27.05
+          ],
+          [
+            118.18,
+            26.64
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1933-12-01",
+        "endDate": "1934-01-05",
+        "order": 126,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第二、四路军由浙赣边入闽（广丰—浦城—建瓯—延平）",
+          "en": "2nd and 4th Route Armies enter Fujian via Guangfeng, Pucheng and Jian’ou"
+        },
+        "description": {
+          "zh": "第二路军两师从上饶、广丰入闽，第四路军两师从浙西入闽，总预备队两师 12 月 15 日前集中浦城，分由建瓯、屏南攻击延平、水口；1934 年 1 月 5 日攻占延平。路线为示意。",
+          "en": "Two divisions of the 2nd Route Army entered via Shangrao and Guangfeng and two divisions of the 4th Route Army from western Zhejiang, with two reserve divisions concentrating at Pucheng by 15 December 1933 to attack Yanping and Shuikou; Yanping fell on 5 January 1934. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "第二、四路军 由浙赣边入闽",
+          "en": "2nd & 4th Route Armies into Fujian"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.18,
+            26.64
+          ],
+          [
+            118.86,
+            26.22
+          ],
+          [
+            119.3,
+            26.08
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1934-01-05",
+        "endDate": "1934-01-16",
+        "order": 127,
+        "segmentType": "advance",
+        "name": {
+          "zh": "中央军由延平进占福州",
+          "en": "Central troops take Fuzhou from Yanping"
+        },
+        "description": {
+          "zh": "延平、水口、古田失守后，南京政府军向福州推进，1934 年 1 月 16 日进占福州。路线为示意。",
+          "en": "After Yanping, Shuikou and Gutian fell, government troops advanced on Fuzhou and occupied it on 16 January 1934. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 进占福州",
+          "en": "Central troops at Fuzhou"
+        }
+      }
     }
   ]
 }
