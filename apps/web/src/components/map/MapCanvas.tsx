@@ -158,6 +158,8 @@ interface MarkerEntry {
   importance: number;
   /** 已换算到 GCJ-02 的落点，用于标签避让 */
   point: [number, number];
+  /** 同坐标多主体拆点时的经纬度偏移（度），避免两个主体互相盖住 */
+  offset: [number, number];
   /** 该聚合点发生过的历史事件数 */
   count: number;
   entityText: string;
@@ -168,6 +170,8 @@ interface MarkerGroup {
   key: string;
   events: AtlasEvent[];
   center: [number, number];
+  /** 同坐标多主体拆点时的偏移（度） */
+  offset?: [number, number];
 }
 
 interface TerritoryEntry {
@@ -223,7 +227,10 @@ function applyEventMarkerState(
   if (entry.displayedId !== event.id) {
     const entityId = event.entityIds[0];
     const entity = entityId ? entitiesById.get(entityId) : undefined;
-    const point = wgs84ToGcj02(event.location.lng, event.location.lat);
+    const point = wgs84ToGcj02(
+      event.location.lng + entry.offset[0],
+      event.location.lat + entry.offset[1],
+    );
     const name = resolveLocalized(event.name, locale);
     const entityName = entity ? resolveLocalized(entity.name, locale) : '';
     const color = entity?.color ?? '#8c2f24';
@@ -1626,25 +1633,82 @@ export function MapCanvas() {
     // 低缩放按网格聚合为一个圆点；高缩放按精确坐标拆分，让不同地点各有自己的点。
     // 每个圆点只显示当前时间最新的事件，旧事件被同点的新事件覆盖后隐藏。
     const markerGroups = clusters.flatMap((cluster): MarkerGroup[] => {
-      if (zoom < MARKER_SPLIT_ZOOM) {
-        return [{ key: cluster.id, events: cluster.events, center: cluster.center }];
-      }
-      const buckets = new Map<string, AtlasEvent[]>();
+      // 同一坐标（100m 网格）上若有两方主体的事件（如照金红军与国民党军合围），
+      // 按主体拆成各自的小点并轻微错位：否则最新事件会把另一方完全盖住。
+      const byBucket = new Map<string, AtlasEvent[]>();
       for (const event of cluster.events) {
         const bucketKey = `${Math.round(event.location.lng * 1000)}:${Math.round(event.location.lat * 1000)}`;
-        const bucket = buckets.get(bucketKey);
+        const bucket = byBucket.get(bucketKey);
         if (bucket) bucket.push(event);
-        else buckets.set(bucketKey, [event]);
+        else byBucket.set(bucketKey, [event]);
       }
-      return [...buckets.entries()].map(([bucketKey, events]) => ({
-        key: `${cluster.id}:${bucketKey}`,
-        events,
-        center: [events[0]!.location.lng, events[0]!.location.lat] as [number, number],
-      }));
+      const groups: MarkerGroup[] = [];
+      const remaining: AtlasEvent[] = [];
+      for (const [bucketKey, events] of byBucket) {
+        const byEntity = new Map<string, AtlasEvent[]>();
+        for (const event of events) {
+          const entityKey = event.entityIds[0] ?? '__none__';
+          const list = byEntity.get(entityKey);
+          if (list) list.push(event);
+          else byEntity.set(entityKey, [event]);
+        }
+        if (byEntity.size <= 1) {
+          remaining.push(...events);
+          continue;
+        }
+        const base = events[0]!.location;
+        const entries = [...byEntity.entries()].sort((left, right) =>
+          left[0].localeCompare(right[0]),
+        );
+        const radius = 0.04;
+        const lngScale = 1 / Math.cos((base.lat * Math.PI) / 180);
+        entries.forEach(([entityKey, list], index) => {
+          const angle = (Math.PI * 2 * index) / entries.length - Math.PI / 2;
+          const offset: [number, number] = [
+            Math.cos(angle) * radius * lngScale,
+            Math.sin(angle) * radius,
+          ];
+          groups.push({
+            key: `${cluster.id}:${bucketKey}:${entityKey}`,
+            events: list,
+            center: [base.lng, base.lat],
+            offset,
+          });
+        });
+      }
+      if (remaining.length > 0) {
+        if (zoom < MARKER_SPLIT_ZOOM) {
+          const lng = remaining.reduce((sum, event) => sum + event.location.lng, 0) / remaining.length;
+          const lat = remaining.reduce((sum, event) => sum + event.location.lat, 0) / remaining.length;
+          groups.push({
+            key: cluster.id,
+            events: remaining,
+            center: [lng, lat],
+          });
+        } else {
+          // 高缩放按精确坐标拆分，让不同地点各有自己的点。
+          const buckets = new Map<string, AtlasEvent[]>();
+          for (const event of remaining) {
+            const bucketKey = `${Math.round(event.location.lng * 1000)}:${Math.round(event.location.lat * 1000)}`;
+            const bucket = buckets.get(bucketKey);
+            if (bucket) bucket.push(event);
+            else buckets.set(bucketKey, [event]);
+          }
+          for (const [bucketKey, events] of buckets) {
+            groups.push({
+              key: `${cluster.id}:${bucketKey}`,
+              events,
+              center: [events[0]!.location.lng, events[0]!.location.lat],
+            });
+          }
+        }
+      }
+      return groups;
     });
 
     for (const group of markerGroups) {
-      const point = wgs84ToGcj02(group.center[0], group.center[1]);
+      const offset: [number, number] = group.offset ?? [0, 0];
+      const point = wgs84ToGcj02(group.center[0] + offset[0], group.center[1] + offset[1]);
 
       const element = document.createElement('button');
       element.type = 'button';
@@ -1682,6 +1746,7 @@ export function MapCanvas() {
         active: false,
         importance: 1,
         point: [point.lng, point.lat],
+        offset,
         count: 0,
         entityText: '',
         nameText: '',
