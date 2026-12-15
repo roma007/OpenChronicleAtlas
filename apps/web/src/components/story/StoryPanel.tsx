@@ -67,6 +67,11 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   const timingsRef = useRef<Record<string, StoryTimingFile>>({});
   const pendingSeekRef = useRef<number | null>(null);
   const playAfterLoadRef = useRef(false);
+  // 签名媒体链接有时效（MEDIA_TOKEN_TTL_SECONDS，默认 10 分钟）：
+  // 记下到期时间与刷新状态，暂停久了再点播放时换一条新链接，避免静默失败。
+  const mediaExpiresAtRef = useRef<number | null>(null);
+  const mediaRefreshRef = useRef(false);
+  const mediaRetryRef = useRef(0);
   const advanceTimerRef = useRef<number | undefined>(undefined);
   const cueIndexRef = useRef(-1);
   const speedRef = useRef(speed);
@@ -318,6 +323,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     const loadPublicAudio = () => {
       if (!audio) return;
       audio.pause();
+      mediaExpiresAtRef.current = null;
       audio.src = dataUrl(`${atlasId}/${segment.audio}`);
       audio.load();
       audio.playbackRate = speedRef.current;
@@ -330,6 +336,8 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     }
 
     audio.pause();
+    mediaExpiresAtRef.current = null;
+    mediaRetryRef.current = 0;
     setProgress(0);
     seekMapToSegment(segment);
 
@@ -341,9 +349,10 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     void useMembershipStore
       .getState()
       .playbackUrl(atlasId, segment.id)
-      .then((url) => {
+      .then((result) => {
         if (cancelled) return;
-        audio.src = url;
+        mediaExpiresAtRef.current = result.expiresAt;
+        audio.src = result.url;
         audio.load();
         audio.playbackRate = speedRef.current;
         setPaywallOpen(false);
@@ -367,6 +376,55 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     };
     // speed 只影响播放速率，不触发重新加载
   }, [atlasId, current?.segment.id, seekMapToSegment]);
+
+  // 签名媒体链接到期后换一条新链接：保持当前播放位置，按需继续播放。
+  // 切段途中返回的结果会被丢弃，避免覆盖新段自己的加载。
+  const refreshMediaUrl = useCallback(
+    (resume: boolean): Promise<boolean> => {
+      const segment = currentRef.current?.segment;
+      const audio = audioRef.current;
+      if (!segment || !audio || !membershipEnabled) return Promise.resolve(false);
+      if (mediaRefreshRef.current) return Promise.resolve(false);
+      mediaRefreshRef.current = true;
+      const segmentId = segment.id;
+      const rawPosition = Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
+      const atEnd =
+        Number.isFinite(audio.duration) &&
+        audio.duration > 0 &&
+        rawPosition >= audio.duration - 0.05;
+      return useMembershipStore
+        .getState()
+        .playbackUrl(atlasId, segmentId)
+        .then((result) => {
+          if (currentRef.current?.segment.id !== segmentId) return false;
+          mediaExpiresAtRef.current = result.expiresAt;
+          pendingSeekRef.current = atEnd ? 0 : rawPosition;
+          playAfterLoadRef.current = resume;
+          audio.src = result.url;
+          audio.load();
+          audio.playbackRate = speedRef.current;
+          setPaywallOpen(false);
+          return true;
+        })
+        .catch((playbackError: unknown) => {
+          setPlaying(false);
+          if (playbackError instanceof MembershipRequiredError) {
+            setPaywallOpen(true);
+          } else {
+            setError(
+              playbackError instanceof Error
+                ? playbackError.message
+                : tRef.current('story.error'),
+            );
+          }
+          return false;
+        })
+        .finally(() => {
+          mediaRefreshRef.current = false;
+        });
+    },
+    [atlasId],
+  );
 
   useEffect(() => {
     if (audioRef.current) audioRef.current.playbackRate = speed;
@@ -507,6 +565,15 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       setPlaying(false);
       return;
     }
+    // 签名媒体链接会过期（默认 10 分钟）。暂停超过时效后直接 play() 会静默失败，
+    // 所以先看时效：过期或上一次播放出错，就换一条新链接、定位回原处再播。
+    const expired =
+      mediaExpiresAtRef.current !== null && Date.now() >= mediaExpiresAtRef.current - 5000;
+    if (membershipEnabled && (expired || audio.error)) {
+      mediaRetryRef.current += 1;
+      void refreshMediaUrl(true);
+      return;
+    }
     // 音频元数据还没到时先记下“要播”，loadedmetadata 后再真正播放，
     // 避免用户刚打开讲解就点播放时静默失败。
     if (audio.readyState < 2) {
@@ -517,7 +584,22 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     void audio
       .play()
       .then(() => setPlaying(true))
-      .catch(() => setPlaying(false));
+      .catch((error: unknown) => {
+        // 自动播放限制（NotAllowedError）或用户又点了暂停（AbortError）不重试；
+        // 其余多是链接过期，换新链接再播一次。
+        const name = error instanceof DOMException ? error.name : '';
+        if (
+          membershipEnabled &&
+          name !== 'NotAllowedError' &&
+          name !== 'AbortError' &&
+          mediaRetryRef.current < 1
+        ) {
+          mediaRetryRef.current += 1;
+          void refreshMediaUrl(true);
+          return;
+        }
+        setPlaying(false);
+      });
   };
 
   const onLoadedMetadata = () => {
@@ -533,6 +615,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       });
     }
     audio.playbackRate = speed;
+    mediaRetryRef.current = 0;
     // 从全片进度条跨段跳转时，元数据就绪后再落到段内位置
     const pending = pendingSeekRef.current;
     pendingSeekRef.current = null;
@@ -680,9 +763,26 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
         onLoadedMetadata={onLoadedMetadata}
         onTimeUpdate={onTimeUpdate}
         onEnded={onEnded}
-        onPlay={() => setPlaying(true)}
+        onPlay={() => {
+          mediaRetryRef.current = 0;
+          setPlaying(true);
+        }}
         onPause={() => setPlaying(false)}
-        onError={() => setPlaying(false)}
+        onError={() => {
+          // 链接过期或缓冲被回收时浏览器会触发 error：换一条新链接，按原意图续播一次。
+          if (!membershipEnabled) {
+            setPlaying(false);
+            return;
+          }
+          const audio = audioRef.current;
+          const hasSrc = Boolean(audio?.getAttribute('src'));
+          if (!hasSrc || mediaRefreshRef.current || mediaRetryRef.current >= 1) {
+            setPlaying(false);
+            return;
+          }
+          mediaRetryRef.current += 1;
+          void refreshMediaUrl(playing);
+        }}
       />
       <audio ref={musicRef} loop preload="auto" aria-hidden />
 

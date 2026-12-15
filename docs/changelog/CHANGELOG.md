@@ -1,3 +1,20 @@
+## 2026-12-15 · 暂停一段时间后「继续播放」无效（签名媒体链接过期）
+
+### Fixed
+- 会员段音频使用带时效的签名链接（`MEDIA_TOKEN_TTL_SECONDS=600`，10 分钟）；暂停超过 10 分钟后
+  旧链接过期，续播请求 403，Web 的 `play()` 失败被静默吞掉 / 空等 `loadedmetadata`，移动端原生播放器
+  静默播不动。
+- Web（`StoryPanel`）与移动端（`StorySheet`）续播前检查链接到期时间：已过期或音频出错时重新申请
+  播放链接，保持当前位置重新挂源并续播；Web 的 `<audio onError>` 与 `play()` 异常兜底重试一次，
+  成功后重置计数；暂停点在段尾时从段首重播。
+- `useMembershipStore.playbackUrl` 改为返回 `{ url, expiresAt }`（Web 与移动端同步）。
+
+### Verified
+- 本地以 `MEDIA_TOKEN_TTL_SECONDS=10` 复现并验证：过期（`expiresIn=-8`）后点播放 → 新签名、
+  位置 2.54 → 4.27 → 5.50s 连续前进；切段后过期（`expiresIn=-3`）点播放 → 0 → 1.8 → 2.84s。
+- `typecheck`、`lint`、`test`、Web/桌面构建全过；数据未变（`dataVersion` `2026-12-15-0b280f899c37`）。
+- 影响安装包（`apps/web`、`apps/mobile`），升 `1.0.X`；研究笔记 `docs/research/2026-12-15-暂停后继续播放失效.md`。
+
 ## 2026-12-15 · 中央军入闽路线补上地图（c1s2）
 
 ### Added

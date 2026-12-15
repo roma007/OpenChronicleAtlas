@@ -38,7 +38,10 @@ interface MembershipState {
   deleteAccount: () => Promise<void>;
   generateLinkCode: () => Promise<{ code: string; expiresAt: string }>;
   linkAccount: (code: string) => Promise<void>;
-  playbackUrl: (atlasId: string, segmentId: string) => Promise<string>;
+  playbackUrl: (
+    atlasId: string,
+    segmentId: string,
+  ) => Promise<{ url: string; expiresAt: number }>;
 }
 
 export const useMembershipStore = create<MembershipState>((set, get) => ({
@@ -188,6 +191,8 @@ export const useMembershipStore = create<MembershipState>((set, get) => ({
 
   playbackUrl: async (atlasId: string, segmentId: string) => {
     const result = await fetchPlaybackUrl(atlasId, segmentId, get().token);
-    return result.url;
+    // 媒体链接带时效（服务端 MEDIA_TOKEN_TTL_SECONDS）：调用方记住过期时间，
+    // 暂停久了再点播放时换一条新链接，否则原生播放器会静默播不动。
+    return { url: result.url, expiresAt: Date.now() + result.expiresIn * 1000 };
   },
 }));
