@@ -493,13 +493,14 @@ export function StorySheet({
   const applyCameraCue = useCallback(
     (segment: StorySegment, cue: StoryCameraCue) => {
       let point: { lng: number; lat: number } | null = null;
-      if (cue.eventId) {
+      // 显式坐标优先于事件坐标（与 Web 一致）：一句要覆盖几路大军的镜头需要自定义取景中心。
+      if (typeof cue.lng === 'number' && typeof cue.lat === 'number') {
+        point = wgs84ToGcj02(cue.lng, cue.lat);
+      } else if (cue.eventId) {
         const event = dataset?.eventsById.get(cue.eventId);
         if (event) {
           point = wgs84ToGcj02(event.location.lng, event.location.lat);
         }
-      } else if (typeof cue.lng === 'number' && typeof cue.lat === 'number') {
-        point = wgs84ToGcj02(cue.lng, cue.lat);
       }
       if (!point) return;
       setFocusEventId(cue.eventId ?? null);

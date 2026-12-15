@@ -242,13 +242,15 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   const applyCameraCue = useCallback(
     (segment: StorySegment, cue: StoryCameraCue) => {
       let point: { lng: number; lat: number } | null = null;
-      if (cue.eventId) {
+      // 显式坐标优先于事件坐标：像「第五次围剿」这类一句话要覆盖几路大军的镜头，
+      // 必须能指定一个比单个事件点更合适的取景中心。
+      if (typeof cue.lng === 'number' && typeof cue.lat === 'number') {
+        point = wgs84ToGcj02(cue.lng, cue.lat);
+      } else if (cue.eventId) {
         const event = dataset?.eventsById.get(cue.eventId);
         if (event) {
           point = wgs84ToGcj02(event.location.lng, event.location.lat);
         }
-      } else if (typeof cue.lng === 'number' && typeof cue.lat === 'number') {
-        point = wgs84ToGcj02(cue.lng, cue.lat);
       }
       if (!point) return;
       setFocusEventId(cue.eventId ?? null);
