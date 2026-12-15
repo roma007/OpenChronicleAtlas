@@ -227,7 +227,7 @@ const zh = {
   'story.noStory': '该专题暂无语音讲解',
   'story.membershipTitle': '这段语音需要会员',
   'story.membershipBody':
-    '第一章的 5 段可以免费试听。开通会员后，全部专题的语音讲解都能听，手机、网页、桌面通用。',
+    '标有「免费试听」的段落可以免费播放。开通会员后，全部专题的语音讲解都能听，手机、网页、桌面通用。',
   'story.membershipRequired': '该段需要会员',
   'story.membershipClose': '先看看地图',
   'story.paywallKicker': 'AI 语音讲解',
@@ -656,7 +656,7 @@ const en: Record<keyof typeof zh, string> = {
   'story.noStory': 'No audio story for this atlas yet',
   'story.membershipTitle': 'This audio needs membership',
   'story.membershipBody':
-    'The first five segments of chapter one are free. With membership you can listen to every atlas, and one account works on phone, web and desktop.',
+    'Segments marked “Free preview” play without membership. With membership you can listen to every atlas, and one account works on phone, web and desktop.',
   'story.membershipRequired': 'This segment requires membership',
   'story.membershipClose': 'Back to the map',
   'story.paywallKicker': 'AI voice narration',
