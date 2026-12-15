@@ -2246,6 +2246,170 @@
           "en": "Guo Xunqi’s Sichuan troops"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.637,
+            27.57
+          ],
+          [
+            116.8,
+            27.45
+          ],
+          [
+            116.914,
+            27.294
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1933-09-25",
+        "endDate": "1933-09-28",
+        "order": 121,
+        "segmentType": "advance",
+        "name": {
+          "zh": "北路军进攻黎川",
+          "en": "Northern Route Army attacks Lichuan"
+        },
+        "description": {
+          "zh": "国民党军北路军以 3 个师由南城、硝石向黎川进攻，1933 年 9 月 28 日占领黎川。路线为示意。",
+          "en": "The KMT Northern Route Army attacked Lichuan with three divisions from Nancheng and Xiaoshi and took it on 28 September 1933. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "北路军 进攻黎川",
+          "en": "Northern Route Army at Lichuan"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.914,
+            27.294
+          ],
+          [
+            116.53,
+            27.218
+          ],
+          [
+            116.325,
+            26.837
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1933-09-28",
+        "endDate": "1934-04-28",
+        "order": 122,
+        "segmentType": "advance",
+        "name": {
+          "zh": "北路军南下广昌",
+          "en": "Northern Route Army drives south to Guangchang"
+        },
+        "description": {
+          "zh": "北路军占黎川后，经南丰等地逐步向广昌推进，1934 年 4 月 28 日占领广昌。路线为示意。",
+          "en": "After taking Lichuan the Northern Route Army advanced through Nanfeng toward Guangchang, taking it on 28 April 1934. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "北路军 南下广昌",
+          "en": "Northern Route Army to Guangchang"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.325,
+            26.837
+          ],
+          [
+            116.342,
+            26.313
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1934-04-28",
+        "endDate": "1934-10-06",
+        "order": 123,
+        "segmentType": "advance",
+        "name": {
+          "zh": "北路军进逼石城",
+          "en": "Northern Route Army presses on Shicheng"
+        },
+        "description": {
+          "zh": "广昌失守后，北路军继续南下，1934 年 10 月 6 日进占石城。路线为示意。",
+          "en": "After Guangchang fell the Northern Route Army drove south and took Shicheng on 6 October 1934. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "北路军 进逼石城",
+          "en": "Northern Route Army at Shicheng"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.342,
+            26.313
+          ],
+          [
+            116.16,
+            26.1
+          ],
+          [
+            116.027,
+            25.886
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1934-10-06",
+        "endDate": "1934-11-10",
+        "order": 124,
+        "segmentType": "advance",
+        "name": {
+          "zh": "东路军进占瑞金",
+          "en": "Eastern Route Army takes Ruijin"
+        },
+        "description": {
+          "zh": "由北路军部分嫡系编成的东路军第十师于 1934 年 11 月 10 日进占中央苏区首府瑞金。路线为示意。",
+          "en": "The 10th Division of the Eastern Route Army — formed from part of the Northern Route Army’s central troops — took Ruijin, capital of the Central Soviet Area, on 10 November 1934. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "东路军 进占瑞金",
+          "en": "Eastern Route Army at Ruijin"
+        }
+      }
     }
   ]
 }

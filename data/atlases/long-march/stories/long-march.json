@@ -138,8 +138,12 @@
         {
           "id": "c1s1",
           "eventIds": [
-            "guangchang-defense-1934-04",
-            "cpc-fifth-plenum-1934-01"
+            "kmt-fifth-encirclement-1933-09",
+            "kmt-north-route-army-1933-09",
+            "kmt-south-route-army-1933-09",
+            "kmt-west-route-army-1933-09",
+            "cpc-fifth-plenum-1934-01",
+            "guangchang-defense-1934-04"
           ],
           "atlasTime": "1933-10-12",
           "audio": "audio/c1s1-yunjian.m4a",
@@ -150,8 +154,21 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 100,
+                "eventId": "kmt-fifth-encirclement-1933-09",
+                "date": "1933-09-25",
+                "zoom": 7.5,
+                "lng": 115.6,
+                "lat": 27
+              },
+              {
                 "atMs": 5677,
-                "date": "1933-10-01"
+                "eventId": "kmt-fifth-encirclement-1933-09",
+                "date": "1933-09-25",
+                "toDate": "1933-10-01",
+                "zoom": 7.5,
+                "lng": 115.6,
+                "lat": 27
               },
               {
                 "atMs": 12701,
