@@ -17,7 +17,7 @@ export const ch0 = {
       id: 'c0s2',
       atlasTime: '1934-07-08',
       lines: [
-        { t: '一九三四年夏天，陕北苏区也遭到“围剿”。', event: 'shaanbei-first-encirclement-1934-07' },
+        { t: '一九三四年夏天，陕北苏区也遭到“围剿”。', event: 'kmt-shaanbei-first-encirclement-1934-05', bind: 'shaanbei-first-encirclement-1934-07', date: '1934-07-08', lng: 110.25, lat: 37.95, zoom: 7.5 },
         { t: '一九三五年一月，陕北省苏维埃政府和红二十七军成立；二月，周家硷会议统一两块苏区。', event: 'shaanbei-soviet-1935-01' },
         { t: '五月，西北军委前敌总指挥部成立，刘志丹任总指挥；红军连克安定、安塞、靖边、延长、延川、保安六座县城，两块苏区连成一片。', event: 'six-counties-1935-06' },
       ],

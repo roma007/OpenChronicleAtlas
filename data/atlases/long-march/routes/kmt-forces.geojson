@@ -2552,6 +2552,136 @@
           "en": "Central troops at Fuzhou"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.184,
+            37.76
+          ],
+          [
+            110.265,
+            37.507
+          ],
+          [
+            110.121,
+            37.089
+          ],
+          [
+            109.512,
+            37.176
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-shaanxi-army",
+        "startDate": "1934-05-01",
+        "endDate": "1934-09-30",
+        "order": 130,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第一次“围剿”陕北：米脂—绥德—清涧—安定",
+          "en": "First encirclement of Northern Shaanxi: Mizhi–Suide–Qingjian–Anding"
+        },
+        "description": {
+          "zh": "井岳秀第八十六师及各县民团由米脂、绥德、清涧一线向安定、延川苏区推进，以连排为单位分进合击。路线为示意。",
+          "en": "Jing Yuexiu’s 86th Division and county militia advanced from Mizhi, Suide and Qingjian toward the Anding–Yanchuan soviet area in small columns. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "陕军 第八十六师（绥清安定）",
+          "en": "86th Division (Suide–Qingjian–Anding)"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.735,
+            38.285
+          ],
+          [
+            110.491,
+            38.022
+          ],
+          [
+            110.739,
+            37.452
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-shaanxi-army",
+        "startDate": "1934-05-01",
+        "endDate": "1934-09-30",
+        "order": 131,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第一次“围剿”陕北：榆林—佳县—吴堡",
+          "en": "First encirclement of Northern Shaanxi: Yulin–Jiaxian–Wubu"
+        },
+        "description": {
+          "zh": "第八十六师一部由榆林、佳县方向进入佳县、吴堡苏区（葭吴地区），分进合击游击队。路线为示意。",
+          "en": "Part of the 86th Division moved from Yulin and Jiaxian into the Jiaxian–Wubu soviet area to attack the guerrillas. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "陕军 第八十六师（佳吴）",
+          "en": "86th Division (Jiaxian–Wubu)"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.735,
+            38.285
+          ],
+          [
+            110.499,
+            38.843
+          ],
+          [
+            111.067,
+            39.028
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-shaanxi-army",
+        "startDate": "1934-05-01",
+        "endDate": "1934-09-30",
+        "order": 132,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第一次“围剿”陕北：榆林—神木—府谷",
+          "en": "First encirclement of Northern Shaanxi: Yulin–Shenmu–Fugu"
+        },
+        "description": {
+          "zh": "第八十六师一部由榆林、神木、府谷等县向神木、府谷苏区推进，分进合击游击队。路线为示意。",
+          "en": "Part of the 86th Division moved from Yulin, Shenmu and Fugu into the Shenmu–Fugu soviet area to attack the guerrillas. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "陕军 第八十六师（神府）",
+          "en": "86th Division (Shenmu–Fugu)"
+        }
+      }
     }
   ]
 }
