@@ -2,6 +2,7 @@ import {
   activeStoryPartIndex,
   buildStorySubtitleParts,
   flattenStory,
+  isMediaTokenExpired,
   formatDate,
   formatStoryClock,
   parseDateString,
@@ -656,8 +657,7 @@ export function StorySheet({
       return;
     }
     // 签名链接过期后直接 play() 会没有声音也没有反应：先看时效，过期就换新链接再播。
-    const expired =
-      mediaExpiresAtRef.current !== null && Date.now() >= mediaExpiresAtRef.current - 5000;
+    const expired = isMediaTokenExpired(mediaExpiresAtRef.current);
     if (membershipEnabled && expired) {
       mediaRetryRef.current += 1;
       void refreshAudioUrl(true);
