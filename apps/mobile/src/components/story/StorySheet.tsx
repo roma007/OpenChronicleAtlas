@@ -7,7 +7,7 @@ import {
   parseDateString,
   resolveLocalized,
   storyCameraCues,
-  storyClockAt,
+  storyClockMs,
   storyFileSchema,
   storyTimingPath,
   wgs84ToGcj02,
@@ -520,16 +520,16 @@ export function StorySheet({
     if (cue) applyCameraCue(current.segment, cue);
   }, [applyCameraCue, cueIndex, cues, current]);
 
-  // 地图时间：与 Web 共用 storyClockAt，镜头 cue 上写了 date 的段落按句落点。
+  // 地图时间：与 Web 共用 storyClockMs。每句 cue 有 date（开始）与 toDate（做完），
+  // 整句里线性推进，路线/箭头才会跟着旁白画出来。
   useEffect(() => {
     const segment = current?.segment;
-    if (!segment || !segment.routeAnimation || !isLoaded) return;
+    if (!segment || !isLoaded) return;
     if (!(duration > 0)) return;
-    const clock = storyClockAt(segment, positionSeconds * 1000, duration * 1000);
-    if (!clock) return;
-    const next = parseDateString(clock);
-    setCurrentTime(next);
-    setDisplayTime(next);
+    const clock = storyClockMs(segment, positionSeconds * 1000, duration * 1000);
+    if (clock === null) return;
+    setCurrentTime(clock);
+    setDisplayTime(clock);
   }, [current?.segment.id, positionSeconds, duration, isLoaded, setCurrentTime]);
 
   // 单段播完自动进入下一段（与 Web 相同的停顿规则）。
@@ -622,12 +622,11 @@ export function StorySheet({
     if (!audioUri) return;
     void player.seekTo(Math.max(0, value));
     setSeekPreview(Math.max(0, value));
-    if (segment.routeAnimation && duration > 0) {
-      const clock = storyClockAt(segment, value * 1000, duration * 1000);
-      if (clock) {
-        const next = parseDateString(clock);
-        setCurrentTime(next);
-        setDisplayTime(next);
+    if (duration > 0) {
+      const clock = storyClockMs(segment, value * 1000, duration * 1000);
+      if (clock !== null) {
+        setCurrentTime(clock);
+        setDisplayTime(clock);
       }
     }
   };

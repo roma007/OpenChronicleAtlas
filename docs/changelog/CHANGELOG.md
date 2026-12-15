@@ -1,3 +1,24 @@
+## 2026-12-15 · 长征讲解音画同步：句子时钟 + 镜头视距
+
+### Fixed
+- 「讲合围照金，地图上没有国民党军」：根因是段落时钟停在事件首日（路线进度 0）、
+  且无 `routeAnimation` 时直接不返回时钟；现在每句 cue 从 `date` 线性推进到 `toDate`，
+  箭头/路线跟着旁白边讲边画。
+- 日期条跑到事件之后：有带日期的 cue 时不再用 `atlasTime`/`routeAnimation` 当 0 时刻锚点，
+  `pnpm check:story` 的 10 条日期差（−4…−26 天）归零。
+- 扫描窗口越过下一句造成倒退：`toDate` 压到 `min(endDate, 下一句日期)`。
+- 默认视距 7 → 9（约 300km），镜头过渡 900ms，讲哪个县看清哪个县。
+
+### Changed
+- `packages/shared`：`StoryCameraCue.toDate`、`storyClockMs`；`storyClockAt` 复用同一实现。
+- Web 用 rAF（约 30fps）推进地图时钟；移动端 `StorySheet` 共用同一函数。
+- 两个「围剿」事件补有据可查的 `endDate`（1934-05-31 / 1935-03-31）。
+
+### Data
+- 讲解文本一字未改，不重录音频、不重建时间戳；503 条 cue 中 115 条带 `toDate`。
+- `dataVersion` `2026-12-15-55c7c5f52fbe`；影响安装包（`packages/shared`、`apps/mobile`、`apps/web`），升 `1.0.X`。
+- 审听记录：`docs/research/2026-12-15-音画同步修复与五角色审听.md`。
+
 ## 2026-12-14 · 长征讲解碎段合并
 
 ### Changed

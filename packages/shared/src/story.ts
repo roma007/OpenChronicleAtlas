@@ -118,6 +118,10 @@ export type StoryFile = z.infer<typeof storyFileSchema>;
  * 长段的句子里要素会早出现或晚出现（例如旁白说“九月十五日到达永坪”，地图才走到八月）；
  * 有了 `date`，时钟就在相邻锚点之间插值，等同于把一段拆成若干子段。
  * `date` 只能取史料里的日期，不能拿来把要素挪到好看的时间点。
+ *
+ * `toDate` 可选：这一句讲的那件事**做完**的日期。地图时钟在整句时长里从 `date` 走到
+ * `toDate`，路线、箭头才会跟着旁白一点点画出来；缺省等于 `date`（瞬时事件，不推进）。
+ * 只允许取事件自己的 `endDate`，不许为了“画面好看”把时钟往前推。
  */
 export interface StoryCameraCue {
   atMs: number;
@@ -126,6 +130,7 @@ export interface StoryCameraCue {
   lat?: number;
   zoom?: number;
   date?: string;
+  toDate?: string;
 }
 
 /** Edge TTS 生成的句级时间戳。 */
@@ -205,7 +210,9 @@ export function isStorySegmentUnlocked(
 }
 
 /** camera.cues 在 schema 中是 passthrough，读取时再做一次类型收窄。 */
-export function storyCameraCues(segment: StorySegment): StoryCameraCue[] {
+export function storyCameraCues(segment: {
+  camera?: StorySegment['camera'];
+}): StoryCameraCue[] {
   const camera = segment.camera as
     | (StorySegment['camera'] & { cues?: unknown })
     | undefined;
@@ -218,42 +225,61 @@ function dayNumberOf(date: string): number {
   return Math.round(Date.parse(`${date}T00:00:00Z`) / DAY_MS);
 }
 
-function dateOfDayNumber(day: number): string {
-  return new Date(day * DAY_MS).toISOString().slice(0, 10);
-}
-
 /**
- * 某一段音频在 atMs 时刻对应的地图日期。
+ * 某一段音频在 atMs 时刻对应的地图时刻（毫秒时间戳，日以下连续）。
  *
- * 有 `routeAnimation` 才有推进：起点是 `startDate`，终点是 `endDate`；
- * 中间若某个镜头 cue 写了 `date`，就以它为锚点线性插值（等价于把一段拆成若干子段）。
- * 没写 `date` 的段与以前的算法完全一致。日期倒退的锚点会被忽略，防止数据写错把时钟拉回去。
+ * 锚点来源（同一天内重复的锚点后者覆盖前者）：
+ * - `routeAnimation`：0 → startDate，整段结束 → endDate；
+ * - 段首 `atlasTime`：0 时刻的起点（没有 routeAnimation 时也要有时钟起点）；
+ * - 句级 cue：cue 起点 → `date`，下一句起点 → `toDate`（缺省同 `date`）。
+ *
+ * 相邻锚点之间线性插值，日期倒退的锚点被忽略，防止数据写错把时钟拉回去。
+ * 返回 null 表示这一段没有任何时间线索，调用方保持原时钟。
  */
-export function storyClockAt(
+export function storyClockMs(
   segment: Pick<StorySegment, 'atlasTime' | 'routeAnimation'> & {
     camera?: StorySegment['camera'];
   },
   atMs: number,
   durationMs: number,
-): string | null {
+): number | null {
+  const span =
+    Number.isFinite(durationMs) && durationMs > 0 ? Math.round(durationMs) : null;
   const animation = segment.routeAnimation;
-  if (!animation) return null;
+
+  const cues = storyCameraCues(segment);
+  const datedCues = cues.filter((cue) => cue.date);
 
   const anchors = new Map<number, number>();
-  anchors.set(0, dayNumberOf(animation.startDate));
-  if (Number.isFinite(durationMs) && durationMs > 0) {
-    anchors.set(Math.round(durationMs), dayNumberOf(animation.endDate));
-  }
-
-  const cues = (segment.camera as { cues?: unknown } | undefined)?.cues;
-  if (Array.isArray(cues)) {
-    for (const cue of cues as StoryCameraCue[]) {
-      if (!cue?.date || !Number.isFinite(cue.atMs)) continue;
-      if (!Number.isFinite(durationMs) || durationMs <= 0) continue;
-      const at = Math.max(0, Math.min(Math.round(durationMs), Math.round(cue.atMs)));
-      anchors.set(at, dayNumberOf(cue.date));
+  // 有带日期的镜头 cue 时，以 cue 为准：atlasTime 往往是「这段结束之后」的日子，
+  // 拿它当 0 时刻锚点会把开头几句的时钟推到事件之后（旁白讲 10 月 7 日，日期条却显示 10 月 19 日）。
+  if (datedCues.length === 0) {
+    if (animation) {
+      anchors.set(0, dayNumberOf(animation.startDate));
+      if (span) anchors.set(span, dayNumberOf(animation.endDate));
+    } else if (segment.atlasTime) {
+      anchors.set(0, dayNumberOf(segment.atlasTime));
     }
   }
+
+  cues.forEach((cue, index) => {
+    if (!Number.isFinite(cue?.atMs)) return;
+    const from = Math.max(0, span === null ? Math.round(cue.atMs) : Math.min(span, Math.round(cue.atMs)));
+    if (cue.date) anchors.set(from, dayNumberOf(cue.date));
+    const toDate = cue.toDate ?? cue.date;
+    if (!toDate) return;
+    const nextCue = cues[index + 1];
+    // 结束锚点落在下一句开始前一毫秒：下一句若换到别的日期，边界上做一次瞬时跳转。
+    const to =
+      nextCue && Number.isFinite(nextCue.atMs)
+        ? Math.max(from, Math.round(nextCue.atMs) - 1)
+        : (span ?? from);
+    if (to <= from) {
+      anchors.set(from, dayNumberOf(toDate));
+      return;
+    }
+    anchors.set(to, dayNumberOf(toDate));
+  });
 
   const ordered = [...anchors.entries()]
     .map(([at, day]) => ({ at, day }))
@@ -267,20 +293,37 @@ export function storyClockAt(
   }
 
   const first = monotonic[0];
-  if (!first) return animation.startDate;
-  if (atMs <= first.at) return dateOfDayNumber(first.day);
+  if (!first) return null;
+  if (atMs <= first.at) return first.day * DAY_MS;
 
   for (let i = 1; i < monotonic.length; i += 1) {
     const previous = monotonic[i - 1]!;
     const next = monotonic[i]!;
     if (atMs > next.at) continue;
-    const span = next.at - previous.at;
-    if (span <= 0) return dateOfDayNumber(next.day);
-    const ratio = (atMs - previous.at) / span;
-    return dateOfDayNumber(Math.round(previous.day + (next.day - previous.day) * ratio));
+    const gap = next.at - previous.at;
+    if (gap <= 0) return next.day * DAY_MS;
+    const ratio = (atMs - previous.at) / gap;
+    return (previous.day + (next.day - previous.day) * ratio) * DAY_MS;
   }
 
-  return dateOfDayNumber(monotonic[monotonic.length - 1]!.day);
+  return monotonic[monotonic.length - 1]!.day * DAY_MS;
+}
+
+/**
+ * 某一段音频在 atMs 时刻对应的地图日期（YYYY-MM-DD）。
+ *
+ * 与 `storyClockMs` 同一套锚点；字幕、日期标签用这个。
+ */
+export function storyClockAt(
+  segment: Pick<StorySegment, 'atlasTime' | 'routeAnimation'> & {
+    camera?: StorySegment['camera'];
+  },
+  atMs: number,
+  durationMs: number,
+): string | null {
+  const ms = storyClockMs(segment, atMs, durationMs);
+  if (ms === null) return null;
+  return new Date(ms).toISOString().slice(0, 10);
 }
 
 /** 把句级 cue 再切成「一句或半句」，句内按字数分配时间。 */

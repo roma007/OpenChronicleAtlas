@@ -42,6 +42,18 @@ function readTiming(id) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 
+/** 一条 cue 最多把地图时钟往前推多少天：长战役只演开局，避免一句里跨几个月。 */
+const SWEEP_MAX_DAYS = 30;
+
+function sweepEnd(date, endDate) {
+  if (!date || !endDate || endDate <= date) return null;
+  const from = Date.parse(`${date}T00:00:00Z`);
+  const to = Date.parse(`${endDate}T00:00:00Z`);
+  const days = Math.round((to - from) / 86_400_000);
+  const capped = new Date(from + Math.min(days, SWEEP_MAX_DAYS) * 86_400_000);
+  return capped.toISOString().slice(0, 10);
+}
+
 function msAtChar(timing, charIndex) {
   const cues = timing.cues ?? [];
   if (cues.length === 0) return 0;
@@ -117,11 +129,16 @@ for (const chapter of chapters) {
       }
       const anchorEvent = line.event ? eventsById.get(line.event) : null;
       const date = line.date ?? anchorEvent?.date;
+      // toDate：这一句讲的事「做完」的日期，地图时钟在整句里从 date 走到 toDate，
+      // 路线/箭头才会跟着旁白画出来。只取事件自己的 endDate，最多推 SWEEP_MAX_DAYS 天，
+      // 避免一句话里把时钟拉过几个月（长战役只看开局）。
+      const toDate = sweepEnd(date, anchorEvent?.endDate);
       if (timing && (line.event || date)) {
         const cue = {
           atMs: msAtChar(timing, cursor),
           ...(line.event ? { eventId: line.event } : {}),
           ...(date ? { date } : {}),
+          ...(toDate ? { toDate } : {}),
           ...(Number.isFinite(line.zoom) ? { zoom: line.zoom } : {}),
           ...(Number.isFinite(line.lng) ? { lng: line.lng } : {}),
           ...(Number.isFinite(line.lat) ? { lat: line.lat } : {}),
@@ -135,6 +152,16 @@ for (const chapter of chapters) {
     }
 
     assert(eventIds.length > 0, `${segment.id} 没有绑定任何事件`);
+    // 下一句说到更早的日子时，这一句的时钟不能提前越过它：
+    // 炮铜岗 6/3—6/8 的长窗口若一路推到 6/8，下一句讲「6 月 4 日茶合岗」就落后四天。
+    // 把 toDate 压到下一句的日期，画面才始终跟着旁白走。
+    cues.forEach((cue, index) => {
+      if (!cue.toDate) return;
+      const next = cues.slice(index + 1).find((item) => item.date);
+      if (!next?.date || next.date >= cue.toDate) return;
+      if (next.date > cue.date) cue.toDate = next.date;
+      else delete cue.toDate;
+    });
     const dated = cues.filter((cue) => cue.date);
     for (let i = 1; i < dated.length; i += 1) {
       if (dated[i].date < dated[i - 1].date) {

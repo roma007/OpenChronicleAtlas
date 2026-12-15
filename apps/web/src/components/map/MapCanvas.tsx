@@ -2230,7 +2230,8 @@ export function MapCanvas() {
     map.setZoomAndCenter(
       viewRequest.view.zoom,
       [viewRequest.view.lng, viewRequest.view.lat],
-      true,
+      prefersReducedMotion(),
+      900,
     );
     useAtlasStore.setState({ viewRequest: null });
   }, [viewRequest, ready]);
