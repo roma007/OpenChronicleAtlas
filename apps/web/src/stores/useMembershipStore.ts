@@ -29,7 +29,10 @@ interface MembershipState {
   createLinkCode: () => Promise<{ code: string; expiresAt: string }>;
   loginDev: (phone: string) => Promise<void>;
   logout: () => Promise<void>;
-  playbackUrl: (atlasId: string, segmentId: string) => Promise<string>;
+  playbackUrl: (
+    atlasId: string,
+    segmentId: string,
+  ) => Promise<{ url: string; expiresAt: number }>;
 }
 
 export const useMembershipStore = create<MembershipState>((set, get) => ({
@@ -134,6 +137,8 @@ export const useMembershipStore = create<MembershipState>((set, get) => ({
 
   playbackUrl: async (atlasId: string, segmentId: string) => {
     const result = await fetchPlaybackUrl(atlasId, segmentId, get().token);
-    return result.url;
+    // 媒体链接带时效（服务端 MEDIA_TOKEN_TTL_SECONDS），调用方要记住过期时间，
+    // 暂停久了再点播放时换一条新链接，否则会静默失败。
+    return { url: result.url, expiresAt: Date.now() + result.expiresIn * 1000 };
   },
 }));

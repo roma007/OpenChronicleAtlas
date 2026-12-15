@@ -178,17 +178,21 @@ export function StorySheet({
     let cancelled = false;
 
     if (!membershipEnabled) {
+      mediaExpiresAtRef.current = null;
       setAudioUri(dataUrl(`${atlasId}/${segment.audio}`));
       return;
     }
 
+    mediaExpiresAtRef.current = null;
+    mediaRetryRef.current = 0;
     setAudioUri(null);
     void useMembershipStore
       .getState()
       .playbackUrl(atlasId, segment.id)
-      .then((url) => {
+      .then((result) => {
         if (cancelled) return;
-        setAudioUri(url);
+        mediaExpiresAtRef.current = result.expiresAt;
+        setAudioUri(result.url);
         setPaywallOpen(false);
       })
       .catch((playbackError: unknown) => {
@@ -250,6 +254,13 @@ export function StorySheet({
   const cueIndexRef = useRef(-1);
   const pendingSeekRef = useRef<number | null>(null);
   const autoPlayRef = useRef(false);
+  // 签名媒体链接有时效（MEDIA_TOKEN_TTL_SECONDS，默认 10 分钟）：
+  // 暂停久了再点播放要换一条新链接，否则原生播放器会静默播不动。
+  const mediaExpiresAtRef = useRef<number | null>(null);
+  const mediaRefreshRef = useRef(false);
+  const mediaRetryRef = useRef(0);
+  const segmentIdRef = useRef<string | null>(null);
+  const positionRef = useRef(0);
   const appliedPlayerRef = useRef<string | null>(null);
   const finishedSegmentRef = useRef<string | null>(null);
   const advanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -399,6 +410,7 @@ export function StorySheet({
     if (!current || !isLoaded) return;
     if (appliedPlayerRef.current === player.id) return;
     appliedPlayerRef.current = player.id;
+    mediaRetryRef.current = 0;
 
     const shouldPlay = autoPlayRef.current;
     autoPlayRef.current = false;
@@ -462,6 +474,8 @@ export function StorySheet({
     .slice(0, index)
     .reduce((sum, value) => sum + (value || 0), 0);
   const positionSeconds = seekPreview ?? (isLoaded ? currentTime : 0);
+  segmentIdRef.current = current?.segment.id ?? null;
+  positionRef.current = positionSeconds;
   const globalProgress = elapsedBefore + positionSeconds;
 
   const currentTiming = current ? timingCache[current.segment.id] ?? null : null;
@@ -603,11 +617,50 @@ export function StorySheet({
     setIndex(clamped);
   };
 
+  // 换一条新的签名媒体链接：保持当前段与播放位置，记下“换源后按需自动播”。
+  // audioUri 变化会让 useAudioPlayer 重建播放器，上面的「新音频加载完成后」effect
+  // 会按 pendingSeekRef / autoPlayRef 落点并开播。
+  const refreshAudioUrl = async (resume: boolean) => {
+    const segmentId = segmentIdRef.current;
+    if (!segmentId || !membershipEnabled || mediaRefreshRef.current) return;
+    mediaRefreshRef.current = true;
+    const atEnd = duration > 0 && positionRef.current >= duration - 0.1;
+    const resumeAt = atEnd ? 0 : positionRef.current;
+    try {
+      const result = await useMembershipStore.getState().playbackUrl(atlasId, segmentId);
+      if (segmentIdRef.current !== segmentId) return;
+      mediaExpiresAtRef.current = result.expiresAt;
+      if (resume) {
+        pendingSeekRef.current = resumeAt;
+        autoPlayRef.current = true;
+      }
+      setAudioUri(result.url);
+      setPaywallOpen(false);
+    } catch (playbackError) {
+      autoPlayRef.current = false;
+      if (playbackError instanceof MembershipRequiredError) {
+        setPaywallOpen(true);
+      } else {
+        setError(playbackError instanceof Error ? playbackError.message : String(playbackError));
+      }
+    } finally {
+      mediaRefreshRef.current = false;
+    }
+  };
+
   const toggle = () => {
     if (!current || !audioUri) return;
     if (isPlaying) {
       autoPlayRef.current = false;
       player.pause();
+      return;
+    }
+    // 签名链接过期后直接 play() 会没有声音也没有反应：先看时效，过期就换新链接再播。
+    const expired =
+      mediaExpiresAtRef.current !== null && Date.now() >= mediaExpiresAtRef.current - 5000;
+    if (membershipEnabled && expired) {
+      mediaRetryRef.current += 1;
+      void refreshAudioUrl(true);
       return;
     }
     autoPlayRef.current = true;
