@@ -2,6 +2,7 @@ import {
   activeStoryPartIndex,
   buildStorySubtitleParts,
   flattenStory,
+  isMediaTokenExpired,
   formatDate,
   formatStoryClock,
   parseDateString,
@@ -81,6 +82,19 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   timingsRef.current = timingCache;
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
+
+  // 讲解放音失败时给出可区分的提示：断网 / 服务端 5xx / 其他
+  const describeStoryError = (error: unknown): string => {
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+      return tRef.current('story.errorNetwork');
+    }
+    if (error instanceof TypeError) return tRef.current('story.errorNetwork');
+    if (error && typeof error === 'object' && 'status' in error) {
+      const status = Number((error as { status?: unknown }).status);
+      if (status >= 500) return tRef.current('story.errorServer');
+    }
+    return error instanceof Error ? error.message : tRef.current('story.error');
+  };
 
   // 关闭讲解时收起焦点事件，地图回到普通浏览状态
   useEffect(
@@ -365,9 +379,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
         if (playbackError instanceof MembershipRequiredError) {
           setPaywallOpen(true);
         } else {
-          setError(
-            playbackError instanceof Error ? playbackError.message : tRef.current('story.error'),
-          );
+          setError(describeStoryError(playbackError));
         }
       });
 
@@ -411,11 +423,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
           if (playbackError instanceof MembershipRequiredError) {
             setPaywallOpen(true);
           } else {
-            setError(
-              playbackError instanceof Error
-                ? playbackError.message
-                : tRef.current('story.error'),
-            );
+            setError(describeStoryError(playbackError));
           }
           return false;
         })
@@ -425,6 +433,21 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     },
     [atlasId],
   );
+
+  // 页面回到前台且处于暂停时：若签名链接已过期就提前换一条，点播放可以立即续上。
+  useEffect(() => {
+    if (!membershipEnabled) return;
+    const onVisible = () => {
+      if (document.visibilityState !== 'visible') return;
+      if (playing) return;
+      const audio = audioRef.current;
+      if (!audio || !audio.getAttribute('src')) return;
+      if (!isMediaTokenExpired(mediaExpiresAtRef.current)) return;
+      void refreshMediaUrl(false);
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, [playing, refreshMediaUrl]);
 
   useEffect(() => {
     if (audioRef.current) audioRef.current.playbackRate = speed;
@@ -567,8 +590,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     }
     // 签名媒体链接会过期（默认 10 分钟）。暂停超过时效后直接 play() 会静默失败，
     // 所以先看时效：过期或上一次播放出错，就换一条新链接、定位回原处再播。
-    const expired =
-      mediaExpiresAtRef.current !== null && Date.now() >= mediaExpiresAtRef.current - 5000;
+    const expired = isMediaTokenExpired(mediaExpiresAtRef.current);
     if (membershipEnabled && (expired || audio.error)) {
       mediaRetryRef.current += 1;
       void refreshMediaUrl(true);

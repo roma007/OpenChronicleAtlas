@@ -90,3 +90,19 @@ export function hasMembershipFeature(
 ): boolean {
   return membershipFeatures(membership, now).includes(feature);
 }
+
+/**
+ * 签名媒体链接是否已到/接近过期（默认提前 5 秒视为过期，留出重新换链的时间）。
+ * 会员讲解音频的播放地址带 expires 时间戳，暂停久了再续播前要用它判断是否需要换新链接。
+ */
+export function isMediaTokenExpired(
+  expiresAt: number | null | undefined,
+  now: number = Date.now(),
+  skewMs: number = 5000,
+): boolean {
+  return (
+    typeof expiresAt === 'number' &&
+    Number.isFinite(expiresAt) &&
+    now >= expiresAt - Math.max(0, skewMs)
+  );
+}
