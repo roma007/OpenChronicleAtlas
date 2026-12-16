@@ -387,14 +387,14 @@ features = [
     # 1933-04 闽北、信抚两分区划归闽赣省（属中央苏区）；1934-01 闽北分区重归闽浙赣省。
     feature(
         CENTRAL,
-        "1933-10-12",
+        "1933-09-25",
         "1933-12-31",
         {"zh": "中央苏区（1933 秋鼎盛，含闽赣省）", "en": "Central Soviet Area, autumn 1933 (including Min-Gan)"},
         {"zh": "中央苏区", "en": "Central Soviet Area"},
         [116.03, 25.89],
         {
-            "zh": "1933 年秋中央苏区鼎盛时期，辖江西、福建、闽赣、粤赣四个省级苏维埃政权、约 60 个行政县，总面积约 8.4 万平方公里，人口约 453 万。此时闽北、信抚两分区已划归闽赣省，故此帧含闽北县份。此面按 24 个长期占有的县及闽赣省县份示意，不代表实际控制线。",
-            "en": "At its height in autumn 1933 the Central Soviet Area held four provincial soviet governments (Jiangxi, Fujian, Min-Gan and Yue-Gan), about 60 counties, some 84,000 km² and a population of about 4.53 million. The northern Fujian and Xin-Fu sub-districts had by then been transferred to Min-Gan Province, so this frame includes the northern Fujian counties. The polygon is schematic, based on the 24 long-held counties and the Min-Gan counties, and is not a control line.",
+            "zh": "1933 年秋中央苏区鼎盛时期，辖江西、福建、闽赣、粤赣四个省级苏维埃政权、约 60 个行政县，总面积约 8.4 万平方公里，人口约 453 万。此时闽北、信抚两分区已划归闽赣省，故此帧含闽北县份。此面按 24 个长期占有的县及闽赣省县份示意，不代表实际控制线。 说明：中央苏区形成于 1930—1931 年，1931 年 11 月中华苏维埃共和国临时中央政府在瑞金成立；此处 1933-09-25 是本专题的时间起点，不是苏区建立日期。",
+            "en": "At its height in autumn 1933 the Central Soviet Area held four provincial soviet governments (Jiangxi, Fujian, Min-Gan and Yue-Gan), about 60 counties, some 84,000 km² and a population of about 4.53 million. The northern Fujian and Xin-Fu sub-districts had by then been transferred to Min-Gan Province, so this frame includes the northern Fujian counties. The polygon is schematic, based on the 24 long-held counties and the Min-Gan counties, and is not a control line. Note: the Central Soviet Area took shape in 1930–31 and the Chinese Soviet Provisional Central Government was set up at Ruijin in November 1931; 25 September 1933 is merely this atlas’s start date, not when the area was founded.",
         },
         {"type": "Polygon", "coordinates": polygon([
             "瑞金", "会昌", "于都", "兴国", "宁都", "石城", "广昌", "黎川",
@@ -407,13 +407,13 @@ features = [
     feature(
         CENTRAL,
         "1934-01-01",
-        "1934-10-10",
-        {"zh": "中央苏区（1934，闽北已划回闽浙赣）", "en": "Central Soviet Area, 1934 (northern Fujian returned to Min-Zhe-Gan)"},
+        "1934-04-30",
+        {"zh": "中央苏区（1934 年初，闽北已划回闽浙赣）", "en": "Central Soviet Area, early 1934 (northern Fujian returned to Min-Zhe-Gan)"},
         {"zh": "中央苏区", "en": "Central Soviet Area"},
         [116.03, 25.89],
         {
-            "zh": "1934 年 1 月闽北分区重归闽浙赣省，中央苏区范围相应收缩。此帧去掉崇安、浦城、光泽、邵武、建阳、建瓯等闽北县份，保留赣南、闽西与建宁、泰宁、黎川等闽赣省县份。1934 年 10 月主力红军出发后苏区各县陆续失守。",
-            "en": "In January 1934 the northern Fujian sub-district returned to Min-Zhe-Gan Province and the Central Soviet Area contracted accordingly. This frame removes the northern Fujian counties of Chong'an, Pucheng, Guangze, Shaowu, Jianyang and Jian'ou, retaining southern Jiangxi, western Fujian and the Min-Gan counties of Jianning, Taining and Lichuan. After the main Red Army left in October 1934 the counties fell one by one.",
+            "zh": "1934 年 1 月闽北分区重归闽浙赣省，中央苏区范围相应收缩。此帧去掉崇安、浦城、光泽、邵武、建阳、建瓯等闽北县份，约当广昌失守（4 月 28 日）前的范围。1934 年 10 月主力红军出发后苏区各县陆续失守。",
+            "en": "In January 1934 the northern Fujian sub-district returned to Min-Zhe-Gan Province and the Central Soviet Area contracted accordingly. This frame removes the northern Fujian counties of Chong'an, Pucheng, Guangze, Shaowu, Jianyang and Jian'ou and roughly corresponds to the area before Guangchang fell on 28 April 1934. After the main Red Army left in October 1934 the counties fell one by one.",
         },
         {"type": "Polygon", "coordinates": polygon([
             "瑞金", "会昌", "于都", "兴国", "宁都", "石城", "广昌", "黎川",
@@ -422,10 +422,41 @@ features = [
             "南丰", "宜黄", "乐安", "永丰", "万安", "遂川", "将乐", "沙县",
         ])},
     ),
+    feature(
+        CENTRAL,
+        "1934-05-01",
+        "1934-08-31",
+        {"zh": "中央苏区（1934 年夏，六路分兵后收缩）", "en": "Central Soviet Area, summer 1934 (after the six-way dispersal)"},
+        {"zh": "中央苏区", "en": "Central Soviet Area"},
+        [116.03, 25.89],
+        {
+            "zh": "1934 年 4 月 28 日广昌失守后，国民党军六路向苏区中心区推进，北线退守石城以北，闽西北与闽南各县陆续丢失。此帧为 1934 年夏收缩后的示意范围，仅存瑞金、会昌、于都、兴国、宁都、石城、长汀、连城、宁化、清流、明溪等县部分地区，不代表实际控制线。",
+            "en": "After Guangchang fell on 28 April 1934 the KMT advanced on the Soviet core from six directions; the northern line fell back north of Shicheng and counties in north-western and southern Fujian were lost. This frame schematically shows the contracted area in summer 1934, retaining parts of Ruijin, Huichang, Yudu, Xingguo, Ningdu, Shicheng, Changting, Liancheng, Ninghua, Qingliu and Mingxi, and is not a control line.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "瑞金", "会昌", "于都", "兴国", "宁都", "石城", "长汀", "连城",
+            "宁化", "清流", "明溪",
+        ])},
+    ),
+    feature(
+        CENTRAL,
+        "1934-09-26",
+        "1934-10-10",
+        {"zh": "中央苏区（1934 年 10 月初，仅存瑞金、于都、会昌等一小块地区）", "en": "Central Soviet Area, early October 1934 (only a small pocket around Ruijin, Yudu and Huichang)"},
+        {"zh": "中央苏区", "en": "Central Soviet Area"},
+        [116.03, 25.89],
+        {
+            "zh": "1934 年 9 月下旬松毛岭失守、9 月 26 日石城阻击战开始后，中央苏区急剧缩小；到 10 月初，仅存瑞金、会昌、于都、兴国、长汀等县的一小块地区。10 月 10 日前后主力红军从瑞金、于都出发，各县随后陆续失守。此面为示意范围，不代表实际控制线。",
+            "en": "After Songmaoling fell in late September and the Shicheng blocking battle opened on 26 September 1934 the Central Soviet Area shrank rapidly; by early October only a small pocket around Ruijin, Huichang, Yudu, Xingguo and Changting remained. Around 10 October the main Red Army left from Ruijin and Yudu, and the counties fell one by one. The polygon is schematic and not a control line.",
+        },
+        {"type": "Polygon", "coordinates": polygon([
+            "瑞金", "会昌", "于都", "兴国", "长汀",
+        ])},
+    ),
     # 西北革命根据地：陕甘边 + 陕北，1934 年两块尚未完全连片
     feature(
         NORTHWEST,
-        "1933-10-12",
+        "1933-09-25",
         "1934-12-31",
         {"zh": "西北革命根据地（陕甘边、陕北，1934）", "en": "Northwest Revolutionary Base Area, 1934"},
         {"zh": "陕甘边 / 陕北", "en": "Shaanxi–Gansu Border / Northern Shaanxi"},
@@ -546,7 +577,7 @@ features = [
     # 闽浙赣（赣东北）苏区：1933 年闽北、信抚已划归闽赣省；1934-01 闽北划回
     feature(
         MIN_ZHE_GAN,
-        "1933-10-12",
+        "1933-09-25",
         "1933-12-31",
         {"zh": "闽浙赣苏区（1933，赣东北与皖浙边）", "en": "Min-Zhe-Gan Soviet Area, 1933"},
         {"zh": "闽浙赣苏区", "en": "Min-Zhe-Gan Soviet Area"},
@@ -583,7 +614,7 @@ features = [
     # 湘赣苏区
     feature(
         XIANG_GAN,
-        "1933-10-12",
+        "1933-09-25",
         "1934-08-06",
         {"zh": "湘赣苏区（1933—1934）", "en": "Xiang-Gan Soviet Area, 1933–1934"},
         {"zh": "湘赣苏区", "en": "Xiang-Gan Soviet Area"},
@@ -616,7 +647,7 @@ features = [
     # 川陕苏区
     feature(
         CHUAN_SHAN,
-        "1933-10-12",
+        "1933-09-25",
         "1935-04-21",
         {"zh": "川陕苏区（1933—1935 鼎盛）", "en": "Chuan-Shan Soviet Area, 1933–1935"},
         {"zh": "川陕苏区", "en": "Chuan-Shan Soviet Area"},
@@ -648,7 +679,7 @@ features = [
     # 鄂豫皖苏区
     feature(
         E_YU_WAN,
-        "1933-10-12",
+        "1933-09-25",
         "1934-11-15",
         {"zh": "鄂豫皖苏区（1933—1934 残存）", "en": "E-Yu-Wan Soviet Area, 1933–1934"},
         {"zh": "鄂豫皖苏区", "en": "E-Yu-Wan Soviet Area"},
@@ -681,7 +712,7 @@ features = [
     # 琼崖苏区
     feature(
         QIONG_YA,
-        "1933-10-12",
+        "1933-09-25",
         "1936-04-30",
         {"zh": "琼崖苏区（1933—1936 母瑞山—琼文）", "en": "Qiong-Ya Soviet Area, 1933–1936"},
         {"zh": "琼崖苏区", "en": "Qiong-Ya Soviet Area"},
@@ -747,7 +778,7 @@ features = [
     # 湘鄂赣苏区
     feature(
         XIANG_E_GAN,
-        "1933-10-12",
+        "1933-09-25",
         "1934-06-30",
         {"zh": "湘鄂赣苏区（1933—1934）", "en": "Xiang-E-Gan Soviet Area, 1933–1934"},
         {"zh": "湘鄂赣苏区", "en": "Xiang-E-Gan Soviet Area"},
