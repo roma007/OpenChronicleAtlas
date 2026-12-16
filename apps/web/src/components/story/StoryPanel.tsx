@@ -10,6 +10,7 @@ import {
   storyCameraCues,
   storyClockMs,
   storyFileSchema,
+  storyTimingMatchesSegment,
   storyTimingPath,
   wgs84ToGcj02,
   type FlatStorySegment,
@@ -36,6 +37,32 @@ import { VoicePaywall } from './VoicePaywall';
 
 const SPEEDS = [0.75, 1, 1.25, 1.5] as const;
 
+function appendDataVersion(url: string, versionQuery: string): string {
+  if (!versionQuery) return url;
+  return `${url}${url.includes('?') ? '&' : '?'}${versionQuery.replace(/^\?/, '')}`;
+}
+
+/**
+ * 取时间戳并确认它和当前段旁白一致。
+ * 旧缓存/旧页面残留的时间戳会把旧日期套到新故事上；校验不通过时换唯一参数重取一次，
+ * 仍不一致就返回 null，宁可退化为无字幕，也不让地图时钟按旧稿跳变。
+ */
+async function fetchStoryTimingFile(
+  atlasId: string,
+  segment: Pick<StorySegment, 'audio' | 'text'>,
+  versionQuery: string,
+): Promise<StoryTimingFile | null> {
+  const base = `${atlasId}/${storyTimingPath(segment)}`;
+  const first = await fetchDataJson<StoryTimingFile>(
+    appendDataVersion(base, versionQuery),
+  ).catch(() => null);
+  if (storyTimingMatchesSegment(first, segment)) return first;
+  const retry = await fetchDataJson<StoryTimingFile>(
+    appendDataVersion(base, `${versionQuery ? `${versionQuery}&` : '?'}t=${Date.now()}`),
+  ).catch(() => null);
+  return storyTimingMatchesSegment(retry, segment) ? retry : null;
+}
+
 export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: ReactNode }) {
   const dataset = useAtlasStore((state) => state.dataset);
   const pause = useAtlasStore((state) => state.pause);
@@ -45,6 +72,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   const setBubbleEvent = useAtlasStore((state) => state.setBubbleEvent);
   const setFocusEventIds = useAtlasStore((state) => state.setFocusEventIds);
   const setStoryEntityIds = useAtlasStore((state) => state.setStoryEntityIds);
+  const dataVersion = useAtlasStore((state) => state.dataVersion);
   const { locale, t, dateLocale } = useI18n();
 
   const [story, setStory] = useState<StoryFile | null>(null);
@@ -82,6 +110,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   timingsRef.current = timingCache;
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
+  const versionQuery = dataVersion ? `?v=${encodeURIComponent(dataVersion)}` : '';
 
   // 讲解放音失败时给出可区分的提示：断网 / 服务端 5xx / 其他
   const describeStoryError = (error: unknown): string => {
@@ -117,7 +146,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     let cancelled = false;
     setLoading(true);
     setError(null);
-    fetchDataJson<unknown>(`${atlasId}/stories/${atlasId}.json`)
+    fetchDataJson<unknown>(appendDataVersion(`${atlasId}/stories/${atlasId}.json`, versionQuery))
       .then((raw) => {
         if (cancelled) return;
         setStory(storyFileSchema.parse(raw));
@@ -132,7 +161,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     return () => {
       cancelled = true;
     };
-  }, [atlasId]);
+  }, [atlasId, versionQuery]);
 
   const flat = useMemo<FlatStorySegment[]>(
     () => (story ? flattenStory(story) : []),
@@ -158,9 +187,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     let cancelled = false;
     Promise.all(
       segments.map((segment) =>
-        fetchDataJson<StoryTimingFile>(`${atlasId}/${storyTimingPath(segment)}`).catch(
-          () => null,
-        ),
+        fetchStoryTimingFile(atlasId, segment, versionQuery),
       ),
     ).then((list) => {
       if (cancelled) return;
@@ -184,7 +211,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     return () => {
       cancelled = true;
     };
-  }, [atlasId, story]);
+  }, [atlasId, story, versionQuery]);
 
   const totalDuration = durations.reduce((sum, value) => sum + (value || 0), 0);
   const elapsedBefore = durations
@@ -349,7 +376,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       if (!audio) return;
       audio.pause();
       mediaExpiresAtRef.current = null;
-      audio.src = dataUrl(`${atlasId}/${segment.audio}`);
+      audio.src = appendDataVersion(dataUrl(`${atlasId}/${segment.audio}`), versionQuery);
       audio.load();
       audio.playbackRate = speedRef.current;
     };
@@ -398,7 +425,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       cancelled = true;
     };
     // speed 只影响播放速率，不触发重新加载
-  }, [atlasId, current?.segment.id, seekMapToSegment]);
+  }, [atlasId, current?.segment.id, seekMapToSegment, versionQuery]);
 
   // 签名媒体链接到期后换一条新链接：保持当前播放位置，按需继续播放。
   // 切段途中返回的结果会被丢弃，避免覆盖新段自己的加载。
@@ -475,8 +502,9 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       music.load();
       return;
     }
-    if (!music.src.endsWith(config.src)) {
-      music.src = dataUrl(`${atlasId}/${config.src}`);
+    const musicUrl = appendDataVersion(dataUrl(`${atlasId}/${config.src}`), versionQuery);
+    if (!music.src.endsWith(musicUrl)) {
+      music.src = musicUrl;
       music.load();
     }
     const target = config.volume ?? 0.12;
@@ -504,6 +532,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     current?.chapter.music?.src,
     current?.chapter.music?.volume,
     playing,
+    versionQuery,
   ]);
 
   // 缓存里没有该段时间戳时补取一次（预取失败或缓存尚未到位的兜底）
@@ -511,20 +540,16 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     const segment = currentRef.current?.segment;
     if (!segment || timingsRef.current[segment.id]) return;
     let cancelled = false;
-    fetchDataJson<StoryTimingFile>(`${atlasId}/${storyTimingPath(segment)}`)
-      .then((data) => {
-        if (cancelled || !data?.cues?.length) return;
-        setTimingCache((previous) =>
-          previous[segment.id] ? previous : { ...previous, [segment.id]: data },
-        );
-      })
-      .catch(() => {
-        // 没有时间戳就退化为普通整段文本
-      });
+    void fetchStoryTimingFile(atlasId, segment, versionQuery).then((data) => {
+      if (cancelled || !data) return;
+      setTimingCache((previous) =>
+        previous[segment.id] ? previous : { ...previous, [segment.id]: data },
+      );
+    });
     return () => {
       cancelled = true;
     };
-  }, [atlasId, current?.segment.id, timingCache]);
+  }, [atlasId, current?.segment.id, timingCache, versionQuery]);
 
   const currentTiming = current ? timingCache[current.segment.id] ?? null : null;
   const subtitleParts = useMemo(

@@ -10,6 +10,7 @@ import {
   storyCameraCues,
   storyClockMs,
   storyFileSchema,
+  storyTimingMatchesSegment,
   storyTimingPath,
   wgs84ToGcj02,
   type FlatStorySegment,
@@ -42,6 +43,28 @@ import { OptionSheet } from '../common/OptionSheet';
 import { VoicePaywallSheet } from './VoicePaywallSheet';
 
 const SPEEDS = [0.75, 1, 1.25, 1.5] as const;
+
+function appendDataVersion(url: string, versionQuery: string): string {
+  if (!versionQuery) return url;
+  return `${url}${url.includes('?') ? '&' : '?'}${versionQuery.replace(/^\?/, '')}`;
+}
+
+/** 取时间戳并确认与当前段旁白一致，避免旧缓存时间戳套到新故事上（同 Web 端）。 */
+async function fetchStoryTimingFile(
+  atlasId: string,
+  segment: Pick<StorySegment, 'audio' | 'text'>,
+  versionQuery: string,
+): Promise<StoryTimingFile | null> {
+  const base = `${atlasId}/${storyTimingPath(segment)}`;
+  const first = await fetchDataJson<StoryTimingFile>(
+    appendDataVersion(base, versionQuery),
+  ).catch(() => null);
+  if (storyTimingMatchesSegment(first, segment)) return first;
+  const retry = await fetchDataJson<StoryTimingFile>(
+    appendDataVersion(base, `${versionQuery ? `${versionQuery}&` : '?'}t=${Date.now()}`),
+  ).catch(() => null);
+  return storyTimingMatchesSegment(retry, segment) ? retry : null;
+}
 
 const HISTORY_ZOOM = 7;
 
@@ -139,6 +162,7 @@ export function StorySheet({
   const selectEvent = useAtlasStore((state) => state.selectEvent);
   const setBubbleEvent = useAtlasStore((state) => state.setBubbleEvent);
   const setStoryEntityIds = useAtlasStore((state) => state.setStoryEntityIds);
+  const dataVersion = useAtlasStore((state) => state.dataVersion);
   const { locale, t, dateLocale } = useI18n();
 
   const [story, setStory] = useState<StoryFile | null>(null);
@@ -158,6 +182,7 @@ export function StorySheet({
   const [paywallOpen, setPaywallOpen] = useState(false);
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
+  const versionQuery = dataVersion ? `?v=${encodeURIComponent(dataVersion)}` : '';
 
   const flat = useMemo<FlatStorySegment[]>(
     () => (story ? flattenStory(story) : []),
@@ -180,7 +205,7 @@ export function StorySheet({
 
     if (!membershipEnabled) {
       mediaExpiresAtRef.current = null;
-      setAudioUri(dataUrl(`${atlasId}/${segment.audio}`));
+      setAudioUri(appendDataVersion(dataUrl(`${atlasId}/${segment.audio}`), versionQuery));
       return;
     }
 
@@ -208,7 +233,7 @@ export function StorySheet({
     return () => {
       cancelled = true;
     };
-  }, [atlasId, current?.segment.id]);
+  }, [atlasId, current?.segment.id, versionQuery]);
 
   const player = useAudioPlayer(
     audioUri ? { uri: audioUri } : undefined,
@@ -219,8 +244,8 @@ export function StorySheet({
   // 章节背景音乐：按章换曲，跟随讲解播放/暂停，音量低于旁白。
   useEffect(() => {
     const src = current?.chapter.music?.src;
-    setMusicUri(src ? dataUrl(`${atlasId}/${src}`) : null);
-  }, [atlasId, current?.chapter.id, current?.chapter.music?.src]);
+    setMusicUri(src ? appendDataVersion(dataUrl(`${atlasId}/${src}`), versionQuery) : null);
+  }, [atlasId, current?.chapter.id, current?.chapter.music?.src, versionQuery]);
 
   const musicPlayer = useAudioPlayer(
     musicUri ? { uri: musicUri } : undefined,
@@ -293,7 +318,7 @@ export function StorySheet({
     let cancelled = false;
     setLoading(true);
     setError(null);
-    fetchDataJson<unknown>(`${atlasId}/stories/${atlasId}.json`)
+    fetchDataJson<unknown>(appendDataVersion(`${atlasId}/stories/${atlasId}.json`, versionQuery))
       .then((raw) => {
         if (cancelled) return;
         setStory(storyFileSchema.parse(raw));
@@ -308,7 +333,7 @@ export function StorySheet({
     return () => {
       cancelled = true;
     };
-  }, [atlasId]);
+  }, [atlasId, versionQuery]);
 
   // 故事加载后一次性取回全部时间戳：校准全片时长，也避免切段时字幕空窗。
   useEffect(() => {
@@ -323,9 +348,7 @@ export function StorySheet({
     let cancelled = false;
     Promise.all(
       segments.map((segment) =>
-        fetchDataJson<StoryTimingFile>(`${atlasId}/${storyTimingPath(segment)}`).catch(
-          () => null,
-        ),
+        fetchStoryTimingFile(atlasId, segment, versionQuery),
       ),
     ).then((list) => {
       if (cancelled) return;
@@ -349,7 +372,7 @@ export function StorySheet({
     return () => {
       cancelled = true;
     };
-  }, [atlasId, story]);
+  }, [atlasId, story, versionQuery]);
 
   const seekMapToSegment = useCallback(
     (segment: StorySegment) => {
@@ -578,20 +601,16 @@ export function StorySheet({
     const segment = current?.segment;
     if (!segment || timingCache[segment.id]) return;
     let cancelled = false;
-    fetchDataJson<StoryTimingFile>(`${atlasId}/${storyTimingPath(segment)}`)
-      .then((data) => {
-        if (cancelled || !data?.cues?.length) return;
-        setTimingCache((previous) =>
-          previous[segment.id] ? previous : { ...previous, [segment.id]: data },
-        );
-      })
-      .catch(() => {
-        // 没有时间戳就显示整段文本
-      });
+    void fetchStoryTimingFile(atlasId, segment, versionQuery).then((data) => {
+      if (cancelled || !data) return;
+      setTimingCache((previous) =>
+        previous[segment.id] ? previous : { ...previous, [segment.id]: data },
+      );
+    });
     return () => {
       cancelled = true;
     };
-  }, [atlasId, current?.segment.id, timingCache]);
+  }, [atlasId, current?.segment.id, timingCache, versionQuery]);
 
   // 定位成功后清除预览值，让字幕与进度回到真实播放位置。
   useEffect(() => {

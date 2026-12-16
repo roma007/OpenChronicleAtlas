@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { resolveLocalized } from './i18n/localized';
 import { hasMembershipFeature, type MembershipSnapshot } from './membership';
 import { dateStringSchema, localizedStringSchema } from './schema/atlas';
 
@@ -165,6 +166,26 @@ export interface FlatStorySegment {
 /** 音频同目录、同名的时间戳文件：audio/s01.m4a → audio/s01.timing.json */
 export function storyTimingPath(segment: Pick<StorySegment, 'audio'>): string {
   return segment.audio.replace(/\.[^./]+$/, '.timing.json');
+}
+
+function normalizeNarrationText(value: string): string {
+  return value.replace(/\s+/g, '').replace(/[“”‘’"'「」『』]/g, '');
+}
+
+/**
+ * 时间戳与当前段旁白必须对得上。
+ *
+ * 故事文件与时间戳是分开请求的：发布更新时如果一端命中旧缓存（或客户端停留在旧故事状态），
+ * 旧时间戳里的 cue 日期/字幕会被套到新故事上，出现「时钟在几秒内冲过几个月、地图疆域骤缩」。
+ * 客户端在采用时间戳前用这个函数校验，不一致就重新取一份带缓存破坏参数的时间戳，仍不一致则忽略。
+ */
+export function storyTimingMatchesSegment(
+  timing: Pick<StoryTimingFile, 'cues'> | null | undefined,
+  segment: Pick<StorySegment, 'text'>,
+): boolean {
+  if (!timing?.cues?.length) return false;
+  const joined = timing.cues.map((cue) => cue.text ?? '').join('');
+  return normalizeNarrationText(joined) === normalizeNarrationText(resolveLocalized(segment.text, 'zh'));
 }
 
 export function flattenStory(story: StoryFile): FlatStorySegment[] {

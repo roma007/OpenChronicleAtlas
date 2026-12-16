@@ -1,3 +1,15 @@
+## 2026-12-16 · 防止旧故事/旧时间戳缓存混杂（1.0.363）
+
+### Fixed
+- 旧页面停留在重排前第一章时，2.1（c1s1）会拿旧 1934 年 cue 日期驱动地图时钟（几秒内跨越数月、中央苏区骤缩，随后 2.2 又涨回 1933 秋大面）。
+- `packages/shared` 新增 `storyTimingMatchesSegment`：时间戳 cue 文本拼接必须等于当前段旁白；Web `StoryPanel` 与移动端 `StorySheet` 取时间戳时校验，不一致则用唯一参数重取，仍不一致忽略，不让旧 cue 日期驱动地图。
+- 故事 JSON、timing.json、免费音频与章节音乐 URL 统一追加 `?v=${dataVersion}`，数据版本变化后自动隔离旧缓存；签名媒体 URL 保持原样。
+- 新增单测覆盖时间戳一致性校验。
+
+### Compatibility
+- 纯客户端防护，不改故事/事件/路线数据；`dataVersion` 仍为 `2026-12-15-c6b596f3c0d6`。旧客户端不受影响。
+- 三端：Web/桌面共用 `StoryPanel`；移动端 `StorySheet` 同步修改；typecheck/lint/test/web build/desktop web:build 通过。
+
 ## 2026-12-16 · 清理重排后遗留的孤立音频（c1s6/c1s7）
 
 ### Chore
