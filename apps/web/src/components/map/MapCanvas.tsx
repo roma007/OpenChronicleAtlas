@@ -123,6 +123,8 @@ interface LineEntry {
   dimmed: boolean;
   /** 播放时非当前事件主体的线路：整体压暗，突出当前行动 */
   muted: boolean;
+  /** 讲解播放中：已结束 30 天以上的历史路线进一步淡出（如被抽走的围剿线），避免和当前行动混淆 */
+  stale: boolean;
   /** 是否为当前事件所属线路（层级整体抬高） */
   active: boolean;
 }
@@ -528,11 +530,13 @@ function applyLineStyle(entry: LineEntry, zoomScale: number): void {
   }
   entry.line.setOptions({
     strokeColor: entry.color,
-    strokeWeight: entry.baseWeight * zoomScale * (entry.emphasized ? 1.25 : 1),
+    strokeWeight:
+      entry.baseWeight * zoomScale * (entry.emphasized ? 1.25 : 1) * (entry.stale ? 0.8 : 1),
     strokeOpacity:
       entry.baseOpacity *
       (entry.dimmed ? 0.32 : 1) *
-      (entry.muted ? 0.35 : 1),
+      (entry.muted ? 0.35 : 1) *
+      (entry.stale ? 0.2 : 1),
   });
 }
 
@@ -1529,6 +1533,7 @@ export function MapCanvas() {
         emphasized: false,
         dimmed: false,
         muted: false,
+        stale: false,
         active: false,
       });
       lines.push(line);
@@ -1785,6 +1790,12 @@ export function MapCanvas() {
     const activeEventId = storyFocus
       ? latestEventAt(storyFocus.events, currentTime)?.id
       : latest?.id;
+    // 讲解中：已经结束 30 天以上的路线进一步淡出（例如红军抽走后留下的旧围剿线），
+    // 当前这一段的新路线才显眼；暂停浏览时保持正常显示。
+    const clockIso = new Date(currentTime).toISOString().slice(0, 10);
+    const staleCutoff = new Date(`${clockIso}T00:00:00Z`);
+    staleCutoff.setUTCDate(staleCutoff.getUTCDate() - 30);
+    const staleCutoffIso = staleCutoff.toISOString().slice(0, 10);
 
     for (const [key, entry] of lineEntriesRef.current) {
       const rawProgress = routeProgress(entry.feature, currentTime);
@@ -1879,6 +1890,7 @@ export function MapCanvas() {
       for (const tick of entry.ticks) {
         const visible =
           !entry.ghosted &&
+          !entry.stale &&
           zoom >= DEFENSE_TICK_MIN_ZOOM &&
           tick.progress <= progress + 0.001;
         tick.marker[visible ? 'show' : 'hide']();
@@ -1899,16 +1911,22 @@ export function MapCanvas() {
         !entry.feature.properties.entityId.startsWith('kmt-');
       const shouldEmphasize =
         storyEntityIds.size > 0 && storyEntityIds.has(entry.feature.properties.entityId);
+      const shouldStale =
+        storyEntityIds.size > 0 &&
+        progress >= 0.999 &&
+        entry.feature.properties.endDate < staleCutoffIso;
       if (
         shouldDim !== entry.dimmed ||
         shouldMute !== entry.muted ||
         shouldGhost !== entry.ghosted ||
-        shouldEmphasize !== entry.emphasized
+        shouldEmphasize !== entry.emphasized ||
+        shouldStale !== entry.stale
       ) {
         entry.dimmed = shouldDim;
         entry.muted = shouldMute;
         entry.ghosted = shouldGhost;
         entry.emphasized = shouldEmphasize;
+        entry.stale = shouldStale;
         applyLineStyle(entry, zoomScaleRef.current);
       }
 
@@ -1916,6 +1934,7 @@ export function MapCanvas() {
       for (const point of entry.strongpoints) {
         const visible =
           !entry.ghosted &&
+          !entry.stale &&
           (point.progress === 0 ? progress > 0 : progress >= 0.999);
         point.marker[visible ? 'show' : 'hide']();
       }
@@ -2046,7 +2065,7 @@ export function MapCanvas() {
       const point = entry.labelPoint;
       if (!label) continue;
       // 退到背景的路线不再挂番号牌，避免无关标签压住本段内容
-      if (entry.muted || entry.ghosted) {
+      if (entry.muted || entry.ghosted || entry.stale) {
         label.hide();
         continue;
       }
