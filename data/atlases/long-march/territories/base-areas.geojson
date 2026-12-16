@@ -136,14 +136,140 @@
       "properties": {
         "entityId": "central-soviet-area",
         "startDate": "1934-01-01",
-        "endDate": "1934-10-10",
+        "endDate": "1934-04-30",
         "name": {
-          "zh": "中央苏区（1934，闽北已划回闽浙赣）",
-          "en": "Central Soviet Area, 1934 (northern Fujian returned to Min-Zhe-Gan)"
+          "zh": "中央苏区（1934 年初，闽北已划回闽浙赣）",
+          "en": "Central Soviet Area, early 1934 (northern Fujian returned to Min-Zhe-Gan)"
         },
         "description": {
-          "zh": "1934 年 1 月闽北分区重归闽浙赣省，中央苏区范围相应收缩。此帧去掉崇安、浦城、光泽、邵武、建阳、建瓯等闽北县份，保留赣南、闽西与建宁、泰宁、黎川等闽赣省县份。1934 年 10 月主力红军出发后苏区各县陆续失守。",
-          "en": "In January 1934 the northern Fujian sub-district returned to Min-Zhe-Gan Province and the Central Soviet Area contracted accordingly. This frame removes the northern Fujian counties of Chong'an, Pucheng, Guangze, Shaowu, Jianyang and Jian'ou, retaining southern Jiangxi, western Fujian and the Min-Gan counties of Jianning, Taining and Lichuan. After the main Red Army left in October 1934 the counties fell one by one."
+          "zh": "1934 年 1 月闽北分区重归闽浙赣省，中央苏区范围相应收缩。此帧去掉崇安、浦城、光泽、邵武、建阳、建瓯等闽北县份，约当广昌失守（4 月 28 日）前的范围。1934 年 10 月主力红军出发后苏区各县陆续失守。",
+          "en": "In January 1934 the northern Fujian sub-district returned to Min-Zhe-Gan Province and the Central Soviet Area contracted accordingly. This frame removes the northern Fujian counties of Chong'an, Pucheng, Guangze, Shaowu, Jianyang and Jian'ou and roughly corresponds to the area before Guangchang fell on 28 April 1934. After the main Red Army left in October 1934 the counties fell one by one."
+        },
+        "label": {
+          "zh": "中央苏区",
+          "en": "Central Soviet Area"
+        },
+        "labelPoint": [
+          116.03,
+          25.89
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.36,
+              26.34
+            ],
+            [
+              115.41,
+              25.95
+            ],
+            [
+              115.79,
+              25.6
+            ],
+            [
+              116.75,
+              25.71
+            ],
+            [
+              117.2,
+              26.36
+            ],
+            [
+              116.01,
+              26.47
+            ],
+            [
+              115.36,
+              26.34
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-soviet-area",
+        "startDate": "1934-05-01",
+        "endDate": "1934-08-31",
+        "name": {
+          "zh": "中央苏区（1934 年夏，六路分兵后收缩）",
+          "en": "Central Soviet Area, summer 1934 (after the six-way dispersal)"
+        },
+        "description": {
+          "zh": "1934 年 4 月 28 日广昌失守后，国民党军六路向苏区中心区推进，北线退守石城以北，闽西北与闽南各县陆续丢失。此帧为 1934 年夏收缩后的示意范围，仅存瑞金、会昌、于都、兴国、宁都、石城、长汀、连城、宁化、清流、明溪等县部分地区，不代表实际控制线。",
+          "en": "After Guangchang fell on 28 April 1934 the KMT advanced on the Soviet core from six directions; the northern line fell back north of Shicheng and counties in north-western and southern Fujian were lost. This frame schematically shows the contracted area in summer 1934, retaining parts of Ruijin, Huichang, Yudu, Xingguo, Ningdu, Shicheng, Changting, Liancheng, Ninghua, Qingliu and Mingxi, and is not a control line."
+        },
+        "label": {
+          "zh": "中央苏区",
+          "en": "Central Soviet Area"
+        },
+        "labelPoint": [
+          116.03,
+          25.89
+        ],
+        "opacity": 0.14,
+        "extensions": {
+          "precision": "schematic",
+          "source": "本项目示意边界（据史料所载县份与范围手绘，非精确控制线）",
+          "kind": "base-area",
+          "dashed": true,
+          "minLabelZoom": 5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.36,
+              26.34
+            ],
+            [
+              115.41,
+              25.95
+            ],
+            [
+              115.79,
+              25.6
+            ],
+            [
+              116.36,
+              25.83
+            ],
+            [
+              115.36,
+              26.34
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-soviet-area",
+        "startDate": "1934-09-26",
+        "endDate": "1934-10-10",
+        "name": {
+          "zh": "中央苏区（1934 年 10 月初，仅存瑞金、于都、会昌等一小块地区）",
+          "en": "Central Soviet Area, early October 1934 (only a small pocket around Ruijin, Yudu and Huichang)"
+        },
+        "description": {
+          "zh": "1934 年 9 月下旬松毛岭失守、9 月 26 日石城阻击战开始后，中央苏区急剧缩小；到 10 月初，仅存瑞金、会昌、于都、兴国、长汀等县的一小块地区。10 月 10 日前后主力红军从瑞金、于都出发，各县随后陆续失守。此面为示意范围，不代表实际控制线。",
+          "en": "After Songmaoling fell in late September and the Shicheng blocking battle opened on 26 September 1934 the Central Soviet Area shrank rapidly; by early October only a small pocket around Ruijin, Huichang, Yudu, Xingguo and Changting remained. Around 10 October the main Red Army left from Ruijin and Yudu, and the counties fell one by one. The polygon is schematic and not a control line."
         },
         "label": {
           "zh": "中央苏区",
@@ -429,7 +555,7 @@
           "en": "Northwest Base Area"
         },
         "labelPoint": [
-          108,
+          108.0,
           36.9
         ],
         "opacity": 0.14,
@@ -514,7 +640,7 @@
           "en": "Northern Shaanxi core / Western Expedition area"
         },
         "labelPoint": [
-          107,
+          107.0,
           36.9
         ],
         "opacity": 0.14,
@@ -648,7 +774,7 @@
           "en": "Xiang–E–Chuan–Qian Soviet Area"
         },
         "labelPoint": [
-          110,
+          110.0,
           29.2
         ],
         "opacity": 0.14,
@@ -715,7 +841,7 @@
           "en": "Xiang–E–Chuan–Qian Soviet Area"
         },
         "labelPoint": [
-          110,
+          110.0,
           29.3
         ],
         "opacity": 0.14,
@@ -973,7 +1099,7 @@
           [
             [
               113.35,
-              27
+              27.0
             ],
             [
               113.77,
@@ -997,7 +1123,7 @@
             ],
             [
               113.35,
-              27
+              27.0
             ]
           ]
         ]
@@ -1127,7 +1253,7 @@
             ],
             [
               106.94,
-              33
+              33.0
             ],
             [
               106.26,
@@ -1153,7 +1279,7 @@
           "en": "Bashan Guerrilla Area"
         },
         "labelPoint": [
-          107,
+          107.0,
           32.4
         ],
         "opacity": 0.14,
@@ -1358,7 +1484,7 @@
             ],
             [
               110.35,
-              20
+              20.0
             ],
             [
               110.35,
@@ -1421,7 +1547,7 @@
             ],
             [
               110.35,
-              20
+              20.0
             ],
             [
               109.69,
@@ -1803,7 +1929,7 @@
         },
         "labelPoint": [
           105.7,
-          27
+          27.0
         ],
         "opacity": 0.14,
         "extensions": {
@@ -1893,7 +2019,7 @@
               26.2
             ],
             [
-              120,
+              120.0,
               26.89
             ],
             [
@@ -1933,7 +2059,7 @@
         },
         "labelPoint": [
           119.7,
-          27
+          27.0
         ],
         "opacity": 0.14,
         "extensions": {
