@@ -54,12 +54,84 @@
           ],
           [
             105.56,
-            32.24
+            32.28
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "segmentType": "advance",
+        "startDate": "1935-03-29",
+        "endDate": "1935-04-02",
+        "order": 22,
+        "name": {
+          "zh": "渡江后攻剑门关（塔子山—剑阁—剑门关）",
+          "en": "After the crossing: towards Jianmen Pass"
+        },
+        "description": {
+          "zh": "1935 年 3 月 29 日渡江后，红四方面军向剑阁、剑门关方向进攻，4 月 2 日攻占剑门关。路线为示意。",
+          "en": "After crossing on 29 March 1935 the Red Fourth Front Army drove on Jiange and Jianmen Pass, taking the pass on 2 April. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红四方面军 攻剑门关",
+          "en": "Red Fourth Front Army at Jianmen Pass"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.56,
+            32.28
+          ],
+          [
+            105.72,
+            32.32
           ],
           [
             105.16,
             31.64
           ],
+          [
+            104.75,
+            31.78
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "segmentType": "advance",
+        "startDate": "1935-04-02",
+        "endDate": "1935-04-15",
+        "order": 24,
+        "name": {
+          "zh": "剑门关—昭化—梓潼—江油（围城打援）",
+          "en": "Jianmen Pass–Zhaohua–Zitong–Jiangyou: siege and relief ambush"
+        },
+        "description": {
+          "zh": "4 月 3 日克昭化，随后向梓潼、江油发展；4 月 10 日红 9 军包围江油，14 至 15 日击溃援敌歼其 4 个团，乘胜攻占中坝。路线为示意。",
+          "en": "Zhaohua fell on 3 April; the army then drove on Zitong and Jiangyou, besieging Jiangyou from 10 April and routing the relief force on 14–15 April. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红四方面军 剑门关—梓潼—江油",
+          "en": "Red Fourth Front Army to Jiangyou"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             104.75,
             31.78
@@ -73,23 +145,23 @@
       "properties": {
         "entityId": "red-4-army",
         "segmentType": "advance",
-        "startDate": "1935-03-29",
+        "startDate": "1935-04-15",
         "endDate": "1935-04-21",
-        "order": 22,
+        "order": 25,
         "name": {
-          "zh": "嘉陵江战役：渡江—剑门关—梓潼—江油—北川",
-          "en": "Jialing River campaign: crossing–Jianmen Pass–Zitong–Jiangyou–Beichuan"
+          "zh": "江油—北川（攻克北川县城）",
+          "en": "Jiangyou–Beichuan: taking Beichuan county town"
         },
         "description": {
-          "zh": "1935 年 3 月 29 日至 4 月 21 日，红四方面军渡江后攻占剑门关（4 月 2 日）、昭化、南部、剑阁、梓潼、江油、青川、平武等地，4 月 21 日攻克北川县城，历时 24 天。路线为示意。",
-          "en": "From 29 March to 21 April 1935 the Red Fourth Front Army took Jianmen Pass (2 April), Zhaohua, Nanbu, Jiange, Zitong, Jiangyou, Qingchuan and Pingwu, entering Beichuan on 21 April; the campaign lasted 24 days. Route is schematic."
+          "zh": "4 月 15 日后，红四方面军继续向川甘边界发展，4 月 21 日攻克北川县城，嘉陵江战役结束。路线为示意。",
+          "en": "After 15 April the Red Fourth Front Army pushed toward the Sichuan–Gansu border, taking Beichuan county town on 21 April to end the campaign. Route is schematic."
         },
         "extensions": {
           "precision": "schematic"
         },
         "label": {
-          "zh": "红四方面军 嘉陵江战役",
-          "en": "Red Fourth Front Army in the Jialing campaign"
+          "zh": "红四方面军 克北川",
+          "en": "Red Fourth Front Army at Beichuan"
         }
       }
     },

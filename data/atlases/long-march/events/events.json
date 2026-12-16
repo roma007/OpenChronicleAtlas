@@ -26287,8 +26287,120 @@
     ],
     "importance": 3,
     "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "jiangyou-1935-04",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "江油围城打援",
+      "en": "Siege of Jiangyou and Ambush of the Relief Force"
+    },
+    "date": "1935-04-10",
+    "endDate": "1935-04-15",
+    "location": {
+      "lng": 104.75,
+      "lat": 31.78,
+      "place": {
+        "zh": "四川江油",
+        "en": "Jiangyou, Sichuan"
+      }
+    },
+    "entityIds": [
+      "red-4-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "红四方面军渡江后向纵深发展，包围江油、梓潼，击溃川军 18 个团的增援，歼其 4 个团、俘 3000 余人，乘胜攻占中坝、彰明。",
+      "en": "After crossing the Jialing, the Red Fourth Front Army besieged Jiangyou and Zitong, routed the 18 regiments sent to relieve Jiangyou, wiped out four regiments and captured over 3,000, then took Zhongba and Zhangming."
+    },
+    "description": {
+      "zh": "嘉陵江战役第二阶段，红四方面军横扫涪江、嘉陵江之间之敌：4 月 10 日，红 9 军渡过涪江包围江油县城，红 30 军前锋直指中坝，11 日占领中坝、彰明；红 4 军一部包围梓潼。川军第 28 军军长邓锡侯为解江油之围，拼凑 18 个团经中坝向江油增援。红军围点打援，14 日、15 日击溃援敌，歼其 4 个团、俘 3000 余人，并乘胜攻占中坝等地。",
+      "en": "In the second stage of the Jialing River campaign the Red Fourth Front Army swept the enemy between the Fu and Jialing rivers: on 10 April the Red 9th Army crossed the Fu River and surrounded Jiangyou while the Red 30th Army drove on Zhongba, taking Zhongba and Zhangming on the 11th; part of the Red 4th Army surrounded Zitong. Sichuan 28th Army commander Deng Xihou scraped together 18 regiments to relieve Jiangyou via Zhongba. The Red Army besieged the town and struck the relief force on 14–15 April, routing it, wiping out four regiments and taking over 3,000 prisoners."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "强渡嘉陵江",
+        "author": "张征鸿（解放军报，人民网转载）",
+        "url": "http://cpc.people.com.cn/n1/2025/0322/c443712-40444339.html",
+        "note": "10日红9军渡涪江包围江油之敌1个旅；14、15日击溃援敌，歼敌4个团、俘3000余人，乘胜攻占中坝、彰明等地"
+      },
+      {
+        "title": "宽大正面上的多路突破——解析红军强渡嘉陵江战役",
+        "author": "中国军网",
+        "url": "http://www.81.cn/js_208592/16293342.html",
+        "note": "第二阶段向纵深进击：第30军、第9军主力向江油，第4军主力向梓漳；击溃川军10个团，其中歼灭4个团"
+      },
+      {
+        "title": "强渡嘉陵江迎接党中央——父亲徐向前长征中的一段故事",
+        "author": "中央党史和文献研究院",
+        "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423732-30943576.html",
+        "note": "4月10日第9军渡涪江包围江油县城，第30军11日占中坝、彰明；13日第4军一部包围梓潼"
+      }
+    ],
+    "relatedIds": [
+      "jialing-jiang-1935-03",
+      "jianmenguan-1935-04",
+      "beichuan-1935-04"
+    ],
+    "importance": 3,
+    "extensions": {
       "locationPrecision": "approx",
       "routeEvent": false
+    }
+  },
+  {
+    "id": "beichuan-1935-04",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "攻克北川县城",
+      "en": "Capture of Beichuan County Town"
+    },
+    "date": "1935-04-21",
+    "location": {
+      "lng": 104.47,
+      "lat": 31.83,
+      "place": {
+        "zh": "四川北川",
+        "en": "Beichuan, Sichuan"
+      }
+    },
+    "entityIds": [
+      "red-4-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "1935 年 4 月 21 日，红四方面军攻占北川县城，嘉陵江战役至此胜利结束。",
+      "en": "On 21 April 1935 the Red Fourth Front Army took Beichuan county town, ending the Jialing River campaign in victory."
+    },
+    "description": {
+      "zh": "嘉陵江战役后期，红四方面军向川甘边界发展，至 4 月 21 日先后攻占青川、平武、北川等城镇，攻克北川县城。至此历时 24 天的嘉陵江战役结束，红军控制了东起嘉陵江、西迄北川、南起梓潼、北抵川甘边界的广大地区，随后经土门西进岷江流域。",
+      "en": "In the final phase of the Jialing River campaign the Red Fourth Front Army pushed toward the Sichuan–Gansu border, taking Qingchuan, Pingwu and Beichuan among other towns by 21 April. The 24-day campaign ended with the Red Army controlling the area from the Jialing River east to Beichuan west, Zitong south to the Sichuan–Gansu border north, after which it moved west through Tumen into the Min River valley."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "强渡嘉陵江",
+        "author": "张征鸿（解放军报，人民网转载）",
+        "url": "http://cpc.people.com.cn/n1/2025/0322/c443712-40444339.html",
+        "note": "至21日，我军攻占了青川、平武、北川等城镇，控制了东起嘉陵江、西迄北川、南起梓潼、北抵川甘边界的广大地区，嘉陵江战役以胜利结束"
+      },
+      {
+        "title": "宽大正面上的多路突破——解析红军强渡嘉陵江战役",
+        "author": "中国军网",
+        "url": "http://www.81.cn/js_208592/16293342.html",
+        "note": "这次战役从1935年3月28日开始，至4月21日结束，历时24天……控制了东起嘉陵江、西迄北川、南起梓潼、北抵川甘边界的广大地区"
+      }
+    ],
+    "relatedIds": [
+      "jialing-jiang-1935-03",
+      "tumen-1935-05"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
     }
   }
 ]
