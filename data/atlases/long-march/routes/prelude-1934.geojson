@@ -6,9 +6,18 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [116.33, 26.84],
-          [116.28, 26.55],
-          [116.34, 26.33]
+          [
+            116.33,
+            26.84
+          ],
+          [
+            116.28,
+            26.55
+          ],
+          [
+            116.34,
+            26.33
+          ]
         ]
       },
       "properties": {
@@ -27,6 +36,174 @@
         },
         "extensions": {
           "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.36,
+            26.72
+          ],
+          [
+            116.28,
+            26.59
+          ],
+          [
+            116.25,
+            26.5
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1934-07-22",
+        "endDate": "1934-08-29",
+        "order": 203,
+        "segmentType": "defense",
+        "name": {
+          "zh": "高虎脑—驿前防御线（大寨脑—高虎脑—万年亭—驿前）",
+          "en": "Gaohunao–Yiqian defence line"
+        },
+        "description": {
+          "zh": "1934 年 7 月下旬至 8 月底，红三军团、红五军团一部和少共国际师等在广昌南部大寨脑、高虎脑、万年亭至驿前约 15 公里纵深构筑阵地，阻击国民党军南进 41 天。防线为示意。",
+          "en": "From late July to late August 1934 the Red 3rd Army Corps, part of the Red 5th Army Corps and the Young Communist International Division held positions across some 15 km from Dazhainao through Gaohunao and Wannianting to Yiqian south of Guangchang for 41 days. Line is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红三军团 高虎脑—驿前防御线",
+          "en": "Red 3rd Army Corps defence line"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.5,
+            25.72
+          ],
+          [
+            116.45,
+            25.65
+          ],
+          [
+            116.38,
+            25.58
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1934-09-23",
+        "endDate": "1934-09-30",
+        "order": 204,
+        "segmentType": "defense",
+        "name": {
+          "zh": "松毛岭三道防线（白叶洋岭—猪鬃岭—金华山）",
+          "en": "Songmaoling three defence lines"
+        },
+        "description": {
+          "zh": "松毛岭保卫战中，红九军团第三师、红二十四师和福建军区地方武装依托白叶洋岭、猪鬃岭、金华山构筑三道防线，苦战七天七夜。防线为示意。",
+          "en": "At Songmaoling the Red 9th Army Corps, 24th Division and Fujian local forces held three lines for seven days and nights. Lines are schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红九军团 松毛岭防线",
+          "en": "Red 9th Army Corps defence line"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.32,
+            26.55
+          ],
+          [
+            116.34,
+            26.31
+          ],
+          [
+            116.28,
+            26.15
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1934-09-26",
+        "endDate": "1934-10-06",
+        "order": 205,
+        "segmentType": "defense",
+        "name": {
+          "zh": "石城三道防线（石城以北—石城—城南）",
+          "en": "Shicheng three defence lines"
+        },
+        "description": {
+          "zh": "1934 年 8 月 30 日驿前失守后，红军在石城以北构筑三道防线，以红三军团、少共国际师等部节节抗击国民党北路军，至 10 月 6 日撤出石城。防线为示意。",
+          "en": "After Yiqian fell on 30 August 1934 the Red Army fought delaying actions north of Shicheng until withdrawing on 6 October. Lines are schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红三军团 石城防线",
+          "en": "Red Army defence line at Shicheng"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.05,
+            26.45
+          ],
+          [
+            115.2,
+            26.31
+          ],
+          [
+            115.3,
+            26.25
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1934-08-28",
+        "endDate": "1934-10-14",
+        "order": 206,
+        "segmentType": "defense",
+        "name": {
+          "zh": "兴国老营盘—高兴圩防线",
+          "en": "Xingguo Laoyingpan–Gaoxingxu defence line"
+        },
+        "description": {
+          "zh": "陈毅率西方军在兴国老营盘、高兴圩一线节节防御，迟滞国民党军周浑元纵队六个师的进攻，至 10 月 14 日撤出兴国。防线为示意。",
+          "en": "Chen Yi’s Western Army fought delaying actions at Laoyingpan and Gaoxingxu in Xingguo against Zhou Hunyuan’s six divisions until withdrawing on 14 October. Line is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "西方军 兴国防线",
+          "en": "Western Army defence line at Xingguo"
         }
       }
     }

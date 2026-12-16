@@ -1423,8 +1423,7 @@
     ],
     "importance": 2,
     "extensions": {
-      "locationPrecision": "approx",
-      "routeEvent": false
+      "locationPrecision": "approx"
     }
   },
   {
@@ -1712,8 +1711,7 @@
     ],
     "importance": 3,
     "extensions": {
-      "locationPrecision": "approx",
-      "routeEvent": false
+      "locationPrecision": "approx"
     }
   },
   {
@@ -1783,8 +1781,7 @@
     ],
     "importance": 2,
     "extensions": {
-      "locationPrecision": "approx",
-      "routeEvent": false
+      "locationPrecision": "approx"
     }
   },
   {
@@ -23470,8 +23467,7 @@
     ],
     "importance": 3,
     "extensions": {
-      "locationPrecision": "approx",
-      "routeEvent": false
+      "locationPrecision": "approx"
     }
   },
   {
@@ -25294,7 +25290,8 @@
       "cpc-fifth-plenum-1934-01",
       "guangchang-defense-1934-04",
       "kmt-capture-central-soviet-1934-11",
-      "kmt-blockhouse-1933-10"
+      "kmt-blockhouse-1933-10",
+      "red-central-soviet-1933-09"
     ],
     "importance": 3,
     "extensions": {
@@ -26462,6 +26459,66 @@
     "importance": 3,
     "extensions": {
       "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "red-central-soviet-1933-09",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "中共中央与中央红军主力在中央苏区",
+      "en": "The Party Centre and Main Force of the Central Red Army in the Central Soviet Area"
+    },
+    "date": "1933-09-25",
+    "location": {
+      "lng": 116.027,
+      "lat": 25.886,
+      "place": {
+        "zh": "江西瑞金（中共中央、临时中央政府驻地）",
+        "en": "Ruijin, Jiangxi (seat of the CPC Central Committee and Provisional Central Government)"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "根据地",
+    "summary": {
+      "zh": "第五次“围剿”开始时，中共中央、中华苏维埃共和国临时中央政府驻瑞金，中央红军主力约 8 万人在中央苏区以阵地防御对国民党军堡垒推进。",
+      "en": "At the start of the Fifth Encirclement the CPC Central Committee and the Provisional Central Government were based at Ruijin; the Central Red Army’s main force of some 80,000 faced the KMT’s blockhouse advance through positional defence in the Central Soviet Area."
+    },
+    "description": {
+      "zh": "1933 年秋，中共中央、中华苏维埃共和国临时中央政府驻江西瑞金。中央红军（红一方面军）主力约 8 万人，在赣南、闽西的中央苏区以阵地战对国民党军的堡垒主义，展开了历时一年的第五次反“围剿”。苏区军民在黎川、硝石、浒湾、大雄关、团村及广昌、高虎脑、温坊、松毛岭、石城、兴国等地与国民党军反复苦战。",
+      "en": "In the autumn of 1933 the CPC Central Committee and the Chinese Soviet Provisional Central Government were at Ruijin, Jiangxi. The Central Red Army’s main force (1st Front Army), some 80,000 strong, fought a year-long Fifth Counter-Encirclement with positional warfare against the KMT’s blockhouse advance across the Central Soviet Area in southern Jiangxi and western Fujian, with bitter fighting at Lichuan, Xiaoshi, Huwan, Daxiongguan, Tuancun, Guangchang, Gaohunao, Wenfang, Songmaoling, Shicheng and Xingguo."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "中国共产党历史（第一卷）上册",
+        "author": "中共中央党史研究室",
+        "url": "https://www.qstheory.cn/books/2019-07/31/c_1119408590_12.htm",
+        "note": "第五次反“围剿”时中央根据地红军主力八万余人，以阵地战对敌人的堡垒战"
+      },
+      {
+        "title": "中央根据地第五次反“围剿”（1933年）",
+        "author": "中国军网",
+        "url": "http://www.81.cn/2018byzt/2018-07/31/content_8100128.htm",
+        "note": "1933年9月25日国民党军进攻黎川，开始对中央根据地的第五次“围剿”"
+      },
+      {
+        "title": "第一章 突破三道封锁线",
+        "author": "人民网·党史",
+        "url": "http://dangshi.people.com.cn/n1/2016/0803/c406330-28608587.html",
+        "note": "第五次“围剿”共动用五十万兵力，国民党军在中央苏区四周构筑碉堡工事"
+      }
+    ],
+    "relatedIds": [
+      "kmt-fifth-encirclement-1933-09",
+      "cpc-fifth-plenum-1934-01",
+      "guangchang-defense-1934-04"
+    ],
+    "importance": 3,
+    "extensions": {
+      "locationPrecision": "approx",
+      "routeEvent": false
     }
   }
 ]
