@@ -8,6 +8,7 @@ export const ch14 = {
       id: 'c14s0',
       atlasTime: '1935-02-17',
       lines: [
+        { t: '主力走远了，留在中央苏区的队伍怎么样了？' },
         { t: '一九三五年一月二十八日，红二十四师在赣县牛岭进攻粤军，遭到重挫。', event: 'niuling-battle-1935-01' },
         { t: '二月，中央分局决定分九路突围。', event: 'nine-routes-decision-1935-02' },
         { t: '三月，天门嶂血战，突围的队伍被打散。', event: 'tianmenzhang-battle-1935-03' },
