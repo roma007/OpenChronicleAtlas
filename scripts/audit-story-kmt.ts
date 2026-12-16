@@ -39,7 +39,7 @@ const TROOP =
 
 /** 已逐条确认「无需国民党军路线」的句子（政治评论、指挥机构、红军自身行动等）。 */
 const NO_ROUTE_SENTENCES: Array<{ segmentId: string; match: string; reason: string }> = [
-  { segmentId: 'c1s5b', match: '铁桶计划', reason: '军事会议与计划，已有国民党军事件标记' },
+  { segmentId: 'c1s3d', match: '铁桶计划', reason: '军事会议与计划，已有国民党军事件标记' },
   { segmentId: 'c3s8b', match: '参谋团入川', reason: '指挥机构入川，已有国民党军事件标记' },
   { segmentId: 'c3s8b', match: '各有各的算盘', reason: '评论句' },
   { segmentId: 'c3s8b', match: '蒋介石也没闲着', reason: '过渡句，下一句为行营参谋团入川事件' },
