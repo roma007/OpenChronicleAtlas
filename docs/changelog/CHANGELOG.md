@@ -4,11 +4,12 @@
 - c1s2 新增「同月二十五日，红三军团攻克福建沙县，全歼守敌五个营。这是红军在福建最大的一次局部行动。」
   挂 `shaxian-1934-01`，镜头 `lng 118.0, lat 26.5, zoom 8`；重录（YunjianNeural，−19.10 LUFS，97.6s，16 句时间戳）。
 - 移动端 `AtlasMap` 同步同坐标多主体标记拆点（0.04° 环形错位）。
+- `StoryPanel.seekMapToSegment` 段首改用第一条镜头 cue 的日期与镜头，修掉暂停时日期条与第一句字幕不一致。
 - Web `MapCanvas` 新增旧路线淡出（讲解播放中，已结束 30 天以上的路线透明度再 ×0.2、
   隐藏番号牌/齿线/据点），对应「围剿前线抽走」与旧战役淡出。
 
 ### Verified
-- 窄窗等价验收（同源 iframe）：386×696 与 956×556 两档均无横向溢出，讲解面板/字幕/控制完整可读。
+- 窄窗验收（本机 Edge 无头 + CDP 真实视口）：390×700 与 960×560 两档均无横向溢出，讲解面板/字幕/控制完整可读，截图目视通过。
 - `validate:data`、`check:story`（J1–J4 全 0）、`check:kmt`（缺口 0）、`check:routes/heads/route-time`、
   `typecheck`、`lint`、`test`、Web/桌面构建全过；实机沙县句标签/路线/时钟正确，无控制台报错。
 - `dataVersion` `2026-12-15-ab123c50cbd0`；672 句 / 64.0 分钟；影响安装包（`apps/web`、`apps/mobile`），升 `1.0.X`。

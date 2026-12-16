@@ -217,7 +217,10 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       pause();
       selectEvent(null);
       setBubbleEvent(null);
-      const time = parseDateString(segment.atlasTime);
+      // 暂停在段首时，日期条也要对齐第一句的字幕：优先用第一条镜头 cue 的日期，
+      // 没有 cue 日期的段落再退回 atlasTime。
+      const firstCue = storyCameraCues(segment)[0];
+      const time = parseDateString(firstCue?.date ?? segment.atlasTime);
       setCurrentTime(time);
       setDisplayTime(time);
       setFocusEventId(segment.eventIds[0] ?? null);
@@ -234,13 +237,21 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       setStoryEntityIds([...entityIds]);
       cueIndexRef.current = -1;
 
-      const event = dataset?.eventsById.get(segment.eventIds[0] ?? '');
-      if (event) {
-        const point = wgs84ToGcj02(event.location.lng, event.location.lat);
+      const anchorEvent = firstCue?.eventId
+        ? dataset?.eventsById.get(firstCue.eventId)
+        : dataset?.eventsById.get(segment.eventIds[0] ?? '');
+      const explicitPoint =
+        typeof firstCue?.lng === 'number' && typeof firstCue?.lat === 'number'
+          ? wgs84ToGcj02(firstCue.lng, firstCue.lat)
+          : null;
+      const point =
+        explicitPoint ??
+        (anchorEvent ? wgs84ToGcj02(anchorEvent.location.lng, anchorEvent.location.lat) : null);
+      if (point) {
         requestView({
           lng: point.lng,
           lat: point.lat,
-          zoom: segment.camera?.zoom ?? 9,
+          zoom: firstCue?.zoom ?? segment.camera?.zoom ?? 9,
         });
       }
     },
