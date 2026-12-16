@@ -177,6 +177,8 @@ interface EventMarkerGroup {
   key: string;
   events: AtlasEvent[];
   center: [number, number];
+  /** 同坐标多主体拆点时的偏移（度），与 Web 一致 */
+  offset?: [number, number];
 }
 
 /** 多边形外环的顶点平均值，作为疆域名的缺省落点。 */
@@ -604,28 +606,76 @@ export function AtlasMap() {
   // 让同一片区内的不同地点各自拥有自己的圆点与事件标签。
   const markerGroups = useMemo<EventMarkerGroup[]>(() => {
     const clusters = clusterEvents(filteredEvents, zoom);
-    if (zoom < MARKER_SPLIT_ZOOM) {
-      return clusters.map((cluster) => ({
-        key: cluster.id,
-        events: cluster.events,
-        center: cluster.center,
-      }));
-    }
     return clusters.flatMap((cluster) => {
-      const buckets = new Map<string, AtlasEvent[]>();
+      // 与 Web 一致：同一坐标（100m 网格）上若有两方主体的事件（如照金红军与国民党军合围），
+      // 按主体拆成各自的小点并轻微错位，避免最新事件把另一方完全盖住。
+      const byBucket = new Map<string, AtlasEvent[]>();
       for (const event of cluster.events) {
         const bucketKey = `${Math.round(event.location.lng * 1000)}:${Math.round(
           event.location.lat * 1000,
         )}`;
-        const bucket = buckets.get(bucketKey);
+        const bucket = byBucket.get(bucketKey);
         if (bucket) bucket.push(event);
-        else buckets.set(bucketKey, [event]);
+        else byBucket.set(bucketKey, [event]);
       }
-      return [...buckets.entries()].map(([bucketKey, events]) => ({
-        key: `${cluster.id}:${bucketKey}`,
-        events,
-        center: [events[0]!.location.lng, events[0]!.location.lat] as [number, number],
-      }));
+      const groups: EventMarkerGroup[] = [];
+      const remaining: AtlasEvent[] = [];
+      for (const [bucketKey, events] of byBucket) {
+        const byEntity = new Map<string, AtlasEvent[]>();
+        for (const event of events) {
+          const entityKey = event.entityIds[0] ?? '__none__';
+          const list = byEntity.get(entityKey);
+          if (list) list.push(event);
+          else byEntity.set(entityKey, [event]);
+        }
+        if (byEntity.size <= 1) {
+          remaining.push(...events);
+          continue;
+        }
+        const base = events[0]!.location;
+        const entries = [...byEntity.entries()].sort((left, right) =>
+          left[0].localeCompare(right[0]),
+        );
+        const radius = 0.04;
+        const lngScale = 1 / Math.cos((base.lat * Math.PI) / 180);
+        entries.forEach(([entityKey, list], index) => {
+          const angle = (Math.PI * 2 * index) / entries.length - Math.PI / 2;
+          groups.push({
+            key: `${cluster.id}:${bucketKey}:${entityKey}`,
+            events: list,
+            center: [base.lng, base.lat],
+            offset: [
+              Math.cos(angle) * radius * lngScale,
+              Math.sin(angle) * radius,
+            ],
+          });
+        });
+      }
+      if (remaining.length > 0) {
+        if (zoom < MARKER_SPLIT_ZOOM) {
+          const lng = remaining.reduce((sum, event) => sum + event.location.lng, 0) / remaining.length;
+          const lat = remaining.reduce((sum, event) => sum + event.location.lat, 0) / remaining.length;
+          groups.push({ key: cluster.id, events: remaining, center: [lng, lat] });
+        } else {
+          const buckets = new Map<string, AtlasEvent[]>();
+          for (const event of remaining) {
+            const bucketKey = `${Math.round(event.location.lng * 1000)}:${Math.round(
+              event.location.lat * 1000,
+            )}`;
+            const bucket = buckets.get(bucketKey);
+            if (bucket) bucket.push(event);
+            else buckets.set(bucketKey, [event]);
+          }
+          for (const [bucketKey, events] of buckets) {
+            groups.push({
+              key: `${cluster.id}:${bucketKey}`,
+              events,
+              center: [events[0]!.location.lng, events[0]!.location.lat] as [number, number],
+            });
+          }
+        }
+      }
+      return groups;
     });
   }, [filteredEvents, zoom]);
 
@@ -1827,8 +1877,8 @@ export function AtlasMap() {
           const latestVisible = latestEventAt(visible, currentTime);
           if (!latestVisible) return null;
 
-          const center = group.center;
-          const point = toGcj(center[0], center[1]);
+          const offset = group.offset ?? [0, 0];
+          const point = toGcj(group.center[0] + offset[0], group.center[1] + offset[1]);
           const entity = dataset.entitiesById.get(latestVisible.entityIds[0] ?? '');
           const markerColor = entity?.color ?? colors.cinnabar;
           const active = latestVisible.id === latest?.id;
