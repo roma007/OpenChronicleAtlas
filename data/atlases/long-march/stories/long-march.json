@@ -159,6 +159,7 @@
             "kmt-north-route-army-1933-09",
             "kmt-south-route-army-1933-09",
             "kmt-west-route-army-1933-09",
+            "kmt-blockhouse-1933-10",
             "cpc-fifth-plenum-1934-01",
             "guangchang-defense-1934-04"
           ],
@@ -189,7 +190,12 @@
               },
               {
                 "atMs": 12701,
-                "date": "1933-10-01"
+                "eventId": "kmt-blockhouse-1933-10",
+                "date": "1933-10-01",
+                "toDate": "1933-10-31",
+                "zoom": 8,
+                "lng": 116.45,
+                "lat": 27
               },
               {
                 "atMs": 19738,

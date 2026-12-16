@@ -25293,7 +25293,8 @@
       "kmt-west-route-army-1933-09",
       "cpc-fifth-plenum-1934-01",
       "guangchang-defense-1934-04",
-      "kmt-capture-central-soviet-1934-11"
+      "kmt-capture-central-soviet-1934-11",
+      "kmt-blockhouse-1933-10"
     ],
     "importance": 3,
     "extensions": {
@@ -26399,6 +26400,66 @@
       "tumen-1935-05"
     ],
     "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
+    "id": "kmt-blockhouse-1933-10",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "国民党军“堡垒主义”：修碉堡、筑公路、步步推进",
+      "en": "KMT “Blockhouseism”: Blockhouses, Roads and a Step-by-Step Squeeze"
+    },
+    "date": "1933-09-25",
+    "endDate": "1934-04-28",
+    "location": {
+      "lng": 116.64,
+      "lat": 27.57,
+      "place": {
+        "zh": "江西南城（北路军封锁线）",
+        "en": "Nancheng, Jiangxi (Northern Route Army blockade line)"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "国民党军第五次“围剿”改取“堡垒主义”：每推进一段即修碉堡、筑公路，层层封锁、步步紧缩；北路军完成乐安至黎川堡垒封锁线后向广昌方向推进，1934 年 4 月 28 日占领广昌。",
+      "en": "In the Fifth Encirclement the KMT adopted “blockhouseism”: blockhouses and roads at every step, layer upon layer of blockade and a tight squeeze. After completing the Le’an–Lichuan blockhouse line the Northern Route Army pushed toward Guangchang, taking it on 28 April 1934."
+    },
+    "description": {
+      "zh": "第五次“围剿”中，国民党军不再长驱直入，而是采取“堡垒主义”：每推进一段即修筑碉堡、公路，以堡垒线和封锁线步步紧缩苏区。北路军顾祝同部自南城、黎川一线修筑乐安至黎川的堡垒封锁线，随后以重兵向广昌方向推进，1934 年 4 月 28 日占领广昌；南路军、西路军分别筑碉扼守赣南与湘赣边界。红军以阵地战对堡垒战，“御敌于国门之外”，越拼越被动。封锁线与推进路线为示意。",
+      "en": "In the Fifth Encirclement the KMT abandoned deep thrusts for “blockhouseism”: blockhouses and roads at every step, blockhouse lines and blockade lines squeezing the Soviet area tighter. Gu Zhutong’s Northern Route Army built the Le’an–Lichuan blockhouse line from the Nancheng–Lichuan front and then pushed on Guangchang with heavy forces, taking it on 28 April 1934; the Southern and Western Route Armies held blockhouses in southern Jiangxi and on the Jiangxi–Hunan border. The Red Army met blockhouse war with positional warfare and grew steadily more passive. Lines and routes are schematic."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "第一章 突破三道封锁线",
+        "author": "人民网·党史",
+        "url": "http://dangshi.people.com.cn/n1/2016/0803/c406330-28608587.html",
+        "note": "北路军顾祝同（嫡系中央军）为主要兵力；国民党军在中央苏区四周构筑碉堡工事、形成数道封锁线"
+      },
+      {
+        "title": "中国共产党历史（第一卷）上册",
+        "author": "中共中央党史研究室",
+        "url": "https://www.qstheory.cn/books/2019-07/31/c_1119408590_12.htm",
+        "note": "第五次反“围剿”中敌人以持久战与堡垒主义的战略战术步步紧缩，博古、李德以单纯防御路线应对"
+      },
+      {
+        "title": "中央革命根据地第五次反“围剿”",
+        "author": "百度百科",
+        "url": "https://baike.baidu.com/item/%E4%B8%AD%E5%A4%AE%E9%9D%A9%E5%91%BD%E6%A0%B9%E6%8D%AE%E5%9C%B0%E7%AC%AC%E4%BA%94%E6%AC%A1%E5%8F%8D%E2%80%9C%E5%9B%B4%E5%89%BF%E2%80%9D/10920262",
+        "note": "北路军完成乐安至黎川的堡垒封锁线，开始准备进攻广昌；4月28日广昌失守"
+      }
+    ],
+    "relatedIds": [
+      "kmt-fifth-encirclement-1933-09",
+      "kmt-north-route-army-1933-09",
+      "guangchang-defense-1934-04"
+    ],
+    "importance": 3,
     "extensions": {
       "locationPrecision": "approx"
     }
