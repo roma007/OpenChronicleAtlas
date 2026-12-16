@@ -11,6 +11,7 @@ import {
   storyFileSchema,
   storyRequiredFeature,
   storyTimingPath,
+  storyTimingMatchesSegment,
   type StoryFile,
 } from '../story';
 import type { MembershipSnapshot } from '../membership';
@@ -61,6 +62,31 @@ describe('story helpers', () => {
   it('读取 passthrough 的镜头 cue', () => {
     expect(storyCameraCues(story.chapters[0]!.segments[0]!)).toHaveLength(2);
     expect(storyCameraCues(story.chapters[0]!.segments[1]!)).toEqual([]);
+  });
+
+  it('时间戳必须与当前段旁白一致，避免旧缓存时间戳套在新故事上', () => {
+    const segment = story.chapters[0]!.segments[0]!;
+    expect(
+      storyTimingMatchesSegment(
+        {
+          cues: [
+            { text: '示例文本。', startMs: 0, endMs: 1000, charStart: 0, charEnd: 5 },
+          ],
+        },
+        segment,
+      ),
+    ).toBe(true);
+    expect(
+      storyTimingMatchesSegment(
+        {
+          cues: [
+            { text: '旧版旁白。', startMs: 0, endMs: 1000, charStart: 0, charEnd: 5 },
+          ],
+        },
+        segment,
+      ),
+    ).toBe(false);
+    expect(storyTimingMatchesSegment(null, segment)).toBe(false);
   });
 
   it('长句拆成半句，时间按字数分配', () => {
