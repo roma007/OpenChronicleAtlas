@@ -12,7 +12,7 @@ export const ch1 = {
       lines: [
         { t: '一支八万人的队伍，为什么会走进一条几乎没有退路的路？', event: 'kmt-fifth-encirclement-1933-09', lng: 115.6, lat: 27.0, zoom: 7.5 },
         { t: '一九三三年秋天，蒋介石调集重兵，向中央苏区发动第五次“围剿”。', event: 'kmt-fifth-encirclement-1933-09', bind: ['kmt-north-route-army-1933-09', 'kmt-south-route-army-1933-09', 'kmt-west-route-army-1933-09'], lng: 115.6, lat: 27.0, zoom: 7.5 },
-        { t: '他不再长驱直入，而是修碉堡、筑公路，一步一营，步步紧缩。', date: '1933-10-01' },
+        { t: '他不再长驱直入，而是修碉堡、筑公路，一步一营，步步紧缩。', event: 'kmt-blockhouse-1933-10', date: '1933-10-01', lng: 116.45, lat: 27.0, zoom: 8 },
         { t: '一九三四年一月，中共六届五中全会在瑞金召开，把“左”倾路线推到顶点；红军用阵地战对堡垒战，越拼越被动。', date: '1934-01-15', event: 'cpc-fifth-plenum-1934-01' },
         { t: '一九三四年四月，广昌失守，中央苏区的北大门被撞开。', event: 'guangchang-defense-1934-04' },
       ],

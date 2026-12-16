@@ -3238,8 +3238,8 @@
       },
       "properties": {
         "entityId": "kmt-hunan-army",
-        "startDate": "1933-09-25",
-        "endDate": "1934-10-10",
+        "startDate": "1933-09-01",
+        "endDate": "1933-10-01",
         "order": 25,
         "segmentType": "defense",
         "name": {
@@ -3456,8 +3456,8 @@
       },
       "properties": {
         "entityId": "kmt-guangdong-army",
-        "startDate": "1933-09-25",
-        "endDate": "1934-10-10",
+        "startDate": "1933-09-01",
+        "endDate": "1933-10-01",
         "order": 29,
         "segmentType": "defense",
         "name": {
@@ -4054,6 +4054,52 @@
         "label": {
           "zh": "湘军 李觉纵队",
           "en": "湘军 李觉纵队"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.83,
+            27.43
+          ],
+          [
+            116.24,
+            27.55
+          ],
+          [
+            116.64,
+            27.57
+          ],
+          [
+            116.9,
+            27.3
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1933-09-01",
+        "endDate": "1933-10-01",
+        "order": 150,
+        "segmentType": "defense",
+        "name": {
+          "zh": "北路军 乐安—宜黄—南城—黎川 堡垒封锁线",
+          "en": "Northern Route Army blockhouse line: Le’an–Yihuang–Nancheng–Lichuan"
+        },
+        "description": {
+          "zh": "北路军顾祝同部每推进一段即修筑碉堡、公路，自乐安经宜黄、南城至黎川构筑堡垒封锁线，随后以重兵经南丰向广昌推进。路线为示意。",
+          "en": "Gu Zhutong’s Northern Route Army built blockhouses and roads at every step, forming a blockhouse line from Le’an via Yihuang and Nancheng to Lichuan before pushing on Guangchang via Nanfeng. Line is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "北路军 乐安—黎川碉堡封锁线",
+          "en": "Northern Route Army blockhouse line"
         }
       }
     }
