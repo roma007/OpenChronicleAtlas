@@ -17,10 +17,48 @@
           [
             105.935,
             31.735
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "segmentType": "advance",
+        "startDate": "1935-03-28",
+        "endDate": "1935-03-29",
+        "order": 1,
+        "name": {
+          "zh": "川陕—嘉陵江（苍溪塔子山渡口）",
+          "en": "Sichuan–Shaanxi to the Jialing River (Tazishan crossing)"
+        },
+        "description": {
+          "zh": "1935 年 3 月 28 日夜，红四方面军从川陕苏区出发，在苍溪塔子山、鸳溪口、阆中涧溪口多路强渡嘉陵江。路线为示意。",
+          "en": "On the night of 28 March 1935 the Red Fourth Front Army marched from the Sichuan–Shaanxi Soviet area and forced the Jialing River at several points including Tazishan. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红四方面军 强渡嘉陵江",
+          "en": "Red Fourth Front Army crossing the Jialing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.935,
+            31.735
           ],
           [
             105.56,
             32.24
+          ],
+          [
+            105.16,
+            31.64
           ],
           [
             104.75,
@@ -29,6 +67,44 @@
           [
             104.47,
             31.83
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "segmentType": "advance",
+        "startDate": "1935-03-29",
+        "endDate": "1935-04-21",
+        "order": 22,
+        "name": {
+          "zh": "嘉陵江战役：渡江—剑门关—梓潼—江油—北川",
+          "en": "Jialing River campaign: crossing–Jianmen Pass–Zitong–Jiangyou–Beichuan"
+        },
+        "description": {
+          "zh": "1935 年 3 月 29 日至 4 月 21 日，红四方面军渡江后攻占剑门关（4 月 2 日）、昭化、南部、剑阁、梓潼、江油、青川、平武等地，4 月 21 日攻克北川县城，历时 24 天。路线为示意。",
+          "en": "From 29 March to 21 April 1935 the Red Fourth Front Army took Jianmen Pass (2 April), Zhaohua, Nanbu, Jiange, Zitong, Jiangyou, Qingchuan and Pingwu, entering Beichuan on 21 April; the campaign lasted 24 days. Route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红四方面军 嘉陵江战役",
+          "en": "Red Fourth Front Army in the Jialing campaign"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.47,
+            31.83
+          ],
+          [
+            104.07,
+            31.77
           ],
           [
             103.85,
@@ -42,20 +118,24 @@
       },
       "properties": {
         "entityId": "red-4-army",
-        "startDate": "1935-03-28",
-        "endDate": "1935-06-18",
-        "order": 1,
         "segmentType": "advance",
+        "startDate": "1935-04-21",
+        "endDate": "1935-06-18",
+        "order": 23,
         "name": {
-          "zh": "川陕—嘉陵江—懋功",
-          "en": "Sichuan–Shaanxi–Jialing River–Maogong"
+          "zh": "北川—茂县—懋功（红四方面军西进）",
+          "en": "Beichuan–Maoxian–Maogong (Red Fourth Front Army moves west)"
         },
         "description": {
-          "zh": "红四方面军由川陕根据地西渡嘉陵江，经剑门关、江油、北川等地西进，与中央红军在懋功会师。",
-          "en": "The Fourth Front Army crossed the Jialing River from the Sichuan–Shaanxi base, advanced west through Jianmen Pass, Jiangyou, and Beichuan, and met the Central Red Army at Maogong."
+          "zh": "1935 年 4 月 21 日攻克北川后，红四方面军继续西进，5 月发起土门战役打开西入岷江的通道，6 月上旬前出懋功、达维迎接中央红军。路线为示意。",
+          "en": "After taking Beichuan on 21 April 1935 the Red Fourth Front Army moved west, opened the way into the Min River valley at Tumen in May and pushed on to Maogong and Dawei in early June to meet the Central Red Army. Route is schematic."
         },
         "extensions": {
           "precision": "schematic"
+        },
+        "label": {
+          "zh": "红四方面军 西进懋功",
+          "en": "Red Fourth Front Army west to Maogong"
         }
       }
     },
