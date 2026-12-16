@@ -606,7 +606,10 @@
               {
                 "atMs": 27732,
                 "eventId": "kmt-pursuit-deployment-1934-11",
-                "date": "1934-11-13"
+                "date": "1934-11-13",
+                "zoom": 8.2,
+                "lng": 110.98,
+                "lat": 25.85
               }
             ]
           },
@@ -616,7 +619,10 @@
           "id": "c2s1b",
           "eventIds": [
             "kmt-pursuit-deployment-1934-11",
-            "kmt-xiangjiang-blockade-1934-11"
+            "kmt-xiangjiang-blockade-1934-11",
+            "xiangjiang-1934-11",
+            "kmt-occupy-daoxian-1934-11",
+            "red34-rearguard-1934-11"
           ],
           "atlasTime": "1934-11-12",
           "audio": "audio/c2s1b-yunjian.m4a",
@@ -629,16 +635,26 @@
               {
                 "atMs": 100,
                 "eventId": "kmt-pursuit-deployment-1934-11",
-                "date": "1934-11-12"
+                "date": "1934-11-12",
+                "zoom": 7.8,
+                "lng": 111.03,
+                "lat": 25.96
               },
               {
                 "atMs": 5858,
                 "eventId": "kmt-xiangjiang-blockade-1934-11",
-                "date": "1934-11-27"
+                "date": "1934-11-27",
+                "zoom": 9.2,
+                "lng": 110.9,
+                "lat": 25.82
               },
               {
                 "atMs": 12453,
-                "date": "1934-11-27"
+                "eventId": "kmt-occupy-daoxian-1934-11",
+                "date": "1934-11-27",
+                "zoom": 8.3,
+                "lng": 111.15,
+                "lat": 25.72
               }
             ]
           },
@@ -648,6 +664,11 @@
           "id": "c2s2",
           "eventIds": [
             "xiangjiang-1934-11",
+            "ferry-jieshou-control-1934-11",
+            "ferry-pingshan-control-1934-11",
+            "ferry-fenghuangzui-control-1934-11",
+            "ferry-daping-control-1934-11",
+            "ferry-daping-1934-11",
             "ferry-jieshou-1934-11",
             "kmt-xiangjiang-blockade-1934-11"
           ],
@@ -667,15 +688,20 @@
               },
               {
                 "atMs": 6004,
-                "eventId": "ferry-jieshou-1934-11",
+                "eventId": "ferry-jieshou-control-1934-11",
                 "date": "1934-11-27",
-                "toDate": "1934-11-28"
+                "zoom": 10.2,
+                "lng": 110.87,
+                "lat": 25.82
               },
               {
                 "atMs": 14609,
                 "eventId": "kmt-xiangjiang-blockade-1934-11",
                 "date": "1934-11-28",
-                "toDate": "1934-11-29"
+                "toDate": "1934-11-29",
+                "zoom": 8.7,
+                "lng": 110.9,
+                "lat": 25.8
               },
               {
                 "atMs": 20395,
