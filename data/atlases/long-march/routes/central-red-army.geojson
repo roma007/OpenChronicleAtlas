@@ -167,11 +167,13 @@
           "en": "Xiang River ferries and blocking positions (Pingshan–Jiaoshanpu–Daping–Fenghuangzui–Jieshou)"
         },
         "description": {
-          "zh": "红一军团等部控制屏山至界首约 30 公里的湘江渡口，并在脚山铺、新圩、光华铺等地阻击敌军，掩护中央纵队渡江。",
-          "en": "The First Army Corps and other units controlled the Xiang River ferries along about 30 km from Pingshan to Jieshou and blocked the enemy at Jiaoshanpu, Xinxu, and Guanghuapu to cover the crossing of the central column."
+          "zh": "红一军团等部于 11 月 27 日控制屏山、大坪、凤凰嘴、界首等湘江渡口（屏山至界首约 30 公里江段），并在脚山铺、新圩、光华铺等地阻击敌军，掩护中央纵队渡江。",
+          "en": "On 27 November the First Army Corps and other units controlled the Xiang River ferries at Pingshan, Daping, Fenghuangzui and Jieshou (about 30 km from Pingshan to Jieshou) and blocked the enemy at Jiaoshanpu, Xinxu and Guanghuapu to cover the crossing of the central column."
         },
         "extensions": {
-          "precision": "campaign"
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
         }
       }
     },
@@ -213,7 +215,9 @@
           "en": "The Thirty-Fourth Division of the Fifth Army Corps and the Eighteenth Regiment of the Sixth Division, Third Army Corps, fought delaying actions along Wenshi, Shuiche, Xinxu, and Nanmushan to cover the crossing of the central column and follow-up units."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
         }
       }
     },

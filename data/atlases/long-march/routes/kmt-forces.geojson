@@ -223,16 +223,16 @@
         "type": "LineString",
         "coordinates": [
           [
-            111.07,
-            25.93
+            111.119,
+            25.607
           ],
           [
-            111.16,
-            25.49
+            110.741,
+            25.679
           ],
           [
-            110.9,
-            25.2
+            110.67,
+            25.61
           ]
         ]
       },
@@ -243,12 +243,12 @@
         "order": 3,
         "segmentType": "defense",
         "name": {
-          "zh": "湘江封锁线（桂军）",
-          "en": "Xiang River Blockade Line (Guangxi Army)"
+          "zh": "湘江封锁线（桂军，兴安—灌阳南段）",
+          "en": "Xiang River Blockade Line — Guangxi Army southern sector (Xing’an–Guanyang)"
         },
         "description": {
-          "zh": "桂军白崇禧、夏威、廖磊等部由兴安、灌阳北上，封锁湘江渡口。路线为示意简化，待史料校订。",
-          "en": "Guangxi troops under Bai Chongxi, Xia Wei and Liao Lei moved north from Xing’an and Guanyang to blockade the Xiang River crossings. Route is schematic and awaits historical review."
+          "zh": "1934 年 11 月 21—22 日桂军自全州—兴安防线撤往恭城后，主力回防灌阳、兴安：11 月 27—28 日第十五军在灌阳新圩以南展开，第七军集结兴安，由南向北攻击，企图与湘军南北夹击。桂军控制的南段只到光华铺、兴安一线，界首、凤凰嘴、大坪、屏山等渡口尚在防线空隙中，至红军主力渡江前未合拢。路线为示意简化，待史料校订。",
+          "en": "After pulling back from the Quanzhou–Xing’an line to Gongcheng on 21–22 November 1934, Guangxi troops returned to Guanyang and Xing’an: on 27–28 November the 15th Army deployed south of Xinxu in Guanyang and the 7th Army concentrated at Xing’an, attacking northward to clamp down with the Hunan Army. The Guangxi southern sector reached only Guanghuapu and Xing’an; Jieshou, Fenghuangzui, Daping and Pingshan remained in the gap, which did not close before the main Red Army crossed. Route is schematic and awaits historical review."
         },
         "extensions": {
           "precision": "schematic",
@@ -267,40 +267,32 @@
         "type": "LineString",
         "coordinates": [
           [
+            111.22,
+            26.1
+          ],
+          [
             111.07,
             25.93
           ],
           [
             110.956,
             25.915
-          ],
-          [
-            110.77,
-            25.72
-          ],
-          [
-            110.67,
-            25.61
-          ],
-          [
-            110.4,
-            25.5
           ]
         ]
       },
       "properties": {
         "entityId": "kmt-hunan-army",
-        "startDate": "1934-11-27",
+        "startDate": "1934-11-12",
         "endDate": "1934-12-01",
         "order": 4,
         "segmentType": "defense",
         "name": {
-          "zh": "湘江封锁线（湘军）",
-          "en": "Xiang River Blockade Line (Hunan Army)"
+          "zh": "湘江封锁线（湘军，全州—脚山铺北段）",
+          "en": "Xiang River Blockade Line — Hunan Army northern sector (Quanzhou–Jiaoshanpu)"
         },
         "description": {
-          "zh": "湘军刘建绪等部由全州南下，封锁湘江渡口。路线按主要城镇与公路走廊补点，仍为示意，待史料校订。",
-          "en": "Hunan troops under Liu Jianxu moved south from Quanzhou to blockade the Xiang River crossings. The route is densified along major towns and road corridors but remains schematic and awaits historical review."
+          "zh": "1934 年 11 月 12 日蒋介石任命何键为追剿军总司令后，湘军刘建绪等部由湘北南下，经黄沙河、全州进抵脚山铺，从北面压向湘江，封锁湘江渡口北段。11 月 27 日刘建绪部由黄沙河抵达全州；29 日起进攻脚山铺红军阵地。路线按主要城镇与公路走廊补点，仍为示意，待史料校订。",
+          "en": "After Chiang Kai-shek appointed He Jian pursuit commander on 12 November 1934, Liu Jianxu’s Hunan troops moved south from northern Hunan through Huangshahe and Quanzhou to Jiaoshanpu, pressing on the Xiang River from the north and blocking its northern ferries. Liu’s force reached Quanzhou from Huangshahe on 27 November and attacked the Red Army at Jiaoshanpu from 29 November. The route is densified along major towns and roads but remains schematic and awaits historical review."
         },
         "extensions": {
           "precision": "corridor",
@@ -4101,6 +4093,112 @@
           "zh": "北路军 乐安—黎川碉堡封锁线",
           "en": "Northern Route Army blockhouse line"
         }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.07,
+            25.93
+          ],
+          [
+            110.976,
+            25.915
+          ],
+          [
+            110.9,
+            25.84
+          ],
+          [
+            110.83,
+            25.78
+          ],
+          [
+            110.767,
+            25.7238
+          ],
+          [
+            110.67,
+            25.61
+          ],
+          [
+            111.16,
+            25.49
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-guangxi-army",
+        "startDate": "1934-11-12",
+        "endDate": "1934-11-21",
+        "order": 4,
+        "segmentType": "defense",
+        "name": {
+          "zh": "湘江封锁线（桂军，撤防前：全州—兴安—灌阳）",
+          "en": "Xiang River Blockade Line — Guangxi Army before withdrawal (Quanzhou–Xing’an–Guanyang)"
+        },
+        "description": {
+          "zh": "1934 年 11 月 16 日桂、湘两军达成防堵协议后，桂军第十五军等部沿全州、兴安、灌阳一线布防；11 月 21—22 日白崇禧为保存实力，将主力撤往恭城，全州至兴安段湘江防线出现空隙，红军于 11 月 27 日抢占界首至屏山各渡口。本段仅表示撤防前的名义防线，路线为示意。",
+          "en": "After the Guangxi and Hunan armies agreed on a blocking plan on 16 November 1934, the Guangxi 15th Army and other units deployed along Quanzhou, Xing’an and Guanyang. On 21–22 November Bai Chongxi withdrew the main force to Gongcheng to preserve his strength, opening a gap in the Quanzhou–Xing’an sector; the Red Army seized the Jieshou–Pingshan ferries on 27 November. This segment shows only the nominal pre-withdrawal line and is schematic."
+        },
+        "extensions": {
+          "precision": "schematic",
+          "staticUntilEnd": true,
+          "static": true
+        },
+        "label": {
+          "zh": "桂军 第十五军",
+          "en": "Guangxi 15th Army"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.6,
+            25.51
+          ],
+          [
+            111.43,
+            25.54
+          ],
+          [
+            111.2287,
+            25.6203
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1934-11-26",
+        "endDate": "1934-11-28",
+        "order": 151,
+        "segmentType": "advance",
+        "name": {
+          "zh": "周浑元部尾追红军后卫（道县—文市）",
+          "en": "Zhou Hunyuan’s column pursues the Red Army rear guard (Daoxian–Wenshi)"
+        },
+        "description": {
+          "zh": "1934 年 11 月 26 日周浑元部占领道县，向红军后卫猛烈进攻，沿道县—蒋家岭—水车方向尾追；红五军团第三十四师在蒋家岭至水车一线节节阻击。路线为示意，待史料校订。",
+          "en": "On 26 November 1934 Zhou Hunyuan’s troops occupied Daoxian and attacked the Red Army rear guard, pursuing along Daoxian–Jiangjialing–Shuiche; the 34th Division of the Fifth Army Corps fought delaying actions from Jiangjialing to Shuiche. Route is schematic and awaits historical review."
+        },
+        "label": {
+          "zh": "中央军 周浑元部",
+          "en": "Central Army, Zhou Hunyuan’s Column"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "labelPoint": [
+          111.44,
+          25.5
+        ]
       }
     }
   ]

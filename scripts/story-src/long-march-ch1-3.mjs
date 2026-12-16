@@ -293,16 +293,16 @@ export const ch2 = {
         { t: '十月，红军从江西信丰一带穿过第一道封锁线。', event: 'kmt-first-blockade-1934-10' },
         { t: '十一月，又突破湖南汝城到广东城口的第二道封锁线。', date: '1934-11-01', event: 'kmt-second-blockade-1934-11' },
         { t: '十一月十三日，宜章被攻克，第三道封锁线也裂开了口子。', date: '1934-11-13', event: 'yizhang-1934-11' },
-        { t: '蒋介石这才判明：红军不是偏师，是要向西。他急调湘军、桂军，在湘江边布下第四道封锁线。', date: '1934-11-13', event: 'kmt-pursuit-deployment-1934-11' },
+        { t: '蒋介石这才判明：红军不是偏师，是要向西。他急调湘军、桂军，在湘江边布下第四道封锁线。', date: '1934-11-13', event: 'kmt-pursuit-deployment-1934-11', lng: 110.98, lat: 25.85, zoom: 8.2 },
       ],
     },
     {
       id: 'c2s1b',
       atlasTime: '1934-11-12',
       lines: [
-        { t: '蒋介石把“追剿军”总司令交给何键，湘军从北面压向湘江。', event: 'kmt-pursuit-deployment-1934-11' },
-        { t: '桂系白崇禧不愿替蒋介石火中取栗，只肯“送客”，防线留了空隙。', event: 'kmt-xiangjiang-blockade-1934-11' },
-        { t: '但红军带的东西太多，一天只走二三十里，还是被追上了。', date: '1934-11-27' },
+        { t: '蒋介石把“追剿军”总司令交给何键，湘军从北面压向湘江。', event: 'kmt-pursuit-deployment-1934-11', lng: 111.03, lat: 25.96, zoom: 7.8 },
+        { t: '桂系白崇禧不愿替蒋介石火中取栗，只肯“送客”，防线留了空隙。', date: '1934-11-27', event: 'kmt-xiangjiang-blockade-1934-11', lng: 110.9, lat: 25.82, zoom: 9.2, bind: 'xiangjiang-1934-11' },
+        { t: '但红军带的东西太多，一天只走二三十里，还是被追上了。', date: '1934-11-27', event: 'kmt-occupy-daoxian-1934-11', lng: 111.15, lat: 25.72, zoom: 8.3, bind: ['red34-rearguard-1934-11', 'xiangjiang-1934-11'] },
       ],
     },
     {
@@ -311,8 +311,8 @@ export const ch2 = {
       routeAnimation: { entityId: 'central-red-army', startDate: '1934-11-27', endDate: '1934-12-01' },
       lines: [
         { t: '十一月二十七日，广西兴安、全州、灌阳之间，湘江。', event: 'xiangjiang-1934-11', zoom: 8 },
-        { t: '红军控制了屏山、大坪、凤凰嘴、界首等渡口，要在敌人合拢之前渡过湘江。', date: '1934-11-27', event: 'ferry-jieshou-1934-11' },
-        { t: '湘军从北面压来，桂军从南面压来，飞机在江面上扫射。', date: '1934-11-28', event: 'kmt-xiangjiang-blockade-1934-11' },
+        { t: '红军控制了屏山、大坪、凤凰嘴、界首等渡口，要在敌人合拢之前渡过湘江。', date: '1934-11-27', event: 'ferry-jieshou-control-1934-11', bind: ['ferry-pingshan-control-1934-11', 'ferry-fenghuangzui-control-1934-11', 'ferry-daping-control-1934-11', 'ferry-daping-1934-11', 'ferry-jieshou-1934-11', 'xiangjiang-1934-11', 'kmt-xiangjiang-blockade-1934-11'], lng: 110.87, lat: 25.82, zoom: 10.2 },
+        { t: '湘军从北面压来，桂军从南面压来，飞机在江面上扫射。', date: '1934-11-28', event: 'kmt-xiangjiang-blockade-1934-11', lng: 110.9, lat: 25.8, zoom: 8.7 },
         { t: '这是一场抢时间的战斗，也是一场用生命换时间的战斗。', date: '1934-11-29' },
       ],
     },
