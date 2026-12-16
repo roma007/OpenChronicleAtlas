@@ -11,10 +11,14 @@ export const ch1 = {
       atlasTime: '1933-10-12',
       lines: [
         { t: '一支八万人的队伍，为什么会走进一条几乎没有退路的路？', event: 'kmt-fifth-encirclement-1933-09', lng: 115.6, lat: 27.0, zoom: 7.5 },
-        { t: '一九三三年秋天，蒋介石调集重兵，向中央苏区发动第五次“围剿”。', event: 'kmt-fifth-encirclement-1933-09', bind: ['kmt-north-route-army-1933-09', 'kmt-south-route-army-1933-09', 'kmt-west-route-army-1933-09'], lng: 115.6, lat: 27.0, zoom: 7.5 },
+        { t: '一九三三年秋天，蒋介石调集重兵，向中央苏区发动第五次“围剿”。', event: 'kmt-fifth-encirclement-1933-09', bind: ['kmt-north-route-army-1933-09', 'kmt-south-route-army-1933-09', 'kmt-west-route-army-1933-09', 'red-central-soviet-1933-09'], lng: 115.6, lat: 27.0, zoom: 7.5 },
         { t: '他不再长驱直入，而是修碉堡、筑公路，一步一营，步步紧缩。', event: 'kmt-blockhouse-1933-10', date: '1933-10-01', lng: 116.45, lat: 27.0, zoom: 8 },
         { t: '一九三四年一月，中共六届五中全会在瑞金召开，把“左”倾路线推到顶点；红军用阵地战对堡垒战，越拼越被动。', date: '1934-01-15', event: 'cpc-fifth-plenum-1934-01' },
         { t: '一九三四年四月，广昌失守，中央苏区的北大门被撞开。', event: 'guangchang-defense-1934-04' },
+        { t: '广昌失守后，国民党军继续南压。七月到八月，红军在广昌南部的大寨脑、高虎脑、驿前一线死守四十多天，阵地一再失守。', event: 'gaohunao-1934-08', date: '1934-08-29', zoom: 8 },
+        { t: '九月，东线温坊，红军设伏，全歼敌军两个团。可这是一次局部反击，改变不了大局。', event: 'wenfang-battle-1934-09', date: '1934-09-02', zoom: 8 },
+        { t: '温坊之后，松毛岭上，红军苦战七天七夜，阵地还是丢了。', event: 'songmaoling-battle-1934-09', date: '1934-09-30', zoom: 8 },
+        { t: '西线的兴国、北线的石城也相继告急。到十月初，中央苏区只剩下瑞金、于都等一小块地方。', event: 'shicheng-blocking-1934-09', bind: ['xingguo-defense-1934-08', 'yudu-1934-10'], date: '1934-10-06', lng: 115.8, lat: 26.1, zoom: 7.5 },
       ],
     },
     {
