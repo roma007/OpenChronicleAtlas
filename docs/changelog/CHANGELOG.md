@@ -1,3 +1,15 @@
+## 2026-12-16 · 按定稿重录全片旁白 79 段并发布
+
+### Changed
+- 按两轮多角色审读后的 `story-src` 定稿重录 79 段（78 段修改 + 新增 `c1s2b`），Edge TTS `zh-CN-YunjianNeural`，loudnorm -19/-1/11，44.1kHz mono AAC 96k；重建时间戳并重新生成 story JSON。
+- 全片 17 章 / 152 段 / 690 句 / 16875 字 / 约 68.8 分钟；152 组音频与时间戳无孤立文件。
+- 复核修正：`c0s1` 新措辞提“国民党军”导致 `check:kmt` 无路线缺口，改回“顶回了对南梁的第一次‘围剿’”并重录 `c0s1`。
+- 校验全过：`validate:data`、`check:story`（J1–J4 全 0）、`check:kmt`（120 句、缺口 0）、`check:routes`、`check:heads`、`check:route-time`。
+- 最终文本 `docs/research/2026-12-16-全片旁白文字.md` 已更新；重录记录 `docs/research/2026-12-16-全片旁白重录发布.md`。
+
+### Data
+- `dataVersion` `2026-12-15-40a609bc3485`；纯数据+脚本+文档，版本仍 `1.0.363`（不升 `1.0.X`）。
+
 ## 2026-12-16 · 第二轮审读补入党史专家后到意见（未重录）
 
 ### Fixed
