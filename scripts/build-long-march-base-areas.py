@@ -52,6 +52,8 @@ C = {
     "龙岩": (117.02, 25.08),
     "永定": (116.73, 24.72),
     "连城": (116.75, 25.71),
+    "温坊": (116.68, 25.57),
+    "松毛岭": (116.45, 25.65),
     "宁化": (116.66, 26.26),
     "清流": (116.82, 26.18),
     "明溪": (117.20, 26.36),
@@ -425,7 +427,7 @@ features = [
     feature(
         CENTRAL,
         "1934-05-01",
-        "1934-08-31",
+        "1934-09-25",
         {"zh": "中央苏区（1934 年夏，六路分兵后收缩）", "en": "Central Soviet Area, summer 1934 (after the six-way dispersal)"},
         {"zh": "中央苏区", "en": "Central Soviet Area"},
         [116.03, 25.89],
@@ -435,7 +437,7 @@ features = [
         },
         {"type": "Polygon", "coordinates": polygon([
             "瑞金", "会昌", "于都", "兴国", "宁都", "石城", "长汀", "连城",
-            "宁化", "清流", "明溪",
+            "宁化", "清流", "明溪", "温坊", "松毛岭",
         ])},
     ),
     feature(
@@ -450,7 +452,7 @@ features = [
             "en": "After Songmaoling fell in late September and the Shicheng blocking battle opened on 26 September 1934 the Central Soviet Area shrank rapidly; by early October only a small pocket around Ruijin, Huichang, Yudu, Xingguo and Changting remained. Around 10 October the main Red Army left from Ruijin and Yudu, and the counties fell one by one. The polygon is schematic and not a control line.",
         },
         {"type": "Polygon", "coordinates": polygon([
-            "瑞金", "会昌", "于都", "兴国", "长汀",
+            "瑞金", "会昌", "于都", "兴国", "长汀", "松毛岭",
         ])},
     ),
     # 西北革命根据地：陕甘边 + 陕北，1934 年两块尚未完全连片
