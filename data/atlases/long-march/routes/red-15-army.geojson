@@ -394,6 +394,46 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.15,
+            36.75
+          ],
+          [
+            107.2,
+            36.78
+          ],
+          [
+            107.15,
+            36.75
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-15-army",
+        "startDate": "1936-11-17",
+        "endDate": "1936-11-22",
+        "order": 300,
+        "segmentType": "advance",
+        "name": {
+          "zh": "山城堡战役（红十五军团参战部队）",
+          "en": "Shanchengbao Battle (15th Army Corps)"
+        },
+        "description": {
+          "zh": "1936 年 11 月 17—22 日，红十五军团等部协同参加山城堡战役。",
+          "en": "From 17 to 22 November 1936 the 15th Army Corps took part in the Battle of Shanchengbao."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        }
+      }
     }
   ]
 }

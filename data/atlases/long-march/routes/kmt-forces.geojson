@@ -546,7 +546,7 @@
       },
       "properties": {
         "entityId": "kmt-sichuan-army",
-        "startDate": "1935-05-25",
+        "startDate": "1935-05-24",
         "endDate": "1935-05-29",
         "order": 9,
         "segmentType": "defense",
@@ -1956,7 +1956,7 @@
       },
       "properties": {
         "entityId": "kmt-central-army",
-        "startDate": "1935-03-17",
+        "startDate": "1935-03-16",
         "endDate": "1935-03-22",
         "order": 117,
         "segmentType": "advance",
@@ -1998,7 +1998,7 @@
       },
       "properties": {
         "entityId": "kmt-central-army",
-        "startDate": "1935-03-17",
+        "startDate": "1935-03-16",
         "endDate": "1935-03-22",
         "order": 118,
         "segmentType": "advance",
@@ -2822,7 +2822,7 @@
       },
       "properties": {
         "entityId": "kmt-yunnan-army",
-        "startDate": "1935-04-28",
+        "startDate": "1935-04-27",
         "endDate": "1935-05-05",
         "order": 124,
         "segmentType": "advance",
@@ -5377,7 +5377,7 @@
         ]
       },
       "properties": {
-        "entityId": "kmt-hunan-army",
+        "entityId": "kmt-hubei-army",
         "startDate": "1935-06-12",
         "endDate": "1935-06-14",
         "order": 35,
@@ -5419,7 +5419,7 @@
         ]
       },
       "properties": {
-        "entityId": "kmt-hunan-army",
+        "entityId": "kmt-hubei-army",
         "startDate": "1935-08-03",
         "endDate": "1935-08-03",
         "order": 36,
@@ -5956,6 +5956,398 @@
         "label": {
           "zh": "中央军 怀玉山包围",
           "en": "中央军 怀玉山包围"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.26,
+            33.96
+          ],
+          [
+            110.2,
+            34
+          ],
+          [
+            110.15,
+            34.03
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1934-12-10",
+        "endDate": "1934-12-10",
+        "order": 300,
+        "segmentType": "advance",
+        "name": {
+          "zh": "国民党军突袭庾家河",
+          "en": "KMT Raid on Yujiahe"
+        },
+        "description": {
+          "zh": "1934 年 12 月 10 日，国民党军（通行说法第 60 师等部）突然袭击庾家河红二十五军。",
+          "en": "On 10 December 1934 KMT forces (conventionally the 60th Division) surprised the 25th Red Army at Yujiahe."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "第五路军 由赣东入闽",
+          "en": "5th Route Army into Fujian"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.75,
+            29.62
+          ],
+          [
+            109.9,
+            29.52
+          ],
+          [
+            109.976,
+            29.483
+          ],
+          [
+            110.05,
+            29.43
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-hunan-army",
+        "startDate": "1935-04-12",
+        "endDate": "1935-04-16",
+        "order": 300,
+        "segmentType": "advance",
+        "name": {
+          "zh": "国民党军第 58 师 陈家河—桃子溪",
+          "en": "KMT 58th Division at Chenjiahe–Taojixi"
+        },
+        "description": {
+          "zh": "4 月 12—16 日，国民党军第 58 师陈耀汉部孤军深入桑植陈家河、桃子溪，被红二、六军团围歼。",
+          "en": "From 12 to 16 April the isolated 58th Division was destroyed at Chenjiahe and Taojixi."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "湘军 陶广纵队",
+          "en": "湘军 陶广纵队"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.75,
+            29.42
+          ],
+          [
+            102.66,
+            29.36
+          ],
+          [
+            102.55,
+            29.32
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-sichuan-army",
+        "startDate": "1935-05-23",
+        "endDate": "1935-05-26",
+        "order": 300,
+        "segmentType": "advance",
+        "name": {
+          "zh": "川军增援富林、大树堡",
+          "en": "Sichuan Troops Reinforce Fulin and Dashubao"
+        },
+        "description": {
+          "zh": "5 月 23—26 日，川军急调北岸兵力增援富林、大树堡，被红军佯攻牵制。",
+          "en": "From 23 to 26 May Sichuan troops rushed to Fulin and Dashubao, pinned by the Red Army feint."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "第五路军 由赣东入闽",
+          "en": "5th Route Army into Fujian"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.55,
+            26.2
+          ],
+          [
+            103.3,
+            26.3
+          ],
+          [
+            103.29,
+            26.42
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-yunnan-army",
+        "startDate": "1935-05-01",
+        "endDate": "1935-05-04",
+        "order": 300,
+        "segmentType": "advance",
+        "name": {
+          "zh": "滇军追兵 宣威—会泽",
+          "en": "Yunnan Pursuers Xuanwei–Huize"
+        },
+        "description": {
+          "zh": "5 月初，滇军追兵尾追红九军团至会泽一带。",
+          "en": "In early May Yunnan troops pursued the 9th Corps toward Huize."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "滇军 回援昆明",
+          "en": "滇军 回援昆明"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.55,
+            29.4
+          ],
+          [
+            109.5,
+            29.44
+          ],
+          [
+            109.442,
+            29.456
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-hunan-army",
+        "startDate": "1935-06-18",
+        "endDate": "1935-07-27",
+        "order": 301,
+        "segmentType": "advance",
+        "name": {
+          "zh": "湘军龙山守军与来凤方向增援",
+          "en": "Hunan Troops at Longshan and Laifeng"
+        },
+        "description": {
+          "zh": "6 月 18 日至 7 月 27 日，龙山守军据城顽抗，并由来凤方向增援。",
+          "en": "From 18 June to 27 July the Longshan garrison held out and was reinforced from Laifeng."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "湘军 陶广纵队",
+          "en": "湘军 陶广纵队"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.42,
+            34.62
+          ],
+          [
+            103.38,
+            34.66
+          ],
+          [
+            103.353,
+            34.688
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-qinghai-army",
+        "startDate": "1936-08-20",
+        "endDate": "1936-08-23",
+        "order": 300,
+        "segmentType": "advance",
+        "name": {
+          "zh": "马步芳部马彪旅反扑临潭旧城",
+          "en": "Ma Biao Brigade at Lintan Old Town"
+        },
+        "description": {
+          "zh": "8 月 20—23 日，马步芳部马彪旅及旧城守军与红四方面军争夺临潭旧城。",
+          "en": "From 20 to 23 August Ma Biao’s brigade and the Old Town garrison contested Lintan Old Town."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "马家军 马步青部",
+          "en": "马家军 马步青部"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.64,
+            37.47
+          ],
+          [
+            102.2,
+            37.9
+          ],
+          [
+            101.97,
+            38.25
+          ],
+          [
+            101.09,
+            38.79
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-qinghai-army",
+        "startDate": "1936-11-18",
+        "endDate": "1936-12-28",
+        "order": 301,
+        "segmentType": "advance",
+        "name": {
+          "zh": "马家军尾追永昌、山丹",
+          "en": "Ma Forces Pursue to Yongchang and Shandan"
+        },
+        "description": {
+          "zh": "11 月 18 日至 12 月 28 日，马家军尾追西路军至永昌、山丹一线，多次激战。",
+          "en": "From 18 November to 28 December Ma forces pursued the West Road Army to Yongchang and Shandan."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "马家军 马步青部",
+          "en": "马家军 马步青部"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.08,
+            32.62
+          ],
+          [
+            103.063,
+            32.601
+          ],
+          [
+            103.04,
+            32.58
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-07-09",
+        "endDate": "1935-07-16",
+        "order": 301,
+        "segmentType": "advance",
+        "name": {
+          "zh": "毛儿盖守军防线",
+          "en": "Maoergai Garrison Line"
+        },
+        "description": {
+          "zh": "1935 年 7 月 9—16 日，毛儿盖守军据险顽抗，阻挡红军北上。",
+          "en": "From 9 to 16 July 1935 the Maoergai garrison held strong positions against the Red Army."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "中央军 第78师",
+          "en": "中央军 第78师"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.92,
+            34.13
+          ],
+          [
+            103.894,
+            34.109
+          ],
+          [
+            103.87,
+            34.09
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-gansu-ningxia-army",
+        "startDate": "1936-08-08",
+        "endDate": "1936-08-09",
+        "order": 302,
+        "segmentType": "defense",
+        "name": {
+          "zh": "鲁大昌部腊子口防线（1936）",
+          "en": "Lu Dachang’s Lazikou Line (1936)"
+        },
+        "description": {
+          "zh": "1936 年 8 月 8—9 日，鲁大昌部据守腊子口，被红四方面军第 88 师夜袭突破。",
+          "en": "On 8–9 August 1936 Lu Dachang’s troops held Lazikou until the 88th Division broke through at night."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "甘宁青 新14师（鲁大昌）",
+          "en": "甘宁青 新14师（鲁大昌）"
         }
       }
     }

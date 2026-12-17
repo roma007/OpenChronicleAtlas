@@ -57,6 +57,7 @@ const NO_ROUTE_SENTENCES: Array<{ segmentId: string; match: string; reason: stri
   { segmentId: 'c11s8', match: '通庄静会', reason: '「五个纵队」是红军自己的纵队，正则误触发' },
   { segmentId: 'c12s5b', match: '兵谏', reason: '西安事变政治事件' },
   { segmentId: 'c14s3', match: '叛变', reason: '龚楚叛变政治事件' },
+  { segmentId: 'c15s4', match: '牵制了国民党军一批兵力', reason: '政治评价句（红十军团牵制作用，无具体国民党军路线）' },
   { segmentId: 'c1s2', match: '草签', reason: '国共初步协定（已有国民党军事件）' },
 ];
 

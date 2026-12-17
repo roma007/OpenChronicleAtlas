@@ -22,7 +22,7 @@ export const ch4 = {
       lines: [
         { t: "川军一度逼近军委指挥部，朱德、刘伯承亲上前线，干部团拼死反击，才稳住阵地。", event: "tucheng-1935-01" },
         { t: "这一仗没有打赢。", date: "1935-01-28" },
-        { t: "当天晚上，中革军委决定：放弃在赤水、泸州之间北渡长江，改从土城、元厚西渡赤水。", date: "1935-01-28" },
+        { t: "当天晚上，中革军委决定：放弃在泸州上游北渡长江，改从土城、元厚西渡赤水。", date: "1935-01-28" },
       ],
     },
     {
@@ -31,8 +31,8 @@ export const ch4 = {
       routeAnimation: { entityId: "central-red-army", startDate: "1935-01-29", endDate: "1935-02-05" },
       lines: [
         { t: "一月二十九日拂晓，红军从浑溪口、蔡家沱、沙沱、川祖庙等渡口西渡赤水河。", event: "yidu-chishui-1935-01", bind: ["ferry-tucheng-hunxikou-1935", "ferry-tucheng-caijiatuo-1935", "ferry-yuanhou-1935"] },
-        { t: "这是第一次渡赤水。", event: "zhaxi-meeting-1935-02", date: "1935-02-05", bind: ["kmt-sichuan-gulin-blockade-1935-03", "kmt-central-west-pursuit-1935-03"] },
-        { t: "红军进入四川古蔺、叙永，随后转进云南扎西。", date: "1935-02-05" },
+        { t: "这是第一次渡赤水。", event: "yidu-chishui-1935-01", date: "1935-01-29", bind: ["zhaxi-meeting-1935-02", "kmt-sichuan-gulin-blockade-1935-03", "kmt-central-west-pursuit-1935-03"] },
+        { t: "红军进入四川古蔺、叙永，随后转进云南扎西。", event: "zhaxi-meeting-1935-02", date: "1935-02-05" },
         { t: "蒋介石以为红军要北渡长江，急令各路大军向川南合围。", date: "1935-02-05", bind: ["kmt-central-west-pursuit-1935-03", "kmt-sichuan-gulin-blockade-1935-03"], zoom: 7.6, lng: 105.55, lat: 28.25 },
       ],
     },
@@ -285,7 +285,7 @@ export const ch5 = {
         { t: "四月二十八日，云南寻甸鲁口哨。", event: "lukoushao-1935-04" },
         { t: "中共中央、中革军委开会，决定立即北渡金沙江。", date: "1935-04-28" },
         { t: "四月二十九日，中革军委发出《关于野战军速渡金沙江转入川西建立苏区的指示》。", event: "lukoushao-1935-04" },
-        { t: "红一军团抢龙街渡，红三军团抢洪门渡，军委纵队直奔皎平渡。", event: "ferry-jiaopingdu-1935-05", date: "1935-04-30", bind: ["ferry-longjie-1935-05", "ferry-hongmendu-1935-05"], zoom: 7.7, lng: 102.35, lat: 25.95, toDate: "1935-05-03" },
+        { t: "红一军团抢龙街渡，红三军团抢洪门渡，军委纵队直奔皎平渡。", event: "ferry-jiaopingdu-1935-05", date: "1935-05-03", bind: ["ferry-longjie-1935-05", "ferry-hongmendu-1935-05"], zoom: 7.7, lng: 102.35, lat: 25.95 },
         { t: "三路并进，只要一路成功，全军就能过江。", date: "1935-05-03" },
       ],
     },
@@ -301,7 +301,7 @@ export const ch5 = {
       id: "c5s7b",
       atlasTime: "1935-05-02",
       lines: [
-        { t: "五月二日，红九军团攻克会泽，把追兵引向滇东。", event: "huize-1935-05" },
+        { t: "五月二日，红九军团攻克会泽，把追兵引向滇东。", event: "huize-1935-05", zoom: 7.9, lng: 103.05, lat: 26.35 },
       ],
     },
     {
@@ -311,11 +311,12 @@ export const ch5 = {
       lines: [
         { t: "一九三五年五月三日，云南禄劝皎平渡。", event: "jinsha-1935-05", zoom: 9 },
         { t: "红军找到六条木船、三十七名船工，昼夜不停摆渡。", event: "ferry-jiaopingdu-1935-05" },
-        { t: "与此同时，红一军团在龙街渡架桥未成，留下少量部队继续佯渡；红三军团在洪门渡只渡过红十三团，主力也转向皎平渡。", event: "ferry-hongmendu-1935-05", date: "1935-05-03", bind: ["ferry-longjie-1935-05", "ferry-jiaopingdu-1935-05"], zoom: 7.4, lng: 102.38, lat: 26.22 },
+        { t: "与此同时，红一军团在龙街渡架桥未成，留下少量部队继续佯渡。", event: "ferry-longjie-1935-05", date: "1935-05-03", bind: ["ferry-jiaopingdu-1935-05"], zoom: 7.4, lng: 102.38, lat: 26.22 },
+        { t: "红三军团在洪门渡只渡过红十三团，主力也转向皎平渡。", event: "ferry-hongmendu-1935-05", date: "1935-05-04", bind: ["ferry-jiaopingdu-1935-05"] },
         { t: "五月四日，刘伯承在皎平渡设立渡江指挥部，统一调度渡口和船只。", event: "jiaopingdu-command-1935-05", date: "1935-05-04" },
         { t: "红五军团在石板河阻击追兵，守住渡口；红九军团从树桔渡过江。", event: "shibanhe-defense-1935-05", date: "1935-05-04", zoom: 7.8, lng: 102.7, lat: 26.2 },
         { t: "到五月九日，中央红军三万多人全部渡过金沙江。", event: "jinsha-campaign-1935-05", date: "1935-05-09" },
-        { t: "等追兵赶到，江边只剩下空船和丢弃的器材。", date: "1935-05-09" },
+        { t: "等追兵赶到，江边只剩下凿沉的木船和丢弃的器材。", date: "1935-05-09" },
         { t: "前面是大渡河。", date: "1935-05-09", zoom: 6.5, lng: 102.4, lat: 28.9 },
         { t: "七十二年前，太平天国将领石达开的队伍就在大渡河边全军覆没。", date: "1935-05-09" },
       ],
