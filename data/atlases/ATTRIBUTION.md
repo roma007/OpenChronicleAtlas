@@ -170,6 +170,16 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
 - 隐式标识：m4a 元数据 `comment` 写入 `TC260:AIGC`；
 - 正式发布前：替换为可商用 TTS 或已授权真人配音，并在本文件登记工具、授权与生成日期。
 
+抗日战争专题首版讲解音频（17 章 / 72 段 / 约 38 分钟）同样由 Edge TTS `zh-CN-YunjianNeural` 生成：
+
+- 文本：由 `scripts/story-src/anti-japanese-war-ch*.mjs` 分章源文件生成，事实逐项对照
+  `data/atlases/anti-japanese-war/events/events.json` 既有事件（未新增史实），
+  经 `scripts/build-anti-japanese-war-story.mjs` 写入
+  `data/atlases/anti-japanese-war/stories/anti-japanese-war.json`；
+- 音频：`data/atlases/anti-japanese-war/audio/<段id>-yunjian.m4a`（96kbps AAC），
+  句级时间戳 `<段id>-yunjian.timing.json`；生成日期 2026-12-18；
+- 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
+
 ## 背景音乐（原创合成）
 
 长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：
@@ -178,6 +188,14 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
 - 生成参数（2026-12-14）：时长＝各章旁白总时长 + 2s，调性按章轮换 D/C/E/G 小调，
   AAC 64kbps 立体声，音量在播放器中压到 0.12；
 - 文件：`data/atlases/long-march/audio/music/lm-00.m4a` … `lm-13.m4a`；
+- 可复现：`python3 scripts/promo/docu/score.py <时长秒> out.wav --key <d|c|e|g>`。
+
+抗日战争专题 17 章背景音床（2026-12-18 生成）同由 `scripts/promo/docu/score.py` 合成：
+
+- 全部为正弦波、噪声与包络合成，不采样任何第三方曲库，无版权风险；
+- 生成参数：时长＝各章旁白总时长 + 2s，调性按章轮换 D/C/E/G 小调，
+  AAC 64kbps 立体声，播放器内音量 0.26、章节切换淡入淡出 2000ms；
+- 文件：`data/atlases/anti-japanese-war/audio/music/aj-00.m4a` … `aj-16.m4a`；
 - 可复现：`python3 scripts/promo/docu/score.py <时长秒> out.wav --key <d|c|e|g>`。
 
 ## 许可变更

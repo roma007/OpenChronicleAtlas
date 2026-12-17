@@ -1,3 +1,21 @@
+## 2026-12-18 · 抗日战争专题纪录片式语音讲解上线（17 章 / 72 段）
+
+### Added
+- 抗日战争专题新增 `data/atlases/anti-japanese-war/stories/anti-japanese-war.json`：17 章、72 段、306 句、9691 字，约 38.4 分钟，覆盖九一八事变至抗战胜利受降与重庆谈判。
+- 旁白音频 `audio/<段id>-yunjian.m4a` 与句级时间戳 `.timing.json` 共 72 段，Edge TTS `zh-CN-YunjianNeural` 生成。
+- 17 章原创背景音床 `audio/music/aj-00..16.m4a`（`scripts/promo/docu/score.py` 合成，AAC 64kbps），来源与参数登记于 `data/atlases/ATTRIBUTION.md`。
+- 分章源文件 `scripts/story-src/anti-japanese-war-ch0-4.mjs`、`-ch5-10.mjs`、`-ch11-13.mjs`、`-ch14-16.mjs` 与生成器 `scripts/build-anti-japanese-war-story.mjs`。
+
+### Changed
+- `pnpm validate:data` 扩展为校验 2 个故事 / 225 段；`pnpm check:story --atlas anti-japanese-war --strict` 全部通过（J1 未绑定 0 / 无命中 0，J2 遮挡 0，J3 日期差 0，J4 0）。
+- 兼容性：仅新增专题数据、音频与脚本，不改动事件/路线 id、共享 schema 与客户端代码；三端随远端数据同时生效。
+- 数据：`manifest.updatedAt` 更新为 `2026-12-18`，`dataVersion` `2026-12-18-fdfe00adf023`；`eslint.config.js` 忽略本地 `.venv-tts/`；代码版本保持 `1.0.364`。
+
+### Docs
+- `docs/research/2026-12-18-抗日战争语音讲解史料核对与审听.md`
+- `docs/plans/2026-12-18-抗日战争语音讲解方案.md`
+- `docs/conversations/2026-12-18-抗日战争语音讲解制作.md`
+
 ## 2026-12-17 · 右路军过草地出发日期考证与数据订正（8/18 右翼先头 / 8/21 左翼红四团 / 8/22 党中央）
 
 ### Fixed
