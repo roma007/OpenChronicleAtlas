@@ -1,0 +1,3428 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "anti-japanese-war-story",
+  "atlasId": "anti-japanese-war",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "抗日战争：十四年烽火与胜利",
+    "en": "The War of Resistance Against Japanese Aggression: Fourteen Years of Fire and Victory"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "序章 九一八：十四年的起点",
+        "en": "Prologue: September 18, 1931"
+      },
+      "music": {
+        "src": "audio/music/aj-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "mukden-incident-1931-09",
+            "changchun-fall-1931-09"
+          ],
+          "atlasTime": "1931-09-18",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三一年九月十八日夜，辽宁沈阳北郊，柳条湖一声爆炸，南满铁路的路轨被炸断。炸毁路轨的不是别人，正是日本关东军自己。他们反诬中国军队所为，随即进攻东北军北大营和沈阳城。九月十九日，长春陷落，不到半年，东北大部落入日军之手。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mukden-incident-1931-09",
+                "date": "1931-09-18",
+                "zoom": 8,
+                "lng": 123.45,
+                "lat": 41.8
+              },
+              {
+                "atMs": 9046,
+                "date": "1931-09-18"
+              },
+              {
+                "atMs": 13623,
+                "eventId": "mukden-incident-1931-09",
+                "date": "1931-09-18"
+              },
+              {
+                "atMs": 19685,
+                "eventId": "changchun-fall-1931-09",
+                "date": "1931-09-19",
+                "zoom": 7.5,
+                "lng": 124.5,
+                "lat": 43
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "jiangqiao-battle-1931-11",
+            "qiqihar-fall-1931-11",
+            "harbin-defense-1932-01",
+            "harbin-fall-1932-02"
+          ],
+          "atlasTime": "1931-11-04",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "一九三一年十一月，黑龙江泰来江桥，代理省主席马占山率省防军打响了武装抗日的一枪。十一月四日，日军以飞机、装甲车掩护四千余人进攻，江桥抗战爆发。守军苦战十余日，毙伤日伪军数千人。十一月十九日，齐齐哈尔沦陷。一九三二年一月，李杜、冯占海率部在哈尔滨抵抗日伪军进攻。二月，哈尔滨仍然失守。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiangqiao-battle-1931-11",
+                "date": "1931-11-04",
+                "zoom": 7.8,
+                "lng": 123.6,
+                "lat": 46.5
+              },
+              {
+                "atMs": 9364,
+                "eventId": "jiangqiao-battle-1931-11",
+                "date": "1931-11-04"
+              },
+              {
+                "atMs": 17066,
+                "date": "1931-11-18"
+              },
+              {
+                "atMs": 21503,
+                "eventId": "qiqihar-fall-1931-11",
+                "date": "1931-11-19"
+              },
+              {
+                "atMs": 24933,
+                "eventId": "harbin-defense-1932-01",
+                "date": "1932-01-27"
+              },
+              {
+                "atMs": 31588,
+                "eventId": "harbin-fall-1932-02",
+                "date": "1932-02-05"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "jan28-incident-1932-01",
+            "shanghai-ceasefire-1932-05"
+          ],
+          "atlasTime": "1932-01-28",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "一九三二年一月二十八日，日军借口保护侨民，进攻上海闸北。第十九路军在蒋光鼐、蔡廷锴指挥下奋起抵抗，淞沪一带激战至三月。五月五日，中日签订《淞沪停战协定》，上海被划为非武装区。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jan28-incident-1932-01",
+                "date": "1932-01-28",
+                "zoom": 8.5,
+                "lng": 121.47,
+                "lat": 31.24
+              },
+              {
+                "atMs": 6585,
+                "eventId": "jan28-incident-1932-01",
+                "date": "1932-01-28",
+                "toDate": "1932-02-27"
+              },
+              {
+                "atMs": 14342,
+                "eventId": "shanghai-ceasefire-1932-05",
+                "date": "1932-05-05"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s4",
+          "eventIds": [
+            "manchukuo-1932-03",
+            "pingdingshan-massacre-1932-09"
+          ],
+          "atlasTime": "1932-03-01",
+          "audio": "audio/c0s4-yunjian.m4a",
+          "text": {
+            "zh": "一九三二年三月一日，日本扶植末代皇帝溥仪，在长春成立伪满洲国。中国政府与国际联盟都没有承认这个政权。同年九月十六日，辽宁抚顺平顶山，日军以报复义勇军为由，屠杀村民约三千人。房屋被焚毁，这是东北沦陷后最早的屠杀惨案之一。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "manchukuo-1932-03",
+                "date": "1932-03-01",
+                "zoom": 7.5,
+                "lng": 125.3,
+                "lat": 43.9
+              },
+              {
+                "atMs": 7451,
+                "date": "1932-03-01"
+              },
+              {
+                "atMs": 11728,
+                "eventId": "pingdingshan-massacre-1932-09",
+                "date": "1932-09-16",
+                "zoom": 8,
+                "lng": 123.9,
+                "lat": 41.85
+              },
+              {
+                "atMs": 20379,
+                "date": "1932-09-16"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第一章 长城烽火与华北危局",
+        "en": "Chapter 1: The Great Wall and North China"
+      },
+      "music": {
+        "src": "audio/music/aj-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "shanhaiguan-battle-1933-01",
+            "japanese-jehol-1933-02",
+            "chengde-fall-1933-03"
+          ],
+          "atlasTime": "1933-01-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三三年一月一日，日军进攻山海关，东北军何柱国部奋起抵抗。一月三日，被称为天下第一关的榆关失守。这是九一八之后中国军队在华北的首次有组织抵抗。二月，日军三路进攻热河，守军指挥不一，防线迅速崩溃。三月四日，承德失守，热河全省沦陷，日军兵锋直指长城各口。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shanhaiguan-battle-1933-01",
+                "date": "1933-01-01",
+                "toDate": "1933-01-03",
+                "zoom": 8,
+                "lng": 119.75,
+                "lat": 40
+              },
+              {
+                "atMs": 7010,
+                "date": "1933-01-03"
+              },
+              {
+                "atMs": 11380,
+                "date": "1933-01-03"
+              },
+              {
+                "atMs": 16701,
+                "eventId": "japanese-jehol-1933-02",
+                "date": "1933-02-21",
+                "zoom": 7,
+                "lng": 118.5,
+                "lat": 41.5
+              },
+              {
+                "atMs": 23398,
+                "eventId": "chengde-fall-1933-03",
+                "date": "1933-03-04"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "great-wall-campaign-1933-03",
+            "xifengkou-battle-1933-03",
+            "lengkou-battle-1933-03",
+            "gubeikou-battle-1933-03",
+            "tanggu-truce-1933-05"
+          ],
+          "atlasTime": "1933-03-05",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "一九三三年三月，长城抗战爆发。喜峰口，第二十九军宋哲元部驰援，赵登禹率部夜袭日军营地，以大刀近战重创敌军。冷口方向，第32军等部也在苦战，但中国军队终究装备不支，被迫后撤。古北口，东北军与中央军第17军轮番增援，在南天门一线反复争夺。五月三十一日，《塘沽协定》签订，冀东被划为非武装区。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "great-wall-campaign-1933-03",
+                "date": "1933-03-05",
+                "toDate": "1933-03-09",
+                "zoom": 7.5,
+                "lng": 117.3,
+                "lat": 40.4
+              },
+              {
+                "atMs": 4030,
+                "eventId": "xifengkou-battle-1933-03",
+                "date": "1933-03-09"
+              },
+              {
+                "atMs": 13220,
+                "eventId": "lengkou-battle-1933-03",
+                "date": "1933-03-09",
+                "toDate": "1933-03-10"
+              },
+              {
+                "atMs": 21267,
+                "eventId": "gubeikou-battle-1933-03",
+                "date": "1933-03-10",
+                "toDate": "1933-04-09"
+              },
+              {
+                "atMs": 28863,
+                "eventId": "tanggu-truce-1933-05",
+                "date": "1933-05-31"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "chahar-allied-army-1933-05",
+            "duolun-recapture-1933-07"
+          ],
+          "atlasTime": "1933-05-26",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "长城抗战失利之后，一九三三年五月二十六日，冯玉祥、吉鸿昌、方振武在张家口成立察哈尔民众抗日同盟军。七月，同盟军北路前敌总司令方振武、总指挥吉鸿昌率部围攻多伦。经过数日激战，七月十二日收复多伦，这是九一八以后中国军队首次收复失地。但同盟军随后遭到日伪军夹击，被迫解散。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chahar-allied-army-1933-05",
+                "date": "1933-05-26",
+                "zoom": 7.5,
+                "lng": 114.9,
+                "lat": 40.8
+              },
+              {
+                "atMs": 11623,
+                "eventId": "duolun-recapture-1933-07",
+                "date": "1933-07-12"
+              },
+              {
+                "atMs": 18782,
+                "eventId": "duolun-recapture-1933-07",
+                "date": "1933-07-12"
+              },
+              {
+                "atMs": 26785,
+                "date": "1933-08-15"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "aug1-declaration-1935-08",
+            "december-ninth-1935-12",
+            "wayaobao-conference-1935-12"
+          ],
+          "atlasTime": "1935-08-01",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "一九三五年夏，华北形势急转直下。八月一日，中共驻共产国际代表团在莫斯科起草《八一宣言》，呼吁停止内战、一致抗日。十二月九日，北平数千名学生走上街头，反对华北自治，要求停止内战、一致对外。同月，中共中央在瓦窑堡召开会议，确定建立最广泛的抗日民族统一战线。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "date": "1935-08-01"
+              },
+              {
+                "atMs": 4341,
+                "eventId": "aug1-declaration-1935-08",
+                "date": "1935-08-01"
+              },
+              {
+                "atMs": 13595,
+                "eventId": "december-ninth-1935-12",
+                "date": "1935-12-09"
+              },
+              {
+                "atMs": 22849,
+                "eventId": "wayaobao-conference-1935-12",
+                "date": "1935-12-17",
+                "toDate": "1935-12-25"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s5",
+          "eventIds": [
+            "honggeertu-battle-1936-11",
+            "bailingmiao-victory-1936-11",
+            "xian-incident-1936-12",
+            "zhou-xian-mediation-1936-12"
+          ],
+          "atlasTime": "1936-11-15",
+          "audio": "audio/c1s5-yunjian.m4a",
+          "text": {
+            "zh": "一九三六年十一月，日军策动伪蒙军进攻绥远。十一月十五日，红格尔图战斗打响，傅作义部击退伪蒙军。十一月二十三日夜，傅作义部奇袭百灵庙，次日攻克，取得百灵庙大捷。十二月十二日，张学良、杨虎城在西安扣留蒋介石，要求停止内战、一致抗日。十七日，周恩来飞抵西安，力主政治解决，为第二次国共合作创造了条件。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "honggeertu-battle-1936-11",
+                "date": "1936-11-15",
+                "zoom": 6.8,
+                "lng": 111.8,
+                "lat": 41.2
+              },
+              {
+                "atMs": 4996,
+                "eventId": "honggeertu-battle-1936-11",
+                "date": "1936-11-15",
+                "toDate": "1936-11-18"
+              },
+              {
+                "atMs": 11367,
+                "eventId": "bailingmiao-victory-1936-11",
+                "date": "1936-11-23",
+                "toDate": "1936-11-24"
+              },
+              {
+                "atMs": 18773,
+                "eventId": "xian-incident-1936-12",
+                "date": "1936-12-12",
+                "zoom": 6.5,
+                "lng": 109.5,
+                "lat": 35.5
+              },
+              {
+                "atMs": 27540,
+                "eventId": "zhou-xian-mediation-1936-12",
+                "date": "1936-12-17"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第二章 卢沟桥到淞沪",
+        "en": "Chapter 2: From Lugouqiao to Shanghai"
+      },
+      "music": {
+        "src": "audio/music/aj-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "lugouqiao-incident-1937-07",
+            "kmt-29th-army-1937-07",
+            "ccp-declaration-lushan-1937-07",
+            "lushan-statement-1937-07"
+          ],
+          "atlasTime": "1937-07-07",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三七年七月七日夜，北平西南的卢沟桥，日军以一名士兵失踪为借口，要求进入宛平城搜查。遭拒后，日军向宛平城和卢沟桥发动进攻。第二十九军奋起抵抗，全民族抗战由此爆发。七月十五日，中共代表在庐山向蒋介石提交《中共中央为公布国共合作宣言》。七月十七日，蒋介石在庐山发表谈话：地无分南北，年无分老幼，皆有守土抗战之责任。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lugouqiao-incident-1937-07",
+                "date": "1937-07-07",
+                "zoom": 8.5,
+                "lng": 116.22,
+                "lat": 39.85
+              },
+              {
+                "atMs": 9824,
+                "date": "1937-07-07"
+              },
+              {
+                "atMs": 14437,
+                "eventId": "kmt-29th-army-1937-07",
+                "date": "1937-07-07"
+              },
+              {
+                "atMs": 19254,
+                "eventId": "ccp-declaration-lushan-1937-07",
+                "date": "1937-07-15",
+                "zoom": 6.5,
+                "lng": 115.5,
+                "lat": 30.5
+              },
+              {
+                "atMs": 27350,
+                "eventId": "lushan-statement-1937-07",
+                "date": "1937-07-17"
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "beiping-fall-1937-07",
+            "tianjin-fall-1937-07"
+          ],
+          "atlasTime": "1937-07-28",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "七月二十八日，日军总攻北平南苑，第二十九军副军长佟麟阁、师长赵登禹殉国。次日，第二十九军撤离北平，北平沦陷。七月三十日，日军进攻天津，第三十八师抵抗后撤离，天津沦陷。日军控制海河与天津港，华北的门户被打开了。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "date": "1937-07-28",
+                "zoom": 7.5,
+                "lng": 116.4,
+                "lat": 39.8
+              },
+              {
+                "atMs": 8579,
+                "eventId": "beiping-fall-1937-07",
+                "date": "1937-07-29"
+              },
+              {
+                "atMs": 13331,
+                "eventId": "tianjin-fall-1937-07",
+                "date": "1937-07-30"
+              },
+              {
+                "atMs": 20167,
+                "date": "1937-07-30"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "battle-shanghai-1937-08",
+            "kmt-jianqiao-1937-08",
+            "kmt-18th-army-luodian-1937-08",
+            "wusong-landing-1937-08"
+          ],
+          "atlasTime": "1937-08-13",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "一九三七年八月十三日，日军进攻上海，淞沪会战爆发。中国军队先后投入数十万兵力，在上海市区及周边与日军反复争夺。八月十四日，中国空军在杭州笕桥上空迎战日机，取得首次空战胜利。八月二十三日，日军在吴淞口登陆，罗店成为反复争夺的血肉磨坊，第18军在此苦战。日军凭借海空优势步步紧逼，中国军队伤亡惨重，仍在苏州河以北死守。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "battle-shanghai-1937-08",
+                "date": "1937-08-13",
+                "zoom": 8.2,
+                "lng": 121.47,
+                "lat": 31.23
+              },
+              {
+                "atMs": 6013,
+                "eventId": "battle-shanghai-1937-08",
+                "date": "1937-08-13",
+                "toDate": "1937-08-14"
+              },
+              {
+                "atMs": 13129,
+                "eventId": "kmt-jianqiao-1937-08",
+                "date": "1937-08-14",
+                "zoom": 7,
+                "lng": 120.7,
+                "lat": 30.9
+              },
+              {
+                "atMs": 20504,
+                "eventId": "kmt-18th-army-luodian-1937-08",
+                "date": "1937-08-23",
+                "zoom": 8.2,
+                "lng": 121.45,
+                "lat": 31.3
+              },
+              {
+                "atMs": 29579,
+                "date": "1937-09-15"
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "sihang-warehouse-1937-10",
+            "sihang-withdraw-concession-1937-10",
+            "jinshanwei-landing-1937-11",
+            "shanghai-fall-1937-11"
+          ],
+          "atlasTime": "1937-10-26",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "十月二十六日，大场失守，苏州河以北防线瓦解，中国军队主力西撤。为向九国公约会议显示抗战决心，第88师留下一个加强营，由谢晋元、杨瑞符率领，进驻四行仓库。对外宣称八百人，史称八百壮士，他们激战四昼夜，打退日军十余次进攻。十月三十一日凌晨，孤军奉命撤入公共租界。十一月五日，日军在杭州湾北岸金山卫登陆，威胁中国军队侧后。十一月十二日，上海沦陷。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sihang-warehouse-1937-10",
+                "date": "1937-10-26",
+                "zoom": 8.6,
+                "lng": 121.47,
+                "lat": 31.24
+              },
+              {
+                "atMs": 7213,
+                "eventId": "sihang-warehouse-1937-10",
+                "date": "1937-10-26"
+              },
+              {
+                "atMs": 17909,
+                "date": "1937-10-27"
+              },
+              {
+                "atMs": 25353,
+                "eventId": "sihang-withdraw-concession-1937-10",
+                "date": "1937-10-31",
+                "zoom": 8.5,
+                "lng": 121.45,
+                "lat": 31.23
+              },
+              {
+                "atMs": 30321,
+                "eventId": "jinshanwei-landing-1937-11",
+                "date": "1937-11-05",
+                "zoom": 7.5,
+                "lng": 121.35,
+                "lat": 31.1
+              },
+              {
+                "atMs": 37111,
+                "eventId": "shanghai-fall-1937-11",
+                "date": "1937-11-12"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s5",
+          "eventIds": [
+            "capital-moved-chongqing-1937-11",
+            "factory-relocation-1937-08"
+          ],
+          "atlasTime": "1937-11-20",
+          "audio": "audio/c2s5-yunjian.m4a",
+          "text": {
+            "zh": "淞沪会战打了三个月，中国军队付出巨大代价，却打破了日军三个月灭亡中国的妄图。十一月二十日，国民政府发表宣言，迁都重庆。自八月起，沿海六百余家工厂、大批设备与技术工人陆续内迁，成为大后方工业的根基。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "date": "1937-11-15",
+                "zoom": 6.5,
+                "lng": 118,
+                "lat": 31
+              },
+              {
+                "atMs": 8545,
+                "eventId": "capital-moved-chongqing-1937-11",
+                "date": "1937-11-20",
+                "zoom": 5.5,
+                "lng": 112,
+                "lat": 31.5
+              },
+              {
+                "atMs": 13492,
+                "eventId": "factory-relocation-1937-08",
+                "date": "1937-11-20",
+                "toDate": "1937-12-20"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第三章 平型关与太原会战",
+        "en": "Chapter 3: Pingxingguan and Taiyuan"
+      },
+      "music": {
+        "src": "audio/music/aj-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "luochuan-conference-1937-08",
+            "eighth-route-army-formed-1937-08",
+            "united-front-formed-1937-09"
+          ],
+          "atlasTime": "1937-08-22",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三七年八月，陕北洛川冯家村，中共中央召开政治局扩大会议。会议通过《抗日救国十大纲领》，确定红军改编后以独立自主的山地游击战为战略方针。八月二十五日，八路军成立，朱德任总指挥，彭德怀任副总指挥，下辖第115、第120、第129师。九月二十二日，国民党中央通讯社发表《中共中央为公布国共合作宣言》，第二次国共合作正式形成。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "luochuan-conference-1937-08",
+                "date": "1937-08-22",
+                "toDate": "1937-08-25",
+                "zoom": 7.5,
+                "lng": 109.4,
+                "lat": 35.7
+              },
+              {
+                "atMs": 7034,
+                "eventId": "luochuan-conference-1937-08",
+                "date": "1937-08-25"
+              },
+              {
+                "atMs": 15961,
+                "eventId": "eighth-route-army-formed-1937-08",
+                "date": "1937-08-25"
+              },
+              {
+                "atMs": 27051,
+                "eventId": "united-front-formed-1937-09",
+                "date": "1937-09-22"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "datong-1937",
+            "pingxingguan-1937-09"
+          ],
+          "atlasTime": "1937-09-13",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "九月十三日，日军占领大同，直扑平型关。九月二十五日，八路军第115师在灵丘平型关东北的乔沟设伏，伏击日军第5师团一部及辎重部队。枪声响起，日军汽车、马车被击毁，八路军取得全面抗战初期主动出击的重要胜利。此战打破了日军不可战胜的神话，也提高了八路军在华北的声威。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "datong-1937",
+                "date": "1937-09-13",
+                "zoom": 7.5,
+                "lng": 113.6,
+                "lat": 39.6
+              },
+              {
+                "atMs": 5023,
+                "eventId": "pingxingguan-1937-09",
+                "date": "1937-09-25",
+                "zoom": 8,
+                "lng": 113.9,
+                "lat": 39.35
+              },
+              {
+                "atMs": 15437,
+                "date": "1937-09-25"
+              },
+              {
+                "atMs": 24107,
+                "date": "1937-09-25"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "xinkou-1937-10",
+            "kmt-14th-group-army-1937-10",
+            "yanmenguan-1937-10",
+            "yangmingbao-1937-10",
+            "niangziguan-fall-1937-10",
+            "japanese-taiyuan-1937-11"
+          ],
+          "atlasTime": "1937-10-13",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "十月十三日，日军沿同蒲铁路南下进攻忻口，忻口会战爆发。第二战区部队依托阵地顽强抵抗，双方在忻口一线激战。八路军配合正面战场：雁门关伏击日军运输队，一度切断大同到忻口的补给线。十月十九日夜，第129师第769团夜袭代县阳明堡机场，毁伤飞机二十四架。十月二十六日，娘子关失守，忻口守军侧后受威胁。十一月二日，忻口守军撤退；十一月八日，太原失守。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xinkou-1937-10",
+                "date": "1937-10-13",
+                "zoom": 7.5,
+                "lng": 112.6,
+                "lat": 38.4
+              },
+              {
+                "atMs": 7037,
+                "eventId": "kmt-14th-group-army-1937-10",
+                "date": "1937-10-13"
+              },
+              {
+                "atMs": 12876,
+                "eventId": "yanmenguan-1937-10",
+                "date": "1937-10-18",
+                "toDate": "1937-10-19"
+              },
+              {
+                "atMs": 21098,
+                "eventId": "yangmingbao-1937-10",
+                "date": "1937-10-19"
+              },
+              {
+                "atMs": 29808,
+                "eventId": "niangziguan-fall-1937-10",
+                "date": "1937-10-26"
+              },
+              {
+                "atMs": 35771,
+                "eventId": "japanese-taiyuan-1937-11",
+                "date": "1937-11-08"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s4",
+          "eventIds": [
+            "jinchaji-1937-11",
+            "japanese-taiyuan-1937-11",
+            "shiguan-conference-1937-11"
+          ],
+          "atlasTime": "1937-11-07",
+          "audio": "audio/c3s4-yunjian.m4a",
+          "text": {
+            "zh": "十一月七日，晋察冀军区在河北阜平成立，聂荣臻任司令员兼政治委员。这是华北第一个敌后抗日根据地，后来扩展到三十余县。太原失守后，华北以国民党为主体的正规战争基本结束。十一月十一日，八路军总部在山西和顺石拐镇开会，决定三大主力分兵敌后。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jinchaji-1937-11",
+                "date": "1937-11-07",
+                "zoom": 6.8,
+                "lng": 113.8,
+                "lat": 38
+              },
+              {
+                "atMs": 7938,
+                "date": "1937-11-08"
+              },
+              {
+                "atMs": 13330,
+                "date": "1937-11-08"
+              },
+              {
+                "atMs": 19484,
+                "eventId": "shiguan-conference-1937-11",
+                "date": "1937-11-11",
+                "toDate": "1937-11-13"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第四章 南京浩劫",
+        "en": "Chapter 4: The Nanjing Catastrophe"
+      },
+      "music": {
+        "src": "audio/music/aj-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "nanjing-safety-zone-1937-12",
+            "nanjing-fall-1937-12",
+            "nanjing-massacre-1937-12",
+            "nanjing-comfort-station-1937-12"
+          ],
+          "atlasTime": "1937-12-13",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三七年十一月，日军逼近南京。同月，南京安全区国际委员会成立，拉贝、魏特琳等外籍人士划设安全区，收容难民，并记录日军暴行。十二月十三日，日军攻占南京，中国守军突围，部分官兵滞留城内。此后数周，日军对放下武器的中国军人和无辜平民实施大规模屠杀、强奸、纵火与抢劫。这就是南京大屠杀，远东国际军事法庭认定伤亡规模巨大，具体数字存在不同统计口径。十二月二十二日，日军在南京设立有明确时间记录的最早慰安所，利济巷的妇女遭受蹂躏。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nanjing-safety-zone-1937-12",
+                "date": "1937-11-22",
+                "zoom": 8,
+                "lng": 118.8,
+                "lat": 32.06
+              },
+              {
+                "atMs": 3768,
+                "eventId": "nanjing-safety-zone-1937-12",
+                "date": "1937-11-22",
+                "toDate": "1937-12-13"
+              },
+              {
+                "atMs": 14256,
+                "eventId": "nanjing-fall-1937-12",
+                "date": "1937-12-13"
+              },
+              {
+                "atMs": 21438,
+                "eventId": "nanjing-massacre-1937-12",
+                "date": "1937-12-13",
+                "toDate": "1937-12-14"
+              },
+              {
+                "atMs": 30960,
+                "date": "1937-12-14"
+              },
+              {
+                "atMs": 40183,
+                "eventId": "nanjing-comfort-station-1937-12",
+                "date": "1937-12-22"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "konoe-statement-1938-01",
+            "chongqing-bombing-1938-02"
+          ],
+          "atlasTime": "1938-01-16",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年一月十六日，日本近卫内阁发表声明，不以国民政府为对手，企图以军事压力和政治诱降迫使中国屈服。二月十八日，日军飞机开始长期轰炸重庆。山城从此在防空洞与警报声中生活了五年多。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "konoe-statement-1938-01",
+                "date": "1938-01-16",
+                "zoom": 6.5,
+                "lng": 135,
+                "lat": 35
+              },
+              {
+                "atMs": 11470,
+                "eventId": "chongqing-bombing-1938-02",
+                "date": "1938-02-18",
+                "zoom": 7,
+                "lng": 106.55,
+                "lat": 29.56
+              },
+              {
+                "atMs": 16333,
+                "date": "1938-02-18"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第五章 台儿庄与徐州会战",
+        "en": "Chapter 5: Taierzhuang and Xuzhou"
+      },
+      "music": {
+        "src": "audio/music/aj-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "kmt-59th-army-linyi-1938-03",
+            "japanese-linyi-1938-03",
+            "tengxian-battle-1938-03",
+            "tengxian-fall-1938-03",
+            "taierzhuang-1938-03",
+            "linyi-fall-1938-04"
+          ],
+          "atlasTime": "1938-03-14",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年三月，日军进攻山东临沂，张自忠率第59军增援，与庞炳勋第40军协同击退日军。与此同时，川军第22集团军第41军王铭章部死守滕县，与日军第10师团激战。三月十七日，滕县陷落，王铭章殉国，但川军的抵抗为台儿庄会战争取了部署时间。四月二十一日，临沂仍然失守。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kmt-59th-army-linyi-1938-03",
+                "date": "1938-03-14",
+                "zoom": 7.5,
+                "lng": 118.3,
+                "lat": 35.1
+              },
+              {
+                "atMs": 10131,
+                "eventId": "tengxian-battle-1938-03",
+                "date": "1938-03-14",
+                "toDate": "1938-03-17"
+              },
+              {
+                "atMs": 19417,
+                "eventId": "tengxian-fall-1938-03",
+                "date": "1938-03-17"
+              },
+              {
+                "atMs": 28186,
+                "eventId": "linyi-fall-1938-04",
+                "date": "1938-04-21"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "taierzhuang-1938-03",
+            "japanese-taierzhuang-1938-03",
+            "kmt-2nd-group-army-1938-03",
+            "kmt-52nd-army-taierzhuang-1938-03"
+          ],
+          "atlasTime": "1938-03-16",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "三月中旬，日军第10师团南下台儿庄，第五战区司令长官李宗仁指挥部队迎击。三月二十四日，日军进攻台儿庄，第2集团军孙连仲部坚守城池，与日军展开巷战。第52军关麟征等部在外围协同作战，重创日军。四月七日，中国军队取得台儿庄大捷。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taierzhuang-1938-03",
+                "date": "1938-03-16",
+                "toDate": "1938-03-24",
+                "zoom": 8,
+                "lng": 117.7,
+                "lat": 34.6
+              },
+              {
+                "atMs": 8589,
+                "eventId": "japanese-taierzhuang-1938-03",
+                "date": "1938-03-24"
+              },
+              {
+                "atMs": 17465,
+                "eventId": "kmt-52nd-army-taierzhuang-1938-03",
+                "date": "1938-03-28"
+              },
+              {
+                "atMs": 23306,
+                "eventId": "taierzhuang-1938-03",
+                "date": "1938-04-07"
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "yuwangshan-battle-1938-04",
+            "xuzhou-fall-1938-05"
+          ],
+          "atlasTime": "1938-04-22",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "四月下旬，滇军第60军赶到徐州，投入禹王山战斗。他们与日军第5、第10师团激战近一个月，伤亡惨重，但守住了阵地。五月十九日，日军南北夹击，徐州沦陷，中国第五战区部队逐次转移。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yuwangshan-battle-1938-04",
+                "date": "1938-04-22",
+                "toDate": "1938-05-10",
+                "zoom": 8,
+                "lng": 117.9,
+                "lat": 34.5
+              },
+              {
+                "atMs": 6060,
+                "eventId": "yuwangshan-battle-1938-04",
+                "date": "1938-05-10",
+                "toDate": "1938-05-18"
+              },
+              {
+                "atMs": 13537,
+                "eventId": "xuzhou-fall-1938-05",
+                "date": "1938-05-19"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s4",
+          "eventIds": [
+            "lanfeng-1938-05",
+            "kaifeng-1938",
+            "huayuankou-breach-1938-06"
+          ],
+          "atlasTime": "1938-05-21",
+          "audio": "audio/c5s4-yunjian.m4a",
+          "text": {
+            "zh": "徐州失守后，日军沿陇海铁路西进，兰封会战打响。中国军队未能围歼日军，开封告急，郑州受到威胁。六月九日，为阻止日军西进，国民政府下令在郑州花园口掘开黄河大堤。洪水向南泛滥，迟滞了日军，也淹没了豫皖苏大片村庄，数十万百姓流离失所。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lanfeng-1938-05",
+                "date": "1938-05-21",
+                "toDate": "1938-06-06",
+                "zoom": 7.5,
+                "lng": 114.9,
+                "lat": 34.7
+              },
+              {
+                "atMs": 5896,
+                "eventId": "lanfeng-1938-05",
+                "date": "1938-06-06"
+              },
+              {
+                "atMs": 11492,
+                "eventId": "huayuankou-breach-1938-06",
+                "date": "1938-06-09"
+              },
+              {
+                "atMs": 19567,
+                "eventId": "huayuankou-breach-1938-06",
+                "date": "1938-06-09"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第六章 武汉会战与相持阶段",
+        "en": "Chapter 6: Wuhan and the Stalemate"
+      },
+      "music": {
+        "src": "audio/music/aj-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "on-protracted-war-1938-05"
+          ],
+          "atlasTime": "1938-05-26",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年五月，延安，毛泽东在抗日战争研究会发表《论持久战》讲演。他批驳亡国论和速胜论，指出抗日战争将经历战略防御、战略相持、战略反攻三个阶段。兵民是胜利之本，战争的伟力之最深厚的根源存在于民众之中。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "on-protracted-war-1938-05",
+                "date": "1938-05-26",
+                "zoom": 7.5,
+                "lng": 109.5,
+                "lat": 36.6
+              },
+              {
+                "atMs": 7301,
+                "eventId": "on-protracted-war-1938-05",
+                "date": "1938-05-26",
+                "toDate": "1938-06-03"
+              },
+              {
+                "atMs": 16998,
+                "eventId": "on-protracted-war-1938-05",
+                "date": "1938-06-03"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "japanese-wuhan-1938-06",
+            "wuhan-fall-1938-10",
+            "wanjialing-1938-10"
+          ],
+          "atlasTime": "1938-06-12",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年六月十二日，日军进攻安徽安庆，武汉会战开始。日军沿长江南北分路推进，中国军队组织武汉会战，激战数月。九月到十月，第74军等部在江西德安万家岭包围日军第106师团，重创该部，取得万家岭大捷。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "japanese-wuhan-1938-06",
+                "date": "1938-06-12",
+                "zoom": 7,
+                "lng": 115.3,
+                "lat": 30.5
+              },
+              {
+                "atMs": 6293,
+                "date": "1938-06-12"
+              },
+              {
+                "atMs": 13173,
+                "eventId": "wanjialing-1938-10",
+                "date": "1938-09-28",
+                "toDate": "1938-10-10",
+                "zoom": 7.5,
+                "lng": 115.7,
+                "lat": 29.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "japanese-guangzhou-1938-10",
+            "guangzhou-fall-1938-10",
+            "wuhan-fall-1938-10"
+          ],
+          "atlasTime": "1938-10-12",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "十月十二日，日军在广东大亚湾登陆，进攻广州。十月二十一日，广州失守，中国南方重要港口与对外通道被日军控制。十月二十五日，武汉失守，抗日战争逐步进入战略相持阶段。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "japanese-guangzhou-1938-10",
+                "date": "1938-10-12",
+                "zoom": 7.2,
+                "lng": 114.4,
+                "lat": 22.9
+              },
+              {
+                "atMs": 5654,
+                "eventId": "guangzhou-fall-1938-10",
+                "date": "1938-10-21"
+              },
+              {
+                "atMs": 12874,
+                "eventId": "wuhan-fall-1938-10",
+                "date": "1938-10-25",
+                "zoom": 6.5,
+                "lng": 114.3,
+                "lat": 30.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s4",
+          "eventIds": [
+            "sixth-plenum-1938-09"
+          ],
+          "atlasTime": "1938-09-29",
+          "audio": "audio/c6s4-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年九月二十九日，中共扩大的六届六中全会在延安桥儿沟召开。毛泽东作《论新阶段》报告，首次提出马克思主义中国化的命题。全会强调统一战线中的独立自主，决定撤销长江局，设立南方局和中原局。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sixth-plenum-1938-09",
+                "date": "1938-09-29",
+                "toDate": "1938-10-15",
+                "zoom": 7.5,
+                "lng": 109.5,
+                "lat": 36.6
+              },
+              {
+                "atMs": 7184,
+                "eventId": "sixth-plenum-1938-09",
+                "date": "1938-10-15",
+                "toDate": "1938-11-06"
+              },
+              {
+                "atMs": 13033,
+                "eventId": "sixth-plenum-1938-09",
+                "date": "1938-11-06"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第七章 正面战场：拉锯与苦战",
+        "en": "Chapter 7: Attrition on the Front Lines"
+      },
+      "music": {
+        "src": "audio/music/aj-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "japanese-nanchang-1939-03",
+            "nanchang-fall-1939-03",
+            "suizao-1939-05",
+            "zaoyang-fall-1939-05"
+          ],
+          "atlasTime": "1939-03-17",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三九年三月，日军进攻江西南昌，中国第九战区部队抵抗，三月二十七日南昌沦陷。五月，日军第十一军进攻湖北随县、枣阳，随枣会战爆发。中国第五战区部队依托地形逐次抵抗，至五月下旬恢复原阵地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "japanese-nanchang-1939-03",
+                "date": "1939-03-17",
+                "zoom": 7.2,
+                "lng": 115.9,
+                "lat": 28.7
+              },
+              {
+                "atMs": 8826,
+                "eventId": "suizao-1939-05",
+                "date": "1939-05-01",
+                "toDate": "1939-05-24",
+                "zoom": 7.2,
+                "lng": 113.4,
+                "lat": 31.7
+              },
+              {
+                "atMs": 15649,
+                "eventId": "suizao-1939-05",
+                "date": "1939-05-24"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "changsha-1939-09"
+          ],
+          "atlasTime": "1939-09-14",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "九月十四日，日军向湖南新墙河一线发起进攻，第一次长沙会战开始。第九战区部队逐次阻击，诱敌深入后侧击、反击，十月初迫使日军退回原阵地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "changsha-1939-09",
+                "date": "1939-09-14",
+                "toDate": "1939-10-08",
+                "zoom": 7.3,
+                "lng": 113.2,
+                "lat": 28.8
+              },
+              {
+                "atMs": 7159,
+                "eventId": "changsha-1939-09",
+                "date": "1939-10-08"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "qinzhou-bay-landing-1939-11",
+            "nanning-fall-1939-11",
+            "kunlun-1939-12"
+          ],
+          "atlasTime": "1939-11-15",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "一九三九年十一月十五日，日军在广西钦州湾登陆。十一月二十四日，南宁沦陷。十二月，中国军队调集兵力反攻，第5军等部在昆仑关与日军反复争夺。中国军队最终于一九四〇年一月收复昆仑关，击毙日军旅团长中村正雄。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qinzhou-bay-landing-1939-11",
+                "date": "1939-11-15",
+                "zoom": 7.2,
+                "lng": 108.6,
+                "lat": 22.2
+              },
+              {
+                "atMs": 5378,
+                "eventId": "nanning-fall-1939-11",
+                "date": "1939-11-24"
+              },
+              {
+                "atMs": 8726,
+                "eventId": "kunlun-1939-12",
+                "date": "1939-12-18",
+                "toDate": "1940-01-11",
+                "zoom": 7.5,
+                "lng": 108.3,
+                "lat": 23.1
+              },
+              {
+                "atMs": 16623,
+                "eventId": "kunlun-1939-12",
+                "date": "1940-01-11"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s4",
+          "eventIds": [
+            "zaoyi-1940-05",
+            "xiangyang-fall-1940-06",
+            "zhang-zizhong-died-1940-05",
+            "yichang-fall-1940-06"
+          ],
+          "atlasTime": "1940-05-01",
+          "audio": "audio/c7s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四〇年五月，日军第十一军向枣阳、襄阳、宜昌进攻，枣宜会战爆发。五月十六日，第33集团军总司令张自忠在宜城南瓜店被围，力战殉国。六月十二日，宜昌沦陷，长江上游门户被日军控制，重庆受到更大威胁。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zaoyi-1940-05",
+                "date": "1940-05-01",
+                "toDate": "1940-05-16",
+                "zoom": 7,
+                "lng": 111.8,
+                "lat": 31.2
+              },
+              {
+                "atMs": 8062,
+                "eventId": "zhang-zizhong-died-1940-05",
+                "date": "1940-05-16"
+              },
+              {
+                "atMs": 15756,
+                "eventId": "yichang-fall-1940-06",
+                "date": "1940-06-12"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s5",
+          "eventIds": [
+            "shanggao-1941-03",
+            "zhongtiaoshan-1941-05"
+          ],
+          "atlasTime": "1941-03-15",
+          "audio": "audio/c7s5-yunjian.m4a",
+          "text": {
+            "zh": "一九四一年三月，日军进攻江西上高，上高会战爆发。中国军队依托地形逐次抵抗，诱敌深入后包围反击，至四月上旬收复失地，取得上高会战胜利。五月，日军集中兵力围攻山西南部中条山，中国守军补给困难、协同不足，遭受重大损失。部分部队南渡黄河突围，这是抗战中期正面战场的一次严重失利。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shanggao-1941-03",
+                "date": "1941-03-15",
+                "toDate": "1941-04-09",
+                "zoom": 7.5,
+                "lng": 115,
+                "lat": 28.3
+              },
+              {
+                "atMs": 5826,
+                "eventId": "shanggao-1941-03",
+                "date": "1941-04-09"
+              },
+              {
+                "atMs": 15138,
+                "eventId": "zhongtiaoshan-1941-05",
+                "date": "1941-05-07",
+                "toDate": "1941-06-06",
+                "zoom": 7,
+                "lng": 111.7,
+                "lat": 35.2
+              },
+              {
+                "atMs": 24735,
+                "eventId": "zhongtiaoshan-1941-05",
+                "date": "1941-06-15"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第八章 华北敌后与百团大战",
+        "en": "Chapter 8: North China Guerrillas and the Hundred Regiments"
+      },
+      "music": {
+        "src": "audio/music/aj-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "qihui-1939-04",
+            "huangtuling-1939-11"
+          ],
+          "atlasTime": "1939-04-23",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三九年四月，八路军第120师在河北河间齐会地区围歼日军吉田大队。日军施放毒气，贺龙等二十余人中毒；白求恩率医疗队在前线连续工作六十九小时，实施手术一百一十五例。这是八路军在华北敌后首次大量歼敌的范例。十一月，晋察冀军区部队在河北涞源黄土岭设伏，击毙日军旅团长阿部规秀中将。阿部规秀是抗战期间被八路军击毙的日军最高级别将领之一。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qihui-1939-04",
+                "date": "1939-04-23",
+                "toDate": "1939-04-25",
+                "zoom": 7.5,
+                "lng": 116.1,
+                "lat": 38.4
+              },
+              {
+                "atMs": 7949,
+                "eventId": "qihui-1939-04",
+                "date": "1939-04-25"
+              },
+              {
+                "atMs": 18742,
+                "eventId": "qihui-1939-04",
+                "date": "1939-04-25"
+              },
+              {
+                "atMs": 23560,
+                "eventId": "huangtuling-1939-11",
+                "date": "1939-11-07",
+                "zoom": 7.5,
+                "lng": 114.8,
+                "lat": 39.3
+              },
+              {
+                "atMs": 31754,
+                "eventId": "huangtuling-1939-11",
+                "date": "1939-11-07"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "wang-puppet-government-1940-03"
+          ],
+          "atlasTime": "1940-03-30",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四〇年三月三十日，汪精卫在日本扶植下于南京成立伪国民政府。重庆国民政府发布讨伐令，宣布汪伪政权无效，并通缉汪精卫。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wang-puppet-government-1940-03",
+                "date": "1940-03-30",
+                "zoom": 7.5,
+                "lng": 118.8,
+                "lat": 32.06
+              },
+              {
+                "atMs": 6968,
+                "eventId": "wang-puppet-government-1940-03",
+                "date": "1940-03-30"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "hundred-regiments-1940-08",
+            "zhengtai-1940",
+            "jingxing-coal-1937-10",
+            "guanjianao-1940-10"
+          ],
+          "atlasTime": "1940-08-20",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四〇年八月二十日，八路军在华北发动大规模交通破袭战，百团大战爆发。第一阶段破袭正太铁路，娘子关、井陉煤矿等地都成为攻击目标。九月，第二阶段扩大战果；十月，关家垴战斗在山西武乡打响。到一九四一年一月，百团大战历时五个多月结束，八路军在华北给予日军沉重打击。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hundred-regiments-1940-08",
+                "date": "1940-08-20",
+                "toDate": "1940-09-10",
+                "zoom": 7.2,
+                "lng": 113.4,
+                "lat": 37.8
+              },
+              {
+                "atMs": 8179,
+                "eventId": "hundred-regiments-1940-08",
+                "date": "1940-09-10",
+                "toDate": "1940-10-10"
+              },
+              {
+                "atMs": 15310,
+                "eventId": "guanjianao-1940-10",
+                "date": "1940-10-30",
+                "toDate": "1940-11-01",
+                "zoom": 7.5,
+                "lng": 112.9,
+                "lat": 36.9
+              },
+              {
+                "atMs": 21789,
+                "eventId": "hundred-regiments-1940-08",
+                "date": "1941-01-24",
+                "zoom": 7.2,
+                "lng": 113.4,
+                "lat": 37.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s4",
+          "eventIds": [
+            "langyashan-1941-09",
+            "huangyadong-1941-11"
+          ],
+          "atlasTime": "1941-09-25",
+          "audio": "audio/c8s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四一年九月，日军对晋察冀根据地大扫荡，狼牙山五壮士在河北易县掩护主力转移，弹尽后纵身跳崖。十一月，黄崖洞保卫战在山西黎城打响，八路军依托地形坚守。黄崖洞是八路军兵工基地，保卫战持续多日，最终守住阵地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "langyashan-1941-09",
+                "date": "1941-09-25",
+                "zoom": 7.8,
+                "lng": 115.2,
+                "lat": 39.2
+              },
+              {
+                "atMs": 10775,
+                "eventId": "huangyadong-1941-11",
+                "date": "1941-11-10",
+                "zoom": 7.6,
+                "lng": 113.4,
+                "lat": 36.6
+              },
+              {
+                "atMs": 17504,
+                "eventId": "huangyadong-1941-11",
+                "date": "1941-11-10"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第九章 新四军与华南敌后",
+        "en": "Chapter 9: The New Fourth Army and South China"
+      },
+      "music": {
+        "src": "audio/music/aj-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "new-fourth-army-formed-1937-10"
+          ],
+          "atlasTime": "1937-10-12",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三七年十月十二日，国民政府军事委员会宣布，南方八省红军游击队改编为国民革命军陆军新编第四军。新四军军部在汉口组建，叶挺任军长，项英任副军长，在华中敌后展开游击战争。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "new-fourth-army-formed-1937-10",
+                "date": "1937-10-12",
+                "zoom": 7.2,
+                "lng": 114.3,
+                "lat": 30.6
+              },
+              {
+                "atMs": 10587,
+                "eventId": "new-fourth-army-formed-1937-10",
+                "date": "1937-10-12"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "huangqiao-1940-10",
+            "wannan-incident-1941-01",
+            "new-fourth-army-rebuild-order-1941-01",
+            "new-fourth-army-rebuild-1941-01"
+          ],
+          "atlasTime": "1940-10-04",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四〇年十月，新四军苏北指挥部在江苏泰兴黄桥反击国民党军韩德勤部，取得黄桥战役胜利。一九四一年一月，新四军军部及皖南部队在安徽泾县茂林遭国民党军围攻，损失惨重，史称皖南事变。一月二十日，中共中央军委在延安发布重建新四军军部命令，任命陈毅为代理军长，刘少奇为政治委员。一月二十五日，新四军在江苏盐城重建军部，全军整编为七个师又一个独立旅，共九万余人。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huangqiao-1940-10",
+                "date": "1940-10-04",
+                "zoom": 7.8,
+                "lng": 120.2,
+                "lat": 32.2
+              },
+              {
+                "atMs": 10520,
+                "eventId": "wannan-incident-1941-01",
+                "date": "1941-01-06",
+                "zoom": 7.6,
+                "lng": 118.2,
+                "lat": 30.5
+              },
+              {
+                "atMs": 21080,
+                "eventId": "new-fourth-army-rebuild-order-1941-01",
+                "date": "1941-01-20",
+                "zoom": 6.5,
+                "lng": 109.5,
+                "lat": 36.6
+              },
+              {
+                "atMs": 31721,
+                "eventId": "new-fourth-army-rebuild-1941-01",
+                "date": "1941-01-25",
+                "zoom": 7.5,
+                "lng": 120.2,
+                "lat": 33.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s3",
+          "eventIds": [
+            "qiongya-independent-1938-12",
+            "dongjiang-base-1940-09",
+            "dongjiang-column-1943-12",
+            "hongkong-fall-1941-12",
+            "dongjiang-rescue-1941-12",
+            "gangjiu-brigade-1942-02"
+          ],
+          "atlasTime": "1938-12-05",
+          "audio": "audio/c9s3-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年十二月五日，琼崖工农红军游击队在海南琼山云龙改编为抗日独立队，冯白驹任队长。一九四〇年九月，广东人民抗日游击队第五大队在宝安、惠阳一带建立东江抗日根据地。一九四一年十二月二十五日，香港沦陷。同月，广东人民抗日游击队营救何香凝、茅盾等文化界人士及爱国民主人士撤离香港。一九四二年二月，港九大队在香港西贡成立，活动于港九地区。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qiongya-independent-1938-12",
+                "date": "1938-12-05",
+                "zoom": 7.2,
+                "lng": 110.3,
+                "lat": 19.7
+              },
+              {
+                "atMs": 9741,
+                "eventId": "dongjiang-base-1940-09",
+                "date": "1940-09-01",
+                "zoom": 7.4,
+                "lng": 114.2,
+                "lat": 22.7
+              },
+              {
+                "atMs": 18134,
+                "eventId": "hongkong-fall-1941-12",
+                "date": "1941-12-25",
+                "zoom": 7.6,
+                "lng": 114.15,
+                "lat": 22.3
+              },
+              {
+                "atMs": 22121,
+                "eventId": "dongjiang-rescue-1941-12",
+                "date": "1941-12-25"
+              },
+              {
+                "atMs": 31127,
+                "eventId": "gangjiu-brigade-1942-02",
+                "date": "1942-02-03"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s4",
+          "eventIds": [
+            "dongjiang-column-1943-12"
+          ],
+          "atlasTime": "1943-12-02",
+          "audio": "audio/c9s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四三年十二月二日，广东人民抗日游击队东江纵队在广东惠阳成立，曾生任司令员，尹林平任政治委员。此后，东江纵队等华南抗日武装在敌后坚持斗争。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "dongjiang-column-1943-12",
+                "date": "1943-12-02",
+                "zoom": 7.4,
+                "lng": 114.4,
+                "lat": 22.8
+              },
+              {
+                "atMs": 10681,
+                "eventId": "dongjiang-column-1943-12",
+                "date": "1943-12-02"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "title": {
+        "zh": "第十章 雪原密林：东北抗联",
+        "en": "Chapter 10: The Northeast Anti-Japanese United Army"
+      },
+      "music": {
+        "src": "audio/music/aj-10.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c10s1",
+          "eventIds": [
+            "united-army-founding-1936-02",
+            "first-route-army-1936-07",
+            "zhao-yiman-1936-08"
+          ],
+          "atlasTime": "1936-02-20",
+          "audio": "audio/c10s1-yunjian.m4a",
+          "text": {
+            "zh": "九一八以后，东北抗日武装从义勇军、反日游击队发展到东北人民革命军。一九三六年二月二十日，杨靖宇、赵尚志、周保中等人发表宣言，将东北各抗日部队统一改编为东北抗日联军。到一九三七年秋，抗联编成十一个军，鼎盛时约三万人。一九三六年七月，抗联第一路军在吉林金川河里成立，杨靖宇任总司令兼政委。八月二日，赵一曼在珠河英勇就义，年仅三十一岁，留下遗书：母亲不用千言万语来教育你，就用实行来教育你。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "date": "1936-02-20",
+                "zoom": 6.8,
+                "lng": 127,
+                "lat": 45
+              },
+              {
+                "atMs": 7822,
+                "eventId": "united-army-founding-1936-02",
+                "date": "1936-02-20",
+                "zoom": 6.8,
+                "lng": 127.5,
+                "lat": 45.5
+              },
+              {
+                "atMs": 18827,
+                "eventId": "united-army-founding-1936-02",
+                "date": "1936-02-20"
+              },
+              {
+                "atMs": 24636,
+                "eventId": "first-route-army-1936-07",
+                "date": "1936-07-01",
+                "zoom": 7.2,
+                "lng": 126.4,
+                "lat": 42.6
+              },
+              {
+                "atMs": 32391,
+                "eventId": "zhao-yiman-1936-08",
+                "date": "1936-08-02",
+                "zoom": 7.5,
+                "lng": 127.9,
+                "lat": 45.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s2",
+          "eventIds": [
+            "eight-women-wusihun-1938-10",
+            "yang-jingyu-1940-02",
+            "zhao-shangzhi-1942-02"
+          ],
+          "atlasTime": "1938-10-20",
+          "audio": "audio/c10s2-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年十月，东北抗联第五军妇女团冷云等八名女战士，在乌斯浑河边为掩护主力突围，弹尽后涉河殉国。她们中年龄最大的冷云二十三岁，最小的王惠民只有十三岁。一九四〇年二月，杨靖宇在濛江被日伪军包围，孤身周旋五昼夜，身中数弹牺牲，年三十五岁。日军剖开遗体，发现他的胃肠里只有草根、树皮和棉絮。一九四二年二月十二日，赵尚志在梧桐河被日特从背后开枪击伤，被俘后牺牲，年三十四岁。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "eight-women-wusihun-1938-10",
+                "date": "1938-10-20",
+                "zoom": 7.2,
+                "lng": 129.6,
+                "lat": 45.7
+              },
+              {
+                "atMs": 11456,
+                "date": "1938-10-20"
+              },
+              {
+                "atMs": 17810,
+                "eventId": "yang-jingyu-1940-02",
+                "date": "1940-02-23",
+                "zoom": 7.4,
+                "lng": 127,
+                "lat": 42.4
+              },
+              {
+                "atMs": 27266,
+                "eventId": "yang-jingyu-1940-02",
+                "date": "1940-02-23"
+              },
+              {
+                "atMs": 33403,
+                "eventId": "zhao-shangzhi-1942-02",
+                "date": "1942-02-12",
+                "zoom": 7.2,
+                "lng": 130.5,
+                "lat": 47.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s3",
+          "eventIds": [
+            "antl-training-brigade-1942-08"
+          ],
+          "atlasTime": "1942-08-01",
+          "audio": "audio/c10s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四二年八月一日，东北抗日联军教导旅在苏联伯力北野营成立，周保中任旅长，李兆麟任政治委员。全旅一千余人，对外番号苏联远东方面军独立第八十八步兵旅，继续整训并派遣小分队回东北侦察作战。从杨靖宇、赵尚志到无数无名战士，东北抗联在冰天雪地中坚持了十四年。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "antl-training-brigade-1942-08",
+                "date": "1942-08-01",
+                "zoom": 6.5,
+                "lng": 135,
+                "lat": 48.5
+              },
+              {
+                "atMs": 10594,
+                "eventId": "antl-training-brigade-1942-08",
+                "date": "1942-08-01"
+              },
+              {
+                "atMs": 21473,
+                "eventId": "antl-training-brigade-1942-08",
+                "date": "1942-08-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "title": {
+        "zh": "第十一章 相持阶段的正面战场",
+        "en": "Chapter 11: Attrition on the Front Lines"
+      },
+      "music": {
+        "src": "audio/music/aj-11.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c11s1",
+          "eventIds": [
+            "japanese-changsha-1941-09",
+            "changsha-1941-09",
+            "changsha-fall-1941-09"
+          ],
+          "atlasTime": "1941-09-07",
+          "audio": "audio/c11s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四一年九月七日，日军第十一军向湖南新墙河一线发起进攻，第二次长沙会战开始。中国第九战区部队逐次抵抗，诱敌深入后从侧翼反击。九月二十八日，日军一部突入长沙，长沙一度失守。日军因补给困难、后方被切断，十月一日开始撤退，十月八日退回新墙河北岸。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "japanese-changsha-1941-09",
+                "date": "1941-09-07"
+              },
+              {
+                "atMs": 8797,
+                "eventId": "changsha-1941-09",
+                "date": "1941-09-07",
+                "toDate": "1941-09-28"
+              },
+              {
+                "atMs": 14518,
+                "eventId": "changsha-fall-1941-09",
+                "date": "1941-09-28"
+              },
+              {
+                "atMs": 20156,
+                "eventId": "changsha-1941-09",
+                "date": "1941-10-01",
+                "toDate": "1941-10-08"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s2",
+          "eventIds": [
+            "changsha-1941-12",
+            "changsha-battle-1942-01",
+            "kmt-74th-army-changsha-1941-12"
+          ],
+          "atlasTime": "1941-12-24",
+          "audio": "audio/c11s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四一年十二月二十四日，日军第十一军再次进攻长沙，第三次长沙会战开始。第九战区司令长官薛岳采取天炉战法，以一部逐次抵抗、诱敌深入，主力从外围侧击合围。一九四二年一月一日，日军猛攻长沙城，中国第10军依托城垣和岳麓山炮兵顽强抵抗。日军猛攻四日未能破城，一月四日撤退，中国军队追击，至一月中旬恢复原阵地。第74军在长沙外围配合第10军作战，参加对日军的反击。这是太平洋战争爆发后，中国正面战场的一次重要胜利。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "changsha-1941-12",
+                "date": "1941-12-24"
+              },
+              {
+                "atMs": 7997,
+                "eventId": "changsha-1941-12",
+                "date": "1941-12-24",
+                "toDate": "1942-01-01"
+              },
+              {
+                "atMs": 16825,
+                "eventId": "changsha-battle-1942-01",
+                "date": "1942-01-01"
+              },
+              {
+                "atMs": 25421,
+                "eventId": "changsha-1941-12",
+                "date": "1942-01-04",
+                "toDate": "1942-01-05"
+              },
+              {
+                "atMs": 34044,
+                "eventId": "kmt-74th-army-changsha-1941-12",
+                "date": "1942-01-05",
+                "toDate": "1942-01-15"
+              },
+              {
+                "atMs": 40858,
+                "date": "1942-01-15"
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s3",
+          "eventIds": [
+            "exi-1943-05",
+            "kmt-18th-army-shipai-1943-05"
+          ],
+          "atlasTime": "1943-05-05",
+          "audio": "audio/c11s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四三年五月，日军第十一军向鄂西地区进攻，企图夺取石牌要塞、威胁战时陪都，鄂西会战开始。中国第六战区部队依托长江三峡地形顽强抵抗，在石牌一带与日军激战。五月二十五日，日军进攻石牌，第18军第11师师长胡琏率部死守要塞。石牌保卫战被称为东方的斯大林格勒，中国军队最终守住了三峡门户。六月，日军撤退，鄂西会战结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "exi-1943-05",
+                "date": "1943-05-05"
+              },
+              {
+                "atMs": 10006,
+                "eventId": "exi-1943-05",
+                "date": "1943-05-05",
+                "toDate": "1943-05-25"
+              },
+              {
+                "atMs": 17603,
+                "eventId": "kmt-18th-army-shipai-1943-05",
+                "date": "1943-05-25"
+              },
+              {
+                "atMs": 25186,
+                "eventId": "exi-1943-05",
+                "date": "1943-06-01",
+                "toDate": "1943-06-12"
+              },
+              {
+                "atMs": 32156,
+                "eventId": "exi-1943-05",
+                "date": "1943-06-12"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s4",
+          "eventIds": [
+            "changde-1943-11",
+            "kmt-74th-army-changde-1943-11",
+            "changde-fall-1943-12"
+          ],
+          "atlasTime": "1943-11-02",
+          "audio": "audio/c11s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四三年十一月，日军第十一军向湖南常德地区发起进攻，企图牵制中国军队并夺取洞庭湖粮区。第74军第57师师长余程万率部坚守常德城，与日军激战十余日，伤亡惨重。十二月三日凌晨，守军弹尽粮绝，余程万率残部突围，常德沦陷。十二月九日，中国军队克复常德。至十二月中旬，双方在洞庭湖周边反复争夺后，日军退回原阵地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "changde-1943-11",
+                "date": "1943-11-02"
+              },
+              {
+                "atMs": 10128,
+                "eventId": "kmt-74th-army-changde-1943-11",
+                "date": "1943-11-02"
+              },
+              {
+                "atMs": 19031,
+                "eventId": "changde-fall-1943-12",
+                "date": "1943-12-03"
+              },
+              {
+                "atMs": 26572,
+                "eventId": "changde-1943-11",
+                "date": "1943-12-09",
+                "toDate": "1943-12-20"
+              },
+              {
+                "atMs": 30220,
+                "eventId": "changde-1943-11",
+                "date": "1943-12-20"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "title": {
+        "zh": "第十二章 大后方与延安",
+        "en": "Chapter 12: The Home Front and Yan'an"
+      },
+      "music": {
+        "src": "audio/music/aj-12.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c12s1",
+          "eventIds": [
+            "chongqing-bombing-1938-02",
+            "chongqing-bombing-1939-05-03",
+            "chongqing-bombing-1939-05-04",
+            "chongqing-bombing-1940-08-19",
+            "chongqing-wartime-capital-1940-09",
+            "chongqing-tunnel-1941-06"
+          ],
+          "atlasTime": "1938-02-18",
+          "audio": "audio/c12s1-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年二月十八日，日军飞机首次轰炸重庆，山城从此在警报与防空洞中度过五年多。一九三九年五月三日，日机三十六架空袭重庆市区，十九条街道被焚，炸死六百七十三人。五月四日，日机再次投下大量燃烧弹，两日合计市民死亡两千六百四十八人。一九四〇年八月十九日，日军出动一百七十八架次飞机分五次轰炸重庆，商业区被焚毁殆尽。九月六日，国民政府明定重庆为陪都，确立其战时政治中心地位。一九四一年六月五日，日机夜袭重庆，较场口大隧道内缺氧拥挤，发生窒息踩踏，官方公布死亡九百九十二人。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chongqing-bombing-1938-02",
+                "date": "1938-02-18",
+                "toDate": "1938-03-20"
+              },
+              {
+                "atMs": 9154,
+                "eventId": "chongqing-bombing-1939-05-03",
+                "date": "1939-05-03"
+              },
+              {
+                "atMs": 18390,
+                "eventId": "chongqing-bombing-1939-05-04",
+                "date": "1939-05-04"
+              },
+              {
+                "atMs": 26292,
+                "eventId": "chongqing-bombing-1940-08-19",
+                "date": "1940-08-19"
+              },
+              {
+                "atMs": 35269,
+                "eventId": "chongqing-wartime-capital-1940-09",
+                "date": "1940-09-06"
+              },
+              {
+                "atMs": 42192,
+                "eventId": "chongqing-tunnel-1941-06",
+                "date": "1941-06-05"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s2",
+          "eventIds": [
+            "southwest-associated-university-1938-04",
+            "china-defence-league-1938-06",
+            "gung-ho-1938-08",
+            "national-spiritual-mobilization-1939-03"
+          ],
+          "atlasTime": "1938-04-02",
+          "audio": "audio/c12s2-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年四月，北京大学、清华大学、南开大学在昆明组成国立西南联合大学，在艰苦条件下坚持教学与研究。六月十四日，保卫中国同盟在香港成立，宋庆龄任中央委员会主席，向全世界募集医药和救济物资。八月五日，中国工业合作协会在汉口成立，组织难民与失业工人生产军需民用物资。一九三九年三月，国民政府在重庆发起国民精神总动员，推行节约、献金、慰问伤兵等活动。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "southwest-associated-university-1938-04",
+                "date": "1938-04-02"
+              },
+              {
+                "atMs": 11811,
+                "eventId": "china-defence-league-1938-06",
+                "date": "1938-06-14"
+              },
+              {
+                "atMs": 21839,
+                "eventId": "gung-ho-1938-08",
+                "date": "1938-08-05"
+              },
+              {
+                "atMs": 30602,
+                "eventId": "national-spiritual-mobilization-1939-03",
+                "date": "1939-03-12"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s3",
+          "eventIds": [
+            "songshan-raid-1938-02",
+            "bethune-yanan-1938-03",
+            "indian-medical-mission-1938-09",
+            "burma-road-blockade-1940-07",
+            "lend-lease-china-1941-03",
+            "flying-tigers-1941-08"
+          ],
+          "atlasTime": "1938-02-23",
+          "audio": "audio/c12s3-yunjian.m4a",
+          "text": {
+            "zh": "一九三八年二月二十三日，苏联航空志愿队奇袭台北松山机场，炸毁日机四十余架。三月三十一日，加拿大医生白求恩抵达延安，随后赴晋察冀边区组建战地医疗队。九月十七日，印度援华医疗队抵达广州，柯棣华等五名医生随后奔赴前线。一九四〇年七月十八日，英国在日本胁迫下封闭滇缅公路三个月，中国对外通道进一步收窄。一九四一年三月十一日，美国签署租借法案，随后将中国纳入援助范围。八月一日，由陈纳德指挥的中国空军志愿大队在昆明成立，后称飞虎队。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "songshan-raid-1938-02",
+                "date": "1938-02-23"
+              },
+              {
+                "atMs": 8066,
+                "eventId": "bethune-yanan-1938-03",
+                "date": "1938-03-31"
+              },
+              {
+                "atMs": 16132,
+                "eventId": "indian-medical-mission-1938-09",
+                "date": "1938-09-17"
+              },
+              {
+                "atMs": 23655,
+                "eventId": "burma-road-blockade-1940-07",
+                "date": "1940-07-18"
+              },
+              {
+                "atMs": 32388,
+                "eventId": "lend-lease-china-1941-03",
+                "date": "1941-03-11"
+              },
+              {
+                "atMs": 39515,
+                "eventId": "flying-tigers-1941-08",
+                "date": "1941-08-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s4",
+          "eventIds": [
+            "new-democracy-1940-02",
+            "three-thirds-system-1940-03",
+            "reform-our-study-1941-05",
+            "jingbing-jianzheng-1941-12"
+          ],
+          "atlasTime": "1940-02-15",
+          "audio": "audio/c12s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四〇年二月十五日，毛泽东在延安发表《新民主主义论》。三月六日，中共中央发出抗日根据地政权问题指示，规定共产党员、非党左派进步分子和中间派各占三分之一的“三三制”原则。一九四一年五月十九日，毛泽东作《改造我们的学习》报告，全党整风由此逐步展开。十二月十七日，中共中央发出精兵简政指示，要求抗日根据地精简机构、减轻人民负担。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "new-democracy-1940-02",
+                "date": "1940-02-15"
+              },
+              {
+                "atMs": 6150,
+                "eventId": "three-thirds-system-1940-03",
+                "date": "1940-03-06"
+              },
+              {
+                "atMs": 18572,
+                "eventId": "reform-our-study-1941-05",
+                "date": "1941-05-19"
+              },
+              {
+                "atMs": 26628,
+                "eventId": "jingbing-jianzheng-1941-12",
+                "date": "1941-12-17"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s5",
+          "eventIds": [
+            "rectify-party-style-1942-02",
+            "oppose-party-stereotyped-writing-1942-02",
+            "yanan-literature-forum-1942-05",
+            "party-history-study-1943-10"
+          ],
+          "atlasTime": "1942-02-01",
+          "audio": "audio/c12s5-yunjian.m4a",
+          "text": {
+            "zh": "一九四二年二月一日，毛泽东在延安作《整顿党的作风》报告。二月八日，毛泽东又在延安作《反对党八股》讲演。五月二日至二十三日，延安文艺座谈会召开，明确文艺为工农兵服务的方向。一九四三年十月十日，中共中央决定高级干部重新学习党史，总结党的历史经验。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "rectify-party-style-1942-02",
+                "date": "1942-02-01"
+              },
+              {
+                "atMs": 6303,
+                "eventId": "oppose-party-stereotyped-writing-1942-02",
+                "date": "1942-02-08"
+              },
+              {
+                "atMs": 11556,
+                "eventId": "yanan-literature-forum-1942-05",
+                "date": "1942-05-02",
+                "toDate": "1942-05-23"
+              },
+              {
+                "atMs": 19097,
+                "eventId": "party-history-study-1943-10",
+                "date": "1943-10-10"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "title": {
+        "zh": "第十三章 中国远征军与滇西反攻",
+        "en": "Chapter 13: The Expeditionary Force and Western Yunnan"
+      },
+      "music": {
+        "src": "audio/music/aj-13.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c13s1",
+          "eventIds": [
+            "burma-expedition-1942-02",
+            "kmt-5th-army-toungoo-1942-03",
+            "mandalay-1942",
+            "yunnan-invasion-1942-05",
+            "huitongqiao-1942-05",
+            "tengchong-fall-1942-05"
+          ],
+          "atlasTime": "1942-02-01",
+          "audio": "audio/c13s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四二年初，为保卫滇缅公路和支援盟军，中国远征军陆续自云南入缅。三月，第5军先头部队第200师抵达缅甸同古，接替英军防务，随后展开同古保卫战。五月一日，日军占领曼德勒，战局急转直下。五月三日，日军侵入滇西畹町，怒江以西大片国土告急。五月五日，日军先头部队进抵怒江惠通桥，中国守军炸毁桥梁，阻止日军东进。五月十日，腾冲沦陷，怒江以西大片国土落入日军之手。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "burma-expedition-1942-02",
+                "date": "1942-02-01"
+              },
+              {
+                "atMs": 8070,
+                "eventId": "kmt-5th-army-toungoo-1942-03",
+                "date": "1942-03-08"
+              },
+              {
+                "atMs": 17310,
+                "eventId": "mandalay-1942",
+                "date": "1942-05-01"
+              },
+              {
+                "atMs": 22318,
+                "eventId": "yunnan-invasion-1942-05",
+                "date": "1942-05-03"
+              },
+              {
+                "atMs": 28265,
+                "eventId": "huitongqiao-1942-05",
+                "date": "1942-05-05"
+              },
+              {
+                "atMs": 36879,
+                "eventId": "tengchong-fall-1942-05",
+                "date": "1942-05-10"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s2",
+          "eventIds": [
+            "kmt-5th-army-return-yunnan-1942-06",
+            "burma-retreat-1942-08",
+            "new22nd-division-india-1942-08",
+            "kmt-expeditionary-force-1943-04",
+            "north-burma-offensive-1943-10"
+          ],
+          "atlasTime": "1942-06-30",
+          "audio": "audio/c13s2-yunjian.m4a",
+          "text": {
+            "zh": "缅甸战局逆转后，第5军第200师经缅北退回云南保山一带，途中损失惨重。另一部分部队经野人山撤往英帕尔，后来在兰姆伽整训，编为中国驻印军。新22师随杜聿明部退往雷多，同样损失惨重，后改编为中国驻印军。一九四三年四月，中国远征军司令长官部在云南楚雄成立，陈诚任司令长官。十月，中国驻印军新一军等部与美军部队自利多出发，缅北反攻开始。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kmt-5th-army-return-yunnan-1942-06",
+                "date": "1942-06-30"
+              },
+              {
+                "atMs": 8301,
+                "eventId": "burma-retreat-1942-08",
+                "date": "1942-08-01"
+              },
+              {
+                "atMs": 16262,
+                "eventId": "new22nd-division-india-1942-08",
+                "date": "1942-08-01"
+              },
+              {
+                "atMs": 23992,
+                "eventId": "kmt-expeditionary-force-1943-04",
+                "date": "1943-04-01"
+              },
+              {
+                "atMs": 32062,
+                "eventId": "north-burma-offensive-1943-10",
+                "date": "1943-10-01"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s3",
+          "eventIds": [
+            "baoshan-1944",
+            "dianxi-1944-05",
+            "songshan-1944-06",
+            "kmt-11th-group-army-longling-1944-06",
+            "kmt-20th-group-army-tengchong-1944-06"
+          ],
+          "atlasTime": "1944-05-11",
+          "audio": "audio/c13s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四四年五月十一日，中国远征军自保山强渡怒江，滇西反攻开始。远征军分路进攻腾冲、龙陵、松山。六月四日，松山战役打响，日军依托坚固工事顽抗，中国军队付出重大伤亡。第11集团军总司令宋希濂率部主攻龙陵。第20集团军总司令霍揆彰率部主攻腾冲。九月七日，中国军队收复松山，为滇西反攻和滇缅公路恢复通车创造条件。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "baoshan-1944",
+                "date": "1944-05-11"
+              },
+              {
+                "atMs": 7228,
+                "eventId": "dianxi-1944-05",
+                "date": "1944-05-11",
+                "toDate": "1944-06-04"
+              },
+              {
+                "atMs": 11624,
+                "eventId": "songshan-1944-06",
+                "date": "1944-06-04",
+                "toDate": "1944-06-10"
+              },
+              {
+                "atMs": 19574,
+                "eventId": "kmt-11th-group-army-longling-1944-06",
+                "date": "1944-06-10"
+              },
+              {
+                "atMs": 24216,
+                "eventId": "kmt-20th-group-army-tengchong-1944-06",
+                "date": "1944-06-25"
+              },
+              {
+                "atMs": 28817,
+                "eventId": "songshan-1944-06",
+                "date": "1944-09-07"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s4",
+          "eventIds": [
+            "wanding-1945",
+            "mandalay-1945-03"
+          ],
+          "atlasTime": "1945-01-27",
+          "audio": "audio/c13s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四五年一月二十七日，中国远征军攻克中缅边境的畹町，与从印度东进的驻印军在芒友会师。中印公路全线打通，滇西反攻结束，国际援华物资得以重新运入中国。三月二十日，盟军与中国驻印军收复曼德勒，缅甸战局趋于明朗。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wanding-1945",
+                "date": "1945-01-27"
+              },
+              {
+                "atMs": 9388,
+                "eventId": "wanding-1945",
+                "date": "1945-01-27"
+              },
+              {
+                "atMs": 16666,
+                "eventId": "mandalay-1945-03",
+                "date": "1945-03-20"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "title": {
+        "zh": "第十四章 世界反法西斯战争中的中国",
+        "en": "Chapter 14: China in the World Anti-Fascist War"
+      },
+      "music": {
+        "src": "audio/music/aj-14.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c14s1",
+          "eventIds": [
+            "yunnan-indochina-railway-blockade-1940-06",
+            "indochina-entry-1940-09",
+            "indochina-south-entry-1941-07"
+          ],
+          "atlasTime": "1940-06-20",
+          "audio": "audio/c14s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四〇年六月，日本迫使法国封闭滇越铁路，中国又失去一条对外通道。九月二十二日，日军进驻法属印度支那北部。一九四一年七月二十八日，日军又进驻法属印度支那南部，进一步封锁中国西南的出海通道。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yunnan-indochina-railway-blockade-1940-06",
+                "date": "1940-06-20"
+              },
+              {
+                "atMs": 7531,
+                "eventId": "indochina-entry-1940-09",
+                "date": "1940-09-22"
+              },
+              {
+                "atMs": 12338,
+                "eventId": "indochina-south-entry-1941-07",
+                "date": "1941-07-28"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c14s2",
+          "eventIds": [
+            "pearl-harbor-1941-12",
+            "shanghai-concession-1941-12",
+            "china-declares-war-1941-12"
+          ],
+          "atlasTime": "1941-12-07",
+          "audio": "audio/c14s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四一年十二月七日，日本海军袭击美国夏威夷珍珠港，太平洋战争爆发。次日，日军进入上海公共租界，解除英美等国驻军武装，上海孤岛时期结束。十二月九日，国民政府在重庆发布对日本、德国、意大利的宣战布告，并宣布废止中日间一切条约。中国抗战由此更紧密地融入世界反法西斯同盟。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "pearl-harbor-1941-12",
+                "date": "1941-12-07"
+              },
+              {
+                "atMs": 7868,
+                "eventId": "shanghai-concession-1941-12",
+                "date": "1941-12-08"
+              },
+              {
+                "atMs": 16077,
+                "eventId": "china-declares-war-1941-12",
+                "date": "1941-12-09"
+              },
+              {
+                "atMs": 26015,
+                "date": "1941-12-09"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c14s3",
+          "eventIds": [
+            "cairo-conference-1943-11"
+          ],
+          "atlasTime": "1943-11-22",
+          "audio": "audio/c14s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四三年十一月二十二日至二十六日，蒋介石、罗斯福、丘吉尔在埃及开罗举行会议。会议发表的宣言明确宣布，日本窃取于中国的东北、台湾、澎湖列岛等领土必须归还中国。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "cairo-conference-1943-11",
+                "date": "1943-11-22",
+                "toDate": "1943-11-26"
+              },
+              {
+                "atMs": 8588,
+                "date": "1943-11-26"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "title": {
+        "zh": "第十五章 豫湘桂与敌后反攻",
+        "en": "Chapter 15: Operation Ichi-Go and the Counteroffensive"
+      },
+      "music": {
+        "src": "audio/music/aj-15.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c15s1",
+          "eventIds": [
+            "ichigo-offensive-1944-04",
+            "japanese-yuzhong-1944-04",
+            "zhengzhou-fall-1944-04",
+            "xuchang-fall-1944-05",
+            "kmt-15th-army-luoyang-1944-05",
+            "kmt-36th-group-army-yuzhong-1944-05",
+            "luoyang-fall-1944-05"
+          ],
+          "atlasTime": "1944-04-17",
+          "audio": "audio/c15s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四四年四月十七日，日军发动豫湘桂战役，首先在河南发起豫中会战。日军自中牟、邙山头渡过黄河，进攻郑州、许昌方向。四月二十三日，日军占领郑州。五月一日，许昌失守。第15军军长武庭麟率部守卫洛阳十余日，弹尽援绝后突围。五月二十一日，第36集团军总司令李家钰在陕县掩护友军转移时殉国。五月二十五日，洛阳沦陷，豫中会战结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ichigo-offensive-1944-04",
+                "date": "1944-04-17"
+              },
+              {
+                "atMs": 7470,
+                "eventId": "japanese-yuzhong-1944-04",
+                "date": "1944-04-17"
+              },
+              {
+                "atMs": 13634,
+                "eventId": "zhengzhou-fall-1944-04",
+                "date": "1944-04-23"
+              },
+              {
+                "atMs": 17172,
+                "eventId": "xuchang-fall-1944-05",
+                "date": "1944-05-01"
+              },
+              {
+                "atMs": 19893,
+                "eventId": "kmt-15th-army-luoyang-1944-05",
+                "date": "1944-05-09",
+                "toDate": "1944-05-21"
+              },
+              {
+                "atMs": 26765,
+                "eventId": "kmt-36th-group-army-yuzhong-1944-05",
+                "date": "1944-05-21"
+              },
+              {
+                "atMs": 34330,
+                "eventId": "luoyang-fall-1944-05",
+                "date": "1944-05-25"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c15s2",
+          "eventIds": [
+            "japanese-changsha-1944-06",
+            "changsha-fall-1944-06",
+            "hengyang-1944-06",
+            "kmt-10th-army-hengyang-1944-06",
+            "hengyang-fall-1944-08"
+          ],
+          "atlasTime": "1944-06-18",
+          "audio": "audio/c15s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四四年六月十八日，日军进攻长沙，长衡会战开始。中国第4军等部在长沙抵抗后突围，六月十九日长沙沦陷。六月二十二日，日军进攻衡阳，第10军军长方先觉率约一万七千人坚守衡阳。衡阳守军苦战四十七天，伤亡惨重，弹尽援绝。八月八日，衡阳沦陷。此役迟滞了日军南进，是抗战后期著名的城市防御战。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "japanese-changsha-1944-06",
+                "date": "1944-06-18"
+              },
+              {
+                "atMs": 6138,
+                "eventId": "changsha-fall-1944-06",
+                "date": "1944-06-19"
+              },
+              {
+                "atMs": 12602,
+                "eventId": "hengyang-1944-06",
+                "date": "1944-06-22"
+              },
+              {
+                "atMs": 20236,
+                "eventId": "kmt-10th-army-hengyang-1944-06",
+                "date": "1944-06-22"
+              },
+              {
+                "atMs": 26020,
+                "eventId": "hengyang-fall-1944-08",
+                "date": "1944-08-08"
+              },
+              {
+                "atMs": 28918,
+                "date": "1944-08-08"
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c15s3",
+          "eventIds": [
+            "quanzhou-fall-1944-09",
+            "guilin-fall-1944-11",
+            "liuzhou-fall-1944-11",
+            "nanning-fall-1944-11",
+            "dushan-fall-1944-12",
+            "guilin-counteroffensive-1945-05"
+          ],
+          "atlasTime": "1944-09-14",
+          "audio": "audio/c15s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四四年九月十四日，日军攻占广西全州，湘桂门户洞开。十一月十日，桂林沦陷。次日，柳州沦陷。十一月二十四日，南宁失守，日军企图打通大陆交通线。十二月二日，日军攻占贵州独山，震动重庆。十二月四日日军开始撤退，八日独山光复。一九四五年五月，第4战区部队在桂北发起反攻，先后收复柳州、桂林。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "quanzhou-fall-1944-09",
+                "date": "1944-09-14"
+              },
+              {
+                "atMs": 7052,
+                "eventId": "guilin-fall-1944-11",
+                "date": "1944-11-10"
+              },
+              {
+                "atMs": 9978,
+                "eventId": "liuzhou-fall-1944-11",
+                "date": "1944-11-11"
+              },
+              {
+                "atMs": 12510,
+                "eventId": "nanning-fall-1944-11",
+                "date": "1944-11-24"
+              },
+              {
+                "atMs": 18555,
+                "eventId": "dushan-fall-1944-12",
+                "date": "1944-12-02"
+              },
+              {
+                "atMs": 23618,
+                "date": "1944-12-08",
+                "zoom": 7.3,
+                "lng": 107.55,
+                "lat": 25.83
+              },
+              {
+                "atMs": 28369,
+                "eventId": "guilin-counteroffensive-1945-05",
+                "date": "1945-05-01",
+                "toDate": "1945-05-31"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c15s4",
+          "eventIds": [
+            "hanluecun-1943-10",
+            "cheqiao-1944-03",
+            "zhujiang-column-1944-10",
+            "southward-column-1944-11",
+            "hanjiang-column-1945-01",
+            "dongjiang-yuebei-1945-01"
+          ],
+          "atlasTime": "1943-10-24",
+          "audio": "audio/c15s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四三年十月二十四日，八路军第129师第386旅第16团在团长王近山率领下，于山西洪洞韩略村伏击日军战地观战团。此战歼灭少将旅团长以下军官一百二十余人，击毁汽车十三辆。一九四四年三月五日，新四军第一师在江苏淮安车桥地区歼灭日伪军，扩大苏中抗日根据地。十月，珠江纵队在广东中山五桂山成立。十一月，八路军南下支队从延安出发，挺进湘粤。一九四五年一月，韩江纵队在潮汕成立，东江纵队挺进粤北南雄。华南抗日武装在敌后不断发展，与华北、华中敌后战场遥相呼应。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanluecun-1943-10",
+                "date": "1943-10-24"
+              },
+              {
+                "atMs": 13523,
+                "eventId": "hanluecun-1943-10",
+                "date": "1943-10-24"
+              },
+              {
+                "atMs": 20462,
+                "eventId": "cheqiao-1944-03",
+                "date": "1944-03-05"
+              },
+              {
+                "atMs": 29863,
+                "eventId": "zhujiang-column-1944-10",
+                "date": "1944-10-01"
+              },
+              {
+                "atMs": 34394,
+                "eventId": "southward-column-1944-11",
+                "date": "1944-11-09"
+              },
+              {
+                "atMs": 39863,
+                "eventId": "hanjiang-column-1945-01",
+                "date": "1945-01-01"
+              },
+              {
+                "atMs": 46815,
+                "date": "1945-01-15"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c15s5",
+          "eventIds": [
+            "seventh-plenum-1944-05",
+            "seventh-congress-1945-04",
+            "seventh-congress-first-plenum-1945-06"
+          ],
+          "atlasTime": "1944-05-21",
+          "audio": "audio/c15s5-yunjian.m4a",
+          "text": {
+            "zh": "一九四四年五月至一九四五年四月，中共扩大的六届七中全会在延安杨家岭召开，会期长达十一个月。一九四五年四月二十三日，中共七大在延安杨家岭中央大礼堂开幕，出席正式代表五百四十七人，代表全党一百二十一万党员。毛泽东在延安作《论联合政府》政治报告，大会确立毛泽东思想为党的指导思想。六月十一日中共七大闭幕，六月十九日七届一中全会在延安举行，选举毛泽东为中央委员会主席。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "seventh-plenum-1944-05",
+                "date": "1944-05-21",
+                "toDate": "1944-06-20"
+              },
+              {
+                "atMs": 9568,
+                "eventId": "seventh-congress-1945-04",
+                "date": "1945-04-23"
+              },
+              {
+                "atMs": 20824,
+                "eventId": "seventh-congress-1945-04",
+                "date": "1945-04-23",
+                "toDate": "1945-05-23"
+              },
+              {
+                "atMs": 28432,
+                "eventId": "seventh-congress-first-plenum-1945-06",
+                "date": "1945-06-19"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c15s6",
+          "eventIds": [
+            "shaoyang-1945",
+            "xiangxi-1945-04",
+            "wugang-battle-1945-04",
+            "guilin-counteroffensive-1945-05",
+            "new-6th-army-airlift-1945-05"
+          ],
+          "atlasTime": "1945-04-09",
+          "audio": "audio/c15s6-yunjian.m4a",
+          "text": {
+            "zh": "一九四五年四月九日，日军自邵阳进攻湘西，企图破坏芷江空军基地，湘西会战爆发。中国军队依托雪峰山地形顽强抵抗，在芷江外围与日军激战。四月二十七日，日军围攻武冈，中国守军坚守至援军赶到，日军撤退。五月，第4战区部队在桂北发起反攻，先后收复柳州、桂林。五月十一日，新6军近三万人自昆明空运芷江，担任湘西会战总预备队。至六月，中国军队收复失地，湘西会战以日军败退结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shaoyang-1945",
+                "date": "1945-04-09"
+              },
+              {
+                "atMs": 9073,
+                "eventId": "xiangxi-1945-04",
+                "date": "1945-04-09",
+                "toDate": "1945-04-27"
+              },
+              {
+                "atMs": 15630,
+                "eventId": "wugang-battle-1945-04",
+                "date": "1945-04-27"
+              },
+              {
+                "atMs": 23017,
+                "eventId": "guilin-counteroffensive-1945-05",
+                "date": "1945-05-01",
+                "toDate": "1945-05-11"
+              },
+              {
+                "atMs": 29397,
+                "eventId": "new-6th-army-airlift-1945-05",
+                "date": "1945-05-11"
+              },
+              {
+                "atMs": 37232,
+                "eventId": "xiangxi-1945-04",
+                "date": "1945-06-07"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "title": {
+        "zh": "第十六章 受降：十四年抗战胜利",
+        "en": "Chapter 16: Surrender and Victory"
+      },
+      "music": {
+        "src": "audio/music/aj-16.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c16s1",
+          "eventIds": [
+            "hiroshima-1945-08",
+            "nagasaki-1945-08",
+            "soviet-declares-war-1945-08",
+            "antl-august-storm-1945-08"
+          ],
+          "atlasTime": "1945-08-06",
+          "audio": "audio/c16s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四五年八月六日，美军在广岛投下原子弹，造成大量人员伤亡。八月九日，美军又在长崎投下第二颗原子弹。同一天，苏联对日宣战，苏军从东、北、西三个方向进入中国东北和朝鲜北部，进攻关东军。抗联教导旅抽调三百四十余名指战员担任向导和翻译，另派小分队伞降牡丹江、佳木斯等地，配合苏军作战。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hiroshima-1945-08",
+                "date": "1945-08-06"
+              },
+              {
+                "atMs": 7228,
+                "eventId": "nagasaki-1945-08",
+                "date": "1945-08-09"
+              },
+              {
+                "atMs": 12304,
+                "eventId": "soviet-declares-war-1945-08",
+                "date": "1945-08-09"
+              },
+              {
+                "atMs": 22281,
+                "eventId": "antl-august-storm-1945-08",
+                "date": "1945-08-09"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c16s2",
+          "eventIds": [
+            "last-battle-1945-08",
+            "great-counteroffensive-1945-08"
+          ],
+          "atlasTime": "1945-08-09",
+          "audio": "audio/c16s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四五年八月九日，毛泽东在延安发表《对日寇的最后一战》，号召中国人民的一切抗日力量举行全国规模的反攻。八月十日至十一日，朱德以延安总部名义连续发布七道反攻命令。各解放区部队随即展开全面反攻，至九月二日共解放县以上城市一百五十座。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "last-battle-1945-08",
+                "date": "1945-08-09"
+              },
+              {
+                "atMs": 11266,
+                "eventId": "great-counteroffensive-1945-08",
+                "date": "1945-08-10",
+                "toDate": "1945-08-11"
+              },
+              {
+                "atMs": 17874,
+                "date": "1945-09-02"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c16s3",
+          "eventIds": [
+            "japan-surrender-1945-08",
+            "instrument-surrender-1945-09",
+            "china-theater-surrender-1945-09"
+          ],
+          "atlasTime": "1945-08-15",
+          "audio": "audio/c16s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四五年八月十五日，日本天皇裕仁通过广播发布《终战诏书》，宣布接受《波茨坦公告》，日本宣布无条件投降。消息传来，中国各地举行庆祝活动，十四年抗战取得胜利。九月二日，日本政府代表在东京湾美国密苏里号战列舰上签署投降书。九月九日，中国战区受降仪式在南京中央军校大礼堂举行，何应钦代表中国战区接受冈村宁次投降。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "japan-surrender-1945-08",
+                "date": "1945-08-15"
+              },
+              {
+                "atMs": 10918,
+                "date": "1945-08-15"
+              },
+              {
+                "atMs": 17166,
+                "eventId": "instrument-surrender-1945-09",
+                "date": "1945-09-02"
+              },
+              {
+                "atMs": 24381,
+                "eventId": "china-theater-surrender-1945-09",
+                "date": "1945-09-09"
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c16s4",
+          "eventIds": [
+            "shanghai-surrender-1945-09",
+            "guangzhou-surrender-1945-09",
+            "wuhan-surrender-1945-09",
+            "beiping-surrender-1945-10",
+            "taiwan-retrocession-1945-10"
+          ],
+          "atlasTime": "1945-09-11",
+          "audio": "audio/c16s4-yunjian.m4a",
+          "text": {
+            "zh": "九月十一日，中国军队在上海接受日军投降。九月十六日，广州受降仪式在中山纪念堂举行。九月十八日，武汉受降仪式在汉口举行。十月十日，北平受降仪式举行。十月二十五日，中国战区台湾省受降仪式在台北举行，台湾及澎湖列岛回归中国。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shanghai-surrender-1945-09",
+                "date": "1945-09-11"
+              },
+              {
+                "atMs": 4588,
+                "eventId": "guangzhou-surrender-1945-09",
+                "date": "1945-09-16"
+              },
+              {
+                "atMs": 9937,
+                "eventId": "wuhan-surrender-1945-09",
+                "date": "1945-09-18"
+              },
+              {
+                "atMs": 14784,
+                "eventId": "beiping-surrender-1945-10",
+                "date": "1945-10-10"
+              },
+              {
+                "atMs": 18446,
+                "eventId": "taiwan-retrocession-1945-10",
+                "date": "1945-10-25"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c16s5",
+          "eventIds": [
+            "mao-chongqing-talks-1945-08"
+          ],
+          "atlasTime": "1945-08-28",
+          "audio": "audio/c16s5-yunjian.m4a",
+          "text": {
+            "zh": "抗战胜利后，蒋介石三次电邀毛泽东赴重庆谈判。一九四五年八月二十八日，毛泽东、周恩来、王若飞飞抵重庆，谈判持续四十三天。中共提出避免内战、实现民主团结的方针，在解放区政权和军队问题上作出一定让步。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "date": "1945-08-23"
+              },
+              {
+                "atMs": 5694,
+                "eventId": "mao-chongqing-talks-1945-08",
+                "date": "1945-08-28",
+                "zoom": 7.2,
+                "lng": 106.55,
+                "lat": 29.56
+              },
+              {
+                "atMs": 14087,
+                "date": "1945-09-15"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c16s6",
+          "eventIds": [
+            "double-tenth-agreement-1945-10",
+            "mao-returns-yanan-1945-10"
+          ],
+          "atlasTime": "1945-10-10",
+          "audio": "audio/c16s6-yunjian.m4a",
+          "text": {
+            "zh": "一九四五年十月十日，经过四十三天谈判，国共双方代表在重庆签署《政府与中共代表会谈纪要》，通称《双十协定》。纪要确定建国基本方针，确认避免内战、实现政治民主化等原则。十月十一日，毛泽东返回延安，周恩来、王若飞留渝继续谈判。从一九三一年九一八事变到一九四五年日本投降，十四年抗战，中国军民伤亡三千五百万人以上，终于赢得近代以来反抗外敌入侵的第一次完全胜利。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "double-tenth-agreement-1945-10",
+                "date": "1945-10-10"
+              },
+              {
+                "atMs": 11517,
+                "date": "1945-10-10"
+              },
+              {
+                "atMs": 18690,
+                "eventId": "mao-returns-yanan-1945-10",
+                "date": "1945-10-11"
+              },
+              {
+                "atMs": 25020,
+                "date": "1945-12-27"
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}

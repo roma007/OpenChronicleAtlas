@@ -9,6 +9,7 @@ export default tseslint.config(
       '**/build/**',
       '**/.expo/**',
       '**/.vercel/**',
+      '**/.venv-tts/**',
       'data/**',
       'docs/**',
       'apps/mobile/src/generated/**',
