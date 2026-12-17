@@ -217,8 +217,9 @@ function applyEventMarkerState(
   entitiesById: AtlasDataset['entitiesById'],
   locale: Locale,
   t: (key: MessageKey, params?: Record<string, string | number>) => string,
+  preferOngoing: boolean,
 ): void {
-  const event = latestEventAt(entry.events, time);
+  const event = latestEventAt(entry.events, time, { preferOngoing });
   if (!event) {
     entry.displayedId = null;
     entry.element.classList.remove('atlas-marker--active', 'atlas-marker--labeled');
@@ -1630,10 +1631,12 @@ export function MapCanvas() {
       event.entityIds.some((entityId) => activeEntityIds.has(entityId)),
     );
     const clusters = clusterEvents(filteredEvents, zoom);
-    // 讲解中「当前事件」取本段焦点里日期最新的一条，而不是全图最新的一条
+    // 讲解中「当前事件」取本段焦点里日期最新的一条，而不是全图最新的一条；
+    // 文字模式下同日多事件优先仍在持续的长程事件（如过草地），避免被同日单日事件盖住。
+    const preferOngoing = !storyFocus;
     const activeEventId = storyFocus
       ? latestEventAt(storyFocus.events, currentTime)?.id
-      : latestEventAt(filteredEvents, currentTime)?.id;
+      : latestEventAt(filteredEvents, currentTime, { preferOngoing: true })?.id;
 
     // 低缩放按网格聚合为一个圆点；高缩放按精确坐标拆分，让不同地点各有自己的点。
     // 每个圆点只显示当前时间最新的事件，旧事件被同点的新事件覆盖后隐藏。
@@ -1726,7 +1729,10 @@ export function MapCanvas() {
       element.addEventListener('click', (clickEvent) => {
         clickEvent.stopPropagation();
         const state = useAtlasStore.getState();
-        const event = latestEventAt(group.events, state.currentTime);
+        const preferOngoingOnClick = state.focusEventIds.size === 0;
+        const event = latestEventAt(group.events, state.currentTime, {
+          preferOngoing: preferOngoingOnClick,
+        });
         if (!event) return;
         state.pause();
         state.selectEvent(event.id);
@@ -1763,6 +1769,7 @@ export function MapCanvas() {
         dataset.entitiesById,
         locale,
         t,
+        preferOngoing,
       );
       map.add(marker);
       markerEntriesRef.current.set(group.key, entry);
@@ -1778,10 +1785,13 @@ export function MapCanvas() {
     const activeEvents = applyEventFilters(dataset.events, filters).filter((event) =>
       event.entityIds.some((entityId) => activeEntityIds.has(entityId)),
     );
-    const latest = latestEventAt(activeEvents, currentTime);
     const storyFocus = focusEventIds.size > 0
       ? storyFocusContext(dataset, focusEventIds)
       : null;
+    const preferOngoing = !storyFocus;
+    const latest = latestEventAt(activeEvents, currentTime, {
+      preferOngoing: !storyFocus,
+    });
     const focusEntityIds = storyFocus
       ? storyFocus.entityIds
       : new Set(latest?.entityIds ?? []);
@@ -1990,6 +2000,7 @@ export function MapCanvas() {
         dataset.entitiesById,
         locale,
         t,
+        preferOngoing,
       );
       const displayed = entry.displayedId
         ? dataset.eventsById.get(entry.displayedId)
@@ -2225,7 +2236,9 @@ export function MapCanvas() {
       const activeEvents = applyEventFilters(dataset.events, state.filters).filter((event) =>
         event.entityIds.some((entityId) => state.activeEntityIds.has(entityId)),
       );
-      const latest = latestEventAt(activeEvents, state.currentTime);
+      const latest = latestEventAt(activeEvents, state.currentTime, {
+        preferOngoing: state.focusEventIds.size === 0,
+      });
       if (!latest) {
         layer.clear();
         return;
@@ -2264,7 +2277,9 @@ export function MapCanvas() {
     const activeEvents = applyEventFilters(dataset.events, filters).filter((event) =>
       event.entityIds.some((entityId) => activeEntityIds.has(entityId)),
     );
-    const latest = latestEventAt(activeEvents, currentTime);
+    const latest = latestEventAt(activeEvents, currentTime, {
+      preferOngoing: focusEventIds.size === 0,
+    });
     if (!latest) {
       lastBubbleRef.current = null;
       setBubbleEvent(null);
@@ -2281,7 +2296,7 @@ export function MapCanvas() {
 
     lastBubbleRef.current = { id: latest.id, at: now };
     setBubbleEvent(latest.id);
-  }, [currentTime, scrubbing, dataset, activeEntityIds, filters, ready]);
+  }, [currentTime, scrubbing, dataset, activeEntityIds, filters, focusEventIds, ready]);
 
   // 选中事件后定位（深链带 view 时优先恢复视野）
   useEffect(() => {
