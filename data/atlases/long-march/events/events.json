@@ -15178,11 +15178,83 @@
     "importance": 3
   },
   {
+    "id": "caodi-right-vanguard-1935-08",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "右路军右翼先头部队从毛儿盖进入草地",
+      "en": "The Right Route Army’s Right-Wing Advance Guard Enters the Grasslands from Maoergai"
+    },
+    "aliases": [
+      {
+        "zh": "红三十军先头部队过草地",
+        "en": "The 30th Army’s Advance Guard Enters the Grasslands"
+      },
+      {
+        "zh": "右翼先头部队出发",
+        "en": "Right-Wing Advance Guard Sets Out"
+      }
+    ],
+    "date": "1935-08-18",
+    "location": {
+      "lng": 103.06,
+      "lat": 32.615,
+      "place": {
+        "zh": "四川松潘毛儿盖地区草地入口（示意）",
+        "en": "Maoergai area, Songpan, Sichuan (schematic grassland entry)"
+      }
+    },
+    "entityIds": [
+      "red-4-army"
+    ],
+    "category": "行军",
+    "summary": {
+      "zh": "右路军右翼先头部队红三十军三个团由叶剑英、程世才率领，自毛儿盖地区进入草地。",
+      "en": "The Right Route Army’s right-wing advance guard, three regiments of the 30th Army under Ye Jianying and Cheng Shicai, entered the grasslands from the Maoergai area."
+    },
+    "description": {
+      "zh": "1935 年 8 月 18 日，右路军右翼先头部队红三十军（第二六四、第二六五团等三个团）在前敌总指挥部参谋长叶剑英、红三十军代军长程世才率领下，从毛儿盖地区出发进入草地，向年朵坝方向前进。随后红一军左翼先头部队于 8 月 21 日从毛儿盖进入草地，中央机关和右路军其他机关、学校、部队于 8 月 22 日后相继出发。右路军右翼与左翼平行北进，至 8 月下旬先后到达班佑、巴西地区。本坐标为毛儿盖附近草地入口示意点，入草地具体起点与路线待进一步落位。",
+      "en": "On 18 August 1935 the Right Route Army’s right-wing advance guard — three regiments of the 30th Army, including the 264th and 265th Regiments — under Ye Jianying, chief of staff of the Frontline Command, and Cheng Shicai, acting commander of the 30th Army, set out from the Maoergai area into the grasslands toward Nianduoba. The left-wing advance guard of the First Army entered the grasslands from Maoergai on 21 August, and from 22 August the central organs and other Right Route Army organs, schools, and units followed in succession. The right and left wings advanced north in parallel and reached the Banyou and Baxi area in late August. The coordinate is a schematic grassland-entry point near Maoergai; the exact starting point and route await further placement."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "第十七章 过草地",
+        "author": "人民网·中国共产党新闻网",
+        "url": "http://dangshi.people.com.cn/n1/2016/0826/c406330-28669055.html",
+        "note": "8 月 18 日右翼先头部队红 30 军三个团在叶剑英、程世才率领下进入草地；21 日红 1 军左翼先头部队红 2 师以红 4 团为前卫进入草地；22 日后中央机关和右路军其他机关、学校、部队相继出发"
+      },
+      {
+        "title": "“草地密电”辩析之北进途中的张国焘迭生枝节",
+        "author": "双石、胡勇",
+        "year": 2021,
+        "url": "https://www.hswh.org.cn/wzzx/llyd/ls/2021-12-14/72819.html",
+        "note": "8 月 18 日叶剑英、程世才率红三十军二六四、二六五团从卡龙村出发进入草地；8 月 21 日红一军团四团自毛尔盖索花村出发；8 月 22 日毛泽东、张闻天、博古等随右翼跟进，23 日军委纵队随左翼跟进"
+      },
+      {
+        "title": "万水千山只等闲之过草地——长征中的军事地理解读之八",
+        "author": "新华社",
+        "year": 2026,
+        "url": "https://www.news.cn/20261008/9a5d1d00899e49abade1cca01d1d7c97/c.html",
+        "note": "8 月 18 日右路军先头部队 3 个团从毛儿盖出发；22 日中共中央领导人与前敌总指挥部随红 30 军、红 4 军北进；23 日红 1 军主力北上"
+      }
+    ],
+    "relatedIds": [
+      "caodi-start-1935-08",
+      "caodi-1935-08",
+      "maoergai-1935-08",
+      "maoergai-supply-1935-07"
+    ],
+    "importance": 2,
+    "extensions": {
+      "locationPrecision": "approx"
+    }
+  },
+  {
     "id": "caodi-start-1935-08",
     "atlasId": "long-march",
     "name": {
-      "zh": "右路军先头部队从毛儿盖出发过草地",
-      "en": "The Right Route Army’s Advance Guard Sets Out Across the Grasslands"
+      "zh": "右路军左翼先头部队从毛儿盖出发过草地",
+      "en": "The Right Route Army’s Left-Wing Advance Guard Sets Out from Maoergai Across the Grasslands"
     },
     "aliases": [
       {
@@ -15209,12 +15281,12 @@
     ],
     "category": "行军",
     "summary": {
-      "zh": "红四团与红四方面军第二九四团组成的右路军先头部队自毛儿盖出发，8 月 26 日到达班佑，为主力走出北上的路线。",
-      "en": "The Right Route Army’s advance guard, the 4th Regiment with the Fourth Front Army’s 294th Regiment, left Maoergai on 21 August and reached Banyou on 26 August, opening the route north for the main force."
+      "zh": "红一军第二师以红四团为前卫（红四方面军第二九四团已编入红四团第二营），8 月 21 日自毛儿盖出发，8 月 26 日到达班佑，为主力走出北上的路线。",
+      "en": "The First Army’s 2nd Division, with the 4th Regiment as its vanguard — the Fourth Front Army’s 294th Regiment had been incorporated into the 4th Regiment as its 2nd Battalion — left Maoergai on 21 August and reached Banyou on 26 August, opening the route north for the main force."
     },
     "description": {
-      "zh": "1935 年 8 月 17 日清早，红四团正在开干部会，团长黄开湘接到毛泽东打来的电话：“党中央、中革军委决定红四团为先锋团，你们要在茫茫的草地上为全军走出条北上的路线来。”8 月 21 日，由红一方面军第四团和红四方面军第二九四团组成的右路军先头部队从毛儿盖出发，向班佑开进，在草地中摸索前进六天，8 月 26 日到达班佑。随后右路军第三十军于 8 月 29 日发起包座战斗，至 31 日全歼堵击的胡宗南部第四十九师，打开进军甘南的门户。主力部队穿过草地用了七天七夜，8 月底右路军全部到达班佑、巴西、阿西地区。草地行军是长征中减员最严重的一段，聂荣臻后来回忆，一军团掉队、落伍与牺牲的在四百以上。本坐标为毛儿盖以北草地入口示意点，出发地与行军路线待进一步落位。",
-      "en": "Early on 17 August 1935, while the 4th Regiment was holding a cadre meeting, its commander Huang Kaixiang took a telephone call from Mao Zedong: “The Central Committee and the Military Commission have decided that the 4th Regiment shall be the vanguard; you must find a route north for the whole army across those vast grasslands.” On 21 August the Right Route Army’s advance guard — the First Front Army’s 4th Regiment and the Fourth Front Army’s 294th Regiment — set out from Maoergai for Banyou, feeling its way across the grassland for six days and reaching Banyou on 26 August. The 30th Army of the Right Route Army then attacked at Baozuo on 29 August, and by 31 August had wiped out the blocking 49th Division of Hu Zongnan’s army, opening the gate to southern Gansu. The main force took seven days and nights to cross the grassland, and by the end of August the whole Right Route Army had reached Banyou, Baxi, and Axi. The grassland march cost more lives than any other stage of the Long March; Nie Rongzhen later recalled that the First Army Corps alone had over 400 missing, straggling, or dead. The coordinate is a schematic point at the northern edge of Maoergai where the grassland begins; the exact starting point and route remain to be fixed."
+      "zh": "1935 年 8 月 17 日清早，红四团正在开干部会，团长黄开湘接到毛泽东打来的电话：“党中央、中革军委决定红四团为先锋团，你们要在茫茫的草地上为全军走出条北上的路线来。”8 月 21 日，红一军第二师以红四团为前卫，从毛儿盖（索花村）出发；原红四方面军第二九四团已在过草地前编入红四团为第二营。右路军左翼先头部队向班佑开进，在草地中摸索前进六天，8 月 26 日到达班佑。随后右路军第三十军于 8 月 29 日发起包座战斗，至 31 日全歼堵击的胡宗南部第四十九师，打开进军甘南的门户。主力部队穿过草地用了七天七夜，8 月底右路军全部到达班佑、巴西、阿西地区。草地行军是长征中减员最严重的一段，聂荣臻后来回忆，一军团掉队、落伍与牺牲的在四百以上。本坐标为毛儿盖以北草地入口示意点，出发地与行军路线待进一步落位。",
+      "en": "Early on 17 August 1935, while the 4th Regiment was holding a cadre meeting, its commander Huang Kaixiang took a telephone call from Mao Zedong: “The Central Committee and the Military Commission have decided that the 4th Regiment shall be the vanguard; you must find a route north for the whole army across those vast grasslands.” On 21 August the First Army’s 2nd Division, with the 4th Regiment as its vanguard, set out from Maoergai (Suohua village); the Fourth Front Army’s 294th Regiment had already been incorporated into the 4th Regiment as its 2nd Battalion before the crossing. The Right Route Army’s left-wing advance guard advanced toward Banyou, feeling its way across the grassland for six days and reaching Banyou on 26 August. The 30th Army of the Right Route Army then attacked at Baozuo on 29 August, and by 31 August had wiped out the blocking 49th Division of Hu Zongnan’s army, opening the gate to southern Gansu. The main force took seven days and nights to cross the grassland, and by the end of August the whole Right Route Army had reached Banyou, Baxi, and Axi. The grassland march cost more lives than any other stage of the Long March; Nie Rongzhen later recalled that the First Army Corps alone had over 400 missing, straggling, or dead. The coordinate is a schematic point at the northern edge of Maoergai where the grassland begins; the exact starting point and route remain to be fixed."
     },
     "images": [],
     "sources": [
@@ -15231,9 +15303,22 @@
         "year": 2006,
         "note": "用于核对 7 月 10 日红一、四方面军先头部队到达毛儿盖并缴械守敌一个营、8 月 1 日放弃松潘战役改以攻占阿坝以北夏河流域为战役目的、8 月 3 日制定《夏洮战役计划》、8 月 21 日右路军先头部队自毛儿盖出发与 8 月 26 日到班佑",
         "url": "http://jczs.news.sina.com.cn/2006-06-06/1021375314.html"
+      },
+      {
+        "title": "《毛主席指示我们过草地》（《星火燎原》第 3 集）",
+        "author": "杨成武",
+        "year": 1959,
+        "note": "作者时任红一军团第二师四团政委：8 月 21 日清晨率红四团向草地进军，原红四方面军二九四团已编为红四团第二营，经六天于 26 日到达班佑"
+      },
+      {
+        "title": "第十七章 过草地",
+        "author": "人民网·中国共产党新闻网",
+        "url": "http://dangshi.people.com.cn/n1/2016/0826/c406330-28669055.html",
+        "note": "8 月 21 日红 1 军左翼先头部队红 2 师以红 4 团为前卫进入草地；8 月 22 日后中央机关和右路军其他机关、学校、部队相继出发"
       }
     ],
     "relatedIds": [
+      "caodi-right-vanguard-1935-08",
       "caodi-1935-08",
       "baozuo-1935-08",
       "maoergai-1935-08",
@@ -15324,9 +15409,13 @@
       {
         "zh": "松潘草地行军",
         "en": "Songpan Grassland March"
+      },
+      {
+        "zh": "党中央过草地",
+        "en": "The Central Leadership Crosses the Grasslands"
       }
     ],
-    "date": "1935-08-21",
+    "date": "1935-08-22",
     "location": {
       "lng": 102.96,
       "lat": 33.58,
@@ -15340,12 +15429,12 @@
     ],
     "category": "行军",
     "summary": {
-      "zh": "红军穿越茫茫草地，付出巨大牺牲。",
-      "en": "The Red Army crosses the vast grasslands at great cost."
+      "zh": "1935 年 8 月 22 日起，党中央率中央机关随右路军穿越松潘草地，付出巨大牺牲。",
+      "en": "From 22 August 1935 the central leadership and central organs crossed the Songpan grasslands with the Right Route Army at great cost."
     },
     "description": {
-      "zh": "1935 年 8 月下旬，红军从毛儿盖出发穿越松潘草地，恶劣的自然环境造成大量非战斗减员。",
-      "en": "In late August 1935, the Red Army set out from Maoergai and crossed the Songpan grasslands. The harsh environment caused heavy non-combat losses."
+      "zh": "1935 年 8 月 22 日起，中央机关和右路军其他机关、学校、部队相继从毛儿盖出发，随右路军北进；8 月 27 日前后到达班佑、巴西、阿西地区。恶劣的自然环境造成大量非战斗减员。",
+      "en": "From 22 August 1935 the central organs and other Right Route Army organs, schools, and units set out from Maoergai in succession and advanced north with the Right Route Army, reaching the Banyou, Baxi, and Axi area around 27 August. The harsh environment caused heavy non-combat losses."
     },
     "images": [],
     "sources": [
@@ -15353,7 +15442,7 @@
         "title": "《中国共产党历史》第一卷",
         "author": "中共中央党史研究室",
         "year": 2011,
-        "note": "事件日期与地点为初稿，待逐条校订"
+        "note": "用于核对右路军北上方针与过草地的战略部署"
       },
       {
         "title": "《红军长征史》",
@@ -15365,10 +15454,30 @@
         "title": "《红军长征·文献》",
         "author": "中国人民解放军历史资料丛书编审委员会",
         "year": 1995,
-        "note": "用于核对「过草地」的行军日期、渡口/山口与路线走向"
+        "note": "用于核对右路军 8 月 21 日晚行动电报、8 月 22 日聂荣臻致林彪电及中央机关出发日期"
+      },
+      {
+        "title": "第十七章 过草地",
+        "author": "人民网·中国共产党新闻网",
+        "url": "http://dangshi.people.com.cn/n1/2016/0826/c406330-28669055.html",
+        "note": "8 月 21 日红 1 军左翼先头部队以红 4 团为前卫进入草地；22 日后中央机关和右路军其他机关、学校、部队相继出发"
+      },
+      {
+        "title": "“草地密电”辩析之北进途中的张国焘迭生枝节",
+        "author": "双石、胡勇",
+        "year": 2021,
+        "url": "https://www.hswh.org.cn/wzzx/llyd/ls/2021-12-14/72819.html",
+        "note": "引《毛泽东年谱》《红军长征·文献》：8 月 22 日毛泽东、张闻天、博古等随右翼跟进；23 日军委纵队随左翼跟进"
+      },
+      {
+        "title": "《回忆红四方面军长征之打开北上的通道》",
+        "author": "徐向前",
+        "url": "http://www.hajnd.org.cn/Item/1073.aspx",
+        "note": "“从 8 月 22 日起，我们率右路军进入若尔盖大草原的边缘地带”"
       }
     ],
     "relatedIds": [
+      "caodi-right-vanguard-1935-08",
       "maoergai-1935-08",
       "baxi-meeting-1935-09",
       "ejie-meeting-1935-09",
