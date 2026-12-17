@@ -31,7 +31,7 @@ export const ch14 = {
       atlasTime: "1935-03-31",
       lines: [
         { t: "三月三十一日，陈潭秋、谭震林突围到永定。", event: "chen-tanqiu-minxi-1935-03" },
-        { t: "四月一日，各路余部在油山会师。", event: "youshan-linkup-1935-04" },
+        { t: "四月一日，项英、陈毅等突围队伍在油山与当地游击队会合。", event: "youshan-linkup-1935-04" },
         { t: "四月十二日，赤寨会议成立闽西南军政委员会。", event: "chizhai-meeting-1935-04" },
         { t: "十五日，长岭会议确定分散游击。", event: "changling-meeting-1935-04", date: "1935-04-15" },
         { t: "从大部队作战，转到山里打游击。", date: "1935-04-15", bind: ["changling-meeting-1935-04"], zoom: 6.8, lng: 114.5, lat: 25.2 },
