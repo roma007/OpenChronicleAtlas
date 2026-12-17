@@ -52,6 +52,28 @@ describe('timeline events', () => {
     expect(latestEventAt(events, parseDateString('1935-03-01'))?.id).toBe('c');
   });
 
+  it('同日多事件默认保持顺序，preferOngoing 优先仍在持续的长程事件', () => {
+    const sameDay = [
+      makeEvent('first', '1935-08-21'),
+      makeEvent('grassland', '1935-08-21', '1935-08-27'),
+      makeEvent('other', '1935-08-21'),
+    ];
+    expect(latestEventAt(sameDay, parseDateString('1935-08-21'))?.id).toBe('first');
+    expect(
+      latestEventAt(sameDay, parseDateString('1935-08-21'), { preferOngoing: true })?.id,
+    ).toBe('grassland');
+    expect(
+      latestEventAt(sameDay, parseDateString('1935-08-25'), { preferOngoing: true })?.id,
+    ).toBe('grassland');
+    expect(
+      latestEventAt(
+        [...sameDay, makeEvent('later', '1935-08-29')],
+        parseDateString('1935-08-29'),
+        { preferOngoing: true },
+      )?.id,
+    ).toBe('later');
+  });
+
   it('isEventActive 覆盖持续事件区间', () => {
     expect(isEventActive(events[1]!, parseDateString('1935-01-14'))).toBe(false);
     expect(isEventActive(events[1]!, parseDateString('1935-01-15'))).toBe(true);

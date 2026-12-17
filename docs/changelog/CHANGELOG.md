@@ -1,3 +1,16 @@
+## 2026-12-17 · 文字模式同日多事件跟随修复（过草地）
+
+### Fixed
+- `packages/shared/src/timeline/events.ts` 的 `latestEventAt` 新增可选 `preferOngoing`：同一开始日有多个事件时，优先结束更晚的持续事件；**默认行为不变**。
+- 文字模式（时间轴 / 地图事件圆点 / 顶部气泡 / 流光 / `跟随当前路线`）启用 `preferOngoing`：1935-08-21 起会选中「过草地」（`caodi-1935-08`，8/21—8/27），不再被同日单日事件盖住；开启「跟随当前路线」会沿「毛儿盖—班佑—巴西—包座（过草地）」前进。
+  - 默认全图层：不再停留在红二十五军「四坡村战斗」。
+  - 仅中央红军：不再停在「右路军先头部队从毛儿盖出发过草地」。
+- 语音模式不受影响：`MapCanvas` 在 `focusEventIds`（讲解焦点）存在时继续调用无选项的 `latestEventAt`，`StoryPanel` 的 `camera.cues` 与 `c8s3`（`caodi-start-1935-08` + `caodi-1935-08`）不变；未改故事 JSON、音频、时间戳或数据，因此不会漏讲「过草地」。
+- 测试：`packages/shared/src/__tests__/timeline-events.test.ts` 新增同日多事件用例（默认顺序 vs `preferOngoing` 选持续事件）。
+
+### Docs
+- `docs/conversations/2026-12-17-文字模式跟随过草地修复.md`
+
 ## 2026-12-17 · 第二轮八角色独立复审与修复（路线拆段 / 事件标签 / c14 重排 / 遮罩 / 重录）
 
 ### Changed

@@ -122,7 +122,7 @@ export function Timeline({ tabs }: { tabs?: ReactNode }) {
     const activeEvents = dataset.events.filter((event) =>
       event.entityIds.some((id) => activeEntityIds.has(id)),
     );
-    return latestEventAt(activeEvents, currentTime);
+    return latestEventAt(activeEvents, currentTime, { preferOngoing: true });
   }, [dataset, activeEntityIds, currentTime]);
 
   const bubbleEvent = bubbleEventId ? dataset?.eventsById.get(bubbleEventId) : undefined;
