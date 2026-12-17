@@ -366,6 +366,386 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.15,
+            29.4
+          ],
+          [
+            110.6,
+            29.1
+          ],
+          [
+            111.2,
+            29
+          ],
+          [
+            111.5,
+            28.98
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1934-12-15",
+        "endDate": "1934-12-30",
+        "order": 14,
+        "segmentType": "advance",
+        "name": {
+          "zh": "常德牵制（红六军团）",
+          "en": "常德牵制（红六军团）"
+        },
+        "description": {
+          "zh": "1934 年 12 月红六军团协同红二军团出击常德、桃源，牵制湘军。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红六军团 常德牵制",
+          "en": "红六军团 常德牵制"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.56,
+            27.99
+          ],
+          [
+            109.2,
+            28.5
+          ],
+          [
+            109.84987,
+            28.99968
+          ],
+          [
+            109.828,
+            29.204
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1934-10-24",
+        "endDate": "1934-11-16",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "木黄—南腰界—永顺—龙家寨（会师后东进）",
+          "en": "木黄—南腰界—永顺—龙家寨（会师后东进）"
+        },
+        "description": {
+          "zh": "1934 年 10 月 24 日木黄会师后，红二、六军团由南腰界东进湘西，11 月 16 日龙家寨十万坪大捷。路线为示意。",
+          "en": "1934 年 10 月 24 日木黄会师后，红二、六军团由南腰界东进湘西，11 月 16 日龙家寨十万坪大捷。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红六军团 湘西进军",
+          "en": "红六军团 湘西进军"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.1525,
+            29.40083
+          ],
+          [
+            109.98469,
+            29.48642
+          ],
+          [
+            110.03023,
+            29.45328
+          ],
+          [
+            110.056,
+            29.309
+          ],
+          [
+            110.1525,
+            29.40083
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1935-04-12",
+        "endDate": "1935-04-16",
+        "order": 9,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "陈家河—桃子溪—桑植（红六军团）",
+          "en": "陈家河—桃子溪—桑植（红六军团）"
+        },
+        "description": {
+          "zh": "1935 年 4 月 12—16 日红二、六军团转战陈家河、桃子溪，收复桑植县城。路线为示意。",
+          "en": "1935 年 4 月 12—16 日红二、六军团转战陈家河、桃子溪，收复桑植县城。路线为示意。"
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红六军团 陈家河—桃子溪",
+          "en": "红六军团 陈家河—桃子溪"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.27604,
+            29.67758
+          ],
+          [
+            109.4932,
+            29.73377
+          ],
+          [
+            109.56072,
+            29.6968
+          ],
+          [
+            109.4932,
+            29.73377
+          ],
+          [
+            109.27604,
+            29.67758
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1935-06-02",
+        "endDate": "1935-06-14",
+        "order": 10,
+        "segmentType": "advance",
+        "name": {
+          "zh": "沙道沟—高罗—忠堡（红六军团）",
+          "en": "沙道沟—高罗—忠堡（红六军团）"
+        },
+        "description": {
+          "zh": "1935 年 6 月 2—14 日红二、六军团进至沙道沟、高罗，忠堡围歼第四十一师。路线为示意。",
+          "en": "1935 年 6 月 2—14 日红二、六军团进至沙道沟、高罗，忠堡围歼第四十一师。路线为示意。"
+        },
+        "extensions": {
+          "precision": "campaign"
+        },
+        "label": {
+          "zh": "红六军团 忠堡",
+          "en": "红六军团 忠堡"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.408,
+            29.66
+          ],
+          [
+            109.4788,
+            29.676
+          ],
+          [
+            109.56072,
+            29.6968
+          ],
+          [
+            109.4788,
+            29.676
+          ],
+          [
+            109.408,
+            29.66
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1935-08-02",
+        "endDate": "1935-08-03",
+        "order": 11,
+        "segmentType": "advance",
+        "name": {
+          "zh": "沙道沟—板栗园（红六军团）",
+          "en": "沙道沟—板栗园（红六军团）"
+        },
+        "description": {
+          "zh": "1935 年 8 月 2—3 日红二、六军团在宣恩板栗园歼灭第八十五师。路线为示意。",
+          "en": "1935 年 8 月 2—3 日红二、六军团在宣恩板栗园歼灭第八十五师。路线为示意。"
+        },
+        "extensions": {
+          "precision": "campaign"
+        },
+        "label": {
+          "zh": "红六军团 板栗园",
+          "en": "红六军团 板栗园"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.27604,
+            29.67758
+          ],
+          [
+            109.44194,
+            29.45611
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1935-06-14",
+        "endDate": "1935-06-18",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "忠堡—龙山县城（红六军团回师）",
+          "en": "忠堡—龙山县城（红六军团回师）"
+        },
+        "description": {
+          "zh": "1935 年 6 月 14 日忠堡战斗后回师湘西，18 日进抵龙山县城周围。路线为示意。",
+          "en": "1935 年 6 月 14 日忠堡战斗后回师湘西，18 日进抵龙山县城周围。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红六军团 回师龙山",
+          "en": "红六军团 回师龙山"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.408,
+            29.66
+          ],
+          [
+            109.59572,
+            29.41549
+          ],
+          [
+            109.44194,
+            29.45611
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1935-08-03",
+        "endDate": "1935-08-06",
+        "order": 13,
+        "segmentType": "advance",
+        "name": {
+          "zh": "板栗园—茨岩塘（红六军团回师根据地）",
+          "en": "板栗园—茨岩塘（红六军团回师根据地）"
+        },
+        "description": {
+          "zh": "1935 年 8 月 3 日板栗园战斗后，红二、六军团返回龙山、茨岩塘一带休整。路线为示意。",
+          "en": "1935 年 8 月 3 日板栗园战斗后，红二、六军团返回龙山、茨岩塘一带休整。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红六军团 回师根据地",
+          "en": "红六军团 回师根据地"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.4,
+            29.47
+          ],
+          [
+            109.44,
+            29.49
+          ],
+          [
+            109.48,
+            29.46
+          ],
+          [
+            109.45,
+            29.43
+          ],
+          [
+            109.41,
+            29.44
+          ],
+          [
+            109.4,
+            29.47
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1935-06-18",
+        "endDate": "1935-07-27",
+        "order": 16,
+        "segmentType": "defense",
+        "name": {
+          "zh": "围攻龙山县城（红六军团）",
+          "en": "围攻龙山县城（红六军团）"
+        },
+        "description": {
+          "zh": "红六军团协同围攻龙山县城，牵制湘军。路线为示意。",
+          "en": "红六军团协同围攻龙山县城，牵制湘军。路线为示意。"
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红六军团 围攻龙山",
+          "en": "红六军团 围攻龙山"
+        }
+      }
     }
   ]
 }

@@ -1419,7 +1419,8 @@
     ],
     "relatedIds": [
       "shicheng-blocking-1934-09",
-      "kmt-capture-central-soviet-1934-11"
+      "kmt-capture-central-soviet-1934-11",
+      "kmt-xingguo-1934-08"
     ],
     "importance": 2,
     "extensions": {
@@ -1489,7 +1490,8 @@
     "relatedIds": [
       "songmaoling-battle-1934-09",
       "xingguo-defense-1934-08",
-      "kmt-capture-central-soviet-1934-11"
+      "kmt-capture-central-soviet-1934-11",
+      "kmt-wenfang-1934-09"
     ],
     "importance": 3,
     "extensions": {
@@ -1707,7 +1709,8 @@
     "relatedIds": [
       "wenfang-battle-1934-09",
       "shicheng-blocking-1934-09",
-      "kmt-capture-central-soviet-1934-11"
+      "kmt-capture-central-soviet-1934-11",
+      "kmt-songmaoling-1934-09"
     ],
     "importance": 3,
     "extensions": {
@@ -1777,7 +1780,8 @@
     "relatedIds": [
       "xingguo-defense-1934-08",
       "songmaoling-battle-1934-09",
-      "kmt-capture-central-soviet-1934-11"
+      "kmt-capture-central-soviet-1934-11",
+      "kmt-xingguo-1934-08"
     ],
     "importance": 2,
     "extensions": {
@@ -2422,7 +2426,8 @@
       }
     },
     "entityIds": [
-      "red-2-army"
+      "red-2-army",
+      "red-6-army"
     ],
     "category": "战役",
     "summary": {
@@ -4196,7 +4201,9 @@
         "note": "通道会议背景、毛泽东转兵贵州主张与会后西进部署"
       }
     ],
-    "relatedIds": []
+    "relatedIds": [
+      "kmt-xiangxi-pocket-1934-12"
+    ]
   },
   {
     "id": "liping-1934-12",
@@ -5009,7 +5016,8 @@
     "relatedIds": [
       "red34-rearguard-1934-11",
       "xiangjiang-1934-11",
-      "xinxu-defense-1934-11"
+      "xinxu-defense-1934-11",
+      "chen-shuxiang-captured-1934-12"
     ],
     "importance": 1,
     "extensions": {
@@ -7432,7 +7440,8 @@
       "zunyi-campaign-1935-02",
       "tongzi-1935-02",
       "honghuagang-1935-02",
-      "laoyashan-1935-02"
+      "laoyashan-1935-02",
+      "kmt-guizhou-loushanguan-1935-02"
     ],
     "endDate": "1935-02-26",
     "importance": 1,
@@ -8035,7 +8044,8 @@
       "lubanchang-1935-03",
       "sandu-chishui-1935-03",
       "qianli-command-yaxi-1935-03",
-      "kmt-guo-xunqi-west-pursuit-1935-03"
+      "kmt-guo-xunqi-west-pursuit-1935-03",
+      "kmt-sichuan-occupy-zunyi-1935-03"
     ],
     "importance": 2,
     "extensions": {
@@ -8893,7 +8903,8 @@
       "kmt-red4-blockade-1935-05",
       "dawei-meeting-1935-06",
       "tumen-1935-05",
-      "maoxian-1935-05"
+      "maoxian-1935-05",
+      "kmt-jialing-jiang-defense-1935-03"
     ],
     "endDate": "1935-04-21",
     "importance": 1,
@@ -8908,7 +8919,7 @@
       "zh": "突破鸭溪—白腊坎封锁线",
       "en": "Breakthrough between Yaxi and Bailakan"
     },
-    "date": "1935-03-28",
+    "date": "1935-03-27",
     "location": {
       "lng": 106.64,
       "lat": 27.59,
@@ -8963,7 +8974,8 @@
     "importance": 2,
     "extensions": {
       "locationPrecision": "approx"
-    }
+    },
+    "endDate": "1935-03-28"
   },
   {
     "id": "south-wujiang-1935-03",
@@ -9119,7 +9131,8 @@
       "south-wujiang-1935-03",
       "shatu-meeting-fake-telegram-1935-03",
       "yaxi-bailakan-breakthrough-1935-03",
-      "wujiang-rear-guard-1935-03"
+      "wujiang-rear-guard-1935-03",
+      "kmt-wujiang-south-defense-1935-03"
     ],
     "importance": 2,
     "extensions": {
@@ -9198,7 +9211,8 @@
       "wujiang-rear-guard-1935-03",
       "kmt-central-west-pursuit-1935-03",
       "mazongling-feint-1935-03",
-      "wujiang-bridgehead-1935-03"
+      "wujiang-bridgehead-1935-03",
+      "kmt-fake-telegram-move-1935-03"
     ],
     "importance": 2,
     "extensions": {
@@ -9212,7 +9226,7 @@
       "zh": "红五军团苦茶园、安底阻敌",
       "en": "Fifth Army Corps delays the KMT at Kuchayuan and Andi"
     },
-    "date": "1935-03-31",
+    "date": "1935-03-30",
     "endDate": "1935-04-01",
     "location": {
       "lng": 106.428,
@@ -9263,7 +9277,8 @@
       "shatu-meeting-fake-telegram-1935-03",
       "laomukong-1935-04",
       "mazongling-feint-1935-03",
-      "wujiang-bridgehead-1935-03"
+      "wujiang-bridgehead-1935-03",
+      "kmt-kuchayuan-1935-03"
     ],
     "importance": 1,
     "extensions": {
@@ -9471,7 +9486,8 @@
       "south-wujiang-1935-03",
       "guiyang-feint-1935-04",
       "xuanwei-occupy-1935-04",
-      "wujiang-rear-guard-1935-03"
+      "wujiang-rear-guard-1935-03",
+      "kmt-laomukong-1935-04"
     ],
     "importance": 1,
     "extensions": {
@@ -9571,7 +9587,8 @@
       }
     },
     "entityIds": [
-      "red-2-army"
+      "red-2-army",
+      "red-6-army"
     ],
     "category": "战役",
     "summary": {
@@ -10485,7 +10502,8 @@
       "wuding-occupy-1935-05",
       "ferry-longjie-1935-05",
       "jinsha-campaign-1935-05",
-      "jinsha-1935-05"
+      "jinsha-1935-05",
+      "lujuan-occupy-1935-05"
     ],
     "importance": 2,
     "extensions": {
@@ -10711,7 +10729,9 @@
       "jinsha-1935-05",
       "jiaopingdu-command-1935-05",
       "tongan-1935-05",
-      "kmt-jinsha-blockade-1935-05"
+      "kmt-jinsha-blockade-1935-05",
+      "ferry-longjie-1935-05",
+      "ferry-hongmendu-1935-05"
     ],
     "endDate": "1935-05-09",
     "importance": 1,
@@ -10788,7 +10808,8 @@
       "kmt-jinsha-blockade-1935-05",
       "lujuan-occupy-1935-05",
       "wuding-occupy-1935-05",
-      "yuanmou-occupy-1935-05"
+      "yuanmou-occupy-1935-05",
+      "ferry-hongmendu-1935-05"
     ],
     "endDate": "1935-05-05",
     "importance": 2,
@@ -11002,7 +11023,8 @@
       "jinsha-campaign-1935-05",
       "jinsha-1935-05",
       "ferry-jiaopingdu-1935-05",
-      "kmt-jinsha-blockade-1935-05"
+      "kmt-jinsha-blockade-1935-05",
+      "ferry-longjie-1935-05"
     ],
     "endDate": "1935-05-07",
     "importance": 2,
@@ -13127,7 +13149,8 @@
       }
     },
     "entityIds": [
-      "red-2-army"
+      "red-2-army",
+      "red-6-army"
     ],
     "category": "战役",
     "summary": {
@@ -13947,7 +13970,7 @@
       "zh": "连克六城",
       "en": "Capture of six county seats"
     },
-    "date": "1935-06-30",
+    "date": "1935-05-10",
     "location": {
       "lng": 108.77,
       "lat": 36.82,
@@ -13992,7 +14015,8 @@
       "baoan-1935-06",
       "third-encirclement-1935-07"
     ],
-    "importance": 2
+    "importance": 2,
+    "endDate": "1935-06-30"
   },
   {
     "id": "kmt-shaanxi-third-1935-07",
@@ -14644,7 +14668,8 @@
       "yuanjiagoukou-1935-07",
       "sipocun-1935-08"
     ],
-    "importance": 2
+    "importance": 2,
+    "endDate": "1935-08-21"
   },
   {
     "id": "maoergai-supply-1935-07",
@@ -14888,7 +14913,8 @@
       }
     },
     "entityIds": [
-      "red-2-army"
+      "red-2-army",
+      "red-6-army"
     ],
     "category": "战役",
     "summary": {
@@ -15268,7 +15294,7 @@
         "en": "Songpan Grassland March"
       }
     ],
-    "date": "1935-08-31",
+    "date": "1935-08-21",
     "location": {
       "lng": 102.96,
       "lat": 33.58,
@@ -15316,7 +15342,8 @@
       "ejie-meeting-1935-09",
       "caodi-start-1935-08",
       "maoergai-supply-1935-07"
-    ]
+    ],
+    "endDate": "1935-08-27"
   },
   {
     "id": "baxi-meeting-1935-09",
@@ -15527,8 +15554,8 @@
     "date": "1935-09-16",
     "endDate": "1935-09-17",
     "location": {
-      "lng": 103.22,
-      "lat": 34.06,
+      "lng": 103.894,
+      "lat": 34.109,
       "place": {
         "zh": "甘肃迭部腊子口",
         "en": "Lazikou, Diebu, Gansu"
@@ -15587,8 +15614,8 @@
     ],
     "date": "1935-09-17",
     "location": {
-      "lng": 103.22,
-      "lat": 34.06,
+      "lng": 103.894,
+      "lat": 34.109,
       "place": {
         "zh": "甘肃迭部腊子口",
         "en": "Diebu, Gansu"
@@ -16483,7 +16510,8 @@
     "relatedIds": [
       "tianlumingya-1935-11",
       "red4-second-north-1936-02",
-      "suichongdanmao-1935-10"
+      "suichongdanmao-1935-10",
+      "kmt-sichuan-baizhangguan-1935-11"
     ],
     "endDate": "1935-11-21",
     "importance": 1,
@@ -16624,7 +16652,7 @@
         "en": "Battle of Zhiluo"
       }
     ],
-    "date": "1935-11-21",
+    "date": "1935-11-20",
     "location": {
       "lng": 108.99274,
       "lat": 35.9587,
@@ -16852,11 +16880,11 @@
     ],
     "date": "1936-02-15",
     "location": {
-      "lng": 99.991,
-      "lat": 31.624,
+      "lng": 102.81,
+      "lat": 30.75,
       "place": {
-        "zh": "四川甘孜县城",
-        "en": "Ganzi county town, Sichuan"
+        "zh": "四川宝兴—夹金山方向（撤离转进代表点）",
+        "en": "Baoxing–Jiajin Mountain direction, Sichuan (withdrawal point)"
       }
     },
     "entityIds": [
@@ -17296,7 +17324,8 @@
     "relatedIds": [
       "red4-second-north-1936-02",
       "suichongdanmao-1935-10",
-      "ganzi-1936-06"
+      "ganzi-1936-06",
+      "daofu-1936-03"
     ],
     "importance": 1,
     "extensions": {
@@ -17780,7 +17809,8 @@
     "relatedIds": [
       "dangling-shan-1936-02",
       "shayong-shan-1936-04",
-      "zhanhua-1936-04"
+      "zhanhua-1936-04",
+      "zhabajia-shan-1936-04"
     ],
     "importance": 2,
     "extensions": {
@@ -17992,7 +18022,8 @@
     "relatedIds": [
       "yiliea-shan-1936-04",
       "zhanhua-1936-04",
-      "ganzi-1936-06"
+      "ganzi-1936-06",
+      "yalokuo-shan-1936-04"
     ],
     "importance": 1,
     "extensions": {
@@ -18635,7 +18666,8 @@
       }
     },
     "entityIds": [
-      "red-15-army"
+      "red-15-army",
+      "central-red-army"
     ],
     "category": "战役",
     "summary": {
@@ -19191,7 +19223,8 @@
       }
     },
     "entityIds": [
-      "red-15-army"
+      "red-15-army",
+      "central-red-army"
     ],
     "category": "行军",
     "summary": {
@@ -19314,8 +19347,8 @@
     "date": "1936-08-08",
     "endDate": "1936-08-09",
     "location": {
-      "lng": 103.6,
-      "lat": 34.1,
+      "lng": 103.894,
+      "lat": 34.109,
       "place": {
         "zh": "甘肃迭部腊子口",
         "en": "Lazikou, Diebu, Gansu"
@@ -20316,7 +20349,11 @@
         "note": "用于核对「将台堡会师」的会师时间、部队番号与地点"
       }
     ],
-    "relatedIds": []
+    "relatedIds": [
+      "huining-1936-10",
+      "huajialing-1936-10",
+      "shanchengbao-battle-1936-11"
+    ]
   },
   {
     "id": "huajialing-1936-10",
@@ -20376,7 +20413,8 @@
     ],
     "relatedIds": [
       "huining-1936-10",
-      "jiangtaibao-1936-10"
+      "jiangtaibao-1936-10",
+      "kmt-huajialing-pursuit-1936-10"
     ],
     "importance": 1,
     "extensions": {
@@ -20781,7 +20819,8 @@
       }
     },
     "entityIds": [
-      "red-2-army"
+      "red-2-army",
+      "red-6-army"
     ],
     "category": "战役",
     "summary": {
@@ -20879,7 +20918,8 @@
       }
     },
     "entityIds": [
-      "red-2-army"
+      "red-2-army",
+      "red-6-army"
     ],
     "category": "战役",
     "summary": {
@@ -21360,7 +21400,8 @@
       "yidu-chishui-1935-01",
       "huangpidong-1935-01",
       "fuxingchang-1935-01",
-      "jiantan-1935-01"
+      "jiantan-1935-01",
+      "kmt-chuan-command-1935-03"
     ],
     "importance": 2
   },
@@ -21910,7 +21951,8 @@
       }
     ],
     "relatedIds": [
-      "zunyi-1935-01"
+      "zunyi-1935-01",
+      "niuling-battle-1935-01"
     ],
     "importance": 3,
     "extensions": {
@@ -21964,7 +22006,8 @@
       }
     ],
     "relatedIds": [
-      "nine-routes-decision-1935-02"
+      "nine-routes-decision-1935-02",
+      "qu-qiubai-executed-1935-06"
     ],
     "importance": 2,
     "extensions": {
@@ -22298,7 +22341,9 @@
       }
     ],
     "relatedIds": [
-      "youshan-linkup-1935-04"
+      "youshan-linkup-1935-04",
+      "chizhai-meeting-1935-04",
+      "meiling-1936-12"
     ],
     "importance": 2,
     "extensions": {
@@ -22352,7 +22397,8 @@
       }
     ],
     "relatedIds": [
-      "chen-tanqiu-minxi-1935-03"
+      "chen-tanqiu-minxi-1935-03",
+      "changling-meeting-1935-04"
     ],
     "importance": 2,
     "extensions": {
@@ -22515,7 +22561,8 @@
       }
     ],
     "relatedIds": [
-      "changling-meeting-1935-04"
+      "changling-meeting-1935-04",
+      "meiling-1936-12"
     ],
     "importance": 3,
     "extensions": {
@@ -22846,7 +22893,8 @@
       }
     ],
     "relatedIds": [
-      "red-7-shuikou-1934-08"
+      "red-7-shuikou-1934-08",
+      "qingyuan-1934-08"
     ],
     "importance": 2,
     "extensions": {
@@ -23067,7 +23115,8 @@
     ],
     "relatedIds": [
       "zhukou-1934-08",
-      "muyang-1934-08"
+      "muyang-1934-08",
+      "red-7-luoyuan-1934-08"
     ],
     "importance": 2,
     "extensions": {
@@ -25207,7 +25256,8 @@
     ],
     "relatedIds": [
       "gulang-1936-11",
-      "nijia-yingzi-1937-01"
+      "nijia-yingzi-1937-01",
+      "kmt-gaotai-siege-1937-01"
     ],
     "importance": 1,
     "extensions": {
@@ -25466,7 +25516,8 @@
     ],
     "relatedIds": [
       "nijia-yingzi-1937-01",
-      "shiwo-meeting-1937-03"
+      "shiwo-meeting-1937-03",
+      "kmt-liyuankou-1937-03"
     ],
     "importance": 1,
     "extensions": {
@@ -26896,5 +26947,1071 @@
       "locationPrecision": "approx",
       "routeEvent": false
     }
+  },
+  {
+    "id": "chen-shuxiang-captured-1934-12",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "陈树湘负伤被俘",
+      "en": "Chen Shuxiang wounded and captured"
+    },
+    "date": "1934-12-10",
+    "endDate": "1934-12-12",
+    "location": {
+      "lng": 111.6,
+      "lat": 25.53,
+      "place": {
+        "zh": "湖南道县四马桥（转战代表点）",
+        "en": "Simaqiao, Dao county, Hunan"
+      }
+    },
+    "entityIds": [
+      "central-red-army"
+    ],
+    "category": "牺牲",
+    "summary": {
+      "zh": "红三十四师师长陈树湘在江华牯子江负伤，12 月 12 日在道县四马桥被俘。",
+      "en": "Chen Shuxiang, commander of the 34th Division, was wounded at Guzijiang and captured at Simaqiao on 12 December 1934."
+    },
+    "description": {
+      "zh": "1934 年 12 月，红三十四师完成掩护主力渡江后折返湘南。12 月 10 日，师长陈树湘在江华牯子江渡口战斗中腹部重伤；12 日，余部在道县四马桥早和田遭伏，陈树湘与警卫员在馒头岭冯督庙（洪都庙）附近被俘。12 月 18 日被押至蚣坝镇石马神村麒麟庙时，陈树湘趁敌不备，从腹部伤口绞断肠子，壮烈牺牲。本坐标为四马桥转战代表点。",
+      "en": "In December 1934, Chen Shuxiang was wounded at Guzijiang on 10 December and captured at Simaqiao, Dao county, on 12 December; he died on 18 December."
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "事件日期与地点为初稿，待逐条校订"
+      },
+      {
+        "title": "《红军长征在道县遗址遗迹（27）——石马神》",
+        "author": "道县新闻网",
+        "year": 2026,
+        "note": "用于核对陈树湘 12 月 18 日在石马神村麒麟庙牺牲的经过",
+        "url": "https://www.daoxiannews.cn/content/646043/62/16326186.html"
+      },
+      {
+        "title": "《忠诚之路⑪丨陈树湘石马神村断肠明志》",
+        "author": "红网",
+        "year": 2020,
+        "note": "用于核对石马神村位置、陈树湘被俘与牺牲细节",
+        "url": "https://moment.rednet.cn/pc/content/2020/09/23/8357833.html"
+      },
+      {
+        "title": "《这盛世已如你所愿丨“断肠英雄”故事有新篇》",
+        "author": "中华人民共和国国防部",
+        "year": 2022,
+        "note": "用于核对陈树湘牺牲日期、地点与年龄",
+        "url": "http://www.mod.gov.cn/gfbw/gfjy_index/xjdx/4911496.html"
+      },
+      {
+        "title": "《道县志》",
+        "author": "道县地方志编纂委员会",
+        "year": 1994,
+        "note": "用于核对蒋家岭、四马桥、蚣坝与石马神地名"
+      }
+    ],
+    "relatedIds": [
+      "chen-shuxiang-1934-12",
+      "red34-rearguard-1934-11"
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day"
+    }
+  },
+  {
+    "id": "daofu-1936-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "攻占道孚县城",
+      "en": "Capture of Daofu county town"
+    },
+    "date": "1936-03-01",
+    "endDate": "1936-03-15",
+    "location": {
+      "lng": 101.124,
+      "lat": 30.979,
+      "place": {
+        "zh": "四川道孚县城",
+        "en": "Daofu county town, Sichuan"
+      }
+    },
+    "entityIds": [
+      "red-4-army"
+    ],
+    "category": "行军",
+    "summary": {
+      "zh": "先遣军 3 月 1 日攻占道孚；3 月 15 日红军总部及方面军机关抵达道孚。",
+      "en": "The advance force took Daofu on 1 March; the Red Army headquarters and Front Army offices arrived on 15 March."
+    },
+    "description": {
+      "zh": "1936 年 2 月下旬，红四方面军按《康（定）道（孚）炉（霍）战役计划》分三路向康北进军。刘伯承、程世才率先遣军翻越党岭山夏羌涅阿垭口，2 月 28 日进至道孚境内，3 月 1 日占领道孚县城；3 月 15 日方面军总部及机关翻越同垭口抵达道孚。",
+      "en": "The Fourth Front Army advance force crossed Dangling Mountain and took Daofu on 1 March 1936; headquarters arrived on 15 March."
+    },
+    "sources": [
+      {
+        "title": "《丹巴红色遗址 | 党岭雪山》",
+        "author": "丹巴县人民政府",
+        "year": 2026,
+        "note": "用于核对夏羌涅阿垭口海拔 4810 米、1936 年 2 月 28 日先遣军翻越与 3 月 1 日占道孚",
+        "url": "https://www.danba.gov.cn/czdb/article/712678"
+      },
+      {
+        "title": "《长征路上翻越的雪山知多少》",
+        "author": "田竞 / 中红网",
+        "year": 2016,
+        "note": "用于核对党岭、雅哈、大雪山、小雪山、沙鲁里山、藏巴拉山的位置与海拔",
+        "url": "https://www.crt.com.cn/news2007/News/tgjx/16121914242K8FCABG3A94JFAJ1862J.html"
+      },
+      {
+        "title": "《解读长征（11）：红军长征先后翻越了哪些雪山？》",
+        "author": "姜廷玉 / 人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对红二、红四方面军雪山名单",
+        "url": "http://dangshi.people.com.cn/n1/2016/0908/c85037-28699636.html"
+      }
+    ],
+    "relatedIds": [
+      "dangling-shan-1936-02",
+      "red4-second-north-1936-02"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "qu-qiubai-executed-1935-06",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "瞿秋白长汀就义",
+      "en": "Qu Qiubai executed at Changting"
+    },
+    "date": "1935-06-18",
+    "location": {
+      "lng": 116.36,
+      "lat": 25.84,
+      "place": {
+        "zh": "福建长汀县城罗汉岭",
+        "en": "Luohanling, Changting county town, Fujian"
+      }
+    },
+    "entityIds": [
+      "soviet-stay-behind"
+    ],
+    "category": "牺牲",
+    "summary": {
+      "zh": "瞿秋白在长汀罗汉岭就义。",
+      "en": "Qu Qiubai was executed at Luohanling, Changting."
+    },
+    "description": {
+      "zh": "1935 年 2 月 24 日，瞿秋白在长汀濯田水口小迳被俘，化名林祺祥，身份暴露后于 6 月 18 日在长汀罗汉岭就义，年 36 岁。",
+      "en": "Qu Qiubai was captured at Shuikou, Changting, on 24 February 1935 and executed at Luohanling on 18 June 1935, aged 36."
+    },
+    "sources": [
+      {
+        "title": "赣南孤军",
+        "author": "北京日报（人民网转载）",
+        "year": 2016,
+        "url": "http://dangshi.people.com.cn/n1/2016/1021/c85037-28797050.html",
+        "note": "3 万余留守人员、1.6 万余战斗部队；谢坊伏击战；九路突围；瞿秋白、何叔衡、刘伯坚、毛泽覃结局"
+      },
+      {
+        "title": "红军主力长征后，中央苏区 1.6 万将士悲壮的留守",
+        "author": "新华每日电讯",
+        "year": 2021,
+        "url": "http://www.xinhuanet.com/2021-06/10/c_1127548216.htm",
+        "note": "中央分局由项英、瞿秋白、陈毅、陈潭秋、贺昌等组成；1935 年 2 月九路突围；瞿秋白 6 月 18 日就义"
+      }
+    ],
+    "relatedIds": [
+      "qu-qiubai-he-shuheng-1935-02"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "meiling-1936-12",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "陈毅在赣粤边梅岭坚持游击（《梅岭三章》）",
+      "en": "Chen Yi holds out at Meiling in the Gan–Yue border"
+    },
+    "date": "1936-12-01",
+    "endDate": "1937-04-30",
+    "location": {
+      "lng": 114.34,
+      "lat": 25.35,
+      "place": {
+        "zh": "江西大余梅岭（赣粤边）",
+        "en": "Meiling, Dayu, Jiangxi (Gan–Yue border)"
+      }
+    },
+    "entityIds": [
+      "soviet-stay-behind"
+    ],
+    "category": "根据地",
+    "summary": {
+      "zh": "陈毅带着留守队伍在赣粤边梅岭坚持游击，并写下《梅岭三章》。",
+      "en": "Chen Yi held out with the remaining guerrilla force at Meiling on the Jiangxi–Guangdong border and wrote “Three Poems at Meiling”."
+    },
+    "description": {
+      "zh": "1935 年 4 月油山会师、长岭会议后，项英、陈毅以油山、北山为中心，在赣粤边坚持三年游击战争。1936 年冬，陈毅在梅岭一带被围，写下“此去泉台招旧部，旌旗十万斩阎罗”的诗句（《梅岭三章》）。梅岭地跨江西大余与广东南雄，是赣粤边游击区的重要活动区域。",
+      "en": "After the April 1935 Youshan link-up and Changling meeting, Chen Yi held out in the Gan–Yue border area; in the winter of 1936 he wrote “Three Poems at Meiling”."
+    },
+    "sources": [
+      {
+        "title": "项英在南方三年游击战争中的历史贡献",
+        "author": "湖北党史网",
+        "year": 2015,
+        "url": "http://www.hbdsw.org.cn/dsyj/201504/t4532683_mob_3.shtml",
+        "note": "1935 年 4 月长岭会议；以油山、北山为主要根据地；五个游击区；四个大队"
+      },
+      {
+        "title": "南方八省红军坚持三年游击战争",
+        "author": "中国青年报",
+        "year": 2006,
+        "url": "http://zqb.cyol.com/content/2006-11/26/content_1587496.htm",
+        "note": "项英、陈毅、蔡会文、陈丕显率 300 余人先后转移到赣粤边，同李乐天、杨尚奎会合"
+      }
+    ],
+    "relatedIds": [
+      "changling-meeting-1935-04",
+      "youshan-linkup-1935-04",
+      "beishan-incident-1935-10"
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "kmt-jialing-jiang-defense-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "川军嘉陵江防线",
+      "en": "Sichuan Army defence line on the Jialing River"
+    },
+    "date": "1935-03-28",
+    "endDate": "1935-04-21",
+    "location": {
+      "lng": 105.94,
+      "lat": 31.7,
+      "place": {
+        "zh": "四川苍溪—阆中嘉陵江沿线",
+        "en": "Jialing River line, Cangxi–Langzhong, Sichuan"
+      }
+    },
+    "entityIds": [
+      "kmt-sichuan-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "川军刘湘等部沿嘉陵江西岸设防，企图阻止红四方面军西渡，被红军突破。",
+      "en": "Sichuan Army forces under Liu Xiang defended the west bank of the Jialing River but were breached by the Fourth Front Army."
+    },
+    "description": {
+      "zh": "1935 年 3 月，川军以重兵封锁嘉陵江西岸，构筑江防，企图阻止红四方面军西渡。3 月 28 日夜，红四方面军从苍溪塔子山等渡口强渡嘉陵江，突破川军江防；至 4 月 21 日战役结束，川军防线被彻底打破。路线为示意。",
+      "en": "In March 1935 Sichuan Army troops defended the west bank of the Jialing River; the Fourth Front Army forced a crossing on 28 March and broke the defence line by 21 April."
+    },
+    "sources": [
+      {
+        "title": "《强渡嘉陵江》",
+        "author": "人民网·党史频道",
+        "year": 2025,
+        "note": "用于核对 3 月 28 日至 4 月 21 日、塔子山主渡与剑门关战斗",
+        "url": "http://cpc.people.com.cn/n1/2025/0322/c443712-40444339.html"
+      },
+      {
+        "title": "《第十三章 强渡嘉陵江，红四方面军开始长征》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对渡江部署、第二梯队与战役意义",
+        "url": "http://dangshi.people.com.cn/n1/2016/0818/c406330-28647251.html"
+      }
+    ],
+    "relatedIds": [
+      "jialing-jiang-1935-03"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-sichuan-baizhangguan-1935-11",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "川军百丈关反扑",
+      "en": "Sichuan Army counterattack at Baizhangguan"
+    },
+    "date": "1935-11-13",
+    "endDate": "1935-11-21",
+    "location": {
+      "lng": 103.232,
+      "lat": 30.184,
+      "place": {
+        "zh": "四川名山百丈关",
+        "en": "Baizhangguan, Mingshan, Sichuan"
+      }
+    },
+    "entityIds": [
+      "kmt-sichuan-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "川军刘湘调集 80 余团在飞机大炮掩护下向百丈关反扑，红军苦战七昼夜后撤出。",
+      "en": "Sichuan Army forces under Liu Xiang counterattacked at Baizhangguan with over 80 regiments; after seven days the Red Army withdrew."
+    },
+    "description": {
+      "zh": "1935 年 11 月 13 日至 21 日，川军刘湘调集 80 余团，在飞机大炮掩护下从北、东、南三面反扑百丈关。红四方面军苦战七昼夜，毙伤川军 1.5 万余人，自身伤亡近万人，被迫撤出百丈，转入防御。路线为示意。",
+      "en": "From 13 to 21 November 1935 Sichuan Army troops counterattacked at Baizhangguan from three directions; the Fourth Front Army withdrew after seven days of fighting."
+    },
+    "sources": [
+      {
+        "title": "《喋血百丈关》",
+        "author": "解放军报",
+        "year": 2012,
+        "note": "用于核对百丈关战役 7 昼夜、川军 80 余团与伤亡数字",
+        "url": "http://mil.news.sina.com.cn/2012-05-28/0517691581.html"
+      },
+      {
+        "title": "《红四方面军曲折复杂的长征历程》",
+        "author": "四川省情网",
+        "year": 2016,
+        "note": "用于核对嘉陵江、绥崇丹懋、天芦名雅邛大、百丈关与二次北上的时间线",
+        "url": "http://scdfz.sc.gov.cn/ztzl/hjczzsc/zzyj/content_3089"
+      },
+      {
+        "title": "《从会师到决裂 红四方面军掉头南下》",
+        "author": "甘孜日报",
+        "year": 2017,
+        "note": "用于核对绥崇丹懋战役、天芦名雅邛大战役与百丈关",
+        "url": "http://kbcmw.com/html/wh/kbls/30578.html"
+      }
+    ],
+    "relatedIds": [
+      "baizhangguan-1935-11"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-huajialing-pursuit-1936-10",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "国民党军王均、毛炳文部追击华家岭",
+      "en": "KMT pursuit at Huajialing"
+    },
+    "date": "1936-10-22",
+    "endDate": "1936-10-23",
+    "location": {
+      "lng": 104.9,
+      "lat": 35.4,
+      "place": {
+        "zh": "甘肃通渭、会宁交界华家岭大墩梁",
+        "en": "Huajialing, Tongwei–Huining border, Gansu"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "国民党军王均、毛炳文部尾追红五军，在会宁大墩梁一带进攻。",
+      "en": "KMT forces under Wang Jun and Mao Bingwen pursued the Fifth Army and attacked at Huajialing."
+    },
+    "description": {
+      "zh": "1936 年 10 月，红一、二、四方面军在会宁、静宁地区会师后，国民党军王均部、毛炳文部紧追。红五军副军长罗南辉率部在会宁大墩梁阻击，激战至 23 日，罗南辉和 880 余名指战员牺牲，完成掩护主力转移任务。路线为示意。",
+      "en": "In October 1936 KMT forces under Wang Jun and Mao Bingwen pursued the Red Army; the Fifth Army blocked them at Huajialing on 22–23 October."
+    },
+    "sources": [
+      {
+        "title": "《血沃陇原 英魂永驻》",
+        "author": "中国甘肃网",
+        "year": 2026,
+        "note": "用于核对华家岭大墩梁阻击战、罗南辉与 880 余名指战员牺牲",
+        "url": "http://gansu.gscn.com.cn/system/2026/08/13/013540422.shtml"
+      },
+      {
+        "title": "《战胜张国焘分裂主义 北上实现大会师》",
+        "author": "中共甘肃省委党史研究室 / 甘肃党史网",
+        "year": 2016,
+        "note": "用于核对岷州会议、洮州会议、通庄静会与北上会师的时间线",
+        "url": "http://www.gsds.gov.cn/wenxianziliao/jinianhuodong/20161026/1655134542e5bb.htm"
+      }
+    ],
+    "relatedIds": [
+      "huajialing-1936-10"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-wenfang-1934-09",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "国民党东路军李延年部进攻温坊",
+      "en": "KMT Eastern Route Army attacks Wenfang"
+    },
+    "date": "1934-09-01",
+    "endDate": "1934-09-03",
+    "location": {
+      "lng": 116.66,
+      "lat": 25.57,
+      "place": {
+        "zh": "福建连城温坊（今朋口镇文坊村）",
+        "en": "Wenfang, Liancheng, Fujian"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "国民党东路军李延年纵队进至温坊，遭红一、红九军团伏击，两个团被歼。",
+      "en": "The KMT Eastern Route Army under Li Yannian advanced to Wenfang and was ambushed; two regiments were destroyed."
+    },
+    "description": {
+      "zh": "1934 年 8 月底，国民党东路军李延年纵队第三师第八旅进至连城温坊，远离朋口主力。朱德电令红一军团秘密东返，会同红九军团、红二十四师设伏。9 月 1 日夜至 2 日，红军三面合击，全歼第八旅两个团，俘敌一千六百余人；3 日李延年率部反扑又被击溃。路线为示意。",
+      "en": "In late August 1934 the KMT Eastern Route Army under Li Yannian advanced to Wenfang and was ambushed by Red forces on 1–3 September; two regiments were destroyed."
+    },
+    "sources": [
+      {
+        "title": "中央红军第九军团从福建长汀出发长征始末",
+        "author": "康模生（《福建党史月刊》2016 年第 2 期，人民网、中共云南党史网转载）",
+        "year": 2016,
+        "url": "http://dangshi.people.com.cn/n1/2016/0201/c85037-28101603-5.html",
+        "note": "9 月 1 日夜温坊伏击、9 月 3 日再战；全歼一个旅又一个团共 4000 余人，毙伤 2000 余人、俘 2400 余人；缴枪 1600 余支"
+      },
+      {
+        "title": "福建作为中央红军长征出发地的历史地位",
+        "author": "中共福建省委党史研究和地方志编纂办公室（福建日报）",
+        "year": 2026,
+        "url": "https://www.fujian.gov.cn/xwdt/fjyw/202610/t20261012_7223526.htm",
+        "note": "9 月 1 日李延年纵队第三师第八旅进入温坊伏击圈，9 月 3 日再战，两战打垮十个团、歼敌 4000 多人"
+      },
+      {
+        "title": "福建长汀松毛岭战斗烈士纪念碑碑文敬读",
+        "author": "《学习时报》2022 年 10 月 7 日（福建省退役军人事务厅转载）",
+        "year": 2022,
+        "url": "http://tyjrswt.fujian.gov.cn/xwzx/sxdt/202210/t20221008_6011245.htm",
+        "note": "温坊战斗为松毛岭战役第一阶段，1934 年 9 月 1 日至 3 日，重创李延年部"
+      }
+    ],
+    "relatedIds": [
+      "wenfang-battle-1934-09"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-songmaoling-1934-09",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "国民党东路军进攻松毛岭",
+      "en": "KMT Eastern Route Army attacks Songmaoling"
+    },
+    "date": "1934-09-23",
+    "endDate": "1934-09-30",
+    "location": {
+      "lng": 116.45,
+      "lat": 25.65,
+      "place": {
+        "zh": "福建长汀松毛岭（钟屋村）",
+        "en": "Songmaoling, Changting, Fujian"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "国民党东路军在飞机大炮掩护下猛攻松毛岭，红军苦战七昼夜后撤出。",
+      "en": "KMT Eastern Route Army forces attacked Songmaoling for seven days; the Red Army withdrew on 30 September."
+    },
+    "description": {
+      "zh": "1934 年 9 月 23 日至 30 日，国民党东路军在飞机、大炮掩护下猛攻长汀松毛岭。红九军团第三师、红二十四师和福建军区地方武装依托白叶洋岭、猪鬃岭、金华山三道防线苦战七昼夜，阵地最终失守。路线为示意。",
+      "en": "From 23 to 30 September 1934 KMT Eastern Route Army forces attacked Songmaoling; the Red Army held three defence lines for seven days before withdrawing."
+    },
+    "sources": [
+      {
+        "title": "福建长汀松毛岭战斗烈士纪念碑碑文（敬读）",
+        "author": "中共长汀县委员会、长汀县人民政府（《学习时报》2022 年 10 月 7 日）",
+        "year": 2022,
+        "url": "http://tyjrswt.fujian.gov.cn/xwzx/sxdt/202210/t20221008_6011245.htm",
+        "note": "9 月 23 日国民党军三个师猛攻，红军血战七昼夜；9 月 29 日傍晚红九军团撤出，30 日在钟屋村观寿公祠前誓师出发长征"
+      },
+      {
+        "title": "福建作为中央红军长征出发地的历史地位",
+        "author": "中共福建省委党史研究和地方志编纂办公室（福建日报）",
+        "year": 2026,
+        "url": "https://www.fujian.gov.cn/xwdt/fjyw/202610/t20261012_7223526.htm",
+        "note": "松毛岭守军为红九军团三师 4000 余人、红二十四师 2000 余人、福建军区独立第十七团约 1000 人，共 7000 余人；9 月 29 日钟屋村失守"
+      },
+      {
+        "title": "中央红军第九军团从福建长汀出发长征始末",
+        "author": "康模生（《福建党史月刊》2016 年第 2 期）",
+        "year": 2016,
+        "url": "http://dangshi.people.com.cn/n1/2016/0201/c85037-28101603-5.html",
+        "note": "9 月 23 日松毛岭战斗打响，七昼夜；宋希濂被击伤；9 月 28 日中革军委令红九军团撤出，30 日钟屋村出发"
+      }
+    ],
+    "relatedIds": [
+      "songmaoling-battle-1934-09"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-laomukong-1935-04",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "黔军五个团追击老木孔",
+      "en": "Five Guizhou regiments pursue at Laomukong"
+    },
+    "date": "1935-04-05",
+    "location": {
+      "lng": 106.54,
+      "lat": 27.49,
+      "place": {
+        "zh": "贵州金沙老木孔",
+        "en": "Laomukong, Jinsha, Guizhou"
+      }
+    },
+    "entityIds": [
+      "kmt-guizhou-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "黔军五个团追上红九军团，反被红军伏击指挥部击溃。",
+      "en": "Five Guizhou regiments caught up with the Ninth Army Corps but were routed when their headquarters was ambushed."
+    },
+    "description": {
+      "zh": "1935 年 4 月 5 日，红九军团在贵州金沙老木孔被黔军五个团追上。军团长罗炳辉、政委何长工集中兵力伏击敌军指挥部，反败为胜，随后单独西进。路线为示意，具体番号待核。",
+      "en": "On 5 April 1935 five Guizhou regiments caught up with the Ninth Army Corps at Laomukong; the Reds ambushed the enemy headquarters and then marched west independently."
+    },
+    "sources": [
+      {
+        "title": "《老木孔战斗：抓住绝境求生的战机》",
+        "author": "中国共产党新闻网 / 中共贵州省委党史研究室",
+        "year": 2026,
+        "note": "用于核对 4 月 5 日老木孔伏击、击溃黔军 5 个团、毙敌 300 余、俘敌 1800 余与军委嘉奖",
+        "url": "https://cpc.people.com.cn/n1/2026/1026/c443712-40821412.html"
+      },
+      {
+        "title": "《党史中的贵州｜红九军团转战在毕节 播撒革命火种》",
+        "author": "贵州省人大常委会 / 贵州党史",
+        "year": 2021,
+        "note": "用于核对 4 月 3 日到老木孔、4 日拂晓进入阵地、9 日智取瓢儿井、23 日进入云南",
+        "url": "https://www.gzrd.gov.cn/gzwh/202102/t20210226_77672083.html"
+      }
+    ],
+    "relatedIds": [
+      "laomukong-1935-04"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-kuchayuan-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "周浑元部别动队苦茶园遭遇",
+      "en": "Zhou Hunyuan detachment at Kuchayuan"
+    },
+    "date": "1935-03-31",
+    "endDate": "1935-04-01",
+    "location": {
+      "lng": 106.43,
+      "lat": 27.4,
+      "place": {
+        "zh": "贵州金沙苦茶园、安底一带",
+        "en": "Kuchayuan–Andi, Jinsha, Guizhou"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "战斗",
+    "summary": {
+      "zh": "周浑元部别动队在苦茶园与红五军团后卫遭遇，红军边打边撤至主力过江。",
+      "en": "A KMT detachment under Zhou Hunyuan met the Fifth Army Corps rearguard at Kuchayuan; the Reds fought and withdrew until the main force had crossed the river."
+    },
+    "description": {
+      "zh": "1935 年 3 月 31 日，红五军团军团部在苦茶园与周浑元部别动队遭遇。红军边打边撤，扼守大南头、狗场、沙土，一直守到 4 月 1 日主力全部南渡乌江。路线为示意。",
+      "en": "On 31 March 1935 the Fifth Army Corps headquarters encountered a detachment of Zhou Hunyuan’s force at Kuchayuan, fighting and withdrawing until the main force finished crossing the Wu River on 1 April."
+    },
+    "sources": [
+      {
+        "title": "《南渡乌江：毛泽东四渡赤水「神来之笔」的点睛之笔》",
+        "author": "雷光旭（《党史博采》）",
+        "year": 2026,
+        "note": "用于核对红五军团苦茶园筑工、31 日与周浑元部别动队遭遇、各军团渡江时限与 4 月 1 日 11 时过江",
+        "url": "https://news.qq.com/rain/a/20260325A03JEM00"
+      },
+      {
+        "title": "《老木孔战斗：抓住绝境求生的战机》",
+        "author": "人民网·党史频道",
+        "year": 2026,
+        "note": "用于核对 3 月 30 日中革军委令红九军团佯动、主力渡江的部署与红五军团阻敌背景",
+        "url": "https://cpc.people.com.cn/n1/2026/1026/c443712-40821412.html"
+      },
+      {
+        "title": "《四渡赤水：三万红军与四十万敌军的生死较量》",
+        "author": "吴义国（人民网·党史频道）",
+        "year": 2016,
+        "note": "用于核对 31 日经江口、大塘、梯子岩南渡乌江",
+        "url": "http://dangshi.people.com.cn/n1/2016/0516/c85037-28352680-8.html"
+      }
+    ],
+    "relatedIds": [
+      "wujiang-rear-guard-1935-03"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-chuan-command-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "刘湘令郭勋祺部追击",
+      "en": "Liu Xiang orders Guo Xunqi to pursue"
+    },
+    "date": "1935-03-01",
+    "endDate": "1935-03-11",
+    "location": {
+      "lng": 105.6,
+      "lat": 28.5,
+      "place": {
+        "zh": "川南—黔北方向（代表点）",
+        "en": "Southern Sichuan–northern Guizhou direction"
+      }
+    },
+    "entityIds": [
+      "kmt-sichuan-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "四川军阀刘湘令郭勋祺部尾追中央红军，同时保存自身实力。",
+      "en": "Sichuan warlord Liu Xiang ordered Guo Xunqi’s force to pursue the Central Red Army while preserving his own strength."
+    },
+    "description": {
+      "zh": "1935 年 3 月初，四川“王”刘湘一面派郭勋祺部追击中央红军，一面保存实力，反映出国民党军内部各有算盘。路线为示意，待史料细化。",
+      "en": "In early March 1935 Liu Xiang sent Guo Xunqi’s force to pursue the Reds while conserving his own strength, illustrating the conflicting calculations among KMT forces."
+    },
+    "sources": [
+      {
+        "title": "情报失误导致土城战役最终失利",
+        "author": "中共中央党史和文献研究院",
+        "year": 2014,
+        "url": "https://www.dswxyjy.org.cn/n/2014/0826/c222139-25539777.html",
+        "note": "郭勋祺与潘佐为同一预备队，辖教导师第三旅、独立第四旅；廖泽仅辖模范师第三旅；郭部素有「模范师」称号"
+      },
+      {
+        "title": "中央红军土城战斗失利的原因",
+        "author": "四渡赤水纪念馆",
+        "year": 2019,
+        "url": "https://www.sdcs1935.com/html/yanjiu/sdcs/201901/cc818a6161672e32.shtml",
+        "note": "川军教导师第三旅郭勋祺、独四旅潘佐、模范师第三旅廖泽先后进抵土城以东；教导师第一旅章安平、五师十三旅达凤岗进抵赤水城南"
+      },
+      {
+        "title": "《中国共产党历史》第一卷",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "川军堵截与土城战役的历史定位"
+      }
+    ],
+    "relatedIds": [
+      "kmt-chuan-tucheng-1935-01"
+    ],
+    "importance": 1
+  },
+  {
+    "id": "kmt-xiangxi-pocket-1934-12",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "国民党军在湘西方向预设口袋",
+      "en": "KMT forces set a trap toward western Hunan"
+    },
+    "date": "1934-12-10",
+    "endDate": "1934-12-18",
+    "location": {
+      "lng": 110.15,
+      "lat": 26.5,
+      "place": {
+        "zh": "湖南靖州—绥宁—城步—武冈方向（代表点）",
+        "en": "Jingzhou–Suining–Chengbu–Wugang direction, Hunan"
+      }
+    },
+    "entityIds": [
+      "kmt-hunan-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "国民党军在红军北上湘西途中预设重兵口袋，企图围歼。",
+      "en": "KMT forces prepared a trap along the route toward western Hunan."
+    },
+    "description": {
+      "zh": "1934 年 12 月，红军原定北上湘西与红二、六军团会合；国民党军已在靖州、绥宁、城步、武冈方向预设重兵，企图围歼红军。路线为示意，具体番号与阵地待核。",
+      "en": "In December 1934 the Reds planned to move north to western Hunan; KMT forces massed along the Jingzhou–Suining–Chengbu–Wugang direction to trap them."
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "事件日期与地点为初稿，待逐条校订"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "路线走向参考，坐标为示意简化"
+      },
+      {
+        "title": "《毛泽东年谱（1893—1949）》",
+        "author": "中共中央文献研究室",
+        "year": 2013,
+        "note": "用于核对「通道会议」的会议日期、地点与主要决议"
+      }
+    ],
+    "relatedIds": [
+      "tongdao-1934-12"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-wujiang-south-defense-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "黔军乌江渡口防线",
+      "en": "Guizhou Army defence at Wu River crossings"
+    },
+    "date": "1935-03-29",
+    "endDate": "1935-03-30",
+    "location": {
+      "lng": 106.58,
+      "lat": 27.27,
+      "place": {
+        "zh": "贵州金沙江口、大塘、梯子岩渡口",
+        "en": "Jiangkou–Datang–Tiziyan crossings, Jinsha, Guizhou"
+      }
+    },
+    "entityIds": [
+      "kmt-guizhou-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "黔军守备江口、大塘、梯子岩渡口，被红三团袭击击溃。",
+      "en": "Guizhou Army troops guarding the Jiangkou, Datang and Tiziyan crossings were routed by the Third Regiment."
+    },
+    "description": {
+      "zh": "1935 年 3 月 29 日夜，红三团袭击江口、大塘、梯子岩三个渡口，击溃守军，工兵连夜架起浮桥。守军番号与兵力待史料核，路线为示意。",
+      "en": "On the night of 29 March 1935 the Third Regiment attacked the Jiangkou, Datang and Tiziyan crossings, routed the defenders and built pontoon bridges."
+    },
+    "sources": [
+      {
+        "title": "《贵阳市三区县人武部在息烽开展主题党日活动》",
+        "author": "新华网贵州频道",
+        "year": 2026,
+        "note": "1935 年 3 月 29 日中央红军挺进乌江北岸，红一军团一师三团为先遣队，登陆梯子岩、大塘渡口并架浮桥",
+        "url": "http://gz.xinhuanet.com/20260701/83596fec040e46aebd0779e6a9e7b2bc/c.html"
+      },
+      {
+        "title": "《息烽县各级文物保护单位简介（2024 年）》",
+        "author": "息烽县人民政府",
+        "year": 2024,
+        "note": "1935 年 3 月 29 日晚，红一军团一师 3 团先遣队突破江口渡口",
+        "url": "https://www.xifeng.gov.cn/zwgk/zdlygk/ggwhfw_5741620/202403/t20240311_83912011.html"
+      },
+      {
+        "title": "《红军长征在息烽》",
+        "author": "中红网",
+        "year": 2011,
+        "note": "29 日下午红一军团 1 师 3 团强渡梯子岩成功，速占大塘、江口渡口，架浮桥掩护主力过江",
+        "url": "https://crt.com.cn/news2007/news/huangdenggui2011/118311354DJ5HCE7F0C8A4F5AD218.html"
+      }
+    ],
+    "relatedIds": [
+      "wujiang-bridgehead-1935-03"
+    ],
+    "importance": 1
+  },
+  {
+    "id": "kmt-sichuan-occupy-zunyi-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "川军三个旅进占遵义",
+      "en": "Three Sichuan brigades enter Zunyi"
+    },
+    "date": "1935-03-11",
+    "location": {
+      "lng": 106.92,
+      "lat": 27.72,
+      "place": {
+        "zh": "贵州遵义",
+        "en": "Zunyi, Guizhou"
+      }
+    },
+    "entityIds": [
+      "kmt-sichuan-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "川军三个旅进占遵义，压缩红军在遵义西南的机动空间。",
+      "en": "Three Sichuan brigades occupied Zunyi, squeezing the Red Army’s manoeuvre space southwest of the city."
+    },
+    "description": {
+      "zh": "1935 年 3 月 11 日，川军三个旅进占遵义，红军在遵义西南的机动空间被压缩；国民党中央军周浑元纵队退到鲁班场，构筑工事，坚守不出。路线为示意。",
+      "en": "On 11 March 1935 three Sichuan brigades occupied Zunyi while Zhou Hunyuan’s Central Army troops dug in at Lubanchang."
+    },
+    "sources": [
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对遵义战役五日战绩与桐梓、娄山关、遵义的时间线"
+      },
+      {
+        "title": "《红军开始长征之后的第一场大胜仗》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对遵义战役 2 月 24—28 日的经过、红花岗与老鸦山战斗、忠庄铺追击及乌江浮桥",
+        "url": "http://dangshi.people.com.cn/n1/2016/0811/c85037-28629863.html"
+      },
+      {
+        "title": "《老鸦山寻访“遵义大捷”遗迹》",
+        "author": "贵州政协报",
+        "year": 2021,
+        "note": "用于核对红花岗、老鸦山、忠庄铺的战斗经过、部队番号与牺牲人员",
+        "url": "https://www.gzszx.gov.cn/gzzxb/web/doc/detail/d_1406456379211808"
+      }
+    ],
+    "relatedIds": [
+      "lubanchang-1935-03",
+      "kmt-lubanchang-defense-1935-03"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "red4-depart-chuanshan-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "红四方面军从川陕苏区出发",
+      "en": "Fourth Front Army departs the Sichuan–Shaanxi Soviet Area"
+    },
+    "date": "1935-03-28",
+    "location": {
+      "lng": 107.24,
+      "lat": 31.91,
+      "place": {
+        "zh": "川陕苏区（通江、巴中方向代表点）",
+        "en": "Sichuan–Shaanxi Soviet Area (Tongjiang–Bazhong direction)"
+      }
+    },
+    "entityIds": [
+      "red-4-army"
+    ],
+    "category": "行军",
+    "summary": {
+      "zh": "红四方面军从川陕苏区出发，向嘉陵江塔子山等渡口开进。",
+      "en": "The Fourth Front Army set out from the Sichuan–Shaanxi Soviet Area toward the Jialing River crossings."
+    },
+    "description": {
+      "zh": "1935 年 3 月 28 日夜，红四方面军从川陕苏区出发，在苍溪塔子山、鸳溪口、阆中涧溪口多路强渡嘉陵江，实际开始长征。本点为川陕苏区出发方向代表点。",
+      "en": "On 28 March 1935 the Fourth Front Army left the Sichuan–Shaanxi Soviet Area and forced the Jialing River at several crossings, beginning the Long March."
+    },
+    "sources": [
+      {
+        "title": "《强渡嘉陵江》",
+        "author": "人民网·党史频道",
+        "year": 2025,
+        "note": "用于核对 3 月 28 日至 4 月 21 日、塔子山主渡与剑门关战斗",
+        "url": "http://cpc.people.com.cn/n1/2025/0322/c443712-40444339.html"
+      },
+      {
+        "title": "《第十三章 强渡嘉陵江，红四方面军开始长征》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对渡江部署、第二梯队与战役意义",
+        "url": "http://dangshi.people.com.cn/n1/2016/0818/c406330-28647251.html"
+      },
+      {
+        "title": "《红军长征史》",
+        "author": "中共中央党史研究室第一研究部",
+        "year": 2006,
+        "note": "用于核对红四方面军长征时间线与各战役"
+      },
+      {
+        "title": "宽大正面上的多路突破——解析红军强渡嘉陵江战役",
+        "author": "中国军网",
+        "url": "http://www.81.cn/js_208592/16293342.html",
+        "note": "此役从1935年3月28日开始至4月21日结束，历时24天，共歼国民党12个团约1万余人，攻克县城9座，控制了东起嘉陵江、西迄北川、南起梓潼、北抵川甘边界的广大地区"
+      },
+      {
+        "title": "强渡嘉陵江迎接党中央——父亲徐向前长征中的一段故事",
+        "author": "中央党史和文献研究院",
+        "url": "https://www.dswxyjy.org.cn/n1/2019/0228/c423732-30943576.html",
+        "note": "3月28日夜三路突破成功；4月2日进抵剑门关下；解放县城九座"
+      }
+    ],
+    "relatedIds": [
+      "jialing-jiang-1935-03"
+    ],
+    "importance": 1
+  },
+  {
+    "id": "kmt-fake-telegram-move-1935-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "周浑元、吴奇伟纵队被假电调开",
+      "en": "Zhou Hunyuan and Wu Qiwei forces diverted by the fake telegram"
+    },
+    "date": "1935-03-29",
+    "endDate": "1935-03-31",
+    "location": {
+      "lng": 106.4,
+      "lat": 27.45,
+      "place": {
+        "zh": "贵州泮水—新场—打鼓新场方向",
+        "en": "Panshui–Xinchang–Dagu Xinchang direction, Guizhou"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "周浑元、吴奇伟主力先头抵泮水，被假电调往泮水、新场，31 日进至打鼓新场。",
+      "en": "Advanced elements of Zhou Hunyuan and Wu Qiwei reached Panshui; a fake KMT telegram diverted them west to Xinchang and Dagu Xinchang on 31 March."
+    },
+    "description": {
+      "zh": "1935 年 3 月 30 日，红九军团在乌江北岸佯动，军委二局局长曾希圣建议冒充蒋介石电令，将周浑元、吴奇伟两部调往泮水、新场方向。31 日敌军果然照办进至打鼓新场，红军赢得南渡乌江时间。路线为示意。",
+      "en": "On 30 March 1935 the Reds sent a fake telegram in Chiang Kai-shek’s name, diverting Zhou Hunyuan and Wu Qiwei toward Xinchang/Dagu Xinchang; on 31 March the KMT forces complied, giving the Reds time to cross the Wu River."
+    },
+    "sources": [
+      {
+        "title": "《长征中的科技力量｜他给敌人发了一封「假电」，红军过了乌江》",
+        "author": "光明网",
+        "year": 2026,
+        "note": "用于核对军委二局侦获周浑元、吴奇伟两部主力南下、先头抵泮水与假电内容",
+        "url": "https://topics.gmw.cn/2026-10/30/content_39077389.htm"
+      },
+      {
+        "title": "《四渡赤水与保密工作》",
+        "author": "国家保密局",
+        "year": 2017,
+        "note": "用于核对 3 月 30 日晚假电调敌、毛泽东周恩来当即同意",
+        "url": "https://www.gjbmj.gov.cn/n1/2017/0228/c409093-29114003.html"
+      },
+      {
+        "title": "《听风奇兵》",
+        "author": "人民网·党史频道",
+        "year": 2016,
+        "note": "用于核对假电将周浑元、吴奇伟调往泮水、新场、三重堰方向",
+        "url": "http://dangshi.people.com.cn/n1/2016/1021/c85037-28796996.html"
+      }
+    ],
+    "relatedIds": [
+      "shatu-meeting-fake-telegram-1935-03"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-xingguo-1934-08",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "周浑元纵队 泰和—兴国进攻",
+      "en": "Zhou Hunyuan’s column attacks Xingguo from Taihe"
+    },
+    "date": "1934-08-28",
+    "endDate": "1934-10-14",
+    "location": {
+      "lng": 115.2,
+      "lat": 26.31,
+      "place": {
+        "zh": "江西兴国老营盘、高兴圩一带",
+        "en": "Laoyingpan–Gaoxingxu, Xingguo, Jiangxi"
+      }
+    },
+    "entityIds": [
+      "kmt-central-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "国民党中央军周浑元纵队六个师由泰和方向进攻兴国，红军节节防御，10 月 14 日撤出兴国。",
+      "en": "Six divisions under Zhou Hunyuan attacked Xingguo from Taihe; the Reds withdrew on 14 October."
+    },
+    "description": {
+      "zh": "1934 年 8 月 28 日至 10 月 14 日，国民党中央军周浑元纵队六个师由泰和方向向兴国推进，陈毅率西方军在老营盘、高兴圩一线节节防御，迟滞敌军进攻，至 10 月 14 日撤出兴国。路线为示意。",
+      "en": "From 28 August to 14 October 1934 six divisions under Zhou Hunyuan advanced from Taihe toward Xingguo; Chen Yi’s Western Army delayed them at Laoyingpan and Gaoxingxu before withdrawing on 14 October."
+    },
+    "sources": [
+      {
+        "title": "你所不知道的兴国（三十）：陈毅：大战兴国老营盘",
+        "author": "兴国县人民政府（兴国发布）",
+        "year": 2022,
+        "url": "https://www.xingguo.gov.cn/xgzf/c114397/202206/5eb8699d4659492586960f6eb1239bec.shtml",
+        "note": "1934 年 8 月周浑元纵队六个师自泰和沙村南侵；8 月 28 日老营盘激战，陈毅右胯骨负伤，兴国群众以青竹担架救护"
+      },
+      {
+        "title": "中央红军长征的决策和部署",
+        "author": "钟燕林、黄云、苏春生（《百年潮》2024 年第 5 期）",
+        "year": 2024,
+        "url": "https://www.dswxyjy.org.cn/n1/2024/0626/c427167-40264857.html",
+        "note": "北路军占领宁都前，中央苏区仅余瑞金、会昌、于都、兴国、宁都、石城、宁化、长汀等狭小区域"
+      },
+      {
+        "title": "江西兴国：我军历史上首个军区历史陈列开展",
+        "author": "人民网·党史频道（中国江西网）",
+        "year": 2016,
+        "url": "http://dangshi.people.com.cn/n1/2016/1019/c85037-28792063.html",
+        "note": "陈毅因在兴国老营盘战斗中负重伤，未能参加长征，留在粤赣边坚持三年游击战争"
+      }
+    ],
+    "relatedIds": [
+      "xingguo-defense-1934-08",
+      "shicheng-blocking-1934-09"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "kmt-liyuankou-1937-03",
+    "atlasId": "long-march",
+    "name": {
+      "zh": "马家军进攻梨园口",
+      "en": "Ma clique forces attack Liyuankou"
+    },
+    "date": "1937-03-12",
+    "location": {
+      "lng": 100.13,
+      "lat": 39.1,
+      "place": {
+        "zh": "甘肃临泽梨园口",
+        "en": "Liyuankou, Linze, Gansu"
+      }
+    },
+    "entityIds": [
+      "kmt-qinghai-army"
+    ],
+    "category": "围剿",
+    "summary": {
+      "zh": "马家军重兵进攻梨园口，红九军余部和妇女独立团一部几乎全部牺牲。",
+      "en": "Ma clique forces attacked Liyuankou; the remnants of the Ninth Army and part of the Women’s Independent Regiment were nearly wiped out."
+    },
+    "description": {
+      "zh": "1937 年 3 月 12 日，马家军重兵进攻临泽梨园口。红九军余部和妇女独立团一部拼死阻击，几乎全部牺牲，掩护西路军余部向祁连山转移。路线为示意。",
+      "en": "On 12 March 1937 Ma clique forces attacked Liyuankou; the remnants of the Ninth Army and part of the Women’s Independent Regiment held out at great cost while the West Road Army withdrew toward the Qilian Mountains."
+    },
+    "sources": [
+      {
+        "title": "《悲壮的征程 血铸的丰碑——红西路军征战河西始末》",
+        "author": "解放日报",
+        "year": 2019,
+        "note": "用于核对梨园口战斗与进入祁连山",
+        "url": "https://www.jfdaily.com/wx/detail.do?id=174687"
+      },
+      {
+        "title": "《红西路军最艰苦的征战》",
+        "author": "甘肃省红色纪念馆",
+        "year": 2021,
+        "note": "用于核对梨园口战斗时间与余部人数",
+        "url": "http://www.gsds.gov.cn/gsshsjng/gansudangshizhizui/20211217/1815358274f67af59be.htm"
+      }
+    ],
+    "relatedIds": [
+      "liyuankou-1937-03"
+    ],
+    "importance": 2
   }
 ]

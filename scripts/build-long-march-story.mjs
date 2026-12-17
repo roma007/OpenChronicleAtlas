@@ -115,6 +115,12 @@ for (const chapter of chapters) {
 
     for (const line of segment.lines) {
       assert(/[。！？][”’」』）)]?$/.test(line.t), `${segment.id} 的行未以句末标点结束：${line.t}`);
+      // 一句一行：禁止把多句塞进同一行（TTS 会拆句，但生成器只按行首放 cue，
+      // 后半句就会沿用上一句的镜头/日期）。引号内的句末标点允许作为整行结尾。
+      const sentenceBody = line.t.replace(/[。！？][”’」』）)]*$/, '');
+      assert(!/[。！？]/.test(sentenceBody), `${segment.id} 的行包含多个句子，请拆成一句一行：${line.t}`);
+      // 每句必须有 event 或 date，否则不会生成镜头 cue，只能沿用上一句。
+      assert(Boolean(line.event || line.date), `${segment.id} 的行缺少 event/date：${line.t}`);
       if (line.event) {
         const event = eventsById.get(line.event);
         assert(event, `${segment.id} 引用了不存在的事件 ${line.event}`);
@@ -129,10 +135,15 @@ for (const chapter of chapters) {
       }
       const anchorEvent = line.event ? eventsById.get(line.event) : null;
       const date = line.date ?? anchorEvent?.date;
+      if (line.toDate) {
+        assert(date, `${segment.id} 设置 toDate 的行必须能确定 date：${line.t}`);
+        assert(line.toDate >= date, `${segment.id} 的 toDate 早于 date：${line.t}`);
+      }
       // toDate：这一句讲的事「做完」的日期，地图时钟在整句里从 date 走到 toDate，
       // 路线/箭头才会跟着旁白画出来。只取事件自己的 endDate，最多推 SWEEP_MAX_DAYS 天，
       // 避免一句话里把时钟拉过几个月（长战役只看开局）。
-      const toDate = sweepEnd(date, anchorEvent?.endDate);
+      // 源行可用 toDate 显式封顶/关闭自动扫尾（长战役/筹粮等不该跨到下一天时说清楚）。
+      const toDate = line.toDate ?? sweepEnd(date, anchorEvent?.endDate);
       if (timing && (line.event || date)) {
         const cue = {
           atMs: msAtChar(timing, cursor),

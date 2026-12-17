@@ -1441,8 +1441,8 @@
             33.877
           ],
           [
-            103.22,
-            34.06
+            103.894,
+            34.109
           ]
         ]
       },
@@ -1471,8 +1471,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            103.22,
-            34.06
+            103.894,
+            34.109
           ],
           [
             103.8,
@@ -3005,6 +3005,554 @@
         "label": {
           "zh": "红三军团 攻沙县",
           "en": "Red 3rd Army Corps at Shaxian"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.65,
+            25.56
+          ],
+          [
+            116.68,
+            25.57
+          ],
+          [
+            116.71,
+            25.58
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1934-09-01",
+        "endDate": "1934-09-03",
+        "order": 207,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "温坊伏击（红一、红九军团）",
+          "en": "温坊伏击（红一、红九军团）"
+        },
+        "description": {
+          "zh": "温坊战斗中红军三面伏击国民党东路军李延年纵队。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "中央红军 温坊伏击",
+          "en": "中央红军 温坊伏击"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.27,
+            27.76
+          ],
+          [
+            106.35,
+            27.73
+          ],
+          [
+            106.31,
+            27.69
+          ],
+          [
+            106.25,
+            27.71
+          ],
+          [
+            106.31,
+            27.725
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-03-15",
+        "endDate": "1935-03-15",
+        "order": 209,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "鲁班场攻击线（红一、红三、红五军团）",
+          "en": "鲁班场攻击线（红一、红三、红五军团）"
+        },
+        "description": {
+          "zh": "1935 年 3 月 15 日红军向鲁班场周浑元纵队发起攻击，激战一天未能攻克。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "中央红军 鲁班场攻击",
+          "en": "中央红军 鲁班场攻击"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.42,
+            27.43
+          ],
+          [
+            106.44,
+            27.42
+          ],
+          [
+            106.5,
+            27.4
+          ],
+          [
+            106.56,
+            27.39
+          ],
+          [
+            106.592,
+            27.385
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-03-30",
+        "endDate": "1935-04-01",
+        "order": 212,
+        "segmentType": "defense",
+        "name": {
+          "zh": "红五军团乌江后卫阻击（苦茶园—大南头—狗场—沙土）",
+          "en": "红五军团乌江后卫阻击（苦茶园—大南头—狗场—沙土）"
+        },
+        "description": {
+          "zh": "红五军团在苦茶园构筑工事，节节抗击周浑元、吴奇伟、王家烈各部，扼守大南头、狗场、沙土，掩护主力南渡乌江。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红五军团 乌江后卫",
+          "en": "红五军团 乌江后卫"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.6,
+            26.18
+          ],
+          [
+            102.55,
+            26.15
+          ],
+          [
+            102.5,
+            26.12
+          ],
+          [
+            102.42,
+            26.24
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-05-03",
+        "endDate": "1935-05-09",
+        "order": 216,
+        "segmentType": "defense",
+        "name": {
+          "zh": "红五军团石板河阻击战",
+          "en": "红五军团石板河阻击战"
+        },
+        "description": {
+          "zh": "红五军团在石板河一带阻击追兵，守住皎平渡口，掩护主力渡金沙江。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红五军团 石板河阻击",
+          "en": "红五军团 石板河阻击"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.283,
+            29.276
+          ],
+          [
+            102.287,
+            29.292
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-05-25",
+        "endDate": "1935-05-25",
+        "order": 217,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "安顺场强渡（十七勇士，南岸—北岸）",
+          "en": "安顺场强渡（十七勇士，南岸—北岸）"
+        },
+        "description": {
+          "zh": "十七名勇士乘一条木船强渡大渡河，冲上北岸夺下渡口。线路为渡口位置示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红一团 强渡大渡河",
+          "en": "红一团 强渡大渡河"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.228,
+            29.914
+          ],
+          [
+            102.232,
+            29.915
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-05-29",
+        "endDate": "1935-05-29",
+        "order": 218,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "泸定桥夺桥（二十二勇士，西桥头—东桥头）",
+          "en": "泸定桥夺桥（二十二勇士，西桥头—东桥头）"
+        },
+        "description": {
+          "zh": "二十二名勇士手攀铁索冲过泸定桥，夺下东桥头堡。线路为桥位示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红四团 飞夺泸定桥",
+          "en": "红四团 飞夺泸定桥"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.29,
+            29.3
+          ],
+          [
+            102.36,
+            29.5
+          ],
+          [
+            102.35,
+            29.72
+          ],
+          [
+            102.28,
+            29.88
+          ],
+          [
+            102.24,
+            29.914
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-05-26",
+        "endDate": "1935-05-29",
+        "order": 219,
+        "segmentType": "advance",
+        "name": {
+          "zh": "安顺场—泸定（大渡河东岸，红一军团第一师）",
+          "en": "安顺场—泸定（大渡河东岸，红一军团第一师）"
+        },
+        "description": {
+          "zh": "红一军团第一师在安顺场渡河后沿大渡河东岸北上策应红四团夺取泸定桥。路线为东岸示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红一师 东岸北上",
+          "en": "红一师 东岸北上"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.99,
+            32.06
+          ],
+          [
+            102.75,
+            32.16
+          ],
+          [
+            102.86,
+            32.24
+          ],
+          [
+            103.02,
+            32.55
+          ],
+          [
+            103.063,
+            32.601
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-07-09",
+        "endDate": "1935-07-21",
+        "order": 220,
+        "segmentType": "advance",
+        "name": {
+          "zh": "芦花—毛儿盖（攻占毛儿盖）",
+          "en": "芦花—毛儿盖（攻占毛儿盖）"
+        },
+        "description": {
+          "zh": "1935 年 7 月红军由芦花方向进抵毛儿盖，攻打毛儿盖守敌并在此筹粮。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央红军 毛儿盖",
+          "en": "中央红军 毛儿盖"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.174,
+            36.923
+          ],
+          [
+            108.07,
+            36.91
+          ],
+          [
+            107.98,
+            36.89
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-10-21",
+        "endDate": "1935-10-21",
+        "order": 223,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "切尾巴战役反击（吴起镇以西）",
+          "en": "切尾巴战役反击（吴起镇以西）"
+        },
+        "description": {
+          "zh": "1935 年 10 月 21 日红军在吴起镇以西反击尾追的东北军骑兵，击溃其一部。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "中央红军 切尾巴反击",
+          "en": "中央红军 切尾巴反击"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.18,
+            37.37
+          ],
+          [
+            111.2,
+            37.35
+          ],
+          [
+            111.22,
+            37.33
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1936-02-25",
+        "endDate": "1936-03-10",
+        "order": 225,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "关上村—兑九峪战斗（东征）",
+          "en": "关上村—兑九峪战斗（东征）"
+        },
+        "description": {
+          "zh": "1936 年 2 月 25 日关上村、3 月 10 日兑九峪战斗，红军重创晋绥军。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红一方面军 关上村—兑九峪",
+          "en": "红一方面军 关上村—兑九峪"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.575,
+            26.405
+          ],
+          [
+            102.52,
+            26.34
+          ],
+          [
+            102.381,
+            26.29
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-05-05",
+        "endDate": "1935-05-07",
+        "order": 214,
+        "segmentType": "advance",
+        "name": {
+          "zh": "洪门渡—皎平渡（右纵队主力）",
+          "en": "洪门渡—皎平渡（右纵队主力）"
+        },
+        "description": {
+          "zh": "红三军团主力在洪门渡只渡过红十三团后，转向皎平渡；路线为示意。",
+          "en": "红三军团主力在洪门渡只渡过红十三团后，转向皎平渡；路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红三军团 转向皎平渡",
+          "en": "红三军团 转向皎平渡"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.877,
+            25.958
+          ],
+          [
+            102.15,
+            26.1
+          ],
+          [
+            102.381,
+            26.29
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "central-red-army",
+        "startDate": "1935-05-05",
+        "endDate": "1935-05-08",
+        "order": 215,
+        "segmentType": "advance",
+        "name": {
+          "zh": "龙街渡—皎平渡（左纵队主力顺江而下）",
+          "en": "龙街渡—皎平渡（左纵队主力顺江而下）"
+        },
+        "description": {
+          "zh": "红一军团在龙街渡架桥未成后，留少量部队佯渡，主力顺江而下转向皎平渡；路线为示意。",
+          "en": "红一军团在龙街渡架桥未成后，留少量部队佯渡，主力顺江而下转向皎平渡；路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红一军团 转向皎平渡",
+          "en": "红一军团 转向皎平渡"
         }
       }
     }
