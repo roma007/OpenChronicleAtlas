@@ -13,42 +13,22 @@
           [
             104.06,
             37.18
-          ],
-          [
-            102.896,
-            37.471
-          ],
-          [
-            101.967,
-            38.247
-          ],
-          [
-            101.087,
-            38.787
-          ],
-          [
-            100.6,
-            38.9
-          ],
-          [
-            99.82,
-            39.377
           ]
         ]
       },
       "properties": {
         "entityId": "red-4-army",
         "startDate": "1936-10-24",
-        "endDate": "1937-01-20",
+        "endDate": "1936-10-31",
         "order": 30,
         "segmentType": "advance",
         "name": {
-          "zh": "靖远—古浪—永昌—高台",
-          "en": "Jingyuan–Gulang–Yongchang–Gaotai"
+          "zh": "靖远虎豹口—一条山（西路军）",
+          "en": "Jingyuan Hubaokou–Yitiaoshan (West Road Army)"
         },
         "description": {
-          "zh": "西路军由靖远虎豹口渡河西进，经一条山、古浪、永昌、山丹进至临泽、高台。路线为示意，待按行军日志细化。",
-          "en": "The West Route Army crossed at Hubaokou in Jingyuan and moved west through Yitiaoshan, Gulang, Yongchang, and Shandan to Linze and Gaotai. The route is schematic and awaits refinement from march logs."
+          "zh": "10 月 24 日夜，红四方面军第 30 军自靖远虎豹口渡黄河，随后占领一条山；10 月 31 日马家军开始猛攻。",
+          "en": "On the night of 24 October the 30th Army crossed the Yellow River at Hubaokou and moved on Yitiaoshan, where the Ma forces attacked from 31 October."
         },
         "extensions": {
           "precision": "schematic"
@@ -253,7 +233,7 @@
       "properties": {
         "entityId": "red-4-army",
         "startDate": "1937-03-14",
-        "endDate": "1937-05-07",
+        "endDate": "1937-04-30",
         "order": 36,
         "segmentType": "retreat",
         "name": {
@@ -263,6 +243,146 @@
         "description": {
           "zh": "石窝分兵后，李先念率左支队穿行祁连山，经甘新交界到达星星峡，与党中央代表会合。路线为示意，待按行军日志细化。",
           "en": "After the Shiwo dispersal, Li Xiannian led the left detachment through the Qilian Mountains to Xingxingxia on the Gansu–Xinjiang border, where it met the Central Committee’s representatives. The route is schematic and awaits refinement from march logs."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.06,
+            37.18
+          ],
+          [
+            102.896,
+            37.471
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-10-31",
+        "endDate": "1936-11-11",
+        "order": 300,
+        "segmentType": "advance",
+        "name": {
+          "zh": "一条山—古浪（西路军）",
+          "en": "Yitiaoshan–Gulang"
+        },
+        "description": {
+          "zh": "11 月初，河西部队由一条山向古浪方向前进，11 月 11 日红九军在古浪与马家军血战。",
+          "en": "In early November the Hexi force moved from Yitiaoshan toward Gulang, where the 9th Corps fought the Ma forces from 11 November."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.896,
+            37.471
+          ],
+          [
+            101.967,
+            38.247
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-11-11",
+        "endDate": "1936-11-18",
+        "order": 301,
+        "segmentType": "advance",
+        "name": {
+          "zh": "古浪—永昌（西路军）",
+          "en": "Gulang–Yongchang"
+        },
+        "description": {
+          "zh": "古浪血战后，西路军向永昌方向转移，11 月 18 日占领永昌。",
+          "en": "After Gulang the West Road Army moved to Yongchang, occupied on 18 November."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.967,
+            38.247
+          ],
+          [
+            101.087,
+            38.787
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-11-18",
+        "endDate": "1936-11-25",
+        "order": 302,
+        "segmentType": "advance",
+        "name": {
+          "zh": "永昌—山丹（西路军）",
+          "en": "Yongchang–Shandan"
+        },
+        "description": {
+          "zh": "11 月 18 日至 25 日，西路军占领永昌、山丹，在东起凉州以西四十里铺、西至山丹的狭长地带建立根据地。",
+          "en": "From 18 to 25 November the West Road Army occupied Yongchang and Shandan and established a base along the Hexi corridor."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.087,
+            38.787
+          ],
+          [
+            100.6,
+            38.9
+          ],
+          [
+            99.82,
+            39.377
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1936-11-25",
+        "endDate": "1937-01-01",
+        "order": 303,
+        "segmentType": "advance",
+        "name": {
+          "zh": "山丹—临泽—高台（西路军）",
+          "en": "Shandan–Linze–Gaotai"
+        },
+        "description": {
+          "zh": "11 月下旬至 12 月 28 日，西路军在永昌、山丹苦战；12 月 28 日突围西进，1937 年 1 月 1 日红五军攻占高台。",
+          "en": "Through late November and December the West Road Army fought at Yongchang and Shandan, broke out on 28 December, and took Gaotai on 1 January 1937."
         },
         "extensions": {
           "precision": "schematic"

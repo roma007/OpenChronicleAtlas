@@ -22,7 +22,7 @@ export const ch0 = {
       lines: [
         { t: "一九三四年夏天，陕北苏区也遭到“围剿”。", event: "kmt-shaanbei-first-encirclement-1934-05", date: "1934-07-08", bind: "shaanbei-first-encirclement-1934-07", zoom: 7.5, lng: 110.25, lat: 37.95 },
         { t: "一九三五年一月，陕北省苏维埃政府和红二十七军成立。", event: "shaanbei-soviet-1935-01" },
-        { t: "二月，周家硷会议把陕甘边和陕北两块苏区统一起来。", event: "zhoujiachan-1935-02" },
+        { t: "二月，周家硷会议把陕甘边和陕北两块苏区统一起来。", event: "zhoujiachan-1935-02", zoom: 7.8, lng: 110.0, lat: 37.1 },
         { t: "五月，西北军委前敌总指挥部成立，刘志丹任总指挥。", event: "xibei-command-1935-05", date: "1935-05-01" },
         { t: "红军连克安定、安塞、靖边、延长、延川、保安六座县城，两块苏区连成一片。", event: "six-counties-1935-06", date: "1935-05-10", bind: ["anding-1935-05", "ansai-1935-05", "jingbian-1935-05", "yanchang-1935-05", "yanchuan-1935-06", "baoan-1935-06"], zoom: 8, lng: 109.3, lat: 37.05, toDate: "1935-06-30" },
       ],
@@ -31,7 +31,7 @@ export const ch0 = {
       id: "c0s3",
       atlasTime: "1935-11-06",
       lines: [
-        { t: "中央红军到陕北后，纠正了这里的错误肃反，救出刘志丹等一批干部。", event: "xiangbizibay-1935-11", date: "1935-11-06" },
+        { t: "中央红军到陕北后，纠正了这里的错误肃反，救出刘志丹等一批干部。", event: "xiangbizibay-1935-11", date: "1935-11-06", zoom: 7.8, lng: 109.8, lat: 36.8 },
         { t: "陕北，从此成了长征的落脚点，也成了中国革命新的出发点。", date: "1935-11-07" },
       ],
     },

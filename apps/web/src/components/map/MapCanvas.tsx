@@ -1904,15 +1904,19 @@ export function MapCanvas() {
         storyEntityIds.size === 0 &&
         focusing &&
         !focusEventIds.has(entry.feature.properties.entityId);
+      // 全国/大西北收束全景不褪色、不退灰：让各路红军走过的路线同时以本色可见。
+      const overviewNoFade = storyEntityIds.size > 0 && zoom <= 5.2;
       // 国民党军的追堵线本来就淡，继续按「压暗」处理；只把其它红军主体退成灰线
       const shouldGhost =
         storyEntityIds.size > 0 &&
+        !overviewNoFade &&
         !storyEntityIds.has(entry.feature.properties.entityId) &&
         !entry.feature.properties.entityId.startsWith('kmt-');
       const shouldEmphasize =
         storyEntityIds.size > 0 && storyEntityIds.has(entry.feature.properties.entityId);
       const shouldStale =
         storyEntityIds.size > 0 &&
+        !overviewNoFade &&
         progress >= 0.999 &&
         entry.feature.properties.endDate < staleCutoffIso;
       if (

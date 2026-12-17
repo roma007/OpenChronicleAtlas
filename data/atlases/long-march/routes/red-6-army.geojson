@@ -87,58 +87,22 @@
           [
             110.35,
             27.25
-          ],
-          [
-            110.18,
-            26.65
-          ],
-          [
-            109.8,
-            27.15
-          ],
-          [
-            109.55,
-            27.45
-          ],
-          [
-            108.23,
-            27.51
-          ],
-          [
-            106.15,
-            26.9
-          ],
-          [
-            106.03,
-            27.03
-          ],
-          [
-            105.6,
-            27.2
-          ],
-          [
-            105.51,
-            27.15
-          ],
-          [
-            105.29,
-            27.3
           ]
         ]
       },
       "properties": {
         "entityId": "red-6-army",
         "startDate": "1935-11-19",
-        "endDate": "1936-02-26",
+        "endDate": "1935-12-18",
         "order": 2,
         "segmentType": "advance",
         "name": {
-          "zh": "桑植—湘中—石阡—鸭池河—黔西—大定—毕节（红六军团）",
-          "en": "Sangzhi–central Hunan–Shiqian–Yachihe–Qianxi–Dading–Bijie (Sixth Army Group)"
+          "zh": "桑植—大庸—沅陵—辰溪—溆浦—洞口（红六军团湘中段）",
+          "en": "Sangzhi–Dayong–Yuanling–Chenxi–Xupu–Dongkou"
         },
         "description": {
-          "zh": "1935 年 11 月 19 日红二、六军团自桑植突围，经大庸、沅陵、辰溪、溆浦、洞口、绥宁瓦屋塘、芷江便水，再经石阡、鸭池河、黔西、大定、毕节。路线为示意，按行军日志补点。",
-          "en": "From 19 November 1935 the Second and Sixth Army Groups moved from Sangzhi through central Hunan and Wawutang/Bianshui, then via Shiqian and the Yachi River to Qianxi, Dading and Bijie."
+          "zh": "1935 年 11 月 19 日红六军团随红二、六军团从桑植出发，经湘中地区进至洞口。",
+          "en": "From 19 November 1935 the Sixth Army moved with the Second and Sixth Army Corps from Sangzhi through central Hunan to Dongkou."
         },
         "extensions": {
           "precision": "schematic"
@@ -782,6 +746,162 @@
         "label": {
           "zh": "红六军团 围攻龙山",
           "en": "红六军团 围攻龙山"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.35,
+            27.25
+          ],
+          [
+            110.18,
+            26.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1935-12-19",
+        "endDate": "1935-12-22",
+        "order": 203,
+        "segmentType": "advance",
+        "name": {
+          "zh": "洞口—绥宁瓦屋塘（红六军团）",
+          "en": "Dongkou–Wawutang"
+        },
+        "description": {
+          "zh": "12 月 19—22 日，红六军团由洞口进至绥宁瓦屋塘，22 日与陶广纵队遭遇。",
+          "en": "From 19 to 22 December the Sixth Army moved from Dongkou to Wawutang, where it met Tao Guang’s column."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.18,
+            26.65
+          ],
+          [
+            109.8,
+            27.15
+          ],
+          [
+            109.55,
+            27.45
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1935-12-23",
+        "endDate": "1936-01-06",
+        "order": 204,
+        "segmentType": "advance",
+        "name": {
+          "zh": "瓦屋塘—芷江便水（红六军团）",
+          "en": "Wawutang–Bianshui"
+        },
+        "description": {
+          "zh": "12 月下旬至 1936 年 1 月 6 日，红六军团由瓦屋塘转至芷江便水。",
+          "en": "From late December to 6 January 1936 the Sixth Army moved from Wawutang to Bianshui."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.55,
+            27.45
+          ],
+          [
+            108.23,
+            27.51
+          ],
+          [
+            106.15,
+            26.9
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1936-01-06",
+        "endDate": "1936-02-02",
+        "order": 205,
+        "segmentType": "advance",
+        "name": {
+          "zh": "便水—石阡—鸭池河（红六军团）",
+          "en": "Bianshui–Shiqian–Yachihe"
+        },
+        "description": {
+          "zh": "1 月 6 日至 2 月 2 日，红六军团经石阡西进，2 月 2 日渡过鸭池河。",
+          "en": "From 6 January to 2 February the Sixth Army moved via Shiqian and crossed the Yachi River on 2 February."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.15,
+            26.9
+          ],
+          [
+            106.03,
+            27.03
+          ],
+          [
+            105.6,
+            27.2
+          ],
+          [
+            105.51,
+            27.15
+          ],
+          [
+            105.29,
+            27.3
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-6-army",
+        "startDate": "1936-02-02",
+        "endDate": "1936-02-26",
+        "order": 206,
+        "segmentType": "advance",
+        "name": {
+          "zh": "鸭池河—黔西—大定—毕节（红六军团）",
+          "en": "Yachihe–Qianxi–Dading–Bijie"
+        },
+        "description": {
+          "zh": "2 月 2 日渡鸭池河进占黔西；19 日红十七师在大定将军山、七家田伏击万耀煌纵队；随后转至毕节。",
+          "en": "The Sixth Army crossed the Yachi River on 2 February, fought at Jiangjunshan on 19 February, and moved on to Bijie."
+        },
+        "extensions": {
+          "precision": "schematic"
         }
       }
     }
