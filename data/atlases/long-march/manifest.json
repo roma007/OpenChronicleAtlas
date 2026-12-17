@@ -579,6 +579,54 @@
         "zh": "国民党军预备军（陈调元部），1934 年 10 月在皖赣边参与围剿红七军团。",
         "en": "The KMT Reserve Army under Chen Diaoyuan, which took part in encircling the Red 7th Army Corps in the Anhui–Jiangxi border area in October 1934."
       }
+    },
+    {
+      "id": "hexi-soviet-area",
+      "name": {
+        "zh": "西路军永凉根据地（根据地范围）",
+        "en": "West Road Army Yong–Liang Base Area (extent)"
+      },
+      "color": "#9F1239",
+      "order": 9.4,
+      "description": {
+        "zh": "西路军永凉根据地的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。",
+        "en": "Schematic extent layer for the West Road Army Yong–Liang Base Area; used only for the base-area overlay."
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "min-xi-guerrilla-area",
+      "name": {
+        "zh": "闽西游击区（根据地范围）",
+        "en": "Western Fujian Guerrilla Area (extent)"
+      },
+      "color": "#0F766E",
+      "order": 9.5,
+      "description": {
+        "zh": "闽西游击区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。",
+        "en": "Schematic extent layer for the Western Fujian Guerrilla Area; used only for the base-area overlay."
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "gan-yue-bian-guerrilla-area",
+      "name": {
+        "zh": "赣粤边游击区（根据地范围）",
+        "en": "Gan–Yue Border Guerrilla Area (extent)"
+      },
+      "color": "#B45309",
+      "order": 9.6,
+      "description": {
+        "zh": "赣粤边游击区的示意覆盖层，只用于地图上的根据地范围，不参与事件与路线归属。",
+        "en": "Schematic extent layer for the Gan–Yue Border Guerrilla Area; used only for the base-area overlay."
+      },
+      "extensions": {
+        "legend": false
+      }
     }
   ],
   "tags": [
@@ -587,7 +635,7 @@
     "长征"
   ],
   "license": "All Rights Reserved（LicenseRef-Atlas-Proprietary-1.0；第三方内容见 ATTRIBUTION.md）",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "coverText": {
     "years": "1933 — 1937",
     "brand": "史迹时空",

@@ -1552,7 +1552,7 @@
       },
       "properties": {
         "entityId": "kmt-guizhou-army",
-        "startDate": "1935-02-25",
+        "startDate": "1935-02-24",
         "endDate": "1935-02-26",
         "order": 108,
         "segmentType": "defense",
@@ -1643,7 +1643,7 @@
       "properties": {
         "entityId": "kmt-shaanxi-army",
         "startDate": "1934-02-01",
-        "endDate": "1934-02-28",
+        "endDate": "1934-05-31",
         "order": 110,
         "segmentType": "advance",
         "name": {
@@ -1689,7 +1689,7 @@
       "properties": {
         "entityId": "kmt-shaanxi-army",
         "startDate": "1934-02-01",
-        "endDate": "1934-02-28",
+        "endDate": "1934-05-31",
         "order": 111,
         "segmentType": "advance",
         "name": {
@@ -1735,7 +1735,7 @@
       "properties": {
         "entityId": "kmt-shaanxi-army",
         "startDate": "1934-02-01",
-        "endDate": "1934-02-28",
+        "endDate": "1934-05-31",
         "order": 112,
         "segmentType": "advance",
         "name": {
@@ -1781,7 +1781,7 @@
       "properties": {
         "entityId": "kmt-shaanxi-army",
         "startDate": "1934-02-01",
-        "endDate": "1934-02-28",
+        "endDate": "1934-05-31",
         "order": 113,
         "segmentType": "advance",
         "name": {
@@ -3231,7 +3231,7 @@
       "properties": {
         "entityId": "kmt-hunan-army",
         "startDate": "1933-09-01",
-        "endDate": "1933-10-01",
+        "endDate": "1934-10-10",
         "order": 25,
         "segmentType": "defense",
         "name": {
@@ -3449,7 +3449,7 @@
       "properties": {
         "entityId": "kmt-guangdong-army",
         "startDate": "1933-09-01",
-        "endDate": "1933-10-01",
+        "endDate": "1934-10-10",
         "order": 29,
         "segmentType": "defense",
         "name": {
@@ -4075,7 +4075,7 @@
       "properties": {
         "entityId": "kmt-central-army",
         "startDate": "1933-09-01",
-        "endDate": "1933-10-01",
+        "endDate": "1934-04-28",
         "order": 150,
         "segmentType": "defense",
         "name": {
@@ -4199,6 +4199,766 @@
           111.44,
           25.5
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.94,
+            31.93
+          ],
+          [
+            105.93,
+            31.74
+          ],
+          [
+            105.99,
+            31.58
+          ],
+          [
+            106.05,
+            31.35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-sichuan-army",
+        "startDate": "1935-03-28",
+        "endDate": "1935-04-21",
+        "order": 125,
+        "segmentType": "defense",
+        "name": {
+          "zh": "川军嘉陵江防线（苍溪—阆中—剑阁）",
+          "en": "川军嘉陵江防线（苍溪—阆中—剑阁）"
+        },
+        "description": {
+          "zh": "川军刘湘等部沿嘉陵江西岸设防，企图阻止红四方面军西渡，被红军突破。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "川军 嘉陵江防线",
+          "en": "川军 嘉陵江防线"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.23,
+            30.27
+          ],
+          [
+            103.31,
+            30.22
+          ],
+          [
+            103.31,
+            30.13
+          ],
+          [
+            103.23,
+            30.09
+          ],
+          [
+            103.15,
+            30.13
+          ],
+          [
+            103.15,
+            30.22
+          ],
+          [
+            103.23,
+            30.27
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-sichuan-army",
+        "startDate": "1935-11-13",
+        "endDate": "1935-11-21",
+        "order": 126,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "川军百丈关反扑（北、东、南三面）",
+          "en": "川军百丈关反扑（北、东、南三面）"
+        },
+        "description": {
+          "zh": "川军刘湘调集 80 余团，在飞机大炮掩护下从北、东、南三面反扑百丈关。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "川军 百丈关反扑",
+          "en": "川军 百丈关反扑"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.83,
+            27.5
+          ],
+          [
+            106.92,
+            27.72
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-sichuan-army",
+        "startDate": "1935-03-11",
+        "endDate": "1935-03-11",
+        "order": 127,
+        "segmentType": "advance",
+        "name": {
+          "zh": "川军三个旅进占遵义",
+          "en": "川军三个旅进占遵义"
+        },
+        "description": {
+          "zh": "1935 年 3 月 11 日川军三个旅进占遵义，压缩红军机动空间。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign"
+        },
+        "label": {
+          "zh": "川军 进占遵义",
+          "en": "川军 进占遵义"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106,
+            28.27
+          ],
+          [
+            105.8,
+            28.36
+          ],
+          [
+            105.6,
+            28.5
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-sichuan-army",
+        "startDate": "1935-03-01",
+        "endDate": "1935-03-11",
+        "order": 128,
+        "segmentType": "advance",
+        "name": {
+          "zh": "郭勋祺部川南—黔北追击（3 月初）",
+          "en": "郭勋祺部川南—黔北追击（3 月初）"
+        },
+        "description": {
+          "zh": "刘湘一面派郭勋祺部追击中央红军，一面保存实力。路线为示意，待史料细化。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "川军 郭勋祺追击",
+          "en": "川军 郭勋祺追击"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.27,
+            27.76
+          ],
+          [
+            106.35,
+            27.73
+          ],
+          [
+            106.31,
+            27.69
+          ],
+          [
+            106.25,
+            27.71
+          ],
+          [
+            106.31,
+            27.725
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-03-11",
+        "endDate": "1935-03-16",
+        "order": 152,
+        "segmentType": "defense",
+        "name": {
+          "zh": "周浑元纵队 鲁班场防线",
+          "en": "周浑元纵队 鲁班场防线"
+        },
+        "description": {
+          "zh": "周浑元纵队三个师依托鲁班场一线碉堡工事固守。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "中央军 周浑元 鲁班场防线",
+          "en": "中央军 周浑元 鲁班场防线"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.5,
+            35.1
+          ],
+          [
+            105.2,
+            35.3
+          ],
+          [
+            104.9,
+            35.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1936-10-22",
+        "endDate": "1936-10-23",
+        "order": 153,
+        "segmentType": "advance",
+        "name": {
+          "zh": "王均、毛炳文部 追击华家岭",
+          "en": "王均、毛炳文部 追击华家岭"
+        },
+        "description": {
+          "zh": "国民党军王均、毛炳文部尾追红五军，在会宁大墩梁一带进攻。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 王均、毛炳文",
+          "en": "中央军 王均、毛炳文"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.5,
+            25.6
+          ],
+          [
+            116.66,
+            25.57
+          ],
+          [
+            116.78,
+            25.56
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1934-09-01",
+        "endDate": "1934-09-03",
+        "order": 154,
+        "segmentType": "advance",
+        "name": {
+          "zh": "东路军李延年纵队 温坊方向",
+          "en": "东路军李延年纵队 温坊方向"
+        },
+        "description": {
+          "zh": "国民党东路军李延年纵队进至连城温坊，遭红军伏击。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 李延年纵队",
+          "en": "中央军 李延年纵队"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.58,
+            25.64
+          ],
+          [
+            116.52,
+            25.65
+          ],
+          [
+            116.45,
+            25.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1934-09-23",
+        "endDate": "1934-09-30",
+        "order": 155,
+        "segmentType": "advance",
+        "name": {
+          "zh": "东路军进攻松毛岭",
+          "en": "东路军进攻松毛岭"
+        },
+        "description": {
+          "zh": "国民党东路军在飞机大炮掩护下猛攻松毛岭。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 东路军 进攻松毛岭",
+          "en": "中央军 东路军 进攻松毛岭"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.58,
+            27.55
+          ],
+          [
+            106.54,
+            27.49
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-guizhou-army",
+        "startDate": "1935-04-04",
+        "endDate": "1935-04-05",
+        "order": 109,
+        "segmentType": "advance",
+        "name": {
+          "zh": "黔军五个团 追击老木孔",
+          "en": "黔军五个团 追击老木孔"
+        },
+        "description": {
+          "zh": "黔军五个团追击红九军团至金沙老木孔，反遭伏击。路线为示意，番号待核。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "黔军 追击老木孔",
+          "en": "黔军 追击老木孔"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.5,
+            27.5
+          ],
+          [
+            106.43,
+            27.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-03-31",
+        "endDate": "1935-04-01",
+        "order": 156,
+        "segmentType": "advance",
+        "name": {
+          "zh": "周浑元部别动队 苦茶园方向",
+          "en": "周浑元部别动队 苦茶园方向"
+        },
+        "description": {
+          "zh": "周浑元部别动队在苦茶园与红五军团后卫遭遇。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 周浑元别动队",
+          "en": "中央军 周浑元别动队"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.68,
+            26.57
+          ],
+          [
+            110.15,
+            26.5
+          ],
+          [
+            110.32,
+            26.33
+          ],
+          [
+            110.63,
+            26.73
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-hunan-army",
+        "startDate": "1934-12-10",
+        "endDate": "1934-12-18",
+        "order": 34,
+        "segmentType": "defense",
+        "name": {
+          "zh": "湘军刘建绪等部 湘西南口袋部署",
+          "en": "湘军刘建绪等部 湘西南口袋部署"
+        },
+        "description": {
+          "zh": "国民党军在靖州—绥宁—城步—武冈方向预设重兵，企图围歼北上湘西的红军。路线为示意，具体番号待核。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "湘军 湘西南口袋",
+          "en": "湘军 湘西南口袋"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.53,
+            27.3
+          ],
+          [
+            106.565,
+            27.26
+          ],
+          [
+            106.6,
+            27.29
+          ],
+          [
+            106.62,
+            27.24
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-guizhou-army",
+        "startDate": "1935-03-29",
+        "endDate": "1935-03-30",
+        "order": 110,
+        "segmentType": "defense",
+        "name": {
+          "zh": "黔军 乌江江口—大塘—梯子岩渡口防线",
+          "en": "黔军 乌江江口—大塘—梯子岩渡口防线"
+        },
+        "description": {
+          "zh": "黔军守备江口、大塘、梯子岩渡口，被红三团袭击击溃。路线为示意，番号待核。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "黔军 乌江渡口防线",
+          "en": "黔军 乌江渡口防线"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            119.296,
+            26.074
+          ],
+          [
+            119.36,
+            26.12
+          ],
+          [
+            119.42,
+            26.04
+          ],
+          [
+            119.296,
+            26.074
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-19th-route-army",
+        "startDate": "1933-11-20",
+        "endDate": "1934-01-08",
+        "order": 2,
+        "segmentType": "defense",
+        "name": {
+          "zh": "十九路军 福州起事与周边布防",
+          "en": "十九路军 福州起事与周边布防"
+        },
+        "description": {
+          "zh": "1933 年 11 月 20 日十九路军在福州发动福建事变，成立中华共和国人民革命政府，并在福州周边布防。路线为示意。",
+          "en": "1933 年 11 月 20 日十九路军在福州发动福建事变，成立中华共和国人民革命政府，并在福州周边布防。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "十九路军 福州布防",
+          "en": "十九路军 福州布防"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.75,
+            26.82
+          ],
+          [
+            114.9,
+            26.55
+          ],
+          [
+            115.2,
+            26.31
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1934-08-28",
+        "endDate": "1934-10-14",
+        "order": 158,
+        "segmentType": "advance",
+        "name": {
+          "zh": "周浑元纵队 泰和—兴国进攻",
+          "en": "周浑元纵队 泰和—兴国进攻"
+        },
+        "description": {
+          "zh": "周浑元纵队六个师由泰和方向向兴国推进，红军节节防御。路线为示意。",
+          "en": "周浑元纵队六个师由泰和方向向兴国推进，红军节节防御。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 周浑元纵队",
+          "en": "中央军 周浑元纵队"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.64,
+            27.59
+          ],
+          [
+            106.4,
+            27.45
+          ],
+          [
+            106.2,
+            27.46
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-03-29",
+        "endDate": "1935-03-31",
+        "order": 159,
+        "segmentType": "advance",
+        "name": {
+          "zh": "周浑元、吴奇伟纵队 被假电调往新场",
+          "en": "周浑元、吴奇伟纵队 被假电调往新场"
+        },
+        "description": {
+          "zh": "两部主力先头抵泮水，被假电调往泮水、新场，31 日进至打鼓新场。路线为示意。",
+          "en": "两部主力先头抵泮水，被假电调往泮水、新场，31 日进至打鼓新场。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "中央军 被假电调开",
+          "en": "中央军 被假电调开"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.92,
+            27.72
+          ],
+          [
+            106.64,
+            27.59
+          ],
+          [
+            106.48,
+            27.64
+          ],
+          [
+            106.37,
+            27.85
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-central-army",
+        "startDate": "1935-03-05",
+        "endDate": "1935-03-28",
+        "order": 160,
+        "segmentType": "defense",
+        "name": {
+          "zh": "遵仁封锁线（遵义—鸭溪—白腊坎—长干山—枫香坝—茅台）",
+          "en": "遵仁封锁线（遵义—鸭溪—白腊坎—长干山—枫香坝—茅台）"
+        },
+        "description": {
+          "zh": "国民党军在遵义、鸭溪、白腊坎、长干山、枫香坝、茅台一线筑碉封锁，企图困死红军于黔北。路线为示意。",
+          "en": "国民党军在遵义、鸭溪、白腊坎、长干山、枫香坝、茅台一线筑碉封锁，企图困死红军于黔北。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "中央军 遵仁封锁线",
+          "en": "中央军 遵仁封锁线"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.3,
+            39.02
+          ],
+          [
+            100.22,
+            39.06
+          ],
+          [
+            100.13,
+            39.1
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-qinghai-army",
+        "startDate": "1937-03-12",
+        "endDate": "1937-03-12",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "马家军 进攻梨园口",
+          "en": "马家军 进攻梨园口"
+        },
+        "description": {
+          "zh": "马家军重兵进攻临泽梨园口。路线为示意。",
+          "en": "马家军重兵进攻临泽梨园口。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "马家军 进攻梨园口",
+          "en": "马家军 进攻梨园口"
+        }
       }
     }
   ]

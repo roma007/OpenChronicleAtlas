@@ -1781,8 +1781,8 @@
             33.47688
           ],
           [
-            103.6,
-            34.1
+            103.894,
+            34.109
           ],
           [
             104.39,
@@ -2056,6 +2056,336 @@
         },
         "extensions": {
           "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.63,
+            25.72
+          ],
+          [
+            102.6,
+            25.7
+          ],
+          [
+            102.57,
+            25.67
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-2-army",
+        "startDate": "1936-04-08",
+        "endDate": "1936-04-09",
+        "order": 201,
+        "segmentType": "defense",
+        "name": {
+          "zh": "六甲阻击战（红六师）",
+          "en": "六甲阻击战（红六师）"
+        },
+        "description": {
+          "zh": "1936 年 4 月 9 日红六师在六甲阻击追兵，掩护主力西进。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红二军团 六甲阻击",
+          "en": "红二军团 六甲阻击"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.15,
+            29.4
+          ],
+          [
+            110.6,
+            29.1
+          ],
+          [
+            111.2,
+            29
+          ],
+          [
+            111.5,
+            28.98
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-2-army",
+        "startDate": "1934-12-15",
+        "endDate": "1934-12-30",
+        "order": 26,
+        "segmentType": "advance",
+        "name": {
+          "zh": "桑植—大庸—桃源—常德（常德牵制）",
+          "en": "桑植—大庸—桃源—常德（常德牵制）"
+        },
+        "description": {
+          "zh": "1934 年 12 月红二、六军团出击常德、桃源，牵制湘军。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红二军团 常德牵制",
+          "en": "红二军团 常德牵制"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.99,
+            32.06
+          ],
+          [
+            102.75,
+            32.16
+          ],
+          [
+            102.86,
+            32.24
+          ],
+          [
+            103.02,
+            32.55
+          ],
+          [
+            103.063,
+            32.601
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1935-07-09",
+        "endDate": "1935-07-21",
+        "order": 37,
+        "segmentType": "advance",
+        "name": {
+          "zh": "芦花—毛儿盖（红四方面军）",
+          "en": "芦花—毛儿盖（红四方面军）"
+        },
+        "description": {
+          "zh": "红四方面军一部由芦花北上毛儿盖，参加攻打毛儿盖和筹粮。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红四方面军 毛儿盖",
+          "en": "红四方面军 毛儿盖"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106,
+            32.4
+          ],
+          [
+            105.95,
+            32.4
+          ],
+          [
+            105.86,
+            32.43
+          ],
+          [
+            105.84,
+            32.44
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1935-01-22",
+        "endDate": "1935-01-29",
+        "order": 40,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "川陕—广元—昭化（广昭战役）",
+          "en": "川陕—广元—昭化（广昭战役）"
+        },
+        "description": {
+          "zh": "1935 年 1 月下旬红四方面军发起广昭战役，包围广元、昭化，扫清外围。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红四方面军 广昭战役",
+          "en": "红四方面军 广昭战役"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.26,
+            32.83
+          ],
+          [
+            106.45,
+            33
+          ],
+          [
+            106.67,
+            33.15
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1935-02-03",
+        "endDate": "1935-02-09",
+        "order": 41,
+        "segmentType": "advance",
+        "name": {
+          "zh": "苍溪—宁强—勉县（陕南战役）",
+          "en": "苍溪—宁强—勉县（陕南战役）"
+        },
+        "description": {
+          "zh": "1935 年 2 月红四方面军发起陕南战役，调动敌军，为嘉陵江渡江创造条件。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign"
+        },
+        "label": {
+          "zh": "红四方面军 陕南战役",
+          "en": "红四方面军 陕南战役"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.32,
+            31.72
+          ],
+          [
+            104.279,
+            31.687
+          ],
+          [
+            104.25,
+            31.64
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-4-army",
+        "startDate": "1935-05-10",
+        "endDate": "1935-05-22",
+        "order": 42,
+        "segmentType": "defense",
+        "name": {
+          "zh": "千佛山—伏泉山阻击战（红四方面军一部）",
+          "en": "千佛山—伏泉山阻击战（红四方面军一部）"
+        },
+        "description": {
+          "zh": "红四方面军一部坚守千佛山、伏泉山一线，阻击川军，掩护主力西进。路线为示意。",
+          "en": "Illustrative schematic route, pending historical review."
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红四方面军 千佛山阻击",
+          "en": "红四方面军 千佛山阻击"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.4,
+            29.47
+          ],
+          [
+            109.44,
+            29.49
+          ],
+          [
+            109.48,
+            29.46
+          ],
+          [
+            109.45,
+            29.43
+          ],
+          [
+            109.41,
+            29.44
+          ],
+          [
+            109.4,
+            29.47
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-2-army",
+        "startDate": "1935-06-18",
+        "endDate": "1935-07-27",
+        "order": 202,
+        "segmentType": "defense",
+        "name": {
+          "zh": "围攻龙山县城（红二、六军团）",
+          "en": "围攻龙山县城（红二、六军团）"
+        },
+        "description": {
+          "zh": "1935 年 6 月 18 日至 7 月 27 日红二、六军团围攻龙山县城，牵制湘军。路线为示意。",
+          "en": "1935 年 6 月 18 日至 7 月 27 日红二、六军团围攻龙山县城，牵制湘军。路线为示意。"
+        },
+        "extensions": {
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
+        },
+        "label": {
+          "zh": "红二军团 围攻龙山",
+          "en": "红二军团 围攻龙山"
         }
       }
     }

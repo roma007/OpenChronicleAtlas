@@ -29,9 +29,11 @@
           "id": "c0s1",
           "eventIds": [
             "zhaojin-1933-10",
+            "baojiazhai-1933-11",
+            "nanliang-base-1933-11",
             "kmt-first-encirclement-1934-02",
-            "sandaochuan-1934-03",
-            "xihuachi-1934-04"
+            "xihuachi-1934-04",
+            "sandaochuan-1934-03"
           ],
           "atlasTime": "1933-10-12",
           "audio": "audio/c0s1-yunjian.m4a",
@@ -52,6 +54,15 @@
                 "toDate": "1933-10-18"
               },
               {
+                "atMs": 14244,
+                "eventId": "baojiazhai-1933-11",
+                "date": "1933-11-03",
+                "toDate": "1933-11-05",
+                "zoom": 7.5,
+                "lng": 108.28,
+                "lat": 35.85
+              },
+              {
                 "atMs": 23467,
                 "eventId": "kmt-first-encirclement-1934-02",
                 "date": "1934-02-01",
@@ -62,11 +73,11 @@
               },
               {
                 "atMs": 28541,
-                "eventId": "sandaochuan-1934-03",
-                "date": "1934-03-15",
+                "eventId": "xihuachi-1934-04",
+                "date": "1934-04-11",
                 "zoom": 8,
-                "lng": 108.2,
-                "lat": 36.1
+                "lng": 108.1,
+                "lat": 35.96
               }
             ]
           },
@@ -78,18 +89,26 @@
             "kmt-shaanbei-first-encirclement-1934-05",
             "shaanbei-first-encirclement-1934-07",
             "shaanbei-soviet-1935-01",
-            "six-counties-1935-06"
+            "zhoujiachan-1935-02",
+            "xibei-command-1935-05",
+            "six-counties-1935-06",
+            "anding-1935-05",
+            "ansai-1935-05",
+            "jingbian-1935-05",
+            "yanchang-1935-05",
+            "yanchuan-1935-06",
+            "baoan-1935-06"
           ],
           "atlasTime": "1934-07-08",
           "audio": "audio/c0s2-yunjian.m4a",
           "text": {
-            "zh": "一九三四年夏天，陕北苏区也遭到“围剿”。一九三五年一月，陕北省苏维埃政府和红二十七军成立；二月，周家硷会议把陕甘边和陕北两块苏区统一起来。五月，西北军委前敌总指挥部成立，刘志丹任总指挥；红军连克安定、安塞、靖边、延长、延川、保安六座县城，两块苏区连成一片。"
+            "zh": "一九三四年夏天，陕北苏区也遭到“围剿”。一九三五年一月，陕北省苏维埃政府和红二十七军成立。二月，周家硷会议把陕甘边和陕北两块苏区统一起来。五月，西北军委前敌总指挥部成立，刘志丹任总指挥。红军连克安定、安塞、靖边、延长、延川、保安六座县城，两块苏区连成一片。"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
-                "atMs": 100,
+                "atMs": 101,
                 "eventId": "kmt-shaanbei-first-encirclement-1934-05",
                 "date": "1934-07-08",
                 "toDate": "1934-08-07",
@@ -98,15 +117,29 @@
                 "lat": 37.95
               },
               {
-                "atMs": 4618,
+                "atMs": 4633,
                 "eventId": "shaanbei-soviet-1935-01",
                 "date": "1935-01-25",
                 "toDate": "1935-01-31"
               },
               {
-                "atMs": 15681,
+                "atMs": 10537,
+                "eventId": "zhoujiachan-1935-02",
+                "date": "1935-02-05"
+              },
+              {
+                "atMs": 16127,
+                "eventId": "xibei-command-1935-05",
+                "date": "1935-05-01"
+              },
+              {
+                "atMs": 21744,
                 "eventId": "six-counties-1935-06",
-                "date": "1935-06-30"
+                "date": "1935-05-10",
+                "toDate": "1935-06-30",
+                "zoom": 8,
+                "lng": 109.3,
+                "lat": 37.05
               }
             ]
           },
@@ -220,10 +253,17 @@
                 "date": "1933-10-26"
               },
               {
+                "atMs": 4048,
+                "date": "1933-10-26"
+              },
+              {
                 "atMs": 14938,
                 "eventId": "fujian-incident-1933-11",
-                "date": "1933-11-20",
-                "toDate": "1933-12-20"
+                "date": "1933-11-20"
+              },
+              {
+                "atMs": 17978,
+                "date": "1933-11-20"
               }
             ]
           },
@@ -247,21 +287,35 @@
                 "atMs": 100,
                 "eventId": "kmt-fujian-suppression-1933-12",
                 "date": "1933-12-01",
-                "toDate": "1933-12-15",
                 "zoom": 8,
                 "lng": 118,
                 "lat": 27
               },
               {
+                "atMs": 4724,
+                "date": "1933-12-01"
+              },
+              {
                 "atMs": 9460,
-                "date": "1933-12-15"
+                "date": "1933-12-15",
+                "zoom": 6.5,
+                "lng": 118.8,
+                "lat": 28.6
               },
               {
                 "atMs": 21017,
                 "date": "1933-12-15"
               },
               {
+                "atMs": 23494,
+                "date": "1933-12-15"
+              },
+              {
                 "atMs": 35555,
+                "date": "1933-12-20"
+              },
+              {
+                "atMs": 40319,
                 "date": "1933-12-20"
               }
             ]
@@ -272,6 +326,8 @@
           "id": "c1s1b",
           "eventIds": [
             "cpc-fifth-plenum-1934-01",
+            "fujian-incident-1933-11",
+            "kmt-fujian-suppression-1933-12",
             "shaxian-1934-01",
             "guangchang-defense-1934-04"
           ],
@@ -286,11 +342,16 @@
               {
                 "atMs": 101,
                 "eventId": "cpc-fifth-plenum-1934-01",
-                "date": "1934-01-15"
+                "date": "1934-01-15",
+                "toDate": "1934-01-18"
               },
               {
                 "atMs": 11444,
-                "date": "1934-01-15"
+                "eventId": "fujian-incident-1933-11",
+                "date": "1934-01-21",
+                "zoom": 7,
+                "lng": 119,
+                "lat": 26
               },
               {
                 "atMs": 17890,
@@ -299,6 +360,10 @@
                 "zoom": 8,
                 "lng": 118,
                 "lat": 26.5
+              },
+              {
+                "atMs": 24226,
+                "date": "1934-01-25"
               },
               {
                 "atMs": 28596,
@@ -342,6 +407,15 @@
                 "atMs": 20507,
                 "date": "1934-07-31",
                 "zoom": 8
+              },
+              {
+                "atMs": 24466,
+                "eventId": "gaohunao-1934-08",
+                "date": "1934-07-31",
+                "toDate": "1934-08-29",
+                "zoom": 8,
+                "lng": 116.28,
+                "lat": 26.55
               }
             ]
           },
@@ -363,6 +437,10 @@
               {
                 "atMs": 101,
                 "eventId": "red6-breakout-1934-08",
+                "date": "1934-08-07"
+              },
+              {
+                "atMs": 3885,
                 "date": "1934-08-07"
               },
               {
@@ -394,6 +472,10 @@
                 "date": "1934-09-01"
               },
               {
+                "atMs": 4025,
+                "date": "1934-09-01"
+              },
+              {
                 "atMs": 10042,
                 "eventId": "lushan-iron-bucket-1934-09",
                 "date": "1934-09-01",
@@ -405,8 +487,11 @@
                 "atMs": 20288,
                 "eventId": "wenfang-battle-1934-09",
                 "date": "1934-09-02",
-                "toDate": "1934-09-03",
                 "zoom": 8
+              },
+              {
+                "atMs": 25704,
+                "date": "1934-09-02"
               },
               {
                 "atMs": 29702,
@@ -462,6 +547,10 @@
                 "lat": 26.1
               },
               {
+                "atMs": 18232,
+                "date": "1934-10-06"
+              },
+              {
                 "atMs": 23973,
                 "eventId": "lushan-iron-bucket-1934-09",
                 "date": "1934-10-07",
@@ -470,9 +559,13 @@
                 "lat": 27.75
               },
               {
+                "atMs": 32672,
+                "date": "1934-10-07"
+              },
+              {
                 "atMs": 39164,
                 "eventId": "ruijin-1934-10",
-                "date": "1934-10-08"
+                "date": "1934-10-10"
               }
             ]
           },
@@ -486,7 +579,8 @@
             "kmt-first-blockade-1934-10",
             "soviet-central-bureau-1934-10",
             "muhuang-1934-10",
-            "kmt-clearance-central-soviet-1934-12"
+            "kmt-clearance-central-soviet-1934-12",
+            "red6-breakout-1934-08"
           ],
           "atlasTime": "1934-10-10",
           "audio": "audio/c1s5b-yunjian.m4a",
@@ -502,8 +596,20 @@
                 "date": "1934-10-10"
               },
               {
+                "atMs": 3321,
+                "date": "1934-10-10"
+              },
+              {
                 "atMs": 10059,
                 "eventId": "yudu-1934-10",
+                "date": "1934-10-17"
+              },
+              {
+                "atMs": 13828,
+                "date": "1934-10-17"
+              },
+              {
+                "atMs": 18579,
                 "date": "1934-10-17"
               },
               {
@@ -538,8 +644,14 @@
               {
                 "atMs": 81108,
                 "eventId": "kmt-clearance-central-soviet-1934-12",
+                "date": "1934-12-01"
+              },
+              {
+                "atMs": 90513,
                 "date": "1934-12-01",
-                "toDate": "1934-12-31"
+                "zoom": 6.8,
+                "lng": 110.6,
+                "lat": 27.6
               }
             ]
           },
@@ -570,40 +682,51 @@
           "atlasTime": "1934-10-21",
           "audio": "audio/c2s1-yunjian.m4a",
           "text": {
-            "zh": "一条江，几天时间，几万人的命运压在几座浮桥上。突围的第一道关口，是国民党军的三道封锁线。十月，红军从江西信丰一带穿过第一道封锁线。十一月，又突破湖南汝城到广东城口的第二道封锁线。十一月十三日，宜章被攻克，第三道封锁线也裂开了口子。蒋介石这才判明：红军不是偏师，是要向西。他急调湘军、桂军，在湘江边布下第四道封锁线。"
+            "zh": "一条江，几天时间，几万人的命运压在几座浮桥上。突围的第一道关口，是国民党军的四道封锁线。十月，红军从江西信丰一带穿过第一道封锁线。十一月，又突破湖南汝城到广东城口的第二道封锁线。十一月十三日，宜章被攻克，第三道封锁线也裂开了口子。蒋介石这才判明：红军不是偏师，是要向西。他急调湘军、桂军，在湘江边布下第四道封锁线。"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
-                "atMs": 5566,
+                "atMs": 100,
+                "date": "1934-10-21",
+                "zoom": 7.5,
+                "lng": 110.9,
+                "lat": 25.8
+              },
+              {
+                "atMs": 5567,
                 "eventId": "kmt-first-blockade-1934-10",
                 "date": "1934-10-21"
               },
               {
-                "atMs": 10437,
+                "atMs": 10236,
                 "eventId": "kmt-first-blockade-1934-10",
                 "date": "1934-10-21",
                 "toDate": "1934-10-25"
               },
               {
-                "atMs": 15771,
+                "atMs": 15572,
                 "eventId": "kmt-second-blockade-1934-11",
                 "date": "1934-11-01",
                 "toDate": "1934-11-08"
               },
               {
-                "atMs": 21595,
+                "atMs": 21399,
                 "eventId": "yizhang-1934-11",
                 "date": "1934-11-13"
               },
               {
-                "atMs": 27732,
+                "atMs": 27537,
                 "eventId": "kmt-pursuit-deployment-1934-11",
                 "date": "1934-11-13",
                 "zoom": 8.2,
                 "lng": 110.98,
                 "lat": 25.85
+              },
+              {
+                "atMs": 32587,
+                "date": "1934-11-13"
               }
             ]
           },
@@ -833,7 +956,15 @@
                 "date": "1934-11-30"
               },
               {
+                "atMs": 9090,
+                "date": "1934-11-30"
+              },
+              {
                 "atMs": 13641,
+                "date": "1934-12-01"
+              },
+              {
+                "atMs": 16343,
                 "date": "1934-12-01"
               }
             ]
@@ -856,8 +987,11 @@
               {
                 "atMs": 101,
                 "eventId": "ferry-jieshou-1934-11",
-                "date": "1934-11-30",
-                "toDate": "1934-12-01"
+                "date": "1934-11-30"
+              },
+              {
+                "atMs": 4927,
+                "date": "1934-11-30"
               }
             ]
           },
@@ -879,17 +1013,21 @@
               {
                 "atMs": 100,
                 "eventId": "xiangjiang-1934-11",
-                "date": "1934-11-27",
+                "date": "1934-12-01",
                 "zoom": 8
               },
               {
                 "atMs": 5071,
                 "eventId": "xiangjiang-1934-11",
-                "date": "1934-11-27",
-                "toDate": "1934-12-01"
+                "date": "1934-12-01",
+                "zoom": 8
               },
               {
                 "atMs": 11029,
+                "date": "1934-12-02"
+              },
+              {
+                "atMs": 14669,
                 "date": "1934-12-02"
               }
             ]
@@ -922,8 +1060,19 @@
                 "date": "1934-12-01"
               },
               {
+                "atMs": 3654,
+                "date": "1934-12-01",
+                "zoom": 7.5,
+                "lng": 115.3,
+                "lat": 26.3
+              },
+              {
                 "atMs": 10950,
                 "eventId": "ferry-fenghuangzui-1934-11",
+                "date": "1934-12-01"
+              },
+              {
+                "atMs": 17305,
                 "date": "1934-12-01"
               },
               {
@@ -938,6 +1087,7 @@
           "id": "c2s7",
           "eventIds": [
             "red34-rearguard-1934-11",
+            "chen-shuxiang-captured-1934-12",
             "chen-shuxiang-1934-12"
           ],
           "atlasTime": "1934-12-01",
@@ -951,13 +1101,13 @@
               {
                 "atMs": 101,
                 "eventId": "red34-rearguard-1934-11",
-                "date": "1934-11-27",
-                "toDate": "1934-12-01"
+                "date": "1934-12-01"
               },
               {
                 "atMs": 5478,
-                "eventId": "chen-shuxiang-1934-12",
-                "date": "1934-12-10"
+                "eventId": "chen-shuxiang-captured-1934-12",
+                "date": "1934-12-10",
+                "toDate": "1934-12-12"
               },
               {
                 "atMs": 10630,
@@ -988,12 +1138,20 @@
             "cues": [
               {
                 "atMs": 101,
-                "eventId": "xiangjiang-1934-11",
-                "date": "1934-11-27",
-                "toDate": "1934-12-01"
+                "date": "1934-12-12",
+                "zoom": 7.5,
+                "lng": 109,
+                "lat": 26
               },
               {
                 "atMs": 3446,
+                "date": "1934-12-12",
+                "zoom": 7,
+                "lng": 109.3,
+                "lat": 26.3
+              },
+              {
+                "atMs": 5204,
                 "date": "1934-12-12"
               }
             ]
@@ -1038,12 +1196,20 @@
                 "date": "1934-12-12"
               },
               {
+                "atMs": 8727,
+                "date": "1934-12-12"
+              },
+              {
                 "atMs": 12226,
                 "eventId": "tongdao-1934-12",
                 "date": "1934-12-12"
               },
               {
                 "atMs": 17658,
+                "date": "1934-12-14"
+              },
+              {
+                "atMs": 22301,
                 "date": "1934-12-14"
               }
             ]
@@ -1065,6 +1231,13 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 100,
+                "date": "1934-12-17",
+                "zoom": 7,
+                "lng": 108.8,
+                "lat": 26.5
+              },
+              {
                 "atMs": 7559,
                 "eventId": "liping-1934-12",
                 "date": "1934-12-18"
@@ -1072,10 +1245,17 @@
               {
                 "atMs": 10732,
                 "eventId": "liping-1934-12",
-                "date": "1934-12-18"
+                "date": "1934-12-18",
+                "zoom": 7.4,
+                "lng": 108.1,
+                "lat": 27.1
               },
               {
                 "atMs": 21409,
+                "date": "1934-12-19"
+              },
+              {
+                "atMs": 24227,
                 "date": "1934-12-19"
               }
             ]
@@ -1200,8 +1380,11 @@
               {
                 "atMs": 4600,
                 "eventId": "houchang-1934-12",
-                "date": "1934-12-31",
-                "toDate": "1935-01-01"
+                "date": "1934-12-31"
+              },
+              {
+                "atMs": 8411,
+                "date": "1934-12-31"
               },
               {
                 "atMs": 16577,
@@ -1210,8 +1393,11 @@
               {
                 "atMs": 25355,
                 "eventId": "wujiang-1935-01",
-                "date": "1935-01-01",
-                "toDate": "1935-01-06"
+                "date": "1935-01-01"
+              },
+              {
+                "atMs": 28908,
+                "date": "1935-01-01"
               }
             ]
           },
@@ -1224,7 +1410,8 @@
             "ferry-jiangjiehe-1935-01",
             "ferry-huilongchang-1935-01",
             "ferry-chashanguan-1935-01",
-            "zunyi-enter-1935-01"
+            "zunyi-enter-1935-01",
+            "zunyi-1935-01"
           ],
           "atlasTime": "1935-01-07",
           "audio": "audio/c3s6-yunjian.m4a",
@@ -1246,6 +1433,10 @@
                 "date": "1935-01-06"
               },
               {
+                "atMs": 11585,
+                "date": "1935-01-06"
+              },
+              {
                 "atMs": 18236,
                 "eventId": "zunyi-enter-1935-01",
                 "date": "1935-01-07"
@@ -1258,7 +1449,9 @@
               },
               {
                 "atMs": 30121,
-                "date": "1935-01-15"
+                "eventId": "zunyi-1935-01",
+                "date": "1935-01-15",
+                "toDate": "1935-01-17"
               }
             ]
           },
@@ -1291,8 +1484,11 @@
               {
                 "atMs": 6286,
                 "eventId": "zunyi-1935-01",
-                "date": "1935-01-15",
-                "toDate": "1935-01-16"
+                "date": "1935-01-15"
+              },
+              {
+                "atMs": 8331,
+                "date": "1935-01-15"
               },
               {
                 "atMs": 16022,
@@ -1345,6 +1541,10 @@
               {
                 "atMs": 23732,
                 "date": "1935-01-19"
+              },
+              {
+                "atMs": 29152,
+                "date": "1935-01-19"
               }
             ]
           },
@@ -1370,7 +1570,15 @@
                 "date": "1935-01-01"
               },
               {
+                "atMs": 2293,
+                "date": "1935-01-01"
+              },
+              {
                 "atMs": 9431,
+                "date": "1935-01-20"
+              },
+              {
+                "atMs": 21906,
                 "date": "1935-01-20"
               }
             ]
@@ -1406,8 +1614,23 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 100,
+                "date": "1935-01-28",
+                "zoom": 7.5,
+                "lng": 106,
+                "lat": 28.27
+              },
+              {
+                "atMs": 3491,
+                "date": "1935-01-28"
+              },
+              {
                 "atMs": 7322,
                 "eventId": "tucheng-1935-01",
+                "date": "1935-01-28"
+              },
+              {
+                "atMs": 12041,
                 "date": "1935-01-28"
               },
               {
@@ -1440,6 +1663,10 @@
               {
                 "atMs": 8856,
                 "date": "1935-01-28"
+              },
+              {
+                "atMs": 10953,
+                "date": "1935-01-28"
               }
             ]
           },
@@ -1454,8 +1681,7 @@
             "ferry-yuanhou-1935",
             "zhaxi-meeting-1935-02",
             "kmt-sichuan-gulin-blockade-1935-03",
-            "kmt-central-west-pursuit-1935-03",
-            "kmt-red4-blockade-1935-05"
+            "kmt-central-west-pursuit-1935-03"
           ],
           "atlasTime": "1935-01-29",
           "audio": "audio/c4s2-yunjian.m4a",
@@ -1476,8 +1702,15 @@
                 "date": "1935-02-05"
               },
               {
-                "atMs": 16246,
+                "atMs": 10985,
                 "date": "1935-02-05"
+              },
+              {
+                "atMs": 16246,
+                "date": "1935-02-05",
+                "zoom": 7.6,
+                "lng": 105.55,
+                "lat": 28.25
               }
             ]
           },
@@ -1509,6 +1742,10 @@
                 "date": "1935-02-05"
               },
               {
+                "atMs": 3213,
+                "date": "1935-02-05"
+              },
+              {
                 "atMs": 10318,
                 "eventId": "jiming-sansheng-1935-02",
                 "date": "1935-02-05"
@@ -1516,6 +1753,10 @@
               {
                 "atMs": 24856,
                 "eventId": "zhaxi-meeting-1935-02",
+                "date": "1935-02-08"
+              },
+              {
+                "atMs": 29157,
                 "date": "1935-02-08"
               },
               {
@@ -1530,7 +1771,10 @@
               },
               {
                 "atMs": 51997,
-                "date": "1935-02-11"
+                "date": "1935-02-11",
+                "zoom": 7.2,
+                "lng": 105.85,
+                "lat": 28
               }
             ]
           },
@@ -1563,6 +1807,10 @@
               },
               {
                 "atMs": 9406,
+                "date": "1935-02-19"
+              },
+              {
+                "atMs": 11624,
                 "date": "1935-02-19"
               },
               {
@@ -1610,8 +1858,11 @@
               {
                 "atMs": 11343,
                 "eventId": "kmt-guizhou-loushanguan-1935-02",
-                "date": "1935-02-25",
-                "toDate": "1935-02-26"
+                "date": "1935-02-25"
+              },
+              {
+                "atMs": 14216,
+                "date": "1935-02-25"
               },
               {
                 "atMs": 18492,
@@ -1718,7 +1969,7 @@
                 "atMs": 13248,
                 "eventId": "kmt-yaxi-bailakan-blockade-1935-03",
                 "date": "1935-03-05",
-                "toDate": "1935-03-28"
+                "toDate": "1935-03-05"
               }
             ]
           },
@@ -1727,7 +1978,7 @@
         {
           "id": "c4s7b",
           "eventIds": [
-            "kmt-red4-blockade-1935-05",
+            "kmt-chuan-command-1935-03",
             "kmt-chuan-tucheng-1935-01"
           ],
           "atlasTime": "1935-03-03",
@@ -1739,8 +1990,16 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 101,
+                "eventId": "kmt-chuan-command-1935-03",
+                "date": "1935-03-05",
+                "zoom": 7.5,
+                "lng": 105.6,
+                "lat": 28.5
+              },
+              {
                 "atMs": 5404,
-                "date": "1935-03-03"
+                "date": "1935-03-05"
               }
             ]
           },
@@ -1749,7 +2008,8 @@
         {
           "id": "c4s8",
           "eventIds": [
-            "gouba-meeting-1935-03"
+            "gouba-meeting-1935-03",
+            "qianli-command-yaxi-1935-03"
           ],
           "atlasTime": "1935-03-10",
           "audio": "audio/c4s8-yunjian.m4a",
@@ -1765,17 +2025,39 @@
                 "date": "1935-03-10"
               },
               {
+                "atMs": 2957,
+                "date": "1935-03-10",
+                "zoom": 8,
+                "lng": 106.6664,
+                "lat": 27.5825
+              },
+              {
+                "atMs": 9947,
+                "date": "1935-03-10"
+              },
+              {
                 "atMs": 15685,
                 "eventId": "gouba-meeting-1935-03",
-                "date": "1935-03-10",
-                "toDate": "1935-03-11"
+                "date": "1935-03-10"
+              },
+              {
+                "atMs": 17797,
+                "date": "1935-03-10"
               },
               {
                 "atMs": 24447,
                 "date": "1935-03-11"
               },
               {
+                "atMs": 28780,
+                "date": "1935-03-11"
+              },
+              {
                 "atMs": 35334,
+                "date": "1935-03-12"
+              },
+              {
+                "atMs": 40254,
                 "date": "1935-03-12"
               }
             ]
@@ -1785,8 +2067,9 @@
         {
           "id": "c4s9",
           "eventIds": [
-            "kmt-lubanchang-defense-1935-03",
+            "kmt-sichuan-occupy-zunyi-1935-03",
             "zunyi-1935-01",
+            "kmt-lubanchang-defense-1935-03",
             "lubanchang-1935-03"
           ],
           "atlasTime": "1935-03-11",
@@ -1799,6 +2082,14 @@
             "cues": [
               {
                 "atMs": 100,
+                "eventId": "kmt-sichuan-occupy-zunyi-1935-03",
+                "date": "1935-03-11",
+                "zoom": 8,
+                "lng": 106.92,
+                "lat": 27.72
+              },
+              {
+                "atMs": 7246,
                 "eventId": "kmt-lubanchang-defense-1935-03",
                 "date": "1935-03-11",
                 "toDate": "1935-03-12"
@@ -1813,7 +2104,15 @@
                 "date": "1935-03-15"
               },
               {
+                "atMs": 24249,
+                "date": "1935-03-15"
+              },
+              {
                 "atMs": 29530,
+                "date": "1935-03-16"
+              },
+              {
+                "atMs": 34074,
                 "date": "1935-03-16"
               }
             ]
@@ -1854,7 +2153,10 @@
               {
                 "atMs": 23355,
                 "eventId": "kmt-central-west-pursuit-1935-03",
-                "date": "1935-03-17"
+                "date": "1935-03-17",
+                "zoom": 8,
+                "lng": 105.55,
+                "lat": 27.95
               },
               {
                 "atMs": 37564,
@@ -1900,6 +2202,10 @@
                 "date": "1935-03-19"
               },
               {
+                "atMs": 22186,
+                "date": "1935-03-19"
+              },
+              {
                 "atMs": 27658,
                 "date": "1935-03-20"
               }
@@ -1910,7 +2216,9 @@
         {
           "id": "c4s12",
           "eventIds": [
-            "sidu-chishui-1935-03"
+            "sidu-chishui-1935-03",
+            "south-wujiang-1935-03",
+            "kmt-fake-telegram-move-1935-03"
           ],
           "atlasTime": "1935-03-21",
           "audio": "audio/c4s12-yunjian.m4a",
@@ -1937,7 +2245,10 @@
               },
               {
                 "atMs": 24544,
-                "date": "1935-03-24"
+                "date": "1935-03-24",
+                "zoom": 7.5,
+                "lng": 106.3,
+                "lat": 27.65
               }
             ]
           },
@@ -1969,8 +2280,11 @@
               {
                 "atMs": 8223,
                 "eventId": "changgan-fengxiang-attempt-1935-03",
-                "date": "1935-03-26",
-                "toDate": "1935-03-27"
+                "date": "1935-03-26"
+              },
+              {
+                "atMs": 12307,
+                "date": "1935-03-26"
               },
               {
                 "atMs": 16895,
@@ -1997,13 +2311,14 @@
               {
                 "atMs": 101,
                 "eventId": "kmt-yaxi-bailakan-blockade-1935-03",
-                "date": "1935-03-05",
-                "toDate": "1935-03-28"
+                "date": "1935-03-27",
+                "toDate": "1935-03-27"
               },
               {
                 "atMs": 7827,
                 "eventId": "yaxi-bailakan-breakthrough-1935-03",
-                "date": "1935-03-28"
+                "date": "1935-03-27",
+                "toDate": "1935-03-28"
               },
               {
                 "atMs": 14439,
@@ -2022,6 +2337,7 @@
           "id": "c4s15",
           "eventIds": [
             "shatu-meeting-fake-telegram-1935-03",
+            "kmt-fake-telegram-move-1935-03",
             "kmt-guiyang-command-1935-03"
           ],
           "atlasTime": "1935-03-30",
@@ -2038,6 +2354,11 @@
                 "date": "1935-03-30"
               },
               {
+                "atMs": 3828,
+                "eventId": "kmt-fake-telegram-move-1935-03",
+                "date": "1935-03-30"
+              },
+              {
                 "atMs": 9889,
                 "eventId": "shatu-meeting-fake-telegram-1935-03",
                 "date": "1935-03-30"
@@ -2047,12 +2368,27 @@
                 "date": "1935-03-30"
               },
               {
+                "atMs": 21618,
+                "eventId": "kmt-fake-telegram-move-1935-03",
+                "date": "1935-03-30",
+                "toDate": "1935-03-31"
+              },
+              {
                 "atMs": 26590,
+                "eventId": "kmt-fake-telegram-move-1935-03",
+                "date": "1935-03-31"
+              },
+              {
+                "atMs": 31113,
                 "date": "1935-03-31"
               },
               {
                 "atMs": 33837,
                 "eventId": "kmt-guiyang-command-1935-03",
+                "date": "1935-03-31"
+              },
+              {
+                "atMs": 42855,
                 "date": "1935-03-31"
               }
             ]
@@ -2088,6 +2424,17 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 100,
+                "date": "1935-03-29",
+                "zoom": 8,
+                "lng": 106.58,
+                "lat": 27.27
+              },
+              {
+                "atMs": 4134,
+                "date": "1935-03-29"
+              },
+              {
                 "atMs": 9098,
                 "eventId": "wujiang-bridgehead-1935-03",
                 "date": "1935-03-29"
@@ -2108,6 +2455,10 @@
                 "atMs": 36505,
                 "eventId": "south-wujiang-1935-03",
                 "date": "1935-04-01"
+              },
+              {
+                "atMs": 40802,
+                "date": "1935-04-01"
               }
             ]
           },
@@ -2116,7 +2467,8 @@
         {
           "id": "c5s2",
           "eventIds": [
-            "wujiang-rear-guard-1935-03"
+            "wujiang-rear-guard-1935-03",
+            "kmt-kuchayuan-1935-03"
           ],
           "atlasTime": "1935-03-31",
           "audio": "audio/c5s2-yunjian.m4a",
@@ -2129,16 +2481,26 @@
               {
                 "atMs": 101,
                 "eventId": "wujiang-rear-guard-1935-03",
-                "date": "1935-03-31"
+                "date": "1935-03-30"
               },
               {
                 "atMs": 5635,
                 "eventId": "wujiang-rear-guard-1935-03",
-                "date": "1935-03-31"
+                "date": "1935-03-30",
+                "toDate": "1935-03-31"
               },
               {
                 "atMs": 14006,
-                "date": "1935-03-31"
+                "eventId": "kmt-kuchayuan-1935-03",
+                "date": "1935-03-31",
+                "toDate": "1935-04-01",
+                "zoom": 8,
+                "lng": 106.43,
+                "lat": 27.4
+              },
+              {
+                "atMs": 19710,
+                "date": "1935-04-01"
               }
             ]
           },
@@ -2164,10 +2526,17 @@
                 "date": "1935-04-02"
               },
               {
+                "atMs": 3314,
+                "date": "1935-04-02"
+              },
+              {
                 "atMs": 11127,
                 "eventId": "kmt-yunnan-relief-guiyang-1935-04",
-                "date": "1935-04-02",
-                "toDate": "1935-04-05"
+                "date": "1935-04-02"
+              },
+              {
+                "atMs": 14972,
+                "date": "1935-04-02"
               },
               {
                 "atMs": 18464,
@@ -2185,7 +2554,8 @@
         {
           "id": "c5s4",
           "eventIds": [
-            "laomukong-1935-04"
+            "laomukong-1935-04",
+            "kmt-laomukong-1935-04"
           ],
           "atlasTime": "1935-04-05",
           "audio": "audio/c5s4-yunjian.m4a",
@@ -2202,12 +2572,19 @@
               },
               {
                 "atMs": 9718,
-                "eventId": "laomukong-1935-04",
-                "date": "1935-04-05"
+                "eventId": "kmt-laomukong-1935-04",
+                "date": "1935-04-05",
+                "zoom": 8,
+                "lng": 106.54,
+                "lat": 27.49
               },
               {
                 "atMs": 15711,
-                "date": "1935-04-06"
+                "eventId": "laomukong-1935-04",
+                "date": "1935-04-05",
+                "zoom": 8,
+                "lng": 106.54,
+                "lat": 27.49
               }
             ]
           },
@@ -2245,6 +2622,10 @@
                 "lat": 26.55
               },
               {
+                "atMs": 21348,
+                "date": "1935-04-09"
+              },
+              {
                 "atMs": 26311,
                 "eventId": "beipanjiang-1935-04",
                 "date": "1935-04-16"
@@ -2257,7 +2638,11 @@
               },
               {
                 "atMs": 37735,
-                "date": "1935-04-18"
+                "eventId": "beipanjiang-1935-04",
+                "date": "1935-04-18",
+                "zoom": 8,
+                "lng": 105.6,
+                "lat": 25.45
               }
             ]
           },
@@ -2266,7 +2651,8 @@
         {
           "id": "c5s6",
           "eventIds": [
-            "kunming-feint-1935-04"
+            "kunming-feint-1935-04",
+            "jinsha-1935-05"
           ],
           "atlasTime": "1935-04-27",
           "audio": "audio/c5s6-yunjian.m4a",
@@ -2289,7 +2675,10 @@
               },
               {
                 "atMs": 10239,
-                "date": "1935-04-28"
+                "date": "1935-04-28",
+                "zoom": 7.4,
+                "lng": 102.65,
+                "lat": 25.9
               }
             ]
           },
@@ -2299,9 +2688,9 @@
           "id": "c5s7",
           "eventIds": [
             "lukoushao-1935-04",
+            "ferry-jiaopingdu-1935-05",
             "ferry-longjie-1935-05",
-            "ferry-hongmendu-1935-05",
-            "ferry-jiaopingdu-1935-05"
+            "ferry-hongmendu-1935-05"
           ],
           "atlasTime": "1935-04-28",
           "audio": "audio/c5s7-yunjian.m4a",
@@ -2317,6 +2706,10 @@
                 "date": "1935-04-28"
               },
               {
+                "atMs": 3820,
+                "date": "1935-04-28"
+              },
+              {
                 "atMs": 8854,
                 "eventId": "lukoushao-1935-04",
                 "date": "1935-04-28",
@@ -2324,7 +2717,16 @@
               },
               {
                 "atMs": 16958,
-                "date": "1935-04-30"
+                "eventId": "ferry-jiaopingdu-1935-05",
+                "date": "1935-04-30",
+                "toDate": "1935-05-03",
+                "zoom": 7.7,
+                "lng": 102.35,
+                "lat": 25.95
+              },
+              {
+                "atMs": 23889,
+                "date": "1935-05-03"
               }
             ]
           },
@@ -2360,7 +2762,11 @@
               {
                 "atMs": 6111,
                 "eventId": "lujuan-occupy-1935-05",
-                "date": "1935-05-01"
+                "date": "1935-05-01",
+                "toDate": "1935-05-02",
+                "zoom": 8,
+                "lng": 102.2,
+                "lat": 25.7
               }
             ]
           },
@@ -2394,8 +2800,8 @@
           "eventIds": [
             "jinsha-1935-05",
             "ferry-jiaopingdu-1935-05",
-            "ferry-longjie-1935-05",
             "ferry-hongmendu-1935-05",
+            "ferry-longjie-1935-05",
             "jiaopingdu-command-1935-05",
             "shibanhe-defense-1935-05",
             "jinsha-campaign-1935-05"
@@ -2417,8 +2823,16 @@
               {
                 "atMs": 4490,
                 "eventId": "ferry-jiaopingdu-1935-05",
+                "date": "1935-05-03"
+              },
+              {
+                "atMs": 10354,
+                "eventId": "ferry-hongmendu-1935-05",
                 "date": "1935-05-03",
-                "toDate": "1935-05-04"
+                "toDate": "1935-05-04",
+                "zoom": 7.4,
+                "lng": 102.38,
+                "lat": 26.22
               },
               {
                 "atMs": 23020,
@@ -2429,11 +2843,29 @@
                 "atMs": 30272,
                 "eventId": "shibanhe-defense-1935-05",
                 "date": "1935-05-04",
-                "toDate": "1935-05-09"
+                "toDate": "1935-05-09",
+                "zoom": 7.8,
+                "lng": 102.7,
+                "lat": 26.2
               },
               {
                 "atMs": 37796,
                 "eventId": "jinsha-campaign-1935-05",
+                "date": "1935-05-09"
+              },
+              {
+                "atMs": 43373,
+                "date": "1935-05-09"
+              },
+              {
+                "atMs": 48026,
+                "date": "1935-05-09",
+                "zoom": 6.5,
+                "lng": 102.4,
+                "lat": 28.9
+              },
+              {
+                "atMs": 50053,
                 "date": "1935-05-09"
               }
             ]
@@ -2473,6 +2905,13 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 101,
+                "date": "1935-05-12",
+                "zoom": 7,
+                "lng": 102.24,
+                "lat": 26.65
+              },
+              {
                 "atMs": 5808,
                 "eventId": "huili-1935-05",
                 "date": "1935-05-12"
@@ -2509,7 +2948,10 @@
                 "atMs": 101,
                 "eventId": "lugu-fenbing-1935-05",
                 "date": "1935-05-20",
-                "toDate": "1935-05-21"
+                "toDate": "1935-05-21",
+                "zoom": 7.3,
+                "lng": 102.4,
+                "lat": 28.8
               },
               {
                 "atMs": 7849,
@@ -2572,8 +3014,16 @@
                 "date": "1935-05-22"
               },
               {
+                "atMs": 3503,
+                "date": "1935-05-22"
+              },
+              {
                 "atMs": 6229,
                 "eventId": "yihai-1935-05",
+                "date": "1935-05-22"
+              },
+              {
+                "atMs": 11246,
                 "date": "1935-05-22"
               },
               {
@@ -2584,6 +3034,10 @@
               {
                 "atMs": 25872,
                 "date": "1935-05-23"
+              },
+              {
+                "atMs": 30180,
+                "date": "1935-05-23"
               }
             ]
           },
@@ -2592,9 +3046,9 @@
         {
           "id": "c6s3",
           "eventIds": [
+            "ferry-anshunchang-1935-05",
             "dadu-1935-05",
-            "kmt-anshunchang-defense-1935-05",
-            "ferry-anshunchang-1935-05"
+            "kmt-anshunchang-defense-1935-05"
           ],
           "atlasTime": "1935-05-24",
           "audio": "audio/c6s3-yunjian.m4a",
@@ -2606,6 +3060,13 @@
             "cues": [
               {
                 "atMs": 101,
+                "date": "1935-05-24",
+                "zoom": 9,
+                "lng": 102.28,
+                "lat": 29.28
+              },
+              {
+                "atMs": 4876,
                 "date": "1935-05-24"
               },
               {
@@ -2615,8 +3076,11 @@
               {
                 "atMs": 13479,
                 "eventId": "kmt-anshunchang-defense-1935-05",
-                "date": "1935-05-24",
-                "toDate": "1935-05-25"
+                "date": "1935-05-24"
+              },
+              {
+                "atMs": 16935,
+                "date": "1935-05-24"
               },
               {
                 "atMs": 20294,
@@ -2660,6 +3124,14 @@
               },
               {
                 "atMs": 14129,
+                "eventId": "dadu-campaign-1935-05",
+                "date": "1935-05-28",
+                "zoom": 7.8,
+                "lng": 102.25,
+                "lat": 29.6
+              },
+              {
+                "atMs": 18598,
                 "date": "1935-05-28"
               }
             ]
@@ -2712,6 +3184,10 @@
                 "eventId": "luding-1935-05",
                 "date": "1935-05-29",
                 "zoom": 9
+              },
+              {
+                "atMs": 26488,
+                "date": "1935-05-29"
               }
             ]
           },
@@ -2780,6 +3256,17 @@
               {
                 "atMs": 23924,
                 "date": "1935-06-01"
+              },
+              {
+                "atMs": 26762,
+                "date": "1935-06-01"
+              },
+              {
+                "atMs": 30910,
+                "date": "1935-06-01",
+                "zoom": 6.5,
+                "lng": 102.6,
+                "lat": 31
               }
             ]
           },
@@ -2813,6 +3300,21 @@
           "camera": {
             "mode": "event",
             "cues": [
+              {
+                "atMs": 100,
+                "date": "1935-06-03",
+                "zoom": 7,
+                "lng": 102.7,
+                "lat": 29.6
+              },
+              {
+                "atMs": 3561,
+                "date": "1935-06-03"
+              },
+              {
+                "atMs": 6098,
+                "date": "1935-06-03"
+              },
               {
                 "atMs": 10206,
                 "eventId": "paotonggang-1935-06",
@@ -2861,6 +3363,10 @@
                 "date": "1935-06-12"
               },
               {
+                "atMs": 13246,
+                "date": "1935-06-12"
+              },
+              {
                 "atMs": 18697,
                 "date": "1935-06-12"
               },
@@ -2872,6 +3378,10 @@
               {
                 "atMs": 31316,
                 "eventId": "hongjunsan-1935-06",
+                "date": "1935-06-12"
+              },
+              {
+                "atMs": 37148,
                 "date": "1935-06-12"
               }
             ]
@@ -2903,8 +3413,16 @@
                 "date": "1935-06-12"
               },
               {
+                "atMs": 8983,
+                "date": "1935-06-12"
+              },
+              {
                 "atMs": 11400,
                 "eventId": "maogong-1935-06",
+                "date": "1935-06-18"
+              },
+              {
+                "atMs": 16874,
                 "date": "1935-06-18"
               }
             ]
@@ -2936,6 +3454,14 @@
               },
               {
                 "atMs": 12368,
+                "date": "1935-06-26"
+              },
+              {
+                "atMs": 16159,
+                "date": "1935-06-26"
+              },
+              {
+                "atMs": 25664,
                 "date": "1935-06-26"
               }
             ]
@@ -2974,8 +3500,11 @@
               {
                 "atMs": 14186,
                 "eventId": "changbanshan-1935-07",
-                "date": "1935-07-02",
-                "toDate": "1935-07-09"
+                "date": "1935-07-02"
+              },
+              {
+                "atMs": 18833,
+                "date": "1935-07-02"
               }
             ]
           },
@@ -3003,14 +3532,21 @@
               {
                 "atMs": 4327,
                 "eventId": "maoergai-battle-1935-07",
-                "date": "1935-07-09",
-                "toDate": "1935-07-16"
+                "date": "1935-07-09"
+              },
+              {
+                "atMs": 9529,
+                "date": "1935-07-09"
               },
               {
                 "atMs": 13705,
                 "eventId": "maoergai-supply-1935-07",
+                "date": "1935-07-16"
+              },
+              {
+                "atMs": 16845,
                 "date": "1935-07-16",
-                "toDate": "1935-08-15"
+                "toDate": "1935-07-16"
               }
             ]
           },
@@ -3075,6 +3611,17 @@
               {
                 "atMs": 10280,
                 "date": "1935-07-21"
+              },
+              {
+                "atMs": 14011,
+                "date": "1935-07-21"
+              },
+              {
+                "atMs": 20125,
+                "date": "1935-07-21",
+                "zoom": 7,
+                "lng": 103,
+                "lat": 32
               }
             ]
           },
@@ -3102,25 +3649,25 @@
           "atlasTime": "1935-08-01",
           "audio": "audio/c8s1b-yunjian.m4a",
           "text": {
-            "zh": "八月一日，红军本来要打松潘，但胡宗南已经增兵，战机失去。中革军委决定放弃松潘战役，改行《夏洮战役计划》，分左右两路北上。前面，就是草地。"
+            "zh": "八月一日，红军本来要打松潘，但张国焘一再拖延部队行动，胡宗南部又已集中兵力，战机失去。中革军委决定放弃松潘战役；八月三日，红军总部改定《夏洮战役计划》，分左右两路北上。前面，就是草地。"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
-                "atMs": 100,
+                "atMs": 101,
                 "eventId": "songpan-campaign-abort-1935-08",
                 "date": "1935-08-01"
               },
               {
-                "atMs": 6640,
+                "atMs": 9809,
                 "eventId": "songpan-campaign-abort-1935-08",
                 "date": "1935-08-01",
-                "toDate": "1935-08-02"
+                "toDate": "1935-08-03"
               },
               {
-                "atMs": 14084,
-                "date": "1935-08-02"
+                "atMs": 19154,
+                "date": "1935-08-03"
               }
             ]
           },
@@ -3134,24 +3681,35 @@
           "atlasTime": "1935-08-04",
           "audio": "audio/c8s1-yunjian.m4a",
           "text": {
-            "zh": "两军会合了，下一步往哪走？一九三五年八月四日，四川松潘沙窝。中央政治局开会，重申北上方针，增补红四方面军干部进政治局。张国焘仍然主张南下。会议没有完全消除分歧，但北上的决定维持了下来。"
+            "zh": "两军会合了，但北上还是南下？一九三五年八月四日，四川松潘沙窝。中央政治局开会，重申北上方针，增补红四方面军干部进政治局。张国焘仍然主张南下。会议没有完全消除分歧，但北上的决定维持了下来。"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
-                "atMs": 3391,
+                "atMs": 101,
+                "date": "1935-08-04",
+                "zoom": 8,
+                "lng": 103.05,
+                "lat": 32.6
+              },
+              {
+                "atMs": 3789,
                 "eventId": "shawo-meeting-1935-08",
                 "date": "1935-08-04"
               },
               {
-                "atMs": 7722,
+                "atMs": 8139,
                 "eventId": "shawo-meeting-1935-08",
                 "date": "1935-08-04",
                 "toDate": "1935-08-06"
               },
               {
-                "atMs": 15049,
+                "atMs": 15498,
+                "date": "1935-08-06"
+              },
+              {
+                "atMs": 18165,
                 "date": "1935-08-06"
               }
             ]
@@ -3166,7 +3724,7 @@
           "atlasTime": "1935-08-20",
           "audio": "audio/c8s2-yunjian.m4a",
           "text": {
-            "zh": "一九三五年八月二十日，毛儿盖。中央政治局召开会议，部署分左右两路北上。右路军由毛泽东、周恩来、徐向前率领，左路军由朱德、张国焘率领。"
+            "zh": "一九三五年八月二十日，毛儿盖。中央政治局召开会议，部署分左右两路北上。右路军由徐向前、陈昌浩率领，毛泽东、周恩来等随军行动；左路军由朱德、张国焘率领。"
           },
           "camera": {
             "mode": "event",
@@ -3177,12 +3735,12 @@
                 "date": "1935-08-20"
               },
               {
-                "atMs": 3468,
+                "atMs": 3475,
                 "eventId": "maoergai-1935-08",
                 "date": "1935-08-20"
               },
               {
-                "atMs": 8262,
+                "atMs": 8277,
                 "date": "1935-08-20"
               }
             ]
@@ -3209,9 +3767,20 @@
                 "date": "1935-08-21"
               },
               {
+                "atMs": 2708,
+                "date": "1935-08-21"
+              },
+              {
                 "atMs": 5770,
                 "eventId": "caodi-start-1935-08",
                 "date": "1935-08-21"
+              },
+              {
+                "atMs": 12206,
+                "eventId": "caodi-1935-08",
+                "date": "1935-08-23",
+                "toDate": "1935-08-25",
+                "zoom": 7.2
               },
               {
                 "atMs": 17812,
@@ -3220,14 +3789,22 @@
                 "zoom": 8
               },
               {
+                "atMs": 21962,
+                "date": "1935-08-25"
+              },
+              {
                 "atMs": 28209,
                 "eventId": "caodi-1935-08",
                 "date": "1935-08-26",
+                "toDate": "1935-08-27",
                 "zoom": 8
               },
               {
                 "atMs": 34237,
-                "date": "1935-08-27"
+                "date": "1935-08-27",
+                "zoom": 7.2,
+                "lng": 102.96,
+                "lat": 33.58
               }
             ]
           },
@@ -3290,7 +3867,15 @@
                 "date": "1935-09-09"
               },
               {
+                "atMs": 6568,
+                "date": "1935-09-09"
+              },
+              {
                 "atMs": 21564,
+                "date": "1935-09-10"
+              },
+              {
+                "atMs": 27177,
                 "date": "1935-09-10"
               }
             ]
@@ -3323,6 +3908,10 @@
               {
                 "atMs": 13747,
                 "date": "1935-09-12"
+              },
+              {
+                "atMs": 18026,
+                "date": "1935-09-12"
               }
             ]
           },
@@ -3353,8 +3942,16 @@
                 "date": "1935-09-17"
               },
               {
+                "atMs": 9819,
+                "date": "1935-09-17"
+              },
+              {
                 "atMs": 12938,
                 "eventId": "lazigou-1935-09",
+                "date": "1935-09-17"
+              },
+              {
+                "atMs": 18698,
                 "date": "1935-09-17"
               },
               {
@@ -3387,16 +3984,32 @@
               {
                 "atMs": 4699,
                 "eventId": "hadapu-1935-09",
-                "date": "1935-09-18"
+                "date": "1935-09-18",
+                "zoom": 5.6,
+                "lng": 106.4,
+                "lat": 35.5
               },
               {
                 "atMs": 12190,
                 "eventId": "bangluo-1935-09",
-                "date": "1935-09-27"
+                "date": "1935-09-27",
+                "zoom": 6.4,
+                "lng": 107.2,
+                "lat": 35.8
               },
               {
                 "atMs": 18592,
-                "date": "1935-09-28"
+                "date": "1935-09-28",
+                "zoom": 6.4,
+                "lng": 107.2,
+                "lat": 35.8
+              },
+              {
+                "atMs": 21644,
+                "date": "1935-09-28",
+                "zoom": 6.3,
+                "lng": 108.3,
+                "lat": 36.5
               }
             ]
           },
@@ -3461,8 +4074,16 @@
                 "date": "1934-11-16"
               },
               {
+                "atMs": 3472,
+                "date": "1934-11-16"
+              },
+              {
                 "atMs": 8496,
                 "eventId": "red25-depart-1934-11",
+                "date": "1934-11-16"
+              },
+              {
+                "atMs": 13153,
                 "date": "1934-11-16"
               },
               {
@@ -3497,7 +4118,15 @@
                 "date": "1934-11-26"
               },
               {
+                "atMs": 7138,
+                "date": "1934-11-26"
+              },
+              {
                 "atMs": 13717,
+                "date": "1934-11-26"
+              },
+              {
+                "atMs": 17940,
                 "date": "1934-11-26"
               }
             ]
@@ -3525,6 +4154,10 @@
               {
                 "atMs": 3927,
                 "eventId": "yujiahe-1934-12",
+                "date": "1934-12-10"
+              },
+              {
+                "atMs": 8223,
                 "date": "1934-12-10"
               },
               {
@@ -3573,7 +4206,8 @@
           "id": "c9b4",
           "eventIds": [
             "red25-west-1935-07",
-            "sipocun-1935-08"
+            "sipocun-1935-08",
+            "yongping-1935-09"
           ],
           "atlasTime": "1935-08-21",
           "audio": "audio/c9b4-yunjian.m4a",
@@ -3586,11 +4220,16 @@
               {
                 "atMs": 100,
                 "eventId": "red25-west-1935-07",
-                "date": "1935-07-16"
+                "date": "1935-08-01",
+                "toDate": "1935-08-21"
               },
               {
                 "atMs": 5927,
                 "eventId": "sipocun-1935-08",
+                "date": "1935-08-21"
+              },
+              {
+                "atMs": 9580,
                 "date": "1935-08-21"
               },
               {
@@ -3600,7 +4239,10 @@
               },
               {
                 "atMs": 19105,
-                "date": "1935-08-22"
+                "date": "1935-08-25",
+                "zoom": 7,
+                "lng": 108.3,
+                "lat": 35.3
               }
             ]
           },
@@ -3631,12 +4273,27 @@
                 "date": "1935-09-15"
               },
               {
+                "atMs": 9259,
+                "date": "1935-09-15"
+              },
+              {
                 "atMs": 12921,
                 "eventId": "red15-formed-1935-09",
                 "date": "1935-09-18"
               },
               {
                 "atMs": 21989,
+                "date": "1935-09-19"
+              },
+              {
+                "atMs": 27177,
+                "date": "1935-09-19",
+                "zoom": 6,
+                "lng": 109,
+                "lat": 35.7
+              },
+              {
+                "atMs": 28960,
                 "date": "1935-09-19"
               }
             ]
@@ -3673,6 +4330,13 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 100,
+                "date": "1935-10-07",
+                "zoom": 6.5,
+                "lng": 108,
+                "lat": 36.2
+              },
+              {
                 "atMs": 4927,
                 "eventId": "qingshizui-1935-10",
                 "date": "1935-10-07"
@@ -3685,6 +4349,10 @@
               {
                 "atMs": 17260,
                 "eventId": "wuqi-1935-10",
+                "date": "1935-10-19"
+              },
+              {
+                "atMs": 19901,
                 "date": "1935-10-19"
               },
               {
@@ -3746,11 +4414,16 @@
               {
                 "atMs": 100,
                 "eventId": "zhiluozhen-1935-11",
-                "date": "1935-11-21"
+                "date": "1935-11-20"
               },
               {
                 "atMs": 5527,
                 "eventId": "zhiluozhen-1935-11",
+                "date": "1935-11-20",
+                "toDate": "1935-11-21"
+              },
+              {
+                "atMs": 11257,
                 "date": "1935-11-21"
               },
               {
@@ -3759,6 +4432,10 @@
               },
               {
                 "atMs": 22447,
+                "date": "1935-11-24"
+              },
+              {
+                "atMs": 27959,
                 "date": "1935-11-24"
               }
             ]
@@ -3855,8 +4532,11 @@
               {
                 "atMs": 12477,
                 "eventId": "kmt-dongzheng-1936-02",
-                "date": "1936-02-20",
-                "toDate": "1936-02-25"
+                "date": "1936-02-20"
+              },
+              {
+                "atMs": 15526,
+                "date": "1936-02-20"
               },
               {
                 "atMs": 21635,
@@ -3871,6 +4551,10 @@
               {
                 "atMs": 35256,
                 "eventId": "huishi-1936-05",
+                "date": "1936-05-05"
+              },
+              {
+                "atMs": 38222,
                 "date": "1936-05-05"
               }
             ]
@@ -3907,7 +4591,10 @@
                 "atMs": 13249,
                 "eventId": "kmt-xizheng-1936-05",
                 "date": "1936-05-19",
-                "toDate": "1936-06-18"
+                "toDate": "1936-06-18",
+                "zoom": 7.3,
+                "lng": 107.35,
+                "lat": 36.75
               },
               {
                 "atMs": 22917,
@@ -3917,6 +4604,10 @@
               {
                 "atMs": 26717,
                 "eventId": "xizheng-end-1936-07",
+                "date": "1936-07-27"
+              },
+              {
+                "atMs": 29072,
                 "date": "1936-07-27"
               }
             ]
@@ -3951,13 +4642,35 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 100,
+                "date": "1934-10-24",
+                "zoom": 5,
+                "lng": 108.5,
+                "lat": 30
+              },
+              {
+                "atMs": 3381,
+                "date": "1934-10-24"
+              },
+              {
+                "atMs": 7662,
+                "date": "1934-10-24"
+              },
+              {
                 "atMs": 13551,
                 "eventId": "muhuang-1934-10",
                 "date": "1934-10-24"
               },
               {
+                "atMs": 18214,
+                "date": "1934-10-24"
+              },
+              {
                 "atMs": 26571,
-                "date": "1934-11-01"
+                "date": "1934-11-01",
+                "zoom": 7.4,
+                "lng": 110,
+                "lat": 29.05
               }
             ]
           },
@@ -3988,7 +4701,10 @@
               },
               {
                 "atMs": 14588,
-                "date": "1934-11-17"
+                "date": "1934-11-26",
+                "zoom": 8,
+                "lng": 110,
+                "lat": 29.2
               }
             ]
           },
@@ -4105,6 +4821,10 @@
               {
                 "atMs": 10937,
                 "date": "1935-11-20"
+              },
+              {
+                "atMs": 15579,
+                "date": "1935-11-20"
               }
             ]
           },
@@ -4134,7 +4854,15 @@
                 "date": "1935-12-22"
               },
               {
+                "atMs": 9887,
+                "date": "1935-12-22"
+              },
+              {
                 "atMs": 16178,
+                "date": "1935-12-22"
+              },
+              {
+                "atMs": 19257,
                 "date": "1935-12-22"
               }
             ]
@@ -4182,7 +4910,7 @@
           "atlasTime": "1936-02-02",
           "audio": "audio/c10s5-yunjian.m4a",
           "text": {
-            "zh": "一九三六年二月二日，贵州黔西鸭池河。红二、六军团渡过乌江中游的鸭池河，进占黔西，把追兵甩在乌江东岸。二月十九日，红十七师在大定将军山、七家田伏击万耀煌纵队的敢死队，歼其六个连。"
+            "zh": "一九三六年二月二日，贵州黔西鸭池河。红二、六军团渡过乌江上游的鸭池河，进占黔西，把追兵甩在乌江东岸。二月十九日，红十七师在大定将军山、七家田伏击万耀煌纵队的敢死队，歼其六个连。"
           },
           "camera": {
             "mode": "event",
@@ -4193,12 +4921,12 @@
                 "date": "1936-02-02"
               },
               {
-                "atMs": 4291,
+                "atMs": 4299,
                 "eventId": "yachihe-1936-02",
                 "date": "1936-02-02"
               },
               {
-                "atMs": 12001,
+                "atMs": 12119,
                 "eventId": "jiangjunshan-1936-02",
                 "date": "1936-02-19",
                 "toDate": "1936-02-26"
@@ -4238,8 +4966,12 @@
               {
                 "atMs": 14725,
                 "eventId": "wumeng-1936-02",
-                "date": "1936-03-08",
-                "toDate": "1936-03-12"
+                "date": "1936-03-08"
+              },
+              {
+                "atMs": 19244,
+                "eventId": "yizehe-1936-03",
+                "date": "1936-03-08"
               },
               {
                 "atMs": 24130,
@@ -4249,6 +4981,10 @@
               {
                 "atMs": 30023,
                 "eventId": "laibinpu-1936-03",
+                "date": "1936-03-23"
+              },
+              {
+                "atMs": 35562,
                 "date": "1936-03-23"
               }
             ]
@@ -4283,7 +5019,8 @@
               {
                 "atMs": 14250,
                 "eventId": "puduhe-1936-04",
-                "date": "1936-04-08"
+                "date": "1936-04-08",
+                "toDate": "1936-04-09"
               },
               {
                 "atMs": 23328,
@@ -4344,6 +5081,10 @@
                 "date": "1936-07-02"
               },
               {
+                "atMs": 20896,
+                "date": "1936-07-02"
+              },
+              {
                 "atMs": 25207,
                 "eventId": "red2-front-1936-07",
                 "date": "1936-07-05"
@@ -4363,7 +5104,7 @@
           "atlasTime": "1936-09-11",
           "audio": "audio/c10s8b-yunjian.m4a",
           "text": {
-            "zh": "一九三六年九月，红二方面军与红四方面军一同走出草地后，发起成徽两康战役。十天奔袭七百余里，攻占成县、徽县、两当、康县，在陕甘边打开一片新区。九月底，红三十二军和红二军团第四、第六师在成县五龙山阻击追敌，掩护主力北上。这是红二方面军北上会师前的重要一战。十月，红二方面军北上途中，在娘娘坝、罗家堡与敌军激战。这是会师前的最后考验。"
+            "zh": "一九三六年九月，红二方面军与红四方面军一同走出草地后，发起成徽两康战役。十天奔袭七百余里，攻占成县、徽县、两当、康县，在陇南打开一片新区。九月底，红三十二军和红二军团第四、第六师在成县五龙山阻击追敌，掩护主力北上。这是红二方面军北上会师前的重要一战。十月，红二方面军北上途中，在娘娘坝、罗家堡与敌军激战。这是会师前的最后考验。"
           },
           "camera": {
             "mode": "event",
@@ -4374,24 +5115,28 @@
                 "date": "1936-09-11"
               },
               {
-                "atMs": 8603,
+                "atMs": 8595,
                 "eventId": "chenghuiliangkang-1936-09",
                 "date": "1936-09-11",
                 "toDate": "1936-09-20"
               },
               {
-                "atMs": 16907,
+                "atMs": 16729,
                 "eventId": "wulongshan-1936-09",
                 "date": "1936-09-27",
                 "toDate": "1936-09-28"
               },
               {
-                "atMs": 25838,
+                "atMs": 25651,
                 "date": "1936-09-28"
               },
               {
-                "atMs": 30106,
+                "atMs": 29915,
                 "eventId": "niangniangba-1936-10",
+                "date": "1936-10-05"
+              },
+              {
+                "atMs": 36630,
                 "date": "1936-10-05"
               }
             ]
@@ -4432,6 +5177,14 @@
                 "date": "1935-01-22"
               },
               {
+                "atMs": 5165,
+                "date": "1935-01-22"
+              },
+              {
+                "atMs": 7829,
+                "date": "1935-01-22"
+              },
+              {
                 "atMs": 15181,
                 "eventId": "shannan-1935-02",
                 "date": "1935-02-03",
@@ -4459,13 +5212,19 @@
               {
                 "atMs": 100,
                 "eventId": "jialing-jiang-1935-03",
-                "date": "1935-03-28"
+                "date": "1935-03-28",
+                "zoom": 7.2,
+                "lng": 105.5,
+                "lat": 32.2
               },
               {
                 "atMs": 5802,
                 "eventId": "jialing-jiang-1935-03",
-                "date": "1935-03-28",
-                "toDate": "1935-03-29"
+                "date": "1935-03-28"
+              },
+              {
+                "atMs": 10799,
+                "date": "1935-03-28"
               },
               {
                 "atMs": 16820,
@@ -4478,12 +5237,20 @@
                 "zoom": 8
               },
               {
+                "atMs": 24582,
+                "date": "1935-04-02"
+              },
+              {
                 "atMs": 27714,
-                "eventId": "jialing-jiang-1935-03",
+                "eventId": "beichuan-1935-04",
                 "date": "1935-04-21",
-                "zoom": 7.5,
+                "zoom": 8,
                 "lng": 105.3,
                 "lat": 32
+              },
+              {
+                "atMs": 33503,
+                "date": "1935-04-21"
               },
               {
                 "atMs": 38161,
@@ -4524,14 +5291,25 @@
               {
                 "atMs": 101,
                 "eventId": "tumen-1935-05",
+                "date": "1935-05-01"
+              },
+              {
+                "atMs": 3518,
+                "eventId": "tumen-1935-05",
                 "date": "1935-05-01",
-                "toDate": "1935-05-22"
+                "toDate": "1935-05-15",
+                "zoom": 8,
+                "lng": 104,
+                "lat": 31.75
               },
               {
                 "atMs": 13496,
                 "eventId": "maogong-occupy-1935-06",
                 "date": "1935-06-08",
-                "toDate": "1935-06-09"
+                "toDate": "1935-06-09",
+                "zoom": 8,
+                "lng": 102.36,
+                "lat": 31
               }
             ]
           },
@@ -4591,7 +5369,7 @@
                 "atMs": 15394,
                 "eventId": "tianlumingya-1935-11",
                 "date": "1935-10-24",
-                "toDate": "1935-11-23"
+                "toDate": "1935-11-12"
               }
             ]
           },
@@ -4618,11 +5396,18 @@
               {
                 "atMs": 6584,
                 "eventId": "baizhangguan-1935-11",
-                "date": "1935-11-13",
-                "toDate": "1935-11-20"
+                "date": "1935-11-13"
+              },
+              {
+                "atMs": 11452,
+                "date": "1935-11-13"
               },
               {
                 "atMs": 14737,
+                "date": "1935-11-20"
+              },
+              {
+                "atMs": 16769,
                 "date": "1935-11-20"
               }
             ]
@@ -4635,7 +5420,8 @@
             "red4-second-north-1936-02",
             "tianquan-1935-06",
             "lushan-baoxing-1935-06",
-            "dangling-shan-1936-02"
+            "dangling-shan-1936-02",
+            "daofu-1936-03"
           ],
           "atlasTime": "1936-02-15",
           "audio": "audio/c11s5-yunjian.m4a",
@@ -4649,23 +5435,32 @@
                 "atMs": 100,
                 "eventId": "red4-second-north-1936-02",
                 "date": "1936-02-15",
-                "toDate": "1936-02-27"
+                "toDate": "1936-02-27",
+                "zoom": 6.9,
+                "lng": 101.7,
+                "lat": 31.15
               },
               {
                 "atMs": 7574,
                 "eventId": "dangling-shan-1936-02",
-                "date": "1936-02-27",
-                "toDate": "1936-03-01"
+                "date": "1936-02-27"
+              },
+              {
+                "atMs": 13741,
+                "date": "1936-02-27"
               },
               {
                 "atMs": 20428,
-                "eventId": "dangling-shan-1936-02",
+                "eventId": "daofu-1936-03",
                 "date": "1936-03-01",
                 "toDate": "1936-03-15"
               },
               {
                 "atMs": 29133,
-                "date": "1936-03-15"
+                "date": "1936-03-15",
+                "zoom": 7.5,
+                "lng": 101.3,
+                "lat": 31
               }
             ]
           },
@@ -4674,27 +5469,31 @@
         {
           "id": "c11s5b",
           "eventIds": [
-            "zhabajia-shan-1936-04",
             "yalokuo-shan-1936-04",
             "shayong-shan-1936-04",
             "yiliea-shan-1936-04",
+            "zhabajia-shan-1936-04",
             "zhanhua-1936-04"
           ],
           "atlasTime": "1936-04-04",
           "audio": "audio/c11s5b-yunjian.m4a",
           "text": {
-            "zh": "一九三六年四月，红四方面军先遣军连续翻越亚洛阔、扎巴加山等几座雪山。四月四日夜，他们袭取瞻化，在川西高原上为北上会师做准备。"
+            "zh": "一九三六年四月，红四军第十师连续翻越亚洛阔、扎巴加山等几座雪山。四月四日夜，他们袭取瞻化，在川西高原上为北上会师做准备。"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
                 "atMs": 101,
-                "eventId": "zhabajia-shan-1936-04",
-                "date": "1936-04-04"
+                "eventId": "yalokuo-shan-1936-04",
+                "date": "1936-04-01",
+                "toDate": "1936-04-04",
+                "zoom": 7.8,
+                "lng": 100.7,
+                "lat": 30.9
               },
               {
-                "atMs": 8277,
+                "atMs": 7642,
                 "eventId": "zhanhua-1936-04",
                 "date": "1936-04-04"
               }
@@ -4795,6 +5594,10 @@
                 "atMs": 11133,
                 "eventId": "taozhou-meeting-1936-09",
                 "date": "1936-09-27"
+              },
+              {
+                "atMs": 15166,
+                "date": "1936-09-27"
               }
             ]
           },
@@ -4827,6 +5630,13 @@
               {
                 "atMs": 12484,
                 "date": "1936-09-30"
+              },
+              {
+                "atMs": 19061,
+                "date": "1936-09-30",
+                "zoom": 7.5,
+                "lng": 105.4,
+                "lat": 35.8
               }
             ]
           },
@@ -4855,7 +5665,7 @@
           "atlasTime": "1936-10-02",
           "audio": "audio/c12s2a-yunjian.m4a",
           "text": {
-            "zh": "十月二日，红十五军团攻克会宁城。十月七日，红四方面军一部在青江驿、界石铺与红一方面军会合。"
+            "zh": "十月二日，红十五军团攻克会宁城。十月八日，红四方面军第四军第十师在青江驿、界石铺与红一方面军第一军团第一师会合。"
           },
           "camera": {
             "mode": "event",
@@ -4866,10 +5676,9 @@
                 "date": "1936-10-02"
               },
               {
-                "atMs": 4408,
+                "atMs": 4375,
                 "eventId": "qingjiangyi-huishi-1936-10",
-                "date": "1936-10-07",
-                "toDate": "1936-10-08"
+                "date": "1936-10-08"
               }
             ]
           },
@@ -4890,19 +5699,42 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 101,
+                "date": "1936-10-09",
+                "zoom": 7.8,
+                "lng": 105.4,
+                "lat": 35.8
+              },
+              {
                 "atMs": 9841,
                 "eventId": "huining-1936-10",
                 "date": "1936-10-09",
-                "zoom": 9
+                "zoom": 7.8,
+                "lng": 105.4,
+                "lat": 35.8
+              },
+              {
+                "atMs": 13764,
+                "date": "1936-10-09"
               },
               {
                 "atMs": 17509,
                 "eventId": "jiangtaibao-1936-10",
-                "date": "1936-10-22"
+                "date": "1936-10-22",
+                "zoom": 7.8,
+                "lng": 105.4,
+                "lat": 35.8
               },
               {
                 "atMs": 24630,
                 "eventId": "jiangtaibao-1936-10",
+                "date": "1936-10-22",
+                "zoom": 7.8,
+                "lng": 105.4,
+                "lat": 35.8
+              },
+              {
+                "atMs": 30370,
                 "date": "1936-10-22"
               }
             ]
@@ -4935,8 +5767,11 @@
               {
                 "atMs": 4004,
                 "eventId": "huajialing-1936-10",
-                "date": "1936-10-22",
-                "toDate": "1936-10-23"
+                "date": "1936-10-22"
+              },
+              {
+                "atMs": 7776,
+                "date": "1936-10-22"
               },
               {
                 "atMs": 10577,
@@ -4969,13 +5804,16 @@
               {
                 "atMs": 4990,
                 "eventId": "hexi-crossing-1936-10",
-                "date": "1936-10-24",
-                "toDate": "1936-10-30"
+                "date": "1936-10-24"
+              },
+              {
+                "atMs": 12093,
+                "date": "1936-10-24"
               },
               {
                 "atMs": 17778,
                 "eventId": "west-road-army-1936-11",
-                "date": "1936-11-11"
+                "date": "1936-10-24"
               }
             ]
           },
@@ -4984,7 +5822,9 @@
         {
           "id": "c12s4b",
           "eventIds": [
-            "yitiaoshan-1936-11"
+            "yitiaoshan-1936-11",
+            "gulang-1936-11",
+            "yongchang-shandan-1936-11"
           ],
           "atlasTime": "1936-10-31",
           "audio": "audio/c12s4b-yunjian.m4a",
@@ -5002,12 +5842,18 @@
               {
                 "atMs": 4565,
                 "eventId": "yitiaoshan-1936-11",
-                "date": "1936-10-31",
-                "toDate": "1936-11-04"
+                "date": "1936-10-31"
+              },
+              {
+                "atMs": 8421,
+                "date": "1936-10-31"
               },
               {
                 "atMs": 15220,
-                "date": "1936-11-04"
+                "date": "1936-11-04",
+                "zoom": 7.4,
+                "lng": 103.1,
+                "lat": 37.55
               }
             ]
           },
@@ -5029,14 +5875,20 @@
             "cues": [
               {
                 "atMs": 100,
-                "eventId": "kmt-qinghai-block-west-road-1936-11",
-                "date": "1936-11-16"
+                "date": "1936-11-11",
+                "zoom": 7.5,
+                "lng": 102.6,
+                "lat": 37.5
               },
               {
                 "atMs": 4865,
                 "eventId": "gulang-1936-11",
-                "date": "1936-11-16",
+                "date": "1936-11-11",
                 "toDate": "1936-11-18"
+              },
+              {
+                "atMs": 10683,
+                "date": "1936-11-18"
               },
               {
                 "atMs": 17933,
@@ -5073,6 +5925,13 @@
               {
                 "atMs": 17949,
                 "date": "1936-11-22"
+              },
+              {
+                "atMs": 28058,
+                "date": "1936-11-22",
+                "zoom": 7.5,
+                "lng": 108.94,
+                "lat": 34.34
               }
             ]
           },
@@ -5094,13 +5953,12 @@
               {
                 "atMs": 101,
                 "eventId": "yongchang-shandan-1936-11",
-                "date": "1936-11-18"
+                "date": "1936-11-18",
+                "toDate": "1936-12-05"
               },
               {
                 "atMs": 6748,
-                "eventId": "yongchang-shandan-1936-11",
-                "date": "1936-11-18",
-                "toDate": "1936-12-18"
+                "date": "1936-12-05"
               }
             ]
           },
@@ -5109,7 +5967,9 @@
         {
           "id": "c12s5b",
           "eventIds": [
-            "xian-incident-1936-12"
+            "xian-incident-1936-12",
+            "yongchang-shandan-1936-11",
+            "west-road-army-1936-11"
           ],
           "atlasTime": "1936-12-12",
           "audio": "audio/c12s5b-yunjian.m4a",
@@ -5135,8 +5995,15 @@
                 "date": "1936-12-25"
               },
               {
-                "atMs": 21282,
+                "atMs": 17214,
                 "date": "1936-12-25"
+              },
+              {
+                "atMs": 21282,
+                "date": "1936-12-25",
+                "zoom": 6.2,
+                "lng": 100.8,
+                "lat": 38.4
               }
             ]
           },
@@ -5145,7 +6012,8 @@
         {
           "id": "c12s6",
           "eventIds": [
-            "gaotai-1937-01"
+            "gaotai-1937-01",
+            "kmt-gaotai-siege-1937-01"
           ],
           "atlasTime": "1937-01-01",
           "audio": "audio/c12s6-yunjian.m4a",
@@ -5157,7 +6025,10 @@
             "cues": [
               {
                 "atMs": 101,
-                "date": "1936-12-28"
+                "date": "1936-12-28",
+                "zoom": 6.5,
+                "lng": 100,
+                "lat": 39.2
               },
               {
                 "atMs": 6339,
@@ -5167,6 +6038,11 @@
               },
               {
                 "atMs": 10944,
+                "eventId": "kmt-gaotai-siege-1937-01",
+                "date": "1937-01-12"
+              },
+              {
+                "atMs": 14620,
                 "eventId": "gaotai-1937-01",
                 "date": "1937-01-12",
                 "toDate": "1937-01-20"
@@ -5209,6 +6085,10 @@
                 "date": "1937-01-27"
               },
               {
+                "atMs": 16503,
+                "date": "1937-01-27"
+              },
+              {
                 "atMs": 20813,
                 "eventId": "longqu-meeting-1937-01",
                 "date": "1937-01-28"
@@ -5241,8 +6121,11 @@
               {
                 "atMs": 3865,
                 "eventId": "nijia-yingzi-1937-01",
-                "date": "1937-01-31",
-                "toDate": "1937-02-01"
+                "date": "1937-01-31"
+              },
+              {
+                "atMs": 8954,
+                "date": "1937-01-31"
               },
               {
                 "atMs": 15077,
@@ -5288,7 +6171,25 @@
               },
               {
                 "atMs": 12364,
+                "date": "1937-05-01",
+                "zoom": 5.8,
+                "lng": 101,
+                "lat": 38.4
+              },
+              {
+                "atMs": 17127,
                 "date": "1937-05-01"
+              },
+              {
+                "atMs": 26788,
+                "date": "1937-05-01"
+              },
+              {
+                "atMs": 30391,
+                "date": "1937-05-01",
+                "zoom": 4.9,
+                "lng": 102.3,
+                "lat": 39.3
               }
             ]
           },
@@ -5322,9 +6223,23 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 100,
+                "date": "1935-10-19",
+                "zoom": 6,
+                "lng": 108,
+                "lat": 36.5
+              },
+              {
+                "atMs": 1907,
+                "date": "1935-10-19"
+              },
+              {
                 "atMs": 5190,
                 "eventId": "wuqi-1935-10",
-                "date": "1935-10-19"
+                "date": "1935-10-19",
+                "zoom": 7,
+                "lng": 108.18,
+                "lat": 36.93
               },
               {
                 "atMs": 12736,
@@ -5354,13 +6269,24 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 100,
+                "eventId": "yongping-1935-09",
+                "date": "1935-09-15"
+              },
+              {
                 "atMs": 6686,
                 "eventId": "jiangtaibao-1936-10",
-                "date": "1936-10-22"
+                "date": "1936-10-22",
+                "zoom": 7.8,
+                "lng": 105.4,
+                "lat": 35.8
               },
               {
                 "atMs": 17717,
-                "date": "1936-10-23"
+                "date": "1936-10-23",
+                "zoom": 7.8,
+                "lng": 105.73,
+                "lat": 35.87
               }
             ]
           },
@@ -5423,7 +6349,10 @@
               },
               {
                 "atMs": 9677,
-                "date": "1936-12-25"
+                "date": "1936-12-25",
+                "zoom": 8,
+                "lng": 108.94,
+                "lat": 34.34
               }
             ]
           },
@@ -5432,7 +6361,9 @@
         {
           "id": "c13s5",
           "eventIds": [
+            "red34-rearguard-1934-11",
             "chen-shuxiang-1934-12",
+            "xiangjiang-1934-11",
             "jiangtaibao-1936-10"
           ],
           "atlasTime": "1936-10-22",
@@ -5445,12 +6376,20 @@
             "cues": [
               {
                 "atMs": 101,
-                "date": "1936-10-22"
+                "eventId": "red34-rearguard-1934-11",
+                "date": "1934-12-01"
+              },
+              {
+                "atMs": 3921,
+                "eventId": "chen-shuxiang-1934-12",
+                "date": "1934-12-18"
               },
               {
                 "atMs": 10602,
-                "eventId": "jiangtaibao-1936-10",
-                "date": "1936-10-22"
+                "date": "1936-10-22",
+                "zoom": 4.8,
+                "lng": 106.5,
+                "lat": 32
               },
               {
                 "atMs": 17747,
@@ -5498,6 +6437,13 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 101,
+                "date": "1935-01-28",
+                "zoom": 7.2,
+                "lng": 115.4,
+                "lat": 25.9
+              },
+              {
                 "atMs": 4521,
                 "eventId": "niuling-battle-1935-01",
                 "date": "1935-01-28"
@@ -5521,12 +6467,12 @@
           "eventIds": [
             "qu-qiubai-he-shuheng-1935-02",
             "liu-bojian-executed-1935-03",
-            "soviet-central-bureau-1934-10"
+            "qu-qiubai-executed-1935-06"
           ],
           "atlasTime": "1935-02-24",
           "audio": "audio/c14s1-yunjian.m4a",
           "text": {
-            "zh": "南方的火种，烧得很苦。一九三五年二月，留在中央苏区的党的重要干部瞿秋白、何叔衡在长汀水口被围。何叔衡牺牲，瞿秋白被俘，六月在长汀就义。三月，赣南军区政治部主任刘伯坚在信丰负伤被俘，在大余就义。陈毅带着剩下的队伍，在赣粤边的梅岭一带坚持。他写下“此去泉台招旧部，旌旗十万斩阎罗”。他们没有走两万五千里，但他们也没有放下枪。"
+            "zh": "南方的火种，烧得很苦。一九三五年二月，留在中央苏区的党的重要干部瞿秋白、何叔衡在长汀水口被围。何叔衡牺牲，瞿秋白被俘。三月，赣南军区政治部主任刘伯坚在信丰负伤被俘，在大余就义。六月，瞿秋白在长汀就义。"
           },
           "camera": {
             "mode": "event",
@@ -5536,22 +6482,23 @@
                 "date": "1935-02-24"
               },
               {
-                "atMs": 3082,
+                "atMs": 3083,
                 "eventId": "qu-qiubai-he-shuheng-1935-02",
                 "date": "1935-02-24"
               },
               {
-                "atMs": 16391,
+                "atMs": 11554,
+                "date": "1935-02-24"
+              },
+              {
+                "atMs": 14774,
                 "eventId": "liu-bojian-executed-1935-03",
                 "date": "1935-03-21"
               },
               {
-                "atMs": 23073,
-                "date": "1936-12-01"
-              },
-              {
-                "atMs": 32986,
-                "date": "1937-04-30"
+                "atMs": 21458,
+                "eventId": "qu-qiubai-executed-1935-06",
+                "date": "1935-06-18"
               }
             ]
           },
@@ -5568,31 +6515,38 @@
           "atlasTime": "1935-03-31",
           "audio": "audio/c14s2-yunjian.m4a",
           "text": {
-            "zh": "三月三十一日，陈潭秋、谭震林突围到永定。四月一日，各路余部在油山会师。四月十二日，赤寨会议成立闽西南军政委员会；十五日，长岭会议确定分散游击。从大部队作战，转到山里打游击。"
+            "zh": "三月三十一日，陈潭秋、谭震林突围到永定。四月一日，各路余部在油山会师。四月十二日，赤寨会议成立闽西南军政委员会。十五日，长岭会议确定分散游击。从大部队作战，转到山里打游击。"
           },
           "camera": {
             "mode": "event",
             "cues": [
               {
-                "atMs": 100,
+                "atMs": 101,
                 "eventId": "chen-tanqiu-minxi-1935-03",
                 "date": "1935-03-31"
               },
               {
-                "atMs": 5475,
+                "atMs": 5494,
                 "eventId": "youshan-linkup-1935-04",
                 "date": "1935-04-01",
                 "toDate": "1935-04-05"
               },
               {
-                "atMs": 9234,
+                "atMs": 9266,
                 "eventId": "chizhai-meeting-1935-04",
                 "date": "1935-04-12"
               },
               {
-                "atMs": 18018,
+                "atMs": 14582,
                 "eventId": "changling-meeting-1935-04",
-                "date": "1935-04-16"
+                "date": "1935-04-15"
+              },
+              {
+                "atMs": 18600,
+                "date": "1935-04-15",
+                "zoom": 6.8,
+                "lng": 114.5,
+                "lat": 25.2
               }
             ]
           },
@@ -5624,7 +6578,54 @@
               },
               {
                 "atMs": 17996,
-                "date": "1935-10-14"
+                "date": "1935-10-14",
+                "zoom": 8.5,
+                "lng": 114.1,
+                "lat": 25.3
+              },
+              {
+                "atMs": 21312,
+                "date": "1935-10-14",
+                "zoom": 8.5,
+                "lng": 114.1,
+                "lat": 25.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c14s1b",
+          "eventIds": [
+            "meiling-1936-12",
+            "soviet-central-bureau-1934-10"
+          ],
+          "atlasTime": "1936-12-01",
+          "audio": "audio/c14s1b-yunjian.m4a",
+          "text": {
+            "zh": "陈毅带着剩下的队伍，在赣粤边的梅岭一带坚持。他写下“此去泉台招旧部，旌旗十万斩阎罗”。他们没有走两万五千里，但他们也没有放下枪。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "meiling-1936-12",
+                "date": "1936-12-01",
+                "zoom": 8.5,
+                "lng": 114.3,
+                "lat": 25.4
+              },
+              {
+                "atMs": 5141,
+                "date": "1936-12-01"
+              },
+              {
+                "atMs": 10046,
+                "date": "1937-04-30",
+                "zoom": 7.5,
+                "lng": 114.3,
+                "lat": 25.4
               }
             ]
           },
@@ -5659,9 +6660,16 @@
             "mode": "event",
             "cues": [
               {
+                "atMs": 101,
+                "date": "1934-07-07",
+                "zoom": 8.5,
+                "lng": 116.03,
+                "lat": 25.89
+              },
+              {
                 "atMs": 4821,
                 "eventId": "red-7-departure-1934-07",
-                "date": "1934-07-06"
+                "date": "1934-07-07"
               },
               {
                 "atMs": 13330,
@@ -5702,12 +6710,19 @@
               {
                 "atMs": 11571,
                 "eventId": "red-7-luoyuan-1934-08",
-                "date": "1934-08-14"
+                "date": "1934-08-14",
+                "toDate": "1934-08-28",
+                "zoom": 7.4,
+                "lng": 119.3,
+                "lat": 27.05
+              },
+              {
+                "atMs": 17180,
+                "date": "1934-08-28"
               },
               {
                 "atMs": 21318,
-                "eventId": "qingyuan-1934-08",
-                "date": "1934-09-01"
+                "date": "1934-08-28"
               }
             ]
           },
