@@ -779,28 +779,44 @@
         "type": "LineString",
         "coordinates": [
           [
-            110.16,
-            29.4
+            110.23137,
+            29.4593
           ],
           [
-            109.55,
-            27.45
+            110.48,
+            29.12
+          ],
+          [
+            110.75,
+            28.45
+          ],
+          [
+            110.55,
+            27.95
+          ],
+          [
+            110.45,
+            27.6
+          ],
+          [
+            110.35,
+            27.25
           ]
         ]
       },
       "properties": {
         "entityId": "red-2-army",
         "startDate": "1935-11-19",
-        "endDate": "1936-01-06",
+        "endDate": "1935-12-18",
         "order": 6,
         "segmentType": "advance",
         "name": {
-          "zh": "桑植—便水",
-          "en": "Sangzhi–Bianshui"
+          "zh": "桑植—大庸—沅陵—辰溪—溆浦—洞口（红二军团湘中段）",
+          "en": "Sangzhi–Dayong–Yuanling–Chenxi–Xupu–Dongkou (Red 2nd Army in central Hunan)"
         },
         "description": {
-          "zh": "1935 年 11 月 19 日红二、红六军团从桑植出发，经湘中打破国民党军追堵，1936 年 1 月 5—6 日在芷江便水伏击湘军第十六师。",
-          "en": "The Second and Sixth Army Groups left Sangzhi on 19 November 1935, moved through central Hunan, and ambushed the 16th Hunan Division at Bianshui, Zhijiang, on 5–6 January 1936."
+          "zh": "1935 年 11 月 19 日红二、六军团自桑植出发，经大庸、沅陵、辰溪、溆浦、洞口向湘中转移。路线为示意，按行军日志补点。",
+          "en": "After leaving Sangzhi on 19 November 1935 the Second and Sixth Army Groups moved through Dayong, Yuanling, Chenxi, Xupu and Dongkou into central Hunan."
         },
         "extensions": {
           "precision": "schematic"
@@ -2027,12 +2043,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            110.16,
-            29.4
+            110.18,
+            26.65
           ],
           [
-            110.5,
-            27.8
+            110.24,
+            26.7
+          ],
+          [
+            110.18,
+            26.75
+          ],
+          [
+            110.11,
+            26.7
           ],
           [
             110.18,
@@ -2042,20 +2066,22 @@
       },
       "properties": {
         "entityId": "red-2-army",
-        "startDate": "1935-12-19",
+        "startDate": "1935-12-22",
         "endDate": "1935-12-22",
         "order": 200,
-        "segmentType": "advance",
+        "segmentType": "counterattack",
         "name": {
-          "zh": "桑植—瓦屋塘（红二、六军团长征）",
-          "en": "Sangzhi–Wawutang (Second and Sixth Army Groups)"
+          "zh": "瓦屋塘战斗（红二军团）",
+          "en": "Battle of Wawutang (Red 2nd Army)"
         },
         "description": {
-          "zh": "1935 年 12 月 21 日至 22 日，红二、六军团长征途中进至湖南绥宁瓦屋塘、鸡公坡一带，与国民党军陶广纵队第六十二师激战。路线为示意。",
-          "en": "On 21–22 December 1935 the Second and Sixth Army Groups reached Wawutang and Jigongpo in Suining, Hunan, and fought Tao Guang’s 62nd Division. Route is schematic."
+          "zh": "1935 年 12 月 22 日红二军团在绥宁瓦屋塘、鸡公坡一带与陶广纵队激战，贺炳炎右臂重伤。路线为战斗位置示意。",
+          "en": "On 22 December 1935 the Second Army fought Tao Guang’s column at Wawutang and Jigongpo."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
         }
       }
     },
@@ -2386,6 +2412,86 @@
         "label": {
           "zh": "红二军团 围攻龙山",
           "en": "红二军团 围攻龙山"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.35,
+            27.25
+          ],
+          [
+            110.18,
+            26.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-2-army",
+        "startDate": "1935-12-19",
+        "endDate": "1935-12-22",
+        "order": 203,
+        "segmentType": "advance",
+        "name": {
+          "zh": "洞口—绥宁瓦屋塘（红二军团）",
+          "en": "洞口—绥宁瓦屋塘（红二军团）"
+        },
+        "description": {
+          "zh": "1935 年 12 月 19—22 日红二军团进至绥宁瓦屋塘、鸡公坡一带，与陶广纵队激战。路线为示意。",
+          "en": "1935 年 12 月 19—22 日红二军团进至绥宁瓦屋塘、鸡公坡一带，与陶广纵队激战。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红二军团 瓦屋塘",
+          "en": "红二军团 瓦屋塘"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.18,
+            26.65
+          ],
+          [
+            109.8,
+            27.15
+          ],
+          [
+            109.55,
+            27.45
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "red-2-army",
+        "startDate": "1935-12-23",
+        "endDate": "1936-01-06",
+        "order": 204,
+        "segmentType": "advance",
+        "name": {
+          "zh": "瓦屋塘—芷江便水（红二军团）",
+          "en": "瓦屋塘—芷江便水（红二军团）"
+        },
+        "description": {
+          "zh": "1935 年 12 月 23 日至 1936 年 1 月 6 日红二军团由绥宁瓦屋塘转至芷江便水，伏击湘军第十六师。路线为示意。",
+          "en": "1935 年 12 月 23 日至 1936 年 1 月 6 日红二军团由绥宁瓦屋塘转至芷江便水，伏击湘军第十六师。路线为示意。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        },
+        "label": {
+          "zh": "红二军团 便水",
+          "en": "红二军团 便水"
         }
       }
     }

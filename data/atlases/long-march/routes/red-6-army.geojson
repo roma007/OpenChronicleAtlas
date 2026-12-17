@@ -65,8 +65,36 @@
         "type": "LineString",
         "coordinates": [
           [
-            110.16,
-            29.4
+            110.23137,
+            29.4593
+          ],
+          [
+            110.48,
+            29.12
+          ],
+          [
+            110.75,
+            28.45
+          ],
+          [
+            110.55,
+            27.95
+          ],
+          [
+            110.45,
+            27.6
+          ],
+          [
+            110.35,
+            27.25
+          ],
+          [
+            110.18,
+            26.65
+          ],
+          [
+            109.8,
+            27.15
           ],
           [
             109.55,
@@ -109,8 +137,8 @@
           "en": "Sangzhi–central Hunan–Shiqian–Yachihe–Qianxi–Dading–Bijie (Sixth Army Group)"
         },
         "description": {
-          "zh": "红六军团随红二、六军团主力由桑植突围，经湘中、湘西入黔，过石阡、鸭池河，进占黔西、大定、毕节。路线为示意，待按行军日志细化。",
-          "en": "The Sixth Army Group moved with the main force from Sangzhi through central and western Hunan into Guizhou, past Shiqian and the Yachihe crossing, and occupied Qianxi, Dading, and Bijie. The route is schematic and awaits refinement from march logs."
+          "zh": "1935 年 11 月 19 日红二、六军团自桑植突围，经大庸、沅陵、辰溪、溆浦、洞口、绥宁瓦屋塘、芷江便水，再经石阡、鸭池河、黔西、大定、毕节。路线为示意，按行军日志补点。",
+          "en": "From 19 November 1935 the Second and Sixth Army Groups moved from Sangzhi through central Hunan and Wawutang/Bianshui, then via Shiqian and the Yachi River to Qianxi, Dading and Bijie."
         },
         "extensions": {
           "precision": "schematic"
@@ -335,12 +363,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            110.16,
-            29.4
+            110.18,
+            26.65
           ],
           [
-            110.5,
-            27.8
+            110.24,
+            26.7
+          ],
+          [
+            110.18,
+            26.75
+          ],
+          [
+            110.11,
+            26.7
           ],
           [
             110.18,
@@ -350,20 +386,22 @@
       },
       "properties": {
         "entityId": "red-6-army",
-        "startDate": "1935-12-19",
+        "startDate": "1935-12-22",
         "endDate": "1935-12-22",
         "order": 200,
-        "segmentType": "advance",
+        "segmentType": "counterattack",
         "name": {
-          "zh": "桑植—瓦屋塘（红二、六军团长征）",
-          "en": "Sangzhi–Wawutang (Second and Sixth Army Groups)"
+          "zh": "瓦屋塘战斗（红六军团）",
+          "en": "Battle of Wawutang (Red 6th Army Group)"
         },
         "description": {
-          "zh": "1935 年 12 月 21 日至 22 日，红二、六军团长征途中进至湖南绥宁瓦屋塘、鸡公坡一带，与国民党军陶广纵队第六十二师激战。路线为示意。",
-          "en": "On 21–22 December 1935 the Second and Sixth Army Groups reached Wawutang and Jigongpo in Suining, Hunan, and fought Tao Guang’s 62nd Division. Route is schematic."
+          "zh": "1935 年 12 月 22 日红六军团协同红二军团在绥宁瓦屋塘、鸡公坡一带与陶广纵队激战。路线为战斗位置示意。",
+          "en": "On 22 December 1935 the Sixth Army Group fought alongside the Second at Wawutang and Jigongpo."
         },
         "extensions": {
-          "precision": "schematic"
+          "precision": "campaign",
+          "static": true,
+          "staticUntilEnd": true
         }
       }
     },
