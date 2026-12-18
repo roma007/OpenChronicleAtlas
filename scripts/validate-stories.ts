@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
+  compareDateStrings,
   loadAtlas,
   storyFileSchema,
   type DataSource,
@@ -67,8 +68,8 @@ for (const atlasId of atlasIds) {
           }
 
           if (
-            segment.atlasTime < dataset.manifest.timeRange.start ||
-            segment.atlasTime > dataset.manifest.timeRange.end
+            compareDateStrings(segment.atlasTime, dataset.manifest.timeRange.start) < 0 ||
+            compareDateStrings(segment.atlasTime, dataset.manifest.timeRange.end) > 0
           ) {
             throw new Error(
               `段 ${segment.id} 的 atlasTime ${segment.atlasTime} 超出专题时间范围`,
@@ -124,8 +125,8 @@ for (const atlasId of atlasIds) {
               );
             }
             if (
-              segment.routeAnimation.startDate < dataset.manifest.timeRange.start ||
-              segment.routeAnimation.endDate > dataset.manifest.timeRange.end
+              compareDateStrings(segment.routeAnimation.startDate, dataset.manifest.timeRange.start) < 0 ||
+              compareDateStrings(segment.routeAnimation.endDate, dataset.manifest.timeRange.end) > 0
             ) {
               throw new Error(`段 ${segment.id} 的 routeAnimation 超出专题时间范围`);
             }

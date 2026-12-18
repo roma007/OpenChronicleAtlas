@@ -2,6 +2,7 @@ import { z } from 'zod';
 import { resolveLocalized } from './i18n/localized';
 import { hasMembershipFeature, type MembershipSnapshot } from './membership';
 import { dateStringSchema, localizedStringSchema } from './schema/atlas';
+import { DAY_MS, parseDateString, toDateString } from './time/date';
 
 /**
  * 语音讲解故事：与专题数据分离，不改事件/路线。
@@ -256,10 +257,9 @@ export function storyCameraCues(segment: {
   return Array.isArray(camera?.cues) ? (camera.cues as StoryCameraCue[]) : [];
 }
 
-const DAY_MS = 86_400_000;
-
 function dayNumberOf(date: string): number {
-  return Math.round(Date.parse(`${date}T00:00:00Z`) / DAY_MS);
+  // 公元前纪年不能走 Date.parse(`${date}T00:00:00Z`)：负年份的扩展格式会得到 NaN。
+  return Math.round(parseDateString(date) / DAY_MS);
 }
 
 /**
@@ -360,7 +360,8 @@ export function storyClockAt(
 ): string | null {
   const ms = storyClockMs(segment, atMs, durationMs);
   if (ms === null) return null;
-  return new Date(ms).toISOString().slice(0, 10);
+  // toISOString 对公元前会用天文纪年（含 0 年且带 6 位年），这里统一回历史纪年。
+  return toDateString(ms);
 }
 
 /** 把句级 cue 再切成「一句或半句」，句内按字数分配时间。 */

@@ -1,0 +1,2747 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "warring-states-story",
+  "atlasId": "warring-states",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "战国：变法图强与兼并统一",
+    "en": "Warring States: Reform, Rivalry and Unification"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "第一章 战国开局：三家分晋与列国兼并",
+        "en": "Chapter 1: The Opening of the Warring States"
+      },
+      "music": {
+        "src": "audio/music/ws-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "chu-mie-cai-447",
+            "chu-mie-ju-431"
+          ],
+          "atlasTime": "-0447-01-01",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "公元前四四七年，楚惠王出兵伐蔡，蔡侯齐出亡，蔡国从此灭亡。蔡国自前四九三年迁州来，至此为楚所并，楚的势力深入淮北。前四三一年，楚简王北伐灭莒，楚疆越过淮水，伸入沂水上游。清华简《系年》也记楚简王灭莒，可与《史记》互证这段南方兼并。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chu-mie-cai-447",
+                "date": "-0447-01-01",
+                "zoom": 6.2,
+                "lng": 113.497,
+                "lat": 31.897
+              },
+              {
+                "atMs": 7275,
+                "eventId": "chu-mie-cai-447",
+                "date": "-0447-01-01",
+                "zoom": 6.2,
+                "lng": 113.497,
+                "lat": 31.897
+              },
+              {
+                "atMs": 13813,
+                "eventId": "chu-mie-ju-431",
+                "date": "-0431-01-01",
+                "zoom": 6.2,
+                "lng": 115.617,
+                "lat": 34.794
+              },
+              {
+                "atMs": 20692,
+                "eventId": "chu-mie-ju-431",
+                "date": "-0431-01-01",
+                "zoom": 6.2,
+                "lng": 115.617,
+                "lat": 34.794
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "san-jia-fen-jin-403"
+          ],
+          "atlasTime": "-0403-01-01",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "前四零三年，周威烈王命晋大夫魏斯、赵籍、韩虔为诸侯，三家分晋终获承认。三家此前已实际瓜分晋地，此后列国格局定型，《资治通鉴》即以此年为开篇。战国起始年代另有前四七五年、前四六八年、前四五三年等异说，史家系年并不一致。周天子名义上仍是天下共主，但晋国一分为三，礼乐征伐已出自诸侯。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "san-jia-fen-jin-403",
+                "date": "-0403-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 8562,
+                "eventId": "san-jia-fen-jin-403",
+                "date": "-0403-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 16278,
+                "eventId": "san-jia-fen-jin-403",
+                "date": "-0403-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 25425,
+                "eventId": "san-jia-fen-jin-403",
+                "date": "-0403-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "tian-shi-dai-qi-386"
+          ],
+          "atlasTime": "-0386-01-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "前四世纪前期，田氏自陈完奔齐后世代经营，以公田与借贷收揽民心。前三八六年，周天子承认田和为诸侯，姜姓齐国正式转为田氏齐国。田齐取代姜齐，继续经营东方大国地位，旧公室退出历史舞台。此后齐威王、宣王任贤纳谏，稷下学宫与桂陵、马陵之战都将登上舞台。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tian-shi-dai-qi-386",
+                "date": "-0386-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 7334,
+                "eventId": "tian-shi-dai-qi-386",
+                "date": "-0386-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 15159,
+                "eventId": "tian-shi-dai-qi-386",
+                "date": "-0386-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 21675,
+                "eventId": "tian-shi-dai-qi-386",
+                "date": "-0386-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第二章 魏国先强：李悝变法与吴起",
+        "en": "Chapter 2: Wei’s Rise under Li Kui and Wu Qi"
+      },
+      "music": {
+        "src": "audio/music/ws-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "li-kui-reform-400"
+          ],
+          "atlasTime": "-0400-01-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "约在公元前四零零年前后，魏文侯任用李悝为相，推行变法。李悝行尽地力之教，并作平籴法，丰年籴入、歉年粜出，以平粮价。他又撰《法经》六篇，中国成文法典自此有系统雏形。据《汉书·食货志》与《晋书·刑法志》，二者分别记其经济与法律之制。变法年代史无明文，此处取约前四零零年；魏国由此最先走上富强之路。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "li-kui-reform-400",
+                "date": "-0400-01-01",
+                "zoom": 6.2,
+                "lng": 107.997,
+                "lat": 34.35
+              },
+              {
+                "atMs": 6418,
+                "eventId": "li-kui-reform-400",
+                "date": "-0400-01-01",
+                "zoom": 6.2,
+                "lng": 107.997,
+                "lat": 34.35
+              },
+              {
+                "atMs": 13613,
+                "eventId": "li-kui-reform-400",
+                "date": "-0400-01-01",
+                "zoom": 6.2,
+                "lng": 107.997,
+                "lat": 34.35
+              },
+              {
+                "atMs": 19160,
+                "eventId": "li-kui-reform-400",
+                "date": "-0400-01-01",
+                "zoom": 6.2,
+                "lng": 107.997,
+                "lat": 34.35
+              },
+              {
+                "atMs": 26438,
+                "eventId": "li-kui-reform-400",
+                "date": "-0400-01-01",
+                "zoom": 6.2,
+                "lng": 107.997,
+                "lat": 34.35
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "yin-jin-389"
+          ],
+          "atlasTime": "-0389-01-01",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "前四八九年前后，魏以吴起为将，西向攻秦，兵锋直抵阴晋。吴起在阴晋大破秦军，秦退守洛水以西，魏由此扼住西进门户。吴起镇守西河二十余年，秦不敢东向，魏文侯一时称雄诸侯。据《吴子·励士》所记，五万破五十万数字显有夸饰，具体斩获待考。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "yin-jin-389",
+                "date": "-0389-01-01",
+                "zoom": 6.2,
+                "lng": 106.867,
+                "lat": 33.775
+              },
+              {
+                "atMs": 6857,
+                "eventId": "yin-jin-389",
+                "date": "-0389-01-01",
+                "zoom": 6.2,
+                "lng": 106.867,
+                "lat": 33.775
+              },
+              {
+                "atMs": 13618,
+                "eventId": "yin-jin-389",
+                "date": "-0389-01-01",
+                "zoom": 6.2,
+                "lng": 106.867,
+                "lat": 33.775
+              },
+              {
+                "atMs": 20024,
+                "eventId": "yin-jin-389",
+                "date": "-0389-01-01",
+                "zoom": 6.2,
+                "lng": 106.867,
+                "lat": 33.775
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "wu-qi-reform-386",
+            "wu-qi-zhi-si-381"
+          ],
+          "atlasTime": "-0386-01-01",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "前三八六年，自魏奔楚的吴起得到楚悼王重用，出任令尹主持变法。吴起明法审令，损不急之官，废公族疏远者，抚养战斗之士。楚国南平百越、北并陈蔡，国势一时复振。前三八一年楚悼王去世，旧贵族作乱围攻吴起，吴起伏在悼王尸上被杀。太子臧即位后以丽兵于王尸之罪诛七十余家，吴起变法多被废止。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wu-qi-reform-386",
+                "date": "-0386-01-01",
+                "zoom": 6.2,
+                "lng": 108.967,
+                "lat": 29.516
+              },
+              {
+                "atMs": 7505,
+                "eventId": "wu-qi-reform-386",
+                "date": "-0386-01-01",
+                "zoom": 6.2,
+                "lng": 108.967,
+                "lat": 29.516
+              },
+              {
+                "atMs": 14085,
+                "eventId": "wu-qi-reform-386",
+                "date": "-0386-01-01",
+                "toDate": "-0386-01-31",
+                "zoom": 6.2,
+                "lng": 108.967,
+                "lat": 29.516
+              },
+              {
+                "atMs": 18744,
+                "eventId": "wu-qi-zhi-si-381",
+                "date": "-0381-01-01",
+                "zoom": 6.2,
+                "lng": 108.967,
+                "lat": 29.516
+              },
+              {
+                "atMs": 26371,
+                "eventId": "wu-qi-zhi-si-381",
+                "date": "-0381-01-01",
+                "zoom": 6.2,
+                "lng": 108.967,
+                "lat": 29.516
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "han-mie-zheng-375"
+          ],
+          "atlasTime": "-0375-01-01",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "前三七五年，韩哀侯发兵灭郑，并其国土，随后把都城迁到新郑。韩国据有中原腹心，是七雄中国土最小而位置最要者。按《史记》诸表，灭郑年代互有出入，此处取韩世家的系年。新郑一带处天下之中，日后韩昭侯用申不害为相，即以此为都。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "han-mie-zheng-375",
+                "date": "-0375-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              },
+              {
+                "atMs": 7145,
+                "eventId": "han-mie-zheng-375",
+                "date": "-0375-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              },
+              {
+                "atMs": 13224,
+                "eventId": "han-mie-zheng-375",
+                "date": "-0375-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              },
+              {
+                "atMs": 19577,
+                "eventId": "han-mie-zheng-375",
+                "date": "-0375-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第三章 齐魏争衡：桂陵与马陵",
+        "en": "Chapter 3: Qi and Wei at Guiling and Maling"
+      },
+      "music": {
+        "src": "audio/music/ws-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "ji-xia-xue-gong-374",
+            "shi-men-364",
+            "shao-liang-362"
+          ],
+          "atlasTime": "-0374-01-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "前三七四年，田齐桓公在临淄设立稷下学宫，招揽四方学者。至齐宣王时，稷下先生千余人，淳于髡、孟子、荀子先后到此讲学。前三六四年，秦献公东出石门，大破三晋之师，斩首六万，周天子贺之。石门地望有陕西旬邑与山西运城两说，此处取后者并标异说。前三六二年，秦败魏于少梁，虏魏将公叔痤；少梁扼黄河渡口，为秦东进张本。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ji-xia-xue-gong-374",
+                "date": "-0374-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 6523,
+                "eventId": "ji-xia-xue-gong-374",
+                "date": "-0374-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 14724,
+                "eventId": "shi-men-364",
+                "date": "-0364-01-01",
+                "zoom": 6.2,
+                "lng": 107.727,
+                "lat": 34.057
+              },
+              {
+                "atMs": 22816,
+                "eventId": "shi-men-364",
+                "date": "-0364-01-01",
+                "zoom": 6.2,
+                "lng": 107.472,
+                "lat": 34.37
+              },
+              {
+                "atMs": 29271,
+                "eventId": "shao-liang-362",
+                "date": "-0362-01-01",
+                "zoom": 6.2,
+                "lng": 107.217,
+                "lat": 34.683
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "wei-wei-handan-354",
+            "guiling-353"
+          ],
+          "atlasTime": "-0354-01-01",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "前三五四年，魏惠王使庞涓率师伐赵，围困赵都。赵向齐求救，齐威王以田忌为将、孙膑为师，谋划救赵。齐军避实击虚，直趋魏都，迫使魏军从赵都回师，双方战于桂陵。魏师在桂陵大败，此即围魏救赵；赵都虽仍为魏所拔，魏国霸权已现裂痕。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wei-wei-handan-354",
+                "date": "-0354-01-01",
+                "toDate": "-0354-01-31",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 6201,
+                "eventId": "guiling-353",
+                "date": "-0353-01-01",
+                "zoom": 6.2,
+                "lng": 111.327,
+                "lat": 34.411
+              },
+              {
+                "atMs": 12293,
+                "eventId": "guiling-353",
+                "date": "-0353-01-01",
+                "zoom": 6.2,
+                "lng": 111.297,
+                "lat": 35.123
+              },
+              {
+                "atMs": 19463,
+                "eventId": "guiling-353",
+                "date": "-0353-01-01",
+                "zoom": 6.2,
+                "lng": 111.297,
+                "lat": 35.123
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "shen-bu-hai-351",
+            "maling-341"
+          ],
+          "atlasTime": "-0351-01-01",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "前三五一年，韩昭侯任用申不害为相，以术治吏，国治兵强，诸侯不敢侵韩。申不害之重术，与商鞅之重法、慎到之重势，并称战国政治三派。前三四二年魏攻韩，齐再以田忌、孙膑救韩；前三四一年，孙膑以减灶示弱诱敌。庞涓轻进至马陵，齐军伏兵齐发，魏军大败，庞涓自刎，太子申被俘。马陵地望有莘县、郯城、濮州等异说，本专题取莘县说；魏国由盛转衰。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shen-bu-hai-351",
+                "date": "-0351-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              },
+              {
+                "atMs": 8308,
+                "eventId": "shen-bu-hai-351",
+                "date": "-0351-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              },
+              {
+                "atMs": 15567,
+                "eventId": "maling-341",
+                "date": "-0341-01-01",
+                "zoom": 6.2,
+                "lng": 112.447,
+                "lat": 35.239
+              },
+              {
+                "atMs": 24148,
+                "eventId": "maling-341",
+                "date": "-0341-01-01",
+                "zoom": 6.2,
+                "lng": 112.447,
+                "lat": 35.239
+              },
+              {
+                "atMs": 32360,
+                "eventId": "maling-341",
+                "date": "-0341-01-01",
+                "zoom": 6.2,
+                "lng": 112.447,
+                "lat": 35.239
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "xuzhou-xiang-wang-334"
+          ],
+          "atlasTime": "-0334-01-01",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "马陵之后魏势转衰，魏惠王改用合纵之策，与齐威王会于徐州。两国互尊为王，此后秦、韩、赵、燕、中山相继称王，周天子独尊之名彻底瓦解。徐州相王是战国秩序的一处标志：列国不再借周室之命，而以实力互认王号。魏国在东线两败之后，东面受制于齐，西面又将面对变法后的秦国。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xuzhou-xiang-wang-334",
+                "date": "-0334-01-01",
+                "zoom": 6.2,
+                "lng": 113.947,
+                "lat": 34.017
+              },
+              {
+                "atMs": 6930,
+                "eventId": "xuzhou-xiang-wang-334",
+                "date": "-0334-01-01",
+                "zoom": 6.2,
+                "lng": 113.947,
+                "lat": 34.017
+              },
+              {
+                "atMs": 16684,
+                "eventId": "xuzhou-xiang-wang-334",
+                "date": "-0334-01-01",
+                "zoom": 6.2,
+                "lng": 113.947,
+                "lat": 34.017
+              },
+              {
+                "atMs": 25087,
+                "eventId": "xuzhou-xiang-wang-334",
+                "date": "-0334-01-01",
+                "zoom": 6.2,
+                "lng": 113.947,
+                "lat": 34.017
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第四章 商鞅变法：秦国的转身",
+        "en": "Chapter 4: Shang Yang’s Reforms and Qin’s Transformation"
+      },
+      "music": {
+        "src": "audio/music/ws-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "shang-yang-reform-356"
+          ],
+          "atlasTime": "-0356-01-01",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "前三五六年，秦孝公任用商鞅为左庶长，颁布第一次变法之令。新法行什伍连坐，奖励军功，重农抑商，废除世卿世禄的旧例。徙木立信的故事即发生在此时，新法推行后秦国道不拾遗、山无盗贼。今本《史记·商君列传》与《商君书》农战、垦令诸篇可互证变法的内容。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shang-yang-reform-356",
+                "date": "-0356-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 6677,
+                "eventId": "shang-yang-reform-356",
+                "date": "-0356-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 13408,
+                "eventId": "shang-yang-reform-356",
+                "date": "-0356-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 21106,
+                "eventId": "shang-yang-reform-356",
+                "date": "-0356-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "shang-yang-reform-350"
+          ],
+          "atlasTime": "-0350-01-01",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "前三五零年，商鞅主持第二次变法，秦国把都城迁到渭水之滨的新邑，并普遍推行县制。新法并诸小乡聚为大县，凡三十一县，设令、丞以治之。又废井田、开阡陌，统一斗、桶、权、衡、丈、尺，赋税与军政皆有所依。迁都后秦据关中腹地，东出函谷的形胜更加稳固。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shang-yang-reform-350",
+                "date": "-0350-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 8860,
+                "eventId": "shang-yang-reform-350",
+                "date": "-0350-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 15348,
+                "eventId": "shang-yang-reform-350",
+                "date": "-0350-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 24016,
+                "eventId": "shang-yang-reform-350",
+                "date": "-0350-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "shang-yang-qu-hexi-340",
+            "shang-yang-che-lie-338"
+          ],
+          "atlasTime": "-0340-01-01",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "前三四零年，商鞅率师伐魏，诈邀魏将公子卬会盟而擒之，因袭破魏军。魏惠王割河西之地献秦求和，并自安邑徙都，秦尽有河西，东出之势遂成。前三三八年秦孝公去世，公子虔等告商鞅谋反，商鞅战败死于商於，尸被车裂。商鞅虽死，其法不废；秦国的耕战体制延续百年，成为兼并六国的根基。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shang-yang-qu-hexi-340",
+                "date": "-0340-01-01",
+                "zoom": 6.2,
+                "lng": 106.727,
+                "lat": 34.007
+              },
+              {
+                "atMs": 8475,
+                "eventId": "shang-yang-qu-hexi-340",
+                "date": "-0340-01-01",
+                "zoom": 6.2,
+                "lng": 106.727,
+                "lat": 34.007
+              },
+              {
+                "atMs": 16323,
+                "eventId": "shang-yang-che-lie-338",
+                "date": "-0338-01-01",
+                "zoom": 6.2,
+                "lng": 106.677,
+                "lat": 32.997
+              },
+              {
+                "atMs": 25192,
+                "eventId": "shang-yang-che-lie-338",
+                "date": "-0338-01-01",
+                "zoom": 6.2,
+                "lng": 106.677,
+                "lat": 32.997
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第五章 合纵连横：苏秦、张仪与五国相王",
+        "en": "Chapter 5: The Vertical and Horizontal Alliances"
+      },
+      "music": {
+        "src": "audio/music/ws-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "su-qin-he-zong-333",
+            "zhang-yi-xiang-qin-328",
+            "qin-chengwang-325"
+          ],
+          "atlasTime": "-0333-01-01",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "前三三三年，苏秦游说燕、赵、韩、魏、齐、楚六国合纵抗秦。赵肃侯礼遇苏秦，约诸侯于洹水；《史记·苏秦列传》与《战国策》所载互有出入。前三二八年，张仪入秦为相，以连横之策分化六国。前三二五年，秦惠文君称王，秦自此以王号与六国并列。一纵一横，从此成为战国中后期列国外交的两条主轴。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "su-qin-he-zong-333",
+                "date": "-0333-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 7594,
+                "eventId": "su-qin-he-zong-333",
+                "date": "-0333-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 16143,
+                "eventId": "zhang-yi-xiang-qin-328",
+                "date": "-0328-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 22293,
+                "eventId": "qin-chengwang-325",
+                "date": "-0325-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 28455,
+                "eventId": "qin-chengwang-325",
+                "date": "-0325-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "wu-guo-xiang-wang-323",
+            "wu-guo-fa-qin-318",
+            "yiqu-bai-qin-318",
+            "qin-qu-yiqu-314"
+          ],
+          "atlasTime": "-0323-01-01",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "前三二三年，魏将公孙衍发起魏、韩、赵、燕、中山五国相王，互尊为王。中山称王引起齐国不满，五国相王是合纵抗秦、齐、楚的又一轮尝试。前三一八年，魏相公孙衍再倡合纵，魏、赵、韩、燕、楚五国攻秦，楚怀王为纵长。联军进至函谷关，秦出兵拒之，五国之师无功而返；齐是否与役另有异说。义渠君不受秦赂，乘五国伐秦之机袭秦，大败秦人于李帛，李帛地望待考。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wu-guo-xiang-wang-323",
+                "date": "-0323-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 9014,
+                "eventId": "wu-guo-xiang-wang-323",
+                "date": "-0323-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 17170,
+                "eventId": "wu-guo-fa-qin-318",
+                "date": "-0318-01-01",
+                "zoom": 6.2,
+                "lng": 107.647,
+                "lat": 33.724
+              },
+              {
+                "atMs": 26892,
+                "eventId": "wu-guo-fa-qin-318",
+                "date": "-0318-01-01",
+                "zoom": 6.2,
+                "lng": 107.647,
+                "lat": 33.724
+              },
+              {
+                "atMs": 34817,
+                "eventId": "yiqu-bai-qin-318",
+                "date": "-0318-01-01",
+                "zoom": 6.2,
+                "lng": 105.072,
+                "lat": 34.335
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "qin-mie-ba-shu-316",
+            "qin-qu-yiqu-314"
+          ],
+          "atlasTime": "-0316-01-01",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "前三一六年，秦惠文王从司马错之议起兵伐蜀，灭蜀国，继而取巴，置巴、蜀二郡。秦得蜀中平原的粮赋，为日后东进兼并奠定深厚基础。前三一四年，秦伐义渠，取其二十五城，义渠君称臣。义渠自此附秦，直到前二七二年宣太后诱杀义渠王，秦才灭其国。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qin-mie-ba-shu-316",
+                "date": "-0316-01-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 9201,
+                "eventId": "qin-mie-ba-shu-316",
+                "date": "-0316-01-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 15189,
+                "eventId": "qin-qu-yiqu-314",
+                "date": "-0314-01-01",
+                "zoom": 6.2,
+                "lng": 104.417,
+                "lat": 34.946
+              },
+              {
+                "atMs": 21205,
+                "eventId": "qin-qu-yiqu-314",
+                "date": "-0314-01-01",
+                "zoom": 6.2,
+                "lng": 104.417,
+                "lat": 34.946
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s4",
+          "eventIds": [
+            "danyang-312"
+          ],
+          "atlasTime": "-0312-01-01",
+          "audio": "audio/c4s4-yunjian.m4a",
+          "text": {
+            "zh": "前三一二年，楚背盟攻秦，秦起兵迎击，两军战于丹阳。秦大败楚师于丹阳，斩甲士八万，虏楚将屈匄，取汉中之地。楚悉发兵袭秦，又败于蓝田；汉中入秦，秦对楚形成上游压制。按《史记·楚世家》与《资治通鉴》，此役系于周赧王三年，丹阳地望在今河南淅川一带。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "danyang-312",
+                "date": "-0312-01-01",
+                "zoom": 6.2,
+                "lng": 108.267,
+                "lat": 32.331
+              },
+              {
+                "atMs": 6469,
+                "eventId": "danyang-312",
+                "date": "-0312-01-01",
+                "zoom": 6.2,
+                "lng": 108.267,
+                "lat": 32.331
+              },
+              {
+                "atMs": 13182,
+                "eventId": "danyang-312",
+                "date": "-0312-01-01",
+                "zoom": 6.2,
+                "lng": 108.267,
+                "lat": 32.331
+              },
+              {
+                "atMs": 20576,
+                "eventId": "danyang-312",
+                "date": "-0312-01-01",
+                "zoom": 6.2,
+                "lng": 108.267,
+                "lat": 32.331
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第六章 燕齐兴亡：乐毅伐齐与田单复国",
+        "en": "Chapter 6: Yan and Qi: Yue Yi’s Conquest and Tian Dan’s Restoration"
+      },
+      "music": {
+        "src": "audio/music/ws-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "qi-po-yan-314",
+            "yan-zhao-wang-zhao-xian-311"
+          ],
+          "atlasTime": "-0314-01-01",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "前三一六年，燕王哙让位于子之，燕国内乱，人心不附。前三一四年，齐宣王令匡章伐燕，五十日攻破燕都蓟，子之与燕王哙死。诸侯谋救燕，齐军被迫退还；燕昭王于破国之后即位，筑台置金以招贤。乐毅自魏往，邹衍自齐往，剧辛自赵往，燕国由此渐趋富强。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qi-po-yan-314",
+                "date": "-0314-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 6659,
+                "eventId": "qi-po-yan-314",
+                "date": "-0314-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 14656,
+                "eventId": "yan-zhao-wang-zhao-xian-311",
+                "date": "-0311-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 22953,
+                "eventId": "yan-zhao-wang-zhao-xian-311",
+                "date": "-0311-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "qin-kai-po-donghu-300"
+          ],
+          "atlasTime": "-0300-01-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "燕昭王时，曾为质于东胡的燕将秦开归国，率军袭破东胡，却地千余里。燕因筑长城，自造阳至襄平，置上谷、渔阳、右北平、辽西、辽东五郡以拒胡。此事史无确年，通行系于燕昭王在位期间，此处取约前三零零年。辽东从此纳入燕国郡县，燕在北方拓边与赵武灵王胡服骑射遥相呼应。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qin-kai-po-donghu-300",
+                "date": "-0300-01-01",
+                "zoom": 6.2,
+                "lng": 119.947,
+                "lat": 40.544
+              },
+              {
+                "atMs": 8041,
+                "eventId": "qin-kai-po-donghu-300",
+                "date": "-0300-01-01",
+                "zoom": 6.2,
+                "lng": 119.947,
+                "lat": 40.544
+              },
+              {
+                "atMs": 17133,
+                "eventId": "qin-kai-po-donghu-300",
+                "date": "-0300-01-01",
+                "zoom": 6.2,
+                "lng": 119.947,
+                "lat": 40.544
+              },
+              {
+                "atMs": 24245,
+                "eventId": "qin-kai-po-donghu-300",
+                "date": "-0300-01-01",
+                "zoom": 6.2,
+                "lng": 119.947,
+                "lat": 40.544
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "qi-mie-song-286",
+            "wu-guo-fa-qi-284",
+            "jimo-279"
+          ],
+          "atlasTime": "-0286-01-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "前二八六年，齐湣王举兵灭宋，宋王偃出奔，死于温。齐尽有宋地，南割楚之淮北，西侵三晋，声势极盛，也打破列国均势。前二八四年，燕昭王以乐毅为上将军，合燕、秦、赵、魏、韩五国之师伐齐。联军破齐于济西，乐毅长驱直入齐都，齐湣王出走被杀，齐仅余莒与即墨二城。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qi-mie-song-286",
+                "date": "-0286-01-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.643
+              },
+              {
+                "atMs": 6100,
+                "eventId": "qi-mie-song-286",
+                "date": "-0286-01-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.643
+              },
+              {
+                "atMs": 13730,
+                "eventId": "wu-guo-fa-qi-284",
+                "date": "-0284-01-01",
+                "zoom": 6.2,
+                "lng": 112.757,
+                "lat": 35.673
+              },
+              {
+                "atMs": 22220,
+                "eventId": "wu-guo-fa-qi-284",
+                "date": "-0284-01-01",
+                "zoom": 6.2,
+                "lng": 114.792,
+                "lat": 35.809
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s4",
+          "eventIds": [
+            "jimo-279"
+          ],
+          "atlasTime": "-0279-01-01",
+          "audio": "audio/c5s4-yunjian.m4a",
+          "text": {
+            "zh": "燕惠王疑乐毅，以骑劫代之；齐将田单坚守即墨，以反间与诈降麻痹燕军。田单以火牛阵破燕军：千余头牛披彩衣、束兵刃于角，灌脂束苇于尾。夜半纵牛冲营，五千壮士随后掩杀，燕军大乱，骑劫被杀。田单乘胜尽复齐国七十余城，迎齐襄王入齐都，齐国得以复国。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jimo-279",
+                "date": "-0279-01-01",
+                "zoom": 6.2,
+                "lng": 116.827,
+                "lat": 35.946
+              },
+              {
+                "atMs": 8389,
+                "eventId": "jimo-279",
+                "date": "-0279-01-01",
+                "zoom": 6.2,
+                "lng": 116.827,
+                "lat": 35.946
+              },
+              {
+                "atMs": 16382,
+                "eventId": "jimo-279",
+                "date": "-0279-01-01",
+                "zoom": 6.2,
+                "lng": 116.827,
+                "lat": 35.946
+              },
+              {
+                "atMs": 22905,
+                "eventId": "jimo-279",
+                "date": "-0279-01-01",
+                "zoom": 6.2,
+                "lng": 116.827,
+                "lat": 35.946
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第七章 赵武灵王与胡服骑射",
+        "en": "Chapter 7: King Wuling of Zhao and the Hu Dress Reforms"
+      },
+      "music": {
+        "src": "audio/music/ws-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "hu-fu-qi-she-307"
+          ],
+          "atlasTime": "-0307-01-01",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "前三零七年，赵武灵王十九年，召肥义等议天下，断然推行胡服骑射。赵人改穿胡服、学习骑射，打破中原车战的传统，组建起机动骑兵。此举使赵成为战国后期唯一能与秦正面抗衡的北方强国。今本《史记·赵世家》与《战国策·赵策》详记武灵王与群臣的争论。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hu-fu-qi-she-307",
+                "date": "-0307-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 7766,
+                "eventId": "hu-fu-qi-she-307",
+                "date": "-0307-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 15353,
+                "eventId": "hu-fu-qi-she-307",
+                "date": "-0307-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 21471,
+                "eventId": "hu-fu-qi-she-307",
+                "date": "-0307-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "zhao-wuling-po-linhu-307",
+            "li-mu-po-xiongnu-244",
+            "zhao-mie-zhongshan-296"
+          ],
+          "atlasTime": "-0307-01-01",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "胡服骑射之后，赵武灵王北破林胡、楼烦，拓地至云中、九原。赵置云中、雁门、代郡，并筑长城自代沿阴山下至高阙为塞。前二九六年，赵武灵王连年伐中山，终于灭之，迁其王于肤施。按《史记·赵世家》所记，灭中山经过与年份据该书系年，路线为示意简化。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhao-wuling-po-linhu-307",
+                "date": "-0307-01-01",
+                "zoom": 6.2,
+                "lng": 108.277,
+                "lat": 39.563
+              },
+              {
+                "atMs": 7136,
+                "eventId": "zhao-wuling-po-linhu-307",
+                "date": "-0307-01-01",
+                "zoom": 6.2,
+                "lng": 108.742,
+                "lat": 38.906
+              },
+              {
+                "atMs": 14490,
+                "eventId": "zhao-mie-zhongshan-296",
+                "date": "-0296-01-01",
+                "zoom": 6.2,
+                "lng": 111.177,
+                "lat": 37.542
+              },
+              {
+                "atMs": 21176,
+                "eventId": "zhao-mie-zhongshan-296",
+                "date": "-0296-01-01",
+                "zoom": 6.2,
+                "lng": 111.177,
+                "lat": 37.542
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "sha-qiu-zhi-luan-295"
+          ],
+          "atlasTime": "-0295-01-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "前二九九年，赵武灵王传位于少子何，是为惠文王，自称主父。前二九五年，长子章与田不礼作乱，兵败后逃奔主父所在的沙丘宫。公子成与李兑率兵围沙丘宫，主父被困宫中，最终饿死。一代雄主死于宫廷内乱，赵国在胡服骑射后的上升势头由此受挫。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sha-qiu-zhi-luan-295",
+                "date": "-0295-01-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 36.33
+              },
+              {
+                "atMs": 6916,
+                "eventId": "sha-qiu-zhi-luan-295",
+                "date": "-0295-01-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 36.33
+              },
+              {
+                "atMs": 13954,
+                "eventId": "sha-qiu-zhi-luan-295",
+                "date": "-0295-01-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 36.33
+              },
+              {
+                "atMs": 20026,
+                "eventId": "sha-qiu-zhi-luan-295",
+                "date": "-0295-01-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 36.33
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第八章 楚的兴衰：灭越、垂沙与鄢郢",
+        "en": "Chapter 8: The Fortunes of Chu"
+      },
+      "music": {
+        "src": "audio/music/ws-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "chu-mie-yue-306",
+            "chuisha-301"
+          ],
+          "atlasTime": "-0306-01-01",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "前三零六年前后，楚乘越国内乱兴兵伐越，杀越王无疆。楚尽取吴故地，越自此散亡，楚的势力伸入江东。前三零一年，齐以匡章为将，魏、韩佐之，三国共攻楚于垂沙。楚师大败，楚将唐眜被杀，宛、叶以北之地入于韩、魏。垂沙地望有唐河、泌阳等说，此处取唐河西南说；楚失汉水以北屏障。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chu-mie-yue-306",
+                "date": "-0306-01-01",
+                "zoom": 6.2,
+                "lng": 117.377,
+                "lat": 30.475
+              },
+              {
+                "atMs": 6521,
+                "eventId": "chu-mie-yue-306",
+                "date": "-0306-01-01",
+                "zoom": 6.2,
+                "lng": 117.377,
+                "lat": 30.475
+              },
+              {
+                "atMs": 11994,
+                "eventId": "chuisha-301",
+                "date": "-0301-01-01",
+                "zoom": 6.2,
+                "lng": 109.377,
+                "lat": 31.635
+              },
+              {
+                "atMs": 19155,
+                "eventId": "chuisha-301",
+                "date": "-0301-01-01",
+                "zoom": 6.2,
+                "lng": 109.377,
+                "lat": 31.635
+              },
+              {
+                "atMs": 25908,
+                "eventId": "chuisha-301",
+                "date": "-0301-01-01",
+                "zoom": 6.2,
+                "lng": 109.377,
+                "lat": 31.635
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "huai-wang-ru-qin-299"
+          ],
+          "atlasTime": "-0299-01-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "前二九九年，秦昭王约楚怀王会于武关，怀王入秦，即被扣留。楚国另立太子横为顷襄王，怀王被扣三年，最终死于秦。按《史记·楚世家》所记怀王入秦始末，楚秦之间的信义自此荡然。怀王客死异邦，楚人愤懑，秦楚之间的较量进入最后阶段。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huai-wang-ru-qin-299",
+                "date": "-0299-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 7043,
+                "eventId": "huai-wang-ru-qin-299",
+                "date": "-0299-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 13257,
+                "eventId": "huai-wang-ru-qin-299",
+                "date": "-0299-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 20341,
+                "eventId": "huai-wang-ru-qin-299",
+                "date": "-0299-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "yan-ying-279",
+            "qu-yuan-chen-jiang-278"
+          ],
+          "atlasTime": "-0279-01-01",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "前二七九年，秦将白起攻楚，引鄢水灌城，攻拔鄢城。次年白起再拔郢都，烧夷陵，楚顷襄王东迁于陈，江汉腹地尽入于秦。秦以郢为南郡；郢都沦陷的消息传到江南，放逐中的屈原自沉汨罗江。其《离骚》《九章》《天问》以楚地歌谣为体，开楚辞一派。沉江月日史无确载，通行系于顷襄王二十一年前后，后世端午竞渡之说起于纪念。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yan-ying-279",
+                "date": "-0279-01-01",
+                "zoom": 6.2,
+                "lng": 109.037,
+                "lat": 30.898
+              },
+              {
+                "atMs": 6239,
+                "eventId": "yan-ying-279",
+                "date": "-0279-01-01",
+                "toDate": "-0279-01-31",
+                "zoom": 6.2,
+                "lng": 109.037,
+                "lat": 30.898
+              },
+              {
+                "atMs": 13867,
+                "eventId": "qu-yuan-chen-jiang-278",
+                "date": "-0278-01-01",
+                "zoom": 6.2,
+                "lng": 109.857,
+                "lat": 27.974
+              },
+              {
+                "atMs": 21562,
+                "eventId": "qu-yuan-chen-jiang-278",
+                "date": "-0278-01-01",
+                "zoom": 6.2,
+                "lng": 109.857,
+                "lat": 27.974
+              },
+              {
+                "atMs": 27828,
+                "eventId": "qu-yuan-chen-jiang-278",
+                "date": "-0278-01-01",
+                "zoom": 6.2,
+                "lng": 109.857,
+                "lat": 27.974
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s4",
+          "eventIds": [
+            "chu-mie-lu-256"
+          ],
+          "atlasTime": "-0256-01-01",
+          "audio": "audio/c7s4-yunjian.m4a",
+          "text": {
+            "zh": "前二五六年，楚考烈王伐鲁，灭其国，迁鲁顷公于莒，鲁祀遂绝。鲁为周公之后，至此亡国；楚在北方的声威一时重振。灭鲁年代另有前二五五、前二四九等说，此处取通行系年。此时楚虽复振，其西面已尽为秦有，迁都于陈之后的楚国只能守淮泗之间。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chu-mie-lu-256",
+                "date": "-0256-01-01",
+                "zoom": 6.2,
+                "lng": 113.767,
+                "lat": 34.815
+              },
+              {
+                "atMs": 7381,
+                "eventId": "chu-mie-lu-256",
+                "date": "-0256-01-01",
+                "zoom": 6.2,
+                "lng": 113.767,
+                "lat": 34.815
+              },
+              {
+                "atMs": 13097,
+                "eventId": "chu-mie-lu-256",
+                "date": "-0256-01-01",
+                "zoom": 6.2,
+                "lng": 113.767,
+                "lat": 34.815
+              },
+              {
+                "atMs": 19373,
+                "eventId": "chu-mie-lu-256",
+                "date": "-0256-01-01",
+                "zoom": 6.2,
+                "lng": 113.767,
+                "lat": 34.815
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第九章 秦国东出：宜阳、伊阙、华阳与阏与",
+        "en": "Chapter 9: Qin Moves East"
+      },
+      "music": {
+        "src": "audio/music/ws-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "qin-ba-yiyang-307",
+            "qi-qin-hudi-288"
+          ],
+          "atlasTime": "-0307-01-01",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "前三零七年，秦武王使甘茂攻韩宜阳，五月不拔，甘茂以息壤之盟坚其志。秦军终于攻拔宜阳，斩首六万，韩西部门户既失，秦通三川之路遂开。前二八八年，秦昭王约齐湣王并称帝号，秦为西帝，齐为东帝。苏代劝齐王去帝号以收天下人心，齐去帝，秦亦随之，称帝仅数月。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qin-ba-yiyang-307",
+                "date": "-0307-01-01",
+                "zoom": 6.2,
+                "lng": 108.957,
+                "lat": 33.724
+              },
+              {
+                "atMs": 8120,
+                "eventId": "qin-ba-yiyang-307",
+                "date": "-0307-01-01",
+                "zoom": 6.2,
+                "lng": 108.957,
+                "lat": 33.724
+              },
+              {
+                "atMs": 15873,
+                "eventId": "qi-qin-hudi-288",
+                "date": "-0288-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 22453,
+                "eventId": "qi-qin-hudi-288",
+                "date": "-0288-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "kuangzhang-hangu-298",
+            "yique-293"
+          ],
+          "atlasTime": "-0298-01-01",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "前二九八年，齐、魏、韩三国共攻秦，齐将匡章率师直逼函谷关。历时三年，前二九六年函谷关被攻破，秦昭王割河东之地求和，三国乃退。前二九三年，韩、魏联军二十四万攻秦，进抵伊阙。秦左更白起大破联军，虏公孙喜，拔五城；白起由此成名，秦东出洛阳通道洞开。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kuangzhang-hangu-298",
+                "date": "-0298-01-01",
+                "zoom": 6.2,
+                "lng": 107.647,
+                "lat": 33.724
+              },
+              {
+                "atMs": 7571,
+                "eventId": "kuangzhang-hangu-298",
+                "date": "-0298-01-01",
+                "toDate": "-0298-01-31",
+                "zoom": 6.2,
+                "lng": 107.647,
+                "lat": 33.724
+              },
+              {
+                "atMs": 15877,
+                "eventId": "yique-293",
+                "date": "-0293-01-01",
+                "zoom": 6.2,
+                "lng": 109.247,
+                "lat": 33.754
+              },
+              {
+                "atMs": 22182,
+                "eventId": "yique-293",
+                "date": "-0293-01-01",
+                "zoom": 6.2,
+                "lng": 109.247,
+                "lat": 33.754
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "hua-yang-273",
+            "qin-mie-yiqu-272",
+            "qin-zhu-changcheng-270"
+          ],
+          "atlasTime": "-0273-01-01",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "前二七三年，秦昭王遣白起攻魏，韩、赵救之，两军战于华阳。白起大破三晋之师，走魏将芒卯，斩首十五万，魏割南阳求和。前二七二年，宣太后诱杀义渠王于甘泉宫，秦起兵灭义渠，置陇西、北地、上郡。秦灭义渠后筑长城以拒胡，长城西起临洮，经陇西、北地，东至上郡。这道长城与后来秦始皇所筑并非同一道，年代约在灭义渠之后，此处取约前二七零年。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hua-yang-273",
+                "date": "-0273-01-01",
+                "zoom": 6.2,
+                "lng": 110.497,
+                "lat": 33.754
+              },
+              {
+                "atMs": 7445,
+                "eventId": "hua-yang-273",
+                "date": "-0273-01-01",
+                "zoom": 6.2,
+                "lng": 110.497,
+                "lat": 33.754
+              },
+              {
+                "atMs": 14823,
+                "eventId": "qin-mie-yiqu-272",
+                "date": "-0272-01-01",
+                "zoom": 6.2,
+                "lng": 104.417,
+                "lat": 34.946
+              },
+              {
+                "atMs": 23687,
+                "eventId": "qin-zhu-changcheng-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 102.527,
+                "lat": 34.769
+              },
+              {
+                "atMs": 31827,
+                "eventId": "qin-zhu-changcheng-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 104.417,
+                "lat": 34.946
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s4",
+          "eventIds": [
+            "fan-ju-yuan-jiao-270",
+            "e-yu-270",
+            "si-gongzi-yang-shi-270"
+          ],
+          "atlasTime": "-0270-01-01",
+          "audio": "audio/c8s4-yunjian.m4a",
+          "text": {
+            "zh": "前二七零年，魏人范雎入秦，说秦昭王以远交近攻之策。先收韩、魏以威楚、赵，楚、赵附则齐附；昭王用其谋，收权于王室。同年秦围韩之阏与，赵使赵奢救之；赵奢出赵都三十里而止，示弱怠敌。随后卷甲急趋，二日一夜至阏与，据北山，大破秦军，赵奢因封马服君。四公子孟尝、平原、信陵、春申竞相养士，食客常数千，与合纵连横相表里。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "fan-ju-yuan-jiao-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 6619,
+                "eventId": "fan-ju-yuan-jiao-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 14533,
+                "eventId": "e-yu-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 110.347,
+                "lat": 36.562
+              },
+              {
+                "atMs": 22529,
+                "eventId": "e-yu-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 110.347,
+                "lat": 36.562
+              },
+              {
+                "atMs": 30374,
+                "eventId": "si-gongzi-yang-shi-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第十章 长平与邯郸：战国最大决战",
+        "en": "Chapter 10: Changping, Handan and the Decisive Battle"
+      },
+      "music": {
+        "src": "audio/music/ws-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "shangdang-jiang-zhao-262",
+            "changping-260"
+          ],
+          "atlasTime": "-0262-01-01",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "前二六二年，秦伐韩取野王，上党与韩本土隔绝，韩上党守冯亭以郡入赵。赵孝成王纳平原君之议受之，封冯亭为君，遣廉颇率军御秦。秦遂伐赵，长平之战由此爆发；赵军初以廉颇坚壁不出，与秦对峙三年。秦以重金行反间，赵王改以赵括代廉颇，秦则密遣白起为上将军。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shangdang-jiang-zhao-262",
+                "date": "-0262-01-01",
+                "zoom": 6.2,
+                "lng": 109.657,
+                "lat": 35.34
+              },
+              {
+                "atMs": 8506,
+                "eventId": "shangdang-jiang-zhao-262",
+                "date": "-0262-01-01",
+                "zoom": 6.2,
+                "lng": 109.657,
+                "lat": 35.34
+              },
+              {
+                "atMs": 15309,
+                "eventId": "changping-260",
+                "date": "-0262-04-01",
+                "zoom": 6.2,
+                "lng": 109.697,
+                "lat": 35.017
+              },
+              {
+                "atMs": 23216,
+                "eventId": "changping-260",
+                "date": "-0262-04-01",
+                "toDate": "-0262-05-01",
+                "zoom": 6.2,
+                "lng": 109.697,
+                "lat": 35.017
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "changping-260",
+            "handan-259"
+          ],
+          "atlasTime": "-0262-04-01",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "前二六零年，白起围困赵军四十六日，赵括战死，赵军四十余万降。降卒四十余万被坑杀，坑卒数目学界与考古自有讨论，赵国从此一蹶不振。长平一败，赵国精锐尽失；前二五九年秦再围赵都，欲一举灭赵。赵使平原君求救于楚、魏，毛遂自荐随行，楚王许盟。魏将晋鄙屯兵不进，信陵君窃符夺军救赵；前二五七年秦军解围而退。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "changping-260",
+                "date": "-0262-04-01",
+                "zoom": 6.2,
+                "lng": 109.697,
+                "lat": 35.017
+              },
+              {
+                "atMs": 7720,
+                "eventId": "changping-260",
+                "date": "-0262-04-01",
+                "toDate": "-0262-05-01",
+                "zoom": 6.2,
+                "lng": 109.697,
+                "lat": 35.017
+              },
+              {
+                "atMs": 15740,
+                "eventId": "handan-259",
+                "date": "-0259-09-01",
+                "zoom": 6.2,
+                "lng": 110.482,
+                "lat": 35.426
+              },
+              {
+                "atMs": 23459,
+                "eventId": "handan-259",
+                "date": "-0259-09-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 29653,
+                "eventId": "handan-259",
+                "date": "-0259-09-01",
+                "toDate": "-0259-10-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s3",
+          "eventIds": [
+            "du-jiang-yan-256",
+            "mie-zhou-256",
+            "yan-zhao-hao-dai-251",
+            "changping-260"
+          ],
+          "atlasTime": "-0256-01-01",
+          "audio": "audio/c9s3-yunjian.m4a",
+          "text": {
+            "zh": "约在前二五六年，秦蜀守李冰在岷江出山口筑鱼嘴、飞沙堰、宝瓶口，修建都江堰。都江堰分洪排沙、自流灌溉，使蜀中平原水旱从人，成为秦统一战争的粮仓。同年秦取洛邑，周赧王卒，东西二周相继灭亡，周祀断绝。前二五一年，燕王喜乘赵长平之败伐赵，赵使廉颇逆击于鄗，大破燕军。燕割五城以和；此后燕赵相攻不已，两败俱伤，秦得坐收其利。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "du-jiang-yan-256",
+                "date": "-0256-01-01",
+                "zoom": 6.2,
+                "lng": 100.387,
+                "lat": 30.172
+              },
+              {
+                "atMs": 9287,
+                "eventId": "du-jiang-yan-256",
+                "date": "-0256-01-01",
+                "zoom": 6.2,
+                "lng": 100.387,
+                "lat": 30.172
+              },
+              {
+                "atMs": 17646,
+                "eventId": "mie-zhou-256",
+                "date": "-0256-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 24409,
+                "eventId": "yan-zhao-hao-dai-251",
+                "date": "-0251-01-01",
+                "zoom": 6.2,
+                "lng": 109.697,
+                "lat": 35.017
+              },
+              {
+                "atMs": 32304,
+                "eventId": "yan-zhao-hao-dai-251",
+                "date": "-0251-01-01",
+                "zoom": 6.2,
+                "lng": 111.457,
+                "lat": 36.713
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s4",
+          "eventIds": [
+            "lv-bu-wei-xiang-qin-249",
+            "zheng-guo-qu-246"
+          ],
+          "atlasTime": "-0249-01-01",
+          "audio": "audio/c9s4-yunjian.m4a",
+          "text": {
+            "zh": "前二四九年，秦庄襄王以吕不韦为丞相，封文信侯，食邑十万户。吕不韦招致天下宾客三千人，使各著所闻，编成《吕氏春秋》。前二四六年，韩国水工郑国入秦游说开渠，引泾水注洛，溉泽卤之地四万余顷。郑国渠成，关中为沃野，秦以富强；郑国本为弱秦而来，反而富秦。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lv-bu-wei-xiang-qin-249",
+                "date": "-0249-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 7133,
+                "eventId": "lv-bu-wei-xiang-qin-249",
+                "date": "-0249-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 13775,
+                "eventId": "zheng-guo-qu-246",
+                "date": "-0246-01-01",
+                "zoom": 6.2,
+                "lng": 105.617,
+                "lat": 33.734
+              },
+              {
+                "atMs": 22309,
+                "eventId": "zheng-guo-qu-246",
+                "date": "-0246-01-01",
+                "zoom": 6.2,
+                "lng": 105.617,
+                "lat": 33.734
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "title": {
+        "zh": "第十一章 战国末期与秦灭三晋",
+        "en": "Chapter 11: The Last Years and the Fall of the Three Jin States"
+      },
+      "music": {
+        "src": "audio/music/ws-10.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c10s1",
+          "eventIds": [
+            "li-mu-po-xiongnu-244",
+            "wu-guo-fa-qin-241"
+          ],
+          "atlasTime": "-0244-01-01",
+          "audio": "audio/c10s1-yunjian.m4a",
+          "text": {
+            "zh": "前二四四年前后，赵将李牧长期守雁门、代地，坚壁不出，养士练兵。李牧设奇阵大破匈奴十余万骑，灭襜褴、破东胡、降林胡。前二四一年，赵将庞煖率赵、楚、魏、韩、燕五国之师攻秦至蕞。秦军拒守，五国之师不能拔而退；此为战国最后一次大规模合纵。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "li-mu-po-xiongnu-244",
+                "date": "-0244-01-01",
+                "zoom": 6.2,
+                "lng": 109.207,
+                "lat": 38.249
+              },
+              {
+                "atMs": 7952,
+                "eventId": "li-mu-po-xiongnu-244",
+                "date": "-0244-01-01",
+                "zoom": 6.2,
+                "lng": 109.207,
+                "lat": 38.249
+              },
+              {
+                "atMs": 14909,
+                "eventId": "wu-guo-fa-qin-241",
+                "date": "-0241-01-01",
+                "zoom": 6.2,
+                "lng": 106.077,
+                "lat": 33.623
+              },
+              {
+                "atMs": 22984,
+                "eventId": "wu-guo-fa-qin-241",
+                "date": "-0241-01-01",
+                "toDate": "-0241-01-31",
+                "zoom": 6.2,
+                "lng": 106.077,
+                "lat": 33.623
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s2",
+          "eventIds": [
+            "lao-ai-zhi-luan-238",
+            "ping-yang-234",
+            "li-mu-yian-233"
+          ],
+          "atlasTime": "-0238-01-01",
+          "audio": "audio/c10s2-yunjian.m4a",
+          "text": {
+            "zh": "前二三八年，长信侯嫪毐矫太后玺发县卒作乱于秦都，秦王政令昌平君等攻之。嫪毐败走，车裂以徇，夷三族；次年秦王免相国吕不韦，秦政始专于王。前二三四年，秦将桓齮攻赵，战于平阳，杀赵将扈辄，斩首十万。赵以李牧为大将军迎击；前二三三年，李牧大破秦军于宜安，因功封武安君。次年李牧又破秦军于番吾，秦灭赵之役因此推迟数年。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lao-ai-zhi-luan-238",
+                "date": "-0238-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 8644,
+                "eventId": "lao-ai-zhi-luan-238",
+                "date": "-0238-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 16539,
+                "eventId": "ping-yang-234",
+                "date": "-0234-01-01",
+                "zoom": 6.2,
+                "lng": 111.327,
+                "lat": 35.521
+              },
+              {
+                "atMs": 24051,
+                "eventId": "li-mu-yian-233",
+                "date": "-0233-01-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 37.239
+              },
+              {
+                "atMs": 32109,
+                "eventId": "li-mu-yian-233",
+                "date": "-0233-01-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 37.239
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s3",
+          "eventIds": [
+            "mie-han-230",
+            "li-mu-zhi-si-229"
+          ],
+          "atlasTime": "-0230-01-01",
+          "audio": "audio/c10s3-yunjian.m4a",
+          "text": {
+            "zh": "前二三零年，秦使内史腾攻韩，虏韩王安，尽纳其地，置颍川郡。韩为六国中最先灭亡者，六国灭亡自此始。前二二九年，秦使王翦攻赵，赵将李牧、司马尚率军抵御，秦不能拔。秦以重金赂赵王宠臣郭开，使其进谗；赵王迁杀李牧，废司马尚。李牧之死为赵亡的直接原因，赵国再无可御秦之将。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mie-han-230",
+                "date": "-0230-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              },
+              {
+                "atMs": 7418,
+                "eventId": "mie-han-230",
+                "date": "-0230-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              },
+              {
+                "atMs": 12382,
+                "eventId": "li-mu-zhi-si-229",
+                "date": "-0229-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 20087,
+                "eventId": "li-mu-zhi-si-229",
+                "date": "-0229-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 27327,
+                "eventId": "li-mu-zhi-si-229",
+                "date": "-0229-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s4",
+          "eventIds": [
+            "mie-zhao-228",
+            "jing-ke-ci-qin-227"
+          ],
+          "atlasTime": "-0228-01-01",
+          "audio": "audio/c10s4-yunjian.m4a",
+          "text": {
+            "zh": "前二二八年，王翦攻破赵都，虏赵王迁，赵国灭亡。赵公子嘉奔代自立为代王，六年后亦为秦所灭。前二二七年，燕太子丹遣荆轲携樊於期首级与督亢地图入咸阳，图穷匕见。荆轲刺秦王不中，被当场杀死；秦王大怒，大发兵伐燕。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mie-zhao-228",
+                "date": "-0228-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 6335,
+                "eventId": "mie-zhao-228",
+                "date": "-0228-01-01",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 11755,
+                "eventId": "jing-ke-ci-qin-227",
+                "date": "-0227-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 19743,
+                "eventId": "jing-ke-ci-qin-227",
+                "date": "-0227-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "title": {
+        "zh": "第十二章 秦灭六国：十年并天下",
+        "en": "Chapter 12: Qin Destroys the Six States"
+      },
+      "music": {
+        "src": "audio/music/ws-11.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c11s1",
+          "eventIds": [
+            "qin-po-ji-226",
+            "mie-wei-225"
+          ],
+          "atlasTime": "-0226-01-01",
+          "audio": "audio/c11s1-yunjian.m4a",
+          "text": {
+            "zh": "前二二六年，王翦破燕军于易水之西，攻取燕都蓟。燕王喜与太子丹率残部走保辽东，秦将李信追击，燕王斩太子丹以献。蓟城既失，燕退处辽东一隅；前二二五年，秦将王贲攻魏。王贲引黄河、鸿沟之水灌魏都，三月城坏，魏王假出降，魏亡。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qin-po-ji-226",
+                "date": "-0226-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 5756,
+                "eventId": "qin-po-ji-226",
+                "date": "-0226-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 13434,
+                "eventId": "mie-wei-225",
+                "date": "-0225-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 19939,
+                "eventId": "mie-wei-225",
+                "date": "-0225-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s2",
+          "eventIds": [
+            "li-xin-fa-chu-225",
+            "mie-chu-223"
+          ],
+          "atlasTime": "-0225-01-01",
+          "audio": "audio/c11s2-yunjian.m4a",
+          "text": {
+            "zh": "前二二五年，秦王政问伐楚之策，李信言二十万足矣，王翦言非六十万不可。王以李信、蒙恬率二十万伐楚，初破楚军，引兵西会于城父。楚将项燕随之三日三夜不顿舍，大破李信军，亡七都尉，李信败还。秦王乃强起王翦，率六十万再伐楚；前二二三年，王翦、蒙武破楚于蕲。虏楚王负刍，项燕自杀，楚国灭亡。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "li-xin-fa-chu-225",
+                "date": "-0225-01-01",
+                "zoom": 6.2,
+                "lng": 112.627,
+                "lat": 32.795
+              },
+              {
+                "atMs": 7978,
+                "eventId": "li-xin-fa-chu-225",
+                "date": "-0225-01-01",
+                "zoom": 6.2,
+                "lng": 112.627,
+                "lat": 32.795
+              },
+              {
+                "atMs": 14744,
+                "eventId": "li-xin-fa-chu-225",
+                "date": "-0225-01-01",
+                "toDate": "-0225-01-31",
+                "zoom": 6.2,
+                "lng": 112.627,
+                "lat": 32.795
+              },
+              {
+                "atMs": 22517,
+                "eventId": "mie-chu-223",
+                "date": "-0223-01-01",
+                "zoom": 6.2,
+                "lng": 113.567,
+                "lat": 31.786
+              },
+              {
+                "atMs": 30671,
+                "eventId": "mie-chu-223",
+                "date": "-0223-01-01",
+                "zoom": 6.2,
+                "lng": 113.567,
+                "lat": 31.786
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s3",
+          "eventIds": [
+            "mie-yan-222",
+            "mie-qi-221"
+          ],
+          "atlasTime": "-0222-01-01",
+          "audio": "audio/c11s3-yunjian.m4a",
+          "text": {
+            "zh": "前二二二年，王贲进攻辽东，虏燕王喜，燕国灭亡。燕自蓟城失守后退保辽东，至此宗庙断绝。前二二一年，王贲自燕地南下攻齐，齐相后胜受秦贿赂，不设备。齐王建不战而降，齐国灭亡，六国尽亡，秦统一天下。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "mie-yan-222",
+                "date": "-0222-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 5971,
+                "eventId": "mie-yan-222",
+                "date": "-0222-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 11136,
+                "eventId": "mie-qi-221",
+                "date": "-0221-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 17968,
+                "eventId": "mie-qi-221",
+                "date": "-0221-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s4",
+          "eventIds": [
+            "mie-qi-221"
+          ],
+          "atlasTime": "-0221-01-01",
+          "audio": "audio/c11s4-yunjian.m4a",
+          "text": {
+            "zh": "前二二一年，秦并天下，分天下为三十六郡，建立起统一的中央集权国家。从三家分晋到六国尽亡，两百五十余年兼并战争以秦的胜利告终。秦以关中为根本，凭耕战体制、连横外交与远交近攻，逐一击破六国。六国并非没有抵抗：李牧破秦、赵奢解围、田单复国，都曾让秦付出代价。然而变法不彻底、君主昏庸与彼此猜忌，终于让合纵一次次功败垂成。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mie-qi-221",
+                "date": "-0221-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 7891,
+                "eventId": "mie-qi-221",
+                "date": "-0221-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 14868,
+                "eventId": "mie-qi-221",
+                "date": "-0221-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 22759,
+                "eventId": "mie-qi-221",
+                "date": "-0221-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 30745,
+                "eventId": "mie-qi-221",
+                "date": "-0221-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "title": {
+        "zh": "第十三章 战国之变：变法、百家与遗产",
+        "en": "Chapter 13: Reform, Thought and Legacy"
+      },
+      "music": {
+        "src": "audio/music/ws-12.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c12s1",
+          "eventIds": [
+            "li-kui-reform-400",
+            "shang-yang-reform-356",
+            "shen-bu-hai-351"
+          ],
+          "atlasTime": "-0400-01-01",
+          "audio": "audio/c12s1-yunjian.m4a",
+          "text": {
+            "zh": "战国二百五十余年，列国竞相变法图强，制度变革的深度前所未有。魏国李悝尽地力、行平籴、著《法经》，开各国变法之先声。秦国商鞅以什伍连坐、军功爵与县制，把全国编成一部耕战机器。韩国申不害以术治吏，强调君主的考核与驾驭之术。法、术、势三派交相影响，后世法家将商鞅、申不害并举为治国两端。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "li-kui-reform-400",
+                "date": "-0400-01-01",
+                "zoom": 6.2,
+                "lng": 107.997,
+                "lat": 34.35
+              },
+              {
+                "atMs": 7207,
+                "eventId": "li-kui-reform-400",
+                "date": "-0400-01-01",
+                "zoom": 6.2,
+                "lng": 107.997,
+                "lat": 34.35
+              },
+              {
+                "atMs": 13310,
+                "eventId": "shang-yang-reform-356",
+                "date": "-0356-01-01",
+                "zoom": 6.2,
+                "lng": 105.487,
+                "lat": 33.532
+              },
+              {
+                "atMs": 20435,
+                "eventId": "shen-bu-hai-351",
+                "date": "-0351-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              },
+              {
+                "atMs": 26280,
+                "eventId": "shen-bu-hai-351",
+                "date": "-0351-01-01",
+                "zoom": 6.2,
+                "lng": 110.517,
+                "lat": 33.603
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s2",
+          "eventIds": [
+            "ji-xia-xue-gong-374",
+            "si-gongzi-yang-shi-270"
+          ],
+          "atlasTime": "-0374-01-01",
+          "audio": "audio/c12s2-yunjian.m4a",
+          "text": {
+            "zh": "前三七四年设立的稷下学宫，到齐宣王时成为天下学术中心。稷下先生千余人，淳于髡、孟子、荀子先后到此讲学论政。养士之风也盛于战国晚期，孟尝、平原、信陵、春申四公子食客常数千。士人游走列国，或倡合纵，或主讲学，形成百家争鸣的局面。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ji-xia-xue-gong-374",
+                "date": "-0374-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 6664,
+                "eventId": "ji-xia-xue-gong-374",
+                "date": "-0374-01-01",
+                "zoom": 6.2,
+                "lng": 115.127,
+                "lat": 36.087
+              },
+              {
+                "atMs": 13655,
+                "eventId": "si-gongzi-yang-shi-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 21927,
+                "eventId": "si-gongzi-yang-shi-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s3",
+          "eventIds": [
+            "qin-zhu-changcheng-270",
+            "du-jiang-yan-256",
+            "zheng-guo-qu-246"
+          ],
+          "atlasTime": "-0270-01-01",
+          "audio": "audio/c12s3-yunjian.m4a",
+          "text": {
+            "zh": "秦灭义渠后筑长城自临洮经陇西、北地至上郡，以拒北方胡族。前二五六年建成的都江堰，使蜀中平原水旱从人，为秦并六国提供粮赋。前二四六年开凿的郑国渠，溉关中泽卤之地四万余顷，关中更为沃野。水利、变法与郡县，共同托起了秦汉以后两千年的国家治理格局。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qin-zhu-changcheng-270",
+                "date": "-0270-01-01",
+                "zoom": 6.2,
+                "lng": 100.637,
+                "lat": 34.592
+              },
+              {
+                "atMs": 7361,
+                "eventId": "du-jiang-yan-256",
+                "date": "-0256-01-01",
+                "zoom": 6.2,
+                "lng": 100.387,
+                "lat": 30.172
+              },
+              {
+                "atMs": 15541,
+                "eventId": "zheng-guo-qu-246",
+                "date": "-0246-01-01",
+                "zoom": 6.2,
+                "lng": 105.617,
+                "lat": 33.734
+              },
+              {
+                "atMs": 22970,
+                "eventId": "zheng-guo-qu-246",
+                "date": "-0246-01-01",
+                "zoom": 6.2,
+                "lng": 105.617,
+                "lat": 33.734
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}

@@ -249,6 +249,17 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
 - 配乐：`data/atlases/three-kingdoms/audio/music/sg-00.m4a` … `sg-13.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
+战国专题首版讲解音频（13 章 / 48 段 / 209 句 / 6148 字 / 约 25.8 分钟；2026-12-18）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+
+- 文本：由 `scripts/story-src/warring-states-ch0-4.mjs`、`warring-states-ch5-8.mjs`、`warring-states-ch9-12.mjs` 生成，对照
+  `data/atlases/warring-states/events/events.json` 全部 79 条既有事件（未新增或改写事件），
+  经 `scripts/build-warring-states-story.mjs` 写入 `data/atlases/warring-states/stories/warring-states.json`；
+- 音频：`data/atlases/warring-states/audio/<段id>-yunjian.m4a`（与长征专题同规格：
+  `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
+- 配乐：`data/atlases/warring-states/audio/music/ws-00.m4a` … `ws-12.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps，
+  时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
+- 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
+
 ## 背景音乐（原创合成）
 
 长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：
