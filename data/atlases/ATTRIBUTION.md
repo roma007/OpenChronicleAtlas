@@ -86,6 +86,13 @@ Virtual Shanghai / ERC grant 788476），按 **CC0 1.0 Universal** 提供。
   标 `precision: schematic`、`extensions.kind: base-area`；只表示大势，不代表实际控制线，不得作为边界测量依据
 - 时态：每面带 `startDate` / `endDate`，按讲解地图时钟显隐（如皖南 1938-01—1941-01，抗联游击区 1936-02—1942-08）
 
+### 日军占领区（沦陷区）示意面（本项目手绘）
+
+- 文件：`territories/japanese-occupied.geojson`，生成脚本 `scripts/build-anti-japanese-war-occupied-areas.py`
+- 共 12 个时序示意面：1931—1932 辽吉与齐克沿线、1932—1933 东北大部、1933—1937 东北四省、1937 平津与华北北部及淞沪宁杭、1938 华北/华东/武汉/广州、1939—1941 华北/华中/华南/海南、桂南（1939-11—1940-10）、1941—1944 含香港、1944 豫中、1944 湘南、1944-11—1945-05 豫中/湘南/桂柳、1945-05—08-15 残余占领区
+- 性质：按城市与交通线坐标及史料大势手绘凸包，标 `precision: schematic`、`extensions.kind: occupied-area`、`dashed: true`；仅表示沦陷区大势，不代表实际控制线、租界或抗日根据地范围
+- 显示：随地图「时代疆域遮罩」开关与讲解地图时钟显隐；1945-08-15 日本宣布投降后隐藏
+
 > 2026-11-22（M257）之前的版本曾使用江山时序（jiangshan-map）`region` 图层（GPL-3.0）；
 > 该图层已不再使用，历史版本中的许可仍按 GPL-3.0。当前 `roc-provinces.geojson` 按 **CC0 1.0** 提供。
 > 本仓库代码按 MIT；项目自有数据按 `LicenseRef-Atlas-Proprietary-1.0`（All Rights Reserved，见
