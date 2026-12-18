@@ -78,6 +78,14 @@ Virtual Shanghai / ERC grant 788476），按 **CC0 1.0 Universal** 提供。
 - 精度：源数据为学术整理的民国省界，仍非现代测绘边界；界面只描边不填充
 - 范围：中华民国名义省区，不表示伪满洲国、汪伪政权或抗日根据地的实际控制线
 
+### 抗日根据地示意面（本项目手绘）
+
+- 文件：`territories/base-areas.geojson`，生成脚本 `scripts/build-anti-japanese-war-base-areas.py`
+- 共 19 个示意面：陕甘宁、晋察冀、晋绥、晋冀鲁豫、山东、苏南、皖南、苏中、苏北、淮南、鄂豫边、浙东、东江、琼崖、珠江、韩江，以及东北抗联南满、吉东、北满游击区
+- 性质：抗战根据地没有可再分发的精确边界矢量数据，全部按县治坐标与史料所载范围手绘凸包，
+  标 `precision: schematic`、`extensions.kind: base-area`；只表示大势，不代表实际控制线，不得作为边界测量依据
+- 时态：每面带 `startDate` / `endDate`，按讲解地图时钟显隐（如皖南 1938-01—1941-01，抗联游击区 1936-02—1942-08）
+
 > 2026-11-22（M257）之前的版本曾使用江山时序（jiangshan-map）`region` 图层（GPL-3.0）；
 > 该图层已不再使用，历史版本中的许可仍按 GPL-3.0。当前 `roc-provinces.geojson` 按 **CC0 1.0** 提供。
 > 本仓库代码按 MIT；项目自有数据按 `LicenseRef-Atlas-Proprietary-1.0`（All Rights Reserved，见
@@ -173,7 +181,8 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
 抗日战争专题首版讲解音频（17 章 / 72 段 / 约 38 分钟）同样由 Edge TTS `zh-CN-YunjianNeural` 生成：
 
 - 文本：由 `scripts/story-src/anti-japanese-war-ch*.mjs` 分章源文件生成，事实逐项对照
-  `data/atlases/anti-japanese-war/events/events.json` 既有事件（未新增史实），
+  `data/atlases/anti-japanese-war/events/events.json` 既有事件，并补充 7 条有来源事件
+  （南苑战斗、独山光复、苏军东/北/西三线进攻、八路军收复张家口、新四军收复淮阴），
   经 `scripts/build-anti-japanese-war-story.mjs` 写入
   `data/atlases/anti-japanese-war/stories/anti-japanese-war.json`；
 - 音频：`data/atlases/anti-japanese-war/audio/<段id>-yunjian.m4a`（与长征专题同规格：

@@ -83,8 +83,8 @@
             30.6
           ],
           [
-            118.35,
-            30.55
+            118.375,
+            30.575
           ]
         ]
       },
@@ -101,6 +101,128 @@
         "description": {
           "zh": "1941 年 1 月，新四军军部及所属部队 9000 余人由云岭出发北移，在泾县茂林地区遭国民党军围攻（皖南事变）。示意简化路线，待史料校订。",
           "en": "In January 1941 the N4A headquarters and over 9,000 troops moved north from Yunling and were encircled by KMT forces at Maolin in Jingxian (Wannan Incident). Schematic simplified route; pending historical review."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.15,
+            32.24
+          ],
+          [
+            120.2,
+            32.2
+          ],
+          [
+            120.26,
+            32.17
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "new-fourth-army",
+        "startDate": "1940-10-04",
+        "endDate": "1940-10-06",
+        "order": 4,
+        "segmentType": "defense",
+        "name": {
+          "zh": "黄桥决战新四军防御阵地",
+          "en": "New Fourth Army positions at the Battle of Huangqiao"
+        },
+        "description": {
+          "zh": "1940 年 10 月 4 日至 6 日，新四军苏北指挥部在泰兴黄桥地区迎击国民党军韩德勤部，取得黄桥战役胜利。示意新四军防御阵地。",
+          "en": "From 4 to 6 October 1940 the New Fourth Army Northern Jiangsu Command defeated Han Deqin’s Kuomintang forces at Huangqiao, Taixing. Schematic New Fourth Army positions."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.2,
+            32.2
+          ],
+          [
+            119.9,
+            32.7
+          ],
+          [
+            119.6,
+            33.1
+          ],
+          [
+            119.3,
+            33.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "new-fourth-army",
+        "startDate": "1944-03-04",
+        "endDate": "1944-03-05",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "苏中—车桥（新四军第一师反攻）",
+          "en": "Central Jiangsu–Cheqiao (1st Division counterattack)"
+        },
+        "description": {
+          "zh": "1944 年 3 月 5 日，新四军第一师在江苏淮安车桥地区发起战役，歼灭日伪军并扩大苏中抗日根据地。路线为示意简化。",
+          "en": "On 5 March 1944 the New Fourth Army’s 1st Division attacked Cheqiao in Huai’an, Jiangsu, destroying Japanese and puppet troops and expanding the Central Jiangsu base area. Route schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.16,
+            33.35
+          ],
+          [
+            119.8,
+            33.6
+          ],
+          [
+            119.4,
+            33.62
+          ],
+          [
+            119.02,
+            33.6
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "new-fourth-army",
+        "startDate": "1945-08-15",
+        "endDate": "1945-09-06",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "盐城—淮阴（苏北大反攻）",
+          "en": "Yancheng–Huaiyin (Northern Jiangsu counteroffensive)"
+        },
+        "description": {
+          "zh": "1945 年 8 月大反攻中，新四军在苏北围攻淮阴，9 月 6 日收复淮阴。路线为示意简化。",
+          "en": "During the August 1945 counteroffensive New Fourth Army forces besieged Huaiyin in northern Jiangsu and retook it on 6 September. Route schematic."
         },
         "extensions": {
           "precision": "schematic"

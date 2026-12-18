@@ -1,3 +1,19 @@
+## 2026-12-18 · 抗战讲解图文全量核对：双线路线、根据地遮罩与镜头修订
+
+### Added
+- 新增 `territories/base-areas.geojson`（19 个抗日根据地/游击区示意面：陕甘宁、晋察冀、晋绥、晋冀鲁豫、山东、苏南、皖南、苏中、苏北、淮南、鄂豫边、浙东、东江、琼崖、珠江、韩江、抗联南满/吉东/北满）及生成脚本 `scripts/build-anti-japanese-war-base-areas.py`，在 `manifest.entities` 注册 19 个 `legend:false` 实体。
+- 新增 35 段路线/阵地线：东北抗联 8 段（新建 `routes/northeast-anti-japanese.geojson`）、日军 13 段（多伦/南苑/齐会/黄土岭/狼牙山/黄崖洞/韩略村/车桥/正太线/关家垴/乌斯浑河/濛江/梧桐河）、八路军 1 段（阜平—张家口）、新四军 3 段、国民党军 5 段、盟军苏军三线 3 段；同步更新 `manifest.routes` 与 `region-index.json`。
+- 新增 7 条有来源事件：南苑战斗、独山光复、苏军东/北/西三线进攻、八路军收复张家口、新四军收复淮阴；为 13 条既有战斗事件追加对方主体（日军/国民党军，只做加法）。
+
+### Fixed
+- 全部 72 段首句补齐显式 zoom/经纬度，消除 19 段默认 zoom 9 开场；修正 `c4s2` 东京坐标、`c2s2` 南苑事件、`c3s4` 太原事件、`c15s3` 独山光复事件、`c16s5` 重庆谈判镜头与 `c16s6` 结尾日期（1945-10-11）。
+- 改写 5 段史实/上下文表述并同批重录（`c8s1` 齐会「平原地区首次大量歼敌」、`c12s3` 飞虎队全称、`c13s2` 新 38 师/新 22 师撤退区分、`c13s4` 盟军收复曼德勒、`c15s6` 桂柳反攻去重），重建时间戳、story 与受影响章节配乐；`mandalay-1945-03` 正文同步订正。
+- 校验：`validate:data`、`check:story --strict`（J1/J2/J3/J4 全 0）、`check:routes`、`check:heads`、`check:route-time --days 15 --fail`、`check:land` 全过；事件 1158 / 路线 634；`dataVersion` `2026-12-18-23634355baa0`；版本保持 `1.0.364`（纯数据/脚本/文档）。
+
+### Docs
+- `docs/research/2026-12-18-抗日战争图文全量核对.md`
+- 更新 `docs/research/2026-12-18-抗日战争语音讲解史料核对与审听.md`、`docs/plans/2026-12-18-抗日战争语音讲解方案.md`、`docs/conversations/2026-12-18-抗日战争语音讲解制作.md`、`data/atlases/ATTRIBUTION.md`。
+
 ## 2026-12-18 · 抗战旁白音频规格对齐长征专题
 
 ### Fixed

@@ -1046,7 +1046,8 @@
       }
     },
     "entityIds": [
-      "china-people"
+      "china-people",
+      "japanese-invasion"
     ],
     "category": "战斗",
     "summary": {
@@ -2718,7 +2719,8 @@
     },
     "entityIds": [
       "kmt-forces",
-      "kmt-group-armies"
+      "kmt-group-armies",
+      "japanese-invasion"
     ],
     "category": "战役",
     "summary": {
@@ -8622,7 +8624,8 @@
       }
     },
     "entityIds": [
-      "eighth-route-army"
+      "eighth-route-army",
+      "japanese-invasion"
     ],
     "category": "战斗",
     "summary": {
@@ -9299,7 +9302,8 @@
       }
     },
     "entityIds": [
-      "eighth-route-army"
+      "eighth-route-army",
+      "japanese-invasion"
     ],
     "category": "战斗",
     "summary": {
@@ -11341,7 +11345,8 @@
       }
     },
     "entityIds": [
-      "new-fourth-army"
+      "new-fourth-army",
+      "kmt-forces"
     ],
     "category": "战役",
     "summary": {
@@ -11510,7 +11515,9 @@
       }
     },
     "entityIds": [
-      "new-fourth-army"
+      "new-fourth-army",
+      "kmt-forces",
+      "kmt-group-armies"
     ],
     "category": "事变",
     "summary": {
@@ -13049,7 +13056,8 @@
       }
     },
     "entityIds": [
-      "eighth-route-army"
+      "eighth-route-army",
+      "japanese-invasion"
     ],
     "category": "战斗",
     "summary": {
@@ -13415,7 +13423,8 @@
       }
     },
     "entityIds": [
-      "eighth-route-army"
+      "eighth-route-army",
+      "japanese-invasion"
     ],
     "category": "战斗",
     "summary": {
@@ -15928,7 +15937,8 @@
       }
     },
     "entityIds": [
-      "eighth-route-army"
+      "eighth-route-army",
+      "japanese-invasion"
     ],
     "category": "战斗",
     "summary": {
@@ -16528,7 +16538,8 @@
       }
     },
     "entityIds": [
-      "new-fourth-army"
+      "new-fourth-army",
+      "japanese-invasion"
     ],
     "category": "战役",
     "summary": {
@@ -18835,8 +18846,8 @@
       "en": "Allied and Chinese forces recaptured Mandalay, a major advance in the northern Burma counteroffensive."
     },
     "description": {
-      "zh": "1945 年 3 月，盟军与中国驻印军在缅北反攻中推进至曼德勒地区，并于 3 月 20 日收复曼德勒。此后盟军继续南下，缅甸战局趋于明朗。\n\n本事件为路线分段端点，日期与作战归属表述待史料校订。",
-      "en": "In March 1945, Allied and Chinese forces in the northern Burma counteroffensive reached the Mandalay area and recaptured the city on 20 March. Allied forces continued southward, and the situation in Burma became increasingly clear.\n\nThis event marks a route segment endpoint; dates and unit attributions await historical review."
+      "zh": "1945 年 3 月，盟军在缅北反攻中推进至曼德勒地区，3 月 20 日收复曼德勒。此后盟军继续南下，缅甸战局趋于明朗。本事件日期与作战归属表述待史料校订。",
+      "en": "In March 1945 Allied forces advanced on Mandalay during the Burma counteroffensive and retook the city on 20 March. The Allies then continued south and the situation in Burma became clearer. Date and attribution await historical review."
     },
     "images": [],
     "sources": [
@@ -53205,7 +53216,8 @@
       }
     },
     "entityIds": [
-      "northeast-anti-japanese"
+      "northeast-anti-japanese",
+      "japanese-invasion"
     ],
     "category": "人物",
     "summary": {
@@ -53259,7 +53271,8 @@
       }
     },
     "entityIds": [
-      "northeast-anti-japanese"
+      "northeast-anti-japanese",
+      "japanese-invasion"
     ],
     "category": "人物",
     "summary": {
@@ -53314,7 +53327,8 @@
       }
     },
     "entityIds": [
-      "northeast-anti-japanese"
+      "northeast-anti-japanese",
+      "japanese-invasion"
     ],
     "category": "人物",
     "summary": {
@@ -59281,5 +59295,355 @@
       "soviet-declares-war-1945-08",
       "japan-surrender-1945-08"
     ]
+  },
+  {
+    "id": "nanyuan-battle-1937-07",
+    "atlasId": "anti-japanese-war",
+    "name": {
+      "zh": "南苑战斗",
+      "en": "Battle of Nanyuan"
+    },
+    "aliases": [],
+    "date": "1937-07-28",
+    "location": {
+      "lng": 116.4,
+      "lat": 39.8,
+      "place": {
+        "zh": "北平南苑",
+        "en": "Nanyuan, Beiping"
+      }
+    },
+    "entityIds": [
+      "japanese-invasion",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "日军总攻北平南苑，第29军副军长佟麟阁、第132师师长赵登禹殉国。",
+      "en": "Japanese forces assaulted Nanyuan south of Beiping; 29th Army deputy commander Tong Linge and 132nd Division commander Zhao Dengyu were killed."
+    },
+    "description": {
+      "zh": "1937 年 7 月 28 日，日军向北平南苑、北苑等地发动总攻。第29军副军长佟麟阁、第132师师长赵登禹在激战中殉国。次日第29军撤离北平。日期与主官为通行说法，待页码级核对。",
+      "en": "On 28 July 1937 Japanese forces launched a general assault on Nanyuan, Beiyuan and other positions around Beiping. 29th Army deputy commander Tong Linge and 132nd Division commander Zhao Dengyu were killed. The 29th Army withdrew from Beiping the next day. Dates and commanders follow conventional accounts and await page-level verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中国抗日战争史》",
+        "author": "张宪文等",
+        "year": 2001,
+        "note": "事件背景与日期取通行说法，待页码级核对"
+      },
+      {
+        "title": "《中国人民解放军战史》",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "作战经过参考，待页码级核对"
+      }
+    ],
+    "relatedIds": [
+      "beiping-fall-1937-07",
+      "lugouqiao-incident-1937-07",
+      "kmt-29th-army-1937-07"
+    ],
+    "importance": 3
+  },
+  {
+    "id": "dushan-recovered-1944-12",
+    "atlasId": "anti-japanese-war",
+    "name": {
+      "zh": "独山光复",
+      "en": "Recapture of Dushan"
+    },
+    "aliases": [],
+    "date": "1944-12-08",
+    "location": {
+      "lng": 107.54,
+      "lat": 25.83,
+      "place": {
+        "zh": "贵州独山",
+        "en": "Dushan, Guizhou"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "日军自独山撤退，中国军队于12月8日收复独山。",
+      "en": "Japanese forces withdrew from Dushan; Chinese forces retook the town on 8 December."
+    },
+    "description": {
+      "zh": "1944 年 12 月 2 日日军攻占贵州独山，震动重庆。12 月 4 日日军开始撤退，12 月 8 日中国军队收复独山。日期据《黔南事变》史料，待页码级核对。",
+      "en": "Japanese forces captured Dushan in Guizhou on 2 December 1944, shocking Chongqing. They began withdrawing on 4 December, and Chinese forces retook Dushan on 8 December. Dates follow studies of the Qiannan Incident and await page-level verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中国抗日战争史》",
+        "author": "张宪文等",
+        "year": 2001,
+        "note": "事件背景与日期取通行说法，待页码级核对"
+      },
+      {
+        "title": "《中国人民解放军战史》",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "作战经过参考，待页码级核对"
+      }
+    ],
+    "relatedIds": [
+      "dushan-fall-1944-12",
+      "nandan-fall-1944-11",
+      "guilin-counteroffensive-1945-05"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "soviet-offensive-east-1945-08",
+    "atlasId": "anti-japanese-war",
+    "name": {
+      "zh": "苏军东线进攻东北",
+      "en": "Soviet Eastern Axis Offensive in Manchuria"
+    },
+    "aliases": [],
+    "date": "1945-08-09",
+    "location": {
+      "lng": 131.15,
+      "lat": 44.41,
+      "place": {
+        "zh": "中苏边境绥芬河—东宁方向",
+        "en": "Suifenhe–Dongning border sector"
+      }
+    },
+    "entityIds": [
+      "allied-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "苏军远东第1方面军自绥芬河、东宁方向突破日军边境筑垒，向牡丹江、哈尔滨推进。",
+      "en": "The Soviet 1st Far Eastern Front broke through Japanese border fortifications from the Suifenhe–Dongning sector, advancing toward Mudanjiang and Harbin."
+    },
+    "description": {
+      "zh": "1945 年 8 月 9 日零时，苏军远东第1方面军自绥芬河、东宁方向突破日军边境筑垒地域，向牡丹江、哈尔滨方向推进。路线为示意简化，具体到达日期待史料校订。",
+      "en": "At midnight on 9 August 1945 the Soviet 1st Far Eastern Front broke through Japanese border fortress areas from the Suifenhe–Dongning sector and advanced toward Mudanjiang and Harbin. The route is schematic and exact arrival dates await historical verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中国抗日战争史》",
+        "author": "张宪文等",
+        "year": 2001,
+        "note": "事件背景与日期取通行说法，待页码级核对"
+      },
+      {
+        "title": "《中国人民解放军战史》",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "作战经过参考，待页码级核对"
+      }
+    ],
+    "relatedIds": [
+      "soviet-declares-war-1945-08",
+      "antl-august-storm-1945-08"
+    ],
+    "importance": 3
+  },
+  {
+    "id": "soviet-offensive-north-1945-08",
+    "atlasId": "anti-japanese-war",
+    "name": {
+      "zh": "苏军北线进攻东北",
+      "en": "Soviet Northern Axis Offensive in Manchuria"
+    },
+    "aliases": [],
+    "date": "1945-08-09",
+    "location": {
+      "lng": 127.53,
+      "lat": 50.25,
+      "place": {
+        "zh": "中苏边境黑河—孙吴方向",
+        "en": "Heihe–Sunwu border sector"
+      }
+    },
+    "entityIds": [
+      "allied-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "苏军远东第2方面军自黑河、孙吴方向强渡黑龙江，向哈尔滨、齐齐哈尔推进。",
+      "en": "The Soviet 2nd Far Eastern Front crossed the Amur from the Heihe–Sunwu sector, advancing toward Harbin and Qiqihar."
+    },
+    "description": {
+      "zh": "1945 年 8 月 9 日，苏军远东第2方面军自黑河、孙吴方向强渡黑龙江，向哈尔滨、齐齐哈尔方向推进。路线为示意简化，具体到达日期待史料校订。",
+      "en": "On 9 August 1945 the Soviet 2nd Far Eastern Front crossed the Amur from the Heihe–Sunwu sector and advanced toward Harbin and Qiqihar. The route is schematic and exact arrival dates await historical verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中国抗日战争史》",
+        "author": "张宪文等",
+        "year": 2001,
+        "note": "事件背景与日期取通行说法，待页码级核对"
+      },
+      {
+        "title": "《中国人民解放军战史》",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "作战经过参考，待页码级核对"
+      }
+    ],
+    "relatedIds": [
+      "soviet-declares-war-1945-08"
+    ],
+    "importance": 3
+  },
+  {
+    "id": "soviet-offensive-west-1945-08",
+    "atlasId": "anti-japanese-war",
+    "name": {
+      "zh": "苏军西线进攻东北",
+      "en": "Soviet Western Axis Offensive in Manchuria"
+    },
+    "aliases": [],
+    "date": "1945-08-09",
+    "location": {
+      "lng": 117.43,
+      "lat": 49.6,
+      "place": {
+        "zh": "中苏边境满洲里—阿尔山方向",
+        "en": "Manzhouli–Arshan border sector"
+      }
+    },
+    "entityIds": [
+      "allied-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "苏军后贝加尔方面军自满洲里、阿尔山方向越过大兴安岭，向长春、沈阳推进。",
+      "en": "The Soviet Transbaikal Front crossed the Greater Khingan from the Manzhouli–Arshan sector, advancing toward Changchun and Shenyang."
+    },
+    "description": {
+      "zh": "1945 年 8 月 9 日，苏军后贝加尔方面军自满洲里、阿尔山方向越过大兴安岭，向长春、沈阳方向推进。路线为示意简化，具体到达日期待史料校订。",
+      "en": "On 9 August 1945 the Soviet Transbaikal Front crossed the Greater Khingan from the Manzhouli–Arshan sector and advanced toward Changchun and Shenyang. The route is schematic and exact arrival dates await historical verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中国抗日战争史》",
+        "author": "张宪文等",
+        "year": 2001,
+        "note": "事件背景与日期取通行说法，待页码级核对"
+      },
+      {
+        "title": "《中国人民解放军战史》",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "作战经过参考，待页码级核对"
+      }
+    ],
+    "relatedIds": [
+      "soviet-declares-war-1945-08"
+    ],
+    "importance": 3
+  },
+  {
+    "id": "jiefang-zhangjiakou-1945-08",
+    "atlasId": "anti-japanese-war",
+    "name": {
+      "zh": "八路军收复张家口",
+      "en": "Eighth Route Army Recaptures Zhangjiakou"
+    },
+    "aliases": [],
+    "date": "1945-08-23",
+    "location": {
+      "lng": 114.88,
+      "lat": 40.82,
+      "place": {
+        "zh": "河北张家口",
+        "en": "Zhangjiakou, Hebei"
+      }
+    },
+    "entityIds": [
+      "eighth-route-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "八路军冀察军区部队配合苏军收复张家口。",
+      "en": "Eighth Route Army units of the Ji-Cha Military District, cooperating with Soviet forces, recaptured Zhangjiakou."
+    },
+    "description": {
+      "zh": "1945 年 8 月大反攻中，八路军冀察军区部队配合苏军向张家口推进，8 月 23 日收复张家口。日期与作战经过取通行说法，待页码级核对。",
+      "en": "During the August 1945 general counteroffensive, Eighth Route Army units of the Ji-Cha Military District advanced on Zhangjiakou alongside Soviet forces and recaptured the city on 23 August. Dates and details follow conventional accounts and await page-level verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中国抗日战争史》",
+        "author": "张宪文等",
+        "year": 2001,
+        "note": "事件背景与日期取通行说法，待页码级核对"
+      },
+      {
+        "title": "《中国人民解放军战史》",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "作战经过参考，待页码级核对"
+      }
+    ],
+    "relatedIds": [
+      "great-counteroffensive-1945-08"
+    ],
+    "importance": 3
+  },
+  {
+    "id": "jiefang-huaiyin-1945-09",
+    "atlasId": "anti-japanese-war",
+    "name": {
+      "zh": "新四军收复淮阴",
+      "en": "New Fourth Army Recaptures Huaiyin"
+    },
+    "aliases": [],
+    "date": "1945-09-06",
+    "location": {
+      "lng": 119.02,
+      "lat": 33.6,
+      "place": {
+        "zh": "江苏淮阴",
+        "en": "Huaiyin, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "new-fourth-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "新四军在苏北大反攻中收复淮阴。",
+      "en": "New Fourth Army forces recaptured Huaiyin during the counteroffensive in northern Jiangsu."
+    },
+    "description": {
+      "zh": "1945 年 9 月，新四军在苏北大反攻中围攻淮阴，9 月 6 日收复淮阴。日期与作战经过取通行说法，待页码级核对。",
+      "en": "In September 1945 New Fourth Army forces besieged Huaiyin during the counteroffensive in northern Jiangsu and recaptured the city on 6 September. Dates and details follow conventional accounts and await page-level verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《中国抗日战争史》",
+        "author": "张宪文等",
+        "year": 2001,
+        "note": "事件背景与日期取通行说法，待页码级核对"
+      },
+      {
+        "title": "《中国人民解放军战史》",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "作战经过参考，待页码级核对"
+      }
+    ],
+    "relatedIds": [
+      "great-counteroffensive-1945-08",
+      "new-fourth-army-rebuild-1941-01"
+    ],
+    "importance": 2
   }
 ]
