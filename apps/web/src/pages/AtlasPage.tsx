@@ -130,8 +130,7 @@ export function AtlasPage() {
     image: metaImage,
   });
 
-  const storyAvailable = Boolean(manifest?.story);
-  const modeTabs = storyAvailable ? (
+  const modeTabs = manifest ? (
     <StoryModeTabs
       mode={storyMode ? 'voice' : 'text'}
       onChange={(next) => {
@@ -217,7 +216,7 @@ export function AtlasPage() {
       <Legend className="absolute left-4 top-24 z-20 hidden max-h-[calc(100vh-16rem)] w-64 overflow-y-auto md:block" />
 
       {manifest ? (
-        storyMode && storyAvailable ? (
+        storyMode ? (
           <StoryPanel
             tabs={modeTabs}
             onClose={() => {

@@ -227,6 +227,8 @@ const zh = {
   'story.aiVoice': 'AI 语音',
   'story.speed': '倍速',
   'story.noStory': '该专题暂无语音讲解',
+  'story.noStoryHint': '语音讲解正在制作中，可先切换回文字时间轴浏览地图。',
+  'story.backToText': '返回文字时间轴',
   'story.membershipTitle': '这段语音需要会员',
   'story.membershipBody':
     '标有「免费试听」的段落可以免费播放。开通会员后，全部专题的语音讲解都能听，手机、网页、桌面通用。',
@@ -658,6 +660,8 @@ const en: Record<keyof typeof zh, string> = {
   'story.aiVoice': 'AI voice',
   'story.speed': 'Speed',
   'story.noStory': 'No audio story for this atlas yet',
+  'story.noStoryHint': 'Narration for this atlas is still in preparation. Switch back to the text timeline to explore the map in the meantime.',
+  'story.backToText': 'Back to text timeline',
   'story.membershipTitle': 'This audio needs membership',
   'story.membershipBody':
     'Segments marked “Free preview” play without membership. With membership you can listen to every atlas, and one account works on phone, web and desktop.',

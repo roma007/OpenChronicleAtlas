@@ -316,14 +316,18 @@ export function StorySheet({
   // 加载故事文件
   useEffect(() => {
     let cancelled = false;
+    const storyPath = dataset?.manifest.story;
+    if (!storyPath) {
+      setStory(null);
+      setError(null);
+      setLoading(false);
+      return () => {
+        cancelled = true;
+      };
+    }
     setLoading(true);
     setError(null);
-    fetchDataJson<unknown>(
-      appendDataVersion(
-        dataset?.manifest.story ?? `${atlasId}/stories/${atlasId}.json`,
-        versionQuery,
-      ),
-    )
+    fetchDataJson<unknown>(appendDataVersion(storyPath, versionQuery))
       .then((raw) => {
         if (cancelled) return;
         setStory(storyFileSchema.parse(raw));
@@ -745,6 +749,21 @@ export function StorySheet({
     : event;
   const caption = current ? resolveLocalized(current.segment.text, locale) : '';
 
+  if (!dataset?.manifest.story) {
+    return (
+      <StoryShell tabs={tabs}>
+        <View style={styles.unavailable}>
+          <Text style={styles.unavailableIcon}>♪</Text>
+          <Text style={styles.unavailableTitle}>{t('story.noStory')}</Text>
+          <Text style={styles.unavailableHint}>{t('story.noStoryHint')}</Text>
+          <AnimatedPressable style={styles.pill} onPress={close}>
+            <Text style={styles.pillText}>{t('story.backToText')}</Text>
+          </AnimatedPressable>
+        </View>
+      </StoryShell>
+    );
+  }
+
   if (loading) {
     return (
       <StoryShell tabs={tabs}>
@@ -1070,6 +1089,37 @@ const styles = StyleSheet.create({
   },
   selectText: { flexShrink: 1, fontSize: 11, color: colors.inkSoft },
   selectChevron: { fontSize: 9, color: colors.inkSoft },
+  unavailable: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 4,
+    paddingBottom: 2,
+  },
+  unavailableIcon: {
+    width: 34,
+    height: 34,
+    borderRadius: 17,
+    textAlign: 'center',
+    lineHeight: 33,
+    fontSize: 16,
+    color: colors.cinnabar,
+    backgroundColor: 'rgba(181, 74, 58, 0.1)',
+    overflow: 'hidden',
+  },
+  unavailableTitle: {
+    fontSize: 13,
+    fontWeight: '600',
+    color: colors.ink,
+    textAlign: 'center',
+  },
+  unavailableHint: {
+    fontSize: 10,
+    lineHeight: 15,
+    color: colors.inkSoft,
+    textAlign: 'center',
+    paddingHorizontal: spacing.md,
+  },
   centerFill: {
     flex: 1,
     alignItems: 'center',
