@@ -1,0 +1,2388 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "song-yuan-story",
+  "atlasId": "song-yuan",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "宋元：对峙、变革与大一统",
+    "en": "Song–Yuan: Rivalry, Reform and Unification"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "第一章 陈桥兵变与北宋开国（960—979）",
+        "en": "Chapter 1: The Chenqiao Mutiny and the Founding of the Northern Song (960–979)"
+      },
+      "music": {
+        "src": "audio/music/sy-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "chenqiao-960"
+          ],
+          "atlasTime": "0960-02-02",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九六零年，后周殿前都点检赵匡胤率军北上，行至陈桥驿。部下将校为他披上黄袍，拥立为帝，随后回师都城。赵匡胤即位称帝，改国号为宋，仍以东京为都，史称北宋。陈桥兵变结束了后周统治，北宋由此建立。赵宋王朝由此延续三百余年，与辽、西夏、金、蒙古先后对峙。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chenqiao-960",
+                "date": "0960-02-02",
+                "zoom": 6.2,
+                "lng": 111.277,
+                "lat": 34.209
+              },
+              {
+                "atMs": 6782,
+                "eventId": "chenqiao-960",
+                "date": "0960-02-02",
+                "zoom": 6.2,
+                "lng": 111.277,
+                "lat": 34.209
+              },
+              {
+                "atMs": 12515,
+                "eventId": "chenqiao-960",
+                "date": "0960-02-02",
+                "zoom": 6.2,
+                "lng": 111.277,
+                "lat": 34.209
+              },
+              {
+                "atMs": 19052,
+                "eventId": "chenqiao-960",
+                "date": "0960-02-02",
+                "zoom": 6.2,
+                "lng": 111.277,
+                "lat": 34.209
+              },
+              {
+                "atMs": 24078,
+                "eventId": "chenqiao-960",
+                "date": "0960-02-02",
+                "zoom": 6.2,
+                "lng": 111.277,
+                "lat": 34.209
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "chubei-961"
+          ],
+          "atlasTime": "0961-07-01",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "北宋建立后，宋太祖赵匡胤深知禁军将领手握重兵，皇权并不稳固。建隆二年，即公元九六一年七月，他在开封设宴款待石守信等禁军宿将。席间太祖以富贵相许，劝诸将交出兵权，多置田宅、安享余年。次日诸将称病请解军职，太祖厚加赏赐，改以资历较浅的将领分掌禁军。兵权收归皇帝，这一安排加强了皇权，也深刻影响了宋朝的文武格局。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chubei-961",
+                "date": "0961-07-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 7712,
+                "eventId": "chubei-961",
+                "date": "0961-07-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 15425,
+                "eventId": "chubei-961",
+                "date": "0961-07-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 22552,
+                "eventId": "chubei-961",
+                "date": "0961-07-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 30251,
+                "eventId": "chubei-961",
+                "date": "0961-07-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "gaolianghe-979"
+          ],
+          "atlasTime": "0979-07-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "北宋初年，辽朝据有燕云十六州，北方门户始终未入宋廷之手。公元九七九年，宋太宗灭北汉后乘胜北上，围攻辽南京幽州。辽军援兵赶到，在高粱河一带大败宋军，宋军溃败南撤。高粱河之战受挫，使北宋第一次收复幽云的努力失败，宋辽转入长期对峙。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "gaolianghe-979",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 7068,
+                "eventId": "gaolianghe-979",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 13931,
+                "eventId": "gaolianghe-979",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 20467,
+                "eventId": "gaolianghe-979",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第二章 澶渊之盟：宋辽百年和平（1004）",
+        "en": "Chapter 2: The Chanyuan Treaty: A Century of Song–Liao Peace (1004)"
+      },
+      "music": {
+        "src": "audio/music/sy-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "chanyuan-liao-1004",
+            "chanyuan-song-1004"
+          ],
+          "atlasTime": "1004-12-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零零四年，辽承天太后与辽圣宗亲率大军南下，深入宋境。辽军一路推进到澶州城下，直接威胁北宋都城。北宋朝中震动，有大臣主张迁都南逃，宰相寇准力主宋真宗亲征。辽军孤军深入，后方补给不畅，也为双方最终议和埋下伏笔。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chanyuan-liao-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 6892,
+                "eventId": "chanyuan-liao-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 11999,
+                "eventId": "chanyuan-song-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 19408,
+                "eventId": "chanyuan-liao-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "chanyuan-song-1004",
+            "chanyuan-liao-1004"
+          ],
+          "atlasTime": "1004-12-01",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "宋真宗在寇准劝说下北上澶州，登上城楼激励士气，宋军将士呼声雷动。宋军坚守澶州，辽军进攻受挫，双方由战场对峙转入议和。公元一零零四年十二月，宋辽在澶州议和，约定维持原有边界，互不侵犯。宋每年向辽输送岁币，换取北方边境的和平。澶渊之盟后，宋辽之间长期没有大战，边境获得百余年相对安定。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chanyuan-song-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 7806,
+                "eventId": "chanyuan-song-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 14496,
+                "eventId": "chanyuan-song-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 21757,
+                "eventId": "chanyuan-song-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 26743,
+                "eventId": "chanyuan-liao-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "chanyuan-song-1004",
+            "chanyuan-liao-1004"
+          ],
+          "atlasTime": "1004-12-01",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "澶渊之盟规定，宋辽约为兄弟之国，各守疆土，不再大规模用兵。宋每年向辽输银十万两、绢二十万匹，称为岁币。澶渊之盟使宋朝节省了长期战争的开支，也开创了以岁币换取和平的先例。然而燕云故地始终未复，边防空虚与岁币负担也成为后世争论的话题。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "chanyuan-song-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 7119,
+                "eventId": "chanyuan-song-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 12761,
+                "eventId": "chanyuan-song-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              },
+              {
+                "atMs": 20330,
+                "eventId": "chanyuan-liao-1004",
+                "date": "1004-12-01",
+                "zoom": 6.2,
+                "lng": 111.807,
+                "lat": 34.976
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第三章 西夏立国与庆历和战（1038—1044）",
+        "en": "Chapter 3: The Rise of Western Xia and the Qingli War and Peace (1038–1044)"
+      },
+      "music": {
+        "src": "audio/music/sy-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "xixia-founded-1038"
+          ],
+          "atlasTime": "1038-10-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "北宋西北，党项人长期据有夏州、银州等五州之地，与宋时战时和。公元一零三八年，党项首领李元昊在兴庆府称帝，国号大夏，史称西夏。李元昊建立官制、礼仪与文字，推行秃发易服，力图与宋辽分庭抗礼。西夏与北宋、辽形成鼎立格局，西北边患从此成为北宋长期的战略难题。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xixia-founded-1038",
+                "date": "1038-10-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 7389,
+                "eventId": "xixia-founded-1038",
+                "date": "1038-10-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 15009,
+                "eventId": "xixia-founded-1038",
+                "date": "1038-10-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 22166,
+                "eventId": "xixia-founded-1038",
+                "date": "1038-10-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "haoshuichuan-1040",
+            "zhenrong-1041"
+          ],
+          "atlasTime": "1041-02-01",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "庆历元年，即公元一零四一年二月，元昊率军南下，沿瓦亭川直抵好水川设伏。韩琦闻元昊谋寇渭州，急趋镇戎军，调兵一万八千人交给任福统率。任福率军自镇戎军出发，经怀远城、得胜寨推进，却在张家堡被诱轻进。二月十四日，宋军在好水川陷入重围，任福等将领战死，士卒阵亡一万余人。好水川之战是宋夏战争中的惨败，也促使宋廷重新审视西北边防。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "haoshuichuan-1040",
+                "date": "1041-02-01",
+                "zoom": 6.2,
+                "lng": 102.877,
+                "lat": 34.815
+              },
+              {
+                "atMs": 8155,
+                "eventId": "zhenrong-1041",
+                "date": "1041-02-01",
+                "zoom": 6.2,
+                "lng": 103.057,
+                "lat": 35.219
+              },
+              {
+                "atMs": 15752,
+                "eventId": "zhenrong-1041",
+                "date": "1041-02-01",
+                "zoom": 6.2,
+                "lng": 103.057,
+                "lat": 35.219
+              },
+              {
+                "atMs": 23308,
+                "eventId": "haoshuichuan-1040",
+                "date": "1041-02-01",
+                "zoom": 6.2,
+                "lng": 102.877,
+                "lat": 34.815
+              },
+              {
+                "atMs": 31993,
+                "eventId": "haoshuichuan-1040",
+                "date": "1041-02-01",
+                "zoom": 6.2,
+                "lng": 102.877,
+                "lat": 34.815
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "qingli-reform-1043"
+          ],
+          "atlasTime": "1043-10-01",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "好水川与定川寨等败仗之后，北宋内忧外患交织，改革呼声渐高。庆历三年，即公元一零四三年，宋仁宗起用范仲淹、富弼、韩琦等主持改革。范仲淹上《答手诏条陈十事》，提出整顿吏治、改革科举、均公田、减徭役等措施。庆历新政以整顿吏治为核心，触动了许多官僚的既得利益。不久范仲淹、富弼相继罢职，新政措施大多废弛，但它成为后来王安石变法的先声。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qingli-reform-1043",
+                "date": "1043-10-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 7097,
+                "eventId": "qingli-reform-1043",
+                "date": "1043-10-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 15325,
+                "eventId": "qingli-reform-1043",
+                "date": "1043-10-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 23689,
+                "eventId": "qingli-reform-1043",
+                "date": "1043-10-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 29900,
+                "eventId": "qingli-reform-1043",
+                "date": "1043-10-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "qingli-1044"
+          ],
+          "atlasTime": "1044-10-01",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "长期战争使宋夏双方都疲敝不堪，北宋军费大增，西夏也急需休养生息。公元一零四四年，宋夏经过反复交涉达成和议，史称庆历和议。西夏向北宋称臣，宋册封元昊为夏国主，每年赐予银、绢、茶等物。庆历和议换来西北边境的暂时安宁，但宋夏之间的猜忌与冲突并未根除。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qingli-1044",
+                "date": "1044-10-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 7835,
+                "eventId": "qingli-1044",
+                "date": "1044-10-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 14566,
+                "eventId": "qingli-1044",
+                "date": "1044-10-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 22524,
+                "eventId": "qingli-1044",
+                "date": "1044-10-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第四章 变法、宋夏再战与西南大理（1069—1096）",
+        "en": "Chapter 4: Reform, Renewed Song–Xia War and Dali in the Southwest (1069–1096)"
+      },
+      "music": {
+        "src": "audio/music/sy-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "wanganshi-1069"
+          ],
+          "atlasTime": "1069-02-01",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "北宋积贫积弱的局面到宋神宗时愈演愈烈，改革成为朝廷的迫切议题。公元一零六九年，宋神宗任用王安石为参知政事，推行新法。朝廷先后施行青苗、募役、保甲、农田水利、市易等法，试图富国强兵。新法增加了财政收入，也触及大地主和官僚利益，引发长期党争。王安石变法持续十余年，成效与争议并存，深刻影响了北宋后期政治。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wanganshi-1069",
+                "date": "1069-02-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 6907,
+                "eventId": "wanganshi-1069",
+                "date": "1069-02-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 13472,
+                "eventId": "wanganshi-1069",
+                "date": "1069-02-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 21484,
+                "eventId": "wanganshi-1069",
+                "date": "1069-02-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 28281,
+                "eventId": "wanganshi-1069",
+                "date": "1069-02-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "lingzhou-1081",
+            "yongle-1082"
+          ],
+          "atlasTime": "1081-10-01",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "元丰四年，即公元一零八一年，北宋五路伐夏，试图一举解除西北边患。刘昌祚部进围灵州，西夏决黄河水灌宋军营地，宋军补给断绝、大败而退。次年，宋将徐禧在永乐川筑永乐城，西夏倾国来攻，切断水源。永乐城陷落，宋军再次大败，北宋对西夏的攻势遭受重挫。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lingzhou-1081",
+                "date": "1081-10-01",
+                "zoom": 6.2,
+                "lng": 103.117,
+                "lat": 37.34
+              },
+              {
+                "atMs": 7750,
+                "eventId": "lingzhou-1081",
+                "date": "1081-10-01",
+                "zoom": 6.2,
+                "lng": 103.117,
+                "lat": 37.34
+              },
+              {
+                "atMs": 16101,
+                "eventId": "yongle-1082",
+                "date": "1082-09-01",
+                "zoom": 6.2,
+                "lng": 106.957,
+                "lat": 36.996
+              },
+              {
+                "atMs": 23237,
+                "eventId": "yongle-1082",
+                "date": "1082-09-01",
+                "zoom": 6.2,
+                "lng": 106.957,
+                "lat": 36.996
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "dali-song-965",
+            "dali-gao-1096"
+          ],
+          "atlasTime": "1096-01-01",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "早在公元九六五年，大理国便遣使向北宋贡奉方物，宋廷予以册封。此后大理与宋保持通使与贸易，成为西南地区重要的地方政权。后来大理权臣高升泰废段正明自立，国号大中国。公元一零九六年高升泰去世，其子高泰明遵遗命还政段氏，迎立段正淳。段氏复位后，大理进入后理国时期，高氏世为相国，形成首府与善阐并重的格局。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "dali-song-965",
+                "date": "0965-01-01",
+                "zoom": 6.2,
+                "lng": 96.977,
+                "lat": 24.729
+              },
+              {
+                "atMs": 7169,
+                "eventId": "dali-gao-1096",
+                "date": "1096-01-01",
+                "zoom": 6.2,
+                "lng": 96.977,
+                "lat": 24.729
+              },
+              {
+                "atMs": 13752,
+                "eventId": "dali-gao-1096",
+                "date": "1096-01-01",
+                "zoom": 6.2,
+                "lng": 96.977,
+                "lat": 24.729
+              },
+              {
+                "atMs": 18877,
+                "eventId": "dali-gao-1096",
+                "date": "1096-01-01",
+                "zoom": 6.2,
+                "lng": 96.977,
+                "lat": 24.729
+              },
+              {
+                "atMs": 26318,
+                "eventId": "dali-gao-1096",
+                "date": "1096-01-01",
+                "zoom": 6.2,
+                "lng": 96.977,
+                "lat": 24.729
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第五章 金兴辽亡与方腊起义（1114—1125）",
+        "en": "Chapter 5: The Rise of Jin, the Fall of Liao and the Fang La Rebellion (1114–1125)"
+      },
+      "music": {
+        "src": "audio/music/sy-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "ningjiangzhou-1114",
+            "jin-founded-1115"
+          ],
+          "atlasTime": "1114-09-01",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "辽朝末年，女真完颜部在阿骨打率领下逐渐崛起，不堪辽廷压榨。公元一一一四年，完颜阿骨打起兵反辽，率军攻克宁江州。次年正月，阿骨打在按出虎水畔即皇帝位，国号大金，都会宁府。金朝建立后推行猛安谋克制度，继续攻辽，成为辽朝最致命的对手。建国之后，金军乘胜攻取辽朝州县，辽东局势急转直下。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ningjiangzhou-1114",
+                "date": "1114-09-01",
+                "zoom": 6.2,
+                "lng": 121.577,
+                "lat": 44.519
+              },
+              {
+                "atMs": 7203,
+                "eventId": "ningjiangzhou-1114",
+                "date": "1114-09-01",
+                "zoom": 6.2,
+                "lng": 121.577,
+                "lat": 44.519
+              },
+              {
+                "atMs": 13437,
+                "eventId": "jin-founded-1115",
+                "date": "1115-01-28",
+                "zoom": 6.2,
+                "lng": 123.747,
+                "lat": 44.863
+              },
+              {
+                "atMs": 20681,
+                "eventId": "jin-founded-1115",
+                "date": "1115-01-28",
+                "zoom": 6.2,
+                "lng": 123.747,
+                "lat": 44.863
+              },
+              {
+                "atMs": 27707,
+                "eventId": "jin-founded-1115",
+                "date": "1115-01-28",
+                "zoom": 6.2,
+                "lng": 123.747,
+                "lat": 44.863
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "fangla-1120",
+            "fangla-hangzhou-1120"
+          ],
+          "atlasTime": "1120-10-01",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "北宋末年，花石纲之扰与苛重赋役使东南民怨沸腾。宣和二年，即公元一一二零年十月，方腊在睦州起事，以诛权臣为名，数日聚众数万。义军随后攻占睦州、歙州，十二月二十九日攻入杭州。杭州失守，东南震动，宋廷急命童贯率十五万大军南下镇压。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "fangla-1120",
+                "date": "1120-10-01",
+                "zoom": 6.2,
+                "lng": 116.177,
+                "lat": 28.659
+              },
+              {
+                "atMs": 6035,
+                "eventId": "fangla-1120",
+                "date": "1120-10-01",
+                "zoom": 6.2,
+                "lng": 116.177,
+                "lat": 28.659
+              },
+              {
+                "atMs": 15156,
+                "eventId": "fangla-hangzhou-1120",
+                "date": "1120-12-29",
+                "zoom": 6.2,
+                "lng": 116.552,
+                "lat": 29.047
+              },
+              {
+                "atMs": 21232,
+                "eventId": "fangla-hangzhou-1120",
+                "date": "1120-12-29",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "bangyuandong-1121"
+          ],
+          "atlasTime": "1121-04-24",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一一二一年，官军收复失地，进逼青溪帮源洞。四月二十四日，官军自洞后突入，纵火为号，前后夹击，义军战死七万余人。二十六日，方腊及其妻儿、丞相方肥等五十二人被俘，起义失败。方腊被押解至汴京，八月伏诛，这场起义沉重打击了北宋在东南的统治。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "bangyuandong-1121",
+                "date": "1121-04-24",
+                "zoom": 6.2,
+                "lng": 115.817,
+                "lat": 28.77
+              },
+              {
+                "atMs": 5235,
+                "eventId": "bangyuandong-1121",
+                "date": "1121-04-24",
+                "zoom": 6.2,
+                "lng": 115.817,
+                "lat": 28.77
+              },
+              {
+                "atMs": 13620,
+                "eventId": "bangyuandong-1121",
+                "date": "1121-04-24",
+                "zoom": 6.2,
+                "lng": 115.817,
+                "lat": 28.77
+              },
+              {
+                "atMs": 20560,
+                "eventId": "bangyuandong-1121",
+                "date": "1121-04-24",
+                "zoom": 6.2,
+                "lng": 115.817,
+                "lat": 28.77
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s4",
+          "eventIds": [
+            "xixia-jin-1124",
+            "liao-fall-1125"
+          ],
+          "atlasTime": "1124-01-01",
+          "audio": "audio/c4s4-yunjian.m4a",
+          "text": {
+            "zh": "金朝崛起后，西夏审时度势，于公元一一二四年向金称臣。西夏借此保住割据地位，金夏之间形成长期的和战关系。与此同时，金军继续西进，辽天祚帝在应州被俘，辽朝灭亡。金灭辽后与北宋直接接壤，北宋失去北方缓冲，燕京一带也落入金朝之手。宋金之间围绕燕云的交涉与冲突，迅速走向全面战争。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xixia-jin-1124",
+                "date": "1124-01-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 6252,
+                "eventId": "xixia-jin-1124",
+                "date": "1124-01-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 12723,
+                "eventId": "liao-fall-1125",
+                "date": "1125-02-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 19615,
+                "eventId": "liao-fall-1125",
+                "date": "1125-02-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 27434,
+                "eventId": "liao-fall-1125",
+                "date": "1125-02-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第六章 靖康之变与南宋初立（1126—1130）",
+        "en": "Chapter 6: The Jingkang Catastrophe and the Early Southern Song (1126–1130)"
+      },
+      "music": {
+        "src": "audio/music/sy-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "taiyuan-1126",
+            "jingkang-1127"
+          ],
+          "atlasTime": "1126-09-01",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一一二六年，金军分两路南下，围攻太原与东京开封。太原守军坚守数月，最终城破，金军得以长驱南下。公元一一二七年，金军攻破开封，宋徽宗、宋钦宗及宗室被掳北去，北宋灭亡。靖康之变是北宋最惨痛的国难，也直接促成了南宋的建立。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taiyuan-1126",
+                "date": "1126-09-01",
+                "zoom": 6.2,
+                "lng": 110.202,
+                "lat": 35.557
+              },
+              {
+                "atMs": 6306,
+                "eventId": "taiyuan-1126",
+                "date": "1126-09-01",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 12189,
+                "eventId": "jingkang-1127",
+                "date": "1127-01-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              },
+              {
+                "atMs": 20489,
+                "eventId": "jingkang-1127",
+                "date": "1127-01-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "nan-song-founded-1127"
+          ],
+          "atlasTime": "1127-05-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "靖康之变后，宋徽宗第九子康王赵构南逃，在应天府即皇帝位。公元一一二七年五月，赵构改元建炎，是为宋高宗，南宋由此建立。然而金军继续南侵，高宗一路南迁，南宋政权最终在江南站稳脚跟。南宋初年，朝廷在战与和之间摇摆，北方抗金力量则此起彼伏。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nan-song-founded-1127",
+                "date": "1127-05-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.613
+              },
+              {
+                "atMs": 7171,
+                "eventId": "nan-song-founded-1127",
+                "date": "1127-05-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.613
+              },
+              {
+                "atMs": 14109,
+                "eventId": "nan-song-founded-1127",
+                "date": "1127-05-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.613
+              },
+              {
+                "atMs": 21621,
+                "eventId": "nan-song-founded-1127",
+                "date": "1127-05-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.613
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "huangtiandang-1130",
+            "fuping-1130"
+          ],
+          "atlasTime": "1130-04-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一一三零年，金军南侵后北撤，韩世忠率宋军水师在黄天荡拦截。宋军与金军相持四十余日，金军最终掘渠脱走，黄天荡之战由此闻名。同年，金军进攻陕西，宋军在富平集结迎战。宋军因指挥失误被金军击败，陕西大部落入金朝控制，南宋西北防线告急。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huangtiandang-1130",
+                "date": "1130-04-01",
+                "zoom": 6.2,
+                "lng": 115.777,
+                "lat": 31.332
+              },
+              {
+                "atMs": 7474,
+                "eventId": "huangtiandang-1130",
+                "date": "1130-04-01",
+                "zoom": 6.2,
+                "lng": 115.777,
+                "lat": 31.332
+              },
+              {
+                "atMs": 15426,
+                "eventId": "fuping-1130",
+                "date": "1130-09-01",
+                "zoom": 6.2,
+                "lng": 105.957,
+                "lat": 33.956
+              },
+              {
+                "atMs": 20668,
+                "eventId": "fuping-1130",
+                "date": "1130-09-01",
+                "zoom": 6.2,
+                "lng": 105.957,
+                "lat": 33.956
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第七章 岳飞北伐与绍兴和议（1140—1142）",
+        "en": "Chapter 7: Yue Fei’s Northern Campaign and the Shaoxing Peace (1140–1142)"
+      },
+      "music": {
+        "src": "audio/music/sy-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "shunchang-1140"
+          ],
+          "atlasTime": "1140-05-01",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一一四零年，金军再次南下，宋将刘锜率军坚守顺昌。刘锜指挥宋军以少胜多，击退金军进攻，顺昌之战成为宋金战争中的著名防御战。顺昌的胜利稳住了江淮防线，也为岳飞等部北伐创造了有利条件。金军受阻后暂缓攻势，宋金双方在江淮一线展开新的较量。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shunchang-1140",
+                "date": "1140-05-01",
+                "zoom": 6.2,
+                "lng": 112.577,
+                "lat": 32.089
+              },
+              {
+                "atMs": 6353,
+                "eventId": "shunchang-1140",
+                "date": "1140-05-01",
+                "zoom": 6.2,
+                "lng": 112.577,
+                "lat": 32.089
+              },
+              {
+                "atMs": 14654,
+                "eventId": "shunchang-1140",
+                "date": "1140-05-01",
+                "zoom": 6.2,
+                "lng": 112.577,
+                "lat": 32.089
+              },
+              {
+                "atMs": 21593,
+                "eventId": "shunchang-1140",
+                "date": "1140-05-01",
+                "zoom": 6.2,
+                "lng": 112.577,
+                "lat": 32.089
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "yancheng-1140"
+          ],
+          "atlasTime": "1140-07-01",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一一四零年七月，岳飞率岳家军北伐，兵锋直指中原。金军主力在郾城与岳家军决战，以拐子马与铁浮图冲击宋阵。岳飞指挥步骑协同作战，大破金军骑兵，取得郾城大捷。郾城之战后，岳家军继续推进，但南宋朝廷最终下令班师。岳飞北伐的胜利未能扩大，南宋与金朝重新走向议和。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yancheng-1140",
+                "date": "1140-07-01",
+                "zoom": 6.2,
+                "lng": 110.777,
+                "lat": 32.795
+              },
+              {
+                "atMs": 6151,
+                "eventId": "yancheng-1140",
+                "date": "1140-07-01",
+                "zoom": 6.2,
+                "lng": 110.777,
+                "lat": 32.795
+              },
+              {
+                "atMs": 12765,
+                "eventId": "yancheng-1140",
+                "date": "1140-07-01",
+                "zoom": 6.2,
+                "lng": 110.777,
+                "lat": 32.795
+              },
+              {
+                "atMs": 18807,
+                "eventId": "yancheng-1140",
+                "date": "1140-07-01",
+                "zoom": 6.2,
+                "lng": 110.777,
+                "lat": 32.795
+              },
+              {
+                "atMs": 25572,
+                "eventId": "yancheng-1140",
+                "date": "1140-07-01",
+                "zoom": 6.2,
+                "lng": 110.777,
+                "lat": 32.795
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "shaoxing-1141"
+          ],
+          "atlasTime": "1141-11-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一一四一年，南宋与金朝达成和议，史称绍兴和议。和议规定东以淮水、西以大散关为界，宋金各自退兵守界。南宋向金称臣纳贡，每年缴纳岁币，换取偏安东南的局面。绍兴和议确立了宋金长期对峙的基本格局，但南宋的屈辱地位也备受争议。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shaoxing-1141",
+                "date": "1141-11-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 6046,
+                "eventId": "shaoxing-1141",
+                "date": "1141-11-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 12666,
+                "eventId": "shaoxing-1141",
+                "date": "1141-11-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 18752,
+                "eventId": "shaoxing-1141",
+                "date": "1141-11-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s4",
+          "eventIds": [
+            "yuefei-death-1142"
+          ],
+          "atlasTime": "1142-01-01",
+          "audio": "audio/c6s4-yunjian.m4a",
+          "text": {
+            "zh": "绍兴和议前后，南宋朝廷对主战将领猜忌日深。公元一一四二年，岳飞被下狱，以「莫须有」罪名杀害。岳飞之死成为宋金和议的悲剧注脚，也激起后世长久的追念。此后近二十年间，宋金之间未再爆发全面大战。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "yuefei-death-1142",
+                "date": "1142-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 5481,
+                "eventId": "yuefei-death-1142",
+                "date": "1142-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 10716,
+                "eventId": "yuefei-death-1142",
+                "date": "1142-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 17073,
+                "eventId": "yuefei-death-1142",
+                "date": "1142-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第八章 采石之战与宋金对峙（1161—1164）",
+        "en": "Chapter 8: The Battle of Caishi and the Song–Jin Standoff (1161–1164)"
+      },
+      "music": {
+        "src": "audio/music/sy-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "caishi-jin-1161"
+          ],
+          "atlasTime": "1161-11-01",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一一六一年，金主完颜亮率大军南下，企图一举渡江灭亡南宋。金军推进至长江北岸采石一带，准备强渡长江。南宋朝野震动，江防军心涣散，局势一度十分危急。此时金朝内部发生政变，完颜亮随后被杀，金军南侵被迫中止。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "caishi-jin-1161",
+                "date": "1161-11-01",
+                "zoom": 6.2,
+                "lng": 115.277,
+                "lat": 30.878
+              },
+              {
+                "atMs": 7285,
+                "eventId": "caishi-jin-1161",
+                "date": "1161-11-01",
+                "zoom": 6.2,
+                "lng": 115.277,
+                "lat": 30.878
+              },
+              {
+                "atMs": 12649,
+                "eventId": "caishi-jin-1161",
+                "date": "1161-11-01",
+                "zoom": 6.2,
+                "lng": 115.277,
+                "lat": 30.878
+              },
+              {
+                "atMs": 18450,
+                "eventId": "caishi-jin-1161",
+                "date": "1161-11-01",
+                "zoom": 6.2,
+                "lng": 115.277,
+                "lat": 30.878
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "caishi-song-1161"
+          ],
+          "atlasTime": "1161-11-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "危急关头，文臣虞允文到采石犒军，主动整顿宋军防线。他激励将士，依托水军优势，在江面拦截金军渡船。宋军水师击退金军渡江，采石之战成为南宋续命的关键一战。金军后因内乱退走，南宋得以转危为安。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "caishi-song-1161",
+                "date": "1161-11-01",
+                "zoom": 6.2,
+                "lng": 115.277,
+                "lat": 30.878
+              },
+              {
+                "atMs": 6706,
+                "eventId": "caishi-song-1161",
+                "date": "1161-11-01",
+                "zoom": 6.2,
+                "lng": 115.277,
+                "lat": 30.878
+              },
+              {
+                "atMs": 12264,
+                "eventId": "caishi-song-1161",
+                "date": "1161-11-01",
+                "zoom": 6.2,
+                "lng": 115.277,
+                "lat": 30.878
+              },
+              {
+                "atMs": 19106,
+                "eventId": "caishi-song-1161",
+                "date": "1161-11-01",
+                "zoom": 6.2,
+                "lng": 115.277,
+                "lat": 30.878
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "longxing-1163",
+            "longxing-peace-1164"
+          ],
+          "atlasTime": "1163-05-01",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "宋孝宗即位后锐意恢复，于公元一一六三年发动隆兴北伐。宋军初战获胜，但将领不和，在宿州大败而退。北伐失利后，宋金重新议和，于公元一一六四年达成隆兴和议。和议改宋向金称臣为叔侄之国，岁币较绍兴和议有所减少，边界仍以淮水、大散关为界。此后宋金维持了四十余年的相对和平，宋金对峙进入稳定期。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "longxing-1163",
+                "date": "1163-05-01",
+                "zoom": 6.2,
+                "lng": 113.757,
+                "lat": 32.826
+              },
+              {
+                "atMs": 6395,
+                "eventId": "longxing-1163",
+                "date": "1163-05-01",
+                "zoom": 6.2,
+                "lng": 113.757,
+                "lat": 32.826
+              },
+              {
+                "atMs": 11741,
+                "eventId": "longxing-peace-1164",
+                "date": "1164-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 18259,
+                "eventId": "longxing-peace-1164",
+                "date": "1164-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 27178,
+                "eventId": "longxing-peace-1164",
+                "date": "1164-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第九章 蒙古崛起与灭夏灭金（1206—1234）",
+        "en": "Chapter 9: The Rise of the Mongols and the Fall of Xia and Jin (1206–1234)"
+      },
+      "music": {
+        "src": "audio/music/sy-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "mongol-founded-1206"
+          ],
+          "atlasTime": "1206-01-01",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一二零六年，蒙古各部贵族在斡难河源召开忽里台大会。铁木真被推举为全蒙古大汗，尊号成吉思汗，建立大蒙古国。他推行千户制，把牧民编入军事行政组织，并颁布法令巩固统治。蒙古建国后迅速向外扩张，首先把矛头指向西夏与金朝。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "mongol-founded-1206",
+                "date": "1206-01-01",
+                "zoom": 6.2,
+                "lng": 105.677,
+                "lat": 48.164
+              },
+              {
+                "atMs": 6724,
+                "eventId": "mongol-founded-1206",
+                "date": "1206-01-01",
+                "zoom": 6.2,
+                "lng": 105.677,
+                "lat": 48.164
+              },
+              {
+                "atMs": 13502,
+                "eventId": "mongol-founded-1206",
+                "date": "1206-01-01",
+                "zoom": 6.2,
+                "lng": 105.677,
+                "lat": 48.164
+              },
+              {
+                "atMs": 20690,
+                "eventId": "mongol-founded-1206",
+                "date": "1206-01-01",
+                "zoom": 6.2,
+                "lng": 105.677,
+                "lat": 48.164
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "mongol-xixia-1209",
+            "yehuling-1211",
+            "zhongdu-1215"
+          ],
+          "atlasTime": "1209-05-01",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一二零九年，成吉思汗率军进攻西夏，包围兴庆府。西夏献女求和，暂时避免了灭国之祸。公元一二一一年，成吉思汗率军南下伐金，在野狐岭大破金军主力。金军精锐损失殆尽，蒙古军随即南下，在公元一二一五年攻占金中都。金宣宗此前已迁都南逃，金朝在华北的统治遭受重创。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mongol-xixia-1209",
+                "date": "1209-05-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 6093,
+                "eventId": "mongol-xixia-1209",
+                "date": "1209-05-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 10443,
+                "eventId": "yehuling-1211",
+                "date": "1211-08-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 40.069
+              },
+              {
+                "atMs": 17368,
+                "eventId": "zhongdu-1215",
+                "date": "1215-06-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 24606,
+                "eventId": "zhongdu-1215",
+                "date": "1215-06-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "xixia-fall-1227"
+          ],
+          "atlasTime": "1227-07-01",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "西夏在蒙古与金朝之间反复摇摆，屡次招致蒙古进攻。公元一二二七年，蒙古军围困兴庆府，西夏末帝出降，西夏灭亡。同年，成吉思汗在征战中去世，但蒙古的扩张并未停止。西夏灭亡后，蒙古解除了南下攻金的一大侧翼顾虑。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xixia-fall-1227",
+                "date": "1227-07-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 5895,
+                "eventId": "xixia-fall-1227",
+                "date": "1227-07-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 12770,
+                "eventId": "xixia-fall-1227",
+                "date": "1227-07-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 18911,
+                "eventId": "xixia-fall-1227",
+                "date": "1227-07-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s4",
+          "eventIds": [
+            "sanfengshan-1231",
+            "caizhou-1234"
+          ],
+          "atlasTime": "1231-02-01",
+          "audio": "audio/c8s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一二三一年，蒙古军追击金军至三峰山，乘大雪包围并歼灭金军主力。金朝精锐损失殆尽，只能退守蔡州苟延残喘。公元一二三四年，蒙古与南宋联军围攻蔡州，金哀宗传位后自尽。金朝灭亡，蒙古与南宋从盟友变为直接对手，中原局势再度剧变。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "sanfengshan-1231",
+                "date": "1231-02-01",
+                "zoom": 6.2,
+                "lng": 110.177,
+                "lat": 33.3
+              },
+              {
+                "atMs": 7895,
+                "eventId": "sanfengshan-1231",
+                "date": "1231-02-01",
+                "zoom": 6.2,
+                "lng": 111.127,
+                "lat": 32.19
+              },
+              {
+                "atMs": 13358,
+                "eventId": "caizhou-1234",
+                "date": "1234-02-01",
+                "zoom": 6.2,
+                "lng": 111.127,
+                "lat": 32.19
+              },
+              {
+                "atMs": 20024,
+                "eventId": "caizhou-1234",
+                "date": "1234-02-01",
+                "zoom": 6.2,
+                "lng": 111.127,
+                "lat": 32.19
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s5",
+          "eventIds": [
+            "duanping-luoluo-1234"
+          ],
+          "atlasTime": "1234-08-01",
+          "audio": "audio/c8s5-yunjian.m4a",
+          "text": {
+            "zh": "金朝灭亡后，宋理宗决定乘势收复三京，史称端平入洛。公元一二三四年，宋军进入洛阳等中原故地，试图恢复失土。蒙古军决黄河水灌城、设伏反击，宋军粮尽援绝，大败南撤。端平入洛打破宋蒙短暂和平，蒙古随后大举攻宋，宋蒙战争全面展开。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "duanping-luoluo-1234",
+                "date": "1234-08-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 6362,
+                "eventId": "duanping-luoluo-1234",
+                "date": "1234-08-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 12901,
+                "eventId": "duanping-luoluo-1234",
+                "date": "1234-08-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 20231,
+                "eventId": "duanping-luoluo-1234",
+                "date": "1234-08-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第十章 蒙古南征：大理与钓鱼城（1253—1259）",
+        "en": "Chapter 10: The Mongol Southern Campaign: Dali and Diaoyucheng (1253–1259)"
+      },
+      "music": {
+        "src": "audio/music/sy-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "dali-1253",
+            "dali-fall-1253",
+            "dali-surrender-1254"
+          ],
+          "atlasTime": "1253-12-01",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "为从西南包抄南宋，忽必烈率蒙古军经川西高原南下，进攻大理。公元一二五三年，蒙古军革囊渡江，攻破大理城，大理国灭亡。公元一二五四年，大理末主段兴智被俘后降蒙，段氏受命继续管理大理。蒙古由此形成对南宋的西南包围，南宋的处境更加孤立。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "dali-1253",
+                "date": "1253-12-01",
+                "zoom": 6.2,
+                "lng": 96.977,
+                "lat": 24.729
+              },
+              {
+                "atMs": 7431,
+                "eventId": "dali-fall-1253",
+                "date": "1253-12-01",
+                "zoom": 6.2,
+                "lng": 96.977,
+                "lat": 24.729
+              },
+              {
+                "atMs": 14316,
+                "eventId": "dali-surrender-1254",
+                "date": "1254-01-01",
+                "zoom": 6.2,
+                "lng": 96.977,
+                "lat": 24.729
+              },
+              {
+                "atMs": 21639,
+                "eventId": "dali-surrender-1254",
+                "date": "1254-01-01",
+                "zoom": 6.2,
+                "lng": 96.977,
+                "lat": 24.729
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "diaoyucheng-1259"
+          ],
+          "atlasTime": "1259-07-01",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一二五九年，蒙哥汗率蒙古军围攻合州钓鱼城。宋军凭借山城险要坚守数月，蒙古军屡攻不下。同年，蒙哥汗在军中去世，蒙古军撤围北归，钓鱼城之战由此闻名。钓鱼城久攻不下，使蒙古灭宋的进程被迫延缓，也让南宋得以再延续多年。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "diaoyucheng-1259",
+                "date": "1259-07-01",
+                "zoom": 6.2,
+                "lng": 103.077,
+                "lat": 29.163
+              },
+              {
+                "atMs": 5598,
+                "eventId": "diaoyucheng-1259",
+                "date": "1259-07-01",
+                "zoom": 6.2,
+                "lng": 103.077,
+                "lat": 29.163
+              },
+              {
+                "atMs": 10952,
+                "eventId": "diaoyucheng-1259",
+                "date": "1259-07-01",
+                "zoom": 6.2,
+                "lng": 103.077,
+                "lat": 29.163
+              },
+              {
+                "atMs": 18254,
+                "eventId": "diaoyucheng-1259",
+                "date": "1259-07-01",
+                "zoom": 6.2,
+                "lng": 103.077,
+                "lat": 29.163
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "title": {
+        "zh": "第十一章 元朝建立与南宋覆亡（1271—1279）",
+        "en": "Chapter 11: The Founding of the Yuan and the Fall of the Southern Song (1271–1279)"
+      },
+      "music": {
+        "src": "audio/music/sy-10.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c10s1",
+          "eventIds": [
+            "yuan-founded-1271"
+          ],
+          "atlasTime": "1271-12-18",
+          "audio": "audio/c10s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一二七一年，忽必烈颁布《建国号诏》，取《易经》「大哉乾元」之义，定国号为大元。次年，忽必烈定都大都，元朝在中原的统治中心正式确立。元朝在地方推行行省制度，先后设置多个行省，中央设中书省、枢密院、御史台。行省制度加强了中央对辽阔疆域的控制，也深刻影响了后世行政区划。此时元朝尚未灭宋，统一战争进入最后阶段。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yuan-founded-1271",
+                "date": "1271-12-18",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 8554,
+                "eventId": "yuan-founded-1271",
+                "date": "1271-12-18",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 14901,
+                "eventId": "yuan-founded-1271",
+                "date": "1271-12-18",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 22978,
+                "eventId": "yuan-founded-1271",
+                "date": "1271-12-18",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 30211,
+                "eventId": "yuan-founded-1271",
+                "date": "1271-12-18",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s2",
+          "eventIds": [
+            "fancheng-1273",
+            "xiangyang-1273"
+          ],
+          "atlasTime": "1273-01-09",
+          "audio": "audio/c10s2-yunjian.m4a",
+          "text": {
+            "zh": "忽必烈建立元朝前后，元军已自公元一二六七年起长期围困襄阳、樊城。元军筑堡断宋援军，至元十年正月，用回回炮攻破樊城。樊城守将范天顺自缢，牛富巷战后赴火死，襄阳成为孤城。至元十年二月，元军移炮攻襄阳，守将吕文焕出降。襄阳失守，南宋长江中游防线崩溃，元军顺汉水入江的门户被打开。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "fancheng-1273",
+                "date": "1273-01-09",
+                "zoom": 6.2,
+                "lng": 108.927,
+                "lat": 31.221
+              },
+              {
+                "atMs": 7817,
+                "eventId": "fancheng-1273",
+                "date": "1273-01-09",
+                "zoom": 6.2,
+                "lng": 108.937,
+                "lat": 31.241
+              },
+              {
+                "atMs": 14189,
+                "eventId": "fancheng-1273",
+                "date": "1273-01-09",
+                "zoom": 6.2,
+                "lng": 108.927,
+                "lat": 31.221
+              },
+              {
+                "atMs": 20752,
+                "eventId": "xiangyang-1273",
+                "date": "1273-03-01",
+                "zoom": 6.2,
+                "lng": 108.927,
+                "lat": 31.221
+              },
+              {
+                "atMs": 26469,
+                "eventId": "xiangyang-1273",
+                "date": "1273-03-01",
+                "zoom": 6.2,
+                "lng": 108.927,
+                "lat": 31.221
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s3",
+          "eventIds": [
+            "ezhou-1274",
+            "dingjiazhou-1275"
+          ],
+          "atlasTime": "1274-12-01",
+          "audio": "audio/c10s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一二七四年，元军沿汉水南下，渡江攻占鄂州。南宋长江防线全面动摇，元军沿江东下，兵锋直指南宋腹地。公元一二七五年，元军在丁家洲大败南宋水军主力。宋军溃败，沿江防线洞开，都城门户尽失。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "ezhou-1274",
+                "date": "1274-12-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 29.769
+              },
+              {
+                "atMs": 5783,
+                "eventId": "ezhou-1274",
+                "date": "1274-12-01",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 29.769
+              },
+              {
+                "atMs": 12921,
+                "eventId": "dingjiazhou-1275",
+                "date": "1275-02-01",
+                "zoom": 6.2,
+                "lng": 114.277,
+                "lat": 29.769
+              },
+              {
+                "atMs": 18636,
+                "eventId": "dingjiazhou-1275",
+                "date": "1275-02-01",
+                "zoom": 6.2,
+                "lng": 114.277,
+                "lat": 29.769
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s4",
+          "eventIds": [
+            "linan-1276"
+          ],
+          "atlasTime": "1276-02-01",
+          "audio": "audio/c10s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一二七六年，元军进逼临安，南宋朝廷无力抵抗。谢太后与宋恭帝出降，南宋朝廷投降，临安落入元军之手。但南宋残余势力并未放弃，部分宗室与大臣拥立幼帝，继续南逃抗元。南宋政权的最后岁月，在东南沿海的逃亡中走向终点。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "linan-1276",
+                "date": "1276-02-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 5984,
+                "eventId": "linan-1276",
+                "date": "1276-02-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 12225,
+                "eventId": "linan-1276",
+                "date": "1276-02-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 19681,
+                "eventId": "linan-1276",
+                "date": "1276-02-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s5",
+          "eventIds": [
+            "yashan-1279"
+          ],
+          "atlasTime": "1279-03-01",
+          "audio": "audio/c10s5-yunjian.m4a",
+          "text": {
+            "zh": "公元一二七九年，元军与南宋残部在广东崖山展开最后决战。宋军水师全军覆没，陆秀夫背负幼帝投海，南宋灭亡。崖山海战结束了南北宋三百余年的统治，元朝完成了对全国的统一。宋元交替由此落幕，但宋代留下的制度、经济与文化影响远未结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yashan-1279",
+                "date": "1279-03-01",
+                "zoom": 6.2,
+                "lng": 109.877,
+                "lat": 21.104
+              },
+              {
+                "atMs": 6702,
+                "eventId": "yashan-1279",
+                "date": "1279-03-01",
+                "zoom": 6.2,
+                "lng": 109.877,
+                "lat": 21.104
+              },
+              {
+                "atMs": 13131,
+                "eventId": "yashan-1279",
+                "date": "1279-03-01",
+                "zoom": 6.2,
+                "lng": 109.877,
+                "lat": 21.104
+              },
+              {
+                "atMs": 20461,
+                "eventId": "yashan-1279",
+                "date": "1279-03-01",
+                "zoom": 6.2,
+                "lng": 109.877,
+                "lat": 21.104
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "title": {
+        "zh": "第十二章 尾声：经济、海贸与文脉（1023—1175）",
+        "en": "Chapter 12: Epilogue: Economy, Maritime Trade and Intellectual Life (1023–1175)"
+      },
+      "music": {
+        "src": "audio/music/sy-11.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c11s1",
+          "eventIds": [
+            "jiaozi-1023"
+          ],
+          "atlasTime": "1023-11-01",
+          "audio": "audio/c11s1-yunjian.m4a",
+          "text": {
+            "zh": "北宋初期，四川通行铁钱，价值低而重量大，商旅交易十分不便。成都商户遂发行纸券交子，代替铁钱流通，后来由官府接管。公元一零二三年，宋廷设益州交子务，禁止私造，次年发行官交子。交子是已知世界最早的纸币之一，反映了宋代商品经济的繁荣。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "jiaozi-1023",
+                "date": "1023-11-01",
+                "zoom": 6.2,
+                "lng": 100.837,
+                "lat": 29.839
+              },
+              {
+                "atMs": 7159,
+                "eventId": "jiaozi-1023",
+                "date": "1023-11-01",
+                "zoom": 6.2,
+                "lng": 100.837,
+                "lat": 29.839
+              },
+              {
+                "atMs": 13607,
+                "eventId": "jiaozi-1023",
+                "date": "1023-11-01",
+                "zoom": 6.2,
+                "lng": 100.837,
+                "lat": 29.839
+              },
+              {
+                "atMs": 20669,
+                "eventId": "jiaozi-1023",
+                "date": "1023-11-01",
+                "zoom": 6.2,
+                "lng": 100.837,
+                "lat": 29.839
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s2",
+          "eventIds": [
+            "quanzhou-shibosi-1087"
+          ],
+          "atlasTime": "1087-01-01",
+          "audio": "audio/c11s2-yunjian.m4a",
+          "text": {
+            "zh": "宋代海外贸易兴盛，广州、明州与泉州都是重要港口。公元一零八七年，宋廷在泉州设置市舶司，管理海舶与抽解贸易。瓷器、丝绸与茶叶从泉州出海，香药、犀角、象牙等海外货物由此输入。泉州市舶司的设置，推动了东南沿海的繁荣，也为元代泉州成为世界大港奠定基础。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "quanzhou-shibosi-1087",
+                "date": "1087-01-01",
+                "zoom": 6.2,
+                "lng": 115.457,
+                "lat": 23.994
+              },
+              {
+                "atMs": 6100,
+                "eventId": "quanzhou-shibosi-1087",
+                "date": "1087-01-01",
+                "zoom": 6.2,
+                "lng": 115.457,
+                "lat": 23.994
+              },
+              {
+                "atMs": 13073,
+                "eventId": "quanzhou-shibosi-1087",
+                "date": "1087-01-01",
+                "zoom": 6.2,
+                "lng": 115.457,
+                "lat": 23.994
+              },
+              {
+                "atMs": 21343,
+                "eventId": "quanzhou-shibosi-1087",
+                "date": "1087-01-01",
+                "zoom": 6.2,
+                "lng": 115.457,
+                "lat": 23.994
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s3",
+          "eventIds": [
+            "ehu-1175"
+          ],
+          "atlasTime": "1175-06-01",
+          "audio": "audio/c11s3-yunjian.m4a",
+          "text": {
+            "zh": "南宋时期，儒学在应对佛道挑战中继续发展，理学与心学逐渐兴起。公元一一七五年，吕祖谦邀请朱熹与陆九龄、陆九渊兄弟会于信州铅山鹅湖寺。朱熹主张格物致知、道问学，二陆主张发明本心、尊德性，双方展开激烈辩论。鹅湖之会未能弥合分歧，却开南宋理学与心学之争的先河。此后朱熹集理学之大成，其思想深刻影响了后世数百年的科举与教育。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ehu-1175",
+                "date": "1175-06-01",
+                "zoom": 6.2,
+                "lng": 114.527,
+                "lat": 27.449
+              },
+              {
+                "atMs": 7368,
+                "eventId": "ehu-1175",
+                "date": "1175-06-01",
+                "zoom": 6.2,
+                "lng": 114.527,
+                "lat": 27.449
+              },
+              {
+                "atMs": 15566,
+                "eventId": "ehu-1175",
+                "date": "1175-06-01",
+                "zoom": 6.2,
+                "lng": 114.527,
+                "lat": 27.449
+              },
+              {
+                "atMs": 23682,
+                "eventId": "ehu-1175",
+                "date": "1175-06-01",
+                "zoom": 6.2,
+                "lng": 114.527,
+                "lat": 27.449
+              },
+              {
+                "atMs": 30137,
+                "eventId": "ehu-1175",
+                "date": "1175-06-01",
+                "zoom": 6.2,
+                "lng": 114.527,
+                "lat": 27.449
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}

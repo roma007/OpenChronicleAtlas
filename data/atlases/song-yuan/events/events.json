@@ -1687,7 +1687,7 @@
       "en": "Genghis Khan invaded Western Xia, besieged Zhongxing, and accepted a marriage peace."
     },
     "description": {
-      "zh": "1209 年，成吉思汗率蒙古军攻西夏，包围中兴府，西夏献女求和，暂避灭国之祸。日期与经过为通行说法，待页码级核对。",
+      "zh": "1209 年，成吉思汗率蒙古军攻西夏，包围都城兴庆府（中兴府），西夏献女求和，暂避灭国之祸。日期与经过为通行说法，待页码级核对。",
       "en": "In 1209, Genghis Khan led Mongol forces against Western Xia and besieged Zhongxing. Western Xia sued for peace by offering a princess, postponing its destruction. Dates and details follow conventional accounts and await page-level verification."
     },
     "images": [],
@@ -1873,7 +1873,7 @@
       "en": "Mongol forces took Zhongxing and ended Western Xia."
     },
     "description": {
-      "zh": "1227 年，蒙古军围困中兴府，西夏末帝李睍投降，西夏灭亡；成吉思汗也在同年去世。日期与经过为通行说法，待页码级核对。",
+      "zh": "1227 年，蒙古军围困都城兴庆府（中兴府），西夏末帝李睍投降，西夏灭亡；成吉思汗也在同年去世。日期与经过为通行说法，待页码级核对。",
       "en": "In 1227, Mongol forces besieged Zhongxing, and the last Western Xia emperor Li Xian surrendered, ending the state. Genghis Khan died the same year. Dates and details follow conventional accounts and await page-level verification."
     },
     "images": [],
@@ -2772,5 +2772,638 @@
       "xiangyang-1273"
     ],
     "importance": 2
+  },
+  {
+    "id": "chubei-961",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "杯酒释兵权",
+      "en": "The Cup of Wine and Release of Military Power"
+    },
+    "date": "0961-07-01",
+    "location": {
+      "lng": 114.3,
+      "lat": 34.8,
+      "place": {
+        "zh": "河南开封",
+        "en": "Kaifeng, Henan"
+      }
+    },
+    "entityIds": [
+      "northern-song"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "宋太祖宴请禁军宿将，劝其交出兵权，以厚禄换兵权。",
+      "en": "Emperor Taizu of Song feasted his senior generals and persuaded them to exchange military command for wealth and estates."
+    },
+    "description": {
+      "zh": "建隆二年（961）七月，宋太祖赵匡胤在开封设宴款待石守信、高怀德、王审琦等禁军宿将，以良田美宅、歌儿舞女相许，劝其释去兵权。次日诸将称病请解军职，太祖厚加赏赐，改以资历较浅的将领分掌禁军。宴席对话细节多出自后世笔记，年月与罢兵权经过见《续资治通鉴长编》《宋史》。日期为月份精度。",
+      "en": "In the seventh month of 961 Emperor Taizu feasted senior palace army commanders such as Shi Shouxin, Gao Huaide and Wang Shenqi at Kaifeng, offering estates and wealth in return for relinquishing command. The next day they asked to resign on grounds of illness; the emperor rewarded them handsomely and replaced them with junior officers. The banquet dialogue comes from later anecdotal records, while the date and the removal of military power are found in the Xu Zizhi Tongjian Changbian and the Song Shi. Month-level precision."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·石守信传》",
+        "author": "脱脱等",
+        "year": 1346,
+        "note": "建隆二年释兵权经过"
+      },
+      {
+        "title": "《续资治通鉴长编》卷二",
+        "author": "李焘",
+        "year": 1183,
+        "note": "建隆二年七月杯酒释兵权条"
+      },
+      {
+        "title": "《涑水记闻》卷一",
+        "author": "司马光",
+        "note": "杯酒释兵权轶闻，细节有后世演绎"
+      }
+    ],
+    "relatedIds": [
+      "chenqiao-960",
+      "gaolianghe-979"
+    ],
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "jiaozi-1023",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "益州交子务",
+      "en": "The Yizhou Jiaozi Office"
+    },
+    "date": "1023-11-01",
+    "location": {
+      "lng": 104.06,
+      "lat": 30.67,
+      "place": {
+        "zh": "四川成都（益州）",
+        "en": "Chengdu (Yizhou), Sichuan"
+      }
+    },
+    "entityIds": [
+      "northern-song"
+    ],
+    "category": "经济",
+    "summary": {
+      "zh": "北宋在益州设交子务，官营发行纸币交子。",
+      "en": "The Northern Song established the Jiaozi office in Yizhou to issue paper money under official monopoly."
+    },
+    "description": {
+      "zh": "北宋初年，四川通行铁钱，价值低而重量大，商旅携带不便，成都商户遂作纸券「交子」代为兑换。天圣元年（1023）十一月，宋廷纳知益州薛田等议，设益州交子务，禁止私造；次年二月起由官府发行官交子，分界发行、备本钱兑换。交子是世界已知最早的纸币之一，沿用至南宋。日期为月份精度。",
+      "en": "In early Northern Song Sichuan, iron coins were heavy and low in value, so Chengdu merchants issued paper certificates called jiaozi for exchange. In the eleventh month of 1023 the court accepted the proposal of Xue Tian, prefect of Yizhou, and established the Yizhou Jiaozi office, banning private issues; from the second month of the next year the government issued official jiaozi in numbered series backed by reserve funds. Jiaozi is among the earliest known paper currencies in the world and continued into the Southern Song. Month-level precision."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·食货志下三·会子》",
+        "author": "脱脱等",
+        "year": 1346,
+        "note": "益州交子务与官交子"
+      },
+      {
+        "title": "《续资治通鉴长编》天圣元年条",
+        "author": "李焘",
+        "year": 1183,
+        "note": "设益州交子务"
+      },
+      {
+        "title": "《文献通考·钱币考二》",
+        "author": "马端临",
+        "year": 1317,
+        "note": "交子沿革与官营始末"
+      }
+    ],
+    "relatedIds": [
+      "quanzhou-shibosi-1087"
+    ],
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "qingli-reform-1043",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "庆历新政",
+      "en": "The Qingli Reforms"
+    },
+    "date": "1043-10-01",
+    "location": {
+      "lng": 114.3,
+      "lat": 34.8,
+      "place": {
+        "zh": "河南开封",
+        "en": "Kaifeng, Henan"
+      }
+    },
+    "entityIds": [
+      "northern-song"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "范仲淹等上疏条陈十事，宋仁宗下诏推行新政，不久即罢。",
+      "en": "Fan Zhongyan and colleagues proposed ten reforms; Emperor Renzong adopted them, but the programme was soon abandoned."
+    },
+    "description": {
+      "zh": "庆历三年（1043）九月，宋仁宗召范仲淹、富弼等入朝；十月，范仲淹上《答手诏条陈十事》，提出明黜陟、抑侥幸、精贡举、择官长、均公田、厚农桑、修武备、减徭役、覃恩信、重命令十项改革，韩琦、富弼、欧阳修等参与，史称庆历新政。新政以整顿吏治为核心，触动官僚既得利益；庆历五年（1045）范仲淹、富弼相继罢去，各项措施大多废弛，但成为后来王安石变法的先声。日期为月份精度。",
+      "en": "In the ninth month of 1043 Emperor Renzong summoned Fan Zhongyan and Fu Bi to court; in the tenth month Fan submitted his ten-point memorial, covering official evaluation, restriction of hereditary privilege, examinations, local appointments, public fields, agriculture, defence, corvée relief, trust and implementation of orders. Han Qi, Fu Bi and Ouyang Xiu took part, and the programme became known as the Qingli Reforms. Centred on cleaning up officialdom, it offended entrenched interests; Fan and Fu were dismissed in 1045 and most measures lapsed, but the episode prefigured Wang Anshi's reforms. Month-level precision."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《续资治通鉴长编》庆历三年九月至十月条",
+        "author": "李焘",
+        "year": 1183,
+        "note": "范仲淹上十事与新政诏令"
+      },
+      {
+        "title": "《宋史·范仲淹传》",
+        "author": "脱脱等",
+        "year": 1346,
+        "note": "庆历新政与范仲淹罢职"
+      },
+      {
+        "title": "《范文正公集·答手诏条陈十事》",
+        "author": "范仲淹",
+        "note": "十项改革原文"
+      }
+    ],
+    "relatedIds": [
+      "haoshuichuan-1040",
+      "qingli-1044",
+      "wanganshi-1069"
+    ],
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "quanzhou-shibosi-1087",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "泉州设市舶司",
+      "en": "Maritime Trade Office Established at Quanzhou"
+    },
+    "date": "1087-01-01",
+    "location": {
+      "lng": 118.68,
+      "lat": 24.87,
+      "place": {
+        "zh": "福建泉州",
+        "en": "Quanzhou, Fujian"
+      }
+    },
+    "entityIds": [
+      "northern-song"
+    ],
+    "category": "经济",
+    "summary": {
+      "zh": "北宋在泉州设市舶司，管理海外贸易与抽解。",
+      "en": "The Northern Song set up a maritime trade superintendency at Quanzhou to supervise overseas commerce and tariffs."
+    },
+    "description": {
+      "zh": "元祐二年（1087），宋廷在泉州设置市舶司，掌蕃货海舶征榷贸易。泉州与广州、明州同为宋代主要市舶港，输出瓷器、丝绸、茶叶，输入香药、犀角、象牙等；南宋时泉州市舶收入在财政中地位更重，至元代泉州成为世界著名海港。设置年份为通行说法，月份无载。",
+      "en": "In 1087 the Song court established a maritime trade superintendency at Quanzhou to supervise foreign goods, sea-going vessels, taxation and trade. Along with Guangzhou and Mingzhou, Quanzhou was a principal Song port, exporting ceramics, silk and tea and importing aromatics, rhinoceros horn, ivory and other goods. Its customs revenue grew more important in the Southern Song, and in the Yuan period Quanzhou became a world-renowned harbour. The year is the conventional account; the month is unrecorded."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·职官志七·提举市舶司》",
+        "author": "脱脱等",
+        "year": 1346,
+        "note": "市舶司职掌与泉州设司"
+      },
+      {
+        "title": "《宋会要辑稿·职官四四》",
+        "author": "徐松 辑",
+        "year": 1936,
+        "note": "元祐二年泉州置市舶司条"
+      },
+      {
+        "title": "《文献通考·市籴考》",
+        "author": "马端临",
+        "year": 1317,
+        "note": "宋代市舶与泉州贸易"
+      }
+    ],
+    "relatedIds": [
+      "jiaozi-1023",
+      "linan-1276"
+    ],
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "jin-founded-1115",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "金太祖建国",
+      "en": "Founding of the Jin Dynasty"
+    },
+    "date": "1115-01-28",
+    "location": {
+      "lng": 126.97,
+      "lat": 45.54,
+      "place": {
+        "zh": "黑龙江哈尔滨阿城（会宁府）",
+        "en": "Acheng, Harbin, Heilongjiang (Huining Prefecture)"
+      }
+    },
+    "entityIds": [
+      "jin"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "完颜阿骨打即皇帝位，国号大金，都会宁。",
+      "en": "Wanyan Aguda proclaimed himself emperor, founding the Jin dynasty with its capital at Huining."
+    },
+    "description": {
+      "zh": "辽天庆五年（1115）正月初一，女真完颜部首领完颜阿骨打于按出虎水畔即皇帝位，国号大金，年号收国，都会宁（今黑龙江哈尔滨阿城一带）。此前一年他在宁江州、出河店连败辽军；建国后推行猛安谋克制度，继续攻辽，1125 年灭辽。",
+      "en": "On the first day of the first month of 1115, Wanyan Aguda, chief of the Jurchen Wanyan tribe, proclaimed himself emperor by the Anchuhu River, naming his state Great Jin, adopting the era name Shouguo and establishing his capital at Huining (around present-day Acheng, Harbin, Heilongjiang). In the previous year he had defeated Liao forces at Ningjiangzhou and Chuhedian; after founding the dynasty he organized the meng'an mouke system and continued the war against Liao, destroying it in 1125."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《金史·太祖本纪》",
+        "author": "脱脱等",
+        "year": 1344,
+        "note": "收国元年正月即皇帝位、国号大金"
+      },
+      {
+        "title": "《辽史·天祚皇帝纪一》",
+        "author": "脱脱等",
+        "year": 1344,
+        "note": "天庆五年女真建国与攻辽"
+      },
+      {
+        "title": "《三朝北盟会编》卷三",
+        "author": "徐梦莘",
+        "year": 1194,
+        "note": "女真建国与猛安谋克"
+      }
+    ],
+    "relatedIds": [
+      "ningjiangzhou-1114",
+      "liao-fall-1125"
+    ],
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "nan-song-founded-1127",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "南宋建立",
+      "en": "Founding of the Southern Song"
+    },
+    "date": "1127-05-01",
+    "location": {
+      "lng": 115.65,
+      "lat": 34.41,
+      "place": {
+        "zh": "河南商丘（应天府）",
+        "en": "Shangqiu, Henan (Yingtian Prefecture)"
+      }
+    },
+    "entityIds": [
+      "southern-song"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "赵构在应天府即位，改元建炎，南宋建立。",
+      "en": "Zhao Gou ascended the throne at Yingtian Prefecture, opening the Southern Song."
+    },
+    "description": {
+      "zh": "靖康之变后，徽宗第九子、康王赵构南逃。建炎元年（1127）五月，赵构在南京应天府（今河南商丘）即皇帝位，改元建炎，是为宋高宗，南宋由此开始。此后金军继续南侵，高宗辗转扬州、杭州等地，最终定都临安。日期为月份精度，公历约在六月。",
+      "en": "After the Jingkang Incident, Zhao Gou, ninth son of Emperor Huizong and Prince of Kang, fled south. In the fifth month of 1127 he ascended the throne at Yingtian Prefecture (present-day Shangqiu, Henan), adopting the era name Jianyan; he is known as Emperor Gaozong, and the Southern Song began. Jin forces continued southward, and Gaozong moved through Yangzhou and Hangzhou before finally establishing the capital at Lin'an. Month-level precision; approximately June in the Gregorian calendar."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·高宗本纪一》",
+        "author": "脱脱等",
+        "year": 1346,
+        "note": "建炎元年五月即位于南京应天府"
+      },
+      {
+        "title": "《建炎以来系年要录》卷一",
+        "author": "李心传",
+        "note": "赵构即位与改元建炎"
+      }
+    ],
+    "relatedIds": [
+      "jingkang-1127",
+      "huangtiandang-1130"
+    ],
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "longxing-peace-1164",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "隆兴和议",
+      "en": "The Longxing Peace"
+    },
+    "date": "1164-01-01",
+    "location": {
+      "lng": 120.15,
+      "lat": 30.27,
+      "place": {
+        "zh": "浙江临安",
+        "en": "Lin'an, Zhejiang"
+      }
+    },
+    "entityIds": [
+      "southern-song"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "宋金达成隆兴和议，宋由称臣改为称侄，岁币减少。",
+      "en": "The Song and Jin agreed to the Longxing peace: Song ceased to be a vassal and became a nephew state, with reduced annual payments."
+    },
+    "description": {
+      "zh": "隆兴二年（1164），南宋与金重启和议并达成新的盟约，史称隆兴和议。条款包括：宋金为叔侄之国，宋帝称金主为叔，不再向金称臣；宋每年输金岁币较绍兴和议有所减少；疆界仍以淮水至大散关为界。和议换来了此后四十余年的宋金相对和平。具体月份与换约时间史载不一，此取年份精度。",
+      "en": "In 1164 the Southern Song and Jin reopened negotiations and concluded a new treaty known as the Longxing peace. Its terms made Song and Jin uncle and nephew states, with the Song emperor addressing the Jin ruler as uncle and no longer as a vassal; annual payments from Song to Jin were reduced from the Shaoxing settlement; and the boundary remained the Huai River to Dasan Pass. The agreement brought more than four decades of relative peace. Sources differ on the exact month and exchange of instruments, so year-level precision is used."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·孝宗本纪》",
+        "author": "脱脱等",
+        "year": 1346,
+        "note": "隆兴和议与叔侄之国"
+      },
+      {
+        "title": "《金史·世宗本纪》",
+        "author": "脱脱等",
+        "year": 1344,
+        "note": "大定四年宋金和议"
+      },
+      {
+        "title": "《宋史·食货志》",
+        "author": "脱脱等",
+        "year": 1346,
+        "note": "岁币数额变化"
+      }
+    ],
+    "relatedIds": [
+      "longxing-1163",
+      "shaoxing-1141"
+    ],
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "ehu-1175",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "鹅湖之会",
+      "en": "The Ehu Meeting"
+    },
+    "date": "1175-06-01",
+    "location": {
+      "lng": 117.75,
+      "lat": 28.3,
+      "place": {
+        "zh": "江西铅山（鹅湖寺）",
+        "en": "Yanshan, Jiangxi (Ehu Temple)"
+      }
+    },
+    "entityIds": [
+      "southern-song"
+    ],
+    "category": "文化",
+    "summary": {
+      "zh": "朱熹与陆九渊兄弟会于鹅湖寺，辩论为学与修养方法。",
+      "en": "Zhu Xi debated Lu Jiuyuan and his brother at Ehu Temple on methods of learning and self-cultivation."
+    },
+    "description": {
+      "zh": "淳熙二年（1175）六月，吕祖谦邀请朱熹与陆九龄、陆九渊兄弟会于信州铅山鹅湖寺，就为学之方展开辩论。朱熹主张道问学、格物致知，二陆主张尊德性、发明本心，双方赋诗唱和，不欢而散，史称鹅湖之会。此会开南宋理学与心学之争的序幕，后来朱熹集理学之大成，陆九渊开陆王心学一脉。日期为月份精度。",
+      "en": "In the sixth month of 1175 Lü Zuqian invited Zhu Xi and the brothers Lu Jiuling and Lu Jiuyuan to Ehu Temple in Yanshan, Xinzhou, to debate methods of learning. Zhu Xi upheld the investigation of things and the pursuit of knowledge, while the Lu brothers emphasized honouring the moral nature and recovering the original mind. They exchanged poems but parted without agreement, an event known as the Ehu Meeting. It opened the long dispute between Neo-Confucian schools; Zhu Xi later became the great synthesizer of li xue, while Lu Jiuyuan founded the Lu–Wang school of xin xue. Month-level precision."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《陆九渊集》卷三十六《年谱》",
+        "author": "陆九渊",
+        "note": "淳熙二年鹅湖之会与二陆语录"
+      },
+      {
+        "title": "《朱子语类》",
+        "author": "黎靖德 编",
+        "year": 1270,
+        "note": "朱熹论鹅湖之会与为学之方"
+      },
+      {
+        "title": "《宋元学案·晦翁学案》",
+        "author": "黄宗羲 等",
+        "note": "鹅湖之会始末与理学心学之争"
+      }
+    ],
+    "relatedIds": [
+      "longxing-peace-1164"
+    ],
+    "importance": 2,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "mongol-founded-1206",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "铁木真建国",
+      "en": "Temüjin Founds the Mongol Empire"
+    },
+    "date": "1206-01-01",
+    "location": {
+      "lng": 108.9,
+      "lat": 48.8,
+      "place": {
+        "zh": "漠北斡难河源",
+        "en": "Headwaters of the Onon River, Mongolia"
+      }
+    },
+    "entityIds": [
+      "mongol-yuan"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "铁木真在斡难河源被尊为成吉思汗，建立大蒙古国。",
+      "en": "Temüjin was proclaimed Genghis Khan at the source of the Onon River, founding the Mongol Empire."
+    },
+    "description": {
+      "zh": "1206 年春，蒙古各部贵族在斡难河源召开忽里台大会，推举铁木真为全蒙古大汗，尊号「成吉思汗」，建立大蒙古国。他推行千户制，把牧民编入军事行政组织，设怯薛护卫，颁布札撒法令，并继续向外扩张。蒙古建国改变了东亚格局，此后先后进攻西夏、金与中亚诸国。年份据《蒙古秘史》《元史》，具体月份待考。",
+      "en": "In the spring of 1206 a great kurultai of Mongol nobles at the headwaters of the Onon River acclaimed Temüjin as khan of all the Mongols with the title Genghis Khan, founding the Mongol Empire. He instituted the thousand-household system that organized pastoralists for war and administration, created the keshig guard and promulgated the yasa law code, then launched campaigns abroad. The empire reshaped East Asian politics and went on to attack Western Xia, Jin and Central Asian states. The year follows the Secret History of the Mongols and the Yuan Shi; the exact month is uncertain."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《蒙古秘史》",
+        "author": "佚名",
+        "note": "卷八至卷十记 1206 年忽里台与千户制"
+      },
+      {
+        "title": "《元史·太祖本纪》",
+        "author": "宋濂等",
+        "year": 1370,
+        "note": "元年丙寅大会诸王群臣于斡难河源"
+      },
+      {
+        "title": "《史集》",
+        "author": "拉施特",
+        "note": "蒙古建国与千户、怯薛制度"
+      }
+    ],
+    "relatedIds": [
+      "mongol-xixia-1209",
+      "yehuling-1211"
+    ],
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "duanping-luoluo-1234",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "端平入洛",
+      "en": "The Duanping Luoluo Campaign"
+    },
+    "date": "1234-08-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "河南洛阳",
+        "en": "Luoyang, Henan"
+      }
+    },
+    "entityIds": [
+      "southern-song"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "南宋出兵收复汴京、洛阳，遭蒙古军反击溃败，宋蒙战争全面展开。",
+      "en": "Southern Song forces moved to recover Kaifeng and Luoyang but were routed by the Mongols, opening full-scale Song–Mongol war."
+    },
+    "description": {
+      "zh": "端平元年（1234）宋蒙联军灭金后，宋理宗欲乘势收复三京。六月出师，七月宋军入开封，继而进入洛阳；蒙古军决黄河水灌开封、设伏洛阳，宋军粮尽援绝，八月大败南撤，史称端平入洛。此役打破宋蒙短暂和平，蒙古随后大举攻宋，宋蒙战争全面展开。月份与细节据《宋史》《元史》，日期为月份精度。",
+      "en": "After the Song–Mongol alliance destroyed Jin in 1234, Emperor Lizong of Song sought to recover the three capitals. Song forces marched in the sixth month, entered Kaifeng in the seventh and then pushed on to Luoyang; the Mongols breached the Yellow River dikes to flood Kaifeng and laid ambushes around Luoyang. With supplies exhausted and no relief in sight, the Song army retreated in defeat in the eighth month, an episode known as Duanping Luoluo. It ended the brief Song–Mongol peace; the Mongols launched a full invasion of Song. Month-level precision, following the Song Shi and Yuan Shi."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《宋史·理宗本纪》",
+        "author": "脱脱等",
+        "year": 1346,
+        "note": "端平元年出师入洛与败退"
+      },
+      {
+        "title": "《元史·太宗本纪》",
+        "author": "宋濂等",
+        "year": 1370,
+        "note": "太宗六年宋兵入洛，蒙古反击"
+      },
+      {
+        "title": "《宋季三朝政要》卷一",
+        "author": "佚名",
+        "note": "端平入洛始末"
+      }
+    ],
+    "relatedIds": [
+      "caizhou-1234",
+      "yashan-1279"
+    ],
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "yuan-founded-1271",
+    "atlasId": "song-yuan",
+    "name": {
+      "zh": "元朝建立",
+      "en": "Founding of the Yuan Dynasty"
+    },
+    "date": "1271-12-18",
+    "location": {
+      "lng": 116.4,
+      "lat": 39.9,
+      "place": {
+        "zh": "北京大都",
+        "en": "Dadu (Beijing)"
+      }
+    },
+    "entityIds": [
+      "mongol-yuan"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "忽必烈颁《建国号诏》，定国号大元，元朝建立。",
+      "en": "Kublai Khan issued the edict establishing the dynastic name Great Yuan."
+    },
+    "description": {
+      "zh": "至元八年（1271）十一月十五日，忽必烈颁布《建国号诏》，取《易经》「大哉乾元」之义，定国号为「大元」，元朝由此建立；次年改中都为大都。元朝在地方推行行省制度，设岭北、辽阳、河南江北、陕西、四川、甘肃、云南、江浙、江西、湖广等行省，中央设中书省、枢密院、御史台，形成影响深远的行政体制。1279 年崖山之后，元朝完成对南宋故地的统一。",
+      "en": "On the fifteenth day of the eleventh month of 1271 Kublai issued the Edict Founding the Dynastic Name, taking the phrase 'Great Qian Yuan' from the Book of Changes and proclaiming the dynasty Great Yuan; the next year Zhongdu was renamed Dadu. The Yuan established the provincial secretariat system, creating provinces such as Lingbei, Liaoyang, Henan Jiangbei, Shaanxi, Sichuan, Gansu, Yunnan, Jiangzhe, Jiangxi and Huguang, with the Central Secretariat, Privy Council and Censorate at court. After Yashan in 1279 Yuan completed its conquest of the former Southern Song territories."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《元史·世祖本纪》",
+        "author": "宋濂等",
+        "year": 1370,
+        "note": "至元八年十一月建国号大元"
+      },
+      {
+        "title": "《元史·地理志》",
+        "author": "宋濂等",
+        "year": 1370,
+        "note": "中书省与各行省建置"
+      },
+      {
+        "title": "《建国号诏》",
+        "author": "忽必烈",
+        "year": 1271,
+        "note": "取《易经》「大哉乾元」定国号"
+      }
+    ],
+    "relatedIds": [
+      "zhongdu-1215",
+      "linan-1276",
+      "yashan-1279"
+    ],
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false
+    }
   }
 ]

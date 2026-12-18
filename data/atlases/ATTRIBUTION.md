@@ -271,6 +271,17 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
+宋元专题首版讲解音频（12 章 / 42 段 / 183 句 / 5137 字 / 约 21.1 分钟；2026-12-18）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+
+- 文本：由 `scripts/story-src/song-yuan-ch0-3.mjs`、`song-yuan-ch4-7.mjs`、`song-yuan-ch8-11.mjs` 生成，对照
+  `data/atlases/song-yuan/events/events.json` 全部 57 条事件（含本批新增 11 条并附来源），
+  经 `scripts/build-song-yuan-story.mjs` 写入 `data/atlases/song-yuan/stories/song-yuan.json`；
+- 音频：`data/atlases/song-yuan/audio/<段id>-yunjian.m4a`（与长征专题同规格：
+  `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
+- 配乐：`data/atlases/song-yuan/audio/music/sy-00.m4a` … `sy-11.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps，
+  时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
+- 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
+
 ## 背景音乐（原创合成）
 
 长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：

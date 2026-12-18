@@ -1,3 +1,21 @@
+## 2026-12-18 · 宋元语音讲解上线（12 章 / 42 段）
+
+### Added
+- 新增 `data/atlases/song-yuan/stories/song-yuan.json`：12 章 / 42 段 / 183 句 / 5137 字 / 约 21.1 分钟，覆盖 `events.json` 全部 57 条事件（960 陈桥兵变至 1279 崖山海战，并以经济、海贸、文脉尾声回照 1023—1175）。
+- 分章源文件 `scripts/story-src/song-yuan-ch0-3.mjs`、`song-yuan-ch4-7.mjs`、`song-yuan-ch8-11.mjs`；生成器 `scripts/build-song-yuan-story.mjs`，按句自动求命中事件包围盒写入安全区镜头。
+- 42 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；`c0s1` 实测 −19.9 LUFS / −1.0 dBTP，`c6s2` −19.6 / −1.1）；12 章原创配乐 `sy-00..11.m4a`（`score.py`，AAC 64kbps，均覆盖旁白并留 2 秒）。
+- 6 段免费试听（14.3%）：`c0s1`、`c1s2`、`c2s2`、`c6s2`、`c9s2`、`c10s5`；`manifest.story` 登记 `stories/song-yuan.json`，`updatedAt` 2026-12-18；沿用 `access: members` + `requiredFeature: voice`。
+- 数据补全：`events.json` 46→57 条（新增杯酒释兵权、益州交子务、庆历新政、泉州设市舶司、金太祖建国、南宋建立、隆兴和议、鹅湖之会、铁木真建国、端平入洛、元朝建立），均附 2—3 条独立来源与月/年精度说明；均设 `routeEvent: false`，不新增路线，39 段既有路线与 42 个疆域面不变。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（13 个专题 / 2895 事件 / 1720 路线段；10 个故事 / 539 段）；`pnpm check:story --atlas song-yuan --strict`：J1 未绑定 0 / 本段无命中 0（无地名叙述句 90）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；本专题无 `naval` 航线，`check:land` 不适用；`route-endpoints.allow.json` 维持 1 条未扩大。
+- 首次录音前订正 `c0s1` 绝对化表述、`c1s1` 无据战术细节、`c1s3` 重复岁币句、`c4s3`「妻子」、`c5s1` 公历/农历歧义、`c5s2`「杭州」误绑、`c6s1` 刘锜与江淮、`c6s4` 战争间隔、`c11s1` 纸币表述；`c3s3`「都城」被误判为「成都」，改为「首府」后未绑定清零。录音后未改文案；并行录制时 `c10s1`、`c8s3` 遇 Edge TTS 503，单段重试成功。
+- `pnpm build:search-index`：`dataVersion` `2026-12-18-b2e6b4afd19b`；纯数据/脚本/文档提交，版本保持 `1.0.368`。
+
+### Docs
+- `docs/research/2026-12-18-宋元语音讲解核对与审听.md`；更新 `ATTRIBUTION.md`、分期计划执行状态、对话记录。
+
 ## 2026-12-18 · 隋唐语音讲解上线（10 章 / 34 段）
 
 ### Added
