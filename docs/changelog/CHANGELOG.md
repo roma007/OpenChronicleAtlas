@@ -1,3 +1,20 @@
+## 2026-12-18 · 丝绸之路：玄奘西行语音讲解上线（10 章 / 39 段）
+
+### Added
+- 新增 `data/atlases/xuanzang/stories/xuanzang.json`：10 章 / 39 段 / 186 句 / 4729 字 / 约 19.2 分钟，覆盖 `events.json` 全部 80 条事件（629 长安出发至 645 归抵长安）。
+- 分章源文件 `scripts/story-src/xuanzang-ch0-4.mjs`、`xuanzang-ch5-9.mjs`；生成器 `scripts/build-xuanzang-story.mjs`（沿用 zoom 继承、toDate、日期单调断言）。
+- 39 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；实测 −19.2 LUFS / −0.8 dBTP）；10 章原创配乐 `xz-00..09.m4a`（`score.py`，AAC 64kbps）。
+- 5 段免费试听：`c0s1`、`c1s1`、`c2s3`、`c5s1`、`c8s2`；`manifest.story` 登记 `stories/xuanzang.json`，`updatedAt` 2026-12-18；沿用 `access: members` + `requiredFeature: voice`。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（4 个故事 / 290 段）；`pnpm check:story --atlas xuanzang --strict`：J1 未绑定 0 / 本段无命中 0（无地名叙述句 66）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；39 份 timing 与 story 文本逐字一致，配乐均覆盖旁白。
+- 返工重录：`c2s3`、`c7s1`、`c9s1`、`c9s2`、`c9s3`（书名号句改写为「据《…》记载」）、`c6s2`（补首句并绑定 `nalanda-study-634-02`）；重生成第 7、9 章配乐。
+- `dataVersion` `2026-12-18-0a86d7227684`；纯数据/脚本/文档提交，版本保持 `1.0.367`。
+
+### Docs
+- `docs/research/2026-12-18-玄奘西行语音讲解核对与审听.md`；更新 `ATTRIBUTION.md`、分期计划执行状态、对话记录。
+
 ## 2026-12-18 · 徐霞客游记语音讲解上线（8 章 / 26 段，首个分期试点）
 
 ### Added

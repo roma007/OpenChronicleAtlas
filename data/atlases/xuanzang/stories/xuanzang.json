@@ -1,0 +1,2092 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "xuanzang-story",
+  "atlasId": "xuanzang",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "丝绸之路：玄奘西行",
+    "en": "The Silk Road: Xuanzang’s Journey to the West"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "序章 长安出发与河西走廊",
+        "en": "Prologue: From Chang’an to the Hexi Corridor"
+      },
+      "music": {
+        "src": "audio/music/xz-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "changan-629-08",
+            "qinzhou-629-09",
+            "lanzhou-629-10"
+          ],
+          "atlasTime": "0629-08-01",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "贞观三年秋，玄奘从长安出发，踏上西行求法之路。他沿丝绸之路南道西行，先到秦州，再赴兰州。在兰州，他渡过黄河，继续向河西走廊前进。此时的唐朝初定，边禁尚严，玄奘只能以普通行旅身份悄然西去。这条通往西域的道路，此后十七年将反复出现在他的旅程与记忆中。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "changan-629-08",
+                "date": "0629-08-01",
+                "toDate": "0629-09-01",
+                "zoom": 5.2,
+                "lng": 107.5,
+                "lat": 35.2
+              },
+              {
+                "atMs": 5679,
+                "eventId": "qinzhou-629-09",
+                "date": "0629-09-01",
+                "zoom": 5.2
+              },
+              {
+                "atMs": 11126,
+                "eventId": "lanzhou-629-10",
+                "date": "0629-10-01",
+                "zoom": 5.2
+              },
+              {
+                "atMs": 16015,
+                "eventId": "lanzhou-629-10",
+                "date": "0629-10-01",
+                "zoom": 5.2
+              },
+              {
+                "atMs": 23355,
+                "eventId": "lanzhou-629-10",
+                "date": "0629-10-01",
+                "zoom": 5.2
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "liangzhou-629-11",
+            "guazhou-629-12"
+          ],
+          "atlasTime": "0629-11-01",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "继续西行，玄奘来到河西重镇凉州。凉州是丝绸之路东段的重要都会，商旅与僧侣往来不绝。他在凉州停留讲经，随后又向西北前往瓜州。瓜州是唐代河西通往西域的要冲，玄奘在此准备出关。从瓜州往西，绿洲渐少，戈壁与荒漠开始占据前路。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "liangzhou-629-11",
+                "date": "0629-11-01",
+                "zoom": 6,
+                "lng": 101,
+                "lat": 38.5
+              },
+              {
+                "atMs": 4385,
+                "eventId": "liangzhou-629-11",
+                "date": "0629-11-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 10205,
+                "eventId": "liangzhou-629-11",
+                "date": "0629-11-01",
+                "toDate": "0629-12-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 15178,
+                "eventId": "guazhou-629-12",
+                "date": "0629-12-01",
+                "zoom": 6.8,
+                "lng": 95.78,
+                "lat": 40.52
+              },
+              {
+                "atMs": 20916,
+                "eventId": "guazhou-629-12",
+                "date": "0629-12-01",
+                "zoom": 6.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "yumen-630-01"
+          ],
+          "atlasTime": "0630-01-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "贞观四年初，玄奘来到玉门关附近，准备偷渡出关。玉门关是唐朝西境的重要关隘，过关需要官府凭证。在向导帮助下，玄奘绕过玉门关，进入莫贺延碛。出关之后，前路只剩下茫茫戈壁，东归的门也已经关闭。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "yumen-630-01",
+                "date": "0630-01-01",
+                "zoom": 7.2,
+                "lng": 93,
+                "lat": 40.5
+              },
+              {
+                "atMs": 5498,
+                "eventId": "yumen-630-01",
+                "date": "0630-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 10860,
+                "eventId": "yumen-630-01",
+                "date": "0630-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 16304,
+                "eventId": "yumen-630-01",
+                "date": "0630-01-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第一章 莫贺延碛与高昌",
+        "en": "Chapter 1: The Mohe Desert and Gaochang"
+      },
+      "music": {
+        "src": "audio/music/xz-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "mohe-630-01"
+          ],
+          "atlasTime": "0630-01-10",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "贞观四年初，玄奘偷渡玉门关后进入莫贺延碛。途中他失手打翻水囊，又迷失道路，五天四夜滴水未进，几乎渴死。绝望之中，他默念观音名号，发誓宁可就西而死，岂归东而生。最终，识途老马把他引到野马泉，玄奘得以生还。这段经历，成为西行途中最惊险的生死考验之一。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mohe-630-01",
+                "date": "0630-01-10",
+                "zoom": 6.6,
+                "lng": 93.3,
+                "lat": 41.6
+              },
+              {
+                "atMs": 5420,
+                "eventId": "mohe-630-01",
+                "date": "0630-01-10",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 12678,
+                "eventId": "mohe-630-01",
+                "date": "0630-01-10",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 19542,
+                "eventId": "mohe-630-01",
+                "date": "0630-01-10",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 24784,
+                "eventId": "mohe-630-01",
+                "date": "0630-01-10",
+                "zoom": 6.6
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "yiwu-630-01",
+            "gaochang-630-02"
+          ],
+          "atlasTime": "0630-01-20",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "走出莫贺延碛后，玄奘抵达伊吾，也就是今天的哈密。当地玉佛寺的汉僧听说故乡来人，衣服来不及整理便抱泣相迎。高昌王麴文泰闻讯，立即遣使携马匹前来迎接。他盛情邀请玄奘西行高昌，玄奘由此踏上新的行程。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yiwu-630-01",
+                "date": "0630-01-20",
+                "zoom": 6.2,
+                "lng": 91.3,
+                "lat": 42.9
+              },
+              {
+                "atMs": 5588,
+                "eventId": "yiwu-630-01",
+                "date": "0630-01-20",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 11993,
+                "eventId": "yiwu-630-01",
+                "date": "0630-01-20",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 16953,
+                "eventId": "yiwu-630-01",
+                "date": "0630-01-20",
+                "zoom": 6.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "gaochang-630-02"
+          ],
+          "atlasTime": "0630-02-01",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "玄奘抵达高昌，受到高昌王麴文泰的隆重接待。麴文泰敬重玄奘的学识与志向，与他结为兄弟。高昌王为玄奘提供人马、物资与书信，助他继续西行。在高昌的支持下，玄奘的西行之路获得了重要保障。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "gaochang-630-02",
+                "date": "0630-02-01",
+                "zoom": 7.2,
+                "lng": 89.2,
+                "lat": 42.9
+              },
+              {
+                "atMs": 5344,
+                "eventId": "gaochang-630-02",
+                "date": "0630-02-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 10182,
+                "eventId": "gaochang-630-02",
+                "date": "0630-02-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 15841,
+                "eventId": "gaochang-630-02",
+                "date": "0630-02-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第二章 西域北道与凌山",
+        "en": "Chapter 2: The Northern Route and the Bedel Pass"
+      },
+      "music": {
+        "src": "audio/music/xz-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "yanqi-630-04",
+            "gaochang-630-02",
+            "kucha-630-06",
+            "lingshan-630-08"
+          ],
+          "atlasTime": "0630-04-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "离开高昌后，玄奘经焉耆进入塔里木盆地北道。焉耆是西域古国，地处天山南麓，绿洲与商道在此交汇。继续西行，他来到龟兹，也就是今天的库车一带。玄奘在龟兹停留，观察当地佛教与音乐，随后准备翻越凌山。龟兹佛教兴盛，乐舞名闻西域，给他留下深刻印象。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yanqi-630-04",
+                "date": "0630-04-01",
+                "zoom": 6.6,
+                "lng": 87.8,
+                "lat": 42.4
+              },
+              {
+                "atMs": 5384,
+                "eventId": "yanqi-630-04",
+                "date": "0630-04-01",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 11544,
+                "eventId": "kucha-630-06",
+                "date": "0630-06-01",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 16492,
+                "eventId": "kucha-630-06",
+                "date": "0630-06-01",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 22844,
+                "eventId": "kucha-630-06",
+                "date": "0630-06-01",
+                "zoom": 6.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "lingshan-630-08",
+            "kucha-630-06"
+          ],
+          "atlasTime": "0630-08-01",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "离开龟兹后，玄奘一行向西北行进，翻越凌山。凌山即今天的别迭里山口，山高雪深，道路险峻。翻越天山之后，他们进入中亚草原。高山冰雪与严寒，让这支西行队伍付出了艰苦努力。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lingshan-630-08",
+                "date": "0630-08-01",
+                "zoom": 6.8,
+                "lng": 81.6,
+                "lat": 42.1
+              },
+              {
+                "atMs": 5444,
+                "eventId": "lingshan-630-08",
+                "date": "0630-08-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 11162,
+                "eventId": "lingshan-630-08",
+                "date": "0630-08-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 15064,
+                "eventId": "lingshan-630-08",
+                "date": "0630-08-01",
+                "zoom": 6.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "issyk-kul-630-09",
+            "lingshan-630-08",
+            "suyab-630-10"
+          ],
+          "atlasTime": "0630-09-01",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "翻越凌山后，玄奘抵达大清池，即今天的伊塞克湖。据《大唐西域记》记载，此湖周千四五百里，东西长，南北狭，四面负山。湖面洪涛浩汗，惊波汩㴔，是中亚商道上的重要地标。玄奘沿湖而行，随后继续向西前往碎叶。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "issyk-kul-630-09",
+                "date": "0630-09-01",
+                "zoom": 6.8,
+                "lng": 77.3,
+                "lat": 42.45
+              },
+              {
+                "atMs": 5701,
+                "eventId": "issyk-kul-630-09",
+                "date": "0630-09-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 13380,
+                "eventId": "issyk-kul-630-09",
+                "date": "0630-09-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 19490,
+                "eventId": "issyk-kul-630-09",
+                "date": "0630-09-01",
+                "zoom": 6.8
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第三章 碎叶与河中地区",
+        "en": "Chapter 3: Suyab and Transoxiana"
+      },
+      "music": {
+        "src": "audio/music/xz-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "suyab-630-10"
+          ],
+          "atlasTime": "0630-10-01",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "玄奘抵达碎叶，见到了西突厥统叶护可汗。统叶护可汗接见了这位来自东方的僧人，并准许他继续西行。碎叶是西突厥的重要据点，也是丝绸之路北道上的交通枢纽。获得可汗的支持后，玄奘的西行道路更加顺畅。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "suyab-630-10",
+                "date": "0630-10-01",
+                "zoom": 6.4,
+                "lng": 76,
+                "lat": 42.8
+              },
+              {
+                "atMs": 4772,
+                "eventId": "suyab-630-10",
+                "date": "0630-10-01",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 10978,
+                "eventId": "suyab-630-10",
+                "date": "0630-10-01",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 17104,
+                "eventId": "suyab-630-10",
+                "date": "0630-10-01",
+                "zoom": 6.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "talas-630-11",
+            "suyab-630-10"
+          ],
+          "atlasTime": "0630-11-01",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "自碎叶川西行，玄奘经过千泉、怛罗斯、白水城与赭时。怛罗斯位于今天哈萨克斯坦塔拉兹一带，是西突厥控制下的粟特商道重镇。沿途他记录城邑、物产与突厥可汗的游牧势力。这一线连接草原与河中绿洲，是东西方贸易的重要通道。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "talas-630-11",
+                "date": "0630-11-01",
+                "zoom": 6.3,
+                "lng": 73.5,
+                "lat": 42.4
+              },
+              {
+                "atMs": 6531,
+                "eventId": "talas-630-11",
+                "date": "0630-11-01",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 13757,
+                "eventId": "talas-630-11",
+                "date": "0630-11-01",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 18785,
+                "eventId": "talas-630-11",
+                "date": "0630-11-01",
+                "zoom": 6.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "samarkand-630-12",
+            "iron-gate-631-03"
+          ],
+          "atlasTime": "0630-12-01",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "玄奘来到撒马尔罕，这座粟特重镇给他留下深刻印象。撒马尔罕是河中地区的商业中心，粟特商人的足迹远达东西方。玄奘在此了解中亚佛教与商业，并记录当地城邑与物产。离开撒马尔罕后，他继续向南前往铁门。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "samarkand-630-12",
+                "date": "0630-12-01",
+                "zoom": 7,
+                "lng": 66.96,
+                "lat": 39.65
+              },
+              {
+                "atMs": 5688,
+                "eventId": "samarkand-630-12",
+                "date": "0630-12-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 11730,
+                "eventId": "samarkand-630-12",
+                "date": "0630-12-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 17458,
+                "eventId": "samarkand-630-12",
+                "date": "0630-12-01",
+                "zoom": 7
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s4",
+          "eventIds": [
+            "iron-gate-631-03"
+          ],
+          "atlasTime": "0631-03-01",
+          "audio": "audio/c3s4-yunjian.m4a",
+          "text": {
+            "zh": "贞观五年春，玄奘来到撒马尔罕以南的铁门。铁门是河中通往吐火罗地区的重要关隘，地势险要。穿过铁门，他正式进入吐火罗地区。从此往南，山路与河谷取代了草原，佛教遗迹也逐渐增多。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "iron-gate-631-03",
+                "date": "0631-03-01",
+                "zoom": 7,
+                "lng": 66.9,
+                "lat": 38.15
+              },
+              {
+                "atMs": 4824,
+                "eventId": "iron-gate-631-03",
+                "date": "0631-03-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 10221,
+                "eventId": "iron-gate-631-03",
+                "date": "0631-03-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 14323,
+                "eventId": "iron-gate-631-03",
+                "date": "0631-03-01",
+                "zoom": 7
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第四章 吐火罗与北印度",
+        "en": "Chapter 4: Tokharistan and Northern India"
+      },
+      "music": {
+        "src": "audio/music/xz-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "balkh-631-04",
+            "bamiyan-631-06"
+          ],
+          "atlasTime": "0631-04-15",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "贞观五年，玄奘到访缚喝，即今天的阿富汗巴尔赫。缚喝是吐火罗地区的佛教中心之一，寺院与圣迹众多。他参访当地佛教寺院与圣迹，记录沿途见闻。随后，玄奘来到巴米扬，瞻仰石窟大佛。他记录了当地佛教的盛况与石窟造像的规模。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "balkh-631-04",
+                "date": "0631-04-15",
+                "zoom": 6.6,
+                "lng": 67,
+                "lat": 35.8
+              },
+              {
+                "atMs": 5743,
+                "eventId": "balkh-631-04",
+                "date": "0631-04-15",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 11375,
+                "eventId": "balkh-631-04",
+                "date": "0631-04-15",
+                "toDate": "0631-06-01",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 16106,
+                "eventId": "bamiyan-631-06",
+                "date": "0631-06-01",
+                "zoom": 7,
+                "lng": 67.83,
+                "lat": 34.82
+              },
+              {
+                "atMs": 20769,
+                "eventId": "bamiyan-631-06",
+                "date": "0631-06-01",
+                "zoom": 7
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "kapisa-631-09",
+            "gandhara-631-10"
+          ],
+          "atlasTime": "0631-09-01",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "离开巴米扬后，玄奘东行至迦毕试。迦毕试是古代犍陀罗地区的重要佛教中心，城北有佛顶骨城。继续东南行，他进入健陀罗地区，参访白沙瓦一带的佛教寺院。犍陀罗是佛教艺术与部派佛教的重镇，圣迹遍布各地。玄奘在这里停留参访，记录寺院与圣迹的分布。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kapisa-631-09",
+                "date": "0631-09-01",
+                "zoom": 6.8,
+                "lng": 68.5,
+                "lat": 34.8
+              },
+              {
+                "atMs": 4172,
+                "eventId": "kapisa-631-09",
+                "date": "0631-09-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 10551,
+                "eventId": "gandhara-631-10",
+                "date": "0631-10-01",
+                "zoom": 7.2,
+                "lng": 71.58,
+                "lat": 34.02
+              },
+              {
+                "atMs": 17177,
+                "eventId": "gandhara-631-10",
+                "date": "0631-10-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 23256,
+                "eventId": "gandhara-631-10",
+                "date": "0631-10-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "taxila-631-11",
+            "udyana-631-11"
+          ],
+          "atlasTime": "0631-11-01",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "玄奘来到呾叉始罗，即今天巴基斯坦的塔克西拉。呾叉始罗是古代北印度的佛教中心，寺院与遗址众多。随后他北行至乌仗那，也就是今天的斯瓦特地区。乌仗那山谷幽深，佛教圣迹与传说丰富。在这里，玄奘为接下来的迦湿弥罗求学做好了准备。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taxila-631-11",
+                "date": "0631-11-01",
+                "zoom": 7.4,
+                "lng": 72.6,
+                "lat": 33.9
+              },
+              {
+                "atMs": 5172,
+                "eventId": "taxila-631-11",
+                "date": "0631-11-01",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 11232,
+                "eventId": "udyana-631-11",
+                "date": "0631-11-15",
+                "zoom": 7.4,
+                "lng": 72.36,
+                "lat": 34.77
+              },
+              {
+                "atMs": 16282,
+                "eventId": "udyana-631-11",
+                "date": "0631-11-15",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 20827,
+                "eventId": "udyana-631-11",
+                "date": "0631-11-15",
+                "zoom": 7.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第五章 迦湿弥罗与北印度",
+        "en": "Chapter 5: Kashmir and Northern India"
+      },
+      "music": {
+        "src": "audio/music/xz-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "kashmir-631-12",
+            "kashmir-abhidharma-632-02"
+          ],
+          "atlasTime": "0631-12-01",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "贞观五年冬，玄奘进入迦湿弥罗，即今天的克什米尔。他在此住约两年，从僧称法师学习《俱舍论》《顺正理论》以及因明、声明。迦湿弥罗是说一切有部的重要中心，论藏完备，僧才辈出。玄奘住阇耶因陀罗寺，从年近七十的僧称法师受学。僧称见他慧悟，赞叹说这位支那僧智力宏博，你们都比不上。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kashmir-631-12",
+                "date": "0631-12-01",
+                "zoom": 7,
+                "lng": 74.8,
+                "lat": 34.1
+              },
+              {
+                "atMs": 5824,
+                "eventId": "kashmir-631-12",
+                "date": "0631-12-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 13707,
+                "eventId": "kashmir-631-12",
+                "date": "0631-12-01",
+                "toDate": "0631-12-31",
+                "zoom": 7
+              },
+              {
+                "atMs": 20048,
+                "eventId": "kashmir-abhidharma-632-02",
+                "date": "0632-02-15",
+                "zoom": 7
+              },
+              {
+                "atMs": 25407,
+                "eventId": "kashmir-abhidharma-632-02",
+                "date": "0632-02-15",
+                "zoom": 7
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "kashmir-council-632-07",
+            "kashmir-hetuvidya-632-11",
+            "kashmir-departure-633-02"
+          ],
+          "atlasTime": "0632-07-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "迦湿弥罗也是佛教第四次结集之地。相传迦腻色迦王时，五百阿罗汉在此会集，造《阿毗达磨大毗婆沙论》。玄奘参礼结集伽蓝与窣堵波，后来在长安译出此论二百卷。除《俱舍》《顺正理》外，他还兼学因明与声明，并抄写当地经论。在迦湿弥罗首尾二年，玄奘学成辞行，准备南下进入北印度平原。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kashmir-council-632-07",
+                "date": "0632-07-01",
+                "zoom": 7.3,
+                "lng": 74.8,
+                "lat": 34.1
+              },
+              {
+                "atMs": 3966,
+                "eventId": "kashmir-council-632-07",
+                "date": "0632-07-01",
+                "zoom": 7.3
+              },
+              {
+                "atMs": 10847,
+                "eventId": "kashmir-council-632-07",
+                "date": "0632-07-01",
+                "zoom": 7.3
+              },
+              {
+                "atMs": 17429,
+                "eventId": "kashmir-hetuvidya-632-11",
+                "date": "0632-11-15",
+                "zoom": 7.3
+              },
+              {
+                "atMs": 24392,
+                "eventId": "kashmir-departure-633-02",
+                "date": "0633-02-01",
+                "zoom": 7.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "chinasthana-633-05",
+            "jalandhara-633-07"
+          ],
+          "atlasTime": "0633-05-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "贞观七年五月，玄奘抵达至那仆底，意为汉封。相传迦腻色迦王征服东土后，将汉地质子安置于此，因而得名。当地人深敬东土，玄奘在此从调伏光法师学《对法论》《显宗论》。随后他来到阇烂达罗，从月胄论师学《众事分毗婆沙》，停留约四个月。离开阇烂达罗后，他经秣兔罗、萨他泥湿伐罗转向曲女城。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chinasthana-633-05",
+                "date": "0633-05-01",
+                "zoom": 6.3,
+                "lng": 75,
+                "lat": 31.5
+              },
+              {
+                "atMs": 5547,
+                "eventId": "chinasthana-633-05",
+                "date": "0633-05-01",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 12089,
+                "eventId": "chinasthana-633-05",
+                "date": "0633-05-01",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 18617,
+                "eventId": "jalandhara-633-07",
+                "date": "0633-07-01",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 25758,
+                "eventId": "jalandhara-633-07",
+                "date": "0633-07-01",
+                "zoom": 6.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s4",
+          "eventIds": [
+            "mathura-633-09",
+            "sthaneshvara-633-10",
+            "kanauj-633-11"
+          ],
+          "atlasTime": "0633-09-01",
+          "audio": "audio/c5s4-yunjian.m4a",
+          "text": {
+            "zh": "贞观七年，玄奘到访秣兔罗，参访当地佛教寺院与圣迹。秣兔罗是北印度重要的佛教与商业中心之一。随后他来到萨他泥湿伐罗，参访当地佛教遗址。同年秋，玄奘在曲女城从毗离耶犀那三藏学习约三个月。曲女城求学结束后，他南下前往那烂陀。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "mathura-633-09",
+                "date": "0633-09-01",
+                "zoom": 6.8,
+                "lng": 77.3,
+                "lat": 28.8
+              },
+              {
+                "atMs": 6326,
+                "eventId": "mathura-633-09",
+                "date": "0633-09-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 11094,
+                "eventId": "sthaneshvara-633-10",
+                "date": "0633-10-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 15806,
+                "eventId": "kanauj-633-11",
+                "date": "0633-11-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 21858,
+                "eventId": "kanauj-633-11",
+                "date": "0633-11-01",
+                "zoom": 6.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第六章 那烂陀求学五年",
+        "en": "Chapter 6: Five Years at Nalanda"
+      },
+      "music": {
+        "src": "audio/music/xz-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "nalanda-634-01",
+            "nalanda-silabhadra-634-03"
+          ],
+          "atlasTime": "0634-01-01",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "贞观八年，玄奘入那烂陀寺，礼戒贤论师为师。那烂陀寺是当时印度最高的佛教学府，僧徒数千，每日讲座百余所。入学年份有不同说法，本专题取贞观八年，属研究推定。戒贤时年逾百，已多年不讲，闻玄奘自支那而来，重新开讲《瑜伽师地论》。这次讲经首尾十五月，玄奘自此开始在那烂陀的五年学程。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nalanda-634-01",
+                "date": "0634-01-01",
+                "zoom": 6.8,
+                "lng": 83,
+                "lat": 26.2
+              },
+              {
+                "atMs": 5388,
+                "eventId": "nalanda-634-01",
+                "date": "0634-01-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 12835,
+                "eventId": "nalanda-634-01",
+                "date": "0634-01-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 18769,
+                "eventId": "nalanda-silabhadra-634-03",
+                "date": "0634-03-15",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 26311,
+                "eventId": "nalanda-silabhadra-634-03",
+                "date": "0634-03-15",
+                "zoom": 6.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "nalanda-study-634-02",
+            "nalanda-yogacara-634-11",
+            "nalanda-sastras-635-07",
+            "nalanda-nyayanusara-636-04"
+          ],
+          "atlasTime": "0634-02-01",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "玄奘在那烂陀寺前后求学约五年，师从戒贤论师，研习大乘经论。在那烂陀，玄奘用功最久的是《瑜伽师地论》。此论是瑜伽行派的根本论典，归国后他译出百卷，成为汉传唯识学的骨干。五年之间，他遍学《显扬圣教论》《阿毗达磨杂集论》《集量论》《中论》《百论》。他还兼习因明、声明、医方与术数，通晓三藏，为寺众所推。此外，他随戒贤门下听《顺正理论》，与《瑜伽师地论》互相发明。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nalanda-study-634-02",
+                "date": "0634-02-01",
+                "toDate": "0634-03-03",
+                "zoom": 7.6,
+                "lng": 85.44,
+                "lat": 25.14
+              },
+              {
+                "atMs": 7634,
+                "eventId": "nalanda-yogacara-634-11",
+                "date": "0634-11-15",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 12732,
+                "eventId": "nalanda-yogacara-634-11",
+                "date": "0634-11-15",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 20080,
+                "eventId": "nalanda-sastras-635-07",
+                "date": "0635-07-01",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 27904,
+                "eventId": "nalanda-sastras-635-07",
+                "date": "0635-07-01",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 34721,
+                "eventId": "nalanda-nyayanusara-636-04",
+                "date": "0636-04-01",
+                "zoom": 7.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "nalanda-hui-zong-637-02",
+            "nalanda-debate-637-09"
+          ],
+          "atlasTime": "0637-02-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "那烂陀寺师子光讲《中论》《百论》，斥《瑜伽师地论》为非。玄奘以圣人立教各随所宜的宗旨，造《会宗论》三千颂，会通中观与瑜伽。戒贤与寺众读后称善，《会宗论》成为他在那烂陀的重要著作。又有顺世外道来寺求论，书四十条义悬于寺门，寺僧无人敢应。玄奘请与对论，往复数番，外道辞屈请斩，玄奘只令他归信。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nalanda-hui-zong-637-02",
+                "date": "0637-02-01",
+                "zoom": 7.6,
+                "lng": 85.44,
+                "lat": 25.14
+              },
+              {
+                "atMs": 6422,
+                "eventId": "nalanda-hui-zong-637-02",
+                "date": "0637-02-01",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 14291,
+                "eventId": "nalanda-hui-zong-637-02",
+                "date": "0637-02-01",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 21027,
+                "eventId": "nalanda-debate-637-09",
+                "date": "0637-09-01",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 27682,
+                "eventId": "nalanda-debate-637-09",
+                "date": "0637-09-01",
+                "zoom": 7.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s4",
+          "eventIds": [
+            "nalanda-farewell-638-06"
+          ],
+          "atlasTime": "0638-06-01",
+          "audio": "audio/c6s4-yunjian.m4a",
+          "text": {
+            "zh": "在那烂陀五年，玄奘学成，向戒贤论师辞行。他的目标并不止于寺中求学，还要遍礼五印度佛教圣迹。此后三年，他遍历东、南、西印度，至贞观十六年北归。这段巡礼经历，后来成为《大唐西域记》最重要的素材来源。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nalanda-farewell-638-06",
+                "date": "0638-06-01",
+                "zoom": 7.4,
+                "lng": 85.44,
+                "lat": 25.14
+              },
+              {
+                "atMs": 5562,
+                "eventId": "nalanda-farewell-638-06",
+                "date": "0638-06-01",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 11248,
+                "eventId": "nalanda-farewell-638-06",
+                "date": "0638-06-01",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 17819,
+                "eventId": "nalanda-farewell-638-06",
+                "date": "0638-06-01",
+                "zoom": 7.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第七章 五印度巡礼",
+        "en": "Chapter 7: Pilgrimage Across the Five Indias"
+      },
+      "music": {
+        "src": "audio/music/xz-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "magadha-639-02",
+            "rajgir-639-03"
+          ],
+          "atlasTime": "0639-02-01",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "贞观十三年，玄奘到访摩揭陀，参访菩提伽耶金刚座等佛教圣迹。摩揭陀是佛陀成道与说法的重要地区，圣迹密集。随后他来到王舍城，这里曾是摩揭陀国旧都。玄奘登灵鹫山，访竹林精舍、迦兰陀池与第一次结集的七叶窟。据《大唐西域记》记载，王舍城外郭已坏，无复遗堵，与那烂陀相距不远。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "magadha-639-02",
+                "date": "0639-02-01",
+                "zoom": 7.2,
+                "lng": 85.2,
+                "lat": 24.9
+              },
+              {
+                "atMs": 7079,
+                "eventId": "magadha-639-02",
+                "date": "0639-02-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 12238,
+                "eventId": "rajgir-639-03",
+                "date": "0639-03-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 17017,
+                "eventId": "rajgir-639-03",
+                "date": "0639-03-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 23713,
+                "eventId": "rajgir-639-03",
+                "date": "0639-03-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "varanasi-639-06",
+            "vaishali-639-07",
+            "kushinagar-639-08"
+          ],
+          "atlasTime": "0639-06-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "贞观十三年，玄奘到访波罗奈，参访鹿野苑等佛教圣地。鹿野苑是佛陀初转法轮之地，在当地佛教记忆中地位崇高。随后他到访吠舍离，参访当地佛教圣迹。接着又来到拘尸那迦，参访佛陀涅槃地及周边寺院。这些圣地串联起佛陀一生的重要节点，也构成玄奘巡礼的核心路线。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "varanasi-639-06",
+                "date": "0639-06-01",
+                "zoom": 7,
+                "lng": 83.3,
+                "lat": 25.5
+              },
+              {
+                "atMs": 6283,
+                "eventId": "varanasi-639-06",
+                "date": "0639-06-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 12442,
+                "eventId": "vaishali-639-07",
+                "date": "0639-07-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 16912,
+                "eventId": "kushinagar-639-08",
+                "date": "0639-08-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 22759,
+                "eventId": "kushinagar-639-08",
+                "date": "0639-08-01",
+                "zoom": 7
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "lumbini-639-08",
+            "kapilavastu-639-08",
+            "sravasti-639-09"
+          ],
+          "atlasTime": "0639-08-15",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "同年八月，玄奘到访蓝毗尼，参访佛陀诞生地及周边圣迹。蓝毗尼位于今天尼泊尔境内，是佛教最重要的圣地之一。随后他来到迦毗罗卫，参访佛陀故里及周边圣迹。再向西行，玄奘到访祇园精舍，参访佛陀说法地及周边寺院。他在这些圣地停留、礼拜，并记录各地佛教兴衰的状况。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lumbini-639-08",
+                "date": "0639-08-15",
+                "zoom": 7.4,
+                "lng": 83.1,
+                "lat": 27.3
+              },
+              {
+                "atMs": 6509,
+                "eventId": "lumbini-639-08",
+                "date": "0639-08-15",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 12022,
+                "eventId": "kapilavastu-639-08",
+                "date": "0639-08-20",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 17522,
+                "eventId": "sravasti-639-09",
+                "date": "0639-09-01",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 24509,
+                "eventId": "sravasti-639-09",
+                "date": "0639-09-01",
+                "zoom": 7.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s4",
+          "eventIds": [
+            "ayodhya-639-09",
+            "sankassa-639-10",
+            "kaushambi-639-10",
+            "iranaparvata-640-01"
+          ],
+          "atlasTime": "0639-09-10",
+          "audio": "audio/c7s4-yunjian.m4a",
+          "text": {
+            "zh": "离开舍卫城后，玄奘到访阿逾陀，参访当地佛教寺院与圣迹。随后他来到僧伽施，参访佛陀降天处及周边圣迹。再往南行，他抵达憍赏弥，参访当地佛教遗址。贞观十四年初，玄奘在伊烂拏钵伐多从如来密、师子忍二论师学《毗婆沙》。他在这里停留数月，兼记当地僧俗风习，然后继续东行。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ayodhya-639-09",
+                "date": "0639-09-10",
+                "zoom": 7.2,
+                "lng": 81.6,
+                "lat": 26.9
+              },
+              {
+                "atMs": 6509,
+                "eventId": "sankassa-639-10",
+                "date": "0639-10-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 12145,
+                "eventId": "kaushambi-639-10",
+                "date": "0639-10-10",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 17290,
+                "eventId": "iranaparvata-640-01",
+                "date": "0640-01-15",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 24986,
+                "eventId": "iranaparvata-640-01",
+                "date": "0640-01-15",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s5",
+          "eventIds": [
+            "tamralipti-640-05",
+            "kalinga-640-08",
+            "dhanyakataka-640-12"
+          ],
+          "atlasTime": "0640-05-01",
+          "audio": "audio/c7s5-yunjian.m4a",
+          "text": {
+            "zh": "贞观十四年五月，玄奘来到东印度出海口耽摩栗底。这里商舶云集，与南海、僧伽罗通航，玄奘在此听闻海上诸国与佛牙故事。他仍决意陆行，沿东海岸南下至羯陵伽，再折向内陆。贞观十四年十二月，玄奘抵达驮那羯磔迦，从苏部底、苏利婆二僧学大乘论。这里是案达罗国故地，城南有阿摩罗伐底大塔，大乘与部派并盛。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tamralipti-640-05",
+                "date": "0640-05-01",
+                "zoom": 5.6,
+                "lng": 84.5,
+                "lat": 20
+              },
+              {
+                "atMs": 5527,
+                "eventId": "tamralipti-640-05",
+                "date": "0640-05-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 13388,
+                "eventId": "kalinga-640-08",
+                "date": "0640-08-15",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 19461,
+                "eventId": "dhanyakataka-640-12",
+                "date": "0640-12-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 27322,
+                "eventId": "dhanyakataka-640-12",
+                "date": "0640-12-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s6",
+          "eventIds": [
+            "kanci-641-03",
+            "malakuta-641-06",
+            "maharastra-641-10",
+            "valabhi-642-01"
+          ],
+          "atlasTime": "0641-03-01",
+          "audio": "audio/c7s6-yunjian.m4a",
+          "text": {
+            "zh": "贞观十五年，玄奘抵达南印度建志城。建志城是达罗毗荼国都，护法论师出生地，僧伽学术甚盛。随后他来到秣罗矩吒，听闻僧伽罗国有佛牙、供养无缺，但因路远海险未往。自南印度北上，他经摩诃剌佗、跋禄羯呫婆诸国走向西海岸。贞观十六年，玄奘抵达西印度大港伐腊毗，记录僧徒、伽蓝与商舶往来。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kanci-641-03",
+                "date": "0641-03-01",
+                "zoom": 4.2,
+                "lng": 76,
+                "lat": 16
+              },
+              {
+                "atMs": 4575,
+                "eventId": "kanci-641-03",
+                "date": "0641-03-01",
+                "zoom": 4.2
+              },
+              {
+                "atMs": 10470,
+                "eventId": "malakuta-641-06",
+                "date": "0641-06-01",
+                "zoom": 4.2
+              },
+              {
+                "atMs": 18654,
+                "eventId": "maharastra-641-10",
+                "date": "0641-10-01",
+                "zoom": 4.2
+              },
+              {
+                "atMs": 25107,
+                "eventId": "valabhi-642-01",
+                "date": "0642-01-15",
+                "zoom": 4.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s7",
+          "eventIds": [
+            "nalanda-return-642-04",
+            "nalanda-treatises-642-06"
+          ],
+          "atlasTime": "0642-04-15",
+          "audio": "audio/c7s7-yunjian.m4a",
+          "text": {
+            "zh": "贞观十六年，玄奘自伐腊毗东行，经摩腊婆、邬阇衍那、掷枳陀诸国，还归那烂陀寺。五印度巡礼前后约三年，行程数千里，所历百余国。这些见闻后来多载入《大唐西域记》，成为研究中世纪南亚的重要资料。回到那烂陀后，玄奘著《制恶见论》一千六百颂，驳般若毱多的《破大乘论》。他又设十八日无遮论场，声名远播，戒日王读其论后遣使迎请。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nalanda-return-642-04",
+                "date": "0642-04-15",
+                "zoom": 6.2,
+                "lng": 81,
+                "lat": 23
+              },
+              {
+                "atMs": 9352,
+                "eventId": "nalanda-return-642-04",
+                "date": "0642-04-15",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 15451,
+                "eventId": "nalanda-return-642-04",
+                "date": "0642-04-15",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 22203,
+                "eventId": "nalanda-treatises-642-06",
+                "date": "0642-06-01",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 29949,
+                "eventId": "nalanda-treatises-642-06",
+                "date": "0642-06-01",
+                "zoom": 6.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第八章 曲女城大会与启程归国",
+        "en": "Chapter 8: The Kannauj Assembly and the Journey Home"
+      },
+      "music": {
+        "src": "audio/music/xz-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "kamarupa-643-01"
+          ],
+          "atlasTime": "0643-01-15",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "贞观十七年，玄奘东行至迦摩缕波，即今天的阿萨姆一带。迦摩缕波是东印度大国，国王鸠摩罗遣使迎请玄奘。玄奘初辞，使者以毁那烂陀相胁，他遂东行至其国，为王授戒。戒日王闻讯大怒，鸠摩罗王亲自送玄奘西行，二王相会于恒河之滨。随后他们同赴曲女城大会。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kamarupa-643-01",
+                "date": "0643-01-15",
+                "zoom": 6.6,
+                "lng": 89,
+                "lat": 26
+              },
+              {
+                "atMs": 6580,
+                "eventId": "kamarupa-643-01",
+                "date": "0643-01-15",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 12177,
+                "eventId": "kamarupa-643-01",
+                "date": "0643-01-15",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 19439,
+                "eventId": "kamarupa-643-01",
+                "date": "0643-01-15",
+                "zoom": 6.6
+              },
+              {
+                "atMs": 27179,
+                "eventId": "kamarupa-643-01",
+                "date": "0643-01-15",
+                "zoom": 6.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "kanauj-assembly-643-02"
+          ],
+          "atlasTime": "0643-02-01",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "贞观十七年二月，戒日王为玄奘在曲女城设大法会。十八国国王、三千余僧、二千外道列席，规模空前。玄奘为论主，立真唯识量，声明若有一字可破便斩首相谢。十八日无人发论，大乘众尊之为大乘天，小乘众尊之为解脱天。大会年份有不同说法，本专题取贞观十七年，属研究推定。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kanauj-assembly-643-02",
+                "date": "0643-02-01",
+                "zoom": 7.2,
+                "lng": 79.9,
+                "lat": 27
+              },
+              {
+                "atMs": 5448,
+                "eventId": "kanauj-assembly-643-02",
+                "date": "0643-02-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 11538,
+                "eventId": "kanauj-assembly-643-02",
+                "date": "0643-02-01",
+                "toDate": "0643-02-18",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 18283,
+                "eventId": "kanauj-assembly-643-02",
+                "date": "0643-02-18",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 25260,
+                "eventId": "kanauj-assembly-643-02",
+                "date": "0643-02-18",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "prayaga-643-03",
+            "return-643-05"
+          ],
+          "atlasTime": "0643-03-01",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "曲女城大会后，戒日王移驾钵罗耶伽，举行五年一度的无遮大会。大会历时七十五日，道俗五十余万人赴会，王与群臣倾库施僧。会毕，玄奘再三请归，戒日王与鸠摩罗王挽留不成。贞观十七年夏，玄奘辞别戒日王，携六百五十七部梵本佛经与佛像启程归国。戒日王遣使护送，玄奘北行经憍赏弥、呾叉始罗，渡信度河，越兴都库什山。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "prayaga-643-03",
+                "date": "0643-03-01",
+                "zoom": 7.2,
+                "lng": 81,
+                "lat": 26
+              },
+              {
+                "atMs": 6856,
+                "eventId": "prayaga-643-03",
+                "date": "0643-03-01",
+                "toDate": "0643-03-31",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 13631,
+                "eventId": "prayaga-643-03",
+                "date": "0643-05-15",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 19370,
+                "eventId": "return-643-05",
+                "date": "0643-05-20",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 27658,
+                "eventId": "return-643-05",
+                "date": "0643-05-20",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s4",
+          "eventIds": [
+            "sindhu-643-08",
+            "kapisa-copy-643-09",
+            "kunduz-643-12",
+            "gaochang-630-02"
+          ],
+          "atlasTime": "0643-08-01",
+          "audio": "audio/c8s4-yunjian.m4a",
+          "text": {
+            "zh": "贞观十七年八月，玄奘归途经呾叉始罗，渡信度河时遇风浪。船身倾覆，五十夹经本与从印度携来的花种尽数落水。他在迦毕试停留五十余日，遣人往乌仗那抄补所失经本。北越兴都库什山后，玄奘抵达活国，即今天的阿富汗昆都士。在这里他得知高昌王麴文泰已于贞观十四年去世、高昌已为唐所灭，遂改走天山南道归国。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sindhu-643-08",
+                "date": "0643-08-01",
+                "zoom": 6.8,
+                "lng": 72.3,
+                "lat": 33.8
+              },
+              {
+                "atMs": 6291,
+                "eventId": "sindhu-643-08",
+                "date": "0643-08-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 12078,
+                "eventId": "kapisa-copy-643-09",
+                "date": "0643-09-20",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 17974,
+                "eventId": "kunduz-643-12",
+                "date": "0643-12-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 24155,
+                "eventId": "kunduz-643-12",
+                "date": "0643-12-01",
+                "zoom": 4.4,
+                "lng": 79,
+                "lat": 36
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第九章 葱岭归途与长安",
+        "en": "Chapter 9: Across the Pamirs to Chang’an"
+      },
+      "music": {
+        "src": "audio/music/xz-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "pamir-644-01",
+            "kunduz-643-12",
+            "tashkurgan-644-01"
+          ],
+          "atlasTime": "0644-01-05",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "贞观十八年初，玄奘自活国东行，翻越葱岭，进入波谜罗川。据《大唐西域记》记载，此川东西千余里，南北百余里，狭隘之处不逾十里。川中有大龙池，东西三百余里，南北五十余里，据大葱岭内，其地最高。一路积雪弥漫，途路难涉，玄奘一行艰难东行。随后他抵达朅盘陀，即今天新疆塔什库尔干。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "pamir-644-01",
+                "date": "0644-01-05",
+                "zoom": 6.8,
+                "lng": 72,
+                "lat": 37.4
+              },
+              {
+                "atMs": 6880,
+                "eventId": "pamir-644-01",
+                "date": "0644-01-05",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 14647,
+                "eventId": "pamir-644-01",
+                "date": "0644-01-05",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 22195,
+                "eventId": "pamir-644-01",
+                "date": "0644-01-05",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 27604,
+                "eventId": "tashkurgan-644-01",
+                "date": "0644-01-15",
+                "zoom": 6.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "kashgar-644-02",
+            "chakuka-644-02",
+            "khotan-644-03"
+          ],
+          "atlasTime": "0644-02-15",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "出葱岭后，玄奘抵达佉沙，即今天的喀什。据《大唐西域记》记载，此地人性犷暴，俗多诡诈，不甚崇信佛法。此后他沿塔里木盆地南缘，经斫句迦东行至于阗。贞观十八年春，玄奘抵达于阗，因前路须待朝廷准许，在此停留数月。他上表报告携经归国，并应于阗王请求讲《瑜伽师地论》。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "kashgar-644-02",
+                "date": "0644-02-15",
+                "zoom": 6,
+                "lng": 76.8,
+                "lat": 38.5
+              },
+              {
+                "atMs": 4602,
+                "eventId": "kashgar-644-02",
+                "date": "0644-02-15",
+                "zoom": 6
+              },
+              {
+                "atMs": 11703,
+                "eventId": "chakuka-644-02",
+                "date": "0644-02-25",
+                "zoom": 6
+              },
+              {
+                "atMs": 17671,
+                "eventId": "khotan-644-03",
+                "date": "0644-03-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 25482,
+                "eventId": "khotan-644-03",
+                "date": "0644-03-01",
+                "toDate": "0644-03-31",
+                "zoom": 6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s3",
+          "eventIds": [
+            "edict-644-06",
+            "niya-644-07",
+            "dunhuang-644-10"
+          ],
+          "atlasTime": "0644-06-15",
+          "audio": "audio/c9s3-yunjian.m4a",
+          "text": {
+            "zh": "贞观十八年六月，唐太宗答敕玄奘，欢喜无量，令其速来相见。太宗并令于阗等道诸国护送，沿途供给人力鞍乘。玄奘遂整装东行，经媲摩抵尼壤，即今天的新疆民丰一带。据《西域记》记载，尼壤城周三四里，在大泽中，泽地湿热难行。贞观十八年秋，他沿塔里木盆地南缘经若羌抵达沙州，即今天的敦煌。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "edict-644-06",
+                "date": "0644-06-15",
+                "zoom": 6.4,
+                "lng": 79.92,
+                "lat": 37.11
+              },
+              {
+                "atMs": 6806,
+                "eventId": "edict-644-06",
+                "date": "0644-06-15",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 12320,
+                "eventId": "niya-644-07",
+                "date": "0644-07-01",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 18828,
+                "eventId": "niya-644-07",
+                "date": "0644-07-01",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 25444,
+                "eventId": "dunhuang-644-10",
+                "date": "0644-10-01",
+                "zoom": 6.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s4",
+          "eventIds": [
+            "hexi-644-12",
+            "dunhuang-644-10",
+            "guazhou-629-12",
+            "lanzhou-629-10",
+            "qinzhou-629-09",
+            "changan-645-01"
+          ],
+          "atlasTime": "0644-12-01",
+          "audio": "audio/c9s4-yunjian.m4a",
+          "text": {
+            "zh": "贞观十八年冬，玄奘自沙州东行，经瓜州、肃州、甘州、凉州、兰州、秦州。沿途州县承太宗敕令，供给人力鞍乘。贞观十九年正月二十四日，玄奘回到长安，受到盛大欢迎。阔别十七年后，他携六百五十七部梵本佛经归来，随后主持译经。他的西行见闻后来汇成《大唐西域记》，成为丝绸之路与中亚、南亚历史地理的珍贵文献。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hexi-644-12",
+                "date": "0644-12-01",
+                "zoom": 5,
+                "lng": 102,
+                "lat": 37
+              },
+              {
+                "atMs": 9144,
+                "eventId": "hexi-644-12",
+                "date": "0644-12-01",
+                "zoom": 5
+              },
+              {
+                "atMs": 13402,
+                "eventId": "changan-645-01",
+                "date": "0645-01-24",
+                "zoom": 5
+              },
+              {
+                "atMs": 19872,
+                "eventId": "changan-645-01",
+                "date": "0645-01-24",
+                "zoom": 5
+              },
+              {
+                "atMs": 26164,
+                "eventId": "changan-645-01",
+                "date": "0645-01-24",
+                "zoom": 5
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}
