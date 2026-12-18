@@ -146,7 +146,12 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     let cancelled = false;
     setLoading(true);
     setError(null);
-    fetchDataJson<unknown>(appendDataVersion(`${atlasId}/stories/${atlasId}.json`, versionQuery))
+    fetchDataJson<unknown>(
+      appendDataVersion(
+        dataset?.manifest.story ?? `${atlasId}/stories/${atlasId}.json`,
+        versionQuery,
+      ),
+    )
       .then((raw) => {
         if (cancelled) return;
         setStory(storyFileSchema.parse(raw));
@@ -161,7 +166,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     return () => {
       cancelled = true;
     };
-  }, [atlasId, versionQuery]);
+  }, [atlasId, dataset?.manifest.story, versionQuery]);
 
   const flat = useMemo<FlatStorySegment[]>(
     () => (story ? flattenStory(story) : []),

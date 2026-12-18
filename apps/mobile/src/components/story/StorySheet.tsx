@@ -318,7 +318,12 @@ export function StorySheet({
     let cancelled = false;
     setLoading(true);
     setError(null);
-    fetchDataJson<unknown>(appendDataVersion(`${atlasId}/stories/${atlasId}.json`, versionQuery))
+    fetchDataJson<unknown>(
+      appendDataVersion(
+        dataset?.manifest.story ?? `${atlasId}/stories/${atlasId}.json`,
+        versionQuery,
+      ),
+    )
       .then((raw) => {
         if (cancelled) return;
         setStory(storyFileSchema.parse(raw));
@@ -333,7 +338,7 @@ export function StorySheet({
     return () => {
       cancelled = true;
     };
-  }, [atlasId, versionQuery]);
+  }, [atlasId, dataset?.manifest.story, versionQuery]);
 
   // 故事加载后一次性取回全部时间戳：校准全片时长，也避免切段时字幕空窗。
   useEffect(() => {
