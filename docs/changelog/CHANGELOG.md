@@ -1,3 +1,21 @@
+## 2026-12-19 · 明清语音讲解上线（15 章 / 58 段）
+
+### Added
+- 新增 `data/atlases/ming-qing/stories/ming-qing.json`：15 章 / 58 段 / 286 句 / 7962 字 / 约 32.5 分钟，覆盖 `events.json` 全部 154 条既有事件（1368 明建立至 1912 清帝退位）。
+- 分章源文件 `scripts/story-src/ming-qing-ch0-1.mjs`、`ming-qing-ch2-3.mjs`、`ming-qing-ch4-5.mjs`、`ming-qing-ch6-7.mjs`、`ming-qing-ch8-9.mjs`、`ming-qing-ch10-11.mjs`、`ming-qing-ch12-13.mjs`、`ming-qing-ch14.mjs`；生成器 `scripts/build-ming-qing-story.mjs`，按句自动求命中事件包围盒写入安全区镜头。
+- 58 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；`c0s1` 实测 −19.3 LUFS / −1.0 dBTP，`c6s2` −19.2 / −0.9，`c11s1` −19.2 / −1.0，`c14s2` −19.2 / −1.0）；15 章原创配乐 `mq-00..14.m4a`（`score.py`，AAC 64kbps 立体声，D/C/E/G 小调轮换，均比对应章旁白多 2.0 秒）。
+- 7 段免费试听（12.1%）：`c0s1`、`c1s1`、`c2s2`、`c3s2`、`c6s2`、`c11s1`、`c14s2`；`manifest.story` 登记 `stories/ming-qing.json`，`updatedAt` 2026-12-19；沿用 `access: members` + `requiredFeature: voice`。
+- 数据保持只读：154 条事件、143 段路线、99 个疆域面与两个 allowlist（`route-endpoints.allow.json` 2 条、`land-legs.allow.json` 1 条）均未增删或改写。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（13 个专题 / 2895 事件 / 1720 路线段；11 个故事 / 597 段）；`pnpm check:story --atlas ming-qing --strict`：段 58 / 句 286 / 时长 1951.6s，J1 未绑定 0 / 本段无命中 0（无地名叙述句 119）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；`check:land --atlas ming-qing` 11 条航线 0 段穿越陆地（1 处已登记例外：丹东—黄海，沿用既有 allowlist）。
+- 录音前模拟审计订正 3 处未绑定地名：`c10s2`「伊犁」→「除沙俄占据的一隅外」、`c10s3`「马尾」→「在福州袭击福建水师」、`c14s1`「武昌」→「为后来的革命起义创造了条件」；首次录音 58 段一次成功。首轮 `validate:data` 发现 `c11s4` 句首书名号被 Edge TTS 边界丢失导致 timing 文本少 `《`，将第 3 句改为「这份条约震动朝野……」并同批重录 `c11s4`、重建 timing 与 cues、重建 `mq-11.m4a`（131.6s）。58 份 timing 与文本逐字一致。
+- `pnpm build:search-index`：`dataVersion` `2026-12-19-b468cd56a4c5`；纯数据/脚本/文档提交，版本保持 `1.0.368`。
+
+### Docs
+- `docs/research/2026-12-19-明清语音讲解核对与审听.md`、`docs/conversations/2026-12-19-明清语音讲解制作.md`；更新 `ATTRIBUTION.md`、分期计划执行状态、对话记录。
+
 ## 2026-12-18 · 宋元语音讲解上线（12 章 / 42 段）
 
 ### Added

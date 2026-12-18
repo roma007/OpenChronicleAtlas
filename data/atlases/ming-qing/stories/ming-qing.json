@@ -1,0 +1,3611 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ming-qing-story",
+  "atlasId": "ming-qing",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "明清：帝国的盛衰与近代转型",
+    "en": "Ming–Qing: Imperial Zenith and Modern Transformation"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "第一章 明初建国与靖难迁都（1368—1421）",
+        "en": "Chapter 1: Founding of the Ming, the Jingnan War and the Move to Beijing (1368–1421)"
+      },
+      "music": {
+        "src": "audio/music/mq-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "ming-founded-1368"
+          ],
+          "atlasTime": "1368-01-01",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一三六八年正月，朱元璋在应天称帝，国号大明，年号洪武。应天就是今天的南京，朱元璋以此为都城，随后命明军北伐。北伐推翻元朝统治，明朝接过了中原天下，但新朝权力如何稳固仍是难题。这个由朱元璋一手建立的王朝，此后延续了二百七十六年。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ming-founded-1368",
+                "date": "1368-01-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 6960,
+                "eventId": "ming-founded-1368",
+                "date": "1368-01-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 13348,
+                "eventId": "ming-founded-1368",
+                "date": "1368-01-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 21153,
+                "eventId": "ming-founded-1368",
+                "date": "1368-01-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "jingnan-1402"
+          ],
+          "atlasTime": "1402-07-01",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "洪武三十一年，皇太孙朱允炆即位，改元建文，随后推行削藩。燕王朱棣以靖难为名，于公元一三九九年起兵，与朝廷军队相持数年。公元一四零二年七月，燕军攻入南京，建文帝下落不明。朱棣即皇帝位，是为明成祖，明朝的皇位转入燕王一系。靖难之役改写了明初政局，也为后来的迁都埋下伏笔。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jingnan-1402",
+                "date": "1402-07-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 6753,
+                "eventId": "jingnan-1402",
+                "date": "1402-07-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 14351,
+                "eventId": "jingnan-1402",
+                "date": "1402-07-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 20614,
+                "eventId": "jingnan-1402",
+                "date": "1402-07-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 26809,
+                "eventId": "jingnan-1402",
+                "date": "1402-07-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "capital-beijing-1421"
+          ],
+          "atlasTime": "1421-01-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "永乐年间，明成祖在经营北方与迁都之间作出抉择，把都城北移。公元一四二一年，明成祖正式迁都北京，南京改为留都。北京由此成为明朝的政治中心，南北两京的制度延续下来。迁都加强了北方防务，但北方边患并未因此消失。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "capital-beijing-1421",
+                "date": "1421-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 7034,
+                "eventId": "capital-beijing-1421",
+                "date": "1421-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 13154,
+                "eventId": "capital-beijing-1421",
+                "date": "1421-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 18974,
+                "eventId": "capital-beijing-1421",
+                "date": "1421-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第二章 土木堡之变到张居正改革（1449—1572）",
+        "en": "Chapter 2: From the Tumu Crisis to Zhang Juzheng’s Reforms (1449–1572)"
+      },
+      "music": {
+        "src": "audio/music/mq-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "tumu-1449"
+          ],
+          "atlasTime": "1449-08-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一四四九年，明英宗在宦官王振怂恿下亲率大军，北征瓦剌。大军行至怀来附近的土木堡，被瓦剌也先军击败，明英宗被俘。土木堡之变使明朝精锐损失惨重，朝廷被迫转入守势。此后明朝调整北方防务，但北部边境的压力长期存在。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tumu-1449",
+                "date": "1449-08-01",
+                "zoom": 6.2,
+                "lng": 112.277,
+                "lat": 39.664
+              },
+              {
+                "atMs": 7299,
+                "eventId": "tumu-1449",
+                "date": "1449-08-01",
+                "zoom": 6.2,
+                "lng": 112.277,
+                "lat": 39.664
+              },
+              {
+                "atMs": 13971,
+                "eventId": "tumu-1449",
+                "date": "1449-08-01",
+                "zoom": 6.2,
+                "lng": 112.277,
+                "lat": 39.664
+              },
+              {
+                "atMs": 20192,
+                "eventId": "tumu-1449",
+                "date": "1449-08-01",
+                "zoom": 6.2,
+                "lng": 112.277,
+                "lat": 39.664
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "wang-yangming-1519"
+          ],
+          "atlasTime": "1519-07-26",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "正德十四年，即公元一五一九年，宁王朱宸濠在南昌起兵反明。王阳明调集兵力，统筹各路军队，与叛军展开周旋。前后不过三十余日，宁王之乱被平定，朱宸濠被俘。这场速胜显示明中期仍有一定应变能力，但朝政与边防的积弊并未消除。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wang-yangming-1519",
+                "date": "1519-07-26",
+                "zoom": 6.2,
+                "lng": 112.667,
+                "lat": 27.833
+              },
+              {
+                "atMs": 7295,
+                "eventId": "wang-yangming-1519",
+                "date": "1519-07-26",
+                "zoom": 6.2,
+                "lng": 112.667,
+                "lat": 27.833
+              },
+              {
+                "atMs": 13170,
+                "eventId": "wang-yangming-1519",
+                "date": "1519-07-26",
+                "zoom": 6.2,
+                "lng": 112.667,
+                "lat": 27.833
+              },
+              {
+                "atMs": 18922,
+                "eventId": "wang-yangming-1519",
+                "date": "1519-07-26",
+                "zoom": 6.2,
+                "lng": 112.667,
+                "lat": 27.833
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "gengxu-1550"
+          ],
+          "atlasTime": "1550-08-01",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一五五零年八月，蒙古俺答汗率军南下，逼近北京。明廷京师戒严，史称庚戌之变，北部防务的虚弱暴露无遗。北边压力未解，东南沿海的倭患又起，明朝面临两线困扰。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "gengxu-1550",
+                "date": "1550-08-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 6012,
+                "eventId": "gengxu-1550",
+                "date": "1550-08-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 12462,
+                "eventId": "gengxu-1550",
+                "date": "1550-08-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "taizhou-1561",
+            "hengyu-1562"
+          ],
+          "atlasTime": "1561-05-01",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一五六一年，戚继光率戚家军在台州迎击倭寇。戚家军连战连捷，九战九胜，重创来犯倭寇，声名大振。台州大捷成为东南抗倭的重要转折，倭寇气焰受到沉重打击。次年，戚继光又挥师福建，直逼宁德沿海的倭寇据点。公元一五六二年，戚继光攻破横屿倭巢，收复被倭寇盘踞的岛屿。横屿之战为此后平定福建倭患奠定了基础。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taizhou-1561",
+                "date": "1561-05-01",
+                "zoom": 6.2,
+                "lng": 118.197,
+                "lat": 27.812
+              },
+              {
+                "atMs": 5559,
+                "eventId": "taizhou-1561",
+                "date": "1561-05-01",
+                "zoom": 6.2,
+                "lng": 118.197,
+                "lat": 27.812
+              },
+              {
+                "atMs": 11827,
+                "eventId": "taizhou-1561",
+                "date": "1561-05-01",
+                "zoom": 6.2,
+                "lng": 118.197,
+                "lat": 27.812
+              },
+              {
+                "atMs": 18313,
+                "eventId": "hengyu-1562",
+                "date": "1562-08-01",
+                "zoom": 6.2,
+                "lng": 116.307,
+                "lat": 25.797
+              },
+              {
+                "atMs": 24213,
+                "eventId": "hengyu-1562",
+                "date": "1562-08-01",
+                "zoom": 6.2,
+                "lng": 116.307,
+                "lat": 25.797
+              },
+              {
+                "atMs": 31040,
+                "eventId": "hengyu-1562",
+                "date": "1562-08-01",
+                "zoom": 6.2,
+                "lng": 116.307,
+                "lat": 25.797
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s5",
+          "eventIds": [
+            "longqing-1571",
+            "zhang-juzheng-1572"
+          ],
+          "atlasTime": "1571-01-01",
+          "audio": "audio/c1s5-yunjian.m4a",
+          "text": {
+            "zh": "公元一五七一年，明廷与蒙古俺答汗达成和议，史称隆庆和议。明廷封俺答为顺义王，并在大同、宣府等地开放互市。隆庆和议缓和了明朝北疆的紧张局势，边境贸易随之恢复。公元一五七二年，张居正任首辅，在北京推行考成法与一条鞭法等改革。考成法整顿吏治，一条鞭法厘清赋役，万历初年出现中兴局面。隆庆和议稳定北边，张居正改革整顿内政，明中期一度重现起色。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "longqing-1571",
+                "date": "1571-01-01",
+                "zoom": 6.2,
+                "lng": 108.527,
+                "lat": 40.109
+              },
+              {
+                "atMs": 6602,
+                "eventId": "longqing-1571",
+                "date": "1571-01-01",
+                "zoom": 6.2,
+                "lng": 108.527,
+                "lat": 40.109
+              },
+              {
+                "atMs": 12809,
+                "eventId": "longqing-1571",
+                "date": "1571-01-01",
+                "zoom": 6.2,
+                "lng": 108.527,
+                "lat": 40.109
+              },
+              {
+                "atMs": 19234,
+                "eventId": "zhang-juzheng-1572",
+                "date": "1572-06-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 27061,
+                "eventId": "zhang-juzheng-1572",
+                "date": "1572-06-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 33976,
+                "eventId": "zhang-juzheng-1572",
+                "date": "1572-06-01",
+                "zoom": 6.2,
+                "lng": 110.852,
+                "lat": 39.634
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第三章 万历三大征与东林讲学（1592—1604）",
+        "en": "Chapter 3: The Three Great Campaigns and the Donglin Academy (1592–1604)"
+      },
+      "music": {
+        "src": "audio/music/mq-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "ningxia-1592",
+            "imjin-war-1592"
+          ],
+          "atlasTime": "1592-03-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "万历二十年，即公元一五九二年，宁夏发生叛乱，史称宁夏之役。明军围攻银川，最终平定叛乱，这是万历三大征的第一役。同年，日本丰臣秀吉出兵入侵朝鲜，战争在釜山一带爆发。朝鲜向明朝求援，明廷派军入朝作战，万历朝鲜战争由此展开。这场战争持续多年，成为明朝财政与军事的重大负担。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ningxia-1592",
+                "date": "1592-03-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 7280,
+                "eventId": "ningxia-1592",
+                "date": "1592-03-01",
+                "zoom": 6.2,
+                "lng": 103.007,
+                "lat": 37.734
+              },
+              {
+                "atMs": 13225,
+                "eventId": "imjin-war-1592",
+                "date": "1592-05-23",
+                "zoom": 6.2,
+                "lng": 125.817,
+                "lat": 34.31
+              },
+              {
+                "atMs": 19988,
+                "eventId": "imjin-war-1592",
+                "date": "1592-05-23",
+                "zoom": 6.2,
+                "lng": 125.817,
+                "lat": 34.31
+              },
+              {
+                "atMs": 27065,
+                "eventId": "imjin-war-1592",
+                "date": "1592-05-23",
+                "zoom": 6.2,
+                "lng": 125.817,
+                "lat": 34.31
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "pyongyang-1593",
+            "seoul-1593"
+          ],
+          "atlasTime": "1593-02-08",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一五九三年，李如松率明军进攻平壤，与日军展开激战。明军收复平壤，击败日军，扭转了朝鲜战场的局势。同年，日军因粮尽与议和撤出汉城，明军与朝鲜军进驻，收复汉城。此后双方在和谈与战事之间反复，战争并未就此结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "pyongyang-1593",
+                "date": "1593-02-08",
+                "zoom": 6.2,
+                "lng": 122.527,
+                "lat": 38.28
+              },
+              {
+                "atMs": 6323,
+                "eventId": "pyongyang-1593",
+                "date": "1593-02-08",
+                "zoom": 6.2,
+                "lng": 123.142,
+                "lat": 37.542
+              },
+              {
+                "atMs": 12030,
+                "eventId": "seoul-1593",
+                "date": "1593-05-01",
+                "zoom": 6.2,
+                "lng": 123.142,
+                "lat": 37.542
+              },
+              {
+                "atMs": 19773,
+                "eventId": "seoul-1593",
+                "date": "1593-05-01",
+                "zoom": 6.2,
+                "lng": 123.757,
+                "lat": 36.804
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "noryang-1598"
+          ],
+          "atlasTime": "1598-11-19",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "万历二十六年，即公元一五九八年，战争进入最后阶段。中朝联军在露梁海域截击撤退的日军，重创日本水师。明将邓子龙与朝鲜将领李舜臣在战斗中阵亡。露梁海战后，万历朝鲜战争随之结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "noryang-1598",
+                "date": "1598-11-19",
+                "zoom": 6.2,
+                "lng": 124.777,
+                "lat": 34.108
+              },
+              {
+                "atMs": 6078,
+                "eventId": "noryang-1598",
+                "date": "1598-11-19",
+                "zoom": 6.2,
+                "lng": 124.777,
+                "lat": 34.108
+              },
+              {
+                "atMs": 12224,
+                "eventId": "noryang-1598",
+                "date": "1598-11-19",
+                "zoom": 6.2,
+                "lng": 124.777,
+                "lat": 34.108
+              },
+              {
+                "atMs": 17580,
+                "eventId": "noryang-1598",
+                "date": "1598-11-19",
+                "zoom": 6.2,
+                "lng": 124.777,
+                "lat": 34.108
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "bozhou-1600",
+            "donglin-1604"
+          ],
+          "atlasTime": "1600-06-01",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一六零零年，播州杨应龙据险反明，明军进击遵义一带，攻破海龙屯。播州之役是万历三大征的最后一役，明朝虽胜，国力消耗不小。战争与财政压力之下，朝野士人议论时政，书院讲学随之兴盛。公元一六零四年，顾宪成等人在无锡重建东林书院。他们讲学议政，逐渐形成东林党，成为晚明政治的重要力量。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "bozhou-1600",
+                "date": "1600-06-01",
+                "zoom": 6.2,
+                "lng": 103.707,
+                "lat": 26.875
+              },
+              {
+                "atMs": 8147,
+                "eventId": "bozhou-1600",
+                "date": "1600-06-01",
+                "zoom": 6.2,
+                "lng": 103.707,
+                "lat": 26.875
+              },
+              {
+                "atMs": 14563,
+                "eventId": "donglin-1604",
+                "date": "1604-01-01",
+                "zoom": 6.2,
+                "lng": 117.077,
+                "lat": 30.747
+              },
+              {
+                "atMs": 21212,
+                "eventId": "donglin-1604",
+                "date": "1604-01-01",
+                "zoom": 6.2,
+                "lng": 117.077,
+                "lat": 30.747
+              },
+              {
+                "atMs": 26770,
+                "eventId": "donglin-1604",
+                "date": "1604-01-01",
+                "zoom": 6.2,
+                "lng": 117.077,
+                "lat": 30.747
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第四章 后金崛起与甲申之变（1616—1644）",
+        "en": "Chapter 4: The Rise of the Later Jin and the Jiashen Catastrophe (1616–1644)"
+      },
+      "music": {
+        "src": "audio/music/mq-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "houjin-1616"
+          ],
+          "atlasTime": "1616-01-01",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "万历四十四年，即公元一六一六年，建州女真首领努尔哈赤在赫图阿拉建立后金。他建元天命，以赫图阿拉为都城，后金成为清朝的前身。后金建立后，努尔哈赤整合女真诸部，与明朝在辽东形成对峙。明朝在辽东的优势，很快将在一场大战中受到严峻考验。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "houjin-1616",
+                "date": "1616-01-01",
+                "zoom": 6.2,
+                "lng": 121.777,
+                "lat": 40.979
+              },
+              {
+                "atMs": 8544,
+                "eventId": "houjin-1616",
+                "date": "1616-01-01",
+                "zoom": 6.2,
+                "lng": 121.777,
+                "lat": 40.979
+              },
+              {
+                "atMs": 14517,
+                "eventId": "houjin-1616",
+                "date": "1616-01-01",
+                "zoom": 6.2,
+                "lng": 121.777,
+                "lat": 40.979
+              },
+              {
+                "atMs": 21175,
+                "eventId": "houjin-1616",
+                "date": "1616-01-01",
+                "zoom": 6.2,
+                "lng": 121.777,
+                "lat": 40.979
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "sarhu-1619"
+          ],
+          "atlasTime": "1619-04-01",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一六一九年，明军分四路大举进攻后金，企图一举解决辽东问题。努尔哈赤集中兵力，各个击破，在萨尔浒一带大败明军。萨尔浒之战中明军损失惨重，辽东战局由此逆转。此后明朝在辽东转入守势，后金则不断向明朝边境施压。辽东战事持续消耗明朝财力，也加剧了内地社会的矛盾。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sarhu-1619",
+                "date": "1619-04-01",
+                "zoom": 6.2,
+                "lng": 120.677,
+                "lat": 41.181
+              },
+              {
+                "atMs": 7153,
+                "eventId": "sarhu-1619",
+                "date": "1619-04-01",
+                "zoom": 6.2,
+                "lng": 120.677,
+                "lat": 41.181
+              },
+              {
+                "atMs": 13077,
+                "eventId": "sarhu-1619",
+                "date": "1619-04-01",
+                "zoom": 6.2,
+                "lng": 120.677,
+                "lat": 41.181
+              },
+              {
+                "atMs": 18715,
+                "eventId": "sarhu-1619",
+                "date": "1619-04-01",
+                "zoom": 6.2,
+                "lng": 120.677,
+                "lat": 41.181
+              },
+              {
+                "atMs": 24653,
+                "eventId": "sarhu-1619",
+                "date": "1619-04-01",
+                "zoom": 6.2,
+                "lng": 120.677,
+                "lat": 41.181
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "dashun-1644",
+            "jiashen-1644"
+          ],
+          "atlasTime": "1644-01-01",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "崇祯十七年正月，即公元一六四四年，李自成在西安称王，国号大顺。他设置百官，随后率军东征，经山西、河北直指北京。大顺军一路推进，明朝调兵抵御却难以挽回颓势。公元一六四四年四月，李自成率大顺军攻入北京，甲申之变震动天下。崇祯帝在煤山自缢，明朝灭亡。此时关外的清军正等待时机，局势即将发生新的转折。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "dashun-1644",
+                "date": "1644-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 7350,
+                "eventId": "dashun-1644",
+                "date": "1644-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 13788,
+                "eventId": "dashun-1644",
+                "date": "1644-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 19287,
+                "eventId": "jiashen-1644",
+                "date": "1644-04-25",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 26664,
+                "eventId": "jiashen-1644",
+                "date": "1644-04-25",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 30475,
+                "eventId": "jiashen-1644",
+                "date": "1644-04-25",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第五章 清军入关与南明初立（1644—1646）",
+        "en": "Chapter 5: The Qing Enter the Pass and the Early Southern Ming (1644–1646)"
+      },
+      "music": {
+        "src": "audio/music/mq-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "shengjing-chushi-1644",
+            "shanhaiguan-1644"
+          ],
+          "atlasTime": "1644-04-09",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "顺治元年四月初九，即公元一六四四年，多尔衮率军自盛京出师。清军原拟绕道，途中接到吴三桂的请兵书，遂直趋山海关。四月二十二日，清军与吴三桂合兵，在山海关击败李自成军。吴三桂降清，清军入关，李自成退回北京后西撤。同年，清军定都北京，开始建立对全国的统治。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shengjing-chushi-1644",
+                "date": "1644-04-09",
+                "zoom": 6.2,
+                "lng": 120.207,
+                "lat": 41.08
+              },
+              {
+                "atMs": 7126,
+                "eventId": "shengjing-chushi-1644",
+                "date": "1644-04-09",
+                "zoom": 6.2,
+                "lng": 116.527,
+                "lat": 39.26
+              },
+              {
+                "atMs": 13243,
+                "eventId": "shanhaiguan-1644",
+                "date": "1644-05-01",
+                "zoom": 6.2,
+                "lng": 116.527,
+                "lat": 39.26
+              },
+              {
+                "atMs": 19591,
+                "eventId": "shanhaiguan-1644",
+                "date": "1644-05-01",
+                "zoom": 6.2,
+                "lng": 116.527,
+                "lat": 39.26
+              },
+              {
+                "atMs": 25257,
+                "eventId": "shanhaiguan-1644",
+                "date": "1644-05-01",
+                "zoom": 6.2,
+                "lng": 116.527,
+                "lat": 39.26
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "hongguang-1644",
+            "yangzhou-1645"
+          ],
+          "atlasTime": "1644-06-19",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "清军入关后，明朝残余势力在南方拥立宗室，继续抵抗。公元一六四四年六月，福王朱由崧在南京即位，改元弘光。弘光政权控制江南部分地区，成为南明的第一个政权。但南明内部纷争不断，防务缺乏统一调度。公元一六四五年四月，清军攻破扬州，史可法殉国。随后清军在城中进行大规模屠杀，史称扬州十日。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hongguang-1644",
+                "date": "1644-06-19",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 6112,
+                "eventId": "hongguang-1644",
+                "date": "1644-06-19",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 12236,
+                "eventId": "hongguang-1644",
+                "date": "1644-06-19",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 17761,
+                "eventId": "hongguang-1644",
+                "date": "1644-06-19",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 22345,
+                "eventId": "yangzhou-1645",
+                "date": "1645-04-25",
+                "zoom": 6.2,
+                "lng": 116.197,
+                "lat": 31.574
+              },
+              {
+                "atMs": 28102,
+                "eventId": "yangzhou-1645",
+                "date": "1645-04-25",
+                "zoom": 6.2,
+                "lng": 116.197,
+                "lat": 31.574
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "jiading-1645",
+            "jiangyin-1645"
+          ],
+          "atlasTime": "1645-07-01",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一六四五年夏秋，嘉定民众起兵抗清，清军三次攻破并屠城。史称嘉定三屠，这是清初江南抗清斗争中惨烈的一页。与此同时，江阴民众在阎应元等人率领下坚守孤城。他们抗清八十一日，城破后遭屠，史称江阴八十一日。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiading-1645",
+                "date": "1645-07-01",
+                "zoom": 6.2,
+                "lng": 118.047,
+                "lat": 30.555
+              },
+              {
+                "atMs": 7261,
+                "eventId": "jiading-1645",
+                "date": "1645-07-01",
+                "zoom": 6.2,
+                "lng": 118.047,
+                "lat": 30.555
+              },
+              {
+                "atMs": 13007,
+                "eventId": "jiangyin-1645",
+                "date": "1645-08-01",
+                "zoom": 6.2,
+                "lng": 117.057,
+                "lat": 31.1
+              },
+              {
+                "atMs": 18904,
+                "eventId": "jiangyin-1645",
+                "date": "1645-08-01",
+                "zoom": 6.2,
+                "lng": 117.057,
+                "lat": 31.1
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s4",
+          "eventIds": [
+            "longwu-1645",
+            "yongli-1646"
+          ],
+          "atlasTime": "1645-08-18",
+          "audio": "audio/c4s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一六四五年八月，唐王朱聿键在福州称帝，改元隆武。隆武政权倚重郑芝龙、黄道周等人，继续抗清。次年十二月，桂王朱由榔在肇庆即位，改元永历。永历政权成为南明存续最久、辗转西南的政权。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "longwu-1645",
+                "date": "1645-08-18",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 6364,
+                "eventId": "longwu-1645",
+                "date": "1645-08-18",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 11757,
+                "eventId": "yongli-1646",
+                "date": "1646-12-24",
+                "zoom": 6.2,
+                "lng": 109.247,
+                "lat": 22.161
+              },
+              {
+                "atMs": 17070,
+                "eventId": "yongli-1646",
+                "date": "1646-12-24",
+                "zoom": 6.2,
+                "lng": 109.247,
+                "lat": 22.161
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第六章 南明余波与明郑经营（1652—1674）",
+        "en": "Chapter 6: The Southern Ming Resistance and the Ming Zheng Regime (1652–1674)"
+      },
+      "music": {
+        "src": "audio/music/mq-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "li-dingguo-guilin-1652",
+            "li-dingguo-hengzhou-1652"
+          ],
+          "atlasTime": "1652-07-04",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一六五二年七月，李定国率大西军余部进攻桂林。清定南王孔有德兵败自尽，南明抗清声势大振。同年十一月，李定国又在衡阳设伏，迎击清军援兵。清敬谨亲王尼堪战死，南明抗清声势达到高峰。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "li-dingguo-guilin-1652",
+                "date": "1652-07-04",
+                "zoom": 6.2,
+                "lng": 107.067,
+                "lat": 24.396
+              },
+              {
+                "atMs": 5432,
+                "eventId": "li-dingguo-guilin-1652",
+                "date": "1652-07-04",
+                "zoom": 6.2,
+                "lng": 107.067,
+                "lat": 24.396
+              },
+              {
+                "atMs": 10891,
+                "eventId": "li-dingguo-hengzhou-1652",
+                "date": "1652-11-24",
+                "zoom": 6.2,
+                "lng": 109.347,
+                "lat": 26.028
+              },
+              {
+                "atMs": 16432,
+                "eventId": "li-dingguo-hengzhou-1652",
+                "date": "1652-11-24",
+                "zoom": 6.2,
+                "lng": 109.347,
+                "lat": 26.028
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "zheng-nanjing-1659",
+            "qianjie-1661"
+          ],
+          "atlasTime": "1659-08-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "在西南抗清的同时，郑成功在东南沿海坚持斗争。公元一六五九年，郑成功率军北伐，沿长江围攻南京。因轻敌与补给不继，郑军围攻南京失利，退回东南沿海据点。北伐就此结束，郑成功转而经营沿海岛屿，寻找新的根据地。为切断郑氏补给，清廷于公元一六六一年下令东南沿海迁界禁海。沿海居民被迫内迁，沿海经济受到重创，海禁政策进一步收紧。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zheng-nanjing-1659",
+                "date": "1659-08-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 5650,
+                "eventId": "zheng-nanjing-1659",
+                "date": "1659-08-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 11653,
+                "eventId": "zheng-nanjing-1659",
+                "date": "1659-08-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 18065,
+                "eventId": "zheng-nanjing-1659",
+                "date": "1659-08-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 24355,
+                "eventId": "qianjie-1661",
+                "date": "1661-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 31229,
+                "eventId": "qianjie-1661",
+                "date": "1661-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "zheng-taiwan-1662",
+            "zheng-jing-1662",
+            "yongli-captured-1662",
+            "li-dingguo-death-1662"
+          ],
+          "atlasTime": "1662-02-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一六六一年，郑成功率军自厦门渡海进攻台湾。郑军围攻热兰遮城，次年荷兰殖民者投降，郑氏收复台湾。公元一六六二年，郑成功去世后，郑经在厦门嗣位。他最终控制台湾与沿海据点，保持了明郑政权的延续。同年六月，吴三桂在昆明缢杀永历帝，南明政权终结。八月，李定国在勐腊病逝，临终嘱部众勿降清，西南抗清基本结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zheng-taiwan-1662",
+                "date": "1662-02-01",
+                "zoom": 6.2,
+                "lng": 114.877,
+                "lat": 23.601
+              },
+              {
+                "atMs": 5604,
+                "eventId": "zheng-taiwan-1662",
+                "date": "1662-02-01",
+                "zoom": 6.2,
+                "lng": 116.977,
+                "lat": 22.111
+              },
+              {
+                "atMs": 11918,
+                "eventId": "zheng-jing-1662",
+                "date": "1662-06-01",
+                "zoom": 6.2,
+                "lng": 114.877,
+                "lat": 23.601
+              },
+              {
+                "atMs": 17482,
+                "eventId": "zheng-jing-1662",
+                "date": "1662-06-01",
+                "zoom": 6.2,
+                "lng": 114.877,
+                "lat": 23.601
+              },
+              {
+                "atMs": 23046,
+                "eventId": "yongli-captured-1662",
+                "date": "1662-06-01",
+                "zoom": 6.2,
+                "lng": 99.487,
+                "lat": 24.165
+              },
+              {
+                "atMs": 28869,
+                "eventId": "li-dingguo-death-1662",
+                "date": "1662-08-10",
+                "zoom": 6.2,
+                "lng": 98.337,
+                "lat": 20.581
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s4",
+          "eventIds": [
+            "zhang-huangyan-1664",
+            "sanfan-1673",
+            "zheng-jing-fujian-1674",
+            "quanzhou-1674"
+          ],
+          "atlasTime": "1664-10-25",
+          "audio": "audio/c5s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一六六四年十月，张煌言在杭州就义。南明抗清力量基本瓦解，仅余台湾的郑氏政权。公元一六七三年，平西王吴三桂在昆明起兵反清，三藩之乱爆发。耿精忠、尚之信等响应，战乱波及南方多省，至公元一六八一年才被平定。三藩之乱爆发后，驻守厦门的郑经于公元一六七四年率军反攻福建。同年六月，郑经乘三藩之乱自厦门进入泉州，据有漳州、潮州等府。此后郑氏势力一度扩展，直到公元一六八零年为清军所逐，退守台湾。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhang-huangyan-1664",
+                "date": "1664-10-25",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              },
+              {
+                "atMs": 4679,
+                "eventId": "zhang-huangyan-1664",
+                "date": "1664-10-25",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              },
+              {
+                "atMs": 10025,
+                "eventId": "sanfan-1673",
+                "date": "1673-12-01",
+                "zoom": 6.2,
+                "lng": 99.477,
+                "lat": 24.125
+              },
+              {
+                "atMs": 17206,
+                "eventId": "sanfan-1673",
+                "date": "1673-12-01",
+                "zoom": 6.2,
+                "lng": 99.477,
+                "lat": 24.125
+              },
+              {
+                "atMs": 25013,
+                "eventId": "zheng-jing-fujian-1674",
+                "date": "1674-05-01",
+                "zoom": 6.12,
+                "lng": 106.993,
+                "lat": 23.813
+              },
+              {
+                "atMs": 32195,
+                "eventId": "quanzhou-1674",
+                "date": "1674-06-01",
+                "zoom": 6.07,
+                "lng": 107.123,
+                "lat": 23.78
+              },
+              {
+                "atMs": 39649,
+                "eventId": "quanzhou-1674",
+                "date": "1674-06-01",
+                "toDate": "1674-07-01",
+                "zoom": 6.2,
+                "lng": 115.377,
+                "lat": 24.024
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第七章 康熙统一：三藩、台湾与漠北（1678—1696）",
+        "en": "Chapter 7: The Kangxi Consolidation: Three Feudatories, Taiwan and the Northern Steppe (1678–1696)"
+      },
+      "music": {
+        "src": "audio/music/mq-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "wu-sangui-hengzhou-1678"
+          ],
+          "atlasTime": "1678-03-01",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "康熙十七年三月，即公元一六七八年，吴三桂在衡州称帝，国号周。他改元昭武，设置百官，但称帝仅数月后便于八月病死。其孙继位后退守西南，至公元一六八一年叛乱终被平定。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wu-sangui-hengzhou-1678",
+                "date": "1678-03-01",
+                "zoom": 6.2,
+                "lng": 109.377,
+                "lat": 26.039
+              },
+              {
+                "atMs": 7245,
+                "eventId": "wu-sangui-hengzhou-1678",
+                "date": "1678-03-01",
+                "zoom": 6.2,
+                "lng": 109.377,
+                "lat": 26.039
+              },
+              {
+                "atMs": 13355,
+                "eventId": "wu-sangui-hengzhou-1678",
+                "date": "1678-03-01",
+                "toDate": "1678-03-31",
+                "zoom": 6.2,
+                "lng": 109.377,
+                "lat": 26.039
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "taiwan-1683",
+            "penghu-1683",
+            "zheng-keshuang-1683"
+          ],
+          "atlasTime": "1683-07-01",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "三藩之乱平定后，清廷决定进军台湾，完成东南海疆统一。公元一六八三年七月，施琅率清军水师在澎湖击败刘国轩。郑军主力受挫，施琅乘胜进逼，为清廷统一台湾奠定基础。十月，郑克塽在台南承天府降清，明郑政权结束。清朝随后在台南设府治理，台湾正式纳入清朝版图。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "taiwan-1683",
+                "date": "1683-07-01",
+                "zoom": 6.2,
+                "lng": 116.977,
+                "lat": 22.111
+              },
+              {
+                "atMs": 6448,
+                "eventId": "penghu-1683",
+                "date": "1683-07-16",
+                "zoom": 6.2,
+                "lng": 116.347,
+                "lat": 22.685
+              },
+              {
+                "atMs": 12553,
+                "eventId": "penghu-1683",
+                "date": "1683-07-16",
+                "zoom": 6.2,
+                "lng": 116.347,
+                "lat": 22.685
+              },
+              {
+                "atMs": 19124,
+                "eventId": "zheng-keshuang-1683",
+                "date": "1683-10-03",
+                "zoom": 6.2,
+                "lng": 116.977,
+                "lat": 22.111
+              },
+              {
+                "atMs": 25149,
+                "eventId": "zheng-keshuang-1683",
+                "date": "1683-10-03",
+                "zoom": 6.2,
+                "lng": 116.977,
+                "lat": 22.111
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "aihun-chushi-1685",
+            "albazin-1685",
+            "nerchinsk-1689"
+          ],
+          "atlasTime": "1685-05-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "康熙二十四年五月，即公元一六八五年，清军自瑷珲出师。六月，彭春、郎坦率军围攻雅克萨，俄军守将托尔布津投降。清军毁城而还，俄军随后重占雅克萨，清朝只得再次用兵。雅克萨之战最终促成中俄谈判，公元一六八九年双方在尼布楚签订条约。条约划定两国东段边界，是清朝与欧洲国家签订的第一个正式边界条约。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "aihun-chushi-1685",
+                "date": "1685-05-01",
+                "zoom": 6.2,
+                "lng": 124.277,
+                "lat": 49.582
+              },
+              {
+                "atMs": 6206,
+                "eventId": "albazin-1685",
+                "date": "1685-06-01",
+                "zoom": 6.2,
+                "lng": 119.777,
+                "lat": 52.419
+              },
+              {
+                "atMs": 13054,
+                "eventId": "albazin-1685",
+                "date": "1685-06-01",
+                "toDate": "1685-07-01",
+                "zoom": 6.2,
+                "lng": 119.777,
+                "lat": 52.419
+              },
+              {
+                "atMs": 19655,
+                "eventId": "nerchinsk-1689",
+                "date": "1689-09-01",
+                "zoom": 6.2,
+                "lng": 116.577,
+                "lat": 51.912
+              },
+              {
+                "atMs": 27676,
+                "eventId": "nerchinsk-1689",
+                "date": "1689-09-01",
+                "zoom": 6.2,
+                "lng": 113.377,
+                "lat": 51.405
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s4",
+          "eventIds": [
+            "ulangbudong-1690",
+            "dolon-1691",
+            "zhaomodo-1696"
+          ],
+          "atlasTime": "1690-09-03",
+          "audio": "audio/c6s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一六九零年，清军在克什克腾的乌兰布通与噶尔丹激战，噶尔丹败退。清廷由此加强对漠北的经营，随后与喀尔喀蒙古各部在多伦会盟。公元一六九一年，康熙帝与喀尔喀蒙古各部在多伦会盟，确立对喀尔喀的管辖。多伦会盟强化了北部边疆秩序，也为继续用兵准备了条件。公元一六九六年，清军在昭莫多大败噶尔丹，噶尔丹势力瓦解。清朝对漠北的控制进一步加强，北部边疆渐趋稳定。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ulangbudong-1690",
+                "date": "1690-09-03",
+                "zoom": 6.2,
+                "lng": 113.777,
+                "lat": 41.788
+              },
+              {
+                "atMs": 7323,
+                "eventId": "dolon-1691",
+                "date": "1691-05-01",
+                "zoom": 6.2,
+                "lng": 107.527,
+                "lat": 44.165
+              },
+              {
+                "atMs": 14019,
+                "eventId": "dolon-1691",
+                "date": "1691-05-01",
+                "zoom": 6.2,
+                "lng": 107.527,
+                "lat": 44.165
+              },
+              {
+                "atMs": 22298,
+                "eventId": "dolon-1691",
+                "date": "1691-05-01",
+                "zoom": 6.2,
+                "lng": 113.277,
+                "lat": 41.484
+              },
+              {
+                "atMs": 28585,
+                "eventId": "zhaomodo-1696",
+                "date": "1696-06-12",
+                "zoom": 6.2,
+                "lng": 101.777,
+                "lat": 46.847
+              },
+              {
+                "atMs": 34845,
+                "eventId": "zhaomodo-1696",
+                "date": "1696-06-12",
+                "zoom": 6.2,
+                "lng": 101.777,
+                "lat": 46.847
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第八章 康雍乾盛世与疆域奠定（1712—1759）",
+        "en": "Chapter 8: High Qing Reforms and the Consolidation of the Frontiers (1712–1759)"
+      },
+      "music": {
+        "src": "audio/music/mq-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "tanding-1712",
+            "yongzheng-1722"
+          ],
+          "atlasTime": "1712-01-01",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "康熙五十一年，即公元一七一二年，清廷宣布滋生人丁永不加赋。此后雍正推行摊丁入亩，将丁银摊入田赋，赋税制度发生重大变化。公元一七二二年，康熙帝去世，皇四子胤禛即位，次年改元雍正。其即位过程与遗诏真伪长期存在争议，成为清史研究中的一桩疑案。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tanding-1712",
+                "date": "1712-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 6971,
+                "eventId": "tanding-1712",
+                "date": "1712-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 14514,
+                "eventId": "yongzheng-1722",
+                "date": "1722-12-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 21335,
+                "eventId": "yongzheng-1722",
+                "date": "1722-12-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "gaituguiliu-1726",
+            "junji-1729"
+          ],
+          "atlasTime": "1726-01-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一七二六年起，雍正帝在西南推行改土归流。清廷废除土司、改设流官，加强对云南、贵州、广西等地的直接治理。公元一七二九年，雍正帝因西北用兵在北京设立军机处。军机处后成为清朝最高决策机构，强化了皇权与政务效率。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "gaituguiliu-1726",
+                "date": "1726-01-01",
+                "zoom": 6.2,
+                "lng": 103.407,
+                "lat": 25.787
+              },
+              {
+                "atMs": 5228,
+                "eventId": "gaituguiliu-1726",
+                "date": "1726-01-01",
+                "zoom": 6.2,
+                "lng": 103.407,
+                "lat": 25.787
+              },
+              {
+                "atMs": 12420,
+                "eventId": "junji-1729",
+                "date": "1729-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 18290,
+                "eventId": "junji-1729",
+                "date": "1729-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "jinchuan-1747"
+          ],
+          "atlasTime": "1747-01-01",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "乾隆十二年起，即公元一七四七年，清廷两次对大小金川用兵。战事延续多年，直到公元一七七六年才最终平定。大小金川之役是乾隆十全武功中耗时最长、耗费最大的一役。这一役也反映出清廷在西南山区经营的艰难。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jinchuan-1747",
+                "date": "1747-01-01",
+                "zoom": 6.2,
+                "lng": 98.777,
+                "lat": 30.676
+              },
+              {
+                "atMs": 6812,
+                "eventId": "jinchuan-1747",
+                "date": "1747-01-01",
+                "zoom": 6.2,
+                "lng": 98.777,
+                "lat": 30.676
+              },
+              {
+                "atMs": 12259,
+                "eventId": "jinchuan-1747",
+                "date": "1747-01-01",
+                "zoom": 6.2,
+                "lng": 98.777,
+                "lat": 30.676
+              },
+              {
+                "atMs": 19180,
+                "eventId": "jinchuan-1747",
+                "date": "1747-01-01",
+                "toDate": "1747-01-31",
+                "zoom": 6.2,
+                "lng": 98.777,
+                "lat": 30.676
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s4",
+          "eventIds": [
+            "dzungar-1755",
+            "canton-1757"
+          ],
+          "atlasTime": "1755-05-01",
+          "audio": "audio/c7s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一七五五年，清军分路进攻准噶尔，攻占伊犁。准噶尔汗国灭亡，清朝随后控制天山南北。公元一七五七年，清廷限定广州一口对外通商，由十三行垄断贸易。闭关政策进一步强化，这一格局直到鸦片战争后才被打破。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "dzungar-1755",
+                "date": "1755-05-01",
+                "zoom": 6.2,
+                "lng": 78.077,
+                "lat": 43.204
+              },
+              {
+                "atMs": 5578,
+                "eventId": "dzungar-1755",
+                "date": "1755-05-01",
+                "toDate": "1755-05-31",
+                "zoom": 6.2,
+                "lng": 78.077,
+                "lat": 43.204
+              },
+              {
+                "atMs": 10295,
+                "eventId": "canton-1757",
+                "date": "1757-01-01",
+                "zoom": 6.2,
+                "lng": 110.037,
+                "lat": 22.242
+              },
+              {
+                "atMs": 17432,
+                "eventId": "canton-1757",
+                "date": "1757-01-01",
+                "zoom": 6.2,
+                "lng": 110.037,
+                "lat": 22.242
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s5",
+          "eventIds": [
+            "zhungar-1759"
+          ],
+          "atlasTime": "1759-01-01",
+          "audio": "audio/c7s5-yunjian.m4a",
+          "text": {
+            "zh": "公元一七五九年，清军平定大小和卓，攻占喀什。清朝控制天山南路，与平定准噶尔一起构成乾隆十全武功的重要部分。此后新疆纳入清朝版图，西北与西南的治理格局逐步稳定。从改土归流到平定准部、回部，清朝的疆域在乾隆时达到鼎盛。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhungar-1759",
+                "date": "1759-01-01",
+                "zoom": 6.2,
+                "lng": 72.767,
+                "lat": 38.724
+              },
+              {
+                "atMs": 5517,
+                "eventId": "zhungar-1759",
+                "date": "1759-01-01",
+                "zoom": 6.2,
+                "lng": 72.767,
+                "lat": 38.724
+              },
+              {
+                "atMs": 12614,
+                "eventId": "zhungar-1759",
+                "date": "1759-01-01",
+                "zoom": 6.2,
+                "lng": 72.767,
+                "lat": 38.724
+              },
+              {
+                "atMs": 19221,
+                "eventId": "zhungar-1759",
+                "date": "1759-01-01",
+                "toDate": "1759-01-31",
+                "zoom": 6.2,
+                "lng": 72.767,
+                "lat": 38.724
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第九章 乾隆后期：文治、边疆与隐忧（1773—1813）",
+        "en": "Chapter 9: The Late Qianlong Era: Culture, Frontiers and Unrest (1773–1813)"
+      },
+      "music": {
+        "src": "audio/music/mq-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "siku-1773",
+            "jilong-1792",
+            "rasuwagadhi-1792",
+            "gurkha-1792"
+          ],
+          "atlasTime": "1773-01-01",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "乾隆三十八年，即公元一七七三年，清廷开馆编纂《四库全书》。全书汇集历代典籍，同时也大量禁毁所谓违碍书籍。乾隆五十七年五月，即公元一七九二年，福康安、海兰察率清军分路攻克西藏济咙。清军冒雨翻山，击败廓尔喀援军，收复西藏全境。五月中旬，清军在热索桥与廓尔喀军激战，佯攻正面并绕道袭取南岸碉房。清军搭桥渡河，夺下石碉，继续向廓尔喀境内推进。八月，廓尔喀请降，清廷随后订立《钦定藏内善后章程》，加强对西藏的管辖。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "siku-1773",
+                "date": "1773-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 6767,
+                "eventId": "siku-1773",
+                "date": "1773-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 11941,
+                "eventId": "jilong-1792",
+                "date": "1792-05-10",
+                "zoom": 6.2,
+                "lng": 82.077,
+                "lat": 27.53
+              },
+              {
+                "atMs": 20601,
+                "eventId": "jilong-1792",
+                "date": "1792-05-10",
+                "zoom": 6.2,
+                "lng": 82.077,
+                "lat": 27.53
+              },
+              {
+                "atMs": 26252,
+                "eventId": "rasuwagadhi-1792",
+                "date": "1792-05-15",
+                "zoom": 6.2,
+                "lng": 82.155,
+                "lat": 27.428
+              },
+              {
+                "atMs": 34094,
+                "eventId": "rasuwagadhi-1792",
+                "date": "1792-05-15",
+                "zoom": 6.2,
+                "lng": 82.155,
+                "lat": 27.428
+              },
+              {
+                "atMs": 39676,
+                "eventId": "gurkha-1792",
+                "date": "1792-08-01",
+                "zoom": 6.2,
+                "lng": 87.877,
+                "lat": 28.811
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "macartney-1793",
+            "bailian-1796"
+          ],
+          "atlasTime": "1793-09-01",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "乾隆五十八年，即公元一七九三年，英国马戛尔尼使团在承德觐见乾隆帝。使团提出通商、设馆等请求，被清廷拒绝，中西外交观念冲突显露无遗。嘉庆元年，即公元一七九六年，白莲教在湖北襄阳等地起义。起义迅速波及四川、湖北、陕西，清廷调集重兵镇压。战事延续多年，直到公元一八零四年才基本平定。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "macartney-1793",
+                "date": "1793-09-01",
+                "zoom": 6.2,
+                "lng": 114.717,
+                "lat": 40.261
+              },
+              {
+                "atMs": 7819,
+                "eventId": "macartney-1793",
+                "date": "1793-09-01",
+                "zoom": 6.2,
+                "lng": 114.717,
+                "lat": 40.261
+              },
+              {
+                "atMs": 15624,
+                "eventId": "bailian-1796",
+                "date": "1796-01-01",
+                "zoom": 6.2,
+                "lng": 108.917,
+                "lat": 31.221
+              },
+              {
+                "atMs": 22285,
+                "eventId": "bailian-1796",
+                "date": "1796-01-01",
+                "zoom": 6.2,
+                "lng": 108.917,
+                "lat": 31.221
+              },
+              {
+                "atMs": 28675,
+                "eventId": "bailian-1796",
+                "date": "1796-01-01",
+                "zoom": 6.2,
+                "lng": 108.917,
+                "lat": 31.221
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "tianli-1813"
+          ],
+          "atlasTime": "1813-09-15",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "嘉庆十八年，即公元一八一三年，天理教在林清等人率领下于北京起事。起义者一度攻入紫禁城，与清军激战。因力量悬殊，起事最终失败，史称癸酉之变。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "tianli-1813",
+                "date": "1813-09-15",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 7893,
+                "eventId": "tianli-1813",
+                "date": "1813-09-15",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 12065,
+                "eventId": "tianli-1813",
+                "date": "1813-09-15",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第十章 鸦片战争与太平天国（1839—1851）",
+        "en": "Chapter 10: The Opium War and the Taiping Rebellion (1839–1851)"
+      },
+      "music": {
+        "src": "audio/music/mq-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "humen-1839",
+            "opium-1840"
+          ],
+          "atlasTime": "1839-06-03",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "道光十九年，即公元一八三九年六月，钦差大臣林则徐在广东虎门当众销毁收缴的鸦片。虎门销烟成为英国发动侵华战争的借口之一。道光二十年，即公元一八四零年，英国舰队封锁珠江口，进攻虎门，鸦片战争爆发。清军战败，清朝被迫签订《南京条约》。中国近代史由此开端，闭关局面被打破。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "humen-1839",
+                "date": "1839-06-03",
+                "zoom": 6.2,
+                "lng": 110.477,
+                "lat": 21.909
+              },
+              {
+                "atMs": 9552,
+                "eventId": "humen-1839",
+                "date": "1839-06-03",
+                "zoom": 6.2,
+                "lng": 110.477,
+                "lat": 21.909
+              },
+              {
+                "atMs": 14369,
+                "eventId": "opium-1840",
+                "date": "1840-06-01",
+                "zoom": 6.2,
+                "lng": 110.477,
+                "lat": 21.909
+              },
+              {
+                "atMs": 23103,
+                "eventId": "opium-1840",
+                "date": "1840-06-01",
+                "zoom": 6.2,
+                "lng": 110.477,
+                "lat": 21.909
+              },
+              {
+                "atMs": 27456,
+                "eventId": "opium-1840",
+                "date": "1840-06-01",
+                "zoom": 6.2,
+                "lng": 110.477,
+                "lat": 21.909
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "taiping-1851"
+          ],
+          "atlasTime": "1851-01-01",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "咸丰元年，即公元一八五一年，洪秀全在广西金田起义，建号太平天国。起义军随后转战湖南、湖北，攻占南京。太平天国成为清朝规模最大的内部战争，战火遍及南方多省。这场战争持续十余年，严重动摇了清朝的统治基础。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "taiping-1851",
+                "date": "1851-01-01",
+                "zoom": 6.2,
+                "lng": 106.877,
+                "lat": 22.513
+              },
+              {
+                "atMs": 8320,
+                "eventId": "taiping-1851",
+                "date": "1851-01-01",
+                "zoom": 6.2,
+                "lng": 106.877,
+                "lat": 22.513
+              },
+              {
+                "atMs": 13035,
+                "eventId": "taiping-1851",
+                "date": "1851-01-01",
+                "zoom": 6.2,
+                "lng": 106.877,
+                "lat": 22.513
+              },
+              {
+                "atMs": 19757,
+                "eventId": "taiping-1851",
+                "date": "1851-01-01",
+                "zoom": 6.2,
+                "lng": 106.877,
+                "lat": 22.513
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "title": {
+        "zh": "第十一章 洋务运动与边疆危机（1861—1890）",
+        "en": "Chapter 11: The Self-Strengthening Movement and Frontier Crises (1861–1890)"
+      },
+      "music": {
+        "src": "audio/music/mq-10.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c10s1",
+          "eventIds": [
+            "yangwu-1861",
+            "tongwenguan-1862",
+            "guangfangguan-1863",
+            "jiangnan-1865",
+            "fuzhou-1866",
+            "chuanzheng-1867"
+          ],
+          "atlasTime": "1861-01-01",
+          "audio": "audio/c10s1-yunjian.m4a",
+          "text": {
+            "zh": "咸丰十一年，即公元一八六一年，清廷设立总理各国事务衙门，洋务运动由此展开。洋务派以“师夷长技以自强”为号召，创办近代军工、民用企业与新式学堂。同治元年，即公元一八六二年，清廷在北京设立京师同文馆。公元一八六三年，李鸿章在上海奏设广方言馆，培养外语与西学人才。公元一八六五年，李鸿章在上海创办江南制造总局，制造枪炮、弹药与轮船。公元一八六六年，左宗棠在福州马尾创办福州船政局，附设船政学堂。次年，福州船政学堂在马尾开学，分设前学堂与后学堂，培养造船与驾驶人才。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yangwu-1861",
+                "date": "1861-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 8277,
+                "eventId": "yangwu-1861",
+                "date": "1861-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 16010,
+                "eventId": "tongwenguan-1862",
+                "date": "1862-08-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 22572,
+                "eventId": "guangfangguan-1863",
+                "date": "1863-03-28",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              },
+              {
+                "atMs": 29896,
+                "eventId": "jiangnan-1865",
+                "date": "1865-09-01",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              },
+              {
+                "atMs": 38296,
+                "eventId": "fuzhou-1866",
+                "date": "1866-12-01",
+                "zoom": 6.2,
+                "lng": 116.152,
+                "lat": 25.172
+              },
+              {
+                "atMs": 46125,
+                "eventId": "chuanzheng-1867",
+                "date": "1867-01-06",
+                "zoom": 6.2,
+                "lng": 116.152,
+                "lat": 25.172
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s2",
+          "eventIds": [
+            "liumei-1872",
+            "zhaoshang-1872",
+            "zuo-chujun-1876",
+            "xinjiang-1878",
+            "kaiping-1878"
+          ],
+          "atlasTime": "1872-08-11",
+          "audio": "audio/c10s2-yunjian.m4a",
+          "text": {
+            "zh": "同治十一年，即公元一八七二年，清廷派遣首批留美幼童赴美国留学。同年十二月，李鸿章在上海创办轮船招商局，经营江海航运。光绪二年，即公元一八七六年，左宗棠部署西征，西征军自兰州出关。公元一八七八年，左宗棠率军收复新疆大部，除沙俄占据的一隅外，新疆重归清朝控制。同年七月，李鸿章在河北唐山创办开平矿务局，采用机器开采煤矿。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liumei-1872",
+                "date": "1872-08-11",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              },
+              {
+                "atMs": 7816,
+                "eventId": "zhaoshang-1872",
+                "date": "1872-12-01",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              },
+              {
+                "atMs": 14610,
+                "eventId": "zuo-chujun-1876",
+                "date": "1876-04-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 35.279
+              },
+              {
+                "atMs": 22248,
+                "eventId": "xinjiang-1878",
+                "date": "1878-01-01",
+                "zoom": 6.2,
+                "lng": 84.397,
+                "lat": 43.123
+              },
+              {
+                "atMs": 31402,
+                "eventId": "kaiping-1878",
+                "date": "1878-07-01",
+                "zoom": 6.2,
+                "lng": 114.957,
+                "lat": 38.886
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s3",
+          "eventIds": [
+            "tianjin-naval-1880",
+            "sino-french-1884",
+            "taiwan-province-1885"
+          ],
+          "atlasTime": "1880-08-19",
+          "audio": "audio/c10s3-yunjian.m4a",
+          "text": {
+            "zh": "光绪六年，即公元一八八零年，李鸿章在天津创办水师学堂，由严复任总教习。光绪十年，即公元一八八四年，中法战争爆发，法国舰队在福州袭击福建水师。福建水师几乎全军覆没，清军随后在镇南关等地取得胜利，最终签订《中法新约》。光绪十一年，清廷在台北将台湾升格为省，以刘铭传为首任巡抚，推动铁路与电报建设。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tianjin-naval-1880",
+                "date": "1880-08-19",
+                "zoom": 6.2,
+                "lng": 113.977,
+                "lat": 38.381
+              },
+              {
+                "atMs": 8611,
+                "eventId": "sino-french-1884",
+                "date": "1884-08-23",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 16691,
+                "eventId": "sino-french-1884",
+                "date": "1884-08-23",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 25030,
+                "eventId": "taiwan-province-1885",
+                "date": "1885-10-12",
+                "zoom": 6.2,
+                "lng": 118.337,
+                "lat": 24.155
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s4",
+          "eventIds": [
+            "beiyang-navy-1888",
+            "hanyang-1890"
+          ],
+          "atlasTime": "1888-12-17",
+          "audio": "audio/c10s4-yunjian.m4a",
+          "text": {
+            "zh": "光绪十四年，即公元一八八八年，清廷颁布《北洋海军章程》，北洋海军在威海正式成军。北洋海军拥有定远、镇远等铁甲舰，一度号称亚洲第一，但此后军费与训练渐弛。光绪十六年，即公元一八九零年，张之洞在汉阳创办铁厂，后来成为当时亚洲重要的钢铁企业。汉阳铁厂与湖北枪炮厂、湖北织布局一起，构成湖北洋务工业体系。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "beiyang-navy-1888",
+                "date": "1888-12-17",
+                "zoom": 6.2,
+                "lng": 118.967,
+                "lat": 36.734
+              },
+              {
+                "atMs": 9430,
+                "eventId": "beiyang-navy-1888",
+                "date": "1888-12-17",
+                "zoom": 6.2,
+                "lng": 118.967,
+                "lat": 36.734
+              },
+              {
+                "atMs": 18055,
+                "eventId": "hanyang-1890",
+                "date": "1890-12-01",
+                "zoom": 6.2,
+                "lng": 111.047,
+                "lat": 29.718
+              },
+              {
+                "atMs": 27594,
+                "eventId": "hanyang-1890",
+                "date": "1890-12-01",
+                "zoom": 6.2,
+                "lng": 111.047,
+                "lat": 29.718
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "title": {
+        "zh": "第十二章 甲午战争（1894—1895）",
+        "en": "Chapter 12: The First Sino-Japanese War (1894–1895)"
+      },
+      "music": {
+        "src": "audio/music/mq-11.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c11s1",
+          "eventIds": [
+            "jiawu-1894",
+            "fengdao-1894",
+            "chenghuan-1894"
+          ],
+          "atlasTime": "1894-07-01",
+          "audio": "audio/c11s1-yunjian.m4a",
+          "text": {
+            "zh": "光绪二十年，即公元一八九四年，日本借朝鲜问题挑起战端，甲午战争爆发。七月二十五日，日本联合舰队在朝鲜丰岛附近袭击清军运兵船，击沉高升号。数日后，日军进攻驻守朝鲜成欢的清军，清军战败后向牙山方向退却。聂士成等率部突围，甲午陆战由此展开。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiawu-1894",
+                "date": "1894-07-01",
+                "zoom": 6.2,
+                "lng": 122.537,
+                "lat": 37.744
+              },
+              {
+                "atMs": 8320,
+                "eventId": "fengdao-1894",
+                "date": "1894-07-25",
+                "zoom": 6.2,
+                "lng": 123.787,
+                "lat": 36.138
+              },
+              {
+                "atMs": 16422,
+                "eventId": "chenghuan-1894",
+                "date": "1894-07-29",
+                "zoom": 6.2,
+                "lng": 123.787,
+                "lat": 36.138
+              },
+              {
+                "atMs": 24076,
+                "eventId": "chenghuan-1894",
+                "date": "1894-07-29",
+                "zoom": 6.2,
+                "lng": 123.897,
+                "lat": 36.148
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s2",
+          "eventIds": [
+            "pyongyang-1894",
+            "yellow-sea-1894"
+          ],
+          "atlasTime": "1894-09-15",
+          "audio": "audio/c11s2-yunjian.m4a",
+          "text": {
+            "zh": "九月，清军集结平壤与日军决战，激战一日后败退，退回鸭绿江以北。平壤失守后，朝鲜战局急转直下。九月十七日，北洋水师在黄海大东沟附近与日本联合舰队遭遇。黄海海战激战数小时，北洋水师损失多艘军舰，失去黄海制海权。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "pyongyang-1894",
+                "date": "1894-09-15",
+                "zoom": 6.2,
+                "lng": 122.527,
+                "lat": 38.28
+              },
+              {
+                "atMs": 7601,
+                "eventId": "pyongyang-1894",
+                "date": "1894-09-15",
+                "zoom": 6.2,
+                "lng": 122.527,
+                "lat": 38.28
+              },
+              {
+                "atMs": 11579,
+                "eventId": "yellow-sea-1894",
+                "date": "1894-09-17",
+                "zoom": 6.2,
+                "lng": 119.777,
+                "lat": 37.744
+              },
+              {
+                "atMs": 18008,
+                "eventId": "yellow-sea-1894",
+                "date": "1894-09-17",
+                "zoom": 6.2,
+                "lng": 119.777,
+                "lat": 37.744
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s3",
+          "eventIds": [
+            "jiuliancheng-1894",
+            "liaodong-1894",
+            "weihaiwei-1895",
+            "penghu-1895"
+          ],
+          "atlasTime": "1894-10-26",
+          "audio": "audio/c11s3-yunjian.m4a",
+          "text": {
+            "zh": "十月，日军在鸭绿江架桥渡江，进攻九连城与安东，清军鸭绿江防线崩溃。此后日军进入辽东，接连攻占安东、金州与旅顺。日军在旅顺制造大屠杀，北洋海防体系随之崩溃。光绪二十一年，即公元一八九五年初，日军海陆夹攻威海卫，北洋水师困守刘公岛。提督丁汝昌拒降自尽，北洋水师全军覆没。三月，日军进攻澎湖，清军抵抗失利，马公陷落，清廷在谈判中更为被动。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiuliancheng-1894",
+                "date": "1894-10-26",
+                "zoom": 6.2,
+                "lng": 121.157,
+                "lat": 39.391
+              },
+              {
+                "atMs": 8335,
+                "eventId": "liaodong-1894",
+                "date": "1894-11-21",
+                "zoom": 6.2,
+                "lng": 118.037,
+                "lat": 38.057
+              },
+              {
+                "atMs": 13933,
+                "eventId": "liaodong-1894",
+                "date": "1894-11-21",
+                "zoom": 6.2,
+                "lng": 118.037,
+                "lat": 38.057
+              },
+              {
+                "atMs": 19613,
+                "eventId": "weihaiwei-1895",
+                "date": "1895-02-01",
+                "zoom": 6.2,
+                "lng": 118.897,
+                "lat": 36.744
+              },
+              {
+                "atMs": 28221,
+                "eventId": "weihaiwei-1895",
+                "date": "1895-02-01",
+                "zoom": 6.2,
+                "lng": 118.897,
+                "lat": 36.744
+              },
+              {
+                "atMs": 33247,
+                "eventId": "penghu-1895",
+                "date": "1895-03-24",
+                "zoom": 6.2,
+                "lng": 116.347,
+                "lat": 22.685
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s4",
+          "eventIds": [
+            "shimonoseki-1895",
+            "triple-intervention-1895"
+          ],
+          "atlasTime": "1895-04-17",
+          "audio": "audio/c11s4-yunjian.m4a",
+          "text": {
+            "zh": "四月十七日，李鸿章在日本马关与日方签订《马关条约》。条约规定割让台湾、澎湖与辽东半岛，赔款二亿两，并允许日本在华设厂。这份条约震动朝野，列强也乘机加紧对中国的争夺。随后俄、德、法三国出面干涉，迫使日方将辽东半岛归还清朝。清廷以三千万两白银赎回辽东半岛，三国干涉还辽至此落地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shimonoseki-1895",
+                "date": "1895-04-17",
+                "zoom": 6.2,
+                "lng": 127.717,
+                "lat": 33.149
+              },
+              {
+                "atMs": 5565,
+                "eventId": "shimonoseki-1895",
+                "date": "1895-04-17",
+                "zoom": 6.2,
+                "lng": 127.717,
+                "lat": 33.149
+              },
+              {
+                "atMs": 13681,
+                "eventId": "shimonoseki-1895",
+                "date": "1895-04-17",
+                "zoom": 6.2,
+                "lng": 127.717,
+                "lat": 33.149
+              },
+              {
+                "atMs": 19136,
+                "eventId": "triple-intervention-1895",
+                "date": "1895-04-23",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 26257,
+                "eventId": "triple-intervention-1895",
+                "date": "1895-04-23",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "title": {
+        "zh": "第十三章 乙未保台与台湾抗日（1895—1898）",
+        "en": "Chapter 13: The Defense of Taiwan and Anti-Japanese Resistance (1895–1898)"
+      },
+      "music": {
+        "src": "audio/music/mq-12.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c12s1",
+          "eventIds": [
+            "taiwan-governor-1895",
+            "taiwan-republic-1895",
+            "yiwei-war-1895"
+          ],
+          "atlasTime": "1895-05-21",
+          "audio": "audio/c12s1-yunjian.m4a",
+          "text": {
+            "zh": "光绪二十一年五月，日本在台北设立台湾总督府，桦山资纪任首任总督，开始殖民统治。消息传来，台湾士绅与官员在台北宣布成立台湾民主国，年号永清。他们试图阻止日本接收台湾，但日军很快在澳底登陆。台湾军民展开乙未战争，从台北一路抵抗到台南。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taiwan-governor-1895",
+                "date": "1895-05-21",
+                "zoom": 6.2,
+                "lng": 118.337,
+                "lat": 24.155
+              },
+              {
+                "atMs": 8669,
+                "eventId": "taiwan-republic-1895",
+                "date": "1895-05-25",
+                "zoom": 6.2,
+                "lng": 118.337,
+                "lat": 24.155
+              },
+              {
+                "atMs": 16082,
+                "eventId": "yiwei-war-1895",
+                "date": "1895-05-29",
+                "zoom": 6.2,
+                "lng": 118.337,
+                "lat": 24.155
+              },
+              {
+                "atMs": 21843,
+                "eventId": "yiwei-war-1895",
+                "date": "1895-05-29",
+                "zoom": 6.2,
+                "lng": 118.337,
+                "lat": 24.155
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s2",
+          "eventIds": [
+            "hsinchu-1895",
+            "sanxia-1895",
+            "hubei-arsenal-1895",
+            "miaoli-1895",
+            "dajia-1895",
+            "baguashan-1895"
+          ],
+          "atlasTime": "1895-07-10",
+          "audio": "audio/c12s2-yunjian.m4a",
+          "text": {
+            "zh": "七月，日军进攻新竹，台湾义军与黑旗军据城抵抗，激战后新竹失守。同月，日军在三角涌一带遭台湾义军伏击，伤亡较重。就在东南海疆烽火未息之际，张之洞在汉阳奏设湖北枪炮厂，引进德国机器制造枪炮。这座枪炮厂后来改称汉阳兵工厂，其“汉阳造”步枪长期装备中国军队。八月，日军进攻苗栗，台湾义军与黑旗军抵抗后撤退，苗栗失守。日军随后渡大甲溪进攻台中，义军依托河岸阻击，最终失利。月底，日军进攻彰化八卦山，台湾义军与黑旗军据险抵抗，激战后彰化失守，吴汤兴、徐骧等阵亡。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hsinchu-1895",
+                "date": "1895-07-10",
+                "zoom": 6.2,
+                "lng": 117.747,
+                "lat": 23.923
+              },
+              {
+                "atMs": 7566,
+                "eventId": "sanxia-1895",
+                "date": "1895-07-13",
+                "zoom": 6.2,
+                "lng": 118.147,
+                "lat": 24.054
+              },
+              {
+                "atMs": 13609,
+                "eventId": "hubei-arsenal-1895",
+                "date": "1895-08-01",
+                "zoom": 6.2,
+                "lng": 111.047,
+                "lat": 29.718
+              },
+              {
+                "atMs": 22945,
+                "eventId": "hubei-arsenal-1895",
+                "date": "1895-08-01",
+                "zoom": 6.2,
+                "lng": 111.047,
+                "lat": 29.718
+              },
+              {
+                "atMs": 30334,
+                "eventId": "miaoli-1895",
+                "date": "1895-08-14",
+                "zoom": 6.2,
+                "lng": 117.597,
+                "lat": 23.681
+              },
+              {
+                "atMs": 37303,
+                "eventId": "dajia-1895",
+                "date": "1895-08-22",
+                "zoom": 6.2,
+                "lng": 117.397,
+                "lat": 23.47
+              },
+              {
+                "atMs": 43726,
+                "eventId": "baguashan-1895",
+                "date": "1895-08-28",
+                "zoom": 6.2,
+                "lng": 117.327,
+                "lat": 23.188
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s3",
+          "eventIds": [
+            "tainan-fall-1895",
+            "liaonan-treaty-1895",
+            "lushun-aftermath-1895",
+            "jian-dashi-1895"
+          ],
+          "atlasTime": "1895-10-21",
+          "audio": "audio/c12s3-yunjian.m4a",
+          "text": {
+            "zh": "十月，日军进攻台南，刘永福内渡，台湾民主国灭亡，乙未战争结束。台湾由此进入日本殖民统治时期，但各地抵抗并未停止。十一月，中日签订《辽南条约》，清廷以三千万两白银赎回辽东半岛。日军撤出旅顺、大连后，清军接收旅顺，重建海防与地方秩序。年底，简大狮在台北大稻埕一带起事抗日，袭击日军据点。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tainan-fall-1895",
+                "date": "1895-10-21",
+                "zoom": 6.2,
+                "lng": 116.977,
+                "lat": 22.111
+              },
+              {
+                "atMs": 7812,
+                "eventId": "tainan-fall-1895",
+                "date": "1895-10-21",
+                "zoom": 6.2,
+                "lng": 116.977,
+                "lat": 22.111
+              },
+              {
+                "atMs": 13784,
+                "eventId": "liaonan-treaty-1895",
+                "date": "1895-11-08",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 21283,
+                "eventId": "lushun-aftermath-1895",
+                "date": "1895-12-21",
+                "zoom": 6.2,
+                "lng": 118.037,
+                "lat": 38.057
+              },
+              {
+                "atMs": 28196,
+                "eventId": "jian-dashi-1895",
+                "date": "1895-12-31",
+                "zoom": 6.2,
+                "lng": 118.287,
+                "lat": 24.185
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s4",
+          "eventIds": [
+            "zhishanyan-1896",
+            "yunlin-1896",
+            "tieguoshan-1896",
+            "lin-shaomao-1898"
+          ],
+          "atlasTime": "1896-01-01",
+          "audio": "audio/c12s4-yunjian.m4a",
+          "text": {
+            "zh": "光绪二十二年正月，即公元一八九六年，台北士林芝山岩的日本教师遭抗日民众袭击，日方随后展开报复扫荡。同年六月，日军在云林一带进行报复性扫荡，造成大量平民死亡，史称云林事件。云林古坑的铁国山成为抗日据点，柯铁虎等人坚持游击战，多次击退日军围剿。光绪二十四年，即公元一八九八年，林少猫在屏东一带组织抗日，控制地方并袭击日军。林少猫坚持数年后失败，但台湾各地的抗日斗争仍未平息。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhishanyan-1896",
+                "date": "1896-01-01",
+                "zoom": 6.2,
+                "lng": 118.307,
+                "lat": 24.225
+              },
+              {
+                "atMs": 11168,
+                "eventId": "yunlin-1896",
+                "date": "1896-06-19",
+                "zoom": 6.2,
+                "lng": 117.317,
+                "lat": 22.826
+              },
+              {
+                "atMs": 19898,
+                "eventId": "tieguoshan-1896",
+                "date": "1896-06-30",
+                "zoom": 6.2,
+                "lng": 117.362,
+                "lat": 22.79
+              },
+              {
+                "atMs": 28178,
+                "eventId": "lin-shaomao-1898",
+                "date": "1898-12-01",
+                "zoom": 6.2,
+                "lng": 117.317,
+                "lat": 21.658
+              },
+              {
+                "atMs": 37317,
+                "eventId": "lin-shaomao-1898",
+                "date": "1898-12-01",
+                "zoom": 6.2,
+                "lng": 117.317,
+                "lat": 21.658
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "title": {
+        "zh": "第十四章 清末改革与立宪运动（1898—1910）",
+        "en": "Chapter 14: Late Qing Reform and the Constitutional Movement (1898–1910)"
+      },
+      "music": {
+        "src": "audio/music/mq-13.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c13s1",
+          "eventIds": [
+            "scramble-1898",
+            "wuxu-1898",
+            "boxer-1900",
+            "mutual-protection-1900"
+          ],
+          "atlasTime": "1898-03-06",
+          "audio": "audio/c13s1-yunjian.m4a",
+          "text": {
+            "zh": "光绪二十四年，即公元一八九八年，德国强迫清廷租借胶州湾，俄、英、法、日等国纷纷租借港湾。列强划分势力范围，中国面临被瓜分的危机。同年六月，光绪帝颁布“明定国是”诏书，戊戌变法开始。九月，慈禧太后发动政变，变法失败，史称百日维新。光绪二十六年，即公元一九零零年，义和团进入北京，清廷对列强宣战。八国联军攻占北京，慈禧太后西逃，次年签订《辛丑条约》。义和团运动期间，刘坤一、张之洞等东南督抚与列强驻上海领事达成东南互保。东南互保避免战火波及东南各省，也显露清廷中央权威的衰落。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "scramble-1898",
+                "date": "1898-03-06",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 10895,
+                "eventId": "scramble-1898",
+                "date": "1898-03-06",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 15156,
+                "eventId": "wuxu-1898",
+                "date": "1898-06-11",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 20808,
+                "eventId": "wuxu-1898",
+                "date": "1898-06-11",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 26787,
+                "eventId": "boxer-1900",
+                "date": "1900-06-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 34249,
+                "eventId": "boxer-1900",
+                "date": "1900-06-01",
+                "toDate": "1900-06-26",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 40799,
+                "eventId": "mutual-protection-1900",
+                "date": "1900-06-26",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              },
+              {
+                "atMs": 49338,
+                "eventId": "mutual-protection-1900",
+                "date": "1900-06-26",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s2",
+          "eventIds": [
+            "xinzheng-1901",
+            "abolish-exam-1905",
+            "shanghai-works-1905",
+            "five-ministers-1905"
+          ],
+          "atlasTime": "1901-01-01",
+          "audio": "audio/c13s2-yunjian.m4a",
+          "text": {
+            "zh": "光绪二十七年，即公元一九零一年起，清廷推行清末新政，改革官制、练兵兴学。新政试图挽救统治危机，但未能阻止革命形势的发展。光绪三十一年，即公元一九零五年九月，清廷诏令自次年起停止科举，延续千年的科举制度终结。同年十月，上海地方绅商成立城厢内外总工程局，办理市政、警务与公益。十二月，清廷派载泽、端方等五大臣出洋考察宪政。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xinzheng-1901",
+                "date": "1901-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 8881,
+                "eventId": "xinzheng-1901",
+                "date": "1901-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 14639,
+                "eventId": "abolish-exam-1905",
+                "date": "1905-09-02",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 24734,
+                "eventId": "shanghai-works-1905",
+                "date": "1905-10-01",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              },
+              {
+                "atMs": 32607,
+                "eventId": "five-ministers-1905",
+                "date": "1905-12-07",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s3",
+          "eventIds": [
+            "tianjin-autonomy-1906",
+            "preparatory-constitution-1906",
+            "constitution-outline-1908",
+            "local-autonomy-1909",
+            "autonomy-institute-1909",
+            "consultative-1909"
+          ],
+          "atlasTime": "1906-08-01",
+          "audio": "audio/c13s3-yunjian.m4a",
+          "text": {
+            "zh": "光绪三十二年，即公元一九零六年，袁世凯在天津试办地方自治，设立天津自治局。同年九月，清廷宣布“预备仿行宪政”，但进展缓慢，未能挽回人心。光绪三十四年，即公元一九零八年，清廷颁布《钦定宪法大纲》，规定君上大权，并以九年为预备立宪期限。宣统元年，即公元一九零九年一月，清廷颁布《城镇乡地方自治章程》，推行地方自治。同年，清廷令各省设立自治研究所，培养地方自治人才。同年十月，各省咨议局成立，立宪派借此扩大政治影响。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tianjin-autonomy-1906",
+                "date": "1906-08-01",
+                "zoom": 6.2,
+                "lng": 113.977,
+                "lat": 38.381
+              },
+              {
+                "atMs": 8468,
+                "eventId": "preparatory-constitution-1906",
+                "date": "1906-09-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 15738,
+                "eventId": "constitution-outline-1908",
+                "date": "1908-08-27",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 26275,
+                "eventId": "local-autonomy-1909",
+                "date": "1909-01-18",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 35192,
+                "eventId": "autonomy-institute-1909",
+                "date": "1909-06-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 40965,
+                "eventId": "consultative-1909",
+                "date": "1909-10-14",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s4",
+          "eventIds": [
+            "parliament-petition-1910",
+            "consultative-federation-1910",
+            "zizhengyuan-1910",
+            "censure-1910"
+          ],
+          "atlasTime": "1910-01-16",
+          "audio": "audio/c13s4-yunjian.m4a",
+          "text": {
+            "zh": "宣统二年，即公元一九一零年，各省咨议局与商会等团体发起国会请愿运动。请愿要求缩短预备立宪期限、速开国会，清廷仅作小幅让步。同年八月，各省咨议局代表在北京成立联合会，协调请愿与立宪事宜。十月，资政院开院，成为清末立宪派参与中央政治的重要平台。十二月，资政院弹劾军机大臣，要求设立责任内阁，与清廷发生正面冲突。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "parliament-petition-1910",
+                "date": "1910-01-16",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 8195,
+                "eventId": "parliament-petition-1910",
+                "date": "1910-01-16",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 14867,
+                "eventId": "consultative-federation-1910",
+                "date": "1910-08-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 21919,
+                "eventId": "zizhengyuan-1910",
+                "date": "1910-10-03",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 28413,
+                "eventId": "censure-1910",
+                "date": "1910-12-18",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "title": {
+        "zh": "第十五章 辛亥革命与清帝退位（1911—1912）",
+        "en": "Chapter 15: The 1911 Revolution and the Abdication of the Qing Emperor (1911–1912)"
+      },
+      "music": {
+        "src": "audio/music/mq-14.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c14s1",
+          "eventIds": [
+            "royal-cabinet-1911",
+            "baolu-1911",
+            "xianyouhui-1911"
+          ],
+          "atlasTime": "1911-05-08",
+          "audio": "audio/c14s1-yunjian.m4a",
+          "text": {
+            "zh": "宣统三年，即公元一九一一年五月，清廷成立新内阁，十三名阁员中皇族占七人，被称为“皇族内阁”。立宪派大失所望，进一步转向革命。同年六月，清廷宣布铁路国有，激起四川保路运动。清廷调湖北新军入川镇压，削弱了武汉防务，为后来的革命起义创造了条件。宪友会在北京成立，试图整合立宪派力量推动宪政。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "royal-cabinet-1911",
+                "date": "1911-05-08",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 10711,
+                "eventId": "royal-cabinet-1911",
+                "date": "1911-05-08",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 14745,
+                "eventId": "baolu-1911",
+                "date": "1911-06-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 20455,
+                "eventId": "baolu-1911",
+                "date": "1911-06-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 28427,
+                "eventId": "xianyouhui-1911",
+                "date": "1911-06-04",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c14s2",
+          "eventIds": [
+            "wuchang-1911",
+            "hankou-1911",
+            "changsha-1911",
+            "xian-1911",
+            "luanzhou-1911"
+          ],
+          "atlasTime": "1911-10-10",
+          "audio": "audio/c14s2-yunjian.m4a",
+          "text": {
+            "zh": "十月十日，新军在武昌起义，攻占湖广总督署，辛亥革命爆发。各省随后纷纷响应，清朝统治迅速瓦解。同月，革命军与清军在汉口激战，冯国璋率北洋军进攻，汉口一度失守。十月二十二日，湖南革命党人与新军起义，攻占长沙，成立湖南军政府。同日，陕西新军起义，攻占西安，成立秦陇复汉军政府。十月底，新军第二十镇在滦州发动兵谏，要求速行立宪、组织责任内阁。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wuchang-1911",
+                "date": "1911-10-10",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 29.668
+              },
+              {
+                "atMs": 7104,
+                "eventId": "wuchang-1911",
+                "date": "1911-10-10",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 29.668
+              },
+              {
+                "atMs": 11671,
+                "eventId": "hankou-1911",
+                "date": "1911-10-18",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 29.769
+              },
+              {
+                "atMs": 19607,
+                "eventId": "changsha-1911",
+                "date": "1911-10-22",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              },
+              {
+                "atMs": 27501,
+                "eventId": "xian-1911",
+                "date": "1911-10-22",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 34182,
+                "eventId": "luanzhou-1911",
+                "date": "1911-10-29",
+                "zoom": 6.2,
+                "lng": 115.477,
+                "lat": 39.007
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c14s3",
+          "eventIds": [
+            "taiyuan-1911",
+            "kunming-1911",
+            "nanchang-1911",
+            "constitution-19-1911",
+            "shanghai-1911",
+            "hangzhou-1911"
+          ],
+          "atlasTime": "1911-10-29",
+          "audio": "audio/c14s3-yunjian.m4a",
+          "text": {
+            "zh": "十月二十九日，山西新军起义，攻占太原，成立山西军政府。次日，云南新军起义，攻占昆明，成立云南军政府，蔡锷任都督。十月底，江西新军起义，攻占南昌，成立江西军政府。十一月三日，清廷颁布《宪法重大信条十九条》，试图挽回立宪派，但为时已晚。同日，上海革命党人与商团起义，攻占江南制造总局，成立沪军都督府。次日，浙江革命党人与新军起义，攻占杭州，成立浙江军政府。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taiyuan-1911",
+                "date": "1911-10-29",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 6963,
+                "eventId": "kunming-1911",
+                "date": "1911-10-30",
+                "zoom": 6.2,
+                "lng": 99.487,
+                "lat": 24.165
+              },
+              {
+                "atMs": 14470,
+                "eventId": "nanchang-1911",
+                "date": "1911-10-31",
+                "zoom": 6.2,
+                "lng": 112.667,
+                "lat": 27.833
+              },
+              {
+                "atMs": 20847,
+                "eventId": "constitution-19-1911",
+                "date": "1911-11-03",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 29280,
+                "eventId": "shanghai-1911",
+                "date": "1911-11-03",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              },
+              {
+                "atMs": 37524,
+                "eventId": "hangzhou-1911",
+                "date": "1911-11-04",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c14s4",
+          "eventIds": [
+            "suzhou-1911",
+            "fuzhou-1911",
+            "guangzhou-1911",
+            "hanyang-1911",
+            "jiangzhe-lianjun-1911",
+            "chengdu-1911"
+          ],
+          "atlasTime": "1911-11-05",
+          "audio": "audio/c14s4-yunjian.m4a",
+          "text": {
+            "zh": "十一月五日，江苏巡抚程德全宣布独立，苏州光复。十一月九日，福建革命党人与新军起义，攻占福州，成立福建军政府。同日，广东各界宣布独立，广州光复，成立广东军政府。十一月中旬，黄兴率革命军在汉阳与北洋军激战，最终失利，革命军退守，武汉战局转入僵持。同月，江浙联军在镇江组建，随后自镇江会攻南京。十一月二十七日，四川军政府在成都成立，宣布独立，四川保路运动转入革命阶段。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suzhou-1911",
+                "date": "1911-11-05",
+                "zoom": 6.2,
+                "lng": 117.397,
+                "lat": 30.475
+              },
+              {
+                "atMs": 5791,
+                "eventId": "fuzhou-1911",
+                "date": "1911-11-09",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 13559,
+                "eventId": "guangzhou-1911",
+                "date": "1911-11-09",
+                "zoom": 6.2,
+                "lng": 110.037,
+                "lat": 22.242
+              },
+              {
+                "atMs": 19895,
+                "eventId": "hanyang-1911",
+                "date": "1911-11-17",
+                "zoom": 6.2,
+                "lng": 111.047,
+                "lat": 29.718
+              },
+              {
+                "atMs": 30074,
+                "eventId": "jiangzhe-lianjun-1911",
+                "date": "1911-11-20",
+                "zoom": 6.2,
+                "lng": 116.227,
+                "lat": 31.383
+              },
+              {
+                "atMs": 36029,
+                "eventId": "chengdu-1911",
+                "date": "1911-11-27",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c14s5",
+          "eventIds": [
+            "nanjing-1911",
+            "north-south-talks-1911",
+            "abdication-1912"
+          ],
+          "atlasTime": "1911-12-02",
+          "audio": "audio/c14s5-yunjian.m4a",
+          "text": {
+            "zh": "十二月二日，江浙联军攻克南京，为中华民国临时政府定都南京奠定基础。南京光复后，南北双方在上海开始议和，讨论停战、政体与清帝退位安排。经过反复谈判，清室接受优待条件，同意退位。一九一二年二月十二日，隆裕太后以宣统帝名义颁布退位诏书，清朝灭亡。中国两千多年的帝制就此结束，历史翻开新的一页。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nanjing-1911",
+                "date": "1911-12-02",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 7940,
+                "eventId": "north-south-talks-1911",
+                "date": "1911-12-18",
+                "zoom": 5.93,
+                "lng": 113.714,
+                "lat": 35.037
+              },
+              {
+                "atMs": 16085,
+                "eventId": "north-south-talks-1911",
+                "date": "1911-12-18",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              },
+              {
+                "atMs": 21424,
+                "eventId": "abdication-1912",
+                "date": "1912-02-12",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 29011,
+                "eventId": "abdication-1912",
+                "date": "1912-02-12",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}

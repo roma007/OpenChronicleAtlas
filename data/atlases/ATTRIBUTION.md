@@ -282,6 +282,17 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
+明清专题首版讲解音频（15 章 / 58 段 / 286 句 / 7962 字 / 约 32.5 分钟；2026-12-19）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+
+- 文本：由 `scripts/story-src/ming-qing-ch0-1.mjs`、`ming-qing-ch2-3.mjs`、`ming-qing-ch4-5.mjs`、`ming-qing-ch6-7.mjs`、`ming-qing-ch8-9.mjs`、`ming-qing-ch10-11.mjs`、`ming-qing-ch12-13.mjs`、`ming-qing-ch14.mjs` 生成，对照
+  `data/atlases/ming-qing/events/events.json` 全部 154 条既有事件（1368 明建立至 1912 清帝退位，未新增或改写事件、路线、疆域面），
+  经 `scripts/build-ming-qing-story.mjs` 写入 `data/atlases/ming-qing/stories/ming-qing.json`；
+- 音频：`data/atlases/ming-qing/audio/<段id>-yunjian.m4a`（与长征专题同规格：
+  `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
+- 配乐：`data/atlases/ming-qing/audio/music/mq-00.m4a` … `mq-14.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps 立体声，
+  时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
+- 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
+
 ## 背景音乐（原创合成）
 
 长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：
