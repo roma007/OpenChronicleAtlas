@@ -1,0 +1,2919 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "three-kingdoms-story",
+  "atlasId": "three-kingdoms",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "三国：群雄逐鹿到三家归晋",
+    "en": "Three Kingdoms: From Warlords to the Jin Reunification"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "第一章 群雄并起：关东与江淮",
+        "en": "Chapter 1: Warlords Rise Across the Empire"
+      },
+      "music": {
+        "src": "audio/music/sg-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "cao-chenliu-190",
+            "gongsun-du-190",
+            "liubiao-jingzhou-190",
+            "mie-wu-279"
+          ],
+          "atlasTime": "0190-02-01",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "中平六年董卓入京专权，初平元年二月，曹操在陈留己吾起兵，响应关东诸侯讨董。同年，公孙度经同郡徐荣推荐，被董卓任为辽东太守；到任后厉行威刑，诛灭郡中豪强。公孙度东伐高句丽，西击乌桓，又渡海取东莱诸县，自立为辽东侯、平州牧；公孙氏据辽东近五十年，历四世，至238年为司马懿所灭。初平元年，荆州刺史王叡为孙坚所杀，董卓以刘表继任；刘表单骑入宜城，诱杀宗贼首领，招降其众，遂据有荆州，徙治襄阳。刘表在荆州近二十年，保境安民，招纳士人，但晚年优柔寡断，未能应对曹操南征。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "cao-chenliu-190",
+                "date": "0190-02-01",
+                "zoom": 6.2,
+                "lng": 114.55,
+                "lat": 34.75
+              },
+              {
+                "atMs": 9331,
+                "eventId": "gongsun-du-190",
+                "date": "0190-03-01",
+                "zoom": 5.2,
+                "lng": 122.8,
+                "lat": 40.8
+              },
+              {
+                "atMs": 19030,
+                "eventId": "gongsun-du-190",
+                "date": "0190-03-01",
+                "zoom": 6,
+                "lng": 122.5,
+                "lat": 40.8
+              },
+              {
+                "atMs": 33496,
+                "eventId": "liubiao-jingzhou-190",
+                "date": "0190-03-01",
+                "zoom": 6.2,
+                "lng": 112.14,
+                "lat": 32.02
+              },
+              {
+                "atMs": 46560,
+                "eventId": "liubiao-jingzhou-190",
+                "date": "0190-03-01",
+                "toDate": "0190-03-31",
+                "zoom": 6.2
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "jieqiao-gongsun-191",
+            "jieqiao-yuan-191",
+            "qingzhou-troops-192"
+          ],
+          "atlasTime": "0191-12-01",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "初平二年冬，公孙瓒以弟公孙越之死归咎袁绍，屯兵磐河，举兵南攻冀州。在界桥，袁绍亲率步兵数万迎战，令麴义以八百先登死士为前驱、强弩千张夹承其后，大破公孙瓒精锐骑兵，斩其将严纲。此役使公孙瓒由攻转守，袁绍得以夺取冀州，为统一河北奠定基础，也是汉末军阀争夺地盘的第一场大会战。初平三年，曹操入兖州，击败青州黄巾，收编降众三十余万，选其精锐组成青州兵，成为此后征战的核心力量。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jieqiao-gongsun-191",
+                "date": "0191-12-01",
+                "zoom": 6,
+                "lng": 115.7,
+                "lat": 36.9
+              },
+              {
+                "atMs": 8192,
+                "eventId": "jieqiao-yuan-191",
+                "date": "0191-12-01",
+                "zoom": 5.8,
+                "lng": 115.7,
+                "lat": 36.9
+              },
+              {
+                "atMs": 21101,
+                "eventId": "jieqiao-yuan-191",
+                "date": "0191-12-01",
+                "toDate": "0191-12-31",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 31650,
+                "eventId": "qingzhou-troops-192",
+                "date": "0192-04-01",
+                "toDate": "0192-05-01",
+                "zoom": 6,
+                "lng": 115.03,
+                "lat": 35.76
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "gongsun-zan-193",
+            "liuzhang-yizhou-194",
+            "yuanshu-shouchun-194"
+          ],
+          "atlasTime": "0193-10-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "初平四年冬，公孙瓒与幽州牧刘虞矛盾激化；刘虞率兵攻瓒失败，反被执杀于蓟。刘虞在幽州颇得人心，其死使公孙瓒失去当地士民支持，此后据幽州与袁绍长期争战。兴平元年，益州牧刘焉病卒，赵韪等推举其子刘璋继任；刘璋温仁软弱，先平赵韪之乱，后与张鲁相攻。刘璋统治益州二十年，至214年为刘备所取代。同年，袁术在封丘等地为曹操、袁绍所败，率众东走淮南，据九江郡寿春，署置官吏，成为淮南最大的割据力量。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "gongsun-zan-193",
+                "date": "0193-10-01",
+                "zoom": 6.2,
+                "lng": 116.4,
+                "lat": 39.9
+              },
+              {
+                "atMs": 8180,
+                "eventId": "gongsun-zan-193",
+                "date": "0193-10-01",
+                "toDate": "0193-10-31",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 17271,
+                "eventId": "liuzhang-yizhou-194",
+                "date": "0194-01-01",
+                "zoom": 6.2,
+                "lng": 104.07,
+                "lat": 30.67
+              },
+              {
+                "atMs": 28309,
+                "eventId": "liuzhang-yizhou-194",
+                "date": "0194-01-01",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 34284,
+                "eventId": "yuanshu-shouchun-194",
+                "date": "0194-01-01",
+                "zoom": 6.2,
+                "lng": 117.27,
+                "lat": 32.58
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s4",
+          "eventIds": [
+            "sunce-jiangdong-195",
+            "lvbu-xuzhou-196",
+            "sunce-kuaiji-196",
+            "ying-xian-di-196",
+            "gaopingling-249"
+          ],
+          "atlasTime": "0195-08-01",
+          "audio": "audio/c0s4-yunjian.m4a",
+          "text": {
+            "zh": "兴平二年，孙策以助袁术攻刘繇为名，自历阳渡江，先破横江、当利，转战牛渚、秣陵，进至曲阿击走刘繇，十余日间得兵二万余、马千余匹。建安元年六月，吕布应袁术之约，自小沛袭取下邳，俘虏刘备妻子，反客为主自称徐州牧，使刘备屯小沛。同年，孙策又破吴郡严白虎，引兵渡浙江攻会稽；太守王朗据固陵坚守，孙策用叔父孙静之计夜燃火为疑兵、分军由查渎道突袭高迁屯，王朗败走东冶，孙策追破之，王朗投降。建安元年七月，献帝在杨奉、韩暹、董承等护送下还洛阳，宫室残破、百官乏食；曹操采纳荀彧之议，率军至洛阳，以漕运艰难为由，于八月奉车驾东迁许县。献帝以曹操为大将军、封武平侯，此后曹操以天子名义号令诸侯，在政治上取得对各路势力的优势。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sunce-jiangdong-195",
+                "date": "0195-08-01",
+                "toDate": "0195-08-31",
+                "zoom": 6,
+                "lng": 119.6,
+                "lat": 32
+              },
+              {
+                "atMs": 14976,
+                "eventId": "lvbu-xuzhou-196",
+                "date": "0196-06-01",
+                "toDate": "0196-07-01",
+                "zoom": 6.2,
+                "lng": 117.95,
+                "lat": 34.3
+              },
+              {
+                "atMs": 25961,
+                "eventId": "sunce-kuaiji-196",
+                "date": "0196-08-01",
+                "zoom": 6,
+                "lng": 120.58,
+                "lat": 30
+              },
+              {
+                "atMs": 44477,
+                "eventId": "ying-xian-di-196",
+                "date": "0196-08-01",
+                "zoom": 5.6,
+                "lng": 113.2,
+                "lat": 34.3
+              },
+              {
+                "atMs": 61235,
+                "eventId": "ying-xian-di-196",
+                "date": "0196-08-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第二章 中原逐鹿：宛城、下邳与易京",
+        "en": "Chapter 2: Battles for the Central Plains"
+      },
+      "music": {
+        "src": "audio/music/sg-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "wancheng-197",
+            "yuanshu-chengdi-197"
+          ],
+          "atlasTime": "0197-01-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "建安二年正月，曹操率军至淯水，张绣举众投降；曹操纳张济遗孀为妾，张绣愤恨，又闻曹操欲杀己，遂用贾诩之计突袭曹营。曹操仓促应战，败走舞阴，长子曹昂、侄子曹安民、校尉典韦战死，曹操亦中流矢。此战使曹操失去继承人与宿卫大将，张绣则一度据南阳自守；建安四年张绣再降，官渡之战中为曹操所用。建安二年春，袁术用张炯符命，在寿春称帝，建号仲氏，置公卿百官，祠南北郊。此前袁术已据淮南，得孙坚部众与传国玉玺，自以应谶；称帝后孙策、吕布、曹操等相继反对，袁术陷入孤立。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wancheng-197",
+                "date": "0197-01-01",
+                "zoom": 6.2,
+                "lng": 112.53,
+                "lat": 33
+              },
+              {
+                "atMs": 13447,
+                "eventId": "wancheng-197",
+                "date": "0197-01-01",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 22907,
+                "eventId": "wancheng-197",
+                "date": "0197-01-01",
+                "toDate": "0197-01-31",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 34054,
+                "eventId": "yuanshu-chengdi-197",
+                "date": "0197-02-01",
+                "zoom": 6.2,
+                "lng": 117.27,
+                "lat": 32.58
+              },
+              {
+                "atMs": 43159,
+                "eventId": "yuanshu-chengdi-197",
+                "date": "0197-02-01",
+                "zoom": 6.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "xiapi-198",
+            "lvbu-death-198"
+          ],
+          "atlasTime": "0198-09-01",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "建安三年，曹操率军东征吕布，围攻下邳；曹操采纳荀攸、郭嘉之计，决泗水、沂水灌城。围城日久，吕布部将侯成、宋宪、魏续叛降，吕布退守白门楼，最终被擒。十二月，曹操将吕布缢杀，吕布据徐州至此结束；刘备失去徐州，也为曹操统一北方扫除侧翼威胁。下邳之战与稍后的官渡之战相衔接，曹操在东方先取徐州，得以集中兵力北上。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xiapi-198",
+                "date": "0198-09-01",
+                "toDate": "0198-10-01",
+                "zoom": 6.2,
+                "lng": 117.95,
+                "lat": 34.3
+              },
+              {
+                "atMs": 10056,
+                "eventId": "lvbu-death-198",
+                "date": "0198-12-01",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 18519,
+                "eventId": "lvbu-death-198",
+                "date": "0198-12-01",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 28955,
+                "eventId": "lvbu-death-198",
+                "date": "0198-12-01",
+                "zoom": 6.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "yijing-yuan-199",
+            "yijing-gongsun-199"
+          ],
+          "atlasTime": "0199-03-01",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "建安四年春，袁绍率军北上围攻公孙瓒于易京；公孙瓒曾筑高楼、积谷三百万斛，欲持久自守。袁绍掘地道、焚楼橹，公孙瓒部将陆续被围或投降，城破之势已不可挽。易京城破，公孙瓒先杀妻子姊妹，然后自焚而死；公孙瓒之死标志袁绍统一河北。至此袁绍据有冀、青、幽、并四州，成为北方最强势力，也为其南下与曹操争锋铺平道路。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yijing-yuan-199",
+                "date": "0199-03-01",
+                "zoom": 6,
+                "lng": 116.1,
+                "lat": 39.05
+              },
+              {
+                "atMs": 10052,
+                "eventId": "yijing-yuan-199",
+                "date": "0199-03-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 17771,
+                "eventId": "yijing-gongsun-199",
+                "date": "0199-03-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 26622,
+                "eventId": "yijing-gongsun-199",
+                "date": "0199-03-01",
+                "toDate": "0199-03-31",
+                "zoom": 6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "yuanshu-death-199"
+          ],
+          "atlasTime": "0199-06-01",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "建安四年六月，袁术在曹操、刘备等打击下众叛亲离，欲北投袁绍长子袁谭，途中被刘备、朱灵截断去路。袁术退回寿春，行至江亭，粮尽暑热，呕血而死，仲氏政权灭亡，淮南归曹操。从寿春称帝到江亭败亡，袁术不过两年；淮南的归并，使曹操在官渡战前少了一方牵制。同年，刘备在徐州重新聚众，袁绍亦与曹操隔河相望，北方大战已不可避免。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yuanshu-death-199",
+                "date": "0199-06-01",
+                "zoom": 6.2,
+                "lng": 117,
+                "lat": 32.3
+              },
+              {
+                "atMs": 11227,
+                "eventId": "yuanshu-death-199",
+                "date": "0199-06-01",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 20353,
+                "eventId": "yuanshu-death-199",
+                "date": "0199-06-01",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 30079,
+                "eventId": "yuanshu-death-199",
+                "date": "0199-06-01",
+                "toDate": "0199-07-01",
+                "zoom": 6.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第三章 官渡之战与河北统一",
+        "en": "Chapter 3: Guandu and the Unification of the North"
+      },
+      "music": {
+        "src": "audio/music/sg-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "baima-yanjin-200",
+            "baima-yuan-200",
+            "guandu-200",
+            "sunce-death-200"
+          ],
+          "atlasTime": "0200-04-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "建安五年二月，袁绍遣颜良攻东郡太守刘延于白马；四月，曹操用荀攸之计，佯向延津渡河，诱袁绍分兵，自率轻骑东袭白马。关羽于阵中斩颜良，解白马之围；曹操随即沿河西撤，袁绍渡河追击，曹操于延津南设伏，弃辎重诱敌，大破追兵，斩文丑。此役为官渡之战的前哨，袁绍连失颜良、文丑两员大将，曹操则稳住黄河防线。同年，孙策在丹徒山中狩猎时被许贡门客刺伤，不久去世，其弟孙权继领江东。孙策之死使江东由扩张转向守成，孙权在张昭、周瑜等辅佐下续掌孙氏基业。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "baima-yanjin-200",
+                "date": "0200-04-01",
+                "zoom": 6,
+                "lng": 114.52,
+                "lat": 35.58
+              },
+              {
+                "atMs": 13034,
+                "eventId": "baima-yuan-200",
+                "date": "0200-04-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 25607,
+                "eventId": "baima-yuan-200",
+                "date": "0200-04-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 34246,
+                "eventId": "sunce-death-200",
+                "date": "0200-04-01",
+                "zoom": 6,
+                "lng": 119.45,
+                "lat": 32.2
+              },
+              {
+                "atMs": 42614,
+                "eventId": "sunce-death-200",
+                "date": "0200-04-01",
+                "toDate": "0200-05-01",
+                "zoom": 6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "guandu-yuan-200",
+            "guandu-200",
+            "wuchao-200"
+          ],
+          "atlasTime": "0200-08-01",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "建安五年八月，袁绍率十万之众南下，进临官渡，与曹操相持；袁绍不听沮授、田丰之谏，遣颜良、文丑先后败死。十月，袁绍谋士许攸因家人犯法获罪，怒而降曹，告以袁绍粮草尽屯乌巢、守备不严。曹操留荀攸、曹洪守营，自率步骑五千，用袁军旗号夜行，直趋乌巢，围屯纵火。袁绍不听张郃救乌巢之议，仅遣轻骑救援，主力攻曹营不下；乌巢粮尽焚，淳于琼等被杀。袁军军心崩溃，张郃、高览降曹，袁绍仅率八百骑北渡；曹操坑杀降卒七万余，官渡之战奠定曹操统一北方的基础。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "guandu-yuan-200",
+                "date": "0200-08-01",
+                "toDate": "0200-08-31",
+                "zoom": 6,
+                "lng": 113.95,
+                "lat": 34.72
+              },
+              {
+                "atMs": 12228,
+                "eventId": "guandu-200",
+                "date": "0200-10-01",
+                "zoom": 6,
+                "lng": 114.3,
+                "lat": 35
+              },
+              {
+                "atMs": 21569,
+                "eventId": "wuchao-200",
+                "date": "0200-10-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 30801,
+                "eventId": "wuchao-200",
+                "date": "0200-10-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 40101,
+                "eventId": "guandu-200",
+                "date": "0200-10-01",
+                "zoom": 6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "cangting-yuan-201",
+            "liubiao-liubei-201",
+            "yuan-shao-death-202"
+          ],
+          "atlasTime": "0201-04-01",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "建安六年四月，曹操就谷于安民，扬兵河上，击破袁绍仓亭军；袁绍自官渡败后河北势力动摇，仓亭再败使其无力南下。同年，刘备在汝南为曹操所败，南投荆州刘表；刘表亲自郊迎，以上宾之礼待之，使刘备屯新野，为荆州北藩。刘备在新野招纳豪杰、三顾诸葛亮，逐步形成自己的核心集团；刘表则借刘备抵御曹操。建安七年五月，袁绍病卒于邺；其死后长子袁谭、少子袁尚争立，河北分裂，曹操乘机各个击破。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "cangting-yuan-201",
+                "date": "0201-04-01",
+                "toDate": "0201-05-01",
+                "zoom": 6,
+                "lng": 115.8,
+                "lat": 36.11
+              },
+              {
+                "atMs": 12761,
+                "eventId": "liubiao-liubei-201",
+                "date": "0201-09-01",
+                "zoom": 6,
+                "lng": 112.36,
+                "lat": 32.52
+              },
+              {
+                "atMs": 24868,
+                "eventId": "liubiao-liubei-201",
+                "date": "0201-09-01",
+                "toDate": "0201-10-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 33702,
+                "eventId": "yuan-shao-death-202",
+                "date": "0202-05-01",
+                "zoom": 6,
+                "lng": 114.4,
+                "lat": 36.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "yecheng-204"
+          ],
+          "atlasTime": "0204-05-01",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "建安九年，曹操围困邺城，引漳水灌城；袁尚部将审配坚守，最终城破，曹操据有冀州。邺城是袁氏经营多年的根本，城破之后，曹操将据点北移，河北诸郡望风归附。至207年曹操北征乌桓、平定袁氏残部，北方大体统一，中原的注意力开始转向荆州与江东。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yecheng-204",
+                "date": "0204-05-01",
+                "zoom": 6,
+                "lng": 114.4,
+                "lat": 36.3
+              },
+              {
+                "atMs": 9711,
+                "eventId": "yecheng-204",
+                "date": "0204-05-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 17871,
+                "eventId": "yecheng-204",
+                "date": "0204-05-01",
+                "toDate": "0204-05-31",
+                "zoom": 6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第四章 三顾茅庐与赤壁之战",
+        "en": "Chapter 4: The Longzhong Visit and Red Cliffs"
+      },
+      "music": {
+        "src": "audio/music/sg-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "sangu-maolu-207",
+            "white-wolf-207",
+            "gongsun-kang-207"
+          ],
+          "atlasTime": "0207-02-01",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "建安十二年，刘备屯驻新野，三次前往隆中拜访诸葛亮；诸葛亮提出联吴抗曹、跨有荆益的策略。同年，曹操率军出卢龙塞，北征乌桓；在白狼山，曹操击败乌桓与袁氏残部。袁尚、袁熙兵败后奔辽东投公孙康；公孙康恐曹操来攻，又欲借二袁之首自保，遂设伏斩杀二袁，传首曹操。曹操因此不战而得辽东名义归附，北方基本统一，随即把兵锋转向南方。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sangu-maolu-207",
+                "date": "0207-02-01",
+                "toDate": "0207-03-03",
+                "zoom": 6.2,
+                "lng": 112,
+                "lat": 32
+              },
+              {
+                "atMs": 10078,
+                "eventId": "white-wolf-207",
+                "date": "0207-08-01",
+                "zoom": 5.2,
+                "lng": 120.45,
+                "lat": 41.57
+              },
+              {
+                "atMs": 18659,
+                "eventId": "gongsun-kang-207",
+                "date": "0207-09-01",
+                "zoom": 5.2,
+                "lng": 123.17,
+                "lat": 41.27
+              },
+              {
+                "atMs": 30441,
+                "eventId": "gongsun-kang-207",
+                "date": "0207-09-01",
+                "zoom": 5.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "liubiao-death-208",
+            "mie-wu-279",
+            "changban-208"
+          ],
+          "atlasTime": "0208-08-01",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "建安十三年八月，刘表病逝于襄阳，年六十七；长子刘琦与次子刘琮争嗣，蔡瑁、张允等拥立刘琮。同年九月，曹操南征，刘琮举州投降，刘备南走；曹操闻刘备南走，弃辎重，率精骑五千急追，一日一夜行三百余里。曹军在当阳长坂追上刘备，刘备军众十余万、辎重数千辆，日行十余里，被曹军冲散。刘备弃妻子，与诸葛亮、张飞、赵云等数十骑走汉津，会关羽水军退往夏口；赵云抱护后主，张飞据水断桥。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liubiao-death-208",
+                "date": "0208-08-01",
+                "zoom": 6.2,
+                "lng": 112.14,
+                "lat": 32.02
+              },
+              {
+                "atMs": 10848,
+                "eventId": "changban-208",
+                "date": "0208-09-01",
+                "zoom": 6,
+                "lng": 111.79,
+                "lat": 30.82
+              },
+              {
+                "atMs": 23303,
+                "eventId": "changban-208",
+                "date": "0208-09-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 32436,
+                "eventId": "changban-208",
+                "date": "0208-09-01",
+                "toDate": "0208-10-01",
+                "zoom": 6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "chibi-cao-208",
+            "chibi-wu-208"
+          ],
+          "atlasTime": "0208-12-01",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "建安十三年冬，曹操率军自荆州沿江东下，在赤壁与孙刘联军相遇；曹操战船被火攻，退守南郡。孙权命周瑜、程普率水军与刘备联合，在赤壁以火攻击败曹军。曹军多为北方士卒，不习水战，军中又有疫病；孙刘联军熟悉江面，借东南风纵火，曹军战船延烧。赤壁一战阻止了曹操顺江吞并江东的势头，也为刘备取荆州、孙权固江东赢得空间。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chibi-cao-208",
+                "date": "0208-12-01",
+                "zoom": 5.8,
+                "lng": 113.6,
+                "lat": 30.05
+              },
+              {
+                "atMs": 10935,
+                "eventId": "chibi-wu-208",
+                "date": "0208-12-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 17971,
+                "eventId": "chibi-wu-208",
+                "date": "0208-12-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 28483,
+                "eventId": "chibi-cao-208",
+                "date": "0208-12-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s4",
+          "eventIds": [
+            "chibi-cao-208",
+            "chibi-wu-208"
+          ],
+          "atlasTime": "0208-12-01",
+          "audio": "audio/c3s4-yunjian.m4a",
+          "text": {
+            "zh": "赤壁之战后，曹操留曹仁等守南郡，自率主力北还；曹操东下荆州的路线上，赤壁与乌林成为转折点。孙刘联军沿江追赶，刘备表刘琦为荆州刺史，又南征四郡，逐步取得荆州江南之地。此役是汉末以少胜多的著名战例，决定了南北对峙的格局，为三国鼎立揭开序幕。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chibi-cao-208",
+                "date": "0208-12-01",
+                "zoom": 5.8,
+                "lng": 113.6,
+                "lat": 30.05
+              },
+              {
+                "atMs": 10957,
+                "eventId": "chibi-wu-208",
+                "date": "0208-12-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 20058,
+                "eventId": "chibi-cao-208",
+                "date": "0208-12-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第五章 潼关之战与刘备入蜀",
+        "en": "Chapter 5: Tong Pass and Liu Bei's Entry into Shu"
+      },
+      "music": {
+        "src": "audio/music/sg-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "tongguan-liangzhou-211",
+            "tongguan-211"
+          ],
+          "atlasTime": "0211-05-01",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "建安十六年三月，曹操遣钟繇讨张鲁，关西诸将疑为袭己，马超、韩遂、侯选、程银等举兵反，屯兵潼关。七月，曹操亲征，八月至潼关；九月渡渭水，大破关西联军。马超、韩遂败退凉州，曹操控制关中，也为南下汉中、进攻益州奠定基础。马超后来投奔张鲁、刘备，成为刘备取益州的重要助力。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tongguan-liangzhou-211",
+                "date": "0211-05-01",
+                "zoom": 5.8,
+                "lng": 110.25,
+                "lat": 34.6
+              },
+              {
+                "atMs": 11677,
+                "eventId": "tongguan-liangzhou-211",
+                "date": "0211-05-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 18743,
+                "eventId": "tongguan-liangzhou-211",
+                "date": "0211-05-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 27270,
+                "eventId": "tongguan-liangzhou-211",
+                "date": "0211-05-01",
+                "toDate": "0211-05-31",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "machao-liangzhou-211",
+            "tongguan-211"
+          ],
+          "atlasTime": "0211-09-01",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "建安十六年九月，曹操在渭南大破马超、韩遂联军；关中诸将或降或走，马超退走凉州。马超据冀城，后为夏侯渊所破，最终投奔张鲁、刘备；曹操则完全控制关中。潼关之战是曹操统一关中的关键，关中既平，汉中与益州的门户便向曹操敞开。与此同时，益州牧刘璋听张松、法正之议，准备迎刘备入蜀，借刘备之力进攻张鲁。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "machao-liangzhou-211",
+                "date": "0211-09-01",
+                "zoom": 5.8,
+                "lng": 107.5,
+                "lat": 34.8
+              },
+              {
+                "atMs": 9642,
+                "eventId": "machao-liangzhou-211",
+                "date": "0211-09-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 18207,
+                "eventId": "tongguan-211",
+                "date": "0211-09-01",
+                "zoom": 5.8,
+                "lng": 110.25,
+                "lat": 34.55
+              },
+              {
+                "atMs": 26813,
+                "eventId": "tongguan-211",
+                "date": "0211-09-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "liuzhang-yingliubei-211",
+            "ru-shu-211"
+          ],
+          "atlasTime": "0211-12-01",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "建安十六年十二月，刘璋派法正迎刘备入蜀；刘备自荆州入益州，刘璋亲迎于涪城，相会百余日，资给甚厚。刘备北至葭萌后按兵不动，收买人心，为次年反攻益州做准备。刘璋本欲借刘备击张鲁，却引狼入室；张松、法正等益州士人早已倾向刘备。建安十七年，刘备与刘璋决裂，挥军南下，益州争夺战全面展开。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liuzhang-yingliubei-211",
+                "date": "0211-12-01",
+                "zoom": 5.8,
+                "lng": 104.8,
+                "lat": 31.4
+              },
+              {
+                "atMs": 11710,
+                "eventId": "ru-shu-211",
+                "date": "0211-12-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 18227,
+                "eventId": "ru-shu-211",
+                "date": "0211-12-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 26611,
+                "eventId": "ru-shu-211",
+                "date": "0211-12-01",
+                "toDate": "0211-12-31",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s4",
+          "eventIds": [
+            "chengdu-214",
+            "liuzhang-jiang-214"
+          ],
+          "atlasTime": "0214-06-01",
+          "audio": "audio/c4s4-yunjian.m4a",
+          "text": {
+            "zh": "建安十九年夏，刘备军围困成都数十日，马超来降，刘璋在简雍劝说下出降，刘备自领益州牧。刘备将刘璋迁往公安，益州自此成为蜀汉基业；刘备既得荆南，又据巴蜀，实力大增。夺取成都后，刘备以诸葛亮为股肱、法正为谋主，整顿吏治、发展生产，益州成为其争天下的根本。曹操取汉中在即，孙刘之间对荆州的争夺也随之升温。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chengdu-214",
+                "date": "0214-06-01",
+                "zoom": 5.8,
+                "lng": 104.07,
+                "lat": 30.67
+              },
+              {
+                "atMs": 9780,
+                "eventId": "liuzhang-jiang-214",
+                "date": "0214-06-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 18785,
+                "eventId": "liuzhang-jiang-214",
+                "date": "0214-06-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 29002,
+                "eventId": "liuzhang-jiang-214",
+                "date": "0214-06-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第六章 荆州争夺与汉中称王",
+        "en": "Chapter 6: Jingzhou, Hefei and Hanzhong"
+      },
+      "music": {
+        "src": "audio/music/sg-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "ruxukou-213",
+            "wancheng-214"
+          ],
+          "atlasTime": "0213-01-01",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "建安十八年正月，曹操率步骑号四十万攻濡须口，攻破孙权江西营，俘都督公孙阳；孙权率七万拒之，以甘宁、吕蒙等分守要津。相持月余，曹操见吴军舟船器仗整肃，叹“生子当如孙仲谋”，引军还。此役确立濡须坞为吴国长江北岸屏障，此后吴魏多次在此拉锯。建安十九年五月，孙权攻皖城；吕蒙认为皖城肥沃，若稻熟则魏军势盛，劝孙权速攻，又荐甘宁为升城督。拂晓进攻，甘宁率先登城，吕蒙督兵继进，食时破城，俘魏将朱光及男女数万；皖城与濡须坞共同构成吴国江淮防线。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ruxukou-213",
+                "date": "0213-01-01",
+                "zoom": 5.8,
+                "lng": 117.4,
+                "lat": 31.6
+              },
+              {
+                "atMs": 13441,
+                "eventId": "ruxukou-213",
+                "date": "0213-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 21319,
+                "eventId": "ruxukou-213",
+                "date": "0213-01-01",
+                "toDate": "0213-01-31",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 28107,
+                "eventId": "wancheng-214",
+                "date": "0214-05-01",
+                "zoom": 5.8,
+                "lng": 116.58,
+                "lat": 30.63
+              },
+              {
+                "atMs": 39467,
+                "eventId": "wancheng-214",
+                "date": "0214-05-01",
+                "toDate": "0214-05-31",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "jingzhou-sanjun-215",
+            "xiangshui-215"
+          ],
+          "atlasTime": "0215-05-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "建安二十年，孙权以刘备已得益州为由索还荆州三郡遭拒，遂遣吕蒙率军二万取长沙、零陵、桂阳；刘备自蜀中引兵五万至公安，遣关羽入益阳。长沙、桂阳望风归服，零陵太守郝普坚守；孙刘两军在益阳一带对峙，联盟出现裂痕。适曹操取汉中，刘备恐益州有失，遣使与孙权讲和；双方以湘水为界，江夏、长沙、桂阳属孙权，南郡、零陵、武陵属刘备。湘水划界暂时缓和冲突，但联盟互信已损；孙权仍视荆州为必争之地，为219年吕蒙袭荆州埋下伏笔。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jingzhou-sanjun-215",
+                "date": "0215-05-01",
+                "zoom": 5.6,
+                "lng": 113.2,
+                "lat": 29.5
+              },
+              {
+                "atMs": 14911,
+                "eventId": "jingzhou-sanjun-215",
+                "date": "0215-05-01",
+                "toDate": "0215-05-31",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 23975,
+                "eventId": "xiangshui-215",
+                "date": "0215-07-01",
+                "zoom": 5.6,
+                "lng": 112.6,
+                "lat": 29
+              },
+              {
+                "atMs": 37565,
+                "eventId": "xiangshui-215",
+                "date": "0215-07-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "hefei-215",
+            "hanzhong-cao-219",
+            "hanzhong-shu-219"
+          ],
+          "atlasTime": "0215-08-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "建安二十年，孙权率大军攻合肥，张辽率敢死队突袭，吴军退走；合肥由此成为曹魏东南防线重镇。建安二十四年，曹操自长安经斜谷道救援汉中，与刘备军相持；因补给困难与夏侯渊战死，曹操被迫撤军。同年，刘备军自蜀中北上，黄忠在定军山斩杀曹军主帅夏侯渊，曹操随后退军，刘备占据汉中。汉中之战使刘备取得益州北部门户，随后进位汉中王，蜀汉的鼎盛局面由此展开。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hefei-215",
+                "date": "0215-08-01",
+                "zoom": 5.8,
+                "lng": 117.23,
+                "lat": 31.82
+              },
+              {
+                "atMs": 10514,
+                "eventId": "hanzhong-cao-219",
+                "date": "0219-05-01",
+                "zoom": 5.8,
+                "lng": 107.03,
+                "lat": 33.07
+              },
+              {
+                "atMs": 21791,
+                "eventId": "hanzhong-shu-219",
+                "date": "0219-05-01",
+                "zoom": 5.8,
+                "lng": 107.03,
+                "lat": 33.07
+              },
+              {
+                "atMs": 32345,
+                "eventId": "hanzhong-shu-219",
+                "date": "0219-05-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s4",
+          "eventIds": [
+            "guan-yu-219",
+            "shuiyan-qijun-219",
+            "jingzhou-wu-219"
+          ],
+          "atlasTime": "0219-08-01",
+          "audio": "audio/c5s4-yunjian.m4a",
+          "text": {
+            "zh": "建安二十四年，关羽自江陵北上围攻樊城，曹操遣于禁、庞德率七军救援；八月汉水暴涨，于禁所部七军被淹，于禁投降，庞德力战被擒杀。关羽乘势围樊城，许都以南群盗响应，曹操一度议迁都以避其锋；此役是关羽军事生涯的顶点。关羽后方空虚，吕蒙称病还都，荐陆逊代屯陆口，使关羽放松戒备；关羽调后方兵赴樊城后，吕蒙自寻阳发兵。吕蒙伏精兵于船中，使白衣摇橹作商贾，昼夜兼行，尽收江边屯候，遂袭公安、江陵；傅士仁、糜芳先后投降。关羽后方尽失，败走麦城；孙权与曹操联合，荆州易手，三国鼎立的轮廓由此确定。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "guan-yu-219",
+                "date": "0219-08-01",
+                "zoom": 5.8,
+                "lng": 112.13,
+                "lat": 32.03
+              },
+              {
+                "atMs": 14736,
+                "eventId": "shuiyan-qijun-219",
+                "date": "0219-08-01",
+                "toDate": "0219-08-31",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 24369,
+                "eventId": "jingzhou-wu-219",
+                "date": "0219-11-01",
+                "zoom": 5.8,
+                "lng": 112.2,
+                "lat": 30.35
+              },
+              {
+                "atMs": 35771,
+                "eventId": "jingzhou-wu-219",
+                "date": "0219-11-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 47962,
+                "eventId": "jingzhou-wu-219",
+                "date": "0219-11-01",
+                "toDate": "0219-12-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第七章 曹丕代汉与夷陵之战",
+        "en": "Chapter 7: Cao Pi Usurps Han and the Yiling Campaign"
+      },
+      "music": {
+        "src": "audio/music/sg-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "caocao-death-220",
+            "gaopingling-249",
+            "caopi-chengdi-220"
+          ],
+          "atlasTime": "0220-01-01",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "建安二十五年正月，曹操自关中前线还至洛阳，庚子日病逝，年六十六；遗令薄葬，将士不得离屯。曹操自关东起兵三十余年，削平吕布、袁术、袁绍、刘表等势力，统一北方，为曹魏建国奠定基础。曹操之死标志着汉末群雄时代的终结与三国鼎立的开端；曹丕自邺城嗣魏王位，同年十月受汉献帝禅让。延康元年十月，汉献帝下诏禅位，曹丕三让后于颍川繁阳亭登坛受禅，改元黄初，国号魏，定都洛阳，追尊曹操为武皇帝。汉朝四百余年统治至此结束，三国中的曹魏正式建立。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "caocao-death-220",
+                "date": "0220-01-01",
+                "zoom": 5.6,
+                "lng": 113.2,
+                "lat": 34.2
+              },
+              {
+                "atMs": 10633,
+                "eventId": "caocao-death-220",
+                "date": "0220-01-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 21184,
+                "eventId": "caopi-chengdi-220",
+                "date": "0220-12-01",
+                "zoom": 5.6,
+                "lng": 113.6,
+                "lat": 34
+              },
+              {
+                "atMs": 32239,
+                "eventId": "caopi-chengdi-220",
+                "date": "0220-12-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 45091,
+                "eventId": "caopi-chengdi-220",
+                "date": "0220-12-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "sunquan-wuchang-221",
+            "jianye-280",
+            "liubei-chengdi-221"
+          ],
+          "atlasTime": "0221-04-01",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "建安二十六年四月，孙权自公安迁都鄂县，改名武昌，以武昌、下雉、寻阳、阳新、柴桑、沙羡六县置武昌郡。此后至黄龙元年还都建业，武昌为吴之国都；后来孙权一度自武昌进驻皖口，经营江北防线。章武元年四月丙午，刘备在成都武担山之南即皇帝位，国号仍为“汉”，改元章武，以诸葛亮为丞相。此前曹丕代汉，传言献帝遇害，刘备为之发丧，遂以汉室宗亲身份继承汉统，史称蜀汉。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sunquan-wuchang-221",
+                "date": "0221-04-01",
+                "zoom": 5.8,
+                "lng": 114.89,
+                "lat": 30.4
+              },
+              {
+                "atMs": 11885,
+                "eventId": "sunquan-wuchang-221",
+                "date": "0221-04-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 21616,
+                "eventId": "liubei-chengdi-221",
+                "date": "0221-05-01",
+                "zoom": 5.8,
+                "lng": 104.07,
+                "lat": 30.67
+              },
+              {
+                "atMs": 31864,
+                "eventId": "liubei-chengdi-221",
+                "date": "0221-05-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "yiling-shu-221",
+            "yiling-wu-222"
+          ],
+          "atlasTime": "0221-07-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "章武元年，刘备称帝后率军东征孙权，沿三峡推进至夷陵；孙权命陆逊为大都督率军拒之。蜀军自巫峡连营至夷陵，声势浩大；陆逊坚守不战，避其锐气，双方在猇亭一带相持数月。章武二年，陆逊在猇亭坚守待机，待蜀军疲惫后火攻连营，刘备大败退走，退守白帝城。夷陵之战使蜀汉元气大伤，荆州未能收回，孙刘联盟的裂痕难以弥合，三国疆界进一步固定。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yiling-shu-221",
+                "date": "0221-07-01",
+                "zoom": 5.8,
+                "lng": 111.35,
+                "lat": 30.65
+              },
+              {
+                "atMs": 10075,
+                "eventId": "yiling-shu-221",
+                "date": "0221-07-01",
+                "toDate": "0221-07-31",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 19484,
+                "eventId": "yiling-wu-222",
+                "date": "0222-06-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 28784,
+                "eventId": "yiling-wu-222",
+                "date": "0222-06-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s4",
+          "eventIds": [
+            "guangling-224",
+            "zhuge-nanzheng-225",
+            "caopi-death-226",
+            "gaopingling-249"
+          ],
+          "atlasTime": "0224-08-01",
+          "audio": "audio/c6s4-yunjian.m4a",
+          "text": {
+            "zh": "黄初五年八月，曹丕率军东巡至广陵，临长江观兵，欲伐吴；吴军沿江严兵固守，舟船列于江上。时江水盛涨，曹丕见天险难越，叹“吾骑万队，何所用之”，遂引军还；显示曹魏在江淮水网地带难以发挥骑兵优势。建兴三年三月，诸葛亮率主力自蜀中南下，经僰道、越嶲，五月渡泸水，深入南中；马忠攻牂牁，李恢攻益州郡，三路并进。诸葛亮采纳马谡“攻心为上”之策，对当地首领孟获七擒七纵；南中四郡平定，战后蜀汉调整郡县、征调南中物资兵员，为北伐提供后方。黄初七年五月丁巳，曹丕病逝于洛阳，年四十；太子曹叡即位，是为魏明帝，遗诏以曹真、曹休、陈群、司马懿为辅政大臣。曹丕在位期间完成汉魏禅代、定都洛阳、推行九品中正制，奠定曹魏制度基础；其去世后，曹魏进入宗室与司马氏势力消长的阶段。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "guangling-224",
+                "date": "0224-08-01",
+                "zoom": 5.8,
+                "lng": 119.42,
+                "lat": 32.39
+              },
+              {
+                "atMs": 10453,
+                "eventId": "guangling-224",
+                "date": "0224-08-01",
+                "toDate": "0224-08-31",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 22579,
+                "eventId": "zhuge-nanzheng-225",
+                "date": "0225-03-01",
+                "zoom": 5.4,
+                "lng": 104,
+                "lat": 26.5
+              },
+              {
+                "atMs": 35781,
+                "eventId": "zhuge-nanzheng-225",
+                "date": "0225-03-01",
+                "toDate": "0225-03-31",
+                "zoom": 5.4
+              },
+              {
+                "atMs": 49839,
+                "eventId": "caopi-death-226",
+                "date": "0226-05-01",
+                "zoom": 5.8,
+                "lng": 112.45,
+                "lat": 34.62
+              },
+              {
+                "atMs": 63368,
+                "eventId": "caopi-death-226",
+                "date": "0226-05-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第八章 诸葛亮北伐与吴魏交锋",
+        "en": "Chapter 8: Zhuge Liang’s Northern Expeditions"
+      },
+      "music": {
+        "src": "audio/music/sg-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "qishan-228",
+            "jieting-228"
+          ],
+          "atlasTime": "0228-02-01",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "建兴六年春，诸葛亮率军自蜀北出祁山，南安、天水、安定三郡响应，关中大震。诸葛亮命马谡守街亭，以拒张郃；马谡舍水上山，被张郃断绝水道击溃。街亭失守，蜀军进退失据，诸葛亮只得迁移西县千余家，退回蜀北。第一次北伐虽未成功，却使蜀汉由守转攻，也让曹魏开始重视西线防务。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qishan-228",
+                "date": "0228-02-01",
+                "zoom": 5.6,
+                "lng": 106,
+                "lat": 34.6
+              },
+              {
+                "atMs": 9150,
+                "eventId": "jieting-228",
+                "date": "0228-03-01",
+                "zoom": 5.8,
+                "lng": 105.9,
+                "lat": 35
+              },
+              {
+                "atMs": 16885,
+                "eventId": "jieting-228",
+                "date": "0228-03-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 24443,
+                "eventId": "jieting-228",
+                "date": "0228-03-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "shiting-228",
+            "chencang-228"
+          ],
+          "atlasTime": "0228-08-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "黄武七年五月，鄱阳太守周鲂断发诈降，诱魏扬州牧曹休率步骑十万向皖城；八月孙权至皖口，以陆逊为大都督，朱桓、全琮为左右督，各督三万人迎击。石亭一战，陆逊自为中部，三道俱进，冲击曹休伏兵，追至夹石，斩获万余，牛马车辆军资略尽；曹休败走，赖贾逵疑兵接应才得脱。建兴六年冬，诸葛亮趁魏军东下、关中空虚，出散关围攻陈仓；魏将郝昭以千余人拒守，诸葛亮用云梯、冲车、地道等法攻城，二十余日不克。蜀军粮尽，又闻魏援军将至，遂退兵；魏将王双率骑追击，被诸葛亮回军斩杀。陈仓之战显示蜀军攻坚能力不足，也促使诸葛亮此后更重视粮运与陇右。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shiting-228",
+                "date": "0228-08-01",
+                "zoom": 5.6,
+                "lng": 116.2,
+                "lat": 30.8
+              },
+              {
+                "atMs": 16154,
+                "eventId": "shiting-228",
+                "date": "0228-08-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 29885,
+                "eventId": "chencang-228",
+                "date": "0228-12-01",
+                "zoom": 5.8,
+                "lng": 107.14,
+                "lat": 34.36
+              },
+              {
+                "atMs": 44542,
+                "eventId": "chencang-228",
+                "date": "0228-12-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 53211,
+                "eventId": "chencang-228",
+                "date": "0228-12-01",
+                "toDate": "0228-12-31",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "sunquan-chengdi-229",
+            "jianye-280"
+          ],
+          "atlasTime": "0229-05-01",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "黄龙元年四月丙申，孙权在武昌即皇帝位，国号吴，改元黄龙，追尊孙坚为武烈皇帝、孙策为长沙桓王。此前孙权已据江东、取荆州、破刘备于峡江，至此正式与魏、汉鼎足。同年秋九月，孙权迁都建业，以陆逊辅太子孙登留守武昌；称帝后吴、蜀互遣使申盟，共约灭魏分天下。三国之中，吴据江东而拥江险，蜀据巴蜀而守山险，魏据中原而拥人众，鼎立之势至此完全成形。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sunquan-chengdi-229",
+                "date": "0229-05-01",
+                "zoom": 5.8,
+                "lng": 114.89,
+                "lat": 30.4
+              },
+              {
+                "atMs": 11198,
+                "eventId": "sunquan-chengdi-229",
+                "date": "0229-05-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 19290,
+                "eventId": "sunquan-chengdi-229",
+                "date": "0229-05-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 30597,
+                "eventId": "sunquan-chengdi-229",
+                "date": "0229-05-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s4",
+          "eventIds": [
+            "wuzhangyuan-234",
+            "hefei-xincheng-234",
+            "hefei-215"
+          ],
+          "atlasTime": "0234-04-01",
+          "audio": "audio/c7s4-yunjian.m4a",
+          "text": {
+            "zh": "建兴十二年，诸葛亮率军出斜谷，驻五丈原与司马懿对峙；诸葛亮因积劳成疾病逝军中，蜀军退走。五丈原之后，蜀汉失去主持北伐的核心人物，蒋琬、费祎相继主政，对魏转为守势。青龙二年五月，孙权乘诸葛亮出斜谷、魏军西顾之机，率十万之众攻合肥新城；魏征东将军满宠欲率军赴援，田豫等劝其持重。守军据城拒守，吴军攻城二十余日不下，士卒多病，又闻魏明帝亲率大军东来，遂烧攻具退走。此役与同年诸葛亮最后一次北伐相呼应，显示魏军两线作战仍能守住淮南。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wuzhangyuan-234",
+                "date": "0234-04-01",
+                "zoom": 5.8,
+                "lng": 107.65,
+                "lat": 34.27
+              },
+              {
+                "atMs": 10345,
+                "eventId": "wuzhangyuan-234",
+                "date": "0234-04-01",
+                "toDate": "0234-05-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 18675,
+                "eventId": "hefei-xincheng-234",
+                "date": "0234-05-01",
+                "zoom": 5.8,
+                "lng": 117.23,
+                "lat": 31.82
+              },
+              {
+                "atMs": 32110,
+                "eventId": "hefei-xincheng-234",
+                "date": "0234-05-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 41992,
+                "eventId": "hefei-xincheng-234",
+                "date": "0234-05-01",
+                "toDate": "0234-05-31",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第九章 辽东平定与高平陵之变",
+        "en": "Chapter 9: Liaodong and the Gaopingling Coup"
+      },
+      "music": {
+        "src": "audio/music/sg-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "liaodong-238",
+            "liaodong-gongsun-238"
+          ],
+          "atlasTime": "0238-06-01",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "景初二年，魏明帝遣司马懿率四万讨辽东；公孙渊于237年自立为燕王、置百官，闻魏军来，向吴求援未果，据襄平坚守。司马懿自京师经邺、幽州东进，六月至辽东，围襄平；七月大雨，辽水暴涨，魏军与城中相持。公孙渊依托辽水与城防拒守，城中粮尽；司马懿筑土山、发石车攻城，昼夜不息。八月雨止，魏军攻破襄平，公孙渊突围被斩，公孙氏辽东政权灭亡，曹魏东北后患消除。此役也显示司马懿的远征能力，为其在曹魏朝中累积威望。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liaodong-238",
+                "date": "0238-06-01",
+                "zoom": 5.4,
+                "lng": 122,
+                "lat": 40.3
+              },
+              {
+                "atMs": 13824,
+                "eventId": "liaodong-238",
+                "date": "0238-06-01",
+                "zoom": 5.4
+              },
+              {
+                "atMs": 24053,
+                "eventId": "liaodong-gongsun-238",
+                "date": "0238-06-01",
+                "zoom": 5.4
+              },
+              {
+                "atMs": 32633,
+                "eventId": "liaodong-gongsun-238",
+                "date": "0238-06-01",
+                "zoom": 5.4
+              },
+              {
+                "atMs": 41949,
+                "eventId": "liaodong-238",
+                "date": "0238-06-01",
+                "toDate": "0238-07-01",
+                "zoom": 5.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "caorui-death-239",
+            "gaopingling-249"
+          ],
+          "atlasTime": "0239-01-01",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "景初三年正月丁亥，魏明帝曹叡病逝于洛阳，年三十六；养子曹芳即位，年八岁。曹叡遗诏以曹爽、司马懿辅政；幼主临朝，宗室与权臣共掌朝纲，曹魏进入权力争夺的新阶段。曹叡之死为249年高平陵之变埋下伏笔，司马氏与曹爽集团的矛盾日益公开化。此后十年间，曹爽树党专权，司马懿称病退居，双方都在等待摊牌的时机。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "caorui-death-239",
+                "date": "0239-01-01",
+                "zoom": 5.8,
+                "lng": 112.45,
+                "lat": 34.62
+              },
+              {
+                "atMs": 8744,
+                "eventId": "caorui-death-239",
+                "date": "0239-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 18740,
+                "eventId": "caorui-death-239",
+                "date": "0239-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 27946,
+                "eventId": "caorui-death-239",
+                "date": "0239-01-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "shaoqi-241",
+            "xingshi-244",
+            "hanzhong-cao-219"
+          ],
+          "atlasTime": "0241-04-01",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "正始二年四月，吴将全琮率数万攻魏淮南，决芍陂水，与魏征东将军王凌、扬州刺史孙礼战于芍陂。王凌率援军赶到，力战连日，吴军败退；全琮子全绪、全端反攻掩护撤退，王凌因功迁车骑将军。正始五年三月，曹爽不听司马懿劝阻，率十余万人自骆谷攻汉中；蜀汉镇北大将军王平以不满三万之众，先据兴势险要。王平多张旗帜绵延百余里，曹爽军入谷后补给困难，牛马骡驴多死；费祎又率军自蜀中星夜东援，进据三岭截断魏军退路。曹爽苦战得脱，死伤甚众；此役是曹爽声望由盛转衰的起点，也巩固了蜀汉汉中防线。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shaoqi-241",
+                "date": "0241-04-01",
+                "zoom": 5.8,
+                "lng": 116.78,
+                "lat": 32.35
+              },
+              {
+                "atMs": 10947,
+                "eventId": "shaoqi-241",
+                "date": "0241-04-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 21922,
+                "eventId": "xingshi-244",
+                "date": "0244-04-01",
+                "zoom": 5.8,
+                "lng": 107.55,
+                "lat": 33.22
+              },
+              {
+                "atMs": 34748,
+                "eventId": "xingshi-244",
+                "date": "0244-04-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 48050,
+                "eventId": "xingshi-244",
+                "date": "0244-04-01",
+                "toDate": "0244-05-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s4",
+          "eventIds": [
+            "gaopingling-249"
+          ],
+          "atlasTime": "0249-02-01",
+          "audio": "audio/c8s4-yunjian.m4a",
+          "text": {
+            "zh": "正始十年正月，曹爽兄弟陪魏帝曹芳出洛阳谒高平陵；司马懿乘机在洛阳发动政变，以郭太后名义闭城门、占武库、控制禁军。司马懿派曹爽所信之人劝其归降，指洛水为誓；曹爽回洛阳交出兵权，以为可保富贵。不久司马懿以谋反罪族诛曹爽兄弟及其党羽，司马氏专权自此始，曹魏宗室力量遭到毁灭性打击。高平陵之变后，司马懿父子相继掌握魏国军政，三国的鼎立格局开始向司马氏一统倾斜。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "gaopingling-249",
+                "date": "0249-02-01",
+                "zoom": 5.8,
+                "lng": 112.45,
+                "lat": 34.62
+              },
+              {
+                "atMs": 13231,
+                "eventId": "gaopingling-249",
+                "date": "0249-02-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 22838,
+                "eventId": "gaopingling-249",
+                "date": "0249-02-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 33152,
+                "eventId": "gaopingling-249",
+                "date": "0249-02-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第十章 淮南三叛与司马专权",
+        "en": "Chapter 10: The Three Huainan Rebellions"
+      },
+      "music": {
+        "src": "audio/music/sg-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "wangling-251",
+            "dongxing-252"
+          ],
+          "atlasTime": "0251-04-01",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "嘉平三年四月，魏太尉王凌与兖州刺史令狐愚谋立楚王曹彪于许昌，以对抗司马氏；事泄后，司马懿率军自京师东下。王凌自缚出降，被押回京师，途中饮药死；曹彪亦被赐死，这是淮南三叛的第一叛。司马氏借此清除淮南亲曹势力，代魏基础更加稳固。嘉平四年十一月，魏军分路进攻东兴；诸葛恪率吴军据堤迎战，大败魏军，东兴成为吴国江北重要前哨。东兴之胜让诸葛恪声望大增，也使其次年大举北伐，却在新城受挫。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wangling-251",
+                "date": "0251-04-01",
+                "zoom": 5.6,
+                "lng": 115,
+                "lat": 33.6
+              },
+              {
+                "atMs": 12374,
+                "eventId": "wangling-251",
+                "date": "0251-04-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 21003,
+                "eventId": "wangling-251",
+                "date": "0251-04-01",
+                "toDate": "0251-05-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 26897,
+                "eventId": "dongxing-252",
+                "date": "0252-11-01",
+                "zoom": 5.8,
+                "lng": 117.6,
+                "lat": 31.7
+              },
+              {
+                "atMs": 37800,
+                "eventId": "dongxing-252",
+                "date": "0252-11-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "huainan-255"
+          ],
+          "atlasTime": "0255-01-01",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "正元二年正月，毌丘俭、文钦在寿春起兵，讨伐司马师；司马师率军亲征。叛军内讧，文钦与毌丘俭意见不合，部众离散；司马师趁势进攻，叛军失败。司马师虽平定淮南二叛，却在军中病重，班师途中去世，其弟司马昭继掌大权。淮南二叛让司马氏进一步清洗地方军府，曹魏地方上的亲曹力量更加单薄。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huainan-255",
+                "date": "0255-01-01",
+                "zoom": 5.8,
+                "lng": 117.27,
+                "lat": 32.58
+              },
+              {
+                "atMs": 8513,
+                "eventId": "huainan-255",
+                "date": "0255-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 16575,
+                "eventId": "huainan-255",
+                "date": "0255-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 25238,
+                "eventId": "huainan-255",
+                "date": "0255-01-01",
+                "toDate": "0255-01-31",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s3",
+          "eventIds": [
+            "zhugedan-257"
+          ],
+          "atlasTime": "0257-05-01",
+          "audio": "audio/c9s3-yunjian.m4a",
+          "text": {
+            "zh": "甘露二年五月，魏征东大将军诸葛诞据寿春反司马昭，杀扬州刺史乐綝，遣子诸葛靓入吴为质求援。司马昭挟魏帝曹髦、太后东征，率二十六万围寿春；吴遣朱异、丁奉等救援，被魏军击退。寿春被围日久，城中粮尽，诸葛诞部将出降；甘露三年二月，城破，诸葛诞突围被杀。淮南三叛至此平定，司马氏清除淮南亲曹势力，代魏基础更加稳固。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhugedan-257",
+                "date": "0257-05-01",
+                "zoom": 5.6,
+                "lng": 116.5,
+                "lat": 32.4
+              },
+              {
+                "atMs": 10511,
+                "eventId": "zhugedan-257",
+                "date": "0257-05-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 20341,
+                "eventId": "zhugedan-257",
+                "date": "0257-05-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 29353,
+                "eventId": "zhugedan-257",
+                "date": "0257-05-01",
+                "toDate": "0257-05-31",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s4",
+          "eventIds": [
+            "gaoguixianggong-260"
+          ],
+          "atlasTime": "0260-05-01",
+          "audio": "audio/c9s4-yunjian.m4a",
+          "text": {
+            "zh": "甘露五年五月，魏帝曹髦不甘司马昭专权，召侍中王沈、尚书王经、散骑常侍王业，称“司马昭之心，路人所知”。曹髦率宿卫数百人攻司马昭，中护军贾充指使太子舍人成济弑帝于车下；司马昭另立曹奂为帝，改元景元。此事使司马氏代魏的阻力进一步削弱，也让“弑君”成为司马氏难以洗刷的政治包袱。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "gaoguixianggong-260",
+                "date": "0260-05-01",
+                "zoom": 5.8,
+                "lng": 112.45,
+                "lat": 34.62
+              },
+              {
+                "atMs": 11734,
+                "eventId": "gaoguixianggong-260",
+                "date": "0260-05-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 22839,
+                "eventId": "gaoguixianggong-260",
+                "date": "0260-05-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "title": {
+        "zh": "第十一章 姜维北伐与蜀汉疲敝",
+        "en": "Chapter 11: Jiang Wei’s Expeditions and Shu’s Exhaustion"
+      },
+      "music": {
+        "src": "audio/music/sg-10.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c10s1",
+          "eventIds": [
+            "jiangwei-nanan-253",
+            "jiangwei-didao-254"
+          ],
+          "atlasTime": "0253-06-01",
+          "audio": "audio/c10s1-yunjian.m4a",
+          "text": {
+            "zh": "延熙十六年夏，姜维率数万人出石营，经董亭，围南安；魏雍州刺史陈泰率军救援，进至洛门，姜维粮尽退走。此役是费祎死后姜维首次大规模北伐，虽未克城，但显示其用兵规模较前扩大。延熙十七年，姜维出陇西，狄道守将李简举城降；姜维进围襄武，与魏将徐质交锋，斩徐质、破魏军。姜维又乘胜招降河关、狄道、临洮三县，迁其民入蜀；此役是姜维北伐中少见的攻城斩将之战，但迁徙百姓也削弱了陇西的持续控制。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiangwei-nanan-253",
+                "date": "0253-06-01",
+                "zoom": 5.6,
+                "lng": 104.6,
+                "lat": 34.9
+              },
+              {
+                "atMs": 12080,
+                "eventId": "jiangwei-nanan-253",
+                "date": "0253-06-01",
+                "toDate": "0253-07-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 20256,
+                "eventId": "jiangwei-didao-254",
+                "date": "0254-06-01",
+                "zoom": 5.6,
+                "lng": 103.86,
+                "lat": 35.38
+              },
+              {
+                "atMs": 31466,
+                "eventId": "jiangwei-didao-254",
+                "date": "0254-06-01",
+                "toDate": "0254-07-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s2",
+          "eventIds": [
+            "jiangwei-taoxi-255",
+            "duangu-256"
+          ],
+          "atlasTime": "0255-08-01",
+          "audio": "audio/c10s2-yunjian.m4a",
+          "text": {
+            "zh": "正元二年八月，姜维乘魏淮南二叛、关中空虚之机，率军出陇西，直指狄道；魏雍州刺史王经率军迎战，姜维于洮西大破之，魏军死者数万，王经退保狄道。姜维乘胜围城，魏征西将军陈泰与邓艾率军救援，姜维粮尽退走；此役是姜维北伐中战果最大的一战，但未能拔除狄道。甘露元年八月，姜维率军出陇右，闻邓艾已有防备，乃回军；邓艾先据武城山，又抢占段谷险要，邀击蜀军。姜维与邓艾战于段谷，大败，士卒星散，死者甚众；此役使姜维声望受损，蜀汉内部对其北伐的反对声增大。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiangwei-taoxi-255",
+                "date": "0255-08-01",
+                "zoom": 5.6,
+                "lng": 103.86,
+                "lat": 35.38
+              },
+              {
+                "atMs": 16577,
+                "eventId": "jiangwei-taoxi-255",
+                "date": "0255-08-01",
+                "toDate": "0255-08-31",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 29271,
+                "eventId": "duangu-256",
+                "date": "0256-08-01",
+                "zoom": 5.6,
+                "lng": 105.8,
+                "lat": 34.5
+              },
+              {
+                "atMs": 41108,
+                "eventId": "duangu-256",
+                "date": "0256-08-01",
+                "toDate": "0256-08-31",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s3",
+          "eventIds": [
+            "houhe-262"
+          ],
+          "atlasTime": "0262-05-01",
+          "audio": "audio/c10s3-yunjian.m4a",
+          "text": {
+            "zh": "景耀五年，姜维率军出汉、侯和，攻魏陇西；魏征西将军邓艾据险拒守，大破蜀军。姜维退还沓中屯田，不敢再还朝；此役是姜维最后一次大规模北伐，蜀汉国力已疲。蜀汉北线防务亦因姜维改变“错守诸围”策略而削弱，外围要点在连续北伐中日益空虚。侯和之败后，姜维退屯沓中种麦，不再回朝，蜀汉朝中主战与主守的分歧加深。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "houhe-262",
+                "date": "0262-05-01",
+                "zoom": 5.6,
+                "lng": 103.35,
+                "lat": 34.65
+              },
+              {
+                "atMs": 9796,
+                "eventId": "houhe-262",
+                "date": "0262-05-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 18392,
+                "eventId": "houhe-262",
+                "date": "0262-05-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 27180,
+                "eventId": "houhe-262",
+                "date": "0262-05-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s4",
+          "eventIds": [
+            "jiangwei-tuntian-262"
+          ],
+          "atlasTime": "0262-08-01",
+          "audio": "audio/c10s4-yunjian.m4a",
+          "text": {
+            "zh": "景耀五年秋，姜维败于侯和，退屯沓中种麦屯田，不再还朝。姜维改变魏延、王平以来“错守诸围”的北线防御策略，主张敛兵聚谷、诱敌深入，导致蜀汉外围要点空虚。这一调整在263年魏军大举伐蜀时暴露出弱点，但也让姜维得以集中兵力于核心要地。沓中地处陇右与蜀中之间，姜维在此屯田，本想兼顾军粮与前线机动。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiangwei-tuntian-262",
+                "date": "0262-08-01",
+                "zoom": 5.6,
+                "lng": 104,
+                "lat": 33.8
+              },
+              {
+                "atMs": 6800,
+                "eventId": "jiangwei-tuntian-262",
+                "date": "0262-08-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 17702,
+                "eventId": "jiangwei-tuntian-262",
+                "date": "0262-08-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 27268,
+                "eventId": "jiangwei-tuntian-262",
+                "date": "0262-08-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "title": {
+        "zh": "第十二章 魏灭蜀与钟会之乱",
+        "en": "Chapter 12: Wei Conquers Shu and the Zhong Hui Revolt"
+      },
+      "music": {
+        "src": "audio/music/sg-11.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c11s1",
+          "eventIds": [
+            "zhonghui-jiange-263"
+          ],
+          "atlasTime": "0263-09-01",
+          "audio": "audio/c11s1-yunjian.m4a",
+          "text": {
+            "zh": "景元四年九月，钟会率十余万魏军分道攻蜀，阳安关守将蒋舒投降，蜀汉北线要点失守。姜维自沓中回军，与廖化、张翼等合兵，退守剑阁天险；钟会大军攻剑阁，姜维拒守，魏军不能进。剑阁对峙使邓艾得以从阴平绕道，直接威胁蜀汉腹地；钟会主力被牵制在剑阁之下，粮运渐困。姜维以少拒多，守住剑阁，却无力分兵东顾；蜀汉的防线在剑阁与阴平之间出现致命空隙。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhonghui-jiange-263",
+                "date": "0263-09-01",
+                "zoom": 5.6,
+                "lng": 105.55,
+                "lat": 32.2
+              },
+              {
+                "atMs": 9579,
+                "eventId": "zhonghui-jiange-263",
+                "date": "0263-09-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 20437,
+                "eventId": "zhonghui-jiange-263",
+                "date": "0263-09-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 30764,
+                "eventId": "zhonghui-jiange-263",
+                "date": "0263-09-01",
+                "toDate": "0263-10-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s2",
+          "eventIds": [
+            "yinputoudu-263"
+          ],
+          "atlasTime": "0263-10-01",
+          "audio": "audio/c11s2-yunjian.m4a",
+          "text": {
+            "zh": "景元四年十月，魏军三路伐蜀，钟会主力攻剑阁，姜维坚守不下；邓艾率偏师自阴平道，行无人之地七百余里。邓艾凿山通道、造作桥阁，山高谷深、粮运将匮，濒于危殆；至江油，蜀守将马邈投降。邓艾继续南下，破涪城，与诸葛瞻战于绵竹；此役绕过剑阁天险，是魏灭蜀的关键奇袭。阴平道具体路线异说较多，本段路线为示意简化；邓艾孤军深入的成败，取决于能否迅速突破蜀汉腹地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yinputoudu-263",
+                "date": "0263-10-01",
+                "zoom": 5.4,
+                "lng": 104.8,
+                "lat": 32.8
+              },
+              {
+                "atMs": 11702,
+                "eventId": "yinputoudu-263",
+                "date": "0263-10-01",
+                "zoom": 5.4
+              },
+              {
+                "atMs": 21289,
+                "eventId": "yinputoudu-263",
+                "date": "0263-10-01",
+                "zoom": 5.4
+              },
+              {
+                "atMs": 30317,
+                "eventId": "yinputoudu-263",
+                "date": "0263-10-01",
+                "toDate": "0263-10-31",
+                "zoom": 5.4
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s3",
+          "eventIds": [
+            "mianzhu-263"
+          ],
+          "atlasTime": "0263-11-01",
+          "audio": "audio/c11s3-yunjian.m4a",
+          "text": {
+            "zh": "景元四年十一月，邓艾自江油南下，破涪城，蜀汉卫将军诸葛瞻率诸军拒于绵竹。诸葛瞻不听黄崇抢占险要之谏，列阵平地；邓艾遣子邓忠与师纂分左右夹击，蜀军大败。诸葛瞻及子诸葛尚、尚书张遵等战死，绵竹失守；蜀都无险可守，刘禅采纳谯周之议，遣使向邓艾投降。绵竹一战的失败，使蜀汉最后的主力野战军覆没；邓艾兵锋直指蜀都，蜀汉灭亡已成定局。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mianzhu-263",
+                "date": "0263-11-01",
+                "zoom": 5.6,
+                "lng": 104.2,
+                "lat": 31.35
+              },
+              {
+                "atMs": 8631,
+                "eventId": "mianzhu-263",
+                "date": "0263-11-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 17998,
+                "eventId": "mianzhu-263",
+                "date": "0263-11-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 29012,
+                "eventId": "mianzhu-263",
+                "date": "0263-11-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s4",
+          "eventIds": [
+            "mie-shu-263",
+            "zhonghui-luan-264"
+          ],
+          "atlasTime": "0263-11-01",
+          "audio": "audio/c11s4-yunjian.m4a",
+          "text": {
+            "zh": "景元四年十一月，魏军分路伐蜀，邓艾偷渡阴平，击败诸葛瞻，进逼成都，刘禅投降，蜀汉灭亡。蜀汉自221年刘备称帝，历二主四十余年而亡；益州归魏，三国鼎立开始瓦解。咸熙元年正月，钟会入成都，诬邓艾谋反，用囚车押送京师；钟会自恃功高，与姜维密谋据蜀自立。钟会与姜维密谋尽杀魏军将领，再寻机复蜀；消息泄露，魏军将士哗变，攻杀钟会与姜维，邓艾父子亦在途中被杀。此乱虽平，但灭蜀三将俱亡，司马昭借机彻底控制伐蜀军权，为代魏建晋扫清道路。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mie-shu-263",
+                "date": "0263-11-01",
+                "zoom": 5.6,
+                "lng": 104.07,
+                "lat": 30.67
+              },
+              {
+                "atMs": 10170,
+                "eventId": "mie-shu-263",
+                "date": "0263-11-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 19048,
+                "eventId": "zhonghui-luan-264",
+                "date": "0264-01-01",
+                "zoom": 5.6,
+                "lng": 104.07,
+                "lat": 30.67
+              },
+              {
+                "atMs": 29396,
+                "eventId": "zhonghui-luan-264",
+                "date": "0264-01-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 41269,
+                "eventId": "zhonghui-luan-264",
+                "date": "0264-01-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "title": {
+        "zh": "第十三章 西晋立国与伐吴准备",
+        "en": "Chapter 13: The Western Jin and Preparations for Wu"
+      },
+      "music": {
+        "src": "audio/music/sg-12.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c12s1",
+          "eventIds": [
+            "jin-founded-265",
+            "yanghu-269",
+            "mie-wu-279"
+          ],
+          "atlasTime": "0265-12-01",
+          "audio": "audio/c12s1-yunjian.m4a",
+          "text": {
+            "zh": "咸熙二年十二月，司马炎接受魏元帝禅让，称帝建立西晋，改元泰始，曹魏灭亡。西晋以洛阳为都，承袭曹魏疆域与制度；三国鼎立进入最后一幕，只剩江东的吴国尚未归附。泰始五年十月，晋武帝以羊祜都督荆州诸军事，镇襄阳；羊祜减轻赋役、开屯田八百余顷，积蓄军粮，对吴边民以德怀之。吴将陆抗镇乐乡，与羊祜对峙，互有使节往来；羊祜的经营为日后晋灭吴奠定荆州方向的基础。羊祜于278年去世，遗荐杜预自代；他镇襄阳十年，屯田积谷、怀柔吴人，为伐吴所倚重。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jin-founded-265",
+                "date": "0265-12-01",
+                "zoom": 5.8,
+                "lng": 112.45,
+                "lat": 34.62
+              },
+              {
+                "atMs": 8525,
+                "eventId": "jin-founded-265",
+                "date": "0265-12-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 18303,
+                "eventId": "yanghu-269",
+                "date": "0269-10-01",
+                "zoom": 5.6,
+                "lng": 112.14,
+                "lat": 32.02
+              },
+              {
+                "atMs": 31023,
+                "eventId": "yanghu-269",
+                "date": "0269-10-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 40909,
+                "eventId": "yanghu-269",
+                "date": "0269-10-01",
+                "toDate": "0269-10-31",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s2",
+          "eventIds": [
+            "xiling-272"
+          ],
+          "atlasTime": "0272-10-01",
+          "audio": "audio/c12s2-yunjian.m4a",
+          "text": {
+            "zh": "泰始八年十月，吴将步阐据西陵降晋；吴将陆抗率军围攻，击退晋军援兵，收复西陵。西陵之战显示吴国在西线仍有一定防御能力，陆抗成为孙吴后期最倚重的大将。但吴主孙皓晚年昏暴，朝政日坏；晋武帝则在北方整军积粮，等待伐吴时机。西陵战后，晋吴在荆州、扬州方向保持对峙，直到279年晋军大举南征。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xiling-272",
+                "date": "0272-10-01",
+                "zoom": 5.8,
+                "lng": 111.28,
+                "lat": 30.7
+              },
+              {
+                "atMs": 9267,
+                "eventId": "xiling-272",
+                "date": "0272-10-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 17062,
+                "eventId": "xiling-272",
+                "date": "0272-10-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 25320,
+                "eventId": "xiling-272",
+                "date": "0272-10-01",
+                "toDate": "0272-10-31",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s3",
+          "eventIds": [
+            "wanghun-shouchun-277",
+            "yanghu-death-278",
+            "jin-founded-265",
+            "mie-wu-279"
+          ],
+          "atlasTime": "0277-07-01",
+          "audio": "audio/c12s3-yunjian.m4a",
+          "text": {
+            "zh": "咸宁三年七月，晋武帝以王浑为安东将军、都督扬州诸军事，镇寿春；王浑到任后遣扬州刺史应绰攻破吴皖城屯田，焚其积谷、稻苗、船只。王浑又巡视东境、察看地形，为伐吴做准备；279年晋六路伐吴，王浑即自扬州出兵，破横江、逼牛渚。咸宁四年十一月辛卯，羊祜病逝于洛阳，年五十八；临终前推荐杜预接替自己都督荆州。羊祜镇襄阳十年，屯田积谷、怀柔吴人；晋武帝在灭吴庆功时流泪说“此羊太傅之功也”。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wanghun-shouchun-277",
+                "date": "0277-07-01",
+                "zoom": 5.8,
+                "lng": 117.27,
+                "lat": 32.58
+              },
+              {
+                "atMs": 15291,
+                "eventId": "wanghun-shouchun-277",
+                "date": "0277-07-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 27464,
+                "eventId": "yanghu-death-278",
+                "date": "0278-12-01",
+                "zoom": 5.6,
+                "lng": 112.45,
+                "lat": 34.62
+              },
+              {
+                "atMs": 36150,
+                "eventId": "yanghu-death-278",
+                "date": "0278-12-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s4",
+          "eventIds": [
+            "wangjun-fleet-279"
+          ],
+          "atlasTime": "0279-08-01",
+          "audio": "audio/c12s4-yunjian.m4a",
+          "text": {
+            "zh": "咸宁五年，王濬在益州督造楼船，训练水军，随后顺长江东下，成为灭吴之战的关键力量。王濬所造楼船高大，可容水军数千；巴蜀木材顺江而下，造船与训练同时展开。西晋在益州经营多年，水军规模逐渐成形；王濬与杜预等主战派力劝晋武帝乘吴主昏暴之机出兵。279年冬，晋武帝终于下诏伐吴，六路大军并进；王濬率巴蜀水军自成都顺流东下，揭开灭吴之战序幕。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wangjun-fleet-279",
+                "date": "0279-08-01",
+                "zoom": 5.6,
+                "lng": 104.07,
+                "lat": 30.67
+              },
+              {
+                "atMs": 9797,
+                "eventId": "wangjun-fleet-279",
+                "date": "0279-08-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 18314,
+                "eventId": "wangjun-fleet-279",
+                "date": "0279-08-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 28628,
+                "eventId": "wangjun-fleet-279",
+                "date": "0279-08-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "title": {
+        "zh": "第十四章 晋灭吴与三国归晋",
+        "en": "Chapter 14: Jin Conquers Wu and Reunifies the Realm"
+      },
+      "music": {
+        "src": "audio/music/sg-13.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c13s1",
+          "eventIds": [
+            "jin-liulu-279",
+            "mie-wu-279"
+          ],
+          "atlasTime": "0279-11-01",
+          "audio": "audio/c13s1-yunjian.m4a",
+          "text": {
+            "zh": "咸宁五年十一月，晋武帝下诏伐吴，六路并进：司马伷出涂中，王浑出江西，王戎出武昌，胡奋出夏口，杜预出江陵，王濬率巴蜀水军顺流东下。贾充为大都督，节制诸军；吴主孙皓荒淫，吴军士气低落，长江防线处处告急。同年冬，西晋分六路伐吴，杜预出襄阳，王濬自益州顺江东下，吴军长江防线崩溃。六路伐吴的部署见《晋书·武帝纪》，具体进军日期以《资治通鉴》为准；279年的冬天，成了东吴最后的冬天。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jin-liulu-279",
+                "date": "0279-11-01",
+                "zoom": 5.2,
+                "lng": 113,
+                "lat": 31.8
+              },
+              {
+                "atMs": 14822,
+                "eventId": "jin-liulu-279",
+                "date": "0279-11-01",
+                "zoom": 5.2
+              },
+              {
+                "atMs": 23512,
+                "eventId": "mie-wu-279",
+                "date": "0279-11-01",
+                "zoom": 5.6,
+                "lng": 112.14,
+                "lat": 32.02
+              },
+              {
+                "atMs": 32639,
+                "eventId": "mie-wu-279",
+                "date": "0279-11-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s2",
+          "eventIds": [
+            "wangjun-xiling-280"
+          ],
+          "atlasTime": "0280-01-01",
+          "audio": "audio/c13s2-yunjian.m4a",
+          "text": {
+            "zh": "太康元年正月，王濬率巴蜀水军顺流东下，克吴丹杨，擒丹杨监盛纪；吴人在江碛要害处以铁锁横截、铁锥暗置江中。王濬作大筏、缚草人先行，除去铁锥，又以火炬烧断铁锁，船舰通行；随后定西陵，破吴军。此役突破吴国长江上游防线，为王濬顺流直下江东打开通道；吴国西线门户洞开。西陵既破，王濬水军继续东下，与胡奋、王戎等会攻夏口、武昌；吴军已无力在江上组织有效抵抗。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wangjun-xiling-280",
+                "date": "0280-01-01",
+                "zoom": 5.6,
+                "lng": 111.28,
+                "lat": 30.7
+              },
+              {
+                "atMs": 12304,
+                "eventId": "wangjun-xiling-280",
+                "date": "0280-01-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 22494,
+                "eventId": "wangjun-xiling-280",
+                "date": "0280-01-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 31060,
+                "eventId": "wangjun-xiling-280",
+                "date": "0280-01-01",
+                "toDate": "0280-01-31",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s3",
+          "eventIds": [
+            "duyu-jiangling-280",
+            "wangjun-wuchang-280"
+          ],
+          "atlasTime": "0280-02-01",
+          "audio": "audio/c13s3-yunjian.m4a",
+          "text": {
+            "zh": "太康元年二月，杜预率军南下攻江陵；吴督将伍延据城拒守，伪请降以缓兵，杜预识破，督军急攻，克江陵，斩伍延。随后杜预分兵徇江南诸城，沅、湘以南望风归附；杜预与王濬、王浑等会师，为晋灭吴奠定荆州方向的决定性战果。同月，王濬水军顺流东下，与胡奋、王戎等共平夏口、武昌；晋军连破上游江防之后，吴军士气崩溃，武昌守军望风而降。王濬继续东下，直趋吴都；此役使晋军控制长江中游，与王浑、杜预诸路形成合围之势。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "duyu-jiangling-280",
+                "date": "0280-02-01",
+                "zoom": 5.6,
+                "lng": 112.2,
+                "lat": 30.35
+              },
+              {
+                "atMs": 12160,
+                "eventId": "duyu-jiangling-280",
+                "date": "0280-02-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 24674,
+                "eventId": "wangjun-wuchang-280",
+                "date": "0280-02-01",
+                "zoom": 5.6,
+                "lng": 114.89,
+                "lat": 30.4
+              },
+              {
+                "atMs": 37799,
+                "eventId": "wangjun-wuchang-280",
+                "date": "0280-02-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s4",
+          "eventIds": [
+            "wanghun-hengjiang-280",
+            "zhangti-280",
+            "jianye-280"
+          ],
+          "atlasTime": "0280-02-01",
+          "audio": "audio/c13s4-yunjian.m4a",
+          "text": {
+            "zh": "太康元年二月，王浑率扬州晋军南下，破吴横江守军，进逼牛渚；吴主孙皓命丞相张悌督沈莹、诸葛靓、孙震率三万精兵渡江迎战。张悌围晋将张乔于杨荷，张乔伪降；随后吴军与王浑部战于板桥，大败，沈莹、孙震战死，张悌拒绝逃亡，力战而死。此役摧毁吴国最后一支机动精锐，建业门户洞开；吴军死者七八千，吴国再无可用之兵。太康元年三月，王濬水军抵达建业，吴主孙皓出降，东吴灭亡，三国时代结束。从190年关东起兵到280年三家归晋，近百年分裂走向统一；西晋的短暂统一，也为接下来的南北对峙埋下伏笔。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wanghun-hengjiang-280",
+                "date": "0280-02-01",
+                "toDate": "0280-03-01",
+                "zoom": 5.6,
+                "lng": 118.35,
+                "lat": 31.72
+              },
+              {
+                "atMs": 13601,
+                "eventId": "zhangti-280",
+                "date": "0280-03-01",
+                "zoom": 5.6,
+                "lng": 118.1,
+                "lat": 31.6
+              },
+              {
+                "atMs": 26278,
+                "eventId": "zhangti-280",
+                "date": "0280-03-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 35514,
+                "eventId": "jianye-280",
+                "date": "0280-03-01",
+                "zoom": 5.8,
+                "lng": 118.8,
+                "lat": 32.06
+              },
+              {
+                "atMs": 43824,
+                "eventId": "jianye-280",
+                "date": "0280-03-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}
