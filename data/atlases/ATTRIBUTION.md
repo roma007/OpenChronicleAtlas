@@ -198,6 +198,17 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   句级时间戳 `<段id>-yunjian.timing.json`；生成日期 2026-12-18；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
+徐霞客游记专题首版讲解音频（8 章 / 26 段 / 130 句 / 3205 字 / 约 13.1 分钟；2026-12-18）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+
+- 文本：由 `scripts/story-src/xu-xiake-ch0-3.mjs`、`xu-xiake-ch4-7.mjs` 生成，对照
+  `data/atlases/xu-xiake/events/events.json` 全部 23 条既有事件（未新增或改写事件），
+  经 `scripts/build-xu-xiake-story.mjs` 写入 `data/atlases/xu-xiake/stories/xu-xiake.json`；
+- 音频：`data/atlases/xu-xiake/audio/<段id>-yunjian.m4a`（与长征专题同规格：
+  `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
+- 配乐：`data/atlases/xu-xiake/audio/music/xx-00.m4a` … `xx-07.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps，
+  时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
+- 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
+
 ## 背景音乐（原创合成）
 
 长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：

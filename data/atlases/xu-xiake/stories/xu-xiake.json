@@ -1,0 +1,1444 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "xu-xiake-story",
+  "atlasId": "xu-xiake",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "徐霞客游记：万里遐征",
+    "en": "Xu Xiake’s Travels: A Lifelong Journey Through China"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "序章 江阴少年与太湖初游",
+        "en": "Prologue: Jiangyin and Lake Tai"
+      },
+      "music": {
+        "src": "audio/music/xx-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "jiangyin-1607-03",
+            "taihu-1607-03"
+          ],
+          "atlasTime": "1607-03-01",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "一六〇七年春天，南直隶江阴，年轻的徐霞客收拾行囊，准备离开家乡远游。他名弘祖，字振之，号霞客，后来以《徐霞客游记》闻名于世。徐家世代居住在江阴，这里地处长江南岸，水路交通便利。他不愿把一生困在科举场中，更向往亲自走遍山川、核对地理记载。这次出行的第一站，是江阴附近的太湖。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiangyin-1607-03",
+                "date": "1607-03-01",
+                "zoom": 8.5,
+                "lng": 120.28,
+                "lat": 31.9
+              },
+              {
+                "atMs": 7877,
+                "eventId": "jiangyin-1607-03",
+                "date": "1607-03-01",
+                "zoom": 8.5
+              },
+              {
+                "atMs": 14553,
+                "eventId": "jiangyin-1607-03",
+                "date": "1607-03-01",
+                "zoom": 8.5
+              },
+              {
+                "atMs": 20806,
+                "eventId": "jiangyin-1607-03",
+                "date": "1607-03-01",
+                "zoom": 8.5
+              },
+              {
+                "atMs": 27631,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-15",
+                "zoom": 8.5,
+                "lng": 120.2,
+                "lat": 31.2
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "taihu-1607-03"
+          ],
+          "atlasTime": "1607-03-15",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "一六〇七年三月，徐霞客泛舟太湖，往来于东西洞庭山之间。太湖古称震泽，湖面辽阔，岛屿与水道交错，是江南水乡的枢纽。东西洞庭山物产丰饶，花果与渔捞养活了环湖的众多村落。他在舟中观察湖水、山势与村落，把亲眼所见记入游记。湖上的风浪与水道，也让他第一次体会到远行的艰辛。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-15",
+                "zoom": 8.8,
+                "lng": 120.2,
+                "lat": 31.2
+              },
+              {
+                "atMs": 6350,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-15",
+                "zoom": 8.8
+              },
+              {
+                "atMs": 13379,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-15",
+                "zoom": 8.8
+              },
+              {
+                "atMs": 20097,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-15",
+                "zoom": 8.8
+              },
+              {
+                "atMs": 25982,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-15",
+                "zoom": 8.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "taihu-1607-03"
+          ],
+          "atlasTime": "1607-03-18",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "初游太湖，让徐霞客体会到实地踏勘与书本记载之间的差别。此后数十年，他坚持每到一处都记录山形、水系、道路与风物。他不依赖传闻，遇到疑问便亲自前往观察，反复核对。这种重视亲历的考察方式，成为《徐霞客游记》最鲜明的底色。太湖之行规模不大，却为他此后三十余年的旅行揭开了序幕。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-18",
+                "zoom": 8.3,
+                "lng": 120.2,
+                "lat": 31.2
+              },
+              {
+                "atMs": 6547,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-18",
+                "zoom": 8.3
+              },
+              {
+                "atMs": 13585,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-18",
+                "zoom": 8.3
+              },
+              {
+                "atMs": 19274,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-18",
+                "zoom": 8.3
+              },
+              {
+                "atMs": 25740,
+                "eventId": "taihu-1607-03",
+                "date": "1607-03-18",
+                "zoom": 8.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第一章 泰山与浙东山水",
+        "en": "Chapter 1: Mount Tai and Eastern Zhejiang"
+      },
+      "music": {
+        "src": "audio/music/xx-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "taishan-1608-03"
+          ],
+          "atlasTime": "1608-03-10",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "一六〇八年春，徐霞客北上山东，登临五岳之首的泰山。从江阴北上，要穿过淮河与黄河故道，路途比太湖之行遥远得多。他沿山路攀登，考察泰山山势、泉石与历代古迹。泰山自古被视为五岳之首，帝王封禅与文人题刻遍布山间。站在泰山之巅，他对山川形势与地理脉络有了更开阔的认识。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taishan-1608-03",
+                "date": "1608-03-10",
+                "zoom": 7,
+                "lng": 118.3,
+                "lat": 33.6
+              },
+              {
+                "atMs": 6239,
+                "eventId": "taishan-1608-03",
+                "date": "1608-03-10",
+                "zoom": 7
+              },
+              {
+                "atMs": 13350,
+                "eventId": "taishan-1608-03",
+                "date": "1608-03-10",
+                "zoom": 8,
+                "lng": 117.1,
+                "lat": 36.25
+              },
+              {
+                "atMs": 19099,
+                "eventId": "taishan-1608-03",
+                "date": "1608-03-10",
+                "zoom": 8
+              },
+              {
+                "atMs": 25447,
+                "eventId": "taishan-1608-03",
+                "date": "1608-03-10",
+                "zoom": 8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "tiantai-1609-04"
+          ],
+          "atlasTime": "1609-04-10",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "一六〇九年四月，徐霞客南下浙江，游天台山。天台山位于浙东，石梁飞瀑与山间寺观众多，山势奇秀。石梁横跨溪涧，瀑布从梁下倾泻，是山中著名的景观。他沿着山径探访石梁飞瀑，记录峰峦、溪流与寺观的位置。山中的溪流与岩壁，让他对浙东山地的形成产生浓厚兴趣。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tiantai-1609-04",
+                "date": "1609-04-10",
+                "zoom": 7.4,
+                "lng": 120.6,
+                "lat": 30.6
+              },
+              {
+                "atMs": 5148,
+                "eventId": "tiantai-1609-04",
+                "date": "1609-04-10",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 11358,
+                "eventId": "tiantai-1609-04",
+                "date": "1609-04-10",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 17554,
+                "eventId": "tiantai-1609-04",
+                "date": "1609-04-10",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 24173,
+                "eventId": "tiantai-1609-04",
+                "date": "1609-04-10",
+                "zoom": 7.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "yandang-1609-05"
+          ],
+          "atlasTime": "1609-05-01",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "同年五月，徐霞客从天台转向雁荡山，深入峰洞与瀑布之间。雁荡山以奇峰、怪洞和瀑布闻名，山体陡峭，路径险峻。他逐一考察山路与山间地貌，仔细辨别峰洞的方位与水流来去。遇到险处，他仍坚持攀援而上，不愿只凭传闻下判断。浙东之行，让他对东南山地的地形与水系有了直观认识。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yandang-1609-05",
+                "date": "1609-05-01",
+                "zoom": 8,
+                "lng": 121,
+                "lat": 28.6
+              },
+              {
+                "atMs": 6863,
+                "eventId": "yandang-1609-05",
+                "date": "1609-05-01",
+                "zoom": 8
+              },
+              {
+                "atMs": 13276,
+                "eventId": "yandang-1609-05",
+                "date": "1609-05-01",
+                "zoom": 8
+              },
+              {
+                "atMs": 19881,
+                "eventId": "yandang-1609-05",
+                "date": "1609-05-01",
+                "zoom": 8
+              },
+              {
+                "atMs": 25709,
+                "eventId": "yandang-1609-05",
+                "date": "1609-05-01",
+                "zoom": 8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第二章 庐山、黄山与武夷",
+        "en": "Chapter 2: Lushan, Huangshan and Wuyi"
+      },
+      "music": {
+        "src": "audio/music/xx-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "lushan-1613-08"
+          ],
+          "atlasTime": "1613-08-10",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "一六一三年八月，徐霞客西行江西，游庐山。庐山临长江而傍鄱阳湖，山间云雾多变，瀑布众多。瀑布、云海与山南诸胜吸引他驻足考察。他在山中记录瀑布水势、山道走向与寺观分布。庐山之行，让他对长江南岸山地与江湖关系有了新的观察。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lushan-1613-08",
+                "date": "1613-08-10",
+                "zoom": 7.2,
+                "lng": 117.5,
+                "lat": 30
+              },
+              {
+                "atMs": 4572,
+                "eventId": "lushan-1613-08",
+                "date": "1613-08-10",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 10645,
+                "eventId": "lushan-1613-08",
+                "date": "1613-08-10",
+                "zoom": 8.3,
+                "lng": 115.98,
+                "lat": 29.55
+              },
+              {
+                "atMs": 15531,
+                "eventId": "lushan-1613-08",
+                "date": "1613-08-10",
+                "zoom": 8.3
+              },
+              {
+                "atMs": 20703,
+                "eventId": "lushan-1613-08",
+                "date": "1613-08-10",
+                "zoom": 8.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "huangshan-1616-02"
+          ],
+          "atlasTime": "1616-02-20",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "一六一六年二月，徐霞客东行安徽，登黄山。黄山以奇松、怪石与云海著称，山势高峻，冬季寒意未消。他冒寒登山，细致观察山中景物，记录峰石与松树的姿态。山路崎岖，冰雪湿滑，他仍坚持深入山中各处胜景。这次黄山之行，为他后来记述南方山地地貌积累了经验。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huangshan-1616-02",
+                "date": "1616-02-20",
+                "zoom": 7.5,
+                "lng": 119.2,
+                "lat": 31
+              },
+              {
+                "atMs": 4742,
+                "eventId": "huangshan-1616-02",
+                "date": "1616-02-20",
+                "zoom": 8.4,
+                "lng": 118.17,
+                "lat": 30.13
+              },
+              {
+                "atMs": 11377,
+                "eventId": "huangshan-1616-02",
+                "date": "1616-02-20",
+                "zoom": 8.4
+              },
+              {
+                "atMs": 17550,
+                "eventId": "huangshan-1616-02",
+                "date": "1616-02-20",
+                "zoom": 8.4
+              },
+              {
+                "atMs": 23437,
+                "eventId": "huangshan-1616-02",
+                "date": "1616-02-20",
+                "zoom": 8.4
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "wuyishan-1616-03"
+          ],
+          "atlasTime": "1616-03-15",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "离开黄山后，徐霞客继续南下福建，游武夷山。武夷山九曲溪盘绕于三十六峰之间，山与水相依。溪水在峰岩之间回转，形成一曲一景的山水格局。他沿九曲溪考察两岸峰岩与水道，把山水形势写入日记。福建之行结束后，他的游历已由江南扩展到皖南与闽北。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wuyishan-1616-03",
+                "date": "1616-03-15",
+                "zoom": 7.3,
+                "lng": 118.6,
+                "lat": 29
+              },
+              {
+                "atMs": 5400,
+                "eventId": "wuyishan-1616-03",
+                "date": "1616-03-15",
+                "zoom": 8.4,
+                "lng": 118.03,
+                "lat": 27.75
+              },
+              {
+                "atMs": 10964,
+                "eventId": "wuyishan-1616-03",
+                "date": "1616-03-15",
+                "zoom": 8.4
+              },
+              {
+                "atMs": 16595,
+                "eventId": "wuyishan-1616-03",
+                "date": "1616-03-15",
+                "zoom": 8.4
+              },
+              {
+                "atMs": 22992,
+                "eventId": "wuyishan-1616-03",
+                "date": "1616-03-15",
+                "zoom": 8.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第三章 华山、嵩山与中期游历",
+        "en": "Chapter 3: Huashan, Songshan and the Middle Years"
+      },
+      "music": {
+        "src": "audio/music/xx-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "huashan-1618-04"
+          ],
+          "atlasTime": "1618-04-10",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "一六一八年四月，徐霞客西行陕西，登华山。华山以险峻著称，山道狭窄，多处需要攀援铁索而行。他沿险道攀上峰顶，考察山间寺观与峰峦形势。越险越要亲历，是他一贯的旅行态度。从江南到关中，他的足迹已横跨数省。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huashan-1618-04",
+                "date": "1618-04-10",
+                "zoom": 6.8,
+                "lng": 115.5,
+                "lat": 33.2
+              },
+              {
+                "atMs": 4811,
+                "eventId": "huashan-1618-04",
+                "date": "1618-04-10",
+                "zoom": 8,
+                "lng": 110.09,
+                "lat": 34.48
+              },
+              {
+                "atMs": 10849,
+                "eventId": "huashan-1618-04",
+                "date": "1618-04-10",
+                "zoom": 8
+              },
+              {
+                "atMs": 16042,
+                "eventId": "huashan-1618-04",
+                "date": "1618-04-10",
+                "zoom": 8
+              },
+              {
+                "atMs": 20308,
+                "eventId": "huashan-1618-04",
+                "date": "1618-04-10",
+                "zoom": 8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "songshan-1623-03"
+          ],
+          "atlasTime": "1623-03-10",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "一六二三年三月，徐霞客东出潼关，游河南嵩山。嵩山分太室、少室两山，少林寺等古迹坐落其间。他考察少林寺、太室山与少室山，记下山势与古迹。中原地带古都林立，人文遗迹与山川形势相互映衬。嵩山之游，是他早期名山考察的一处重要节点。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-10",
+                "zoom": 6.9,
+                "lng": 112.2,
+                "lat": 34.2
+              },
+              {
+                "atMs": 5251,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-10",
+                "zoom": 8.3,
+                "lng": 113,
+                "lat": 34.5
+              },
+              {
+                "atMs": 11183,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-10",
+                "zoom": 8.3
+              },
+              {
+                "atMs": 17103,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-10",
+                "zoom": 8.3
+              },
+              {
+                "atMs": 22654,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-10",
+                "zoom": 8.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "songshan-1623-03"
+          ],
+          "atlasTime": "1623-03-15",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "从一六〇七年到一六二三年，徐霞客的游历由江南扩展到华北、西北与东南。十余年间，他多次登临名山，积累了丰富的实地考察经验。每到一处，他都留意山形水势、道路里程与地方风物。这些日积月累的记录，为他后来的长途旅行打下了基础。更艰苦、更漫长的西南万里行，还在前方等待着他。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-15",
+                "zoom": 5.6,
+                "lng": 114.5,
+                "lat": 32.5
+              },
+              {
+                "atMs": 8538,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-15",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 14461,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-15",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 20425,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-15",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 26023,
+                "eventId": "songshan-1623-03",
+                "date": "1623-03-15",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第四章 西南万里行：浙闽赣湘",
+        "en": "Chapter 4: The Great Southwest Journey"
+      },
+      "music": {
+        "src": "audio/music/xx-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "jiangyin-1636-09"
+          ],
+          "atlasTime": "1636-09-19",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "一六三六年九月十九日，徐霞客从江阴再次出发，开始西南万里行。这时他已年近五十，却仍选择踏上历时四年的长途考察。与早年游览名山不同，这次远行将深入西南的岩溶山区与边地。他带着简单的行装，依靠舟船、轿马与步行，一路向西。这次出发，后来被视为徐霞客一生最重要的考察旅程的开端。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiangyin-1636-09",
+                "date": "1636-09-19",
+                "zoom": 7.2,
+                "lng": 119.8,
+                "lat": 31.3
+              },
+              {
+                "atMs": 6883,
+                "eventId": "jiangyin-1636-09",
+                "date": "1636-09-19",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 13167,
+                "eventId": "jiangyin-1636-09",
+                "date": "1636-09-19",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 19655,
+                "eventId": "jiangyin-1636-09",
+                "date": "1636-09-19",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 25885,
+                "eventId": "jiangyin-1636-09",
+                "date": "1636-09-19",
+                "toDate": "1636-10-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "hangzhou-1636-10"
+          ],
+          "atlasTime": "1636-10-01",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "一六三六年十月，徐霞客抵达杭州，随后沿钱塘江溯流而上。杭州是江南水陆要冲，从此向西，山川形势逐渐转为丘陵山地。钱塘江及其支流连接浙东与浙西，是行旅往来的重要水道。他沿途记录水道、驿站与行程，为后世留下逐日行记。离开杭州后，他的行程将进入浙东丘陵与闽北山地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hangzhou-1636-10",
+                "date": "1636-10-01",
+                "zoom": 7.5,
+                "lng": 120.2,
+                "lat": 30.4
+              },
+              {
+                "atMs": 6535,
+                "eventId": "hangzhou-1636-10",
+                "date": "1636-10-01",
+                "zoom": 7.5
+              },
+              {
+                "atMs": 13735,
+                "eventId": "hangzhou-1636-10",
+                "date": "1636-10-01",
+                "zoom": 7.5
+              },
+              {
+                "atMs": 19997,
+                "eventId": "hangzhou-1636-10",
+                "date": "1636-10-01",
+                "zoom": 7.5
+              },
+              {
+                "atMs": 25879,
+                "eventId": "hangzhou-1636-10",
+                "date": "1636-10-01",
+                "toDate": "1636-10-15",
+                "zoom": 7.5
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "jinhua-1636-10"
+          ],
+          "atlasTime": "1636-10-15",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "十月间，徐霞客来到浙江金华，游历金华三洞。金华三洞属于喀斯特洞穴，洞中石乳、暗河与通道复杂。他深入洞穴，仔细观察洞道走向、地下水与岩石形态。在幽暗湿滑的洞中，他借助火光辨认路径，不放过细小变化。金华三洞的考察，是他系统研究岩溶洞穴的重要起点。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jinhua-1636-10",
+                "date": "1636-10-15",
+                "zoom": 8,
+                "lng": 119.65,
+                "lat": 29.08
+              },
+              {
+                "atMs": 5171,
+                "eventId": "jinhua-1636-10",
+                "date": "1636-10-15",
+                "zoom": 8
+              },
+              {
+                "atMs": 11816,
+                "eventId": "jinhua-1636-10",
+                "date": "1636-10-15",
+                "zoom": 8
+              },
+              {
+                "atMs": 17615,
+                "eventId": "jinhua-1636-10",
+                "date": "1636-10-15",
+                "zoom": 8
+              },
+              {
+                "atMs": 23933,
+                "eventId": "jinhua-1636-10",
+                "date": "1636-10-15",
+                "zoom": 8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s4",
+          "eventIds": [
+            "wuyishan-1636-11"
+          ],
+          "atlasTime": "1636-11-01",
+          "audio": "audio/c4s4-yunjian.m4a",
+          "text": {
+            "zh": "一六三六年十一月，徐霞客由浙入闽，再次来到武夷山。二十年前他曾初游武夷，这次重访，考察更加细致。他继续沿九曲溪观察两岸峰岩，并记录与旧日所见的不同。多年旅行使他更能辨明山水的脉络，而不只是欣赏风景。离开武夷山后，他转向江西，继续向西南腹地行进。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wuyishan-1636-11",
+                "date": "1636-11-01",
+                "zoom": 7.4,
+                "lng": 118.5,
+                "lat": 28.8
+              },
+              {
+                "atMs": 5574,
+                "eventId": "wuyishan-1636-11",
+                "date": "1636-11-01",
+                "zoom": 8.2,
+                "lng": 118.03,
+                "lat": 27.75
+              },
+              {
+                "atMs": 11449,
+                "eventId": "wuyishan-1636-11",
+                "date": "1636-11-01",
+                "zoom": 8.2
+              },
+              {
+                "atMs": 17501,
+                "eventId": "wuyishan-1636-11",
+                "date": "1636-11-01",
+                "zoom": 8.2
+              },
+              {
+                "atMs": 23607,
+                "eventId": "wuyishan-1636-11",
+                "date": "1636-11-01",
+                "zoom": 8.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s5",
+          "eventIds": [
+            "hengyang-1637-02"
+          ],
+          "atlasTime": "1637-02-10",
+          "audio": "audio/c4s5-yunjian.m4a",
+          "text": {
+            "zh": "一六三七年二月，徐霞客西行抵达湖南衡阳。衡阳地处湘南，是南下广西的必经之路。湘江流域河网密布，沿途市镇与驿站相连。他在这里休整后，继续南行，准备翻越五岭进入广西。从此往前，岩溶地貌将成为他笔下最引人注目的主题之一。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "hengyang-1637-02",
+                "date": "1637-02-10",
+                "zoom": 6.7,
+                "lng": 115.5,
+                "lat": 27
+              },
+              {
+                "atMs": 4892,
+                "eventId": "hengyang-1637-02",
+                "date": "1637-02-10",
+                "zoom": 7.8,
+                "lng": 112.57,
+                "lat": 26.89
+              },
+              {
+                "atMs": 9497,
+                "eventId": "hengyang-1637-02",
+                "date": "1637-02-10",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 14334,
+                "eventId": "hengyang-1637-02",
+                "date": "1637-02-10",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 20046,
+                "eventId": "hengyang-1637-02",
+                "date": "1637-02-10",
+                "zoom": 7.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第五章 广西岩溶与贵州",
+        "en": "Chapter 5: Guangxi Karst and Guizhou"
+      },
+      "music": {
+        "src": "audio/music/xx-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "guilin-1637-05"
+          ],
+          "atlasTime": "1637-05-01",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "一六三七年五月，徐霞客抵达广西桂林。桂林一带峰林拔地而起，漓江穿行其间，是中国南方岩溶地貌的典型地区。奇峰、清流与洞穴相映成趣，构成桂林独特的山水景观。他在这里停留考察，把桂林周边的峰林与水道逐一写入游记。桂林也因此成为他西南考察中记录最详的地区之一。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-01",
+                "zoom": 7.6,
+                "lng": 110.6,
+                "lat": 25.5
+              },
+              {
+                "atMs": 4373,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-01",
+                "zoom": 8.2,
+                "lng": 110.29,
+                "lat": 25.27
+              },
+              {
+                "atMs": 11814,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-01",
+                "zoom": 8.2
+              },
+              {
+                "atMs": 18272,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-01",
+                "zoom": 8.2
+              },
+              {
+                "atMs": 24513,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-01",
+                "zoom": 8.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "guilin-1637-05"
+          ],
+          "atlasTime": "1637-05-03",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "在桂林，徐霞客重点观察漓江与两岸石灰岩峰林。石灰岩被流水长期溶蚀，形成孤峰、洞穴与地下河。他不仅记录山峰形态，还留意洞穴中的钟乳石与地下水通道。这些关于喀斯特地貌的实地观察，在当时的游记中十分珍贵。他用脚步丈量山水，把零散见闻整理成系统的地理记录。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-03",
+                "zoom": 8.4,
+                "lng": 110.29,
+                "lat": 25.15
+              },
+              {
+                "atMs": 5377,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-03",
+                "zoom": 8.4
+              },
+              {
+                "atMs": 11397,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-03",
+                "zoom": 8.4
+              },
+              {
+                "atMs": 17525,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-03",
+                "zoom": 8.4
+              },
+              {
+                "atMs": 23680,
+                "eventId": "guilin-1637-05",
+                "date": "1637-05-03",
+                "zoom": 8.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "guiyang-1638-04"
+          ],
+          "atlasTime": "1638-04-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "一六三八年四月，徐霞客继续向西北行进，抵达贵州贵阳。从桂林到贵阳，要穿越层峦叠嶂的山区，道路艰难。贵州山地岭谷相间，河流切割深邃，沿途村寨稀少。贵阳是贵州中部重镇，他在这里稍作整顿，准备继续西行云南。从黔中到滇东，他的西南考察即将进入最后阶段。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "guiyang-1638-04",
+                "date": "1638-04-01",
+                "zoom": 6.8,
+                "lng": 108.4,
+                "lat": 25.8
+              },
+              {
+                "atMs": 6106,
+                "eventId": "guiyang-1638-04",
+                "date": "1638-04-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 11776,
+                "eventId": "guiyang-1638-04",
+                "date": "1638-04-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 17556,
+                "eventId": "guiyang-1638-04",
+                "date": "1638-04-01",
+                "zoom": 7.6,
+                "lng": 106.63,
+                "lat": 26.65
+              },
+              {
+                "atMs": 24125,
+                "eventId": "guiyang-1638-04",
+                "date": "1638-04-01",
+                "zoom": 7.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第六章 云南：昆明、大理、丽江",
+        "en": "Chapter 6: Yunnan: Kunming, Dali and Lijiang"
+      },
+      "music": {
+        "src": "audio/music/xx-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "kunming-1638-09"
+          ],
+          "atlasTime": "1638-09-01",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "一六三八年九月，徐霞客抵达云南昆明，开始滇中考察。昆明位于滇池之滨，是云南的政治与交通中心。滇池水面开阔，四周群山环抱，是云贵高原上的重要湖泊。他从昆明出发，四处探访山川、湖泊与城邑，记录边地风物。在昆明期间，他考察滇池周边的水道、山脉与村寨分布。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "kunming-1638-09",
+                "date": "1638-09-01",
+                "zoom": 6.6,
+                "lng": 105.2,
+                "lat": 25.7
+              },
+              {
+                "atMs": 6092,
+                "eventId": "kunming-1638-09",
+                "date": "1638-09-01",
+                "zoom": 7.8,
+                "lng": 102.83,
+                "lat": 24.88
+              },
+              {
+                "atMs": 11145,
+                "eventId": "kunming-1638-09",
+                "date": "1638-09-01",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 17551,
+                "eventId": "kunming-1638-09",
+                "date": "1638-09-01",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 24149,
+                "eventId": "kunming-1638-09",
+                "date": "1638-09-01",
+                "zoom": 7.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "dali-1639-01"
+          ],
+          "atlasTime": "1639-01-10",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "一六三九年一月，徐霞客西行抵达云南大理。大理位于苍山洱海之间，点苍山高耸，洱海浩渺。苍山十九峰与洱海水面构成大理坝子的独特地理环境。他考察苍山、洱海与点苍山一带的山川形势，记下当地风物。大理古城与周边村邑的分布，也在他的游记中留下清晰记录。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "dali-1639-01",
+                "date": "1639-01-10",
+                "zoom": 7,
+                "lng": 101.5,
+                "lat": 25.3
+              },
+              {
+                "atMs": 4867,
+                "eventId": "dali-1639-01",
+                "date": "1639-01-10",
+                "zoom": 7.8,
+                "lng": 100.27,
+                "lat": 25.61
+              },
+              {
+                "atMs": 10565,
+                "eventId": "dali-1639-01",
+                "date": "1639-01-10",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 16604,
+                "eventId": "dali-1639-01",
+                "date": "1639-01-10",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 23229,
+                "eventId": "dali-1639-01",
+                "date": "1639-01-10",
+                "zoom": 7.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "lijiang-1639-02"
+          ],
+          "atlasTime": "1639-02-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "同年二月，徐霞客继续北上，抵达云南丽江。丽江是纳西族聚居地区，山川壮丽，民俗独特。玉龙雪山与金沙江谷地环绕丽江，地形高差悬殊。他考察纳西地区的山川与民俗，把见闻写入西南游记。丽江之行，让他对滇西北的高山峡谷与民族文化有了直接了解。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lijiang-1639-02",
+                "date": "1639-02-01",
+                "zoom": 7,
+                "lng": 100.3,
+                "lat": 26.2
+              },
+              {
+                "atMs": 4783,
+                "eventId": "lijiang-1639-02",
+                "date": "1639-02-01",
+                "zoom": 7.8,
+                "lng": 100.23,
+                "lat": 26.86
+              },
+              {
+                "atMs": 10001,
+                "eventId": "lijiang-1639-02",
+                "date": "1639-02-01",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 15547,
+                "eventId": "lijiang-1639-02",
+                "date": "1639-02-01",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 21188,
+                "eventId": "lijiang-1639-02",
+                "date": "1639-02-01",
+                "zoom": 7.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第七章 腾冲考察与东归",
+        "en": "Chapter 7: Tengchong and the Journey Home"
+      },
+      "music": {
+        "src": "audio/music/xx-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "tengchong-1639-04"
+          ],
+          "atlasTime": "1639-04-01",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "一六三九年四月，徐霞客西行抵达云南腾冲，来到西南边地。腾冲地处火山与地热活动带，温泉、火山与边地风物都令他惊奇。他详细考察腾冲的火山、地热与边地风物，把西南边陲写入日记。腾冲靠近中缅边境，商旅往来频繁，风土与内地迥异。这里成为徐霞客一生旅行所到达的最西端。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tengchong-1639-04",
+                "date": "1639-04-01",
+                "zoom": 6.8,
+                "lng": 99.4,
+                "lat": 25.8
+              },
+              {
+                "atMs": 6350,
+                "eventId": "tengchong-1639-04",
+                "date": "1639-04-01",
+                "zoom": 7.9,
+                "lng": 98.49,
+                "lat": 25.02
+              },
+              {
+                "atMs": 13381,
+                "eventId": "tengchong-1639-04",
+                "date": "1639-04-01",
+                "zoom": 7.9
+              },
+              {
+                "atMs": 20141,
+                "eventId": "tengchong-1639-04",
+                "date": "1639-04-01",
+                "zoom": 7.9
+              },
+              {
+                "atMs": 26381,
+                "eventId": "tengchong-1639-04",
+                "date": "1639-04-01",
+                "zoom": 7.9
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "kunming-1640-01"
+          ],
+          "atlasTime": "1640-01-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "一六四〇年一月，徐霞客因病离开腾冲，东归云南昆明。长期跋涉与边地辛劳，使他的身体日渐衰弱。东归途中，他经过滇西山地，行程比来时更加艰难。回到昆明后，他仍整理沿途记录，为日后成书保存下珍贵资料。这场病中归途，也为他长达四年的西南行画上沉重句点。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kunming-1640-01",
+                "date": "1640-01-01",
+                "zoom": 6.8,
+                "lng": 100.5,
+                "lat": 25.1
+              },
+              {
+                "atMs": 6076,
+                "eventId": "kunming-1640-01",
+                "date": "1640-01-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 11008,
+                "eventId": "kunming-1640-01",
+                "date": "1640-01-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 16457,
+                "eventId": "kunming-1640-01",
+                "date": "1640-01-01",
+                "zoom": 7.5,
+                "lng": 102.83,
+                "lat": 24.88
+              },
+              {
+                "atMs": 23297,
+                "eventId": "kunming-1640-01",
+                "date": "1640-01-01",
+                "zoom": 7.5
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "jiangyin-1640-06"
+          ],
+          "atlasTime": "1640-06-01",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "一六四〇年六月，徐霞客几经辗转，终于归抵江苏江阴。这场西南万里行历时四年，横跨浙江、江西、湖南、广西、贵州、云南。他用数十年游历写成《徐霞客游记》，记录山川地理与风土人情。游记中对岩溶地貌、江河源流与边地民俗的记载，具有重要科学价值。这部游记被后人整理传世，成为研究明代地理与旅行的重要文献。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiangyin-1640-06",
+                "date": "1640-06-01",
+                "zoom": 4.8,
+                "lng": 111,
+                "lat": 30
+              },
+              {
+                "atMs": 5674,
+                "eventId": "jiangyin-1640-06",
+                "date": "1640-06-01",
+                "zoom": 5.2,
+                "lng": 111,
+                "lat": 30
+              },
+              {
+                "atMs": 13981,
+                "eventId": "jiangyin-1640-06",
+                "date": "1640-06-01",
+                "zoom": 5.2
+              },
+              {
+                "atMs": 20637,
+                "eventId": "jiangyin-1640-06",
+                "date": "1640-06-01",
+                "zoom": 5.2
+              },
+              {
+                "atMs": 27976,
+                "eventId": "jiangyin-1640-06",
+                "date": "1640-06-01",
+                "zoom": 5.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}
