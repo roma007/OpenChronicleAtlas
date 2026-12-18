@@ -1,0 +1,1860 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "zheng-he-story",
+  "atlasId": "zheng-he",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "郑和下西洋：七下西洋的宝船与航线",
+    "en": "Zheng He’s Voyages: Treasure Ships and the Western Ocean"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "第一章 第一次下西洋：宝船起航",
+        "en": "Voyage One: The Treasure Fleet Sets Sail"
+      },
+      "music": {
+        "src": "audio/music/zh-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "taicang-1405-07",
+            "fleet-formed-1405-07",
+            "wang-jinghong-1405-07",
+            "cargo-out-1405-07",
+            "compass-1405-07",
+            "tongbao-1405-08"
+          ],
+          "atlasTime": "1405-07-11",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "永乐三年六月，郑和率两百余艘船、两万余人从太仓刘家港起航。船队编成于南京，据《明史·郑和传》记载，有大舶六十二艘，将士二万七千八百余人。王景弘为副使，与郑和同为钦差正使太监，其名见于《明实录》与长乐天妃碑题名。宝船满载锦绮、绫罗、瓷器、铁器与铜钱，还带雨伞、烧珠、木梳等日用品，用于赏赐与互市。船队以水罗盘配合针路簿，记录罗经方位与更数，在无地标的远洋保持航向。永乐通宝随船队流布海外，既便利互市，也引发国内钱荒之议。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taicang-1405-07",
+                "date": "1405-07-11",
+                "zoom": 6.5,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 7311,
+                "eventId": "fleet-formed-1405-07",
+                "date": "1405-07-11",
+                "zoom": 6.5
+              },
+              {
+                "atMs": 16365,
+                "eventId": "wang-jinghong-1405-07",
+                "date": "1405-07-12",
+                "zoom": 6.5
+              },
+              {
+                "atMs": 25064,
+                "eventId": "cargo-out-1405-07",
+                "date": "1405-07-15",
+                "zoom": 6.5
+              },
+              {
+                "atMs": 35111,
+                "eventId": "compass-1405-07",
+                "date": "1405-07-20",
+                "zoom": 6.5
+              },
+              {
+                "atMs": 42858,
+                "eventId": "tongbao-1405-08",
+                "date": "1405-08-01",
+                "zoom": 6.5
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "changle-1405-08",
+            "champa-1405-10",
+            "cross-staff-1406-01",
+            "malacca-1406-01"
+          ],
+          "atlasTime": "1405-08-20",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "船队沿海南下，在福建长乐太平港驻泊数月，修补船具、补充给养，等待冬季东北季风。季风起后，船队自闽江口五虎门扬帆，经台湾海峡南下，抵达占城。在南海与印度洋之间，船队用十二块牵星板过洋牵星，测星体出水高度以定南北位置。船队抵达满剌加，郑和奉敕册封其酋长拜里米苏剌为国王，赐银印、冠带与锦绮。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "changle-1405-08",
+                "date": "1405-08-20",
+                "zoom": 6.4,
+                "lng": 119,
+                "lat": 25.2
+              },
+              {
+                "atMs": 9354,
+                "eventId": "champa-1405-10",
+                "date": "1405-10-01",
+                "zoom": 6.2,
+                "lng": 110.5,
+                "lat": 15.5
+              },
+              {
+                "atMs": 17139,
+                "eventId": "cross-staff-1406-01",
+                "date": "1406-01-05",
+                "zoom": 5.6,
+                "lng": 95.3,
+                "lat": 5.7
+              },
+              {
+                "atMs": 26301,
+                "eventId": "malacca-1406-01",
+                "date": "1406-01-15",
+                "zoom": 6.5,
+                "lng": 102.25,
+                "lat": 2.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "lamuri-1406-02",
+            "samudera-1406-03",
+            "palembang-1406-03"
+          ],
+          "atlasTime": "1406-02-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "船队经过南巫里，与当地贸易并补充给养，随后驶向苏门答剌。在苏门答剌，船队与当地建立贸易与外交联系，并补充淡水。船队到旧港，遣使招谕盘踞海上的陈祖义；陈祖义诈降，暗中筹备袭击。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "lamuri-1406-02",
+                "date": "1406-02-01",
+                "zoom": 5.5,
+                "lng": 96.2,
+                "lat": 5.3
+              },
+              {
+                "atMs": 6445,
+                "eventId": "samudera-1406-03",
+                "date": "1406-03-01",
+                "zoom": 5.5
+              },
+              {
+                "atMs": 12590,
+                "eventId": "palembang-1406-03",
+                "date": "1406-03-05",
+                "zoom": 6.2,
+                "lng": 104.75,
+                "lat": -2.99
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s4",
+          "eventIds": [
+            "ceylon-1406-06",
+            "java-1406-06",
+            "java-1406-07"
+          ],
+          "atlasTime": "1406-06-01",
+          "audio": "audio/c0s4-yunjian.m4a",
+          "text": {
+            "zh": "船队抵达锡兰山，向当地寺院布施，并立碑记事。另一支分䑸南下爪哇，在锦石港与满者伯夷等地方势力贸易。时逢满者伯夷东西二王内战，西王军队误杀明朝官军一百七十人；西王遣使谢罪献金，郑和以通商大局为重，未加报复。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ceylon-1406-06",
+                "date": "1406-06-01",
+                "zoom": 6.5,
+                "lng": 79.86,
+                "lat": 6.93
+              },
+              {
+                "atMs": 4955,
+                "eventId": "java-1406-06",
+                "date": "1406-06-01",
+                "zoom": 6.4,
+                "lng": 112.65,
+                "lat": -7.15
+              },
+              {
+                "atMs": 11192,
+                "eventId": "java-1406-07",
+                "date": "1406-07-15",
+                "zoom": 6.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s5",
+          "eventIds": [
+            "kayal-1406-08",
+            "quilon-1406-09",
+            "cochin-1406-10",
+            "calicut-1406-11",
+            "calicut-1406-12"
+          ],
+          "atlasTime": "1406-08-01",
+          "audio": "audio/c0s5-yunjian.m4a",
+          "text": {
+            "zh": "船队横渡孟加拉湾，沿印度半岛东岸抵达加异勒。随后到小葛兰，与当地贸易并补充给养。船队又到柯枝，与当地建立联系。在古里，船队开市，用瓷器、丝织品与铜钱换取胡椒、宝石、珍珠和乳香。郑和船队还在古里立碑，记载航行与贸易。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kayal-1406-08",
+                "date": "1406-08-01",
+                "zoom": 6.3,
+                "lng": 77,
+                "lat": 10
+              },
+              {
+                "atMs": 5385,
+                "eventId": "quilon-1406-09",
+                "date": "1406-09-01",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 9774,
+                "eventId": "cochin-1406-10",
+                "date": "1406-10-01",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 13713,
+                "eventId": "calicut-1406-11",
+                "date": "1406-11-15",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 22479,
+                "eventId": "calicut-1406-12",
+                "date": "1406-12-01",
+                "zoom": 6.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s6",
+          "eventIds": [
+            "palembang-1407-01",
+            "malacca-1407-03",
+            "hou-xian-1407-06",
+            "return-1407-10"
+          ],
+          "atlasTime": "1407-01-01",
+          "audio": "audio/c0s6-yunjian.m4a",
+          "text": {
+            "zh": "返航途中，船队在旧港击败陈祖义为首的海盗势力，维护了马六甲海峡的航行安全。返航船队回到满剌加，修补船只、补充淡水和食物，等待季风转换。与此同时，侯显奉命经陆路使乌思藏，海路与陆路并进。永乐五年十月，船队返回太仓，随行多国使节来朝，第一次下西洋结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "palembang-1407-01",
+                "date": "1407-01-01",
+                "toDate": "1407-01-31",
+                "zoom": 5.4,
+                "lng": 103.5,
+                "lat": 0
+              },
+              {
+                "atMs": 8848,
+                "eventId": "malacca-1407-03",
+                "date": "1407-03-10",
+                "zoom": 6.2,
+                "lng": 102.25,
+                "lat": 2.2
+              },
+              {
+                "atMs": 16153,
+                "eventId": "hou-xian-1407-06",
+                "date": "1407-06-01",
+                "zoom": 6.5,
+                "lng": 118.78,
+                "lat": 32.06
+              },
+              {
+                "atMs": 22080,
+                "eventId": "return-1407-10",
+                "date": "1407-10-02",
+                "zoom": 6.5,
+                "lng": 120.8,
+                "lat": 31.45
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第二章 第二次下西洋：送使与立碑",
+        "en": "Voyage Two: Returning Envoys and Raising a Stele"
+      },
+      "music": {
+        "src": "audio/music/zh-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "depart-1408-10",
+            "changle-1408-10",
+            "champa-1408-11",
+            "siam-1408-12"
+          ],
+          "atlasTime": "1408-10-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "永乐六年，郑和率船队再次自太仓出航，送还各国使臣。船队南下，在长乐太平港驻泊，检修船只、补充给养，待东北季风稳定后出五虎门。船队抵达占城，送还随船归国的占城使者，宣读敕谕、颁赐冠带与彩币。郑和又率使团入暹罗交涉，劝谕睦邻；暹罗王随后遣使贡方物谢罪。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "depart-1408-10",
+                "date": "1408-10-01",
+                "zoom": 6.5,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 6734,
+                "eventId": "changle-1408-10",
+                "date": "1408-10-15",
+                "zoom": 6.3,
+                "lng": 119.3,
+                "lat": 25.7
+              },
+              {
+                "atMs": 15731,
+                "eventId": "champa-1408-11",
+                "date": "1408-11-25",
+                "zoom": 6.4,
+                "lng": 109.5,
+                "lat": 14.5
+              },
+              {
+                "atMs": 23515,
+                "eventId": "siam-1408-12",
+                "date": "1408-12-10",
+                "zoom": 6.4,
+                "lng": 100.5,
+                "lat": 14.5
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "malacca-1409-01",
+            "samudera-1409-01",
+            "ceylon-offering-1409-02"
+          ],
+          "atlasTime": "1409-01-10",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "船队在满剌加停泊补给，重申明朝对满剌加的册封。随后到苏门答剌补充淡水，等待西行季风。在锡兰山，船队向佛寺布施金银、丝绢、香油与金莲花，并立碑记事。碑文以中文、泰米尔文、波斯文分别向佛、印度教神祇与伊斯兰教真主献礼，体现对当地信仰的尊重。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "malacca-1409-01",
+                "date": "1409-01-10",
+                "zoom": 6.4,
+                "lng": 102.25,
+                "lat": 2.2
+              },
+              {
+                "atMs": 5383,
+                "eventId": "samudera-1409-01",
+                "date": "1409-01-25",
+                "zoom": 6.4,
+                "lng": 97.15,
+                "lat": 5.18
+              },
+              {
+                "atMs": 9892,
+                "eventId": "ceylon-offering-1409-02",
+                "date": "1409-02-15",
+                "zoom": 6.5,
+                "lng": 79.86,
+                "lat": 6.93
+              },
+              {
+                "atMs": 17871,
+                "eventId": "ceylon-offering-1409-02",
+                "date": "1409-02-15",
+                "zoom": 6.5
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "kayal-1409-03",
+            "cochin-1409-04",
+            "calicut-1409-05"
+          ],
+          "atlasTime": "1409-03-10",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "船队到加异勒，与当地交易胡椒与棉布，并补充补给。在柯枝，船队泊船交易胡椒、椰子与珍珠，等候驶往古里的顺风。船队再至古里，完成本轮贸易，采办胡椒、宝石与乳香，随后转舵返航。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "kayal-1409-03",
+                "date": "1409-03-10",
+                "zoom": 6.3,
+                "lng": 77,
+                "lat": 10
+              },
+              {
+                "atMs": 5607,
+                "eventId": "cochin-1409-04",
+                "date": "1409-04-05",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 12786,
+                "eventId": "calicut-1409-05",
+                "date": "1409-05-01",
+                "zoom": 6.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "return-1409-08"
+          ],
+          "atlasTime": "1409-08-15",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "永乐七年八月，船队返回太仓，第二次下西洋结束。这次航行以送还使臣、册封与贸易并重，进一步巩固了明朝与西洋诸国的往来。船队由此形成相对稳定的航线与补给节点，为后续远航奠定基础。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "return-1409-08",
+                "date": "1409-08-15",
+                "zoom": 6.5,
+                "lng": 120.8,
+                "lat": 31.45
+              },
+              {
+                "atMs": 5273,
+                "eventId": "return-1409-08",
+                "date": "1409-08-15",
+                "zoom": 6.5
+              },
+              {
+                "atMs": 13810,
+                "eventId": "return-1409-08",
+                "date": "1409-08-15",
+                "zoom": 6.5
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第三章 第三次下西洋：锡兰山之战",
+        "en": "Voyage Three: The Ceylon Campaign"
+      },
+      "music": {
+        "src": "audio/music/zh-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "depart-1410-01",
+            "changle-1410-01",
+            "champa-1410-02"
+          ],
+          "atlasTime": "1410-01-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "永乐八年，郑和率船队第三次自太仓出航。船队在长乐太平港停泊近两月，修船、补给、候风，东北季风起后自五虎门出洋。船队抵占城，开读敕书、颁赐锦绮，并补充淡水与食物。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "depart-1410-01",
+                "date": "1410-01-01",
+                "zoom": 6.5,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 5085,
+                "eventId": "changle-1410-01",
+                "date": "1410-01-15",
+                "zoom": 6.4,
+                "lng": 119.3,
+                "lat": 25.7
+              },
+              {
+                "atMs": 13806,
+                "eventId": "champa-1410-02",
+                "date": "1410-02-10",
+                "zoom": 6.4,
+                "lng": 109.2,
+                "lat": 14
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "malacca-1410-06",
+            "malacca-1410-07",
+            "samudera-1410-08",
+            "lamuri-1410-08"
+          ],
+          "atlasTime": "1410-06-01",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "船队再访满剌加，补充给养并处理贸易事务。据《瀛涯胜览》记载，满剌加设官厂，立排栅城垣，设四门更鼓楼，内立重栅小城，盖造库藏仓廒。返航船只在此驻泊，钱粮货物存入库中，各船分䑸前往诸番贸易。船队到苏门答剌补充给养，处理当地朝贡事务，随后经南巫里西行。南巫里位于苏门答腊岛西北端，是船队出印度洋前的最后一段陆地，船队在此取水、修整，等待西南季风。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "malacca-1410-06",
+                "date": "1410-06-01",
+                "zoom": 5.8,
+                "lng": 99.2,
+                "lat": 4
+              },
+              {
+                "atMs": 4886,
+                "eventId": "malacca-1410-07",
+                "date": "1410-07-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 15460,
+                "eventId": "malacca-1410-07",
+                "date": "1410-07-01",
+                "toDate": "1410-07-31",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 23080,
+                "eventId": "samudera-1410-08",
+                "date": "1410-08-01",
+                "zoom": 5.6,
+                "lng": 96.2,
+                "lat": 5.3
+              },
+              {
+                "atMs": 29681,
+                "eventId": "lamuri-1410-08",
+                "date": "1410-08-15",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "ceylon-1410-11",
+            "kayal-1410-12",
+            "cochin-1411-01",
+            "calicut-1411-02"
+          ],
+          "atlasTime": "1410-11-01",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "船队初至锡兰山，亚烈苦奈儿索取财物并暗图袭击；郑和察觉其意图，未作纠缠，转往他国。船队到加异勒，交易胡椒与棉布，并补充淡水和食物。在柯枝，船队停泊交易胡椒、椰子与珍珠，补充远航物资。船队在古里完成本轮贸易，采办胡椒、宝石与乳香，随后转舵返航。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ceylon-1410-11",
+                "date": "1410-11-01",
+                "zoom": 6.5,
+                "lng": 79.86,
+                "lat": 6.93
+              },
+              {
+                "atMs": 10271,
+                "eventId": "kayal-1410-12",
+                "date": "1410-12-01",
+                "zoom": 6.3,
+                "lng": 77,
+                "lat": 10
+              },
+              {
+                "atMs": 16109,
+                "eventId": "cochin-1411-01",
+                "date": "1411-01-15",
+                "zoom": 6.3
+              },
+              {
+                "atMs": 22657,
+                "eventId": "calicut-1411-02",
+                "date": "1411-02-01",
+                "zoom": 6.3
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "ceylon-battle-1411-05",
+            "return-1411-07",
+            "nanjing-1411-07"
+          ],
+          "atlasTime": "1411-05-01",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "郑和回程再访锡兰山，亚烈苦奈儿诱其入国、索要财物，遭拒后发兵五万围攻船队，并伐木阻断归路。郑和趁其国中空虚，率随从两千人取小道夜袭王城，破城擒王。永乐九年七月，船队返回太仓，第三次下西洋结束。船队返抵南京，献所俘国王亚烈苦奈儿及家属；成祖赦免释放，并遣使诏令其国另立贤君。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ceylon-battle-1411-05",
+                "date": "1411-05-01",
+                "zoom": 6.4,
+                "lng": 79.86,
+                "lat": 6.93
+              },
+              {
+                "atMs": 10638,
+                "eventId": "ceylon-battle-1411-05",
+                "date": "1411-05-01",
+                "toDate": "1411-05-20",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 18254,
+                "eventId": "return-1411-07",
+                "date": "1411-07-06",
+                "zoom": 6.5,
+                "lng": 120.8,
+                "lat": 31.45
+              },
+              {
+                "atMs": 23689,
+                "eventId": "nanjing-1411-07",
+                "date": "1411-07-20",
+                "zoom": 6.8,
+                "lng": 118.78,
+                "lat": 32.06
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第四章 第四次下西洋：远抵东非",
+        "en": "Voyage Four: Reaching East Africa"
+      },
+      "music": {
+        "src": "audio/music/zh-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "ma-huan-1413-11",
+            "depart-1413-12",
+            "changle-1414-01",
+            "champa-1414-01"
+          ],
+          "atlasTime": "1413-11-20",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "永乐十一年，马欢随行记注，所撰《瀛涯胜览》记二十国山川、人物、物产与风俗。同年十二月，郑和率船队第四次自太仓出航。第四次下西洋规模空前，随行官员八百余人、兵二万六千余人；船队在长乐太平港检修船只、补充给养，随后出五虎门南下。船队抵占城，开读敕书，颁赐国王冠带与锦绮彩币，并送还随船归国的占城使臣。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ma-huan-1413-11",
+                "date": "1413-11-20",
+                "zoom": 6.4,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 8404,
+                "eventId": "depart-1413-12",
+                "date": "1413-12-01",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 13403,
+                "eventId": "changle-1414-01",
+                "date": "1414-01-15",
+                "zoom": 5.8,
+                "lng": 119.3,
+                "lat": 25.7
+              },
+              {
+                "atMs": 26261,
+                "eventId": "champa-1414-01",
+                "date": "1414-01-25",
+                "zoom": 6.4,
+                "lng": 109.5,
+                "lat": 14
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "cambay-1414-03",
+            "ahmadabad-1414-03",
+            "maldives-1414-05"
+          ],
+          "atlasTime": "1414-03-01",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "船队访问甘巴里，与古吉拉特商人贸易。船队分遣人员访问阿拨把丹，采购当地织物。船队访问溜山，与当地贸易并补充给养。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "cambay-1414-03",
+                "date": "1414-03-01",
+                "zoom": 6.5,
+                "lng": 72.6,
+                "lat": 22.5
+              },
+              {
+                "atMs": 4215,
+                "eventId": "ahmadabad-1414-03",
+                "date": "1414-03-10",
+                "zoom": 6.5
+              },
+              {
+                "atMs": 9128,
+                "eventId": "maldives-1414-05",
+                "date": "1414-05-01",
+                "zoom": 6.3,
+                "lng": 73.51,
+                "lat": 4.18
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "hormuz-1414-05",
+            "smalt-1414-06"
+          ],
+          "atlasTime": "1414-05-01",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "船队抵达忽鲁谟斯，这里是东西方贸易枢纽，船队在此进行大规模贸易。船队从波斯一带带回苏麻离青钴料，为永乐、宣德青花提供原料，发色浓艳并带铁锈斑。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "hormuz-1414-05",
+                "date": "1414-05-01",
+                "zoom": 6.2,
+                "lng": 56.46,
+                "lat": 27.1
+              },
+              {
+                "atMs": 7371,
+                "eventId": "smalt-1414-06",
+                "date": "1414-06-10",
+                "zoom": 6.8,
+                "lng": 118.78,
+                "lat": 32.06
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s4",
+          "eventIds": [
+            "dhofar-1415-01",
+            "mogadishu-1415-01",
+            "brava-1415-01",
+            "juba-1415-01",
+            "malindi-1415-01"
+          ],
+          "atlasTime": "1415-01-01",
+          "audio": "audio/c3s4-yunjian.m4a",
+          "text": {
+            "zh": "船队访问祖法儿，与当地进行乳香等贸易。船队沿东非海岸抵达木骨都束，与当地贸易并建立联系。船队继续南行，到卜剌哇与竹步，交易象牙、香料与牲畜。船队沿东非海岸南下，抵达麻林地，随行带回长颈鹿等珍奇动物。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "dhofar-1415-01",
+                "date": "1415-01-01",
+                "zoom": 6.2,
+                "lng": 54.09,
+                "lat": 17.02
+              },
+              {
+                "atMs": 4130,
+                "eventId": "mogadishu-1415-01",
+                "date": "1415-01-01",
+                "zoom": 6,
+                "lng": 45.34,
+                "lat": 2.05
+              },
+              {
+                "atMs": 10155,
+                "eventId": "brava-1415-01",
+                "date": "1415-01-01",
+                "zoom": 6,
+                "lng": 43.4,
+                "lat": 0.4
+              },
+              {
+                "atMs": 16807,
+                "eventId": "malindi-1415-01",
+                "date": "1415-01-01",
+                "zoom": 6.3,
+                "lng": 40.12,
+                "lat": -3.22
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s5",
+          "eventIds": [
+            "samudera-1415-06",
+            "lamuri-1406-02",
+            "return-1415-08",
+            "beijing-1415-09",
+            "beijing-1415-11"
+          ],
+          "atlasTime": "1415-06-01",
+          "audio": "audio/c3s5-yunjian.m4a",
+          "text": {
+            "zh": "归国途中再至苏门答剌，苏干剌领兵邀击；郑和率明军与苏门答剌军队合战，追至南巫里将其生擒。永乐十三年八月，船队返回太仓，第四次下西洋结束。郑和献苏干剌于北京，明廷处死苏干剌，按等级赏赐下西洋将士。麻林国遣使随船来朝，献麒麟、狮子等物；麒麟被视为祥瑞，朝野震动。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "samudera-1415-06",
+                "date": "1415-06-01",
+                "toDate": "1415-07-01",
+                "zoom": 5.6,
+                "lng": 96.2,
+                "lat": 5.3
+              },
+              {
+                "atMs": 10670,
+                "eventId": "return-1415-08",
+                "date": "1415-08-12",
+                "zoom": 6.4,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 16134,
+                "eventId": "beijing-1415-09",
+                "date": "1415-09-01",
+                "zoom": 6.8,
+                "lng": 116.4,
+                "lat": 39.9
+              },
+              {
+                "atMs": 23015,
+                "eventId": "beijing-1415-11",
+                "date": "1415-11-01",
+                "zoom": 6.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第五章 第五次下西洋：分䑸远航",
+        "en": "Voyage Five: Squadrons to Africa and Arabia"
+      },
+      "music": {
+        "src": "audio/music/zh-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "depart-1417-12",
+            "changle-1418-01",
+            "champa-1418-02",
+            "malacca-1418-03"
+          ],
+          "atlasTime": "1417-12-01",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "永乐十五年十二月，郑和率船队第五次自太仓出航。第五次下西洋以送还诸国使臣为主，船队在长乐太平港修船补给，待季风出洋。船队抵占城，送还占城使臣，颁赐锦绮，并补充淡水与食物。船队到满剌加，卸下颁赐诸国的锦绮纱罗，分拨各船，随后按目的地分䑸西行。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "depart-1417-12",
+                "date": "1417-12-01",
+                "zoom": 6.4,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 5670,
+                "eventId": "changle-1418-01",
+                "date": "1418-01-10",
+                "zoom": 5.8,
+                "lng": 119.3,
+                "lat": 25.7
+              },
+              {
+                "atMs": 13921,
+                "eventId": "champa-1418-02",
+                "date": "1418-02-01",
+                "zoom": 6.4,
+                "lng": 109.5,
+                "lat": 14
+              },
+              {
+                "atMs": 21121,
+                "eventId": "malacca-1418-03",
+                "date": "1418-03-01",
+                "zoom": 6.4,
+                "lng": 102.25,
+                "lat": 2.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "samudera-1418-04",
+            "lamuri-1406-02",
+            "ceylon-1418-05",
+            "cochin-1418-06",
+            "calicut-1418-07"
+          ],
+          "atlasTime": "1418-04-01",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "船队在苏门答剌补充给养，随后经南巫里西行，横渡印度洋。船队在锡兰山分遣船队，一支前往东非，一支驶向阿拉伯半岛与波斯湾。在柯枝，郑和携御制碑文诏赐国王印诰，封国中大山为镇国山，勒石立碑。船队在古里交易胡椒、宝石与乳香，补充前往波斯湾与阿拉伯半岛的物资。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "samudera-1418-04",
+                "date": "1418-04-01",
+                "zoom": 5.6,
+                "lng": 96.2,
+                "lat": 5.3
+              },
+              {
+                "atMs": 6557,
+                "eventId": "ceylon-1418-05",
+                "date": "1418-05-01",
+                "zoom": 6.4,
+                "lng": 79.86,
+                "lat": 6.93
+              },
+              {
+                "atMs": 13891,
+                "eventId": "cochin-1418-06",
+                "date": "1418-06-01",
+                "zoom": 6.3,
+                "lng": 76.27,
+                "lat": 9.93
+              },
+              {
+                "atMs": 21869,
+                "eventId": "calicut-1418-07",
+                "date": "1418-07-01",
+                "zoom": 6.3,
+                "lng": 75.78,
+                "lat": 11.25
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "hormuz-1418-09",
+            "aden-1418-06"
+          ],
+          "atlasTime": "1418-09-01",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "船队抵达忽鲁谟斯，颁赐锦绮彩帛，并采购宝石、珍珠、香料与良马。阿丹扼守红海海口，是东西方商货的转运中心。船队在此交易宝石、珍珠、珊瑚与香料，并送还随船归国的阿丹使臣。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hormuz-1418-09",
+                "date": "1418-09-01",
+                "zoom": 6.2,
+                "lng": 56.46,
+                "lat": 27.1
+              },
+              {
+                "atMs": 7543,
+                "eventId": "aden-1418-06",
+                "date": "1418-11-01",
+                "zoom": 6.3,
+                "lng": 45.03,
+                "lat": 12.79
+              },
+              {
+                "atMs": 12439,
+                "eventId": "aden-1418-06",
+                "date": "1418-11-01",
+                "zoom": 6.3
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s4",
+          "eventIds": [
+            "mogadishu-1419-01",
+            "brava-1419-01",
+            "malindi-1419-02"
+          ],
+          "atlasTime": "1419-01-01",
+          "audio": "audio/c4s4-yunjian.m4a",
+          "text": {
+            "zh": "船队到木骨都束，国王率文武百官迎候，船队以瓷器、丝绸回赠，并获狮子、花福鹿等方物。在卜剌哇，船队交易并获赠千里骆驼、鸵鸡等方物。船队南至麻林地，这里位于赤道以南，是船队东非航线的南端；船队在此交易象牙、香料。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mogadishu-1419-01",
+                "date": "1419-01-01",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              },
+              {
+                "atMs": 9673,
+                "eventId": "brava-1419-01",
+                "date": "1419-01-15",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              },
+              {
+                "atMs": 15109,
+                "eventId": "malindi-1419-02",
+                "date": "1419-02-01",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s5",
+          "eventIds": [
+            "beijing-1419-08",
+            "return-1419-08"
+          ],
+          "atlasTime": "1419-08-08",
+          "audio": "audio/c4s5-yunjian.m4a",
+          "text": {
+            "zh": "永乐十七年，诸国使臣随船来朝，进献麒麟、狮子等方物。成祖下诏按等级赏赐下西洋将士。八月，船队返回太仓，第五次下西洋结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "beijing-1419-08",
+                "date": "1419-08-08",
+                "zoom": 6.8,
+                "lng": 116.4,
+                "lat": 39.9
+              },
+              {
+                "atMs": 6510,
+                "eventId": "beijing-1419-08",
+                "date": "1419-08-08",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 10567,
+                "eventId": "return-1419-08",
+                "date": "1419-08-15",
+                "zoom": 6.4,
+                "lng": 120.8,
+                "lat": 31.5
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第六章 第六次下西洋：送使与远航",
+        "en": "Voyage Six: Escorting Envoys Home"
+      },
+      "music": {
+        "src": "audio/music/zh-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "depart-1421-03",
+            "envoys-home-1421-03",
+            "changle-1421-03",
+            "champa-1421-04"
+          ],
+          "atlasTime": "1421-03-01",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "永乐十九年三月，郑和率船队第六次自太仓出航，护送各国使节回国。十六国使臣随船还国；下西洋兼有外交使团与护航舰队的双重身份。船队为赶季风迅速南下，在长乐太平港补充给养后出五虎门。船队抵占城，送还占城使臣，开读敕书并颁赐锦绮。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "depart-1421-03",
+                "date": "1421-03-01",
+                "zoom": 6.4,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 7613,
+                "eventId": "envoys-home-1421-03",
+                "date": "1421-03-05",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 15308,
+                "eventId": "changle-1421-03",
+                "date": "1421-03-15",
+                "zoom": 6.4,
+                "lng": 119.3,
+                "lat": 25.7
+              },
+              {
+                "atMs": 21843,
+                "eventId": "champa-1421-04",
+                "date": "1421-04-01",
+                "zoom": 6.4,
+                "lng": 109.5,
+                "lat": 14
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "malacca-1421-05",
+            "samudera-1421-06",
+            "ceylon-1421-08",
+            "bengal-giraffe-1421-08"
+          ],
+          "atlasTime": "1421-05-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "船队到满剌加集结，卸下颁赐诸国的货物，分拨各船，并安排分䑸航程。船队在苏门答剌分遣一支分䑸北上，随后返回苏门答剌与主队会合。船队到锡兰山泊船，取水、修整，并送还锡兰山使臣。船队分遣船只北上孟加拉湾，在察地港一带再贡麒麟；所谓麒麟即长颈鹿，宫廷命画工绘《瑞应麒麟图》。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "malacca-1421-05",
+                "date": "1421-05-01",
+                "zoom": 6.4,
+                "lng": 102.25,
+                "lat": 2.2
+              },
+              {
+                "atMs": 7063,
+                "eventId": "samudera-1421-06",
+                "date": "1421-06-01",
+                "zoom": 5.6,
+                "lng": 96.5,
+                "lat": 5.2
+              },
+              {
+                "atMs": 13661,
+                "eventId": "ceylon-1421-08",
+                "date": "1421-08-01",
+                "zoom": 6.4,
+                "lng": 79.86,
+                "lat": 6.93
+              },
+              {
+                "atMs": 19892,
+                "eventId": "bengal-giraffe-1421-08",
+                "date": "1421-08-15",
+                "zoom": 6,
+                "lng": 91.6,
+                "lat": 22.05
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "calicut-1421-09",
+            "bengal-1421-11",
+            "hormuz-1421-11",
+            "dhofar-1421-12",
+            "aden-1422-01"
+          ],
+          "atlasTime": "1421-09-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "船队在古里交易胡椒、宝石与乳香，并等候西北季风。船队分䑸访问榜葛剌，进行贸易与外交活动。郑和到忽鲁谟斯颁赐锦绮，采购宝石、珍珠与良马，并送还忽鲁谟斯使臣。船队到祖法儿开市；据《瀛涯胜览》记载，其王谕令国人以乳香、血竭、芦荟、没药等香料换取纻丝、瓷器。船队到阿丹交易宝石、珍珠、珊瑚与香料，并送还随船归国的阿丹使臣。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "calicut-1421-09",
+                "date": "1421-09-01",
+                "zoom": 6.4,
+                "lng": 75.78,
+                "lat": 11.25
+              },
+              {
+                "atMs": 5922,
+                "eventId": "bengal-1421-11",
+                "date": "1421-11-01",
+                "zoom": 5.8,
+                "lng": 90.4,
+                "lat": 23.8
+              },
+              {
+                "atMs": 10498,
+                "eventId": "hormuz-1421-11",
+                "date": "1421-11-01",
+                "zoom": 6.2,
+                "lng": 56.46,
+                "lat": 27.1
+              },
+              {
+                "atMs": 18599,
+                "eventId": "dhofar-1421-12",
+                "date": "1421-12-01",
+                "zoom": 6.2,
+                "lng": 54.09,
+                "lat": 17.02
+              },
+              {
+                "atMs": 29682,
+                "eventId": "aden-1422-01",
+                "date": "1422-01-01",
+                "zoom": 6.2,
+                "lng": 45.03,
+                "lat": 12.79
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s4",
+          "eventIds": [
+            "mogadishu-1422-02",
+            "brava-1422-02",
+            "juba-1422-03",
+            "malindi-1422-03"
+          ],
+          "atlasTime": "1422-02-01",
+          "audio": "audio/c5s4-yunjian.m4a",
+          "text": {
+            "zh": "船队到木骨都束补充淡水与食物，以瓷器、丝绸交换象牙、香料与牲畜。在卜剌哇，船队交易象牙、香料与牲畜，并记录当地风土。船队南至竹步，这里位于今索马里朱巴河口，是东非航线南端停靠点之一。东非航段到达麻林地与幔八萨一带，是郑和船队在非洲东岸到达的最远区域之一。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mogadishu-1422-02",
+                "date": "1422-02-01",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              },
+              {
+                "atMs": 8561,
+                "eventId": "brava-1422-02",
+                "date": "1422-02-15",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              },
+              {
+                "atMs": 14941,
+                "eventId": "juba-1422-03",
+                "date": "1422-03-01",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              },
+              {
+                "atMs": 22439,
+                "eventId": "malindi-1422-03",
+                "date": "1422-03-15",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s5",
+          "eventIds": [
+            "lions-1422-07",
+            "tally-1422-08",
+            "return-1422-09",
+            "stop-1424-08"
+          ],
+          "atlasTime": "1422-07-01",
+          "audio": "audio/c5s5-yunjian.m4a",
+          "text": {
+            "zh": "船队归国，狮子、鸵鸟、斑马、犀牛等异兽随船入贡北京。明廷向海外诸国颁发勘合，贡使持勘合比对以防伪冒；贡物入官，回赐以丝帛、瓷器、钱钞，价值常高于贡物。永乐二十年九月，船队返回太仓，第六次下西洋结束。永乐二十二年，仁宗即位，下诏停止下西洋宝船，罢迤西市马与云南、交阯采办。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "lions-1422-07",
+                "date": "1422-07-01",
+                "zoom": 6.8,
+                "lng": 116.4,
+                "lat": 39.9
+              },
+              {
+                "atMs": 6854,
+                "eventId": "tally-1422-08",
+                "date": "1422-08-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 18104,
+                "eventId": "return-1422-09",
+                "date": "1422-09-03",
+                "zoom": 6.4,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 23566,
+                "eventId": "stop-1424-08",
+                "date": "1424-08-15",
+                "zoom": 6.8,
+                "lng": 116.4,
+                "lat": 39.9
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第七章 第七次下西洋：最后的远航",
+        "en": "Voyage Seven: The Last Expedition"
+      },
+      "music": {
+        "src": "audio/music/zh-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "nanjing-guard-1425-02",
+            "xuande-restart-1430-06",
+            "depart-1431-01",
+            "gong-zhen-1431-01",
+            "crew-roles-1431-01"
+          ],
+          "atlasTime": "1425-02-08",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "洪熙元年，郑和领下番官军守备南京，此后六年间主持修缮南京宫殿、天地坛与大祀殿，下西洋暂停。宣德五年六月，宣宗在北京遣郑和、王景弘赍诏往谕诸番国，距仁宗罢宝船已六年。宣德六年，郑和率船队第七次自太仓出航。巩珍随行出使，归后撰《西洋番国志》，记二十国，多可与《瀛涯胜览》《星槎胜览》互证。船队设正使太监、副使监丞，下辖火长、舵工、班碇手、通事、买办、书算手、医官与各色匠人，分工明确。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nanjing-guard-1425-02",
+                "date": "1425-02-08",
+                "zoom": 6.8,
+                "lng": 118.78,
+                "lat": 32.06
+              },
+              {
+                "atMs": 10744,
+                "eventId": "xuande-restart-1430-06",
+                "date": "1430-06-29",
+                "zoom": 6.8,
+                "lng": 116.4,
+                "lat": 39.9
+              },
+              {
+                "atMs": 19796,
+                "eventId": "depart-1431-01",
+                "date": "1431-01-01",
+                "zoom": 6.4,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 24964,
+                "eventId": "gong-zhen-1431-01",
+                "date": "1431-01-05",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 33662,
+                "eventId": "crew-roles-1431-01",
+                "date": "1431-01-06",
+                "zoom": 6.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "ship-size-1431-01",
+            "nautical-chart-1431-01",
+            "changle-1431-02",
+            "siam-edict-1431-03",
+            "tianfei-1431-11"
+          ],
+          "atlasTime": "1431-01-10",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "据《明史·郑和传》记载，宝船长四十四丈四尺、宽十八丈，按明尺折算约长一百三十米。南京宝船厂遗址发现的大型作塘，可容此类船体建造；宝船尺度与船型，学界仍有争议。郑和航海图见茅元仪《武备志》卷二四〇，存图二十页、四十幅，标地名五百余处，自南京宝船厂起经东南亚、印度、阿拉伯半岛至东非。船队抵长乐太平港，停留约半年，重修天妃宫、检修船只，等待冬季东北季风。宣德六年二月，因暹罗阻拦邻国国王入朝，宣宗命郑和前往暹罗传谕，要求其与邻国和好、不得阻挠朝贡。船队在长乐候风期间重修天妃宫，立《天妃灵应之记》碑，碑文记述历次下西洋的时间与主要经历。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ship-size-1431-01",
+                "date": "1431-01-10",
+                "zoom": 6.8,
+                "lng": 118.78,
+                "lat": 32.06
+              },
+              {
+                "atMs": 9323,
+                "eventId": "ship-size-1431-01",
+                "date": "1431-01-10",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 18593,
+                "eventId": "nautical-chart-1431-01",
+                "date": "1431-01-12",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 32380,
+                "eventId": "changle-1431-02",
+                "date": "1431-02-01",
+                "zoom": 6.4,
+                "lng": 119.64,
+                "lat": 25.96
+              },
+              {
+                "atMs": 40629,
+                "eventId": "siam-edict-1431-03",
+                "date": "1431-03-20",
+                "zoom": 6.4,
+                "lng": 100.53,
+                "lat": 14.35
+              },
+              {
+                "atMs": 51653,
+                "eventId": "tianfei-1431-11",
+                "date": "1431-11-01",
+                "zoom": 6.4,
+                "lng": 119.64,
+                "lat": 25.96
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "champa-1431-12",
+            "palembang-1432-01",
+            "java-1432-02",
+            "malacca-1432-03",
+            "samudera-1432-04",
+            "ceylon-1432-05"
+          ],
+          "atlasTime": "1431-12-15",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "船队出五虎门后南行至占城，开读宣宗敕书，颁赐国王与头目，并送还占城使臣。船队南巡旧港，抚谕当地头目，重申明朝对旧港宣慰司的羁縻统治。船队访问爪哇，在锦石港交易香料、蔗糖与布匹，并与满者伯夷王廷通好。船队到满剌加驻泊，重申明朝对满剌加的册封与保护，并安排前往阿拉伯与东非的航程。船队在苏门答剌补充给养，随后横渡印度洋前往锡兰山。船队到锡兰山泊船，取水、修整，并送还锡兰山使臣。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "champa-1431-12",
+                "date": "1431-12-15",
+                "zoom": 6.4,
+                "lng": 109.2,
+                "lat": 14
+              },
+              {
+                "atMs": 9000,
+                "eventId": "palembang-1432-01",
+                "date": "1432-01-10",
+                "zoom": 6.3,
+                "lng": 104.75,
+                "lat": -2.99
+              },
+              {
+                "atMs": 15971,
+                "eventId": "java-1432-02",
+                "date": "1432-02-01",
+                "zoom": 6.4,
+                "lng": 112.65,
+                "lat": -7.15
+              },
+              {
+                "atMs": 23949,
+                "eventId": "malacca-1432-03",
+                "date": "1432-03-01",
+                "zoom": 6.4,
+                "lng": 102.25,
+                "lat": 2.2
+              },
+              {
+                "atMs": 32174,
+                "eventId": "samudera-1432-04",
+                "date": "1432-04-01",
+                "zoom": 4.4,
+                "lng": 88.5,
+                "lat": 6
+              },
+              {
+                "atMs": 38151,
+                "eventId": "ceylon-1432-05",
+                "date": "1432-05-01",
+                "zoom": 6.4,
+                "lng": 79.86,
+                "lat": 6.93
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s4",
+          "eventIds": [
+            "calicut-1432-07",
+            "hormuz-1432-08",
+            "aden-1432-09",
+            "mecca-1432-06"
+          ],
+          "atlasTime": "1432-07-01",
+          "audio": "audio/c6s4-yunjian.m4a",
+          "text": {
+            "zh": "船队到古里，分遣使者随当地商船前往天方朝觐并采办方物；主队继续前往忽鲁谟斯与阿丹。船队在忽鲁谟斯颁赐锦绮，采购宝石、珍珠、香料与良马，并送还忽鲁谟斯使臣。船队到阿丹采购乳香、没药、宝石与香料，并与自天方返回的使者会合，随后南下东非。分遣使者随商船抵达天方，朝觐并采办麒麟、狮子、鸵鸟等方物，往返历时数月。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "calicut-1432-07",
+                "date": "1432-07-01",
+                "zoom": 4,
+                "lng": 58,
+                "lat": 17
+              },
+              {
+                "atMs": 9701,
+                "eventId": "hormuz-1432-08",
+                "date": "1432-08-01",
+                "zoom": 6.2,
+                "lng": 56.46,
+                "lat": 27.1
+              },
+              {
+                "atMs": 18639,
+                "eventId": "aden-1432-09",
+                "date": "1432-09-01",
+                "zoom": 4,
+                "lng": 58,
+                "lat": 17
+              },
+              {
+                "atMs": 27468,
+                "eventId": "mecca-1432-06",
+                "date": "1432-10-01",
+                "zoom": 6.2,
+                "lng": 39.83,
+                "lat": 21.42
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s5",
+          "eventIds": [
+            "mogadishu-1432-12",
+            "brava-1433-01",
+            "juba-1433-01"
+          ],
+          "atlasTime": "1432-12-01",
+          "audio": "audio/c6s5-yunjian.m4a",
+          "text": {
+            "zh": "船队到木骨都束交易，以瓷器、丝绸交换象牙、香料与牲畜，并补充淡水。船队在卜剌哇交易象牙、香料与牲畜，并收集当地物产见闻。船队南至竹步，这里位于今索马里朱巴河口；船队在此交易象牙、香料，随后折返。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "mogadishu-1432-12",
+                "date": "1432-12-01",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              },
+              {
+                "atMs": 8644,
+                "eventId": "brava-1433-01",
+                "date": "1433-01-01",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              },
+              {
+                "atMs": 15252,
+                "eventId": "juba-1433-01",
+                "date": "1433-01-15",
+                "zoom": 5.2,
+                "lng": 43,
+                "lat": -0.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s6",
+          "eventIds": [
+            "calicut-1433-04",
+            "wang-jinghong-return-1433-06",
+            "cargo-back-1433-07",
+            "return-1433-07"
+          ],
+          "atlasTime": "1433-04-01",
+          "audio": "audio/c6s6-yunjian.m4a",
+          "text": {
+            "zh": "据记载，郑和在第七次下西洋归程中病逝于古里，终年六十余岁；卒地学界仍有异说。船队由正使太监王景弘率领自锡兰山继续归国；王景弘自首次下西洋即为副使，长于航务。宝船返航所载，以胡椒、苏木、沉香、乳香、没药、宝石、珍珠、象牙、犀角为主，另有麒麟、狮子、鸵鸟等。宣德八年七月，船队返回太仓，第七次下西洋结束，郑和下西洋至此告一段落。从永乐三年到宣德八年，七次远航遍历东南亚、印度洋与非洲东岸，留下航海图与随行行纪，成为十五世纪印度洋交流的重要见证。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "calicut-1433-04",
+                "date": "1433-04-01",
+                "toDate": "1433-04-10",
+                "zoom": 6.8,
+                "lng": 75.78,
+                "lat": 11.25
+              },
+              {
+                "atMs": 8764,
+                "eventId": "wang-jinghong-return-1433-06",
+                "date": "1433-06-20",
+                "zoom": 6.4,
+                "lng": 79.86,
+                "lat": 6.93
+              },
+              {
+                "atMs": 18548,
+                "eventId": "cargo-back-1433-07",
+                "date": "1433-07-20",
+                "zoom": 6.4,
+                "lng": 120.8,
+                "lat": 31.5
+              },
+              {
+                "atMs": 30782,
+                "eventId": "return-1433-07",
+                "date": "1433-07-22",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 39151,
+                "eventId": "return-1433-07",
+                "date": "1433-07-22",
+                "zoom": 6.4
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}
