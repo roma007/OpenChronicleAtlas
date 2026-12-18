@@ -219,6 +219,16 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
 - 配乐：`data/atlases/xuanzang/audio/music/xz-00.m4a` … `xz-09.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
+京杭大运河专题首版讲解音频（7 章 / 34 段 / 148 句 / 4025 字 / 约 16.8 分钟；2026-12-18）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+
+- 文本：由 `scripts/story-src/grand-canal-ch0-2.mjs`、`grand-canal-ch3-6.mjs` 生成，对照
+  `data/atlases/grand-canal/events/events.json` 全部 48 条既有事件，
+  经 `scripts/build-grand-canal-story.mjs` 写入 `data/atlases/grand-canal/stories/grand-canal.json`；
+- 音频：`data/atlases/grand-canal/audio/<段id>-yunjian.m4a`（与长征专题同规格：
+  `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
+- 配乐：`data/atlases/grand-canal/audio/music/gc-00.m4a` … `gc-06.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps）；
+- 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
+
 ## 背景音乐（原创合成）
 
 长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：

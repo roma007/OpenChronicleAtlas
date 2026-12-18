@@ -1,3 +1,20 @@
+## 2026-12-18 · 京杭大运河语音讲解上线（7 章 / 34 段）
+
+### Added
+- 新增 `data/atlases/grand-canal/stories/grand-canal.json`：7 章 / 34 段 / 148 句 / 4025 字 / 约 16.8 分钟，覆盖 `events.json` 全部 48 条事件（605 隋唐运河至 1901 漕运停止）。
+- 分章源文件 `scripts/story-src/grand-canal-ch0-2.mjs`、`grand-canal-ch3-6.mjs`；生成器 `scripts/build-grand-canal-story.mjs`。
+- 34 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；`c0s1` 实测 −19.4 LUFS / −0.9 dBTP）；7 章原创配乐 `gc-00..06.m4a`（`score.py`，AAC 64kbps）。
+- 5 段免费试听：`c0s1`、`c2s3`、`c4s2`、`c6s1`、`c6s2`；`manifest.story` 登记 `stories/grand-canal.json`，`updatedAt` 2026-12-18；沿用 `access: members` + `requiredFeature: voice`。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（5 个故事 / 324 段）；`pnpm check:story --atlas grand-canal --strict`：J1 未绑定 0 / 本段无命中 0（无地名叙述句 98）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；34 份 timing 与 story 文本逐字一致，配乐均覆盖旁白。
+- 返工重录：`c1s4`（《东京梦华录》句改写为「据《…》记载」）；修复 `c0s4` 刘晏句事件日期差与扬州—河阴—渭口焦点、`c1s3` 与 `c4s5` 焦点；`c0s4`/`c1s3` 补 bind。
+- `dataVersion` `2026-12-18-24119beefb77`；纯数据/脚本/文档提交，版本保持 `1.0.367`。
+
+### Docs
+- `docs/research/2026-12-18-京杭大运河语音讲解核对与审听.md`；更新 `ATTRIBUTION.md`、分期计划执行状态、对话记录。
+
 ## 2026-12-18 · 丝绸之路：玄奘西行语音讲解上线（10 章 / 39 段）
 
 ### Added
