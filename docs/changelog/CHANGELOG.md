@@ -2,7 +2,7 @@
 
 ### Added
 - 新增 `territories/base-areas.geojson`（19 个抗日根据地/游击区示意面：陕甘宁、晋察冀、晋绥、晋冀鲁豫、山东、苏南、皖南、苏中、苏北、淮南、鄂豫边、浙东、东江、琼崖、珠江、韩江、抗联南满/吉东/北满）及生成脚本 `scripts/build-anti-japanese-war-base-areas.py`，在 `manifest.entities` 注册 19 个 `legend:false` 实体。
-- 新增 35 段路线/阵地线：东北抗联 8 段（新建 `routes/northeast-anti-japanese.geojson`）、日军 13 段（多伦/南苑/齐会/黄土岭/狼牙山/黄崖洞/韩略村/车桥/正太线/关家垴/乌斯浑河/濛江/梧桐河）、八路军 1 段（阜平—张家口）、新四军 3 段、国民党军 5 段、盟军苏军三线 3 段；同步更新 `manifest.routes` 与 `region-index.json`。
+- 新增 33 段路线/阵地线：东北抗联 8 段（新建 `routes/northeast-anti-japanese.geojson`）、日军 13 段（多伦/南苑/齐会/黄土岭/狼牙山/黄崖洞/韩略村/车桥/正太线/关家垴/乌斯浑河/濛江/梧桐河）、八路军 1 段（阜平—张家口）、新四军 3 段、国民党军 5 段、盟军苏军三线 3 段；同步更新 `manifest.routes` 与 `region-index.json`。
 - 新增 7 条有来源事件：南苑战斗、独山光复、苏军东/北/西三线进攻、八路军收复张家口、新四军收复淮阴；为 13 条既有战斗事件追加对方主体（日军/国民党军，只做加法）。
 
 ### Fixed
