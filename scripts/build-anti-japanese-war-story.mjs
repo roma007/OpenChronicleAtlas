@@ -107,6 +107,10 @@ for (const chapter of chapters) {
     const cues = [];
     const eventIds = [];
     let cursor = 0;
+    // 镜头缩放沿用到后续句：app 在 cue 未给 zoom 时会回落到默认 9，
+    // 导致先宽景看战役、下一句突然贴到城市。每段首句已显式给 zoom，
+    // 后续未写 zoom 的句子继承上一句的 zoom，保持战役视角稳定。
+    let inheritedZoom = null;
     const timing = readTiming(segment.id);
 
     for (const line of segment.lines) {
@@ -140,13 +144,14 @@ for (const chapter of chapters) {
       // 避免一句话里把时钟拉过几个月（长战役只看开局）。
       // 源行可用 toDate 显式封顶/关闭自动扫尾（长战役/筹粮等不该跨到下一天时说清楚）。
       const toDate = line.toDate ?? sweepEnd(date, anchorEvent?.endDate);
+      if (Number.isFinite(line.zoom)) inheritedZoom = line.zoom;
       if (timing && (line.event || date)) {
         const cue = {
           atMs: msAtChar(timing, cursor),
           ...(line.event ? { eventId: line.event } : {}),
           ...(date ? { date } : {}),
           ...(toDate ? { toDate } : {}),
-          ...(Number.isFinite(line.zoom) ? { zoom: line.zoom } : {}),
+          ...(Number.isFinite(line.zoom) ? { zoom: line.zoom } : inheritedZoom !== null ? { zoom: inheritedZoom } : {}),
           ...(Number.isFinite(line.lng) ? { lng: line.lng } : {}),
           ...(Number.isFinite(line.lat) ? { lat: line.lat } : {}),
         };
