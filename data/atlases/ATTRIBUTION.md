@@ -176,7 +176,8 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   `data/atlases/anti-japanese-war/events/events.json` 既有事件（未新增史实），
   经 `scripts/build-anti-japanese-war-story.mjs` 写入
   `data/atlases/anti-japanese-war/stories/anti-japanese-war.json`；
-- 音频：`data/atlases/anti-japanese-war/audio/<段id>-yunjian.m4a`（96kbps AAC），
+- 音频：`data/atlases/anti-japanese-war/audio/<段id>-yunjian.m4a`（与长征专题同规格：
+  `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），
   句级时间戳 `<段id>-yunjian.timing.json`；生成日期 2026-12-18；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 

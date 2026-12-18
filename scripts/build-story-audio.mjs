@@ -29,6 +29,8 @@ const voice = process.env.STORY_VOICE ?? 'zh-CN-YunjianNeural';
 const rate = process.env.STORY_RATE ?? '-8%';
 const pitch = process.env.STORY_PITCH ?? '-2Hz';
 const edgeBin = process.env.EDGE_TTS_BIN ?? 'edge-tts';
+// 与长征专题最终音频一致：loudnorm -19/-1/11，44.1kHz 单声道 AAC 96k。
+const loudnorm = process.env.STORY_LOUDNORM === '1';
 const sayVoice = process.env.STORY_SAY_VOICE ?? 'Tingting';
 const sayRate = process.env.STORY_SAY_RATE ?? '165';
 // 只重录指定段（逗号分隔），避免全量重生成导致无关音频抖动。
@@ -87,6 +89,9 @@ for (const chapter of story.chapters ?? []) {
       'error',
       '-i',
       tmpMedia,
+      ...(loudnorm
+        ? ['-af', 'loudnorm=I=-19:TP=-1:LRA=11', '-ar', '44100', '-ac', '1']
+        : []),
       '-c:a',
       'aac',
       '-b:a',
