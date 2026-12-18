@@ -1,3 +1,10 @@
+## 2026-12-18 · 抗战旁白音频规格对齐长征专题
+
+### Fixed
+- 抗日战争专题 72 段旁白按长征专题同规格重录：Edge TTS `zh-CN-YunjianNeural`（-8% / -2Hz）+ `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps（实测约 -19.2 LUFS / -1.1 dBTP，原为 24kHz、约 -23.8 LUFS）。
+- `scripts/build-story-audio.mjs` 新增可选 `STORY_LOUDNORM=1`（默认行为不变）；72 份时间戳与 story JSON 镜头 cues 同批重建，17 章配乐按新时长重生成。
+- `check:story --atlas anti-japanese-war --strict` 仍为 J1/J2/J3 全 0；`validate:data` 通过；`dataVersion` `2026-12-18-b5373eb1847d`。
+
 ## 2026-12-18 · 抗日战争专题纪录片式语音讲解上线（17 章 / 72 段）
 
 ### Added
