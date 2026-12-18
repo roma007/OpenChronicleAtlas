@@ -1,3 +1,19 @@
+## 2026-12-18 · 徐霞客游记语音讲解上线（8 章 / 26 段，首个分期试点）
+
+### Added
+- 新增 `data/atlases/xu-xiake/stories/xu-xiake.json`：8 章 / 26 段 / 130 句 / 3205 字 / 约 13.1 分钟，覆盖 `events.json` 全部 23 条事件（1607 太湖初游至 1640 归抵江阴）。
+- 分章源文件 `scripts/story-src/xu-xiake-ch0-3.mjs`、`xu-xiake-ch4-7.mjs`；生成器 `scripts/build-xu-xiake-story.mjs`（复用 zoom 继承、toDate 路线推进与日期单调断言）。
+- 26 段旁白 `audio/<id>-yunjian.m4a` 与 `.timing.json`：Edge TTS `zh-CN-YunjianNeural`（-8% / -2Hz）、`loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；8 章原创配乐 `audio/music/xx-00..07.m4a`（`score.py`，AAC 64kbps）。
+- 4 段免费试听：`c0s1`、`c2s2`、`c4s1`、`c7s1`（约 15%）；`manifest.story` 登记 `stories/xu-xiake.json`，`manifest.updatedAt` 2026-12-18；沿用 `access: members` + `requiredFeature: voice`。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（3 个故事 / 251 段）；`pnpm check:story --atlas xu-xiake --strict`：J1 未绑定 0、本段无命中 0（无地名叙述句 62），J2 全 0，J3 0，J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0 问题；音频实测 44.1kHz 单声道 AAC 96k、−19.5 LUFS / −1.0 dBTP；26 份时间戳与故事文本逐字一致，8 章配乐时长均覆盖旁白。
+- `dataVersion` `2026-12-18-1a89ee1cf4cb`；纯数据/脚本/文档提交，版本保持 `1.0.367`。
+
+### Docs
+- `docs/research/2026-12-18-徐霞客游记语音讲解核对与审听.md`；更新 `ATTRIBUTION.md`、分期实施计划执行状态、对话记录。
+
 ## 2026-12-18 · 制定全专题语音讲解分期实施计划
 
 ### Docs
