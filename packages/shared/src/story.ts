@@ -168,6 +168,22 @@ export function storyTimingPath(segment: Pick<StorySegment, 'audio'>): string {
   return segment.audio.replace(/\.[^./]+$/, '.timing.json');
 }
 
+/**
+ * 把 manifest.story 解析为相对 data/atlases 根目录的故事路径。
+ *
+ * 允许 manifest 写专题内相对路径（stories/x.json）或已带专题前缀的路径
+ * （x/stories/x.json），避免请求落到 /data/atlases/stories/x.json 被 SPA 回退成 HTML。
+ */
+export function atlasStoryPath(
+  atlasId: string,
+  manifest: { story?: string } | null | undefined,
+): string | null {
+  const raw = manifest?.story?.trim();
+  if (!raw) return null;
+  const clean = raw.replace(/^\/+/, '');
+  return clean.startsWith(`${atlasId}/`) ? clean : `${atlasId}/${clean}`;
+}
+
 function normalizeNarrationText(value: string): string {
   return value.replace(/\s+/g, '').replace(/[“”‘’"'「」『』]/g, '');
 }
