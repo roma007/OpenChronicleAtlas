@@ -11,7 +11,7 @@ export const ch5 = {
       lines: [
         { t: "一九三八年三月，日军进攻山东临沂，张自忠率第59军增援，与庞炳勋第40军协同击退日军。", event: "kmt-59th-army-linyi-1938-03", bind: "japanese-linyi-1938-03", zoom: 7.5, lng: 118.3, lat: 35.1 },
         { t: "与此同时，川军第22集团军第41军王铭章部死守滕县，与日军第10师团激战。", event: "tengxian-battle-1938-03" },
-        { t: "三月十七日，滕县陷落，王铭章殉国，但川军的抵抗为台儿庄会战争取了部署时间。", event: "tengxian-fall-1938-03", bind: "taierzhuang-1938-03" },
+        { t: "三月十七日，滕县陷落，王铭章殉国，但川军的抵抗为台儿庄会战争取了部署时间。", event: "tengxian-fall-1938-03", bind: "taierzhuang-1938-03" , toDate: "1938-04-07" },
         { t: "四月二十一日，临沂仍然失守。", event: "linyi-fall-1938-04" },
       ],
     },
@@ -42,7 +42,7 @@ export const ch5 = {
         { t: "徐州失守后，日军沿陇海铁路西进，兰封会战打响。", event: "lanfeng-1938-05", zoom: 7.5, lng: 114.9, lat: 34.7 },
         { t: "中国军队未能围歼日军，开封告急，郑州受到威胁。", event: "lanfeng-1938-05", date: "1938-06-06", bind: ["kaifeng-1938", "huayuankou-breach-1938-06"] },
         { t: "六月九日，为阻止日军西进，国民政府下令在郑州花园口掘开黄河大堤。", event: "huayuankou-breach-1938-06" },
-        { t: "洪水向南泛滥，迟滞了日军，也淹没了豫皖苏大片村庄，数十万百姓流离失所。", event: "huayuankou-breach-1938-06", date: "1938-06-09" },
+        { t: "洪水向南泛滥，迟滞了日军，也淹没了豫皖苏大片村庄，大量百姓流离失所。", event: "huayuankou-breach-1938-06", date: "1938-06-09" },
       ],
     },
   ],
@@ -75,8 +75,8 @@ export const ch6 = {
       id: "c6s3",
       atlasTime: "1938-10-12",
       lines: [
-        { t: "十月十二日，日军在广东大亚湾登陆，进攻广州。", event: "japanese-guangzhou-1938-10", zoom: 7.2, lng: 114.4, lat: 22.9 },
-        { t: "十月二十一日，广州失守，中国南方重要港口与对外通道被日军控制。", event: "guangzhou-fall-1938-10" },
+        { t: "十月十二日，日军在广东大亚湾登陆，进攻广州。", event: "japanese-guangzhou-1938-10", zoom: 7.2, lng: 114.4, lat: 22.9 , toDate: "1938-10-21" },
+        { t: "十月二十一日，广州失守，中国南方重要港口与对外通道被日军控制。", event: "guangzhou-fall-1938-10" , toDate: "1938-10-25" },
         { t: "十月二十五日，武汉失守，抗日战争逐步进入战略相持阶段。", event: "wuhan-fall-1938-10", zoom: 6.5, lng: 114.3, lat: 30.6 },
       ],
     },
@@ -101,7 +101,7 @@ export const ch7 = {
       id: "c7s1",
       atlasTime: "1939-03-17",
       lines: [
-        { t: "一九三九年三月，日军进攻江西南昌，中国第九战区部队抵抗，三月二十七日南昌沦陷。", event: "japanese-nanchang-1939-03", bind: "nanchang-fall-1939-03", zoom: 7.2, lng: 115.9, lat: 28.7 },
+        { t: "一九三九年三月，日军进攻江西南昌，中国第九战区部队抵抗，三月二十七日南昌沦陷。", event: "japanese-nanchang-1939-03", bind: "nanchang-fall-1939-03", zoom: 7.2, lng: 115.9, lat: 28.7 , toDate: "1939-03-27" },
         { t: "五月，日军第十一军进攻湖北随县、枣阳，随枣会战爆发。", event: "suizao-1939-05", bind: ["zaoyang-fall-1939-05"], zoom: 7.2, lng: 113.4, lat: 31.7 },
         { t: "中国第五战区部队依托地形逐次抵抗，至五月下旬恢复原阵地。", event: "suizao-1939-05", date: "1939-05-24" },
       ],
@@ -118,8 +118,8 @@ export const ch7 = {
       id: "c7s3",
       atlasTime: "1939-11-15",
       lines: [
-        { t: "一九三九年十一月十五日，日军在广西钦州湾登陆。", event: "qinzhou-bay-landing-1939-11", zoom: 7.2, lng: 108.6, lat: 22.2 },
-        { t: "十一月二十四日，南宁沦陷。", event: "nanning-fall-1939-11" },
+        { t: "一九三九年十一月十五日，日军在广西钦州湾登陆。", event: "qinzhou-bay-landing-1939-11", zoom: 7.2, lng: 108.6, lat: 22.2 , toDate: "1939-11-24" },
+        { t: "十一月二十四日，南宁沦陷。", event: "nanning-fall-1939-11" , toDate: "1939-12-04" },
         { t: "十二月，中国军队调集兵力反攻，第5军等部在昆仑关与日军反复争夺。", event: "kunlun-1939-12", zoom: 7.5, lng: 108.3, lat: 23.1 },
         { t: "中国军队最终于一九四〇年一月收复昆仑关，击毙日军旅团长中村正雄。", event: "kunlun-1939-12", date: "1940-01-11" },
       ],

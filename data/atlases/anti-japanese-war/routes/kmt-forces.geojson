@@ -2706,6 +2706,128 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.45,
+            41.57
+          ],
+          [
+            119.85,
+            41.45
+          ],
+          [
+            119.4,
+            41.25
+          ],
+          [
+            118.68,
+            41.0
+          ],
+          [
+            117.96,
+            40.99
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1933-02-21",
+        "endDate": "1933-03-04",
+        "order": 73,
+        "segmentType": "defense",
+        "name": {
+          "zh": "热河守军防线（朝阳—叶柏寿—承德）",
+          "en": "Rehe defense line (Chaoyang–Yebaishou–Chengde)"
+        },
+        "description": {
+          "zh": "1933 年 2 月至 3 月热河抗战期间，中国守军在朝阳、叶柏寿、凌源、平泉、承德一线的示意防线。",
+          "en": "Schematic Chinese defense line at Chaoyang, Yebaishou, Lingyuan, Pingquan and Chengde during the Rehe campaign, February–March 1933."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.57,
+            26.76
+          ],
+          [
+            110.63,
+            26.74
+          ],
+          [
+            110.69,
+            26.71
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-04-27",
+        "endDate": "1945-05-07",
+        "order": 74,
+        "segmentType": "defense",
+        "name": {
+          "zh": "武冈城防（第74军第58师）",
+          "en": "Wugang city defense (58th Division, 74th Army)"
+        },
+        "description": {
+          "zh": "1945 年 4 月 27 日至 5 月 7 日，第74军第58师一个加强营依托武冈城墙坚守，直至援军赶到解围。示意城防阵地。",
+          "en": "From 27 April to 7 May 1945 a reinforced battalion of the 58th Division, 74th Army, held Wugang’s city wall until relief forces arrived. Schematic city defense positions."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.63,
+            26.73
+          ],
+          [
+            110.6,
+            26.9
+          ],
+          [
+            110.55,
+            27.06
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-05-07",
+        "endDate": "1945-06-07",
+        "order": 75,
+        "segmentType": "defense",
+        "name": {
+          "zh": "湘西会战反击线（武冈—洞口）",
+          "en": "Xiangxi counterattack line (Wugang–Dongkou)"
+        },
+        "description": {
+          "zh": "1945 年 5 月上旬至 6 月，中国军队在武冈、洞口、雪峰山一线反击日军，至 6 月 7 日湘西会战结束。示意反击线。",
+          "en": "From early May to June 1945 Chinese forces counterattacked the Japanese along Wugang, Dongkou and the Xuefeng Mountains; the battle ended on 7 June. Schematic counterattack line."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

@@ -16614,6 +16614,124 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            131.15,
+            44.41
+          ],
+          [
+            130.5,
+            44.5
+          ],
+          [
+            129.6,
+            44.55
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1945-08-09",
+        "endDate": "1945-08-18",
+        "order": 520,
+        "segmentType": "defense",
+        "name": {
+          "zh": "关东军东宁—绥芬河—牡丹江筑垒防线",
+          "en": "Kwantung Army fortified line at Dongning–Suifenhe–Mudanjiang"
+        },
+        "description": {
+          "zh": "1945 年 8 月 9 日苏军东线进攻时，日本关东军在东宁、绥芬河至牡丹江方向的边境筑垒与防御阵地示意线。",
+          "en": "Schematic Kwantung Army border fortifications and defensive positions from Dongning and Suifenhe toward Mudanjiang during the Soviet eastern-axis offensive from 9 August 1945."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.43,
+            49.6
+          ],
+          [
+            118.2,
+            49.5
+          ],
+          [
+            119.2,
+            49.3
+          ],
+          [
+            119.75,
+            49.22
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1945-08-09",
+        "endDate": "1945-08-18",
+        "order": 521,
+        "segmentType": "defense",
+        "name": {
+          "zh": "关东军海拉尔—满洲里筑垒防线",
+          "en": "Kwantung Army fortified line at Hailar–Manzhouli"
+        },
+        "description": {
+          "zh": "1945 年 8 月 9 日苏军西线进攻时，日本关东军在满洲里、海拉尔方向的边境筑垒与防御阵地示意线。",
+          "en": "Schematic Kwantung Army border fortifications and defensive positions at Manzhouli and Hailar during the Soviet western-axis offensive from 9 August 1945."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.2,
+            50.45
+          ],
+          [
+            127.53,
+            50.25
+          ],
+          [
+            127.9,
+            49.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "japanese-invasion",
+        "startDate": "1945-08-09",
+        "endDate": "1945-08-18",
+        "order": 522,
+        "segmentType": "defense",
+        "name": {
+          "zh": "关东军黑河—孙吴防卫线",
+          "en": "Kwantung Army defense line at Heihe–Sunwu"
+        },
+        "description": {
+          "zh": "1945 年 8 月 9 日苏军北线进攻时，日本关东军在黑河、孙吴方向的防御阵地示意线。",
+          "en": "Schematic Kwantung Army defensive positions at Heihe and Sunwu during the Soviet northern-axis offensive from 9 August 1945."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
