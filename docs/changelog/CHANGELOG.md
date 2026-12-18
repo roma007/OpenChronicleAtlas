@@ -1,3 +1,14 @@
+## 2026-12-18 · 新增日军占领区（沦陷区）时序遮罩
+
+### Added
+- 新增 `data/atlases/anti-japanese-war/territories/japanese-occupied.geojson`（12 个时序示意面）与生成脚本 `scripts/build-anti-japanese-war-occupied-areas.py`：1931—1945 年东北、华北、华东、华中、华南、海南及 1944 年豫湘桂新占领区，随地图「时代疆域遮罩」与讲解时钟显隐，1945-08-15 后隐藏。
+- `manifest.entities` 注册 `japanese-occupied`（日军占领区（沦陷区），#374151，legend:false）；`manifest.territories` 加入 `territories/japanese-occupied.geojson`。
+- 12 个面全部标 `precision: schematic`、`kind: occupied-area`、`dashed: true`，仅表示沦陷区大势，不代表实际控制线或抗日根据地范围。
+
+### Data
+- `dataVersion` `2026-12-18-a5702d4bb71d`；版本保持 `1.0.367`（纯数据/脚本/文档）。
+- 文档：`ATTRIBUTION.md`、`docs/research/2026-12-18-抗日战争图文全量核对.md`、方案与对话记录同步更新。
+
 ## 2026-12-18 · 抗战讲解第二轮深度复核：镜头缩放继承、路线推进与双方布阵补全
 
 ### Fixed

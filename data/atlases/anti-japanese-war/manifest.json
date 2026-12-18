@@ -43,6 +43,7 @@
   ],
   "territories": [
     "territories/roc-provinces.geojson",
+    "territories/japanese-occupied.geojson",
     "territories/base-areas.geojson"
   ],
   "regions": "regions.json",
@@ -555,6 +556,22 @@
       "description": {
         "zh": "东北抗联第三路军北满游击区（汤原—萝北—德都—珠河）1936—1942 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
         "en": "东北抗联第三路军北满游击区（汤原—萝北—德都—珠河）1936—1942 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "japanese-occupied",
+      "name": {
+        "zh": "日军占领区（沦陷区）",
+        "en": "Japanese-Occupied Areas"
+      },
+      "color": "#374151",
+      "order": 29.9,
+      "description": {
+        "zh": "1931—1945 年日军占领区（沦陷区）示意遮罩，按时间分期随讲解地图时钟显隐：东北四省、华北、华东、华中、华南、海南及 1944 年豫湘桂新占领区。按城市与交通线坐标及史料大势手绘，标 precision=schematic，非精确占领线，也不代表抗日根据地范围。",
+        "en": "Schematic overlay of Japanese-occupied areas in China, 1931–1945, shown by date alongside the story map clock: the Northeast, North China, East China, Central China, South China, Hainan and the new occupied zones of the 1944 Ichi-Go offensive. Hand-drawn from cities, transport lines and general historical extent; marked precision=schematic and not an exact occupation line or base-area boundary."
       },
       "extensions": {
         "legend": false
