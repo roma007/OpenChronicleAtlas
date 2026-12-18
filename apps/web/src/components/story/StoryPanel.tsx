@@ -144,14 +144,18 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
 
   useEffect(() => {
     let cancelled = false;
+    const storyPath = dataset?.manifest.story;
+    if (!storyPath) {
+      setStory(null);
+      setError(null);
+      setLoading(false);
+      return () => {
+        cancelled = true;
+      };
+    }
     setLoading(true);
     setError(null);
-    fetchDataJson<unknown>(
-      appendDataVersion(
-        dataset?.manifest.story ?? `${atlasId}/stories/${atlasId}.json`,
-        versionQuery,
-      ),
-    )
+    fetchDataJson<unknown>(appendDataVersion(storyPath, versionQuery))
       .then((raw) => {
         if (cancelled) return;
         setStory(storyFileSchema.parse(raw));
@@ -772,6 +776,36 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     subtitle.segmentId === current?.segment.id
       ? subtitleParts[subtitle.index]
       : subtitleParts[firstPartIndex];
+
+  if (!dataset?.manifest.story) {
+    return (
+      <StoryShell tabs={tabs}>
+        <div className="flex flex-1 flex-wrap items-center justify-between gap-3 py-1">
+          <div className="flex min-w-0 items-center gap-3">
+            <span
+              aria-hidden
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-cinnabar/20 bg-cinnabar/10 text-cinnabar"
+            >
+              <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7">
+                <path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4" strokeLinecap="round" />
+              </svg>
+            </span>
+            <div className="min-w-0">
+              <p className="text-sm font-medium tracking-wide text-ink">{t('story.noStory')}</p>
+              <p className="mt-0.5 text-xs leading-5 text-ink-soft">{t('story.noStoryHint')}</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={onClose}
+            className="shrink-0 rounded-full border border-ink/15 px-3 py-1.5 text-xs text-ink-soft transition hover:border-cinnabar/40 hover:text-cinnabar"
+          >
+            {t('story.backToText')}
+          </button>
+        </div>
+      </StoryShell>
+    );
+  }
 
   if (loading) {
     return (
