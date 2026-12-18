@@ -1,0 +1,1695 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "grand-canal-story",
+  "atlasId": "grand-canal",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "京杭大运河：千年南北水道",
+    "en": "The Grand Canal: A Thousand Years of North–South Waterways"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "序章 隋唐大运河的贯通",
+        "en": "Prologue: The Sui–Tang Grand Canal"
+      },
+      "music": {
+        "src": "audio/music/gc-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "sui-hangou-605",
+            "sui-jiangdu-605",
+            "tongji-canal-605",
+            "hanjiacang-605"
+          ],
+          "atlasTime": "0605-01-01",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "隋大业元年，隋炀帝下令疏浚邗沟，自山阳南至江都入长江。邗沟沟通淮河与长江，是隋唐大运河的南段，也是后来里运河的前身。江都位于邗沟南端、长江北岸，是运河连接江南河与淮河的关键节点。同年，隋炀帝又下令开凿通济渠，自洛阳西苑引谷、洛水入黄河，再引黄河水入淮河。洛阳城北的含嘉仓也在大业年间营建，成为隋唐运河洛阳枢纽的皇家粮仓。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sui-hangou-605",
+                "date": "0605-01-01",
+                "zoom": 6.4,
+                "lng": 118.5,
+                "lat": 33
+              },
+              {
+                "atMs": 6929,
+                "eventId": "sui-hangou-605",
+                "date": "0605-01-01",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 14253,
+                "eventId": "sui-jiangdu-605",
+                "date": "0605-01-01",
+                "zoom": 6.4
+              },
+              {
+                "atMs": 21385,
+                "eventId": "tongji-canal-605",
+                "date": "0605-01-01",
+                "zoom": 5.6,
+                "lng": 115.5,
+                "lat": 34.2
+              },
+              {
+                "atMs": 31282,
+                "eventId": "hanjiacang-605",
+                "date": "0605-01-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "yongji-canal-608",
+            "jiangnan-canal-610",
+            "sui-canal-611"
+          ],
+          "atlasTime": "0608-01-01",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "大业四年，隋炀帝下令开凿永济渠，引沁水南达黄河，北通涿郡。永济渠纵贯华北平原，把洛阳与北方的涿郡连接起来。大业六年，他又下令开凿江南河，自京口至余杭，沟通长江与钱塘江。到六一一一年前后，通济渠、永济渠、江南河相继完成，以洛阳为中心的隋唐大运河形成。这条水道把黄河、淮河、长江、钱塘江四大水系连成一体，改变了南北交通格局。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yongji-canal-608",
+                "date": "0608-01-01",
+                "zoom": 5.8,
+                "lng": 114,
+                "lat": 37
+              },
+              {
+                "atMs": 7414,
+                "eventId": "yongji-canal-608",
+                "date": "0608-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 13111,
+                "eventId": "jiangnan-canal-610",
+                "date": "0610-01-01",
+                "toDate": "0611-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 20852,
+                "eventId": "sui-canal-611",
+                "date": "0611-01-01",
+                "zoom": 5,
+                "lng": 113,
+                "lat": 35
+              },
+              {
+                "atMs": 30065,
+                "eventId": "sui-canal-611",
+                "date": "0611-01-01",
+                "zoom": 5
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "tang-canal-730",
+            "pei-yaoqing-canal-reform-733",
+            "luoyang-canal-800"
+          ],
+          "atlasTime": "0730-01-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "八世纪前期，唐代漕运以洛阳、长安为中心，江淮粮米经运河转运关中。开元二十一年，裴耀卿任江淮都转运使，改革漕运，改直运为分段转运。他在河阴、柏崖、集津与盐仓等地置仓转输，避免江南船工直接驶入黄河。三年间运粮七百万石，节省陆运钱三十万缗，成为唐代漕运改革的范例。运河粮仓与转输制度，使洛阳成为唐代连接江淮与关中的漕运中心。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tang-canal-730",
+                "date": "0730-01-01",
+                "zoom": 5.2,
+                "lng": 114,
+                "lat": 34.3
+              },
+              {
+                "atMs": 7946,
+                "eventId": "pei-yaoqing-canal-reform-733",
+                "date": "0733-01-01",
+                "zoom": 5.8,
+                "lng": 113.4,
+                "lat": 34.8
+              },
+              {
+                "atMs": 15633,
+                "eventId": "pei-yaoqing-canal-reform-733",
+                "date": "0733-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 23730,
+                "eventId": "pei-yaoqing-canal-reform-733",
+                "date": "0733-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 31676,
+                "eventId": "luoyang-canal-800",
+                "date": "0800-01-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s4",
+          "eventIds": [
+            "liu-yan-canal-reform-764",
+            "pei-yaoqing-canal-reform-733"
+          ],
+          "atlasTime": "0764-01-01",
+          "audio": "audio/c0s4-yunjian.m4a",
+          "text": {
+            "zh": "唐代宗广德二年，刘晏领东都、河南、淮西、江南东西转运使，主持漕运改革。他在扬州设船场造歇艎支江船二千艘，每船受千斛。又把直运改为分段转运，使江船不入汴、汴船不入河、河船不入渭。沿扬州、汴口、河阴、渭口置仓转输，并用盐利雇募船工，十船为纲，军官押运。刘晏改革提高了漕运效率，也让扬州成为唐代造船与转输的重要中心。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liu-yan-canal-reform-764",
+                "date": "0764-01-01",
+                "zoom": 6.2,
+                "lng": 118,
+                "lat": 33.2
+              },
+              {
+                "atMs": 8854,
+                "eventId": "liu-yan-canal-reform-764",
+                "date": "0764-01-01",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 14874,
+                "eventId": "liu-yan-canal-reform-764",
+                "date": "0764-01-01",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 22079,
+                "eventId": "liu-yan-canal-reform-764",
+                "date": "0764-01-01",
+                "zoom": 5,
+                "lng": 116.8,
+                "lat": 33.6
+              },
+              {
+                "atMs": 31382,
+                "eventId": "liu-yan-canal-reform-764",
+                "date": "0764-01-01",
+                "zoom": 7,
+                "lng": 119.41,
+                "lat": 32.39
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第一章 北宋汴河漕运",
+        "en": "Chapter 1: The Bian River in the Northern Song"
+      },
+      "music": {
+        "src": "audio/music/gc-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "song-canal-960"
+          ],
+          "atlasTime": "0960-01-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "北宋建立后，以开封为中心，汴河成为连接江淮与京师的漕运主干。汴河自开封向东南，经商丘、宿州、泗州直抵淮安，接通淮南与江南。对北宋而言，汴河不只是水道，更是维系京师粮食供应的生命线。朝廷沿河设仓、置闸，组织纲船与夫役，维持这条漕运干线的畅通。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "song-canal-960",
+                "date": "0960-01-01",
+                "zoom": 5.6,
+                "lng": 114.8,
+                "lat": 34.2
+              },
+              {
+                "atMs": 6962,
+                "eventId": "song-canal-960",
+                "date": "0960-01-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 15044,
+                "eventId": "song-canal-960",
+                "date": "0960-01-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 21746,
+                "eventId": "song-canal-960",
+                "date": "0960-01-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "bian-river-annual-grain-1010"
+          ],
+          "atlasTime": "1010-01-01",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "宋真宗大中祥符年间，汴河岁运江淮米达六百万石。这是北宋漕运最高额之一，京师与北方军民的粮食供应高度依赖汴河。然而汴河引黄河水，泥沙淤积严重，朝廷每年都要投入大量人力清淤、狭河、护堤。岁运额与河道维护能力直接相关，汴河的兴衰也牵动着北宋财政与民生。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "bian-river-annual-grain-1010",
+                "date": "1010-01-01",
+                "zoom": 5.8,
+                "lng": 114.3,
+                "lat": 34.8
+              },
+              {
+                "atMs": 5621,
+                "eventId": "bian-river-annual-grain-1010",
+                "date": "1010-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 12906,
+                "eventId": "bian-river-annual-grain-1010",
+                "date": "1010-01-01",
+                "zoom": 5.8
+              },
+              {
+                "atMs": 21869,
+                "eventId": "bian-river-annual-grain-1010",
+                "date": "1010-01-01",
+                "zoom": 5.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "daoluo-tongbian-1079",
+            "pei-yaoqing-canal-reform-733"
+          ],
+          "atlasTime": "1079-06-17",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "北宋元丰二年，宋神宗命宋用臣提举导洛通汴。工程自巩县任村沙谷至河阴汴口开河五十余里，引伊、洛水入汴，并闭断黄河汴口。六月工程完工，历时四十五日，汴河由黄汴变为清汴，泥沙大减。清汴使汴河四时通漕，但洛水水量有限，仍难以完全解决运力与淤积问题。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "daoluo-tongbian-1079",
+                "date": "1079-06-17",
+                "zoom": 6.2,
+                "lng": 113.8,
+                "lat": 34.8
+              },
+              {
+                "atMs": 5440,
+                "eventId": "daoluo-tongbian-1079",
+                "date": "1079-06-17",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 14562,
+                "eventId": "daoluo-tongbian-1079",
+                "date": "1079-06-17",
+                "zoom": 6.2
+              },
+              {
+                "atMs": 21229,
+                "eventId": "daoluo-tongbian-1079",
+                "date": "1079-06-17",
+                "zoom": 6.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "kaifeng-canal-1100"
+          ],
+          "atlasTime": "1100-01-01",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "北宋东京开封以汴河为漕运主干，江淮粮船经汴河入京。汴河穿城而过，州桥、相国寺桥一带为码头与商业中心。据《东京梦华录》记载，汴河自西京洛口分水入京城，城内河道与蔡河、五丈河相通。沿岸有仓场、邸店、酒楼与瓦子，形成因运而兴的市镇带。张择端《清明上河图》所绘，正是汴河两岸码头与市镇的繁华景象。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kaifeng-canal-1100",
+                "date": "1100-01-01",
+                "zoom": 7.2,
+                "lng": 114.3,
+                "lat": 34.8
+              },
+              {
+                "atMs": 6564,
+                "eventId": "kaifeng-canal-1100",
+                "date": "1100-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 12978,
+                "eventId": "kaifeng-canal-1100",
+                "date": "1100-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 21930,
+                "eventId": "kaifeng-canal-1100",
+                "date": "1100-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 28495,
+                "eventId": "kaifeng-canal-1100",
+                "date": "1100-01-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第二章 南宋江南运河",
+        "en": "Chapter 2: The Jiangnan Canal in the Southern Song"
+      },
+      "music": {
+        "src": "audio/music/gc-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "linan-capital-1138"
+          ],
+          "atlasTime": "1138-01-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "绍兴八年，南宋正式以临安为行在，名义上仍以汴京为首都。临安位于江南运河南端，经运河可北接镇江、扬州，转入长江与淮河。行在所需的粮米、布帛、木材与日用百货，多由江南运河输入。南宋在临安设转运司、仓场与河码头，城北湖墅、江涨桥一带因运河而兴。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "linan-capital-1138",
+                "date": "1138-01-01",
+                "zoom": 6,
+                "lng": 119.8,
+                "lat": 30.8
+              },
+              {
+                "atMs": 6731,
+                "eventId": "linan-capital-1138",
+                "date": "1138-01-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 14253,
+                "eventId": "linan-capital-1138",
+                "date": "1138-01-01",
+                "zoom": 6
+              },
+              {
+                "atMs": 21338,
+                "eventId": "linan-capital-1138",
+                "date": "1138-01-01",
+                "zoom": 6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "hangzhou-canal-1200"
+          ],
+          "atlasTime": "1200-01-01",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "十二世纪，南宋临安依赖江南运河与浙东水系维持漕运。江南运河自杭州经嘉兴、苏州、无锡、常州、丹阳至镇江，连接钱塘江与长江。这条水道是南宋都城物资供应的生命线，也是江南市镇网络的主轴。沿河船闸、堰坝与仓库相连，保障粮船与商船往来不绝。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hangzhou-canal-1200",
+                "date": "1200-01-01",
+                "zoom": 6.4,
+                "lng": 120,
+                "lat": 30.5
+              },
+              {
+                "atMs": 6438,
+                "eventId": "hangzhou-canal-1200",
+                "date": "1200-01-01",
+                "zoom": 6.8,
+                "lng": 120,
+                "lat": 31.1
+              },
+              {
+                "atMs": 15503,
+                "eventId": "hangzhou-canal-1200",
+                "date": "1200-01-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 22540,
+                "eventId": "hangzhou-canal-1200",
+                "date": "1200-01-01",
+                "zoom": 6.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "hangzhou-hushu-market-1200"
+          ],
+          "atlasTime": "1200-01-01",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "南宋临安城北的湖墅、江涨桥一带，位于江南运河入城段。这里是粮船、商船停泊与转运的码头区，米市、鱼行、船行、货栈与仓场聚集。外来商旅在此卸货入城，城北河道与城内河网相连。湖墅市镇是运河沿线因运而兴的典型节点。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hangzhou-hushu-market-1200",
+                "date": "1200-01-01",
+                "zoom": 8.2,
+                "lng": 120.14,
+                "lat": 30.3
+              },
+              {
+                "atMs": 6411,
+                "eventId": "hangzhou-hushu-market-1200",
+                "date": "1200-01-01",
+                "zoom": 8.2
+              },
+              {
+                "atMs": 15264,
+                "eventId": "hangzhou-hushu-market-1200",
+                "date": "1200-01-01",
+                "zoom": 8.2
+              },
+              {
+                "atMs": 20993,
+                "eventId": "hangzhou-hushu-market-1200",
+                "date": "1200-01-01",
+                "zoom": 8.2
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第三章 元代运河工程",
+        "en": "Chapter 3: Yuan Canal Works"
+      },
+      "music": {
+        "src": "audio/music/gc-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "guo-shoujing-survey-1275"
+          ],
+          "atlasTime": "1275-01-01",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "元至元十二年，元世祖命郭守敬勘察汶、泗、卫相邻地区水道。郭守敬绘图上报，提出引汶、泗水济运的方案。他还测定地形高差，为开凿济州河、会通河与通惠河作技术准备。这次勘察，奠定了元代山东运河与通惠河工程的基础。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "guo-shoujing-survey-1275",
+                "date": "1275-01-01",
+                "zoom": 5.6,
+                "lng": 116.3,
+                "lat": 36.6
+              },
+              {
+                "atMs": 6896,
+                "eventId": "guo-shoujing-survey-1275",
+                "date": "1275-01-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 11775,
+                "eventId": "guo-shoujing-survey-1275",
+                "date": "1275-01-01",
+                "zoom": 5.6
+              },
+              {
+                "atMs": 18440,
+                "eventId": "guo-shoujing-survey-1275",
+                "date": "1275-01-01",
+                "zoom": 5.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "jizhou-river-1283"
+          ],
+          "atlasTime": "1283-08-01",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "元至元十九年，朝廷正式施工开凿济州河。工程自济州鲁桥引汶、泗水，北至须城安山，全长约一百五十里。济州河接通大清河，使江南漕船可经泗水、济州河北上。但安山以北仍需陆运至临清，运河的全线贯通尚待新的工程。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jizhou-river-1283",
+                "date": "1283-08-01",
+                "zoom": 7.2,
+                "lng": 116.35,
+                "lat": 35.6
+              },
+              {
+                "atMs": 5147,
+                "eventId": "jizhou-river-1283",
+                "date": "1283-08-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 12329,
+                "eventId": "jizhou-river-1283",
+                "date": "1283-08-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 18692,
+                "eventId": "jizhou-river-1283",
+                "date": "1283-08-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "huitong-canal-1289",
+            "ma-zhizhen-huitong-1289"
+          ],
+          "atlasTime": "1289-01-01",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "至元二十六年，元代开凿会通河，自安山至临清，长二百五十余里。漕运副使马之贞与韩仲晖、边源等主持工程，引汶、泗水济运。沿河建闸三十余座，以时启闭，调节水量与船只通行。会通河打通山东段运河，是京杭大运河形成的关键一步。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huitong-canal-1289",
+                "date": "1289-01-01",
+                "zoom": 7,
+                "lng": 116.2,
+                "lat": 36.1
+              },
+              {
+                "atMs": 7248,
+                "eventId": "ma-zhizhen-huitong-1289",
+                "date": "1289-01-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 14224,
+                "eventId": "ma-zhizhen-huitong-1289",
+                "date": "1289-01-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 19933,
+                "eventId": "huitong-canal-1289",
+                "date": "1289-01-01",
+                "zoom": 7
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s4",
+          "eventIds": [
+            "tonghui-canal-1293",
+            "grand-canal-1293"
+          ],
+          "atlasTime": "1293-01-01",
+          "audio": "audio/c3s4-yunjian.m4a",
+          "text": {
+            "zh": "至元三十年，元代开凿通惠河，连接大都与通州。通惠河使运河船只可直达都城，解决了最后一段陆运难题。同年，会通河、通惠河与旧有运河连接，北京至杭州的京杭大运河全线贯通。从此，一条纵贯南北的水运干线连接起大都、河北、山东、江苏与浙江。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tonghui-canal-1293",
+                "date": "1293-01-01",
+                "zoom": 7.6,
+                "lng": 116.5,
+                "lat": 39.9
+              },
+              {
+                "atMs": 5236,
+                "eventId": "tonghui-canal-1293",
+                "date": "1293-01-01",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 11373,
+                "eventId": "grand-canal-1293",
+                "date": "1293-06-01",
+                "zoom": 5.2,
+                "lng": 116,
+                "lat": 35
+              },
+              {
+                "atMs": 20087,
+                "eventId": "grand-canal-1293",
+                "date": "1293-06-01",
+                "zoom": 5.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s5",
+          "eventIds": [
+            "jining-canal-1300"
+          ],
+          "atlasTime": "1300-01-01",
+          "audio": "audio/c3s5-yunjian.m4a",
+          "text": {
+            "zh": "十四世纪初，济宁成为会通河与泗水水系交汇的枢纽。济宁是山东段运河的重要码头，粮船与商船在此停泊转运。河道、闸坝与仓场相互配合，使济宁成为鲁西南水运要地。运河的贯通也带动了沿线城镇的兴起与商品流通。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jining-canal-1300",
+                "date": "1300-01-01",
+                "zoom": 7.6,
+                "lng": 116.59,
+                "lat": 35.41
+              },
+              {
+                "atMs": 5779,
+                "eventId": "jining-canal-1300",
+                "date": "1300-01-01",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 12334,
+                "eventId": "jining-canal-1300",
+                "date": "1300-01-01",
+                "zoom": 7.6
+              },
+              {
+                "atMs": 19108,
+                "eventId": "jining-canal-1300",
+                "date": "1300-01-01",
+                "zoom": 7.6
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s6",
+          "eventIds": [
+            "tianjin-canal-1300"
+          ],
+          "atlasTime": "1300-01-01",
+          "audio": "audio/c3s6-yunjian.m4a",
+          "text": {
+            "zh": "十四世纪初，天津成为海漕与运河交汇点。南北粮运在此转运，海运与河运相互衔接。天津由此从海口聚落发展为北方重要的漕运枢纽。元代运河的全线贯通，为明清两代的漕运制度奠定了基础。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tianjin-canal-1300",
+                "date": "1300-01-01",
+                "zoom": 7.4,
+                "lng": 117.2,
+                "lat": 39.13
+              },
+              {
+                "atMs": 4821,
+                "eventId": "tianjin-canal-1300",
+                "date": "1300-01-01",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 9724,
+                "eventId": "tianjin-canal-1300",
+                "date": "1300-01-01",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 15131,
+                "eventId": "tianjin-canal-1300",
+                "date": "1300-01-01",
+                "zoom": 7.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第四章 明代治河与漕运制度",
+        "en": "Chapter 4: Ming River Management and Grain Transport"
+      },
+      "music": {
+        "src": "audio/music/gc-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "pan-shuzheng-huitong-1411"
+          ],
+          "atlasTime": "1411-01-01",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "永乐九年，济宁州同知潘叔正上书，请求疏浚淤塞的会通河。明成祖采纳建议，命工部尚书宋礼等征民夫十六万余人疏浚会通河。会通河四百五十余里，淤塞者近三分之一，疏浚后南北漕运重新畅通。这次大规模治河，为明代运河漕运的兴盛提供了基础。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "pan-shuzheng-huitong-1411",
+                "date": "1411-01-01",
+                "zoom": 7,
+                "lng": 116.45,
+                "lat": 35.7
+              },
+              {
+                "atMs": 6946,
+                "eventId": "pan-shuzheng-huitong-1411",
+                "date": "1411-01-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 14573,
+                "eventId": "pan-shuzheng-huitong-1411",
+                "date": "1411-01-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 22064,
+                "eventId": "pan-shuzheng-huitong-1411",
+                "date": "1411-01-01",
+                "zoom": 7
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "nanwang-hub-1411"
+          ],
+          "atlasTime": "1411-01-01",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "疏浚会通河期间，宋礼采纳汶上老人白英的建议，修建南旺分水枢纽。工程在汶河戴村筑坝遏水，开小汶河引汶水至南旺。南旺是运河全线最高点，号称水脊，分水工程决定南北漕运能否通行。工匠设鱼嘴状水拨刺分水南北，并置水柜蓄水、沿河设闸节流。民间因此有七分朝天子、三分下江南的说法。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nanwang-hub-1411",
+                "date": "1411-01-01",
+                "zoom": 7.8,
+                "lng": 116.48,
+                "lat": 35.73
+              },
+              {
+                "atMs": 7013,
+                "eventId": "nanwang-hub-1411",
+                "date": "1411-01-01",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 13043,
+                "eventId": "nanwang-hub-1411",
+                "date": "1411-01-01",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 20438,
+                "eventId": "nanwang-hub-1411",
+                "date": "1411-01-01",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 27574,
+                "eventId": "nanwang-hub-1411",
+                "date": "1411-01-01",
+                "zoom": 7.8
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "chen-xuan-qingjiangpu-1415"
+          ],
+          "atlasTime": "1415-01-01",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "永乐十三年，总督漕运陈瑄开清江浦，改善淮安一带的运河航道。他自淮安城西管家湖凿渠二十里，导水入淮。漕船由此免过仁字坝、车轮坝陆运之劳，可直达淮河。清江浦因此成为明清漕运总督驻地与运河重镇。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chen-xuan-qingjiangpu-1415",
+                "date": "1415-01-01",
+                "zoom": 7.8,
+                "lng": 119.02,
+                "lat": 33.6
+              },
+              {
+                "atMs": 7288,
+                "eventId": "chen-xuan-qingjiangpu-1415",
+                "date": "1415-01-01",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 12503,
+                "eventId": "chen-xuan-qingjiangpu-1415",
+                "date": "1415-01-01",
+                "zoom": 7.8
+              },
+              {
+                "atMs": 18235,
+                "eventId": "chen-xuan-qingjiangpu-1415",
+                "date": "1415-01-01",
+                "zoom": 7.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s4",
+          "eventIds": [
+            "ming-canal-1415"
+          ],
+          "atlasTime": "1415-01-01",
+          "audio": "audio/c4s4-yunjian.m4a",
+          "text": {
+            "zh": "十五世纪初，明代确立以运河为主的漕运制度。每年经运河转运数百万石粮米至北京，供应京师与北方军政所需。漕运由专职官员管理，沿河设置仓场、闸坝与卫所，形成庞大体系。运河成为明代国家财政与南北经济联系的大动脉。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ming-canal-1415",
+                "date": "1415-01-01",
+                "zoom": 5.4,
+                "lng": 116.5,
+                "lat": 35
+              },
+              {
+                "atMs": 5115,
+                "eventId": "ming-canal-1415",
+                "date": "1415-01-01",
+                "zoom": 5.4
+              },
+              {
+                "atMs": 12072,
+                "eventId": "ming-canal-1415",
+                "date": "1415-01-01",
+                "zoom": 5.4
+              },
+              {
+                "atMs": 19426,
+                "eventId": "ming-canal-1415",
+                "date": "1415-01-01",
+                "zoom": 5.4
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s5",
+          "eventIds": [
+            "huaian-canal-1450",
+            "tongzhou-canal-1450"
+          ],
+          "atlasTime": "1450-01-01",
+          "audio": "audio/c4s5-yunjian.m4a",
+          "text": {
+            "zh": "十五世纪中期，明代在淮安设漕运总督，统管运河漕运与河道。淮安地处黄河、淮河与运河交汇处，是漕运治理的关键节点。明代漕粮经运河抵达通州，在张家湾、通州一带卸船入仓。通州仓是京仓体系的前端，粮米再经通惠河或陆路运入北京。从淮安到通州，仓场与码头串联起一条完整的漕粮运输链。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huaian-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7.4,
+                "lng": 118.6,
+                "lat": 33.8
+              },
+              {
+                "atMs": 6769,
+                "eventId": "huaian-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 13388,
+                "eventId": "tongzhou-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7.4,
+                "lng": 116.66,
+                "lat": 39.9
+              },
+              {
+                "atMs": 19912,
+                "eventId": "tongzhou-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7.4
+              },
+              {
+                "atMs": 26435,
+                "eventId": "tongzhou-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 4.4,
+                "lng": 117.5,
+                "lat": 36.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s6",
+          "eventIds": [
+            "dezhou-canal-1450",
+            "linqing-canal-1450"
+          ],
+          "atlasTime": "1450-01-01",
+          "audio": "audio/c4s6-yunjian.m4a",
+          "text": {
+            "zh": "德州位于卫河段，是山东北段重要的仓场与码头。南来粮船在德州交仓换船，漕粮分程盘拨北上。临清因会通河与卫河交汇，成为运河税关与商业重镇。明宣德年间始设钞关，往来商船按载货量纳税，临清商税长期居各关前列。临清同时设有中转仓，是南北商货辐辏之地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "dezhou-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7,
+                "lng": 116.36,
+                "lat": 37.45
+              },
+              {
+                "atMs": 5164,
+                "eventId": "dezhou-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 10424,
+                "eventId": "linqing-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7.2,
+                "lng": 115.7,
+                "lat": 36.84
+              },
+              {
+                "atMs": 16024,
+                "eventId": "linqing-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 24172,
+                "eventId": "linqing-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s7",
+          "eventIds": [
+            "zhenjiang-canal-1450",
+            "jining-market-1450"
+          ],
+          "atlasTime": "1450-01-01",
+          "audio": "audio/c4s7-yunjian.m4a",
+          "text": {
+            "zh": "镇江是江南运河入长江口，南北粮运在此转运。江船与运河船在此衔接，漕粮与商货渡江北上。济宁位于会通河与泗水交汇处，是鲁西南漕运枢纽。明清时期，济宁州城内外码头、仓场、商号密集，河道总督与漕运官员常驻于此。运河带来的货流与人流，使济宁成为山东重要的商业城市。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhenjiang-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7.2,
+                "lng": 119.45,
+                "lat": 32.2
+              },
+              {
+                "atMs": 5392,
+                "eventId": "zhenjiang-canal-1450",
+                "date": "1450-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 10499,
+                "eventId": "jining-market-1450",
+                "date": "1450-01-01",
+                "zoom": 7.2,
+                "lng": 116.59,
+                "lat": 35.41
+              },
+              {
+                "atMs": 15986,
+                "eventId": "jining-market-1450",
+                "date": "1450-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 24877,
+                "eventId": "jining-market-1450",
+                "date": "1450-01-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第五章 清代河工与漕运",
+        "en": "Chapter 5: Qing River Works and Canal Transport"
+      },
+      "music": {
+        "src": "audio/music/gc-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "wan-gong-river-1570"
+          ],
+          "atlasTime": "1570-01-01",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "隆庆末至万历初，万恭总理河道，治理黄河与运河。他主张束水攻沙，修堤束窄河身，以水刷沙。并在山东、淮扬一带修闸、浚河、筑堤，所著《治水筌蹄》总结治河经验。这些实践为后来的潘季驯治河提供了重要借鉴。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wan-gong-river-1570",
+                "date": "1570-01-01",
+                "zoom": 6.8,
+                "lng": 117,
+                "lat": 34.8
+              },
+              {
+                "atMs": 5921,
+                "eventId": "wan-gong-river-1570",
+                "date": "1570-01-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 11295,
+                "eventId": "wan-gong-river-1570",
+                "date": "1570-01-01",
+                "zoom": 6.8
+              },
+              {
+                "atMs": 19630,
+                "eventId": "wan-gong-river-1570",
+                "date": "1570-01-01",
+                "zoom": 6.8
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "pan-jixun-river-1578"
+          ],
+          "atlasTime": "1578-01-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "万历六年，潘季驯总理河道，提出筑堤束水、以水攻沙。他筑高家堰、塞崔镇决口、修清口，保护黄河与运河交汇段。其《河防一览》总结明代治河经验，强调堤防、缕堤、遥堤与减水坝配合。潘季驯的治河方略影响深远，为清代靳辅等人所继承。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "pan-jixun-river-1578",
+                "date": "1578-01-01",
+                "zoom": 7.2,
+                "lng": 118.2,
+                "lat": 33.5
+              },
+              {
+                "atMs": 6462,
+                "eventId": "pan-jixun-river-1578",
+                "date": "1578-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 13238,
+                "eventId": "pan-jixun-river-1578",
+                "date": "1578-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 21584,
+                "eventId": "pan-jixun-river-1578",
+                "date": "1578-01-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "jin-fu-chen-huang-1677",
+            "zhang-penghe-qingkou-1700"
+          ],
+          "atlasTime": "1677-01-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "康熙十六年，靳辅任河道总督，幕僚陈潢协助治河。他们提出因势利导、束水攻沙，筑高家堰、疏清口、开中河。中河使运河避开黄河险段，保障了康熙年间漕运。但河床抬高、清口淤积等长期问题仍然存在。康熙三十九年，张鹏翮任河道总督，拆拦黄坝、疏清口、筑高家堰。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jin-fu-chen-huang-1677",
+                "date": "1677-01-01",
+                "zoom": 7.2,
+                "lng": 118.3,
+                "lat": 33.5
+              },
+              {
+                "atMs": 6114,
+                "eventId": "jin-fu-chen-huang-1677",
+                "date": "1677-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 12622,
+                "eventId": "jin-fu-chen-huang-1677",
+                "date": "1677-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 18205,
+                "eventId": "jin-fu-chen-huang-1677",
+                "date": "1677-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 23543,
+                "eventId": "zhang-penghe-qingkou-1700",
+                "date": "1700-01-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s4",
+          "eventIds": [
+            "qing-canal-1750",
+            "suzhou-canal-1750"
+          ],
+          "atlasTime": "1750-01-01",
+          "audio": "audio/c5s4-yunjian.m4a",
+          "text": {
+            "zh": "十八世纪中期，清代漕运达到鼎盛，运河沿线市镇繁荣。每年大量漕粮经运河运往北京，沿河仓场、码头与商业网络高度发达。清代苏州是江南漕粮与丝货的集散中心。城西枫桥为著名米市，湖广、江西米船经运河而来，城西枫桥因此成为著名米市。阊门内外为商货码头，丝绸、棉布由此北运，苏州织造、漕粮转运与丝米贸易相互支撑。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qing-canal-1750",
+                "date": "1750-01-01",
+                "zoom": 5,
+                "lng": 115,
+                "lat": 34
+              },
+              {
+                "atMs": 6521,
+                "eventId": "qing-canal-1750",
+                "date": "1750-01-01",
+                "zoom": 5
+              },
+              {
+                "atMs": 14172,
+                "eventId": "suzhou-canal-1750",
+                "date": "1750-01-01",
+                "zoom": 7.2,
+                "lng": 120.62,
+                "lat": 31.3
+              },
+              {
+                "atMs": 18977,
+                "eventId": "suzhou-canal-1750",
+                "date": "1750-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 27853,
+                "eventId": "suzhou-canal-1750",
+                "date": "1750-01-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s5",
+          "eventIds": [
+            "yangzhou-canal-1750"
+          ],
+          "atlasTime": "1750-01-01",
+          "audio": "audio/c5s5-yunjian.m4a",
+          "text": {
+            "zh": "清代两淮盐运使司驻扬州，两淮盐场所产之盐经运河与长江转运各地。盐商聚集扬州，园林、书院与市镇因盐利而兴。盐运与漕运共用运河航道，但管理机关不同。盐政归盐运使司，漕粮归漕运总督，两条系统在淮扬段并行。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yangzhou-canal-1750",
+                "date": "1750-01-01",
+                "zoom": 7.2,
+                "lng": 119.42,
+                "lat": 32.39
+              },
+              {
+                "atMs": 7707,
+                "eventId": "yangzhou-canal-1750",
+                "date": "1750-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 13303,
+                "eventId": "yangzhou-canal-1750",
+                "date": "1750-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 18342,
+                "eventId": "yangzhou-canal-1750",
+                "date": "1750-01-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第六章 近代变局与运河衰落",
+        "en": "Chapter 6: Modern Changes and the Canal’s Decline"
+      },
+      "music": {
+        "src": "audio/music/gc-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "tao-shu-sea-transport-1826"
+          ],
+          "atlasTime": "1826-01-01",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "道光六年，江苏巡抚陶澍、布政使贺长龄主持漕粮海运。他们雇商船自上海运苏、松、常、镇、太仓漕米至天津，以避运河淤塞。此次海运成功，为近代漕运改革之先声。贺长龄辑《海运全案》记录其始末，成为研究清代漕运改革的重要文献。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "tao-shu-sea-transport-1826",
+                "date": "1826-01-01",
+                "zoom": 7,
+                "lng": 120,
+                "lat": 33
+              },
+              {
+                "atMs": 6749,
+                "eventId": "tao-shu-sea-transport-1826",
+                "date": "1826-01-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 15601,
+                "eventId": "tao-shu-sea-transport-1826",
+                "date": "1826-01-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 20356,
+                "eventId": "tao-shu-sea-transport-1826",
+                "date": "1826-01-01",
+                "zoom": 7
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "yellow-river-1855"
+          ],
+          "atlasTime": "1855-08-01",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "清咸丰五年六月，黄河在河南兰考铜瓦厢决口。河水向北改道，经长垣、东明、濮州、范县、寿张、张秋，穿运河后夺大清河入海。改道冲断会通河，山东段运河淤塞，漕运受阻。此后黄河长期夺大清河入海，运河治理更加困难。铜瓦厢改道是京杭大运河由盛转衰的关键自然与工程事件。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yellow-river-1855",
+                "date": "1855-08-01",
+                "zoom": 7,
+                "lng": 115.2,
+                "lat": 35.1
+              },
+              {
+                "atMs": 5693,
+                "eventId": "yellow-river-1855",
+                "date": "1855-08-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 15392,
+                "eventId": "yellow-river-1855",
+                "date": "1855-08-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 20731,
+                "eventId": "yellow-river-1855",
+                "date": "1855-08-01",
+                "zoom": 7
+              },
+              {
+                "atMs": 26453,
+                "eventId": "yellow-river-1855",
+                "date": "1855-08-01",
+                "zoom": 7
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "china-merchants-steam-1872"
+          ],
+          "atlasTime": "1872-01-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "同治十一年，李鸿章创办轮船招商局，总局设在上海。招商局承运江浙漕粮，兼营客货，以蒸汽轮船取代部分木帆船漕运。这标志着运河漕运向近代航运过渡。轮船与铁路兴起后，传统运河漕运的优势逐渐丧失。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "china-merchants-steam-1872",
+                "date": "1872-01-01",
+                "zoom": 7.2,
+                "lng": 121.47,
+                "lat": 31.23
+              },
+              {
+                "atMs": 6020,
+                "eventId": "china-merchants-steam-1872",
+                "date": "1872-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 13499,
+                "eventId": "china-merchants-steam-1872",
+                "date": "1872-01-01",
+                "zoom": 7.2
+              },
+              {
+                "atMs": 17885,
+                "eventId": "china-merchants-steam-1872",
+                "date": "1872-01-01",
+                "zoom": 7.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s4",
+          "eventIds": [
+            "canal-stop-1901"
+          ],
+          "atlasTime": "1901-01-01",
+          "audio": "audio/c6s4-yunjian.m4a",
+          "text": {
+            "zh": "光绪二十七年，清廷下令停止漕运。延续千余年的运河漕运制度至此终结，运河失去主要功能。漕粮改折银两或改由海运，运河在国家财政中的地位急剧下降。失去官方维护与漕运需求后，运河河道逐渐失修。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "canal-stop-1901",
+                "date": "1901-01-01",
+                "zoom": 5.2,
+                "lng": 115.5,
+                "lat": 34.5
+              },
+              {
+                "atMs": 4391,
+                "eventId": "canal-stop-1901",
+                "date": "1901-01-01",
+                "zoom": 5.2
+              },
+              {
+                "atMs": 10807,
+                "eventId": "canal-stop-1901",
+                "date": "1901-01-01",
+                "zoom": 5.2
+              },
+              {
+                "atMs": 17592,
+                "eventId": "canal-stop-1901",
+                "date": "1901-01-01",
+                "zoom": 5.2
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s5",
+          "eventIds": [
+            "canal-decline-1901"
+          ],
+          "atlasTime": "1901-06-01",
+          "audio": "audio/c6s5-yunjian.m4a",
+          "text": {
+            "zh": "一九〇一年以后，漕运停止，运河失修，部分河段淤塞。依赖漕运的沿线市镇随之衰落，码头、仓场与商号渐成旧迹。但运河留下的城市格局、水利工程与文化遗产，仍深刻影响着沿线地区。从隋唐通济渠到元明清京杭大运河，这条水道见证了千余年中国南北交通与经济的变迁。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "canal-decline-1901",
+                "date": "1901-06-01",
+                "zoom": 5,
+                "lng": 116,
+                "lat": 34.8
+              },
+              {
+                "atMs": 6267,
+                "eventId": "canal-decline-1901",
+                "date": "1901-06-01",
+                "zoom": 5
+              },
+              {
+                "atMs": 13175,
+                "eventId": "canal-decline-1901",
+                "date": "1901-06-01",
+                "zoom": 5
+              },
+              {
+                "atMs": 21036,
+                "eventId": "canal-decline-1901",
+                "date": "1901-06-01",
+                "zoom": 5
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}
