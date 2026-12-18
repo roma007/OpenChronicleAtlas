@@ -1,3 +1,21 @@
+## 2026-12-18 · 战国语音讲解上线（13 章 / 48 段）
+
+### Added
+- 新增 `data/atlases/warring-states/stories/warring-states.json`：13 章 / 48 段 / 209 句 / 6148 字 / 约 25.8 分钟，覆盖 `events.json` 全部 79 条事件（前 447 楚灭蔡至前 221 秦灭齐）。
+- 分章源文件 `scripts/story-src/warring-states-ch0-4.mjs`、`warring-states-ch5-8.mjs`、`warring-states-ch9-12.mjs`；生成器 `scripts/build-warring-states-story.mjs`，按句自动求命中事件包围盒写入安全区镜头。
+- 48 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；`c0s1` 实测 −18.8 LUFS / −1.0 dBTP，`c5s4` −18.7 / −1.0）；13 章原创配乐 `ws-00..12.m4a`（`score.py`，AAC 64kbps，均覆盖旁白并留约 2 秒）。
+- 6 段免费试听（12.5%）：`c0s1`、`c2s3`、`c5s4`、`c7s3`、`c9s2`、`c11s4`；`manifest.story` 登记 `stories/warring-states.json`，`updatedAt` 2026-12-18；沿用 `access: members` + `requiredFeature: voice`。
+
+### Fixed / Verification
+- 修复公元前日期显示与审计：`packages/shared/src/story.ts` 的时钟日序号/日期串改用 `parseDateString`/`toDateString`；`apps/web/src/components/map/MapCanvas.tsx` 陈旧路线截止日改用 `toDateString`；`scripts/validate-stories.ts` 改用 `compareDateStrings`；`scripts/audit-story-alignment.ts` 日期差与路线进度改用 `parseDateString`；不改变公元后专题行为。
+- `pnpm validate:data` 通过（8 个故事 / 463 段）；`pnpm check:story --atlas warring-states --strict`：J1 未绑定 0 / 本段无命中 0（无地名叙述句 135）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；`check:land` 0 条航线、0 处穿陆；48 份 timing 与文本逐字一致，13 章配乐均覆盖旁白。
+- 返工重录 9 段（句首书名号被 Edge TTS 边界丢失导致文本不一致的 8 段 + `c9s3`「建成都江堰」误识「成都」改写「修建都江堰」）；`c4s2` 绑定改 `qin-qu-yiqu-314`、`c6s2` 绑定 `li-mu-po-xiongnu-244`；未新增或改写事件、路线、疆域数据。
+- 因含 `packages/shared/**` 修复，按版本铁律升 `1.0.368`（构建号由钩子生成）；`dataVersion` `2026-12-18-5b36209f7bc7`。
+
+### Docs
+- `docs/research/2026-12-18-战国语音讲解核对与审听.md`；更新 `ATTRIBUTION.md`、分期计划执行状态、对话记录。
+
 ## 2026-12-18 · 三国语音讲解上线（14 章 / 56 段）
 
 ### Added

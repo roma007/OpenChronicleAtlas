@@ -19,6 +19,7 @@ import {
   isRegionDescendant,
   parseDateString,
   partialPathAt,
+  toDateString,
   regionAncestors,
   regionShortName,
   resolveLocalized,
@@ -1802,10 +1803,8 @@ export function MapCanvas() {
       : latest?.id;
     // 讲解中：已经结束 30 天以上的路线进一步淡出（例如红军抽走后留下的旧围剿线），
     // 当前这一段的新路线才显眼；暂停浏览时保持正常显示。
-    const clockIso = new Date(currentTime).toISOString().slice(0, 10);
-    const staleCutoff = new Date(`${clockIso}T00:00:00Z`);
-    staleCutoff.setUTCDate(staleCutoff.getUTCDate() - 30);
-    const staleCutoffIso = staleCutoff.toISOString().slice(0, 10);
+    // 公元前地图时钟不能走 toISOString（天文纪年），统一用历史纪年日期串。
+    const staleCutoffIso = toDateString(currentTime - 30 * 86_400_000);
 
     for (const [key, entry] of lineEntriesRef.current) {
       const rawProgress = routeProgress(entry.feature, currentTime);

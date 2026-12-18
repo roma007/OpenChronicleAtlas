@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   loadAtlas,
+  parseDateString,
   storyClockAt,
   storyFileSchema,
   type AtlasEvent,
@@ -228,7 +229,8 @@ interface SegmentRow {
 const DAY_MS = 86_400_000;
 
 function daysBetween(from: string, to: string): number {
-  return Math.round((Date.parse(to) - Date.parse(from)) / DAY_MS);
+  // 公元前纪年不能用 Date.parse(`${date}T00:00:00Z`)（负年份扩展格式为 NaN）。
+  return Math.round((parseDateString(to) - parseDateString(from)) / DAY_MS);
 }
 
 function pxPerDegree(zoom: number): number {
@@ -250,8 +252,8 @@ function routeProgress(
   clock: string,
 ): number {
   const { startDate, endDate } = feature.properties;
-  if (clock < startDate) return 0;
-  if (clock > endDate) return 1;
+  if (parseDateString(clock) < parseDateString(startDate)) return 0;
+  if (parseDateString(clock) > parseDateString(endDate)) return 1;
   const total = Math.max(1, daysBetween(startDate, endDate));
   return daysBetween(startDate, clock) / total;
 }
@@ -440,8 +442,11 @@ async function auditStory(
             const eventStart = event.date;
             const eventEnd = event.endDate ?? event.date;
             let gap = 0;
-            if (clockEnd < eventStart) gap = daysBetween(clockEnd, eventStart);
-            else if (clock > eventEnd) gap = -daysBetween(eventEnd, clock);
+            if (parseDateString(clockEnd) < parseDateString(eventStart)) {
+              gap = daysBetween(clockEnd, eventStart);
+            } else if (parseDateString(clock) > parseDateString(eventEnd)) {
+              gap = -daysBetween(eventEnd, clock);
+            }
             if (nearestGap === null || Math.abs(gap) < Math.abs(nearestGap)) nearestGap = gap;
           }
           if (nearestGap !== null && Math.abs(nearestGap) > options.gapDays) {
@@ -495,8 +500,8 @@ async function auditStory(
           if (animation) {
             const shallow = dataset.routes.filter((feature) => {
               if (feature.properties.entityId !== animation.entityId) return false;
-              if (feature.properties.startDate > clock) return false;
-              if (feature.properties.endDate < clock) return false;
+              if (parseDateString(feature.properties.startDate) > parseDateString(clock)) return false;
+              if (parseDateString(feature.properties.endDate) < parseDateString(clock)) return false;
               const parts = routePhrases(feature.properties.name.zh);
               const spoken = parts.length >= 2 && parts.every((part) => cue.text.includes(part));
               return spoken && routeProgress(feature, clock) < ROUTE_LABEL_PROGRESS;
