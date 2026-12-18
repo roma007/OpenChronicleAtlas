@@ -1,3 +1,20 @@
+## 2026-12-18 · 郑和下西洋语音讲解上线（7 章 / 35 段）
+
+### Added
+- 新增 `data/atlases/zheng-he/stories/zheng-he.json`：7 章 / 35 段 / 139 句 / 4463 字 / 约 18.0 分钟，覆盖 `events.json` 全部 131 条事件（1405 太仓起航至 1433 第七次返航）。
+- 分章源文件 `scripts/story-src/zheng-he-ch0-2.mjs`、`zheng-he-ch3-6.mjs`；生成器 `scripts/build-zheng-he-story.mjs`。
+- 35 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；`c0s1` 实测 −19.2 LUFS / −0.9 dBTP）；7 章原创配乐 `zh-00..06.m4a`（`score.py`，AAC 64kbps）。
+- 5 段免费试听：`c0s1`、`c2s4`、`c3s4`、`c4s3`、`c6s6`；`manifest.story` 登记 `stories/zheng-he.json`，`updatedAt` 2026-12-18；沿用 `access: members` + `requiredFeature: voice`。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（6 个故事 / 359 段）；`pnpm check:story --atlas zheng-he --strict`：J1 未绑定 0 / 本段无命中 0（无地名叙述句 22）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；`check:land` 16 处已登记例外、0 处待处理；35 份 timing 与 story 文本逐字一致，7 章配乐均覆盖旁白。
+- 修复 `c3s1` 第 3 句、`c4s1` 第 2 句镜头 zoom（6.4→5.8），使太仓与长乐同入安全区，消除 J2 压顶栏；补 `juba-1415-01` 绑定，确保 131/131 事件覆盖；`c3s5`、`c4s2` 为「南巫里」引用绑定 `lamuri-1406-02`。
+- `dataVersion` `2026-12-18-cb45d9ac8a7c`；纯数据/脚本/文档提交，版本保持 `1.0.367`。
+
+### Docs
+- `docs/research/2026-12-18-郑和下西洋语音讲解核对与审听.md`；更新 `ATTRIBUTION.md`、分期计划执行状态、对话记录。
+
 ## 2026-12-18 · 京杭大运河语音讲解上线（7 章 / 34 段）
 
 ### Added
