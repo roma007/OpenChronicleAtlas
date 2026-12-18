@@ -1,3 +1,14 @@
+## 2026-12-18 · 修复抗日战争专题缺少语音入口（三端数据驱动）
+
+### Fixed
+- Web / 桌面端 `AtlasPage` 与移动端 `AtlasScreen` 原先硬编码只有 `long-march` 显示「文字 / 语音」切换，导致抗日战争专题虽有完整 17 章讲解与音频却看不到入口。
+- `manifest` schema 新增可选字段 `story`（故事 JSON 相对专题目录的路径）；`long-march` 与 `anti-japanese-war` 的 `manifest.json` 分别登记 `stories/long-march.json`、`stories/anti-japanese-war.json`。
+- Web / 桌面端与移动端改为按 `manifest.story` 判断是否显示语音入口，并按该路径加载故事；未登记 `story` 的专题保持纯文字时间轴，旧客户端忽略新字段，向后兼容。
+
+### Data
+- 三端同步：`apps/web`（桌面端同源）与 `apps/mobile` 同步修复；`packages/shared` 仅新增可选字段与类型；无破坏性变更。
+- 版本由钩子自动升 `1.0.365`；`dataVersion` 保持 `2026-12-18-23634355baa0`（数据内容未变）。
+
 ## 2026-12-18 · 抗战讲解图文全量核对：双线路线、根据地遮罩与镜头修订
 
 ### Added

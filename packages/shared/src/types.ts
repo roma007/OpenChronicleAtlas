@@ -62,6 +62,8 @@ export interface AtlasManifest {
   regions?: string;
   /** 可选：事件/路线 → 地区索引，相对 manifest 路径 */
   regionIndex?: string;
+  /** 可选：语音讲解故事 JSON，相对专题目录（如 stories/long-march.json） */
+  story?: string;
   entities: AtlasEntity[];
   tags?: string[];
   license?: string;

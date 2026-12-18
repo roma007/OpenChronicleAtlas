@@ -130,7 +130,7 @@ export function AtlasPage() {
     image: metaImage,
   });
 
-  const storyAvailable = manifest?.id === 'long-march';
+  const storyAvailable = Boolean(manifest?.story);
   const modeTabs = storyAvailable ? (
     <StoryModeTabs
       mode={storyMode ? 'voice' : 'text'}

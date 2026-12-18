@@ -137,7 +137,7 @@ export function AtlasScreen({ route, navigation }: Props) {
   const manifest = dataset && dataset.manifest.id === atlasId ? dataset.manifest : null;
 
   const storyTabs =
-    manifest?.id === 'long-march' ? (
+    manifest?.story ? (
       <SegmentedTabs
         items={[
           { id: 'text' as const, label: t('story.tab.text') },

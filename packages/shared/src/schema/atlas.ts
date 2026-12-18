@@ -71,6 +71,8 @@ export const manifestSchema = z
     territories: z.array(z.string()).optional(),
     regions: z.string().min(1).optional(),
     regionIndex: z.string().min(1).optional(),
+    /** 可选：语音讲解故事 JSON，相对专题目录（如 stories/long-march.json） */
+    story: z.string().min(1).optional(),
     entities: z.array(entitySchema).min(1),
     tags: z.array(z.string()).optional(),
     license: z.string().optional(),
