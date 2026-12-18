@@ -202,31 +202,59 @@ GUILIU_1944 = (
     + corridor([(110.29, 25.27), (111.3, 23.48)], 0.24)
 )
 
-PHASES = [
-    ("oc-1931-1932", "1931-09-18", "1932-02-04", NE_EARLY,
+SHANGHAI_1937 = blob(121.47, 31.23, 0.5, 0.4)
+NANCHANG_ZONE = corridor([(116.0, 29.7), (115.89, 28.68)], 0.24) + blob(115.89, 28.68, 0.32, 0.26)
+NINGBO_ZONE = corridor([(120.15, 30.27), (121.55, 29.87)], 0.24) + blob(121.55, 29.87, 0.32, 0.26)
+FUZHOU_ZONE = blob(119.3, 26.08, 0.34, 0.28)
+YICHANG_ZONE = corridor([(114.3, 30.6), (112.9, 30.55), (112.24, 30.33), (111.3, 30.7)], 0.26)
+
+# 每个分区分期独立成面：东北只在三个阶段出现一次，华北/华东/华中/华南各按实际沦陷时间显隐，
+# 避免在后续每期重复拷贝东北省界几何导致文件膨胀，也让各城市沦陷日期更准确。
+FEATURES = [
+    ("oc-ne-early", "1931-09-18", "1932-02-04", NE_EARLY,
      "日军占领区（1931.9—1932.2.4，辽宁、吉林与齐克沿线）", "Japanese-occupied areas (Sep 1931–4 Feb 1932)", (124.0, 43.2), 0),
-    ("oc-1932-1933", "1932-02-05", "1933-03-03", NE_THREE,
+    ("oc-ne-three", "1932-02-05", "1933-03-03", NE_THREE,
      "日军占领区（1932.2.5—1933.3.3，辽宁、吉林、黑龙江）", "Japanese-occupied areas (5 Feb 1932–3 Mar 1933, Liaoning, Jilin, Heilongjiang)", (125.5, 46.2), 1),
-    ("oc-1933-1937", "1933-03-04", "1937-07-28", NE_FOUR,
-     "日军占领区（1933.3.4—1937.7.28，东北四省）", "Japanese-occupied areas (4 Mar 1933–28 Jul 1937, Northeast four provinces)", (123.5, 46.0), 2),
-    ("oc-1937-12", "1937-07-29", "1937-12-31", NE_FOUR + NORTH_1937 + EAST_CORE,
-     "日军占领区（1937.7.29—12，平津、华北铁路线与淞沪宁杭）", "Japanese-occupied areas (29 Jul–Dec 1937)", (117.2, 38.8), 3),
-    ("oc-1938", "1938-01-01", "1938-12-31", NE_FOUR + NORTH_1938 + EAST_1938 + CENTRAL_1938 + GUANGZHOU_1938 + XIAMEN,
-     "日军占领区（1938，华北铁路线、华东、武汉与广州）", "Japanese-occupied areas (1938)", (117.2, 38.8), 4),
-    ("oc-1939-1941", "1939-01-01", "1941-12-07", NE_FOUR + NORTH_1938 + EAST_1939 + CENTRAL_1940 + GUANGZHOU_1938 + SHANTOU + XIAMEN + HAINAN_NORTH + HAINAN_SOUTH,
-     "日军占领区（1939—1941.12.7，华北、华中、华南、海南与南昌）", "Japanese-occupied areas (1939–7 Dec 1941)", (117.2, 38.8), 5),
-    ("oc-guannan-1939", "1939-11-24", "1940-10-30", GUINAN,
-     "日军占领区（桂南，1939.11—1940.10）", "Japanese-occupied areas in southern Guangxi (Nov 1939–Oct 1940)", (108.3, 22.7), 6),
-    ("oc-1941-1944", "1941-12-08", "1944-04-16", NE_FOUR + NORTH_1938 + EAST_1939 + CENTRAL_1940 + GUANGZHOU_1938 + SHANTOU + XIAMEN + HONGKONG + HAINAN_NORTH + HAINAN_SOUTH,
-     "日军占领区（1941.12.8—1944.4.16，含香港）", "Japanese-occupied areas (8 Dec 1941–16 Apr 1944, including Hong Kong)", (117.2, 38.8), 7),
-    ("oc-1944-henan", "1944-04-17", "1944-08-07", NE_FOUR + NORTH_1938 + EAST_1939 + CENTRAL_1940 + GUANGZHOU_1938 + SHANTOU + XIAMEN + HONGKONG + HAINAN_NORTH + HAINAN_SOUTH + HENAN_1944,
-     "日军占领区（1944.4.17—8.7，加豫中）", "Japanese-occupied areas (17 Apr–7 Aug 1944, adding central Henan)", (117.2, 38.8), 8),
-    ("oc-1944-hunan", "1944-08-08", "1944-11-09", NE_FOUR + NORTH_1938 + EAST_1939 + CENTRAL_1940 + GUANGZHOU_1938 + SHANTOU + XIAMEN + HONGKONG + HAINAN_NORTH + HAINAN_SOUTH + HENAN_1944 + HUNAN_1944,
-     "日军占领区（1944.8.8—11.9，加湘南）", "Japanese-occupied areas (8 Aug–9 Nov 1944, adding southern Hunan)", (117.2, 38.8), 9),
-    ("oc-1944-1945", "1944-11-10", "1945-05-01", NE_FOUR + NORTH_1938 + EAST_1939 + CENTRAL_1940 + GUANGZHOU_1938 + SHANTOU + XIAMEN + HONGKONG + HAINAN_NORTH + HAINAN_SOUTH + HENAN_1944 + HUNAN_1944 + GUILIU_1944,
-     "日军占领区（1944.11.10—1945.5.1，加桂柳与黔南）", "Japanese-occupied areas (10 Nov 1944–1 May 1945, adding Guangxi and southern Guizhou)", (117.2, 38.8), 10),
-    ("oc-1945", "1945-05-02", "1945-08-15", NE_FOUR + NORTH_1938 + EAST_1939 + CENTRAL_1940 + GUANGZHOU_1938 + SHANTOU + XIAMEN + HONGKONG + HAINAN_NORTH + HAINAN_SOUTH + HENAN_1944 + HUNAN_1944,
-     "日军占领区（1945.5.2—8.15，残余占领区）", "Japanese-occupied areas (2 May–15 Aug 1945)", (117.2, 38.8), 11),
+    ("oc-ne-four", "1933-03-04", "1945-08-15", NE_FOUR,
+     "日军占领区（1933.3.4—1945.8.15，东北四省）", "Japanese-occupied areas (4 Mar 1933–15 Aug 1945, Northeast four provinces)", (123.5, 46.0), 2),
+    ("oc-north-1937", "1937-07-29", "1937-12-31", NORTH_1937,
+     "日军占领区（1937.7.29—12，平津、华北铁路线与正太、同蒲北段）", "Japanese-occupied areas (29 Jul–Dec 1937, Beiping–Tianjin and North China railways)", (117.2, 38.8), 3),
+    ("oc-shanghai", "1937-11-12", "1937-12-12", SHANGHAI_1937,
+     "日军占领区（上海，1937.11.12—12.12）", "Japanese-occupied Shanghai (12 Nov–12 Dec 1937)", (121.47, 31.23), 4),
+    ("oc-north-1938", "1938-01-01", "1945-08-15", NORTH_1938,
+     "日军占领区（华北铁路线，1938—1945）", "Japanese-occupied North China railway corridors (1938–1945)", (117.2, 38.8), 5),
+    ("oc-east-1937", "1937-12-13", "1945-08-15", EAST_CORE,
+     "日军占领区（淞沪宁杭与皖南，1937.12.13 起）", "Japanese-occupied Shanghai–Nanjing–Hangzhou and southern Anhui (from 13 Dec 1937)", (120.2, 31.5), 6),
+    ("oc-east-1938", "1938-06-12", "1945-08-15", EAST_WAN,
+     "日军占领区（皖中合肥、安庆，1938.6 起）", "Japanese-occupied central Anhui: Hefei and Anqing (from Jun 1938)", (117.2, 31.4), 7),
+    ("oc-xiamen", "1938-05-10", "1945-08-15", XIAMEN,
+     "日军占领区（厦门、金门，1938.5.10 起）", "Japanese-occupied Xiamen and Kinmen (from 10 May 1938)", (118.1, 24.48), 8),
+    ("oc-guangzhou", "1938-10-21", "1945-08-15", GUANGZHOU_1938,
+     "日军占领区（广州及周边，1938.10.21 起）", "Japanese-occupied Guangzhou and surroundings (from 21 Oct 1938)", (113.4, 23.15), 9),
+    ("oc-central-1938", "1938-10-25", "1945-08-15", CENTRAL_1938,
+     "日军占领区（武汉及平汉南端、岳阳、武九线，1938.10.25 起）", "Japanese-occupied Wuhan and nearby rail corridors (from 25 Oct 1938)", (114.3, 30.6), 10),
+    ("oc-hainan", "1939-02-10", "1945-08-15", HAINAN_NORTH + HAINAN_SOUTH,
+     "日军占领区（海南沿海，1939.2.10 起）", "Japanese-occupied coastal Hainan (from 10 Feb 1939)", (110.0, 19.4), 11),
+    ("oc-nanchang", "1939-03-27", "1945-08-15", NANCHANG_ZONE,
+     "日军占领区（南昌与南浔线，1939.3.27 起）", "Japanese-occupied Nanchang and the Nanchang–Jiujiang line (from 27 Mar 1939)", (115.89, 28.68), 12),
+    ("oc-shantou", "1939-06-21", "1945-08-15", SHANTOU,
+     "日军占领区（汕头、潮州，1939.6.21 起）", "Japanese-occupied Shantou and Chaozhou (from 21 Jun 1939)", (116.68, 23.35), 13),
+    ("oc-guannan", "1939-11-24", "1940-10-30", GUINAN,
+     "日军占领区（桂南，1939.11.24—1940.10.30）", "Japanese-occupied southern Guangxi (24 Nov 1939–30 Oct 1940)", (108.3, 22.7), 14),
+    ("oc-ningbo", "1940-04-19", "1945-08-15", NINGBO_ZONE,
+     "日军占领区（宁波与杭甬线，1940.4.19 起）", "Japanese-occupied Ningbo and the Hangzhou–Ningbo line (from 19 Apr 1940)", (121.55, 29.87), 15),
+    ("oc-yichang", "1940-06-12", "1945-08-15", YICHANG_ZONE,
+     "日军占领区（宜昌—荆州汉宜线，1940.6.12 起）", "Japanese-occupied Yichang–Jingzhou corridor (from 12 Jun 1940)", (111.3, 30.7), 16),
+    ("oc-fuzhou", "1941-04-21", "1945-08-15", FUZHOU_ZONE,
+     "日军占领区（福州，1941.4.21 起）", "Japanese-occupied Fuzhou (from 21 Apr 1941)", (119.3, 26.08), 17),
+    ("oc-hongkong", "1941-12-25", "1945-08-15", HONGKONG,
+     "日军占领区（香港，1941.12.25 起）", "Japanese-occupied Hong Kong (from 25 Dec 1941)", (114.17, 22.32), 18),
+    ("oc-henan", "1944-04-17", "1945-08-15", HENAN_1944,
+     "日军占领区（豫中，1944.4.17 起）", "Japanese-occupied central Henan (from 17 Apr 1944)", (113.6, 34.6), 19),
+    ("oc-hunan", "1944-08-08", "1945-08-15", HUNAN_1944,
+     "日军占领区（湘南，1944.8.8 起）", "Japanese-occupied southern Hunan (from 8 Aug 1944)", (112.7, 27.3), 20),
+    ("oc-guiliu", "1944-11-10", "1945-05-01", GUILIU_1944,
+     "日军占领区（桂柳与黔南，1944.11.10—1945.5.1）", "Japanese-occupied Guangxi and southern Guizhou (10 Nov 1944–1 May 1945)", (109.5, 24.8), 21),
 ]
 
 
@@ -237,7 +265,7 @@ def make_geometry(parts: list) -> dict:
 
 
 features = []
-for fid, start, end, parts, name_zh, name_en, label_point, order in PHASES:
+for fid, start, end, parts, name_zh, name_en, label_point, order in FEATURES:
     features.append({
         "type": "Feature",
         "geometry": make_geometry(parts),
