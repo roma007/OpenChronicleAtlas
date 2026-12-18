@@ -1,3 +1,14 @@
+## 2026-12-18 · 修复语音讲解故事路径缺少专题前缀导致加载到 HTML
+
+### Fixed
+- `manifest.story` 为专题内相对路径（`stories/xxx.json`），Web / 桌面端 `StoryPanel` 与移动端 `StorySheet` 直接请求时落到 `/data/atlases/stories/xxx.json`，被 SPA 回退为 `index.html`，导致 `Unexpected token '<' ... is not valid JSON`。
+- 新增共享辅助 `atlasStoryPath(atlasId, manifest)`：统一把 `manifest.story` 解析为相对 `data/atlases` 根目录的路径（同时兼容已带专题前缀的写法）；Web / 桌面端与移动端均改用该辅助加载故事。
+- 补单元测试覆盖 `manifest.story` 的解析。
+
+### Verification
+- 线上验证：`/data/atlases/anti-japanese-war/stories/anti-japanese-war.json` 返回 200 `application/json`；错误路径 `/data/atlases/stories/anti-japanese-war.json` 为 404 HTML。
+- `typecheck`、`lint`、`test`（shared 198 / atlas-api 15 / web 11）、Web 与桌面端构建通过；版本自动升 `1.0.367`。
+
 ## 2026-12-18 · 语音入口面向全部专题通用，无语音专题给出友好提示
 
 ### Changed

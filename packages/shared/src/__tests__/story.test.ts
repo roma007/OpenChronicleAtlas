@@ -6,6 +6,7 @@ import {
   formatStoryClock,
   isStorySegmentFree,
   isStorySegmentUnlocked,
+  atlasStoryPath,
   storyAccess,
   storyCameraCues,
   storyFileSchema,
@@ -57,6 +58,17 @@ describe('story helpers', () => {
   it('由音频路径推导时间戳路径', () => {
     expect(storyTimingPath({ audio: 'audio/s1.m4a' })).toBe('audio/s1.timing.json');
     expect(storyTimingPath({ audio: 'audio/s1.mp3' })).toBe('audio/s1.timing.json');
+  });
+
+  it('把 manifest.story 解析为相对专题根目录的路径', () => {
+    expect(atlasStoryPath('anti-japanese-war', { story: 'stories/anti-japanese-war.json' })).toBe(
+      'anti-japanese-war/stories/anti-japanese-war.json',
+    );
+    expect(atlasStoryPath('long-march', { story: '/long-march/stories/long-march.json' })).toBe(
+      'long-march/stories/long-march.json',
+    );
+    expect(atlasStoryPath('long-march', {})).toBeNull();
+    expect(atlasStoryPath('long-march', null)).toBeNull();
   });
 
   it('读取 passthrough 的镜头 cue', () => {

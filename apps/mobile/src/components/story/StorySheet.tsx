@@ -1,5 +1,6 @@
 import {
   activeStoryPartIndex,
+  atlasStoryPath,
   buildStorySubtitleParts,
   flattenStory,
   isMediaTokenExpired,
@@ -182,6 +183,7 @@ export function StorySheet({
   const [paywallOpen, setPaywallOpen] = useState(false);
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
+  const storyPath = atlasStoryPath(atlasId, dataset?.manifest);
   const versionQuery = dataVersion ? `?v=${encodeURIComponent(dataVersion)}` : '';
 
   const flat = useMemo<FlatStorySegment[]>(
@@ -316,7 +318,6 @@ export function StorySheet({
   // 加载故事文件
   useEffect(() => {
     let cancelled = false;
-    const storyPath = dataset?.manifest.story;
     if (!storyPath) {
       setStory(null);
       setError(null);
@@ -342,7 +343,7 @@ export function StorySheet({
     return () => {
       cancelled = true;
     };
-  }, [atlasId, dataset?.manifest.story, versionQuery]);
+  }, [atlasId, storyPath, versionQuery]);
 
   // 故事加载后一次性取回全部时间戳：校准全片时长，也避免切段时字幕空窗。
   useEffect(() => {
@@ -749,7 +750,7 @@ export function StorySheet({
     : event;
   const caption = current ? resolveLocalized(current.segment.text, locale) : '';
 
-  if (!dataset?.manifest.story) {
+  if (!storyPath) {
     return (
       <StoryShell tabs={tabs}>
         <View style={styles.unavailable}>

@@ -1,5 +1,6 @@
 import {
   activeStoryPartIndex,
+  atlasStoryPath,
   buildStorySubtitleParts,
   flattenStory,
   isMediaTokenExpired,
@@ -110,6 +111,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
   timingsRef.current = timingCache;
 
   const atlasId = dataset?.manifest.id ?? 'long-march';
+  const storyPath = atlasStoryPath(atlasId, dataset?.manifest);
   const versionQuery = dataVersion ? `?v=${encodeURIComponent(dataVersion)}` : '';
 
   // 讲解放音失败时给出可区分的提示：断网 / 服务端 5xx / 其他
@@ -144,7 +146,6 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
 
   useEffect(() => {
     let cancelled = false;
-    const storyPath = dataset?.manifest.story;
     if (!storyPath) {
       setStory(null);
       setError(null);
@@ -170,7 +171,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
     return () => {
       cancelled = true;
     };
-  }, [atlasId, dataset?.manifest.story, versionQuery]);
+  }, [atlasId, storyPath, versionQuery]);
 
   const flat = useMemo<FlatStorySegment[]>(
     () => (story ? flattenStory(story) : []),
@@ -777,7 +778,7 @@ export function StoryPanel({ onClose, tabs }: { onClose: () => void; tabs?: Reac
       ? subtitleParts[subtitle.index]
       : subtitleParts[firstPartIndex];
 
-  if (!dataset?.manifest.story) {
+  if (!storyPath) {
     return (
       <StoryShell tabs={tabs}>
         <div className="flex flex-1 flex-wrap items-center justify-between gap-3 py-1">
