@@ -1,3 +1,12 @@
+## 2026-12-18 · 修正 c0s1 旁白断词误读（东北大部分地区落入日军之手）
+
+### Fixed
+- `c0s1` 第 4 句「东北大部落入日军之手」被 TTS 断词读成「东北大部落 / 入」，改写为「东北大部分地区落入日军之手」并同批用 Edge TTS `zh-CN-YunjianNeural`（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96k）重录。
+- 重建 `c0s1-yunjian.timing.json` 与 story JSON 镜头 cues；第 0 章配乐按新时长重新生成；`dataVersion` `2026-12-18-c9790dc6eb26`；全片 72 段 306 句 9684 字。
+
+### Verification
+- `validate:data`、`check:story --atlas anti-japanese-war --strict`（J1–J4 全 0）通过；纯数据提交，版本保持 `1.0.367`。
+
 ## 2026-12-18 · 修复语音讲解故事路径缺少专题前缀导致加载到 HTML
 
 ### Fixed
