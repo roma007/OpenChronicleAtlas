@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-21",
+  "generatedAt": "2026-12-18",
   "events": {
     "mukden-incident-1931-09": [
       "liaoning",
@@ -4998,6 +4998,36 @@
     "nagasaki-1945-08": [
       "overseas",
       "place-overseas-u957fu5d0e"
+    ],
+    "nanyuan-battle-1937-07": [
+      "beiping",
+      "place-beiping-u5317u5e73"
+    ],
+    "dushan-recovered-1944-12": [
+      "guizhou",
+      "county-guizhou-u72ecu5c71u53bf"
+    ],
+    "soviet-offensive-east-1945-08": [
+      "jilin",
+      "county-jilin-u4e1cu5b81u53bf",
+      "place-jilin-u7ee5u82acu6cb3"
+    ],
+    "soviet-offensive-north-1945-08": [
+      "heilongjiang"
+    ],
+    "soviet-offensive-west-1945-08": [
+      "heilongjiang",
+      "county-heilongjiang-u80eau6ee8u53bf",
+      "place-heilongjiang-u6ee1u6d32u91cc"
+    ],
+    "jiefang-zhangjiakou-1945-08": [
+      "chahar",
+      "county-chahar-u4e07u5168u53bf",
+      "place-chahar-u5f20u5bb6u53e3"
+    ],
+    "jiefang-huaiyin-1945-09": [
+      "jiangsu",
+      "county-jiangsu-u6deeu9634u53bf"
     ]
   },
   "routes": {
@@ -10862,6 +10892,282 @@
       ],
       "endpointRegionIds": [
         "guangdong"
+      ]
+    },
+    "northeast-anti-japanese:1": {
+      "regionIds": [
+        "jilin"
+      ],
+      "endpointRegionIds": [
+        "jilin"
+      ]
+    },
+    "northeast-anti-japanese:2": {
+      "regionIds": [
+        "jilin",
+        "heilongjiang"
+      ],
+      "endpointRegionIds": [
+        "jilin",
+        "heilongjiang"
+      ]
+    },
+    "northeast-anti-japanese:3": {
+      "regionIds": [
+        "jilin"
+      ],
+      "endpointRegionIds": [
+        "jilin"
+      ]
+    },
+    "northeast-anti-japanese:4": {
+      "regionIds": [
+        "jilin"
+      ],
+      "endpointRegionIds": [
+        "jilin"
+      ]
+    },
+    "northeast-anti-japanese:5": {
+      "regionIds": [
+        "jilin"
+      ],
+      "endpointRegionIds": [
+        "jilin"
+      ]
+    },
+    "northeast-anti-japanese:6": {
+      "regionIds": [
+        "heilongjiang"
+      ],
+      "endpointRegionIds": [
+        "heilongjiang"
+      ]
+    },
+    "northeast-anti-japanese:7": {
+      "regionIds": [
+        "jilin",
+        "overseas"
+      ],
+      "endpointRegionIds": [
+        "jilin",
+        "overseas"
+      ]
+    },
+    "northeast-anti-japanese:8": {
+      "regionIds": [
+        "overseas",
+        "jilin"
+      ],
+      "endpointRegionIds": [
+        "overseas",
+        "jilin"
+      ]
+    },
+    "japanese-invasion:507": {
+      "regionIds": [
+        "chahar"
+      ],
+      "endpointRegionIds": [
+        "chahar"
+      ]
+    },
+    "japanese-invasion:508": {
+      "regionIds": [
+        "beiping"
+      ],
+      "endpointRegionIds": [
+        "beiping"
+      ]
+    },
+    "japanese-invasion:509": {
+      "regionIds": [
+        "hebei"
+      ],
+      "endpointRegionIds": [
+        "hebei"
+      ]
+    },
+    "japanese-invasion:510": {
+      "regionIds": [
+        "hebei"
+      ],
+      "endpointRegionIds": [
+        "hebei"
+      ]
+    },
+    "japanese-invasion:511": {
+      "regionIds": [
+        "hebei"
+      ],
+      "endpointRegionIds": [
+        "hebei"
+      ]
+    },
+    "japanese-invasion:512": {
+      "regionIds": [
+        "shanxi"
+      ],
+      "endpointRegionIds": [
+        "shanxi"
+      ]
+    },
+    "japanese-invasion:513": {
+      "regionIds": [
+        "shanxi"
+      ],
+      "endpointRegionIds": [
+        "shanxi"
+      ]
+    },
+    "japanese-invasion:514": {
+      "regionIds": [
+        "jiangsu"
+      ],
+      "endpointRegionIds": [
+        "jiangsu"
+      ]
+    },
+    "eighth-route-army:29": {
+      "regionIds": [
+        "hebei",
+        "chahar"
+      ],
+      "endpointRegionIds": [
+        "hebei",
+        "chahar"
+      ]
+    },
+    "new-fourth-army:4": {
+      "regionIds": [
+        "jiangsu"
+      ],
+      "endpointRegionIds": [
+        "jiangsu"
+      ]
+    },
+    "new-fourth-army:5": {
+      "regionIds": [
+        "jiangsu"
+      ],
+      "endpointRegionIds": [
+        "jiangsu"
+      ]
+    },
+    "new-fourth-army:6": {
+      "regionIds": [
+        "jiangsu"
+      ],
+      "endpointRegionIds": [
+        "jiangsu"
+      ]
+    },
+    "kmt-group-armies:68": {
+      "regionIds": [
+        "jiangsu"
+      ],
+      "endpointRegionIds": [
+        "jiangsu"
+      ]
+    },
+    "kmt-group-armies:69": {
+      "regionIds": [
+        "anhui"
+      ],
+      "endpointRegionIds": [
+        "anhui"
+      ]
+    },
+    "kmt-forces:70": {
+      "regionIds": [
+        "beiping"
+      ],
+      "endpointRegionIds": [
+        "beiping"
+      ]
+    },
+    "kmt-forces:71": {
+      "regionIds": [
+        "anhui"
+      ],
+      "endpointRegionIds": [
+        "anhui"
+      ]
+    },
+    "kmt-forces:72": {
+      "regionIds": [
+        "guizhou"
+      ],
+      "endpointRegionIds": [
+        "guizhou"
+      ]
+    },
+    "allied-forces:7": {
+      "regionIds": [
+        "jilin",
+        "heilongjiang"
+      ],
+      "endpointRegionIds": [
+        "jilin",
+        "heilongjiang"
+      ]
+    },
+    "allied-forces:8": {
+      "regionIds": [
+        "heilongjiang"
+      ],
+      "endpointRegionIds": [
+        "heilongjiang"
+      ]
+    },
+    "allied-forces:9": {
+      "regionIds": [
+        "heilongjiang",
+        "jilin"
+      ],
+      "endpointRegionIds": [
+        "heilongjiang",
+        "jilin"
+      ]
+    },
+    "japanese-invasion:515": {
+      "regionIds": [
+        "shanxi"
+      ],
+      "endpointRegionIds": [
+        "shanxi"
+      ]
+    },
+    "japanese-invasion:516": {
+      "regionIds": [
+        "shanxi"
+      ],
+      "endpointRegionIds": [
+        "shanxi"
+      ]
+    },
+    "japanese-invasion:517": {
+      "regionIds": [
+        "jilin"
+      ],
+      "endpointRegionIds": [
+        "jilin"
+      ]
+    },
+    "japanese-invasion:518": {
+      "regionIds": [
+        "jilin"
+      ],
+      "endpointRegionIds": [
+        "jilin"
+      ]
+    },
+    "japanese-invasion:519": {
+      "regionIds": [
+        "heilongjiang"
+      ],
+      "endpointRegionIds": [
+        "heilongjiang"
       ]
     }
   }

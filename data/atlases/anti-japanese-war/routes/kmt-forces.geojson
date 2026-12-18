@@ -2588,6 +2588,124 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.33,
+            39.83
+          ],
+          [
+            116.4,
+            39.8
+          ],
+          [
+            116.48,
+            39.76
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1937-07-28",
+        "endDate": "1937-07-29",
+        "order": 70,
+        "segmentType": "defense",
+        "name": {
+          "zh": "南苑—大红门防线（第29军）",
+          "en": "Nanyuan–Dahongmen defense line (29th Army)"
+        },
+        "description": {
+          "zh": "1937 年 7 月 28 日第29军在南苑、大红门一线抗击日军总攻的示意阵地线。",
+          "en": "Schematic positions of the 29th Army resisting the Japanese general assault at Nanyuan and Dahongmen on 27–28 July 1937."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.32,
+            30.68
+          ],
+          [
+            118.42,
+            30.66
+          ],
+          [
+            118.5,
+            30.58
+          ],
+          [
+            118.44,
+            30.52
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1941-01-06",
+        "endDate": "1941-01-14",
+        "order": 71,
+        "segmentType": "defense",
+        "name": {
+          "zh": "茂林外围围攻线（第三战区）",
+          "en": "Third War Area encirclement line at Maolin"
+        },
+        "description": {
+          "zh": "1941 年 1 月皖南事变中，国民党军第三战区部队围攻泾县茂林地区新四军军部的示意线。",
+          "en": "Schematic line of Kuomintang Third War Area forces besieging the New Fourth Army headquarters at Maolin, Jing County, in January 1941."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5,
+            25.86
+          ],
+          [
+            107.54,
+            25.83
+          ],
+          [
+            107.6,
+            25.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1944-12-08",
+        "endDate": "1944-12-08",
+        "order": 72,
+        "segmentType": "defense",
+        "name": {
+          "zh": "独山光复追击阵地",
+          "en": "Chinese counterattack positions at Dushan"
+        },
+        "description": {
+          "zh": "1944 年 12 月 8 日中国军队收复贵州独山的追击与接收阵地示意线。",
+          "en": "Schematic Chinese pursuit and recovery positions at Dushan, Guizhou, on 8 December 1944."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

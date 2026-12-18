@@ -1116,6 +1116,48 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.19,
+            38.85
+          ],
+          [
+            114.5,
+            39.4
+          ],
+          [
+            114.7,
+            40.0
+          ],
+          [
+            114.88,
+            40.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "eighth-route-army",
+        "startDate": "1945-08-15",
+        "endDate": "1945-08-23",
+        "order": 29,
+        "segmentType": "advance",
+        "name": {
+          "zh": "阜平—张家口（晋察冀反攻）",
+          "en": "Fuping–Zhangjiakou (Jin-Cha-Ji counteroffensive)"
+        },
+        "description": {
+          "zh": "1945 年 8 月大反攻中，晋察冀军区部队自阜平一带向张家口方向推进，8 月 23 日收复张家口。路线为示意简化。",
+          "en": "In the August 1945 counteroffensive Jin-Cha-Ji Military District forces advanced from the Fuping area toward Zhangjiakou and recaptured it on 23 August. Route schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

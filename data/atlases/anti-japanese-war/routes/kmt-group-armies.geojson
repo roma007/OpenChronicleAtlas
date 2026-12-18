@@ -1944,6 +1944,90 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.34,
+            32.28
+          ],
+          [
+            120.28,
+            32.23
+          ],
+          [
+            120.3,
+            32.16
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-group-armies",
+        "startDate": "1940-10-04",
+        "endDate": "1940-10-06",
+        "order": 68,
+        "segmentType": "defense",
+        "name": {
+          "zh": "黄桥外围韩德勤部进攻阵地",
+          "en": "Han Deqin’s assault positions around Huangqiao"
+        },
+        "description": {
+          "zh": "1940 年 10 月黄桥战役中，国民党军韩德勤部进攻黄桥的阵地与出发线示意。",
+          "en": "Schematic assault positions of Kuomintang commander Han Deqin’s forces attacking Huangqiao during the October 1940 battle."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.3,
+            30.68
+          ],
+          [
+            118.4,
+            30.7
+          ],
+          [
+            118.5,
+            30.62
+          ],
+          [
+            118.48,
+            30.52
+          ],
+          [
+            118.36,
+            30.52
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-group-armies",
+        "startDate": "1941-01-06",
+        "endDate": "1941-01-14",
+        "order": 69,
+        "segmentType": "defense",
+        "name": {
+          "zh": "茂林包围线（第32集团军）",
+          "en": "Encircling line at Maolin (32nd Group Army)"
+        },
+        "description": {
+          "zh": "1941 年 1 月皖南事变中，国民党军第三战区第32集团军等部包围泾县茂林地区新四军军部的示意线。",
+          "en": "Schematic encirclement line of the Kuomintang 32nd Group Army and other Third War Area forces around the New Fourth Army headquarters at Maolin, Jing County, in January 1941."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

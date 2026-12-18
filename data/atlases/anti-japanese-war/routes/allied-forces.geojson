@@ -268,6 +268,144 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            131.15,
+            44.41
+          ],
+          [
+            130.2,
+            44.9
+          ],
+          [
+            129.6,
+            44.58
+          ],
+          [
+            128.2,
+            45.2
+          ],
+          [
+            126.53,
+            45.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "allied-forces",
+        "startDate": "1945-08-09",
+        "endDate": "1945-08-18",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "苏军东线：绥芬河—牡丹江—哈尔滨",
+          "en": "Soviet eastern axis: Suifenhe–Mudanjiang–Harbin"
+        },
+        "description": {
+          "zh": "1945 年 8 月 9 日苏军远东第1方面军自绥芬河、东宁方向突破日军边境筑垒，向牡丹江、哈尔滨推进。路线为示意简化。",
+          "en": "On 9 August 1945 the Soviet 1st Far Eastern Front broke through Japanese border fortifications from the Suifenhe–Dongning sector and advanced toward Mudanjiang and Harbin. Route schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.53,
+            50.25
+          ],
+          [
+            127.8,
+            49.2
+          ],
+          [
+            128.1,
+            48.0
+          ],
+          [
+            127.4,
+            46.8
+          ],
+          [
+            126.53,
+            45.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "allied-forces",
+        "startDate": "1945-08-09",
+        "endDate": "1945-08-18",
+        "order": 8,
+        "segmentType": "advance",
+        "name": {
+          "zh": "苏军北线：黑河—孙吴—哈尔滨",
+          "en": "Soviet northern axis: Heihe–Sunwu–Harbin"
+        },
+        "description": {
+          "zh": "1945 年 8 月 9 日苏军远东第2方面军自黑河、孙吴方向强渡黑龙江，向哈尔滨、齐齐哈尔推进。路线为示意简化。",
+          "en": "On 9 August 1945 the Soviet 2nd Far Eastern Front crossed the Amur from the Heihe–Sunwu sector and advanced toward Harbin and Qiqihar. Route schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.43,
+            49.6
+          ],
+          [
+            119.5,
+            48.3
+          ],
+          [
+            121.8,
+            46.8
+          ],
+          [
+            124.5,
+            45.2
+          ],
+          [
+            125.32,
+            43.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "allied-forces",
+        "startDate": "1945-08-09",
+        "endDate": "1945-08-18",
+        "order": 9,
+        "segmentType": "advance",
+        "name": {
+          "zh": "苏军西线：满洲里—大兴安岭—长春",
+          "en": "Soviet western axis: Manzhouli–Greater Khingan–Changchun"
+        },
+        "description": {
+          "zh": "1945 年 8 月 9 日苏军后贝加尔方面军自满洲里、阿尔山方向越过大兴安岭，向长春、沈阳推进。路线为示意简化。",
+          "en": "On 9 August 1945 the Soviet Transbaikal Front crossed the Greater Khingan from the Manzhouli–Arshan sector and advanced toward Changchun and Shenyang. Route schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

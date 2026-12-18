@@ -35,13 +35,15 @@
     "routes/kmt-group-armies.geojson",
     "routes/china-people.geojson",
     "routes/northeast-volunteers.geojson",
-    "routes/ccp.geojson"
+    "routes/ccp.geojson",
+    "routes/northeast-anti-japanese.geojson"
   ],
   "events": [
     "events/events.json"
   ],
   "territories": [
-    "territories/roc-provinces.geojson"
+    "territories/roc-provinces.geojson",
+    "territories/base-areas.geojson"
   ],
   "regions": "regions.json",
   "regionIndex": "region-index.json",
@@ -251,6 +253,310 @@
       "description": {
         "zh": "中国共产党在全国抗战中的政治主线：中共中央的宣言、决议、指示与重要会议（瓦窑堡会议、六届六中全会、六届七中全会、七大等），国共谈判与中共代表团往返（西安、杭州、庐山、重庆），南方局等派出机关，以及毛泽东《论持久战》《新民主主义论》与延安整风的文献。另收东北党组织沿革（《一·二六指示信》《八一宣言》、满洲省委撤销、东北党委员会）。本层只收党的政策、组织与政治行程，不收军队作战与人物牺牲；八路军、新四军、华南游击队、东北抗联的作战与建制属各自军事层。两套层分开，是为了不把党的文件写成军队的文件，也不把军队的仗写成党的会。",
         "en": "The CCP’s political main line in the nationwide war: Central Committee declarations, resolutions, directives and major meetings (Wayaobao, the Sixth Plenum, the Seventh Plenum of the Sixth Central Committee, the Seventh Congress), KMT–CCP negotiations and the travels of CCP delegations (Xi’an, Hangzhou, Lushan, Chongqing), organs such as the Southern Bureau, and texts from Mao Zedong’s “On Protracted War” and “On New Democracy” to the Yan’an rectification. It also keeps the organisational history in Manchuria (the January 1933 directive, the August 1935 declaration, the abolition of the Manchurian Provincial Committee and the Northeast Party Committee). The layer holds Party policy, organisation and political travel only, not military operations or the deaths of commanders, which belong to the Eighth Route Army, New Fourth Army, South China guerrilla and Northeast United Army layers. The layers are kept separate so that Party documents are not filed as army documents, and army battles are not filed as Party meetings."
+      }
+    },
+    {
+      "id": "base-shaan-gan-ning",
+      "name": {
+        "zh": "陕甘宁边区（根据地范围）",
+        "en": "Shaanxi–Gansu–Ningxia Border Region (base-area extent)"
+      },
+      "color": "#C97C1E",
+      "order": 30,
+      "description": {
+        "zh": "陕甘宁边区 1935—1945 年的示意覆盖层，只用于地图根据地范围，不参与事件与路线归属；边界据史料所载县份手绘，非实际控制线。",
+        "en": "陕甘宁边区 1935—1945 年的示意覆盖层，只用于地图根据地范围，不参与事件与路线归属；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-jin-cha-ji",
+      "name": {
+        "zh": "晋察冀抗日根据地（根据地范围）",
+        "en": "Jin–Cha–Ji Base Area (base-area extent)"
+      },
+      "color": "#B45309",
+      "order": 31,
+      "description": {
+        "zh": "晋察冀抗日根据地 1937—1945 年的示意覆盖层，含北岳、冀中、冀东；边界据史料所载县份手绘，非实际控制线。",
+        "en": "晋察冀抗日根据地 1937—1945 年的示意覆盖层，含北岳、冀中、冀东；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-jin-sui",
+      "name": {
+        "zh": "晋绥抗日根据地（根据地范围）",
+        "en": "Jin–Sui Base Area (base-area extent)"
+      },
+      "color": "#C2410C",
+      "order": 32,
+      "description": {
+        "zh": "晋绥抗日根据地 1937—1945 年的示意覆盖层，含晋西北与大青山；边界据史料所载县份手绘，非实际控制线。",
+        "en": "晋绥抗日根据地 1937—1945 年的示意覆盖层，含晋西北与大青山；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-jin-ji-yu",
+      "name": {
+        "zh": "晋冀鲁豫抗日根据地（根据地范围）",
+        "en": "Jin–Ji–Lu–Yu Base Area (base-area extent)"
+      },
+      "color": "#CC6E2E",
+      "order": 33,
+      "description": {
+        "zh": "晋冀鲁豫抗日根据地（太行、太岳、冀南）1937—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "晋冀鲁豫抗日根据地（太行、太岳、冀南）1937—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-shan-dong",
+      "name": {
+        "zh": "山东抗日根据地（根据地范围）",
+        "en": "Shandong Base Area (base-area extent)"
+      },
+      "color": "#9A3412",
+      "order": 34,
+      "description": {
+        "zh": "山东抗日根据地（沂蒙、胶东等）1938—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "山东抗日根据地（沂蒙、胶东等）1938—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-su-nan",
+      "name": {
+        "zh": "苏南抗日根据地（根据地范围）",
+        "en": "Southern Jiangsu Base Area (base-area extent)"
+      },
+      "color": "#A16207",
+      "order": 35,
+      "description": {
+        "zh": "苏南抗日根据地（茅山）1938—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "苏南抗日根据地（茅山）1938—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-wan-nan",
+      "name": {
+        "zh": "皖南抗日根据地（根据地范围）",
+        "en": "Southern Anhui Base Area (base-area extent)"
+      },
+      "color": "#854D0E",
+      "order": 36,
+      "description": {
+        "zh": "皖南抗日根据地（云岭—茂林）1938—1941 年 1 月的示意覆盖层；皖南事变后新四军主力北移，面层随之结束。",
+        "en": "皖南抗日根据地（云岭—茂林）1938—1941 年 1 月的示意覆盖层；皖南事变后新四军主力北移，面层随之结束。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-su-zhong",
+      "name": {
+        "zh": "苏中抗日根据地（根据地范围）",
+        "en": "Central Jiangsu Base Area (base-area extent)"
+      },
+      "color": "#B7791F",
+      "order": 37,
+      "description": {
+        "zh": "苏中抗日根据地 1940—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "苏中抗日根据地 1940—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-su-bei",
+      "name": {
+        "zh": "苏北抗日根据地（根据地范围）",
+        "en": "Northern Jiangsu Base Area (base-area extent)"
+      },
+      "color": "#CA8A04",
+      "order": 38,
+      "description": {
+        "zh": "苏北抗日根据地（盐阜）1941—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "苏北抗日根据地（盐阜）1941—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-huai-nan",
+      "name": {
+        "zh": "淮南抗日根据地（根据地范围）",
+        "en": "Huainan Base Area (base-area extent)"
+      },
+      "color": "#A16207",
+      "order": 39,
+      "description": {
+        "zh": "淮南抗日根据地（皖东）1939—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "淮南抗日根据地（皖东）1939—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-e-yu-bian",
+      "name": {
+        "zh": "鄂豫边抗日根据地（根据地范围）",
+        "en": "Hubei–Henan Border Base Area (base-area extent)"
+      },
+      "color": "#92400E",
+      "order": 40,
+      "description": {
+        "zh": "鄂豫边抗日根据地（新四军第五师活动区）1939—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "鄂豫边抗日根据地（新四军第五师活动区）1939—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-zhe-dong",
+      "name": {
+        "zh": "浙东抗日根据地（根据地范围）",
+        "en": "Eastern Zhejiang Base Area (base-area extent)"
+      },
+      "color": "#7C2D12",
+      "order": 41,
+      "description": {
+        "zh": "浙东抗日根据地（四明山）1941—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "浙东抗日根据地（四明山）1941—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-dong-jiang",
+      "name": {
+        "zh": "东江抗日根据地（根据地范围）",
+        "en": "Dongjiang Base Area (base-area extent)"
+      },
+      "color": "#0F766E",
+      "order": 42,
+      "description": {
+        "zh": "东江抗日根据地（宝安—惠阳—东莞—海陆丰）1940—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "东江抗日根据地（宝安—惠阳—东莞—海陆丰）1940—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-qiong-ya",
+      "name": {
+        "zh": "琼崖抗日根据地（根据地范围）",
+        "en": "Qiongya Base Area (base-area extent)"
+      },
+      "color": "#15803D",
+      "order": 43,
+      "description": {
+        "zh": "琼崖抗日根据地（琼山—文昌—澄迈—白沙—五指山）1938—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "琼崖抗日根据地（琼山—文昌—澄迈—白沙—五指山）1938—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-zhu-jiang",
+      "name": {
+        "zh": "珠江抗日根据地（根据地范围）",
+        "en": "Pearl River Base Area (base-area extent)"
+      },
+      "color": "#0D9488",
+      "order": 44,
+      "description": {
+        "zh": "珠江纵队五桂山抗日根据地 1941—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "珠江纵队五桂山抗日根据地 1941—1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-han-jiang",
+      "name": {
+        "zh": "韩江抗日根据地（根据地范围）",
+        "en": "Hanjiang Base Area (base-area extent)"
+      },
+      "color": "#059669",
+      "order": 45,
+      "description": {
+        "zh": "韩江纵队潮汕抗日游击区 1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "韩江纵队潮汕抗日游击区 1945 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-antl-south",
+      "name": {
+        "zh": "东北抗联南满游击区（根据地范围）",
+        "en": "United Army Southern Manchuria Guerrilla Area (base-area extent)"
+      },
+      "color": "#7F1D1D",
+      "order": 46,
+      "description": {
+        "zh": "东北抗联第一路军南满游击区（磐石—河里—濛江—抚松）1936—1940 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "东北抗联第一路军南满游击区（磐石—河里—濛江—抚松）1936—1940 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-antl-east",
+      "name": {
+        "zh": "东北抗联吉东游击区（根据地范围）",
+        "en": "United Army Eastern Manchuria Guerrilla Area (base-area extent)"
+      },
+      "color": "#991B1B",
+      "order": 47,
+      "description": {
+        "zh": "东北抗联第二路军吉东游击区（宁安—密山—虎林—饶河）1936—1942 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "东北抗联第二路军吉东游击区（宁安—密山—虎林—饶河）1936—1942 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
+      }
+    },
+    {
+      "id": "base-antl-north",
+      "name": {
+        "zh": "东北抗联北满游击区（根据地范围）",
+        "en": "United Army Northern Manchuria Guerrilla Area (base-area extent)"
+      },
+      "color": "#B91C1C",
+      "order": 48,
+      "description": {
+        "zh": "东北抗联第三路军北满游击区（汤原—萝北—德都—珠河）1936—1942 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。",
+        "en": "东北抗联第三路军北满游击区（汤原—萝北—德都—珠河）1936—1942 年的示意覆盖层；边界据史料所载县份手绘，非实际控制线。"
+      },
+      "extensions": {
+        "legend": false
       }
     }
   ],
