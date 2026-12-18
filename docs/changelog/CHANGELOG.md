@@ -1,3 +1,20 @@
+## 2026-12-18 · 三国语音讲解上线（14 章 / 56 段）
+
+### Added
+- 新增 `data/atlases/three-kingdoms/stories/three-kingdoms.json`：14 章 / 56 段 / 240 句 / 10228 字 / 约 41.4 分钟，覆盖 `events.json` 全部 106 条事件（190 曹操陈留起兵至 280 孙皓降晋、三国归晋）。
+- 分章源文件 `scripts/story-src/three-kingdoms-ch0-4.mjs`、`three-kingdoms-ch5-9.mjs`、`three-kingdoms-ch10-13.mjs`；生成器 `scripts/build-three-kingdoms-story.mjs`。
+- 56 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；`c0s1` 实测 −19.4 LUFS / −1.0 dBTP）；14 章原创配乐 `sg-00..13.m4a`（`score.py`，AAC 64kbps，141–221 秒，均覆盖旁白）。
+- 6 段免费试听（约 10.7%）：`c0s1`、`c3s3`、`c5s4`、`c7s4`、`c11s2`、`c13s4`；`manifest.story` 登记 `stories/three-kingdoms.json`，`updatedAt` 2026-12-18；沿用 `access: members` + `requiredFeature: voice`。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（7 个故事 / 415 段）；`pnpm check:story --atlas three-kingdoms --strict`：J1 未绑定 0 / 本段无命中 0（无地名叙述句 72）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；`check:land` 25 处已登记例外、0 处待处理；56 份 timing 与 story 文本逐字一致，14 章配乐均覆盖旁白。
+- 修复 `c7s1` 第 4 句事件锚点（`qishan-228`→`jieting-228`）消除段内日期倒退；为洛阳、襄阳、潼关、建业、合肥、汉中等地名引用补 `bind` 并调整分句镜头，少量过渡表述改为蜀中/京师/江东/蜀都/峡江等泛称；未新增或改写事件、路线和疆域数据。
+- `dataVersion` `2026-12-18-59a950de02a1`；纯数据/脚本/文档提交，版本保持 `1.0.367`。
+
+### Docs
+- `docs/research/2026-12-18-三国语音讲解核对与审听.md`；更新 `ATTRIBUTION.md`、分期计划执行状态、对话记录。
+
 ## 2026-12-18 · 郑和下西洋语音讲解上线（7 章 / 35 段）
 
 ### Added
