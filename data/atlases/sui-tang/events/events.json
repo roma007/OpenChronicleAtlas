@@ -322,7 +322,8 @@
       }
     },
     "entityIds": [
-      "tang"
+      "tang",
+      "xia"
     ],
     "category": "战役",
     "summary": {
@@ -2193,6 +2194,703 @@
     "importance": 2,
     "extensions": {
       "datePrecision": "year"
+    }
+  },
+  {
+    "id": "kaihuang-581",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "开皇之治",
+      "en": "The Kaihuang Prosperity"
+    },
+    "date": "0581-02-01",
+    "location": {
+      "lng": 108.95,
+      "lat": 34.27,
+      "place": {
+        "zh": "陕西长安",
+        "en": "Chang’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "sui"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "隋文帝杨坚在位期间整顿制度、轻徭薄赋，史称开皇之治。",
+      "en": "Emperor Wen of Sui reformed institutions, lightened taxes and corvée, and brought about the Kaihuang Prosperity."
+    },
+    "description": {
+      "zh": "581 年杨坚建隋后，废郡存州、精简机构，推行大索貌阅与输籍定样整顿户籍，继续均田与轻徭薄赋，并改革府兵制。开皇年间户口大增、仓储充实，史称开皇之治。其起讫与举措细节为通行概述，待页码级核对。",
+      "en": "After founding the Sui in 581, Yang Jian abolished commanderies in favour of prefectures, streamlined government, carried out the Daxuomaoyue and Shujidinyang household registration campaigns, continued the equal-field system with lighter taxes and corvée, and reformed the fubing militia. Households and granaries expanded markedly in the Kaihuang era, known as the Kaihuang Prosperity. The periodization and details follow conventional summaries and await page-level verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《隋书·高祖纪》",
+        "author": "魏徵等",
+        "year": 636,
+        "note": "开皇建元与整顿吏治"
+      },
+      {
+        "title": "《隋书·食货志》",
+        "author": "魏徵等",
+        "year": 636,
+        "note": "大索貌阅、输籍定样与仓储"
+      },
+      {
+        "title": "《通典·食货典》",
+        "author": "杜佑",
+        "year": 801,
+        "note": "隋代户口与赋役制度"
+      },
+      {
+        "title": "《资治通鉴》卷一百七十五至一百七十六",
+        "author": "司马光",
+        "year": 1084,
+        "note": "开皇年间系年"
+      }
+    ],
+    "relatedIds": [
+      "sui-founded-581",
+      "sui-unify-589"
+    ],
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "yongji-canal-608",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "隋炀帝开永济渠",
+      "en": "Emperor Yang opens the Yongji Canal"
+    },
+    "date": "0608-01-01",
+    "location": {
+      "lng": 116.4,
+      "lat": 39.9,
+      "place": {
+        "zh": "河北涿郡（今北京）",
+        "en": "Zhuojun (modern Beijing), Hebei"
+      }
+    },
+    "entityIds": [
+      "sui"
+    ],
+    "category": "水利",
+    "summary": {
+      "zh": "隋炀帝发河北诸郡开永济渠，南通黄河、北达涿郡。",
+      "en": "Emperor Yang mobilised Hebei prefectures to open the Yongji Canal, linking the Yellow River with Zhuojun in the north."
+    },
+    "description": {
+      "zh": "大业四年（608）正月，炀帝为准备辽东之役，发河北诸郡男女百余万开永济渠，引沁水南达黄河，北通涿郡，全长二千余里。此渠与通济渠、邗沟、江南河相接，构成隋唐大运河北段。月份与里程据《隋书》《资治通鉴》，路线为示意。",
+      "en": "In the first month of the fourth year of Daye (608), preparing for the Liaodong campaign, Emperor Yang mobilised over a million men and women from Hebei prefectures to dig the Yongji Canal, leading the Qin River south to the Yellow River and north to Zhuojun, over 2,000 li. With the Tongji Canal, Hangou and Jiangnan Canal it formed the northern section of the Sui–Tang Grand Canal. Month and distances follow the Sui Shu and Zizhi Tongjian; the route is schematic."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《隋书·炀帝纪》",
+        "author": "魏徵等",
+        "year": 636,
+        "note": "大业四年正月发河北诸郡开永济渠"
+      },
+      {
+        "title": "《隋书·食货志》",
+        "author": "魏徵等",
+        "year": 636,
+        "note": "永济渠开凿与漕运"
+      },
+      {
+        "title": "《资治通鉴》卷一百八十一",
+        "author": "司马光",
+        "year": 1084,
+        "note": "大业四年永济渠"
+      }
+    ],
+    "relatedIds": [
+      "tongji-canal-605",
+      "liaodong-612"
+    ],
+    "importance": 2
+  },
+  {
+    "id": "wagang-uprising-611",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "瓦岗军起义",
+      "en": "The Wagang Uprising"
+    },
+    "date": "0611-01-01",
+    "location": {
+      "lng": 114.53,
+      "lat": 35.47,
+      "place": {
+        "zh": "河南瓦岗寨（今滑县）",
+        "en": "Wagang Stockade (modern Hua County), Henan"
+      }
+    },
+    "entityIds": [
+      "wagang"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "翟让在瓦岗寨聚众起事，瓦岗军成为隋末最强民变武装之一。",
+      "en": "Zhai Rang rose at Wagang Stockade; the Wagang forces became one of the strongest rebel armies of the late Sui."
+    },
+    "description": {
+      "zh": "大业七年（611），东郡人翟让在瓦岗寨聚众起事，单雄信、徐世勣等相继归附。瓦岗军据黄河与运河要冲，劫漕粮、拒官军，后来李密加入并渐掌军权。起事年份为通行系年，具体月份待考。",
+      "en": "In the seventh year of Daye (611), Zhai Rang of Dong Commandery gathered followers at Wagang Stockade, joined by Shan Xiongxin, Xu Shiji and others. The Wagang forces held the Yellow River and canal crossings, seized grain shipments and resisted government troops; Li Mi later joined and gradually took command. The year follows conventional chronology; the exact month awaits verification."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·李密传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "翟让起瓦岗、李密入瓦岗"
+      },
+      {
+        "title": "《新唐书·李密传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "瓦岗军早期活动"
+      },
+      {
+        "title": "《资治通鉴》卷一百八十一",
+        "author": "司马光",
+        "year": 1084,
+        "note": "大业七年翟让起事"
+      }
+    ],
+    "relatedIds": [
+      "wagang-luokou-617",
+      "hulao-621"
+    ],
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "year"
+    }
+  },
+  {
+    "id": "wagang-luokou-617",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "瓦岗军攻取洛口仓",
+      "en": "Wagang forces seize the Luokou Granary"
+    },
+    "date": "0617-02-01",
+    "location": {
+      "lng": 113.02,
+      "lat": 34.75,
+      "place": {
+        "zh": "河南洛口仓（今巩义）",
+        "en": "Luokou Granary (modern Gongyi), Henan"
+      }
+    },
+    "entityIds": [
+      "wagang"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "李密、翟让率瓦岗军袭取兴洛仓，开仓赈济，众至数十万。",
+      "en": "Li Mi and Zhai Rang seized the Xingluo Granary, opened the granaries to the hungry, and gathered hundreds of thousands of followers."
+    },
+    "description": {
+      "zh": "大业十三年（617）二月，李密、翟让率瓦岗军袭取兴洛仓（洛口仓），开仓散粮，饥民归附，众至数十万。瓦岗军随后进逼洛阳，李密被推为主，称魏公。月份据《资治通鉴》，具体日期与路线为示意。",
+      "en": "In the second month of the thirteenth year of Daye (617), Li Mi and Zhai Rang led the Wagang army in seizing the Xingluo (Luokou) Granary. Opening the granaries drew starving people in, swelling their numbers to hundreds of thousands. The Wagang forces then pressed on Luoyang, and Li Mi was acclaimed as leader with the title Duke of Wei. Month follows the Zizhi Tongjian; exact date and route are schematic."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·李密传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "大业十三年二月取兴洛仓"
+      },
+      {
+        "title": "《资治通鉴》卷一百八十三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "李密翟让袭取洛口仓、开仓赈济"
+      }
+    ],
+    "relatedIds": [
+      "wagang-uprising-611",
+      "hulao-621"
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "yanmen-siege-615",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "雁门之围",
+      "en": "The Siege of Yanmen"
+    },
+    "date": "0615-08-01",
+    "location": {
+      "lng": 112.96,
+      "lat": 39.07,
+      "place": {
+        "zh": "山西雁门（今代县）",
+        "en": "Yanmen (modern Dai County), Shanxi"
+      }
+    },
+    "entityIds": [
+      "sui",
+      "tujue"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "隋炀帝北巡被突厥始毕可汗围于雁门，赖援军与和亲周旋得脱。",
+      "en": "Emperor Yang was besieged at Yanmen by the Eastern Turkic qaghan Shibi; reinforcements and diplomacy secured his escape."
+    },
+    "description": {
+      "zh": "大业十一年（615）八月，隋炀帝北巡至雁门，突厥始毕可汗率骑兵南下围城，隋军屡战不利。义成公主遣使告变并从中周旋，各路援军渐集，突厥解围而去。此役暴露隋朝边防虚耗，为隋末动乱重要背景。月份与经过据《隋书》《资治通鉴》，路线为示意。",
+      "en": "In the eighth month of the eleventh year of Daye (615), Emperor Yang’s northern tour reached Yanmen, where the Eastern Turkic qaghan Shibi led his cavalry south and besieged the city; Sui troops suffered repeated defeats. Princess Yicheng sent warning and mediated, relief forces gathered, and the Turks withdrew. The siege exposed the strain on Sui frontier defence and formed an important background to the late-Sui unrest. Month and events follow the Sui Shu and Zizhi Tongjian; routes are schematic."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《隋书·炀帝纪》",
+        "author": "魏徵等",
+        "year": 636,
+        "note": "大业十一年八月突厥围雁门"
+      },
+      {
+        "title": "《资治通鉴》卷一百八十二",
+        "author": "司马光",
+        "year": 1084,
+        "note": "雁门之围与义成公主告变"
+      },
+      {
+        "title": "《隋书·突厥传》",
+        "author": "魏徵等",
+        "year": 636,
+        "note": "始毕可汗与隋朝关系"
+      }
+    ],
+    "relatedIds": [
+      "liaodong-612",
+      "wagang-uprising-611"
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "jinyang-uprising-617",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "李渊晋阳起兵",
+      "en": "Li Yuan rises at Jinyang"
+    },
+    "date": "0617-05-01",
+    "location": {
+      "lng": 112.55,
+      "lat": 37.87,
+      "place": {
+        "zh": "山西太原（晋阳）",
+        "en": "Jinyang (modern Taiyuan), Shanxi"
+      }
+    },
+    "entityIds": [
+      "tang"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "李渊在晋阳杀隋将起兵，南下入长安，奠定唐朝基业。",
+      "en": "Li Yuan rose at Jinyang, killed the Sui commanders, marched south and took Chang’an, laying the foundation of the Tang."
+    },
+    "description": {
+      "zh": "大业十三年（617）五月，太原留守李渊在晋阳杀王威、高君雅等，联合突厥、下西河，率军南下。十月至十一月间渡河入长安，控制关中。此役为唐朝建立的开端；月份据《旧唐书》《资治通鉴》，具体日程有异说，路线为示意。",
+      "en": "In the fifth month of the thirteenth year of Daye (617), Li Yuan, governor of Taiyuan, killed Wang Wei, Gao Junya and others at Jinyang, allied with the Turks, took Xihe and marched south. In the tenth to eleventh months he crossed the Yellow River and entered Chang’an, controlling the Guanzhong region. This campaign began the founding of the Tang; the month follows the Old Tang History and Zizhi Tongjian, exact dates are disputed, and the route is schematic."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·高祖纪》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "大业十三年五月起兵晋阳"
+      },
+      {
+        "title": "《资治通鉴》卷一百八十三",
+        "author": "司马光",
+        "year": 1084,
+        "note": "李渊杀王威高君雅、南下入长安"
+      },
+      {
+        "title": "《大唐创业起居注》",
+        "author": "温大雅",
+        "note": "晋阳起兵与入关经过"
+      }
+    ],
+    "relatedIds": [
+      "jiangdu-coup-618",
+      "tang-founded-618"
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "jiangdu-coup-618",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "江都兵变",
+      "en": "The Jiangdu Coup"
+    },
+    "date": "0618-03-01",
+    "location": {
+      "lng": 119.42,
+      "lat": 32.39,
+      "place": {
+        "zh": "江苏江都（今扬州）",
+        "en": "Jiangdu (modern Yangzhou), Jiangsu"
+      }
+    },
+    "entityIds": [
+      "sui"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "宇文化及等在江都发动兵变，缢杀隋炀帝。",
+      "en": "Yuwen Huaji and others staged a coup at Jiangdu and strangled Emperor Yang of Sui."
+    },
+    "description": {
+      "zh": "大业十四年（618）三月，随炀帝滞留江都的骁果军思归，司马德戡、宇文化及等趁机发动兵变，缢杀隋炀帝，拥秦王杨浩为傀儡，率军西归。隋朝名存实亡。三月为《隋书》《资治通鉴》所记月份（公历约 618 年 4 月），具体日期有异说。",
+      "en": "In the third month of the fourteenth year of Daye (618), the Xiaoguo guards stranded with Emperor Yang at Jiangdu longed to return north. Sima Dekan, Yuwen Huaji and others seized the opportunity to stage a coup, strangled the emperor, set up Qin Prince Yang Hao as a puppet, and marched west. The Sui dynasty had effectively ended. The third month follows the Sui Shu and Zizhi Tongjian (about April 618 in the Gregorian calendar); exact dates are disputed."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《隋书·炀帝纪》",
+        "author": "魏徵等",
+        "year": 636,
+        "note": "大业十四年三月宇文化及等弑帝"
+      },
+      {
+        "title": "《资治通鉴》卷一百八十五",
+        "author": "司马光",
+        "year": 1084,
+        "note": "江都兵变"
+      },
+      {
+        "title": "《旧唐书·宇文化及传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "宇文化及江都兵变始末"
+      }
+    ],
+    "relatedIds": [
+      "sui-unify-589",
+      "jinyang-uprising-617"
+    ],
+    "importance": 3,
+    "extensions": {
+      "routeEvent": false,
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "luoyang-fall-755",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "安禄山攻陷洛阳",
+      "en": "An Lushan captures Luoyang"
+    },
+    "date": "0755-12-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "河南洛阳",
+        "en": "Luoyang, Henan"
+      }
+    },
+    "entityIds": [
+      "an-shi"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "安禄山叛军自范阳南下，攻陷东都洛阳。",
+      "en": "An Lushan’s rebel army marched south from Fanyang and captured the eastern capital Luoyang."
+    },
+    "description": {
+      "zh": "天宝十四载（755）十一月，安禄山在范阳起兵，率部南下，河北州县多望风而降。十二月，叛军攻陷东都洛阳，安禄山次年正月在洛阳称帝，国号大燕。月份据《资治通鉴》，具体日期与路线为示意。",
+      "en": "In the eleventh month of the fourteenth year of Tianbao (755), An Lushan rose at Fanyang and marched south; many Hebei prefectures surrendered at his approach. In the twelfth month the rebels captured the eastern capital Luoyang, and in the first month of the following year An Lushan proclaimed himself emperor there with the dynastic name Yan. Month follows the Zizhi Tongjian; exact dates and route are schematic."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·安禄山传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "安禄山起兵与攻陷洛阳"
+      },
+      {
+        "title": "《新唐书·安禄山传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "安禄山叛军南下经过"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十七",
+        "author": "司马光",
+        "year": 1084,
+        "note": "天宝十四载十二月陷东京"
+      }
+    ],
+    "relatedIds": [
+      "anshi-755",
+      "changan-fall-756"
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "changan-fall-756",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "安禄山攻陷长安",
+      "en": "An Lushan captures Chang’an"
+    },
+    "date": "0756-06-01",
+    "location": {
+      "lng": 108.95,
+      "lat": 34.27,
+      "place": {
+        "zh": "陕西长安",
+        "en": "Chang’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "an-shi"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "潼关失守后，安禄山军进占长安，唐玄宗西逃入蜀。",
+      "en": "After Tong Pass fell, An Lushan’s forces occupied Chang’an while Emperor Xuanzong fled west to Shu."
+    },
+    "description": {
+      "zh": "至德元载（756）六月，哥舒翰被迫出关作战，唐军在灵宝大败，潼关失守，长安门户洞开。唐玄宗仓皇西逃，安禄山军随后进入长安。月份据《资治通鉴》，具体日程与路线为示意。",
+      "en": "In the sixth month of the first year of Zhide (756), Geshu Han was forced to march out of the pass; the Tang army was routed at Lingbao and Tong Pass fell, opening the road to Chang’an. Emperor Xuanzong fled west in haste and An Lushan’s forces entered Chang’an soon after. Month follows the Zizhi Tongjian; exact dates and route are schematic."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·玄宗纪》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "至德元载六月潼关失守、玄宗幸蜀"
+      },
+      {
+        "title": "《旧唐书·安禄山传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "叛军入长安"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十八",
+        "author": "司马光",
+        "year": 1084,
+        "note": "潼关失守与玄宗幸蜀"
+      }
+    ],
+    "relatedIds": [
+      "luoyang-fall-755",
+      "mawei-756"
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "liangjing-recovered-757",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "唐军收复长安",
+      "en": "Tang forces recover Chang’an"
+    },
+    "date": "0757-09-01",
+    "location": {
+      "lng": 108.95,
+      "lat": 34.27,
+      "place": {
+        "zh": "陕西长安",
+        "en": "Chang’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "tang"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "唐军借回纥之助收复长安，扭转安史之乱战局。",
+      "en": "With Uyghur aid Tang forces recovered Chang’an, turning the tide of the An–Shi Rebellion."
+    },
+    "description": {
+      "zh": "至德二载（757）九月，广平王李俶与郭子仪统率唐军及回纥援军，在香积寺一带击败叛军，收复长安。此役为安史之乱的重要转折，唐廷得以转守为攻。月份据《旧唐书》《资治通鉴》，具体日程异说待考。",
+      "en": "In the ninth month of the second year of Zhide (757), Li Chu, Prince of Guangping, and Guo Ziyi led Tang troops and Uyghur auxiliaries to defeat the rebels near Xiangji Temple and recover Chang’an. The victory marked an important turning point as the Tang court shifted from defence to counter-offensive. Month follows the Old Tang History and Zizhi Tongjian; exact dates are disputed."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·肃宗纪》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "至德二载九月收复长安"
+      },
+      {
+        "title": "《新唐书·郭子仪传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "香积寺之战与收复长安"
+      },
+      {
+        "title": "《资治通鉴》卷二百二十",
+        "author": "司马光",
+        "year": 1084,
+        "note": "至德二载九月癸卯收复长安"
+      }
+    ],
+    "relatedIds": [
+      "luoyang-recovered-757",
+      "suiyang-757"
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "luoyang-recovered-757",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "唐军收复洛阳",
+      "en": "Tang forces recover Luoyang"
+    },
+    "date": "0757-10-01",
+    "location": {
+      "lng": 112.45,
+      "lat": 34.62,
+      "place": {
+        "zh": "河南洛阳",
+        "en": "Luoyang, Henan"
+      }
+    },
+    "entityIds": [
+      "tang"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "唐军乘胜东进收复洛阳，安庆绪北逃。",
+      "en": "Tang forces advanced east and recovered Luoyang; An Qingxu fled north."
+    },
+    "description": {
+      "zh": "至德二载（757）十月，唐军收复洛阳，安庆绪自洛阳北走，退保邺城。两京既复，唐肃宗还京，但河北藩镇与叛军余部仍未肃清。月份据《旧唐书》《资治通鉴》，具体日程异说待考。",
+      "en": "In the tenth month of the second year of Zhide (757), Tang forces recovered Luoyang; An Qingxu fled north and held out at Yecheng. With both capitals recovered Emperor Suzong returned to the capital, but the Hebei military governors and rebel remnants remained unchecked. Month follows the Old Tang History and Zizhi Tongjian; exact dates are disputed."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·肃宗纪》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "至德二载十月收复东京洛阳"
+      },
+      {
+        "title": "《资治通鉴》卷二百二十",
+        "author": "司马光",
+        "year": 1084,
+        "note": "至德二载十月壬戌克洛阳"
+      },
+      {
+        "title": "《新唐书·安庆绪传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "安庆绪北走邺城"
+      }
+    ],
+    "relatedIds": [
+      "liangjing-recovered-757",
+      "yecheng-759"
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month"
+    }
+  },
+  {
+    "id": "yecheng-759",
+    "atlasId": "sui-tang",
+    "name": {
+      "zh": "邺城之战",
+      "en": "The Battle of Yecheng"
+    },
+    "date": "0759-03-01",
+    "location": {
+      "lng": 114.35,
+      "lat": 36.1,
+      "place": {
+        "zh": "河南邺城（今安阳）",
+        "en": "Yecheng (modern Anyang), Henan"
+      }
+    },
+    "entityIds": [
+      "tang",
+      "an-shi"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "九节度使围邺城，史思明来援，唐军溃败，安庆绪被杀。",
+      "en": "Nine Tang military governors besieged Yecheng; Shi Siming came to its relief, routed the Tang army and killed An Qingxu."
+    },
+    "description": {
+      "zh": "乾元二年（759）三月，唐九节度使合围邺城，久攻不下。史思明自范阳来援，夹击唐军，唐军大溃。史思明随后杀安庆绪，兼并其众，后称帝。此战反映唐廷对河北的失控，为藩镇坐大的重要背景。月份与经过据《旧唐书》《资治通鉴》，路线为示意。",
+      "en": "In the third month of the second year of Qianyuan (759), nine Tang military governors besieged Yecheng without success. Shi Siming came from Fanyang to its relief and attacked the Tang army from both sides, routing it. Shi Siming then killed An Qingxu, absorbed his forces and later proclaimed himself emperor. The battle showed the court’s loss of control over Hebei and formed an important background to the rise of the military governors. Month and events follow the Old Tang History and Zizhi Tongjian; routes are schematic."
+    },
+    "images": [],
+    "sources": [
+      {
+        "title": "《旧唐书·郭子仪传》",
+        "author": "刘昫等",
+        "year": 945,
+        "note": "九节度围邺城与唐军溃败"
+      },
+      {
+        "title": "《新唐书·史思明传》",
+        "author": "欧阳修等",
+        "year": 1060,
+        "note": "史思明救邺、杀安庆绪"
+      },
+      {
+        "title": "《资治通鉴》卷二百二十一",
+        "author": "司马光",
+        "year": 1084,
+        "note": "乾元二年三月邺城之败"
+      }
+    ],
+    "relatedIds": [
+      "luoyang-recovered-757",
+      "anshi-end-763"
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "month"
     }
   }
 ]

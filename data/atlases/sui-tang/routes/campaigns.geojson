@@ -357,12 +357,24 @@
             37.8
           ],
           [
-            122.5,
-            37
+            121.5,
+            38.5
+          ],
+          [
+            123.0,
+            38.4
+          ],
+          [
+            124.5,
+            37.5
+          ],
+          [
+            125.8,
+            36.5
           ],
           [
             126.5,
-            36
+            36.0
           ]
         ]
       },
@@ -377,8 +389,8 @@
           "en": "Dengzhou–Baekgang"
         },
         "description": {
-          "zh": "示意简化路线，待史料校订。",
-          "en": "Illustrative simplified route, pending historical review."
+          "zh": "自登州出海，绕行山东半岛北侧外海，横渡黄海至白江口；示意简化航线，非精确针路。",
+          "en": "From Dengzhou around the north of the Shandong Peninsula and across the Yellow Sea to Baekgang; a schematic route, not a precise sailing track."
         },
         "extensions": {
           "precision": "schematic"
@@ -1123,6 +1135,406 @@
         "description": {
           "zh": "大中四年（850），张议潮在收复沙、瓜二州后继续东进，收复伊州（今新疆哈密）。西州（今吐鲁番）同年是否归义军实际控制，史料有争议，只入正文不立线。路线为示意。",
           "en": "In 850, after recovering Shazhou and Guazhou, Zhang Yichao pushed east and recovered Yizhou (modern Hami, Xinjiang). Whether the Guiyi Army actually controlled Xizhou (Turpan) the same year is disputed and appears only in the text. The line is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.55,
+            37.87
+          ],
+          [
+            111.4,
+            36.2
+          ],
+          [
+            110.3,
+            34.8
+          ],
+          [
+            108.95,
+            34.27
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "tang",
+        "startDate": "0617-05-01",
+        "endDate": "0617-11-01",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "晋阳—长安（李渊入关）",
+          "en": "Jinyang–Chang’an (Li Yuan enters Guanzhong)"
+        },
+        "description": {
+          "zh": "大业十三年（617）五月李渊在晋阳起兵，杀王威、高君雅，联合突厥、下西河，率军南下；十月至十一月渡河入长安，控制关中。路线为示意。",
+          "en": "In the fifth month of 617 Li Yuan rose at Jinyang, killed Wang Wei and Gao Junya, allied with the Turks, took Xihe and marched south; in the tenth to eleventh months he crossed the Yellow River and entered Chang’an, taking control of Guanzhong. The route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.45,
+            34.62
+          ],
+          [
+            112.5,
+            36.2
+          ],
+          [
+            112.55,
+            37.87
+          ],
+          [
+            112.96,
+            39.07
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "sui",
+        "startDate": "0615-06-01",
+        "endDate": "0615-08-01",
+        "order": 6,
+        "segmentType": "other",
+        "name": {
+          "zh": "洛阳—雁门（炀帝北巡）",
+          "en": "Luoyang–Yanmen (Emperor Yang’s northern tour)"
+        },
+        "description": {
+          "zh": "大业十一年（615）炀帝自洛阳北巡，经太原至雁门，为突厥始毕可汗所围。此为帝王北巡行程示意，非战役行军线。",
+          "en": "In 615 Emperor Yang toured north from Luoyang through Taiyuan to Yanmen, where the Turkic qaghan Shibi besieged him. This is a schematic imperial tour route, not a battle march."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111,
+            41
+          ],
+          [
+            112.2,
+            39.7
+          ],
+          [
+            112.96,
+            39.07
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "tujue",
+        "startDate": "0615-07-01",
+        "endDate": "0615-08-01",
+        "order": 1,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "阴山—雁门（始毕可汗南下）",
+          "en": "Yinshan–Yanmen (Shibi Qaghan moves south)"
+        },
+        "description": {
+          "zh": "大业十一年（615）突厥始毕可汗率骑兵南下，围隋炀帝于雁门。路线为示意。",
+          "en": "In 615 the Eastern Turkic qaghan Shibi led cavalry south and besieged Emperor Yang at Yanmen. The route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.53,
+            35.47
+          ],
+          [
+            113.02,
+            34.75
+          ],
+          [
+            112.45,
+            34.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "wagang",
+        "startDate": "0617-01-01",
+        "endDate": "0617-02-12",
+        "order": 1,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "瓦岗—洛口仓—洛阳（瓦岗军西进）",
+          "en": "Wagang–Luokou Granary–Luoyang (Wagang advance west)"
+        },
+        "description": {
+          "zh": "大业十三年（617）初，瓦岗军自瓦岗寨西进，二月袭取洛口仓，开仓赈济后进逼洛阳。路线为示意。",
+          "en": "In early 617 the Wagang forces advanced west from Wagang Stockade, seized the Luokou Granary in the second month, opened the granaries and pressed on Luoyang. The route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.12,
+            38.19
+          ],
+          [
+            115.2,
+            36.5
+          ],
+          [
+            114.3,
+            34.9
+          ],
+          [
+            113.4,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "xia",
+        "startDate": "0621-03-01",
+        "endDate": "0621-04-01",
+        "order": 1,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "乐寿—虎牢关（窦建德救洛阳）",
+          "en": "Leshou–Hulao Pass (Dou Jiande relieves Luoyang)"
+        },
+        "description": {
+          "zh": "武德四年（621），窦建德自乐寿率军南下救洛阳王世充，至虎牢关为李世民所败。路线为示意。",
+          "en": "In 621 Dou Jiande marched south from Leshou to relieve Wang Shichong at Luoyang and was defeated by Li Shimin at Hulao Pass. The route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.39,
+            34.56
+          ],
+          [
+            112.51,
+            34.56
+          ],
+          [
+            112.51,
+            34.68
+          ],
+          [
+            112.39,
+            34.68
+          ],
+          [
+            112.39,
+            34.56
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "zheng",
+        "startDate": "0621-02-01",
+        "endDate": "0621-05-01",
+        "order": 1,
+        "segmentType": "defense",
+        "name": {
+          "zh": "洛阳防御（王世充守洛阳）",
+          "en": "Defence of Luoyang (Wang Shichong holds Luoyang)"
+        },
+        "description": {
+          "zh": "武德三年末至四年（621），王世充据洛阳拒唐，李世民围城；窦建德来援被拒于虎牢关，洛阳随后出降。防御圈为示意。",
+          "en": "From late 620 to 621 Wang Shichong held Luoyang against the Tang while Li Shimin besieged it; Dou Jiande’s relief force was blocked at Hulao Pass and Luoyang surrendered. The defensive circuit is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.45,
+            34.62
+          ],
+          [
+            110.25,
+            34.55
+          ],
+          [
+            108.95,
+            34.27
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "an-shi",
+        "startDate": "0755-12-01",
+        "endDate": "0756-06-01",
+        "order": 15,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "洛阳—潼关—长安（安禄山西进）",
+          "en": "Luoyang–Tong Pass–Chang’an (An Lushan advances west)"
+        },
+        "description": {
+          "zh": "天宝十四载十二月（755）安禄山陷洛阳；至德元载六月（756）叛军破潼关、入长安。路线为示意。",
+          "en": "In the twelfth month of 755 An Lushan captured Luoyang; in the sixth month of 756 his forces broke Tong Pass and entered Chang’an. The route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.95,
+            34.27
+          ],
+          [
+            110.25,
+            34.55
+          ],
+          [
+            112.45,
+            34.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "tang",
+        "startDate": "0757-09-01",
+        "endDate": "0757-10-01",
+        "order": 30,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "长安—洛阳（唐军收复两京）",
+          "en": "Chang’an–Luoyang (Tang recovers the two capitals)"
+        },
+        "description": {
+          "zh": "至德二载（757）九月唐军收复长安，十月乘胜东进收复洛阳。路线为示意。",
+          "en": "In the ninth month of 757 Tang forces recovered Chang’an and in the tenth advanced east to recover Luoyang. The route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.97,
+            39.5
+          ],
+          [
+            115.0,
+            37.8
+          ],
+          [
+            114.35,
+            36.1
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "an-shi",
+        "startDate": "0759-01-01",
+        "endDate": "0759-03-01",
+        "order": 16,
+        "segmentType": "counterattack",
+        "name": {
+          "zh": "范阳—邺城（史思明救邺）",
+          "en": "Fanyang–Yecheng (Shi Siming relieves Yecheng)"
+        },
+        "description": {
+          "zh": "乾元二年（759）史思明自范阳南下救邺城，三月夹击唐军，唐军大溃。路线为示意。",
+          "en": "In 759 Shi Siming marched south from Fanyang to relieve Yecheng; in the third month he attacked the Tang army from both sides and routed it. The route is schematic."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.45,
+            34.62
+          ],
+          [
+            113.55,
+            35.35
+          ],
+          [
+            114.35,
+            36.1
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "tang",
+        "startDate": "0759-01-01",
+        "endDate": "0759-03-01",
+        "order": 31,
+        "segmentType": "advance",
+        "name": {
+          "zh": "洛阳—邺城（九节度围邺）",
+          "en": "Luoyang–Yecheng (nine governors besiege Yecheng)"
+        },
+        "description": {
+          "zh": "乾元元年冬（758）至二年（759），唐九节度使合兵围安庆绪于邺城，久攻不下，三月为史思明所败。路线为示意。",
+          "en": "From late 758 to 759 nine Tang military governors besieged An Qingxu at Yecheng without success, and in the third month of 759 were defeated by Shi Siming. The route is schematic."
         },
         "extensions": {
           "precision": "schematic"

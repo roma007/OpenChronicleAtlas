@@ -15,8 +15,8 @@
   },
   "cover": "assets/cover-9bb864a3.jpg",
   "description": {
-    "zh": "581 年杨坚代周建隋，589 年灭陈统一南北；618 年李渊建立唐朝，经贞观之治、开元盛世成为当时东亚最强盛的帝国之一。755 年安史之乱爆发，唐朝由盛转衰，763 年吐蕃一度攻陷长安，875 年黄巢起义，907 年朱温灭唐。\n\n> 本数据为 M81 示例初稿：路线为示意简化。2026-11-16 起按 C2 端点核查计划逐条核对线头线尾——大运河补江都、余杭与永济渠涿郡段，幽州出兵补莫州并分 781、782 两段，归义军补肃、甘、凉三州，庞勋起义线头补桂林兵变；事件日期、地点与表述仍待史料校订。",
-    "en": "Yang Jian founded the Sui in 581 and reunified China in 589. Li Yuan founded the Tang in 618, which became one of the strongest empires in East Asia during the Zhenguan and Kaiyuan eras. The An–Shi Rebellion broke out in 755 and began the Tang’s decline. Tibetan forces briefly took Chang’an in 763, Huang Chao rose in 875, and Zhu Wen ended the Tang in 907.\n\n> M81 illustrative draft: routes are simplified; dates, places, and wording await historical review."
+    "zh": "581 年杨坚代周建隋，589 年灭陈统一南北；618 年李渊建立唐朝，经贞观之治、开元盛世成为当时东亚最强盛的帝国之一。755 年安史之乱爆发，唐朝由盛转衰，763 年吐蕃一度攻陷长安，875 年黄巢起义，907 年朱温灭唐。\n\n> 本数据为 M81 示例初稿：路线为示意简化。2026-11-16 起按 C2 端点核查计划逐条核对线头线尾——大运河补江都、余杭与永济渠涿郡段，幽州出兵补莫州并分 781、782 两段，归义军补肃、甘、凉三州，庞勋起义线头补桂林兵变；事件日期、地点与表述仍待史料校订。 2026-12-18 补隋末、唐初、安史与藩镇等 12 条关键事件及双方路线，并上线 10 章语音讲解；新增事件附来源与异说说明。\n",
+    "en": "Yang Jian founded the Sui in 581 and reunified China in 589. Li Yuan founded the Tang in 618, which became one of the strongest empires in East Asia during the Zhenguan and Kaiyuan eras. The An–Shi Rebellion broke out in 755 and began the Tang’s decline. Tibetan forces briefly took Chang’an in 763, Huang Chao rose in 875, and Zhu Wen ended the Tang in 907.\n\n> M81 illustrative draft: routes are simplified; dates, places, and wording await historical review. On 2026-12-18, 12 key events and routes were added and a ten-chapter narrated story was published; new events cite sources and variant accounts.\n"
   },
   "defaultView": {
     "center": [
@@ -86,6 +86,58 @@
         "zh": "755—763 年安禄山、史思明及其部众。",
         "en": "An Lushan, Shi Siming, and their forces, 755–763."
       }
+    },
+    {
+      "id": "wagang",
+      "name": {
+        "zh": "瓦岗军",
+        "en": "Wagang forces"
+      },
+      "color": "#805ad5",
+      "order": 5,
+      "description": {
+        "zh": "隋末翟让、李密领导的瓦岗起义军，活动于河南东部与洛阳周边。",
+        "en": "The Wagang rebel army led by Zhai Rang and Li Mi in the late Sui, active in eastern Henan and around Luoyang."
+      }
+    },
+    {
+      "id": "xia",
+      "name": {
+        "zh": "夏（窦建德）",
+        "en": "Xia (Dou Jiande)"
+      },
+      "color": "#319795",
+      "order": 6,
+      "description": {
+        "zh": "窦建德建立的河北割据政权，621 年救洛阳时败于虎牢关。",
+        "en": "Dou Jiande’s regime in Hebei, defeated at Hulao Pass while relieving Luoyang in 621."
+      }
+    },
+    {
+      "id": "zheng",
+      "name": {
+        "zh": "郑（王世充）",
+        "en": "Zheng (Wang Shichong)"
+      },
+      "color": "#d69e2e",
+      "order": 7,
+      "description": {
+        "zh": "王世充据洛阳建立的割据政权，621 年为唐所灭。",
+        "en": "Wang Shichong’s regime at Luoyang, destroyed by the Tang in 621."
+      }
+    },
+    {
+      "id": "tujue",
+      "name": {
+        "zh": "突厥",
+        "en": "Turks"
+      },
+      "color": "#718096",
+      "order": 8,
+      "description": {
+        "zh": "6—7 世纪蒙古高原的突厥汗国，此处指曾围隋炀帝于雁门的东突厥。",
+        "en": "The Turkic Khaganate on the Mongolian plateau in the 6th–7th centuries; here the Eastern Turks who besieged Emperor Yang at Yanmen."
+      }
     }
   ],
   "tags": [
@@ -96,11 +148,12 @@
     "丝绸之路"
   ],
   "license": "All Rights Reserved（LicenseRef-Atlas-Proprietary-1.0；疆域面含 Seshat Cliopatria / World Empires CC BY 4.0，详见 ATTRIBUTION.md）",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-18",
   "coverText": {
     "enTitle": "SUI–TANG",
     "years": "581—907",
     "keywords": "长安 · 洛阳 · 贞观 · 开元",
     "keywordsEn": "Chang'an · Luoyang · Zhenguan · Kaiyuan"
-  }
+  },
+  "story": "stories/sui-tang.json"
 }

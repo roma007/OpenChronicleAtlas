@@ -1,0 +1,1981 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "sui-tang-story",
+  "atlasId": "sui-tang",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "隋唐：盛世、裂变与制度遗产",
+    "en": "Sui–Tang: Prosperity, Upheaval and Legacy"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "第一章 隋统南北：开皇之治与统一",
+        "en": "Chapter 1: The Sui Reunification and the Kaihuang Prosperity"
+      },
+      "music": {
+        "src": "audio/music/st-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "sui-founded-581",
+            "kaihuang-581"
+          ],
+          "atlasTime": "0581-02-01",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "公元五八一年，北周外戚杨坚接受静帝禅让，建立隋朝，改元开皇，仍都长安。杨坚随后废郡存州、精简机构，又推行大索貌阅与输籍定样，整顿户籍与赋役。他继续推行均田与轻徭薄赋，并改革府兵制，使开皇年间户口大增、仓储充实。这种休养生息与制度整备的局面，被后世称为开皇之治。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sui-founded-581",
+                "date": "0581-02-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 8517,
+                "eventId": "kaihuang-581",
+                "date": "0581-02-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 16638,
+                "eventId": "kaihuang-581",
+                "date": "0581-02-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 25059,
+                "eventId": "kaihuang-581",
+                "date": "0581-02-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "kaihuang-581"
+          ],
+          "atlasTime": "0581-02-01",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "在户籍方面，隋文帝推行大索貌阅与输籍定样，把隐漏人口重新登记入册。在土地与赋役方面，朝廷继续均田制，轻徭薄赋，使自耕农得以恢复生产。在军事方面，府兵制也经过改革，成为隋朝统一与边防的重要支柱。这些措施使开皇年间的户口与仓储显著增长，国家实力随之增强。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kaihuang-581",
+                "date": "0581-02-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 7643,
+                "eventId": "kaihuang-581",
+                "date": "0581-02-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 15436,
+                "eventId": "kaihuang-581",
+                "date": "0581-02-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 22439,
+                "eventId": "kaihuang-581",
+                "date": "0581-02-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "sui-unify-589"
+          ],
+          "atlasTime": "0589-01-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "开皇九年，即公元五八九年，隋军分路南下，渡过长江，直指陈都建康。隋军攻入建康，俘获陈后主，陈朝灭亡，南方州郡相继归附。自西晋末年以来近三百年的南北分裂，至此重归一统。隋朝在统一后推行制度整备，但如何治理庞大的新帝国，仍是摆在朝廷面前的难题。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sui-unify-589",
+                "date": "0589-01-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 8259,
+                "eventId": "sui-unify-589",
+                "date": "0589-01-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 15550,
+                "eventId": "sui-unify-589",
+                "date": "0589-01-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 21546,
+                "eventId": "sui-unify-589",
+                "date": "0589-01-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第二章 大运河与辽东：盛世下的裂痕",
+        "en": "Chapter 2: The Grand Canal and Liaodong: Cracks beneath the Prosperity"
+      },
+      "music": {
+        "src": "audio/music/st-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "tongji-canal-605"
+          ],
+          "atlasTime": "0605-03-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "公元六零五年，隋炀帝下令开凿通济渠，以洛阳为中心沟通黄河与淮河。渠水自洛阳引出，东南入淮，成为隋唐大运河的骨干河段。它引谷、洛水入黄河，再引黄河水入淮河，使漕运不必再绕行远路。这条水道后来与邗沟、江南河相接，构成贯通南北的大运河。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tongji-canal-605",
+                "date": "0605-03-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 8030,
+                "eventId": "tongji-canal-605",
+                "date": "0605-03-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 14564,
+                "eventId": "tongji-canal-605",
+                "date": "0605-03-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 22172,
+                "eventId": "tongji-canal-605",
+                "date": "0605-03-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "yongji-canal-608",
+            "jiangnan-canal-610"
+          ],
+          "atlasTime": "0608-01-01",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "大业四年，即公元六零八年正月，炀帝发河北诸郡男女百余万开永济渠。此渠引沁水南达黄河，北通涿郡，全长二千余里。永济渠是隋唐大运河的北段，为朝廷东征高句丽、经略河北准备了运道。随后在大业六年，即公元六一零年，炀帝又下令开凿江南河。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yongji-canal-608",
+                "date": "0608-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 7590,
+                "eventId": "yongji-canal-608",
+                "date": "0608-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 13324,
+                "eventId": "yongji-canal-608",
+                "date": "0608-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 21037,
+                "eventId": "jiangnan-canal-610",
+                "date": "0610-12-01",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "jiangnan-canal-610",
+            "tongji-canal-605",
+            "yongji-canal-608"
+          ],
+          "atlasTime": "0610-12-01",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "江南河自京口引长江水，南至余杭入钱塘江，全长八百余里。此河宽十余丈，可通龙舟，把京口与余杭连成一线。至此，以洛阳为中心，北起涿郡、南至余杭的大运河全线贯通。大运河沟通南北水系，但工程征发浩繁，民力也开始被过度消耗。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiangnan-canal-610",
+                "date": "0610-12-01",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              },
+              {
+                "atMs": 6716,
+                "eventId": "jiangnan-canal-610",
+                "date": "0610-12-01",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              },
+              {
+                "atMs": 12217,
+                "eventId": "jiangnan-canal-610",
+                "date": "0610-12-01",
+                "zoom": 5.65,
+                "lng": 111.586,
+                "lat": 33.928
+              },
+              {
+                "atMs": 19465,
+                "eventId": "jiangnan-canal-610",
+                "date": "0610-12-01",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "liaodong-612",
+            "yanmen-siege-615"
+          ],
+          "atlasTime": "0612-04-01",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "大业八年，即公元六一二年，隋炀帝亲征高句丽，隋军渡辽水围攻辽东城。辽东城久攻不下，隋军接连失利，这场远征成为隋末动乱的导火索之一。大业十一年，即公元六一五年八月，炀帝北巡至雁门。突厥始毕可汗率骑兵南下围城，隋军屡战不利，形势十分危急。义成公主遣使告变并从中周旋，各路援军渐集，突厥解围而去。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liaodong-612",
+                "date": "0612-04-01",
+                "zoom": 6.2,
+                "lng": 119.977,
+                "lat": 40.574
+              },
+              {
+                "atMs": 8153,
+                "eventId": "liaodong-612",
+                "date": "0612-04-01",
+                "zoom": 6.2,
+                "lng": 119.977,
+                "lat": 40.574
+              },
+              {
+                "atMs": 15720,
+                "eventId": "yanmen-siege-615",
+                "date": "0615-08-01",
+                "zoom": 6.2,
+                "lng": 109.737,
+                "lat": 38.32
+              },
+              {
+                "atMs": 21667,
+                "eventId": "yanmen-siege-615",
+                "date": "0615-08-01",
+                "zoom": 6.2,
+                "lng": 109.737,
+                "lat": 38.32
+              },
+              {
+                "atMs": 28268,
+                "eventId": "yanmen-siege-615",
+                "date": "0615-08-01",
+                "zoom": 6.2,
+                "lng": 109.737,
+                "lat": 38.32
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第三章 隋末群雄：瓦岗、晋阳与江都",
+        "en": "Chapter 3: The Late-Sui Warlords: Wagang, Jinyang and Jiangdu"
+      },
+      "music": {
+        "src": "audio/music/st-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "wagang-uprising-611",
+            "wagang-luokou-617"
+          ],
+          "atlasTime": "0611-01-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "大业七年，即公元六一一年，东郡人翟让在瓦岗寨聚众起事，瓦岗军由此登上舞台。单雄信、徐世勣等相继归附，瓦岗军据黄河与运河要冲，劫漕粮、拒官军。后来李密加入瓦岗军并渐掌军权，这支武装成为隋末最强民变力量之一。大业十三年二月，即公元六一七年，李密、翟让率瓦岗军袭取兴洛仓，也就是洛口仓。瓦岗军开仓散粮，饥民纷纷归附，众至数十万，随后进逼东都，李密被推为魏公。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wagang-uprising-611",
+                "date": "0611-01-01",
+                "zoom": 6.2,
+                "lng": 111.307,
+                "lat": 34.683
+              },
+              {
+                "atMs": 8875,
+                "eventId": "wagang-uprising-611",
+                "date": "0611-01-01",
+                "zoom": 6.2,
+                "lng": 111.307,
+                "lat": 34.683
+              },
+              {
+                "atMs": 17083,
+                "eventId": "wagang-uprising-611",
+                "date": "0611-01-01",
+                "zoom": 6.2,
+                "lng": 111.307,
+                "lat": 34.683
+              },
+              {
+                "atMs": 25004,
+                "eventId": "wagang-luokou-617",
+                "date": "0617-02-01",
+                "zoom": 6.2,
+                "lng": 110.552,
+                "lat": 34.32
+              },
+              {
+                "atMs": 33743,
+                "eventId": "wagang-luokou-617",
+                "date": "0617-02-01",
+                "zoom": 6.2,
+                "lng": 111.307,
+                "lat": 34.683
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "jinyang-uprising-617",
+            "tang-founded-618"
+          ],
+          "atlasTime": "0617-05-01",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "大业十三年五月，即公元六一七年，太原留守李渊在晋阳杀王威、高君雅，正式起兵。他联合突厥、收降西河，率军沿汾水南下，避开隋军主力，直取关中。十月至十一月间，李渊军渡过黄河，进入长安，控制关中要地。晋阳起兵是唐朝建立的开端，李渊集团由此取得关中根据地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jinyang-uprising-617",
+                "date": "0617-05-01",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 9109,
+                "eventId": "jinyang-uprising-617",
+                "date": "0617-05-01",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 16638,
+                "eventId": "jinyang-uprising-617",
+                "date": "0617-10-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 23569,
+                "eventId": "jinyang-uprising-617",
+                "date": "0617-11-01",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "jiangdu-coup-618",
+            "tang-founded-618"
+          ],
+          "atlasTime": "0618-03-01",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "大业十四年三月，即公元六一八年，随炀帝滞留江都的骁果军思归。司马德戡、宇文化及等趁机发动兵变，缢杀隋炀帝，拥立秦王杨浩为傀儡。叛军随后率众西归，隋朝名存实亡。同年五月，李渊在长安称帝，建立唐朝，改元武德。此后唐朝逐步平定各地割据势力，走向统一。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jiangdu-coup-618",
+                "date": "0618-03-01",
+                "zoom": 6.2,
+                "lng": 116.197,
+                "lat": 31.574
+              },
+              {
+                "atMs": 6956,
+                "eventId": "jiangdu-coup-618",
+                "date": "0618-03-01",
+                "zoom": 6.2,
+                "lng": 116.197,
+                "lat": 31.574
+              },
+              {
+                "atMs": 14946,
+                "eventId": "jiangdu-coup-618",
+                "date": "0618-03-01",
+                "zoom": 6.2,
+                "lng": 116.197,
+                "lat": 31.574
+              },
+              {
+                "atMs": 19343,
+                "eventId": "tang-founded-618",
+                "date": "0618-05-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 25156,
+                "eventId": "tang-founded-618",
+                "date": "0618-05-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "hulao-621"
+          ],
+          "atlasTime": "0621-04-01",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "武德四年，即公元六二一年，秦王李世民率军围攻东都，王世充据城坚守。窦建德率援军南下救援，李世民抢先占据虎牢关，扼住要道。唐军据险坚守，待窦建德军疲惫，突然出击，一战击溃其主力。窦建德被俘，王世充见援军已败，随后出城投降，唐军夺取中原。虎牢关之战扫平了唐朝统一北方的最大障碍，为全国统一奠定基础。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hulao-621",
+                "date": "0621-04-01",
+                "zoom": 6.2,
+                "lng": 110.177,
+                "lat": 34.007
+              },
+              {
+                "atMs": 8237,
+                "eventId": "hulao-621",
+                "date": "0621-04-01",
+                "zoom": 6.2,
+                "lng": 110.177,
+                "lat": 34.007
+              },
+              {
+                "atMs": 14850,
+                "eventId": "hulao-621",
+                "date": "0621-04-01",
+                "zoom": 6.2,
+                "lng": 110.177,
+                "lat": 34.007
+              },
+              {
+                "atMs": 21941,
+                "eventId": "hulao-621",
+                "date": "0621-04-01",
+                "zoom": 6.2,
+                "lng": 110.177,
+                "lat": 34.007
+              },
+              {
+                "atMs": 29060,
+                "eventId": "hulao-621",
+                "date": "0621-04-01",
+                "zoom": 6.2,
+                "lng": 110.177,
+                "lat": 34.007
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第四章 贞观之治：从玄武门到贞观盛世",
+        "en": "Chapter 4: The Zhenguan Era, from Xuanwu Gate to Prosperity"
+      },
+      "music": {
+        "src": "audio/music/st-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "xuanwumen-626",
+            "zhenguan-627"
+          ],
+          "atlasTime": "0626-06-01",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "武德九年，即公元六二六年，秦王李世民在长安玄武门伏杀太子李建成与齐王李元吉。他随后迫使唐高祖立自己为太子，不久即位，是为唐太宗。次年改元贞观，唐太宗重用魏征、房玄龄等，轻徭薄赋、完善制度。在他与大臣的整饬下，政治趋于清明，社会经济逐步恢复。这一局面被后世称为贞观之治，成为唐朝盛世叙事的开端。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xuanwumen-626",
+                "date": "0626-06-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 8807,
+                "eventId": "xuanwumen-626",
+                "date": "0626-06-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 15105,
+                "eventId": "zhenguan-627",
+                "date": "0627-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 22726,
+                "eventId": "zhenguan-627",
+                "date": "0627-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 29189,
+                "eventId": "zhenguan-627",
+                "date": "0627-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "tujue-630"
+          ],
+          "atlasTime": "0630-03-01",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "贞观四年，即公元六三零年，名将李靖率唐军出阴山，直扑东突厥牙帐。颉利可汗败走被俘，东突厥汗国灭亡，唐朝北部边境压力骤减。东突厥的覆灭解除了唐朝北方的长期威胁，也改变了草原与中原的力量格局。此后唐朝在北疆转入主动，贞观年间的对外格局由此改观。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tujue-630",
+                "date": "0630-03-01",
+                "zoom": 6.2,
+                "lng": 107.777,
+                "lat": 40.271
+              },
+              {
+                "atMs": 7917,
+                "eventId": "tujue-630",
+                "date": "0630-03-01",
+                "zoom": 6.2,
+                "lng": 107.777,
+                "lat": 40.271
+              },
+              {
+                "atMs": 15003,
+                "eventId": "tujue-630",
+                "date": "0630-03-01",
+                "zoom": 6.2,
+                "lng": 107.777,
+                "lat": 40.271
+              },
+              {
+                "atMs": 22811,
+                "eventId": "tujue-630",
+                "date": "0630-03-01",
+                "zoom": 6.2,
+                "lng": 107.777,
+                "lat": 40.271
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "wencheng-641"
+          ],
+          "atlasTime": "0641-01-01",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "贞观十五年，即公元六四一年，唐太宗以文成公主嫁给吐蕃赞普松赞干布。文成公主经青海入藏，唐蕃之间由此建立起和亲纽带。这次和亲促进了唐蕃友好与文化交流，成为汉藏关系史上的重要篇章。文成公主入藏是贞观年间唐蕃关系的大事，也为后世留下深远影响。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wencheng-641",
+                "date": "0641-01-01",
+                "zoom": 6.2,
+                "lng": 87.877,
+                "lat": 28.811
+              },
+              {
+                "atMs": 8381,
+                "eventId": "wencheng-641",
+                "date": "0641-01-01",
+                "zoom": 6.2,
+                "lng": 87.877,
+                "lat": 28.811
+              },
+              {
+                "atMs": 14377,
+                "eventId": "wencheng-641",
+                "date": "0641-01-01",
+                "zoom": 6.2,
+                "lng": 87.877,
+                "lat": 28.811
+              },
+              {
+                "atMs": 21614,
+                "eventId": "wencheng-641",
+                "date": "0641-01-01",
+                "zoom": 6.2,
+                "lng": 87.877,
+                "lat": 28.811
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第五章 高宗与武周：西域与东亚",
+        "en": "Chapter 5: The Gaozong and Wu Zhou Years: West and East"
+      },
+      "music": {
+        "src": "audio/music/st-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "xitujue-657",
+            "baijiangkou-663"
+          ],
+          "atlasTime": "0657-01-01",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "显庆二年，即公元六五七年，唐将苏定方率军进攻西突厥，在伊犁河流域击败阿史那贺鲁。西突厥汗国灭亡，唐朝随后设立都护府管理西域。龙朔三年，即公元六六三年，唐与新罗联军在朝鲜半岛的白江口与倭国、百济联军水战。唐军水师以少胜多，焚毁大量敌船，百济复国运动随之失败。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xitujue-657",
+                "date": "0657-01-01",
+                "zoom": 6.2,
+                "lng": 78.097,
+                "lat": 43.224
+              },
+              {
+                "atMs": 9762,
+                "eventId": "xitujue-657",
+                "date": "0657-01-01",
+                "zoom": 6.2,
+                "lng": 78.097,
+                "lat": 43.224
+              },
+              {
+                "atMs": 15311,
+                "eventId": "baijiangkou-663",
+                "date": "0663-08-01",
+                "zoom": 6.2,
+                "lng": 123.277,
+                "lat": 35.219
+              },
+              {
+                "atMs": 24909,
+                "eventId": "baijiangkou-663",
+                "date": "0663-08-01",
+                "zoom": 6.2,
+                "lng": 123.277,
+                "lat": 35.219
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "wu-zetian-690"
+          ],
+          "atlasTime": "0690-10-01",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "天授元年，即公元六九零年，武则天在洛阳称帝，改国号为周，史称武周。她成为中国历史上唯一正统女皇帝，唐朝的国号一度中断。武周以洛阳为都，直到神龙元年政局再度翻转。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wu-zetian-690",
+                "date": "0690-10-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 8239,
+                "eventId": "wu-zetian-690",
+                "date": "0690-10-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 14417,
+                "eventId": "wu-zetian-690",
+                "date": "0690-10-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "shenlong-705"
+          ],
+          "atlasTime": "0705-02-01",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "神龙元年，即公元七零五年，张柬之、桓彦范等联合禁军发动政变。他们逼武则天退位，拥立唐中宗复位，恢复唐朝国号。这场政变发生在洛阳宫中，武周政权由此结束，唐朝皇统得以恢复。神龙政变结束了武周政权，但唐朝宫廷的权力争斗并未就此平息。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shenlong-705",
+                "date": "0705-02-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 7577,
+                "eventId": "shenlong-705",
+                "date": "0705-02-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 13256,
+                "eventId": "shenlong-705",
+                "date": "0705-02-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 20545,
+                "eventId": "shenlong-705",
+                "date": "0705-02-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第六章 开元盛世与怛罗斯之战",
+        "en": "Chapter 6: The Kaiyuan Prosperity and the Battle of Talas"
+      },
+      "music": {
+        "src": "audio/music/st-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "kaiyuan-713"
+          ],
+          "atlasTime": "0713-12-01",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "公元七一三年起，唐玄宗任用姚崇、宋璟等贤臣，整顿吏治、发展生产。此后政局稳定、经济繁荣，唐朝进入开元盛世。当时的唐朝成为世界最强盛的国家之一，声威远播东亚与西域。然而在盛世的光环下，边疆的军事与外交挑战并未消失。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kaiyuan-713",
+                "date": "0713-12-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 8135,
+                "eventId": "kaiyuan-713",
+                "date": "0713-12-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 13545,
+                "eventId": "kaiyuan-713",
+                "date": "0713-12-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 20059,
+                "eventId": "kaiyuan-713",
+                "date": "0713-12-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "talas-751"
+          ],
+          "atlasTime": "0751-07-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "天宝十载，即公元七五一年，高仙芝率唐军与阿拔斯王朝及葛逻禄联军在怛罗斯交战。由于葛逻禄临阵倒戈，唐军阵脚大乱，最终大败。此战常被与造纸术西传联系起来，但具体细节仍有待史料校订。怛罗斯之战是唐朝与阿拔斯王朝在中亚的一次直接碰撞，其影响仍值得进一步讨论。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "talas-751",
+                "date": "0751-07-01",
+                "zoom": 6.2,
+                "lng": 69.027,
+                "lat": 41.808
+              },
+              {
+                "atMs": 9267,
+                "eventId": "talas-751",
+                "date": "0751-07-01",
+                "zoom": 6.2,
+                "lng": 69.027,
+                "lat": 41.808
+              },
+              {
+                "atMs": 14731,
+                "eventId": "talas-751",
+                "date": "0751-07-01",
+                "zoom": 6.2,
+                "lng": 69.027,
+                "lat": 41.808
+              },
+              {
+                "atMs": 21737,
+                "eventId": "talas-751",
+                "date": "0751-07-01",
+                "zoom": 6.2,
+                "lng": 69.027,
+                "lat": 41.808
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第七章 安史之乱：两京陷落与收复",
+        "en": "Chapter 7: The An–Shi Rebellion: The Capitals Lost and Retaken"
+      },
+      "music": {
+        "src": "audio/music/st-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "anshi-755",
+            "luoyang-fall-755"
+          ],
+          "atlasTime": "0755-11-01",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "天宝十四载，即公元七五五年，平卢、范阳、河东三镇节度使安禄山在范阳起兵。他以讨杨国忠为名率军南下，安史之乱由此爆发。叛军一路南下，河北州县多望风而降，同年十二月攻陷东都洛阳。安禄山次年正月在洛阳称帝，国号大燕，叛军声势达到顶点。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "anshi-755",
+                "date": "0755-11-01",
+                "zoom": 6.2,
+                "lng": 112.747,
+                "lat": 38.755
+              },
+              {
+                "atMs": 8717,
+                "eventId": "anshi-755",
+                "date": "0755-11-01",
+                "zoom": 6.2,
+                "lng": 112.747,
+                "lat": 38.755
+              },
+              {
+                "atMs": 14223,
+                "eventId": "luoyang-fall-755",
+                "date": "0755-12-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 21615,
+                "eventId": "luoyang-fall-755",
+                "date": "0756-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "changan-fall-756",
+            "mawei-756"
+          ],
+          "atlasTime": "0756-06-01",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "至德元载，即公元七五六年六月，安禄山军进逼潼关，唐将哥舒翰被迫出关作战。唐军在灵宝大败，潼关失守，长安门户洞开，玄宗仓皇西逃。行至兴平马嵬驿时，随行禁军哗变，杀杨国忠，逼死杨贵妃。玄宗随后入蜀，唐朝中央在战乱中艰难支撑。长安随后落入叛军之手，唐朝的统治危机达到空前程度。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "changan-fall-756",
+                "date": "0756-06-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 8784,
+                "eventId": "changan-fall-756",
+                "date": "0756-06-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 15715,
+                "eventId": "mawei-756",
+                "date": "0756-06-01",
+                "zoom": 6.2,
+                "lng": 105.267,
+                "lat": 33.502
+              },
+              {
+                "atMs": 22347,
+                "eventId": "mawei-756",
+                "date": "0756-06-01",
+                "zoom": 6.2,
+                "lng": 105.267,
+                "lat": 33.502
+              },
+              {
+                "atMs": 27549,
+                "eventId": "changan-fall-756",
+                "date": "0756-06-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "suiyang-757",
+            "liangjing-recovered-757",
+            "luoyang-recovered-757",
+            "yecheng-759"
+          ],
+          "atlasTime": "0757-01-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "至德二载，即公元七五七年，叛军围攻睢阳，张巡、许远率军坚守数月。城破之后，张巡、许远殉难，但叛军南下被牵制，江淮财赋之地得以保全。同年九月，广平王李俶与郭子仪统率唐军，并借回纥援军之助，在香积寺一带击败叛军，收复长安。十月，唐军乘胜东进，收复洛阳，安庆绪自洛阳北逃，退保邺城。两京既复，唐肃宗还京，但河北藩镇与叛军余部仍未肃清。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suiyang-757",
+                "date": "0757-01-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.603
+              },
+              {
+                "atMs": 8168,
+                "eventId": "suiyang-757",
+                "date": "0757-01-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.603
+              },
+              {
+                "atMs": 16580,
+                "eventId": "liangjing-recovered-757",
+                "date": "0757-09-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 26970,
+                "eventId": "luoyang-recovered-757",
+                "date": "0757-10-01",
+                "zoom": 6.2,
+                "lng": 110.177,
+                "lat": 34.572
+              },
+              {
+                "atMs": 34591,
+                "eventId": "luoyang-recovered-757",
+                "date": "0757-10-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s4",
+          "eventIds": [
+            "yecheng-759",
+            "anshi-755"
+          ],
+          "atlasTime": "0759-03-01",
+          "audio": "audio/c6s4-yunjian.m4a",
+          "text": {
+            "zh": "乾元二年，即公元七五九年三月，唐九节度使合围邺城，久攻不下。史思明自范阳率军南下救援，夹击唐军，唐军大败。史思明随后杀安庆绪，兼并其众，后来也称帝自立。邺城之战暴露了唐廷对河北的失控，为藩镇坐大埋下重要伏笔。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "yecheng-759",
+                "date": "0759-03-01",
+                "zoom": 6.2,
+                "lng": 111.127,
+                "lat": 35.319
+              },
+              {
+                "atMs": 7478,
+                "eventId": "yecheng-759",
+                "date": "0759-03-01",
+                "zoom": 6.2,
+                "lng": 112.747,
+                "lat": 38.755
+              },
+              {
+                "atMs": 13417,
+                "eventId": "yecheng-759",
+                "date": "0759-03-01",
+                "zoom": 6.2,
+                "lng": 111.127,
+                "lat": 35.319
+              },
+              {
+                "atMs": 18730,
+                "eventId": "yecheng-759",
+                "date": "0759-03-01",
+                "zoom": 6.2,
+                "lng": 111.127,
+                "lat": 35.319
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s5",
+          "eventIds": [
+            "anshi-end-763"
+          ],
+          "atlasTime": "0763-01-01",
+          "audio": "audio/c6s5-yunjian.m4a",
+          "text": {
+            "zh": "宝应二年，即公元七六三年，史朝义在唐军追击下兵败自杀。持续近八年的安史之乱至此结束，但河北藩镇割据的局面也由此形成。安史之乱虽已平定，河北藩镇却由此坐大，成为唐朝中央难以驾驭的力量。安史之乱成为唐朝由盛转衰的转折点，藩镇与边患问题接踵而来。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "anshi-end-763",
+                "date": "0763-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 6859,
+                "eventId": "anshi-end-763",
+                "date": "0763-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 14317,
+                "eventId": "anshi-end-763",
+                "date": "0763-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 21886,
+                "eventId": "anshi-end-763",
+                "date": "0763-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第八章 藩镇与中兴：两税法、河朔与泾原",
+        "en": "Chapter 8: Military Governors and Reform: Tax, Hebei and Jingyuan"
+      },
+      "music": {
+        "src": "audio/music/st-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "liangshuifa-780",
+            "heshuo-781"
+          ],
+          "atlasTime": "0780-01-01",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "建中元年，即公元七八零年，唐德宗在长安采纳杨炎建议，推行两税法。两税法按户等与田亩征税，分夏、秋两季缴纳，改变了以人丁为主的租庸调制。然而赋税改革并未消解地方割据，河朔三镇依然拥兵自重。魏博、成德、卢龙三镇节度使拥兵自重，到公元七八一年前后公开对抗中央，形成河朔藩镇割据局面。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liangshuifa-780",
+                "date": "0780-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 7825,
+                "eventId": "liangshuifa-780",
+                "date": "0780-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 16155,
+                "eventId": "heshuo-781",
+                "date": "0781-01-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 35.521
+              },
+              {
+                "atMs": 22194,
+                "eventId": "heshuo-781",
+                "date": "0781-01-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 35.521
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "zhutao-campaign-781",
+            "heshuo-781"
+          ],
+          "atlasTime": "0781-08-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "建中二年正月，即公元七八一年初，成德节度使李宝臣死，其子李惟岳求袭未获允许。李惟岳于是与魏博田悦、淄青李正己连兵拒命，朝廷决定出兵讨伐。朝廷诏令幽州留后朱滔出兵，朱滔自幽州南下，驻军莫州，与易州张孝忠合兵。十一月，朱滔在束鹿大破李惟岳军，并进围深州。次年朝廷割深州与康日知，朱滔求深州不得，遂起兵反抗，南下救援田悦至魏州。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhutao-campaign-781",
+                "date": "0781-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 9069,
+                "eventId": "zhutao-campaign-781",
+                "date": "0781-01-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 16229,
+                "eventId": "zhutao-campaign-781",
+                "date": "0781-08-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 24971,
+                "eventId": "zhutao-campaign-781",
+                "date": "0781-11-01",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 30385,
+                "eventId": "zhutao-campaign-781",
+                "date": "0782-01-01",
+                "zoom": 6.2,
+                "lng": 111.677,
+                "lat": 35.521
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "jingyuan-783"
+          ],
+          "atlasTime": "0783-10-01",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "建中四年，即公元七八三年，泾原镇士兵因赏赐不满，在长安哗变。乱兵拥立朱泚为帝，唐德宗仓皇出逃奉天，唐朝中央权威再次受挫。这场兵变并非边地偶发，而是中央与藩镇矛盾激化的结果。此后唐朝虽得以延续，但中枢对地方的控制已难以恢复到盛世局面。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jingyuan-783",
+                "date": "0783-10-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 7385,
+                "eventId": "jingyuan-783",
+                "date": "0783-10-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 15137,
+                "eventId": "jingyuan-783",
+                "date": "0783-10-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 21402,
+                "eventId": "jingyuan-783",
+                "date": "0783-10-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第九章 吐蕃与归义军：河陇的百年得失",
+        "en": "Chapter 9: Tubo and the Guiyi Army: A Century in the Hexi–Longxi Corridor"
+      },
+      "music": {
+        "src": "audio/music/st-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "tubo-changan-763"
+          ],
+          "atlasTime": "0763-10-01",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "广德元年，即公元七六三年十月，吐蕃军趁唐朝西北空虚，攻入长安。唐代宗出逃，吐蕃军占据长安十五日后退出。吐蕃的这次进攻，暴露了唐朝在西北防务上的空虚。长安失而复得，但河陇大片土地此后长期为吐蕃所据。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tubo-changan-763",
+                "date": "0763-10-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 7980,
+                "eventId": "tubo-changan-763",
+                "date": "0763-10-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 13232,
+                "eventId": "tubo-changan-763",
+                "date": "0763-10-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 18402,
+                "eventId": "tubo-changan-763",
+                "date": "0763-10-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "tangbo-821",
+            "wencheng-641"
+          ],
+          "atlasTime": "0821-01-01",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "长庆元年，即公元八二一年，唐朝与吐蕃互遣使者，在长安与吐蕃都城分别会盟。双方约定各守边界、互不侵扰，史称长庆会盟。会盟盟碑至今仍存于拉萨大昭寺前，成为唐蕃友好的历史见证。长庆会盟以盟约形式确认了双方边界，在唐蕃关系史上具有重要意义。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tangbo-821",
+                "date": "0821-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 9002,
+                "eventId": "tangbo-821",
+                "date": "0821-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 14395,
+                "eventId": "tangbo-821",
+                "date": "0821-01-01",
+                "zoom": 6.2,
+                "lng": 87.877,
+                "lat": 28.811
+              },
+              {
+                "atMs": 21069,
+                "eventId": "tangbo-821",
+                "date": "0821-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "guiyijun-848",
+            "yizhou-850",
+            "hexi-recovered-861"
+          ],
+          "atlasTime": "0848-01-01",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "大中二年，即公元八四八年，沙州豪族张议潮趁吐蕃内乱起兵，收复敦煌，逐走吐蕃守将。同年，他又东进收复瓜州，并遣使分十道绕行沙漠，向朝廷报捷。大中四年，即公元八五零年，张议潮在收复沙、瓜二州后继续东进，收复伊州，也就是今天的哈密。归义军势力由此伸入西域东端，但西州是否同时收复，史料仍有争议，一说为回鹘所据。大中十二年，张议潮命侄张淮深率蕃、汉兵七千东征吐蕃，围攻三年。咸通二年三月，即公元八六一年，张淮深克复凉州，河陇故地至此尽复。张议潮表奏朝廷说，河陇陷没百余年，至是悉复故地。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "guiyijun-848",
+                "date": "0848-01-01",
+                "zoom": 6.2,
+                "lng": 91.437,
+                "lat": 39.402
+              },
+              {
+                "atMs": 9855,
+                "eventId": "guiyijun-848",
+                "date": "0848-01-01",
+                "zoom": 6.2,
+                "lng": 91.437,
+                "lat": 39.402
+              },
+              {
+                "atMs": 16947,
+                "eventId": "yizhou-850",
+                "date": "0850-01-01",
+                "zoom": 6.2,
+                "lng": 90.287,
+                "lat": 42.122
+              },
+              {
+                "atMs": 26544,
+                "eventId": "yizhou-850",
+                "date": "0850-01-01",
+                "zoom": 6.2,
+                "lng": 90.287,
+                "lat": 42.122
+              },
+              {
+                "atMs": 35758,
+                "eventId": "hexi-recovered-861",
+                "date": "0858-08-01",
+                "zoom": 6.2,
+                "lng": 99.407,
+                "lat": 37.168
+              },
+              {
+                "atMs": 43844,
+                "eventId": "hexi-recovered-861",
+                "date": "0861-03-01",
+                "zoom": 6.2,
+                "lng": 99.407,
+                "lat": 37.168
+              },
+              {
+                "atMs": 51793,
+                "eventId": "hexi-recovered-861",
+                "date": "0861-03-01",
+                "zoom": 6.2,
+                "lng": 99.407,
+                "lat": 37.168
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第十章 唐末崩解：宦官、民变与唐亡",
+        "en": "Chapter 10: The Late Tang: Eunuchs, Rebellions and the End"
+      },
+      "music": {
+        "src": "audio/music/st-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "ganlu-835",
+            "huichang-845"
+          ],
+          "atlasTime": "0835-12-01",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "太和九年，即公元八三五年，唐文宗与李训、郑注在长安设计诛杀宦官，事泄失败。宦官大肆屠杀朝臣，史称甘露之变，此后完全控制朝政。会昌五年，即公元八四五年，唐武宗在道士赵归真等影响下推行灭佛政策。朝廷拆毁大量寺院、勒令僧尼还俗，史称会昌灭佛。这次灭佛与北魏太武帝、北周武帝灭佛并称，佛教受到沉重打击。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ganlu-835",
+                "date": "0835-12-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 9009,
+                "eventId": "ganlu-835",
+                "date": "0835-12-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 15552,
+                "eventId": "huichang-845",
+                "date": "0845-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 23402,
+                "eventId": "huichang-845",
+                "date": "0845-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 29318,
+                "eventId": "huichang-845",
+                "date": "0845-01-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "pangxun-868",
+            "pangxun-xuzhou-868"
+          ],
+          "atlasTime": "0868-07-01",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "咸通四年，唐朝为援安南在徐泗募兵二千，分八百人南下戍守，约定三年一换。到咸通九年，即公元八六八年，戍卒已戍守六年，徐泗观察使崔彦曾却请再留一年，众人愤怒。七月，牙官许佶、赵可立等杀都将王仲甫，推粮料判官庞勋为首，劫库兵北还。他们一路北上，沿途扩至六七千人，成为唐末大规模民变的前奏。咸通九年十月，庞勋军先取宿州，又在十三日击败官军援兵。十七日，庞勋军进抵彭城，徐州城中军民响应，不到一个时辰便攻破城池。庞勋囚禁观察使崔彦曾，开府库募兵，旬日聚众五万。随后庞勋军攻濠、滁、和等州，围泗州，断江淮漕运。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "pangxun-868",
+                "date": "0863-01-01",
+                "zoom": 6.2,
+                "lng": 107.077,
+                "lat": 24.396
+              },
+              {
+                "atMs": 8804,
+                "eventId": "pangxun-868",
+                "date": "0868-07-01",
+                "zoom": 6.2,
+                "lng": 107.077,
+                "lat": 24.396
+              },
+              {
+                "atMs": 19321,
+                "eventId": "pangxun-868",
+                "date": "0868-07-01",
+                "zoom": 6.2,
+                "lng": 107.077,
+                "lat": 24.396
+              },
+              {
+                "atMs": 28044,
+                "eventId": "pangxun-868",
+                "date": "0868-07-01",
+                "zoom": 6.2,
+                "lng": 107.077,
+                "lat": 24.396
+              },
+              {
+                "atMs": 34942,
+                "eventId": "pangxun-xuzhou-868",
+                "date": "0868-10-10",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 41990,
+                "eventId": "pangxun-xuzhou-868",
+                "date": "0868-10-17",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 50046,
+                "eventId": "pangxun-xuzhou-868",
+                "date": "0868-10-17",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 56086,
+                "eventId": "pangxun-xuzhou-868",
+                "date": "0868-10-17",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s3",
+          "eventIds": [
+            "huangchao-875",
+            "huangchao-changan-880"
+          ],
+          "atlasTime": "0875-06-01",
+          "audio": "audio/c9s3-yunjian.m4a",
+          "text": {
+            "zh": "乾符二年，即公元八七五年，黄巢在山东起兵，响应王仙芝起义。此后黄巢军转战黄淮与江南，并在数年后挥师北上。广明元年，即公元八八零年，黄巢军攻入长安，唐僖宗逃往成都。黄巢在长安称帝，国号大齐，但未能稳定控制关中。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "huangchao-875",
+                "date": "0875-06-01",
+                "zoom": 6.2,
+                "lng": 111.977,
+                "lat": 34.411
+              },
+              {
+                "atMs": 7362,
+                "eventId": "huangchao-875",
+                "date": "0875-06-01",
+                "zoom": 6.2,
+                "lng": 111.977,
+                "lat": 34.411
+              },
+              {
+                "atMs": 13702,
+                "eventId": "huangchao-changan-880",
+                "date": "0880-12-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              },
+              {
+                "atMs": 21133,
+                "eventId": "huangchao-changan-880",
+                "date": "0880-12-01",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 33.472
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s4",
+          "eventIds": [
+            "tang-fall-907"
+          ],
+          "atlasTime": "0907-04-01",
+          "audio": "audio/c9s4-yunjian.m4a",
+          "text": {
+            "zh": "天祐四年，即公元九零七年，宣武节度使朱温在洛阳废唐哀帝，自立为帝，建立后梁。唐朝至此灭亡，中国历史进入五代十国时期。从五八一年杨坚建隋，到九零七年唐亡，隋唐两朝前后三百余年。这个时代既有开皇、贞观与开元的强盛，也经历了安史之乱、藩镇割据和唐末民变。隋唐留下的制度、道路与多民族交往经验，深刻影响了此后中国的历史走向。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tang-fall-907",
+                "date": "0907-04-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 9199,
+                "eventId": "tang-fall-907",
+                "date": "0907-04-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 14201,
+                "eventId": "tang-fall-907",
+                "date": "0907-04-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 21669,
+                "eventId": "tang-fall-907",
+                "date": "0907-04-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 30801,
+                "eventId": "tang-fall-907",
+                "date": "0907-04-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}

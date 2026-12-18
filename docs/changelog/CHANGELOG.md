@@ -1,3 +1,21 @@
+## 2026-12-18 · 隋唐语音讲解上线（10 章 / 34 段）
+
+### Added
+- 新增 `data/atlases/sui-tang/stories/sui-tang.json`：10 章 / 34 段 / 152 句 / 4523 字 / 约 18.7 分钟，覆盖 `events.json` 全部 49 条事件（581 开皇之治至 907 朱温灭唐）。
+- 分章源文件 `scripts/story-src/sui-tang-ch0-2.mjs`、`sui-tang-ch3-6.mjs`、`sui-tang-ch7-9.mjs`；生成器 `scripts/build-sui-tang-story.mjs`，按句自动求命中事件包围盒写入安全区镜头。
+- 34 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；`c0s1` 实测 −19.3 LUFS / −1.0 dBTP，`c6s3` −19.1 / −0.9）；10 章原创配乐 `st-00..09.m4a`（`score.py`，AAC 64kbps，均覆盖旁白并留 2 秒）。
+- 6 段免费试听（17.6%）：`c0s1`、`c2s4`、`c3s2`、`c5s1`、`c6s3`、`c9s4`；`manifest.story` 登记 `stories/sui-tang.json`，`updatedAt` 2026-12-18；沿用 `access: members` + `requiredFeature: voice`。
+- 数据补全：`events.json` 37→49 条（新增开皇之治、永济渠、瓦岗起义、洛口仓、雁门之围、晋阳起兵、江都兵变、安禄山陷洛阳/长安、唐军收复长安/洛阳、邺城之战），`routes/campaigns.geojson` 30→40 段，`manifest.json` 新增 `wagang`/`xia`/`zheng`/`tujue` 四个实体；新事件均附来源与精度/异说说明。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（13 个专题 / 2884 事件 / 1720 路线段；9 个故事 / 497 段）；`pnpm check:story --atlas sui-tang --strict`：J1 未绑定 0 / 本段无命中 0（无地名叙述句 81）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；白江口 `naval` 航线改为绕行山东半岛北侧外海后 `check:land` 1 条航线 0 穿陆；既有路线端点例外维持 2 条未扩大。
+- `c9s2` 末轮订正「徐州观察使」→「徐泗观察使」并同批重录、重建 timing 与 cues；34 份 timing 与文本逐字一致。
+- `pnpm build:search-index`：`dataVersion` `2026-12-18-ba0db1d914c1`；纯数据/脚本/文档提交，版本保持 `1.0.368`。
+
+### Docs
+- `docs/research/2026-12-18-隋唐语音讲解核对与审听.md`；更新 `ATTRIBUTION.md`、分期计划执行状态、对话记录。
+
 ## 2026-12-18 · 战国语音讲解上线（13 章 / 48 段）
 
 ### Added
