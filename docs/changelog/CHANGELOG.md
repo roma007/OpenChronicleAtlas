@@ -1,3 +1,18 @@
+## 2026-12-20 · 解放战争专题第二轮多角色再审视与修订
+
+### Changed / Fixed
+- 十维度复审报告：`docs/research/2026-12-20-解放战争专题再审视与修订.md`。
+- 事件 111→**113**：新增 `shatuji-campaign-1947-09-07`、`kmt-advance-pinghan-1945-10-10`；修正西安十八/十九兵团时序、张家口后国大时序、长沙起义程潜身份、新疆进军描述、入关描述；渡江战役移点枞阳并补第二野战军；淮海补第二野战军；平津补华北军区；重庆谈判补美国调停；陕北三战/羊山集/昆明/五二零补对手主体。
+- 路线 82→**88**：新增二野 #10 淮海徐西线、三野 #12 上海—杭州—建瓯、三野 #13 沙土集、华北 #4 北平外围、国民党军 #29 陕北机动、#30 鲁西南防御；三野 #8 起点前伸枞阳；中共中央 #5 改道避开太原；国民党军 #1 改 advance、#30 去重。
+- 遮罩阶段三/四重绘：补陕北、江淮、西安、长沙、南昌、福州等地；新增「易手城市不逐一切分」说明。
+- 重录 `c3s2`（刘戡死亡时点表述）、`c9s2`（政协 9/27 决议与 9/29 共同纲领顺序）并重建 timing/cues/配乐 `lw-03`（189.1s）、`lw-09`（123.4s）；故事 37 段 / 160 句 / 6624 字 / 1546.6s，5 段试听不变。
+- 更新 `ATTRIBUTION.md`、两份审视笔记顶部口径与对话记录。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3008 事件 / 1779 路线段；14 故事 / 732 段；liberation-war 113 事件 / 88 路线段）；`check:story --atlas liberation-war --strict` J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 49 句 + 4 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- 37 份 timing 与文本逐字一致；37 处 50—51ms 句间边界重叠；10 章配乐均=旁白+2.0s。
+- `pnpm build:search-index`：`dataVersion` `2026-12-20-04c3c90bc099`；`build:mobile-data --check`、`check:versions`（1.0.368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-19 · 解放战争专题多角色审视与修订
 
 ### Changed / Fixed

@@ -324,6 +324,7 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
 - 配乐：`data/atlases/liberation-war/audio/music/lw-00.m4a` … `lw-09.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps 立体声，
   时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
+- 2026-12-20 第二轮再审视：重绘解放区遮罩阶段三/四（补陕北、江淮、西安、长沙、南昌、福州），仍为示意面；重录 `c3s2`、`c9s2` 并重建 `lw-03`、`lw-09`。
 - 遮罩：`data/atlases/liberation-war/territories/liberated-areas.geojson`（5 期解放区范围示意面，本项目据 1945—1949 年大势手绘，`precision: schematic`，非实际控制线；无外国占领区遮罩）。
 - 封面：`data/atlases/liberation-war/assets/cover-00d2dbe9.jpg`（1600×900，项目自绘程序化地图版式，非第三方图库；已含 `TC260:AIGC` 隐式标识）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。

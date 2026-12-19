@@ -376,7 +376,8 @@
     },
     "entityIds": [
       "ccp-central",
-      "kmt-government"
+      "kmt-government",
+      "us-mediation"
     ],
     "category": "政治",
     "summary": {
@@ -570,6 +571,57 @@
     "endDate": "1945-10-12"
   },
   {
+    "id": "kmt-advance-pinghan-1945-10-10",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军沿平汉、津浦路北进",
+      "en": "Nationalist forces advance north along the Pinghan and Jinpu railways"
+    },
+    "date": "1945-10-10",
+    "location": {
+      "lng": 113.93,
+      "lat": 35.3,
+      "place": {
+        "zh": "河南新乡",
+        "en": "Xinxiang, Henan"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "双十协定签署后，国民党军沿平汉、津浦等铁路向华北、华东解放区推进。",
+      "en": "After the Double Tenth Agreement, Nationalist forces advanced along the Pinghan and Jinpu railways towards the North China and East China liberated areas."
+    },
+    "description": {
+      "zh": "1945 年 10 月 10 日双十协定签署后，国民党军并未停止调动，第十一战区等部沿平汉铁路北上，另部沿津浦铁路推进，企图抢占华北、华东战略要地与交通线。晋冀鲁豫、山东等解放区部队随后展开自卫作战。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "双十协定后国民党军沿平汉、津浦路推进"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后的时局"
+      },
+      {
+        "title": "新华网「党史上的今天」专栏",
+        "author": "新华网",
+        "note": "1945-10-10 双十协定与局部冲突"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "shuangshi-agreement-1945-10-10",
     "atlasId": "liberation-war",
     "name": {
@@ -694,7 +746,8 @@
     },
     "entityIds": [
       "china-people",
-      "kmt-government"
+      "kmt-government",
+      "kmt-forces"
     ],
     "category": "群众运动",
     "summary": {
@@ -1436,7 +1489,7 @@
       "en": "Fu Zuoyi’s Nationalist troops captured Zhangjiakou, capital of the Shanxi–Chahar–Hebei Liberated Area."
     },
     "description": {
-      "zh": "1946 年 10 月 11 日，国民党军傅作义部占领张家口。此前国民党当局决定召开一党包办的国民大会，国共和谈濒于破裂。"
+      "zh": "1946 年 10 月 11 日，国民党军傅作义部占领张家口。占领张家口后，国民党当局宣布于 11 月召开一党包办的国民大会，国共和谈濒于破裂。"
     },
     "sources": [
       {
@@ -1849,7 +1902,8 @@
       }
     },
     "entityIds": [
-      "first-field-army"
+      "first-field-army",
+      "kmt-forces"
     ],
     "category": "战役",
     "summary": {
@@ -1899,7 +1953,8 @@
       }
     },
     "entityIds": [
-      "first-field-army"
+      "first-field-army",
+      "kmt-forces"
     ],
     "category": "战役",
     "summary": {
@@ -2000,7 +2055,8 @@
       }
     },
     "entityIds": [
-      "first-field-army"
+      "first-field-army",
+      "kmt-forces"
     ],
     "category": "战役",
     "summary": {
@@ -2105,7 +2161,8 @@
     },
     "entityIds": [
       "china-people",
-      "kmt-government"
+      "kmt-government",
+      "kmt-forces"
     ],
     "category": "群众运动",
     "summary": {
@@ -2314,7 +2371,8 @@
       }
     },
     "entityIds": [
-      "second-field-army"
+      "second-field-army",
+      "kmt-forces"
     ],
     "category": "战役",
     "summary": {
@@ -2544,6 +2602,57 @@
         "title": "中国军网「军史上的今天」",
         "author": "解放军报·中国军网",
         "note": "战史日期与经过核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "shatuji-campaign-1947-09-07",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "沙土集战役",
+      "en": "Shatuji campaign"
+    },
+    "date": "1947-09-07",
+    "endDate": "1947-09-09",
+    "location": {
+      "lng": 115.56,
+      "lat": 35.23,
+      "place": {
+        "zh": "山东菏泽沙土集",
+        "en": "Shatuji, Heze, Shandong"
+      }
+    },
+    "entityIds": [
+      "third-field-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "华东野战军西线兵团在沙土集地区全歼国民党军整编第五十七师。",
+      "en": "The East China Field Army’s western group destroyed the Nationalist Reorganized 57th Division at Shatuji."
+    },
+    "description": {
+      "zh": "1947 年 9 月 7 日至 9 日，华东野战军西线兵团在菏泽沙土集地区围歼国民党军整编第五十七师，随后于 9 月下旬越过陇海铁路，挺进豫皖苏边区，与刘邓大军、陈谢兵团形成三路大军经略中原的态势。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "沙土集战役与华野西线兵团挺进豫皖苏"
+      },
+      {
+        "title": "《华东解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "沙土集战役经过"
+      },
+      {
+        "title": "中国军网「军史上的今天」",
+        "author": "解放军报·中国军网",
+        "note": "1947-09 沙土集战役"
       }
     ],
     "importance": 2,
@@ -3814,7 +3923,8 @@
     },
     "entityIds": [
       "third-field-army",
-      "kmt-forces"
+      "kmt-forces",
+      "second-field-army"
     ],
     "category": "战役",
     "summary": {
@@ -3924,7 +4034,7 @@
       "en": "The main force of the Northeast Field Army entered the pass early to join the Pingjin campaign."
     },
     "description": {
-      "zh": "1948 年 11 月下旬，东北野战军主力约八十万人由锦州、营口、沈阳等地南下，分路经山海关、喜峰口、冷口进入关内，同华北军区部队协同进行平津战役。"
+      "zh": "1948 年 11 月下旬，东北野战军主力约八十万人由锦州、营口、沈阳等地南下，分路经山海关、喜峰口、冷口进入关内，参加平津战役。"
     },
     "sources": [
       {
@@ -3968,7 +4078,8 @@
     },
     "entityIds": [
       "fourth-field-army",
-      "kmt-forces"
+      "kmt-forces",
+      "north-china-army"
     ],
     "category": "战役",
     "summary": {
@@ -4534,21 +4645,22 @@
     },
     "date": "1949-04-20",
     "location": {
-      "lng": 118.78,
-      "lat": 32.06,
+      "lng": 117.22,
+      "lat": 30.7,
       "place": {
-        "zh": "江苏南京",
-        "en": "Nanjing, Jiangsu"
+        "zh": "安徽枞阳",
+        "en": "Zongyang, Anhui"
       }
     },
     "entityIds": [
       "third-field-army",
-      "kmt-forces"
+      "kmt-forces",
+      "second-field-army"
     ],
     "category": "战役",
     "summary": {
-      "zh": "人民解放军强渡长江，解放南京、上海、杭州等地。",
-      "en": "The PLA crossed the Yangtze River and liberated Nanjing, Shanghai and Hangzhou."
+      "zh": "第二、第三野战军强渡长江，解放南京、上海、杭州等地。",
+      "en": "The Second and Third Field Armies crossed the Yangtze and liberated Nanjing, Shanghai and Hangzhou."
     },
     "description": {
       "zh": "1949 年 4 月 20 日，国民党政府拒绝在《国内和平协定》上签字。当夜至次日，人民解放军第二、第三野战军在西起湖口、东至江阴的千里战线上强渡长江，发起渡江战役。4 月 23 日解放南京，随后解放上海、杭州等地。路线为示意简化。"
@@ -4964,7 +5076,7 @@
       "en": "First Field Army troops liberated the northwestern city of Xi’an."
     },
     "description": {
-      "zh": "1949 年 5 月 20 日，第一野战军部队解放陕西省会西安。此前华北军区第十八、十九兵团奉命西进，加强西北野战军力量。"
+      "zh": "1949 年 5 月 20 日，第一野战军部队解放陕西省会西安。此后，华北军区第十八、十九兵团奉命西进，归第一野战军建制，增强了西北作战力量。"
     },
     "sources": [
       {
@@ -5217,8 +5329,8 @@
     ],
     "category": "军事",
     "summary": {
-      "zh": "国民党军程潜、陈明仁率部起义，长沙和平解放。",
-      "en": "Cheng Qian and Chen Mingren revolted, and Changsha was peacefully liberated."
+      "zh": "国民党湖南省政府主席程潜、国民党军第一兵团司令陈明仁率部起义，长沙和平解放。",
+      "en": "Hunan Provincial Chairman Cheng Qian and Nationalist 1st Corps commander Chen Mingren revolted; Changsha was peacefully liberated."
     },
     "description": {
       "zh": "1949 年 8 月 4 日，国民党湖南省政府主席程潜、国民党军第一兵团司令陈明仁率部在长沙起义，湖南和平解放，长沙免受战火。"
@@ -5584,7 +5696,7 @@
       "en": "Xinjiang’s Nationalist commander Tao Zhiyue and provincial chairman Burhan declared their acceptance of peace, and Xinjiang was peacefully liberated."
     },
     "description": {
-      "zh": "1949 年 9 月 25 日、26 日，国民党新疆警备总司令陶峙岳和新疆省政府主席包尔汉分别通电起义，新疆和平解放。随后第一野战军第一兵团进军新疆。"
+      "zh": "1949 年 9 月 25 日、26 日，国民党新疆警备总司令陶峙岳和新疆省政府主席包尔汉分别通电起义，新疆和平解放。此后第一野战军第一兵团于 1949 年 10 月后进军新疆（超出本专题时间范围）。"
     },
     "sources": [
       {

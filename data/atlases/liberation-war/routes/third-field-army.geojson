@@ -137,6 +137,44 @@
         "type": "LineString",
         "coordinates": [
           [
+            115.56,
+            35.23
+          ],
+          [
+            115.48,
+            35.24
+          ],
+          [
+            115.56,
+            35.23
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1947-09-07",
+        "endDate": "1947-09-09",
+        "order": 13,
+        "segmentType": "advance",
+        "name": {
+          "zh": "沙土集战役",
+          "en": "Shatuji campaign"
+        },
+        "description": {
+          "zh": "华东野战军西线兵团在沙土集地区歼敌并准备挺进豫皖苏。路线为示意简化。",
+          "en": "The East China Field Army’s western group fought at Shatuji and prepared to advance into the Yu–Wan–Su border area. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             114.31,
             34.8
           ],
@@ -289,6 +327,10 @@
         "type": "LineString",
         "coordinates": [
           [
+            117.22,
+            30.7
+          ],
+          [
             117.81,
             30.94
           ],
@@ -313,8 +355,8 @@
         "order": 8,
         "segmentType": "advance",
         "name": {
-          "zh": "渡江战役（铜陵—芜湖—南京）",
-          "en": "Yangtze crossing to Nanjing (Tongling–Wuhu–Nanjing)"
+          "zh": "渡江战役（枞阳—铜陵—芜湖—南京）",
+          "en": "Yangtze crossing (Zongyang–Tongling–Wuhu–Nanjing)"
         },
         "description": {
           "zh": "路线为示意简化。",
@@ -415,6 +457,52 @@
         "description": {
           "zh": "路线为示意简化。",
           "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            121.47,
+            31.23
+          ],
+          [
+            120.15,
+            30.27
+          ],
+          [
+            119.65,
+            29.08
+          ],
+          [
+            118.87,
+            28.94
+          ],
+          [
+            118.32,
+            27.03
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1949-05-27",
+        "endDate": "1949-08-06",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "上海—杭州—建瓯（进军福建）",
+          "en": "Shanghai–Hangzhou–Jian’ou (advance to Fujian)"
+        },
+        "description": {
+          "zh": "上海解放后第三野战军部队向福建方向集结推进，为福州战役作准备。路线为示意简化。",
+          "en": "After the liberation of Shanghai, Third Field Army forces moved towards Fujian in preparation for the Fuzhou campaign. Schematic route."
         },
         "extensions": {
           "precision": "schematic"

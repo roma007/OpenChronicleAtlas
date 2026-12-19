@@ -21,14 +21,14 @@
         "startDate": "1946-06-26",
         "endDate": "1946-07-10",
         "order": 1,
-        "segmentType": "defense",
+        "segmentType": "advance",
         "name": {
           "zh": "围攻中原解放区",
           "en": "Encirclement of the Central Plains Liberated Area"
         },
         "description": {
-          "zh": "路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
+          "zh": "国民党军向宣化店地区围攻进攻。路线为示意简化。",
+          "en": "Nationalist forces attacked towards Xuanhuadian. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
@@ -1131,6 +1131,82 @@
         "description": {
           "zh": "国民党军福州守军防御与撤退态势。 路线为示意简化。",
           "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.49,
+            36.6
+          ],
+          [
+            109.72,
+            36.62
+          ],
+          [
+            109.75,
+            37.12
+          ],
+          [
+            109.55,
+            36.81
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-03-20",
+        "endDate": "1947-05-04",
+        "order": 29,
+        "segmentType": "advance",
+        "name": {
+          "zh": "延安—青化砭—羊马河—蟠龙",
+          "en": "Yan’an–Qinghuabian–Yangmaju–Panlong"
+        },
+        "description": {
+          "zh": "国民党军胡宗南部在陕北寻歼西北野战兵团，沿青化砭、羊马河、蟠龙方向机动。路线为示意简化。",
+          "en": "Hu Zongnan’s Nationalist forces manoeuvred through Qinghuabian, Yangmaju and Panlong in northern Shaanxi. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.09,
+            35.4
+          ],
+          [
+            116.31,
+            35.07
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-07-20",
+        "endDate": "1947-07-28",
+        "order": 30,
+        "segmentType": "defense",
+        "name": {
+          "zh": "鲁西南防御",
+          "en": "Southwestern Shandong defence"
+        },
+        "description": {
+          "zh": "国民党军整编第六十六师等部在羊山集地区防御。路线为示意简化。",
+          "en": "Nationalist Reorganized 66th Division and other units defended the Yangshanji area. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
