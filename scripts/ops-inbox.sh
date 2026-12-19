@@ -16,7 +16,7 @@ fi
 
 out="$(ssh -o BatchMode=yes -o ConnectTimeout="$TIMEOUT" "$HOST" "/srv/ops/bin/inbox.sh $ME" 2>/dev/null || true)"
 if [ -z "$out" ]; then
-  echo "  （跳过：连不上 $HOST，或 /srv/ops 尚未部署）"
+  echo "  （跳过：连不上 ${HOST}，或 /srv/ops 尚未部署）"
   exit 0
 fi
 printf '%s\n' "$out"

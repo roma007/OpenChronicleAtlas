@@ -1,3 +1,8 @@
+## 2026-12-19 · 修复 `ops:inbox` 在 macOS bash 3.2 下的变量解析
+
+### Fixed
+- `scripts/ops-inbox.sh` 第 19 行 `$HOST` 紧邻全角逗号时被 bash 3.2 误解析为变量名 `HOST<byte>`，触发 `unbound variable`，改为 `${HOST}`；`pnpm ops:inbox` 恢复输出「✅ 没有发给 atlas 的未处理请求」。纯脚本修复，不升版本。
+
 ## 2026-12-19 · 五代十国语音讲解上线（14 章 / 50 段）
 
 ### Added
