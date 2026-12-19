@@ -1,0 +1,2695 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "wu-dai-shi-guo-story",
+  "atlasId": "wu-dai-shi-guo",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "五代十国：分裂年代的政权更迭",
+    "en": "Five Dynasties and Ten Kingdoms: Regimes in a Divided Age"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "第一章 唐末前史与后梁开国（893—907）",
+        "en": "Chapter 1: Late Tang Prelude and the Founding of the Later Liang (893–907)"
+      },
+      "music": {
+        "src": "audio/music/wd-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "wu-yue-founded-893",
+            "chu-ma-mayin-hunan-896"
+          ],
+          "atlasTime": "0893-01-01",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "唐朝末年，藩镇各据一方，朝廷的号令已难出关中。公元八九三年，钱镠被任为镇海军节度使，唐廷承认他对浙江西道的统治。当时浙东还在董昌手中，两浙尚未合一，钱镠只是其中一支力量。公元八九六年，马殷继刘建锋为武安军节度使，据潭州而立，湖南的割据由此开端。这些唐末形成的藩镇，后来大多演变为五代十国的政权。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wu-yue-founded-893",
+                "date": "0893-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 5625,
+                "eventId": "wu-yue-founded-893",
+                "date": "0893-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 13608,
+                "eventId": "wu-yue-founded-893",
+                "date": "0893-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 20147,
+                "eventId": "chu-ma-mayin-hunan-896",
+                "date": "0896-01-01",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              },
+              {
+                "atMs": 28661,
+                "eventId": "chu-ma-mayin-hunan-896",
+                "date": "0896-01-01",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "wu-yang-founded-902",
+            "wu-yang-xuwenbie-ascend"
+          ],
+          "atlasTime": "0902-05-01",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "公元九零二年，杨行密受封吴王，据有江淮。他以扬州为中心，整顿军务、安抚百姓，奠定了杨吴的国基。江淮的富庶与要冲位置，使杨吴成为南方重要的割据势力。杨吴的建立，也为后来南唐取代杨吴埋下伏笔。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wu-yang-founded-902",
+                "date": "0902-05-01",
+                "zoom": 6.2,
+                "lng": 114.057,
+                "lat": 31.483
+              },
+              {
+                "atMs": 5129,
+                "eventId": "wu-yang-xuwenbie-ascend",
+                "date": "0902-05-01",
+                "zoom": 6.2,
+                "lng": 114.057,
+                "lat": 31.483
+              },
+              {
+                "atMs": 11571,
+                "eventId": "wu-yang-founded-902",
+                "date": "0902-05-01",
+                "zoom": 6.2,
+                "lng": 114.057,
+                "lat": 31.483
+              },
+              {
+                "atMs": 17875,
+                "eventId": "wu-yang-founded-902",
+                "date": "0902-05-01",
+                "zoom": 6.2,
+                "lng": 114.057,
+                "lat": 31.483
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "liang-founded-907",
+            "liang-zhugewen",
+            "liang-sunluo-907"
+          ],
+          "atlasTime": "0907-06-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "公元九零七年，朱温废唐哀帝，自立为帝，国号梁，定都汴州。延续近三百年的大唐正式灭亡，五代十国的时代由此开始。朱温称帝后，册封各地割据首领为王，以承认既成事实。十国的格局由此初步定型。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "liang-founded-907",
+                "date": "0907-06-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 6836,
+                "eventId": "liang-zhugewen",
+                "date": "0907-06-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 12961,
+                "eventId": "liang-sunluo-907",
+                "date": "0907-06-14",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 19086,
+                "eventId": "liang-sunluo-907",
+                "date": "0907-06-14",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s4",
+          "eventIds": [
+            "wu-yue-qianchuan-ascend",
+            "qian-shu-founded-907",
+            "qian-shu-wangjian-ascend"
+          ],
+          "atlasTime": "0907-09-01",
+          "audio": "audio/c0s4-yunjian.m4a",
+          "text": {
+            "zh": "也是在这一年，钱镠受后梁册封为吴越王，正式建国两浙。前蜀与吴越一西一东，成为十国中最早成形的政权之一。同年九月，王建在成都称帝，国号蜀，史称前蜀。王建据西川多年，称帝后励精图治，蜀地一度安定。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wu-yue-qianchuan-ascend",
+                "date": "0907-06-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 6381,
+                "eventId": "wu-yue-qianchuan-ascend",
+                "date": "0907-06-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 12065,
+                "eventId": "qian-shu-founded-907",
+                "date": "0907-09-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 17738,
+                "eventId": "qian-shu-wangjian-ascend",
+                "date": "0907-09-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第二章 后梁与晋争（907—923）",
+        "en": "Chapter 2: Later Liang and Jin in Contention (907–923)"
+      },
+      "music": {
+        "src": "audio/music/wd-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "min-founded-909",
+            "min-wangshenzhi-ascend",
+            "nan-han-liuyan-ascend",
+            "nan-han-founded-917"
+          ],
+          "atlasTime": "0909-09-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九零九年，王审知受后梁封为闽王，据有福建。他发展海外贸易，福州逐渐成为东南港口。公元九一七年，刘岩在广州称帝，国号汉，史称南汉。南汉据岭南自立，与中原王朝分庭抗礼。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "min-founded-909",
+                "date": "0909-09-01",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 5796,
+                "eventId": "min-wangshenzhi-ascend",
+                "date": "0909-09-01",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 10488,
+                "eventId": "nan-han-liuyan-ascend",
+                "date": "0917-07-01",
+                "zoom": 6.2,
+                "lng": 110.037,
+                "lat": 22.242
+              },
+              {
+                "atMs": 16490,
+                "eventId": "nan-han-founded-917",
+                "date": "0917-08-01",
+                "zoom": 6.2,
+                "lng": 110.037,
+                "lat": 22.242
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "liang-chengde-915",
+            "tang-gulang-hu",
+            "tang-founded-923"
+          ],
+          "atlasTime": "0915-01-01",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "后梁与晋王李存勖争夺潞州，双方在山西东南相持数年。这场持久对峙，为后来后唐灭后梁埋下了伏笔。公元九一八年十二月，李存勖自魏州南下，绕过梁军行台直指汴州。晋军在胡柳陂被梁军追及，先败后胜，大将周德威战死。双方伤亡惨重，晋军无力攻汴，只得退回魏州。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liang-chengde-915",
+                "date": "0915-01-01",
+                "zoom": 6.2,
+                "lng": 109.897,
+                "lat": 35.41
+              },
+              {
+                "atMs": 6421,
+                "eventId": "liang-chengde-915",
+                "date": "0915-01-01",
+                "toDate": "0915-01-31",
+                "zoom": 6.2,
+                "lng": 109.897,
+                "lat": 35.41
+              },
+              {
+                "atMs": 11439,
+                "eventId": "tang-gulang-hu",
+                "date": "0918-12-23",
+                "zoom": 6.2,
+                "lng": 111.927,
+                "lat": 35.501
+              },
+              {
+                "atMs": 18815,
+                "eventId": "tang-gulang-hu",
+                "date": "0918-12-23",
+                "zoom": 6.2,
+                "lng": 111.977,
+                "lat": 34.815
+              },
+              {
+                "atMs": 25073,
+                "eventId": "tang-gulang-hu",
+                "date": "0918-12-23",
+                "toDate": "0918-12-25",
+                "zoom": 6.2,
+                "lng": 111.927,
+                "lat": 35.501
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "wu-yue-emperor-923"
+          ],
+          "atlasTime": "0923-01-01",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "公元九二三年，钱镠受后唐封为吴越国王，两浙的地位更加稳固。吴越奉中原正朔，同时保境安民，避免卷入中原混战。当北方梁晋相争时，南方诸国多在经营自己的地盘。这种南北分途的格局，贯穿了整个五代十国。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wu-yue-emperor-923",
+                "date": "0923-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 7225,
+                "eventId": "wu-yue-emperor-923",
+                "date": "0923-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 12944,
+                "eventId": "wu-yue-emperor-923",
+                "date": "0923-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 18622,
+                "eventId": "wu-yue-emperor-923",
+                "date": "0923-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "tang-founded-923",
+            "liang-destroyed-tang-923"
+          ],
+          "atlasTime": "0923-04-25",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "公元九二三年四月，晋王李存勖在魏州称帝，国号大唐，史称后唐。同年十月，后唐军奇袭汴州，后梁末帝朱友贞自杀，后梁灭亡。后唐迁都洛阳，接掌中原。中原的王朝更替由此进入后唐时代。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "tang-founded-923",
+                "date": "0923-04-25",
+                "zoom": 6.2,
+                "lng": 111.927,
+                "lat": 35.501
+              },
+              {
+                "atMs": 7403,
+                "eventId": "liang-destroyed-tang-923",
+                "date": "0923-11-19",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 14546,
+                "eventId": "liang-destroyed-tang-923",
+                "date": "0923-11-19",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 18070,
+                "eventId": "liang-destroyed-tang-923",
+                "date": "0923-11-19",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第三章 后唐盛衰与蜀地易主（923—936）",
+        "en": "Chapter 3: The Rise and Fall of the Later Tang and the Changing Masters of Shu (923–936)"
+      },
+      "music": {
+        "src": "audio/music/wd-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "jing-nan-founded-924",
+            "jing-nan-gaojixing-ascend",
+            "chu-ma-founded-927"
+          ],
+          "atlasTime": "0924-01-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九二四年，高季兴受后唐封为南平王，据江陵而立，史称荆南。荆南地狭兵弱，高季兴以劫掠过路商队闻名，被称为高赖子。公元九二七年，马殷由楚王进封楚国王，以长沙为都。马楚据湖南，成为南方的重要政权。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jing-nan-founded-924",
+                "date": "0924-01-01",
+                "zoom": 6.2,
+                "lng": 108.957,
+                "lat": 29.516
+              },
+              {
+                "atMs": 7430,
+                "eventId": "jing-nan-gaojixing-ascend",
+                "date": "0924-03-01",
+                "zoom": 6.2,
+                "lng": 108.957,
+                "lat": 29.516
+              },
+              {
+                "atMs": 14015,
+                "eventId": "chu-ma-founded-927",
+                "date": "0927-06-01",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              },
+              {
+                "atMs": 19878,
+                "eventId": "chu-ma-founded-927",
+                "date": "0927-06-01",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "qian-shu-wangyan-corruption",
+            "tang-conquer-qian-shu",
+            "tang-destroyed-qian-shu-925"
+          ],
+          "atlasTime": "0925-11-15",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "前蜀后主王衍继位后荒淫无度，朝政日渐败坏。公元九二五年，后唐命郭崇韬率军伐蜀，仅用七十日便攻破成都。王衍出降，立国十八年的前蜀灭亡。后唐灭前蜀，是五代时期一次成功的远程用兵。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "qian-shu-wangyan-corruption",
+                "date": "0924-01-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 5619,
+                "eventId": "tang-conquer-qian-shu",
+                "date": "0925-11-28",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 13029,
+                "eventId": "tang-conquer-qian-shu",
+                "date": "0925-11-28",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 17199,
+                "eventId": "tang-conquer-qian-shu",
+                "date": "0925-11-28",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "tang-mutiny-926"
+          ],
+          "atlasTime": "0926-04-15",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "后唐庄宗李存勖灭梁之后，在位仅三年便遭遇内乱。公元九二六年，洛阳发生兴教门之变，李存勖为乱兵所杀。李嗣源继位，后唐的政局暂时稳定下来。但这次内乱也暴露出后唐统治的脆弱。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tang-mutiny-926",
+                "date": "0926-04-15",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 5899,
+                "eventId": "tang-mutiny-926",
+                "date": "0926-04-15",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 12111,
+                "eventId": "tang-mutiny-926",
+                "date": "0926-04-15",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 16535,
+                "eventId": "tang-mutiny-926",
+                "date": "0926-04-15",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "wu-yue-qianliu-death-932",
+            "hou-shu-mengzhixiang",
+            "hou-shu-mengyanchang-ascend"
+          ],
+          "atlasTime": "0932-05-06",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "公元九三二年，钱镠去世，遗命群臣择贤而立，众人推举钱元瓘继位。钱元瓘继续奉中原正朔，吴越在两浙的统治得以延续。公元九三四年，孟知祥在成都称帝，国号蜀，史称后蜀。孟知祥死后，其子孟昶继位，后蜀前期勤政，后期渐趋奢靡。蜀地先后两度立国，成为十国中重要的西南政权。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wu-yue-qianliu-death-932",
+                "date": "0932-05-06",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 7462,
+                "eventId": "wu-yue-qianliu-death-932",
+                "date": "0932-05-06",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 12961,
+                "eventId": "hou-shu-mengzhixiang",
+                "date": "0934-01-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 19168,
+                "eventId": "hou-shu-mengyanchang-ascend",
+                "date": "0934-08-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 26043,
+                "eventId": "hou-shu-mengyanchang-ascend",
+                "date": "0934-08-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第四章 后晋建国与燕云十六州（936—941）",
+        "en": "Chapter 4: The Founding of the Later Jin and the Sixteen Prefectures (936–941)"
+      },
+      "music": {
+        "src": "audio/music/wd-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "jin-founded-936",
+            "jin-xiongzhou-cession-936"
+          ],
+          "atlasTime": "0936-11-01",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九三六年，后唐河东节度使石敬瑭以燕云十六州许辽，借契丹兵反唐。辽太宗耶律德光率军南下，在晋阳册封石敬瑭为帝，国号晋，史称后晋。作为交换，石敬瑭割让燕云十六州，中原从此失去长城屏障。这一割让深刻影响了此后数百年的南北形势。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jin-founded-936",
+                "date": "0936-11-28",
+                "zoom": 6.2,
+                "lng": 112.777,
+                "lat": 39.26
+              },
+              {
+                "atMs": 7690,
+                "eventId": "jin-founded-936",
+                "date": "0936-11-28",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 15189,
+                "eventId": "jin-founded-936",
+                "date": "0936-11-28",
+                "zoom": 6.2,
+                "lng": 112.777,
+                "lat": 39.26
+              },
+              {
+                "atMs": 21678,
+                "eventId": "jin-founded-936",
+                "date": "0936-11-28",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "jin-founded-936",
+            "tang-xitai-936"
+          ],
+          "atlasTime": "0937-01-11",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "石敬瑭即位于晋阳后，与辽军合兵南下。公元九三七年一月，联军攻入洛阳，后唐末帝李从珂携传国玺登玄武楼自焚。后唐灭亡，后晋成为中原的新王朝。石敬瑭以割地为代价换来的皇位，也使后晋从一开始就受制于辽。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jin-founded-936",
+                "date": "0936-11-28",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 4499,
+                "eventId": "tang-xitai-936",
+                "date": "0937-01-11",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 12868,
+                "eventId": "tang-xitai-936",
+                "date": "0937-01-11",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 17093,
+                "eventId": "tang-xitai-936",
+                "date": "0937-01-11",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "jin-liao-relations",
+            "wu-yue-yuanguan-death-941"
+          ],
+          "atlasTime": "0941-09-17",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "在北方，后晋与辽的关系不断恶化，辽太宗决意南侵。后晋与辽的和平走到尽头，中原又将面临大战。公元九四一年，钱元瓘因宫火受惊去世，内都监章德安秘不发丧。章德安伏甲杀死谋立钱弘侑的戴恽，奉遗命立十四岁的钱弘佐。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "jin-liao-relations",
+                "date": "0941-01-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 5678,
+                "eventId": "jin-liao-relations",
+                "date": "0941-01-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 10469,
+                "eventId": "wu-yue-yuanguan-death-941",
+                "date": "0941-09-17",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 17294,
+                "eventId": "wu-yue-yuanguan-death-941",
+                "date": "0941-09-17",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第五章 南唐代吴与文治（937—943）",
+        "en": "Chapter 5: The Southern Tang Replaces Wu and Governs by Letters (937–943)"
+      },
+      "music": {
+        "src": "audio/music/wd-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "nan-tang-libiansheng"
+          ],
+          "atlasTime": "0937-01-01",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "李昪在位期间减税安民、兴修水利、开科取士。他保境安民，不轻启战端，使江淮得以休养生息。南唐的府库逐渐充实，文化也随之兴盛。这种以文治国的方式，深刻影响了南唐后来的走向。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "nan-tang-libiansheng",
+                "date": "0937-01-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 5372,
+                "eventId": "nan-tang-libiansheng",
+                "date": "0937-01-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 10921,
+                "eventId": "nan-tang-libiansheng",
+                "date": "0937-01-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 15665,
+                "eventId": "nan-tang-libiansheng",
+                "date": "0937-01-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "nan-tang-founded-937",
+            "wu-yang-xuzhi-become-nan-tang"
+          ],
+          "atlasTime": "0937-11-10",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "公元九三七年，杨吴权臣徐知诰废吴帝杨溥自立，国号齐，定都金陵。次年他改国号为唐，史称南唐，后来改名李昪。杨吴政权由此终结，江淮的统治权完成转移。南唐承接杨吴的基业，成为十国中最富庶的政权之一。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nan-tang-founded-937",
+                "date": "0937-11-10",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 7275,
+                "eventId": "nan-tang-founded-937",
+                "date": "0937-11-10",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 12680,
+                "eventId": "nan-tang-founded-937",
+                "date": "0937-11-10",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 17567,
+                "eventId": "nan-tang-founded-937",
+                "date": "0937-11-10",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "nan-tang-lijing-ascends",
+            "nan-tang-culture"
+          ],
+          "atlasTime": "0943-08-01",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "公元九四三年，李昪去世，其子李璟继位，是为南唐元宗。李璟继位后，南唐文化达到鼎盛，成为十国之冠。君臣唱和，词章繁盛，金陵成为南方的文化中心。但文化繁荣并未带来军事上的强盛，南唐的隐忧也在积累。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nan-tang-lijing-ascends",
+                "date": "0943-08-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 6275,
+                "eventId": "nan-tang-culture",
+                "date": "0943-08-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 11759,
+                "eventId": "nan-tang-culture",
+                "date": "0943-08-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 17202,
+                "eventId": "nan-tang-lijing-ascends",
+                "date": "0943-08-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第六章 闽地崩解与福州之争（944—946）",
+        "en": "Chapter 6: The Disintegration of Min and the Contest over Fuzhou (944–946)"
+      },
+      "music": {
+        "src": "audio/music/wd-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "liao-attack-944"
+          ],
+          "atlasTime": "0944-12-01",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九四四年，辽太宗第一次大举南侵，后晋在澶州一带抵抗。后晋虽然挡住辽军，但国力消耗严重。北方战事未息，南方的闽国又陷入内乱。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "liao-attack-944",
+                "date": "0944-12-01",
+                "zoom": 6.2,
+                "lng": 111.687,
+                "lat": 35.178
+              },
+              {
+                "atMs": 6531,
+                "eventId": "liao-attack-944",
+                "date": "0944-12-01",
+                "zoom": 6.2,
+                "lng": 111.687,
+                "lat": 35.178
+              },
+              {
+                "atMs": 11087,
+                "eventId": "liao-attack-944",
+                "date": "0944-12-01",
+                "zoom": 6.2,
+                "lng": 111.687,
+                "lat": 35.178
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "wu-yue-waterworks",
+            "min-nan-tang-conquer-min",
+            "nan-tang-destroyed-min-945",
+            "fuzhou-946",
+            "liu-congxiao-945"
+          ],
+          "atlasTime": "0945-01-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "吴越钱氏世代兴修水利、治理太湖水系、修筑海塘，两浙日渐富庶。公元九四五年，南唐乘闽国内乱出兵，自洪州、汀州进攻建州。八月建州城破，闽主王延政出降，闽国灭亡。南唐的疆域由此扩展到福建，但福州仍在李仁达手中。泉漳一带也渐自立，留从效据泉州、漳州，形成清源军。南唐虽得建州，却未能真正控制整个福建。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wu-yue-waterworks",
+                "date": "0945-01-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 7671,
+                "eventId": "min-nan-tang-conquer-min",
+                "date": "0945-02-01",
+                "toDate": "0945-03-03",
+                "zoom": 6.2,
+                "lng": 115.097,
+                "lat": 26.17
+              },
+              {
+                "atMs": 15207,
+                "eventId": "nan-tang-destroyed-min-945",
+                "date": "0945-08-01",
+                "zoom": 6.2,
+                "lng": 115.097,
+                "lat": 26.17
+              },
+              {
+                "atMs": 20590,
+                "eventId": "nan-tang-destroyed-min-945",
+                "date": "0945-08-01",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 26395,
+                "eventId": "liu-congxiao-945",
+                "date": "0945-09-01",
+                "zoom": 6.2,
+                "lng": 115.457,
+                "lat": 23.994
+              },
+              {
+                "atMs": 32827,
+                "eventId": "liu-congxiao-945",
+                "date": "0945-09-01",
+                "zoom": 6.2,
+                "lng": 115.097,
+                "lat": 26.17
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "fuzhou-946",
+            "liu-congxiao-945"
+          ],
+          "atlasTime": "0946-01-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "公元九四六年，南唐出兵攻福州，李仁达向吴越求援。吴越泛海赴援，南唐军大败，福州得以继续自立。福建的局势由此更加分裂，泉州、漳州与福州各成一方。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "fuzhou-946",
+                "date": "0946-01-01",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 5986,
+                "eventId": "fuzhou-946",
+                "date": "0946-01-01",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 11179,
+                "eventId": "fuzhou-946",
+                "date": "0946-01-01",
+                "zoom": 6.2,
+                "lng": 115.767,
+                "lat": 24.603
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第七章 辽入汴与后汉建立（947）",
+        "en": "Chapter 7: Liao Enters Bianzhou and the Later Han Is Founded (947)"
+      },
+      "music": {
+        "src": "audio/music/wd-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "liao-enters-bianzhou-947",
+            "liao-retreat-947"
+          ],
+          "atlasTime": "0947-01-10",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九四七年正月，辽太宗耶律德光率军南下，攻入汴州，俘后晋出帝。后晋灭亡，辽太宗在汴州改国号为大辽，中原大乱。辽军未能久留，耶律德光于当年北撤。五月，他病逝于栾城杀胡林，辽廷随即陷入内斗。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "liao-enters-bianzhou-947",
+                "date": "0947-01-10",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 7647,
+                "eventId": "liao-enters-bianzhou-947",
+                "date": "0947-01-10",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 13461,
+                "eventId": "liao-retreat-947",
+                "date": "0947-05-15",
+                "zoom": 6.2,
+                "lng": 111.427,
+                "lat": 37.138
+              },
+              {
+                "atMs": 17565,
+                "eventId": "liao-retreat-947",
+                "date": "0947-05-15",
+                "zoom": 6.2,
+                "lng": 111.427,
+                "lat": 37.138
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "han-founded-947",
+            "liao-enters-bianzhou-947"
+          ],
+          "atlasTime": "0947-02-15",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "契丹灭后晋后，河东节度使刘知远在太原称帝，建后汉。同年六月，刘知远进入汴州，后汉成为中原的新王朝。后汉是五代中最短的王朝，立国仅四年。中原的政权更替愈发频繁，百姓苦于战乱。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "han-founded-947",
+                "date": "0947-02-15",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 6284,
+                "eventId": "han-founded-947",
+                "date": "0947-02-15",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 12146,
+                "eventId": "han-founded-947",
+                "date": "0947-02-15",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 16736,
+                "eventId": "han-founded-947",
+                "date": "0947-02-15",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "chu-ma-civil-war",
+            "wuyue-fuzhou-947",
+            "wu-yue-hongzuo-death-947"
+          ],
+          "atlasTime": "0947-03-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "马殷死后，诸子争位，马楚由盛转衰。公元九四七年，李仁达归附吴越，吴越派张筠等接管福州。福州自此属吴越，直到公元九七八年纳土归宋。六月，吴越钱弘佐去世，其弟钱弘倧继位。南方诸国内部的权力斗争，与中原的王朝更替同时上演。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chu-ma-civil-war",
+                "date": "0947-01-01",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              },
+              {
+                "atMs": 4270,
+                "eventId": "wuyue-fuzhou-947",
+                "date": "0947-03-01",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 10408,
+                "eventId": "wuyue-fuzhou-947",
+                "date": "0947-03-01",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 15578,
+                "eventId": "wu-yue-hongzuo-death-947",
+                "date": "0947-06-22",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 20393,
+                "eventId": "wu-yue-hongzuo-death-947",
+                "date": "0947-06-22",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第八章 南方文治与后周代汉（948—951）",
+        "en": "Chapter 8: Southern Letters and the Later Zhou Replaces the Later Han (948–951)"
+      },
+      "music": {
+        "src": "audio/music/wd-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "wu-yue-hujinsi-coup-948"
+          ],
+          "atlasTime": "0948-02-12",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九四八年，吴越内牙统军使胡进思趁钱弘倧夜宴将吏，率亲兵入宫。胡进思软禁钱弘倧，迎立其弟钱弘俶，是为钱俶。这场政变没有改变吴越奉中原正朔的国策。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wu-yue-hujinsi-coup-948",
+                "date": "0948-02-12",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 7529,
+                "eventId": "wu-yue-hujinsi-coup-948",
+                "date": "0948-02-12",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 12885,
+                "eventId": "wu-yue-hujinsi-coup-948",
+                "date": "0948-02-12",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "nan-tang-wenxue",
+            "liao-nvzhen-submit"
+          ],
+          "atlasTime": "0950-01-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "公元九五零年前后，南唐词学达到鼎盛。李璟、李煜父子与冯延巳等开创南唐词派，作品流传后世。春花秋月何时了，成为南唐词章中最著名的句子之一。在战乱频仍的年代，金陵的文事显得格外醒目。而在北方，辽朝疆域东至渤海、西至阿尔泰山，女真各部皆臣属。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nan-tang-wenxue",
+                "date": "0950-01-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 4402,
+                "eventId": "nan-tang-wenxue",
+                "date": "0950-01-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 10955,
+                "eventId": "nan-tang-wenxue",
+                "date": "0950-01-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 16801,
+                "eventId": "nan-tang-wenxue",
+                "date": "0950-01-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 22101,
+                "eventId": "liao-nvzhen-submit",
+                "date": "0950-01-01",
+                "zoom": 6.2,
+                "lng": 118.777,
+                "lat": 48.366
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "han-guo-wei-suppression-950",
+            "zhou-guowei-rebellion-950",
+            "zhou-founded-951"
+          ],
+          "atlasTime": "0950-12-01",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "公元九五零年，后汉隐帝诛杀枢密使郭威家眷，郭威被迫起兵。郭威自邺都南下，十二月攻入汴州，隐帝被杀。郭威监国，次年正月称帝，国号周，史称后周。后汉灭亡，五代进入最后一个中原王朝。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "han-guo-wei-suppression-950",
+                "date": "0950-12-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 6897,
+                "eventId": "zhou-guowei-rebellion-950",
+                "date": "0950-12-01",
+                "toDate": "0950-12-31",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 12087,
+                "eventId": "zhou-founded-951",
+                "date": "0951-02-13",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 17346,
+                "eventId": "zhou-founded-951",
+                "date": "0951-02-13",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s4",
+          "eventIds": [
+            "bei-han-founded-951",
+            "bei-han-liuyun-ascend"
+          ],
+          "atlasTime": "0951-02-24",
+          "audio": "audio/c7s4-yunjian.m4a",
+          "text": {
+            "zh": "公元九五一年，后汉高祖刘知远之弟刘崇据太原称帝，国号汉，史称北汉。北汉依附辽国，与后周对抗，成为中原北方的钉子。北汉有辽为援，后周一时难以拔除。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "bei-han-founded-951",
+                "date": "0951-02-24",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 8244,
+                "eventId": "bei-han-founded-951",
+                "date": "0951-02-24",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 13790,
+                "eventId": "bei-han-founded-951",
+                "date": "0951-02-24",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第九章 高平之战与后周改革（951—955）",
+        "en": "Chapter 9: The Battle of Gaoping and the Later Zhou Reforms (951–955)"
+      },
+      "music": {
+        "src": "audio/music/wd-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "zhou-guo-wei-reform-951"
+          ],
+          "atlasTime": "0951-03-01",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "后周太祖郭威即位后，颁令减免赋税、整顿吏治、抑制佛教。这些措施减轻了百姓负担，也使后周的财政逐渐恢复。郭威出身行伍，深知民间疾苦，改革从务实处入手。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhou-guo-wei-reform-951",
+                "date": "0951-03-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 6772,
+                "eventId": "zhou-guo-wei-reform-951",
+                "date": "0951-03-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 12766,
+                "eventId": "zhou-guo-wei-reform-951",
+                "date": "0951-03-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "chai-rong-ascends-954",
+            "gaoping-battle-954"
+          ],
+          "atlasTime": "0954-02-26",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "公元九五四年，郭威养子柴荣继位，是为后周世宗。同年三月，北汉联合辽军南下，柴荣亲征迎敌。后周军在高平大败北汉与辽联军，柴荣的威信由此确立。高平之战是五代后期的重要转折，后周开始掌握主动。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chai-rong-ascends-954",
+                "date": "0954-02-26",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 5417,
+                "eventId": "gaoping-battle-954",
+                "date": "0954-03-15",
+                "zoom": 6.2,
+                "lng": 109.707,
+                "lat": 35.087
+              },
+              {
+                "atMs": 10560,
+                "eventId": "gaoping-battle-954",
+                "date": "0954-03-15",
+                "zoom": 6.2,
+                "lng": 109.707,
+                "lat": 35.087
+              },
+              {
+                "atMs": 16537,
+                "eventId": "gaoping-battle-954",
+                "date": "0954-03-15",
+                "zoom": 6.2,
+                "lng": 109.707,
+                "lat": 35.087
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "zhou-caidiao-954",
+            "zhou-chai-rong-supress-buddhism-955",
+            "zhou-chai-rong-reform-955"
+          ],
+          "atlasTime": "0954-06-01",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "公元九五四年，柴荣颁《均田图》与《定租赋诏》，平均田赋，减轻农民负担。公元九五五年，他又整顿佛教，停无名僧尼、毁私建佛寺、收铜铸钱。同年，柴荣选天下精锐充实殿前诸班，并定下先南后北的统一方针。财政、军事与宗教三方面的整顿，使后周国力迅速上升。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhou-caidiao-954",
+                "date": "0954-06-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 8064,
+                "eventId": "zhou-chai-rong-supress-buddhism-955",
+                "date": "0955-07-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 15775,
+                "eventId": "zhou-chai-rong-reform-955",
+                "date": "0955-08-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 22899,
+                "eventId": "zhou-chai-rong-reform-955",
+                "date": "0955-08-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s4",
+          "eventIds": [
+            "zhou-qinfeng-campaign-955"
+          ],
+          "atlasTime": "0955-05-01",
+          "audio": "audio/c8s4-yunjian.m4a",
+          "text": {
+            "zh": "公元九五五年，柴荣命王景、向训进攻后蜀，争夺秦岭以北的州县。后周军历时数月，夺取秦、凤、阶、成四州。后蜀被逐出秦岭以北，后周的西线得以稳固。这场胜利也为后周下一步南下淮南创造了条件。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhou-qinfeng-campaign-955",
+                "date": "0955-05-01",
+                "zoom": 6.2,
+                "lng": 102.497,
+                "lat": 33.785
+              },
+              {
+                "atMs": 7414,
+                "eventId": "zhou-qinfeng-campaign-955",
+                "date": "0955-05-01",
+                "zoom": 6.2,
+                "lng": 102.497,
+                "lat": 33.785
+              },
+              {
+                "atMs": 13192,
+                "eventId": "zhou-qinfeng-campaign-955",
+                "date": "0955-05-01",
+                "zoom": 6.2,
+                "lng": 102.497,
+                "lat": 33.785
+              },
+              {
+                "atMs": 18031,
+                "eventId": "zhou-qinfeng-campaign-955",
+                "date": "0955-05-01",
+                "toDate": "0955-05-31",
+                "zoom": 6.2,
+                "lng": 102.497,
+                "lat": 33.785
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第十章 后周征淮南（952—958）",
+        "en": "Chapter 10: The Later Zhou Campaigns in Huainan (952–958)"
+      },
+      "music": {
+        "src": "audio/music/wd-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "wu-ping-952"
+          ],
+          "atlasTime": "0952-10-01",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九五二年，南唐灭马楚后以边镐镇长沙，楚地将领不服。朗州将刘言遣王逵、周行逢等攻长沙，边镐弃城而走。湖南复归本地军将，此后周行逢据之，史称武平。武平据有湖南，成为当地的实际割据者。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wu-ping-952",
+                "date": "0952-10-01",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              },
+              {
+                "atMs": 6777,
+                "eventId": "wu-ping-952",
+                "date": "0952-10-01",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              },
+              {
+                "atMs": 12856,
+                "eventId": "wu-ping-952",
+                "date": "0952-10-01",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              },
+              {
+                "atMs": 18637,
+                "eventId": "wu-ping-952",
+                "date": "0952-10-01",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "zhou-fenglin-956"
+          ],
+          "atlasTime": "0956-01-31",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "公元九五六年正月，后周攻取凤州、文州，后蜀失去秦岭要地。凤州一失，后蜀的北部门户洞开。后周在西线、南线同时得手，统一的势头逐渐显现。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "zhou-fenglin-956",
+                "date": "0956-01-31",
+                "zoom": 6.2,
+                "lng": 103.397,
+                "lat": 33.068
+              },
+              {
+                "atMs": 7060,
+                "eventId": "zhou-fenglin-956",
+                "date": "0956-01-31",
+                "zoom": 6.2,
+                "lng": 103.397,
+                "lat": 33.068
+              },
+              {
+                "atMs": 11520,
+                "eventId": "zhou-fenglin-956",
+                "date": "0956-01-31",
+                "zoom": 6.2,
+                "lng": 103.397,
+                "lat": 33.068
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s3",
+          "eventIds": [
+            "zhou-campaign-southern-tang-956-958",
+            "zhou-shouzhou-siege-956",
+            "zhou-qingliu-956"
+          ],
+          "atlasTime": "0956-02-01",
+          "audio": "audio/c9s3-yunjian.m4a",
+          "text": {
+            "zh": "公元九五六年，柴荣三次亲征淮南，后周与南唐拉锯两年。后周军围攻寿州，南唐守将刘仁赡坚守近一年，城破后不食而死。公元九五六年，赵匡胤率奇兵夜袭清流关，斩南唐大将皇甫晖，一战成名。后周最终夺取淮南十四州，南唐去帝号，自称江南国主。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhou-campaign-southern-tang-956-958",
+                "date": "0956-02-01",
+                "zoom": 6.2,
+                "lng": 113.567,
+                "lat": 31.837
+              },
+              {
+                "atMs": 6543,
+                "eventId": "zhou-shouzhou-siege-956",
+                "date": "0956-02-01",
+                "toDate": "0956-03-02",
+                "zoom": 6.2,
+                "lng": 113.567,
+                "lat": 31.837
+              },
+              {
+                "atMs": 14107,
+                "eventId": "zhou-qingliu-956",
+                "date": "0956-04-01",
+                "zoom": 6.2,
+                "lng": 114.007,
+                "lat": 31.463
+              },
+              {
+                "atMs": 22640,
+                "eventId": "zhou-campaign-southern-tang-956-958",
+                "date": "0958-05-01",
+                "zoom": 6.2,
+                "lng": 113.567,
+                "lat": 31.837
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "title": {
+        "zh": "第十一章 柴荣北伐与陈桥兵变（959—961）",
+        "en": "Chapter 11: Chai Rong’s Northern Campaign and the Chenqiao Mutiny (959–961)"
+      },
+      "music": {
+        "src": "audio/music/wd-10.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c10s1",
+          "eventIds": [
+            "zhou-northern-expedition-959",
+            "zhou-kaideng-959"
+          ],
+          "atlasTime": "0959-04-01",
+          "audio": "audio/c10s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九五九年，柴荣率军北伐辽国，意图收复燕云。后周军连克瓦桥、益津、淤口三关，辽军不战而退，关南尽归后周。就在北伐顺利推进时，柴荣突然病倒。他只得班师回汴，北伐的成果未能继续扩大。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhou-northern-expedition-959",
+                "date": "0959-04-01",
+                "toDate": "0959-05-01",
+                "zoom": 6.2,
+                "lng": 112.777,
+                "lat": 38.148
+              },
+              {
+                "atMs": 5682,
+                "eventId": "zhou-kaideng-959",
+                "date": "0959-05-19",
+                "zoom": 6.2,
+                "lng": 113.027,
+                "lat": 38.3
+              },
+              {
+                "atMs": 13040,
+                "eventId": "zhou-kaideng-959",
+                "date": "0959-05-19",
+                "zoom": 6.2,
+                "lng": 113.277,
+                "lat": 38.451
+              },
+              {
+                "atMs": 17277,
+                "eventId": "zhou-kaideng-959",
+                "date": "0959-05-19",
+                "zoom": 6.2,
+                "lng": 113.277,
+                "lat": 38.451
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s2",
+          "eventIds": [
+            "chenqiao-planning-959"
+          ],
+          "atlasTime": "0959-06-19",
+          "audio": "audio/c10s2-yunjian.m4a",
+          "text": {
+            "zh": "公元九五九年六月，柴荣病逝，年仅三十九岁。七岁的幼帝柴宗训继位，孤儿寡母，兵权落于殿前都点检赵匡胤之手。主少国疑，后周的最高权力出现真空。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "chenqiao-planning-959",
+                "date": "0959-06-19",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 5143,
+                "eventId": "chenqiao-planning-959",
+                "date": "0959-06-19",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 12391,
+                "eventId": "chenqiao-planning-959",
+                "date": "0959-06-19",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s3",
+          "eventIds": [
+            "chenqiao-mutiny-960",
+            "song-yellow-robe",
+            "chenqiao-planning-959"
+          ],
+          "atlasTime": "0960-02-03",
+          "audio": "audio/c10s3-yunjian.m4a",
+          "text": {
+            "zh": "公元九六零年正月，赵匡胤率军北上抵御辽兵，行至陈桥驿。部下将黄袍披在他身上，拥立他为帝，史称黄袍加身。赵匡胤回师汴州，后周恭帝禅让，北宋建立。关于兵变是否出于赵匡胤授意，史书另有异说，通行说法是部下拥立。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "chenqiao-mutiny-960",
+                "date": "0960-02-03",
+                "toDate": "0960-02-04",
+                "zoom": 6.2,
+                "lng": 110.952,
+                "lat": 34.072
+              },
+              {
+                "atMs": 6501,
+                "eventId": "song-yellow-robe",
+                "date": "0960-02-04",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.987
+              },
+              {
+                "atMs": 12307,
+                "eventId": "song-yellow-robe",
+                "date": "0960-02-04",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 17456,
+                "eventId": "song-yellow-robe",
+                "date": "0960-02-04",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.987
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s4",
+          "eventIds": [
+            "song-zhao-pu-strategy",
+            "song-bingquan",
+            "song-cafang-harmony"
+          ],
+          "atlasTime": "0960-07-01",
+          "audio": "audio/c10s4-yunjian.m4a",
+          "text": {
+            "zh": "公元九六零年，宰相赵普献先南后北、先易后难统一方略。公元九六一年，北宋确立枢密院掌兵、中书门下掌政的二府制。同年，按通行说法，赵匡胤设晚宴解除将领兵权，加强中央集权。这些安排防止了唐末藩镇割据的重演，也为统一战争准备了条件。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "song-zhao-pu-strategy",
+                "date": "0960-07-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 6809,
+                "eventId": "song-bingquan",
+                "date": "0961-01-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 13414,
+                "eventId": "song-cafang-harmony",
+                "date": "0961-08-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 21095,
+                "eventId": "song-cafang-harmony",
+                "date": "0961-08-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "title": {
+        "zh": "第十二章 北宋先南后北：荆湖与后蜀（963—965）",
+        "en": "Chapter 12: South First: Jinghu and the Later Shu (963–965)"
+      },
+      "music": {
+        "src": "audio/music/wd-11.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c11s1",
+          "eventIds": [
+            "song-feigned-invasion-963",
+            "song-jiangling-jingnan",
+            "song-chu-ma-changsha"
+          ],
+          "atlasTime": "0963-02-01",
+          "audio": "audio/c11s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九六三年，北宋以讨伐张文表为名，借道荆南。荆南高继冲主动纳土，宋军兵不血刃取得江陵。宋军随即南下，平定湖南，执武平主周保权。荆南与湖南入手，北宋打开了南方的通道。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "song-feigned-invasion-963",
+                "date": "0963-02-01",
+                "zoom": 6.2,
+                "lng": 108.957,
+                "lat": 29.516
+              },
+              {
+                "atMs": 5657,
+                "eventId": "song-jiangling-jingnan",
+                "date": "0963-02-22",
+                "zoom": 6.2,
+                "lng": 108.957,
+                "lat": 29.516
+              },
+              {
+                "atMs": 10958,
+                "eventId": "song-chu-ma-changsha",
+                "date": "0963-03-15",
+                "zoom": 6.2,
+                "lng": 108.957,
+                "lat": 29.516
+              },
+              {
+                "atMs": 16204,
+                "eventId": "song-chu-ma-changsha",
+                "date": "0963-03-15",
+                "zoom": 6.2,
+                "lng": 108.957,
+                "lat": 29.516
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s2",
+          "eventIds": [
+            "song-destroyed-hou-shu-965",
+            "song-hou-shu-mengchang",
+            "song-zhao-pu-strategy"
+          ],
+          "atlasTime": "0965-02-14",
+          "audio": "audio/c11s2-yunjian.m4a",
+          "text": {
+            "zh": "公元九六五年，北宋命王全斌、崔彦进率军从北路入蜀，刘光义从东路夹击。两路宋军进展迅速，后蜀军队难以抵挡。后蜀后主孟昶出降，被俘至汴州，次年病逝。后蜀灭亡，北宋取得四川，南方诸国更加孤立。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "song-destroyed-hou-shu-965",
+                "date": "0965-02-14",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 8631,
+                "eventId": "song-destroyed-hou-shu-965",
+                "date": "0965-02-14",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 13247,
+                "eventId": "song-hou-shu-mengchang",
+                "date": "0965-02-14",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 18192,
+                "eventId": "song-destroyed-hou-shu-965",
+                "date": "0965-02-14",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s3",
+          "eventIds": [
+            "song-destroyed-hou-shu-965"
+          ],
+          "atlasTime": "0965-03-01",
+          "audio": "audio/c11s3-yunjian.m4a",
+          "text": {
+            "zh": "后蜀立国三十余年，孟昶前期勤政，后期渐趋奢靡。后蜀灭亡，北宋取得四川，南方诸国更加孤立。四川的财富与险要，使北宋更坚定了统一南方的决心。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "song-destroyed-hou-shu-965",
+                "date": "0965-02-14",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 5939,
+                "eventId": "song-destroyed-hou-shu-965",
+                "date": "0965-02-14",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              },
+              {
+                "atMs": 11343,
+                "eventId": "song-destroyed-hou-shu-965",
+                "date": "0965-02-14",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.839
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "title": {
+        "zh": "第十三章 灭南汉与南唐（970—975）",
+        "en": "Chapter 13: The Conquest of Southern Han and Southern Tang (970–975)"
+      },
+      "music": {
+        "src": "audio/music/wd-12.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c12s1",
+          "eventIds": [
+            "song-destroyed-nan-han-970",
+            "song-nan-han-tongguan"
+          ],
+          "atlasTime": "0970-03-01",
+          "audio": "audio/c12s1-yunjian.m4a",
+          "text": {
+            "zh": "公元九七零年，北宋命潘美率军南下，水陆并进攻打南汉。宋军攻破广州，南汉后主出降，被封为恩赦侯。南汉据岭南五十余年，至此归入北宋。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "song-destroyed-nan-han-970",
+                "date": "0970-03-01",
+                "zoom": 6.2,
+                "lng": 110.037,
+                "lat": 22.242
+              },
+              {
+                "atMs": 6484,
+                "eventId": "song-nan-han-tongguan",
+                "date": "0970-03-01",
+                "zoom": 6.2,
+                "lng": 110.037,
+                "lat": 22.242
+              },
+              {
+                "atMs": 12095,
+                "eventId": "song-destroyed-nan-han-970",
+                "date": "0970-03-01",
+                "toDate": "0970-03-31",
+                "zoom": 6.2,
+                "lng": 110.037,
+                "lat": 22.242
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s2",
+          "eventIds": [
+            "song-nan-tang-pontoon",
+            "song-cao-bin-jinling"
+          ],
+          "atlasTime": "0974-11-01",
+          "audio": "audio/c12s2-yunjian.m4a",
+          "text": {
+            "zh": "公元九七四年，北宋在采石矶架设长江浮桥，大军渡江直逼金陵。曹彬为帅，水陆两路合围金陵，李煜坚守一年。南唐的长江防线未能挡住宋军。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "song-nan-tang-pontoon",
+                "date": "0974-11-01",
+                "zoom": 6.2,
+                "lng": 115.402,
+                "lat": 31.04
+              },
+              {
+                "atMs": 7282,
+                "eventId": "song-cao-bin-jinling",
+                "date": "0974-11-01",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 12951,
+                "eventId": "song-nan-tang-pontoon",
+                "date": "0974-11-01",
+                "zoom": 6.2,
+                "lng": 115.247,
+                "lat": 30.838
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s3",
+          "eventIds": [
+            "song-caobin-jinling-breach",
+            "song-destroyed-nan-tang-975",
+            "song-liyu-bianzhou"
+          ],
+          "atlasTime": "0975-11-27",
+          "audio": "audio/c12s3-yunjian.m4a",
+          "text": {
+            "zh": "公元九七五年十一月，金陵城破，李煜肉袒出降。南唐灭亡，李煜被俘至汴州，北宋封他为违命侯。三年后，他因唱《虞美人》为宋太宗毒杀。春花秋月何时了，成为南唐词学最后的绝唱。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "song-caobin-jinling-breach",
+                "date": "0975-11-27",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 5375,
+                "eventId": "song-destroyed-nan-tang-975",
+                "date": "0975-11-27",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 10818,
+                "eventId": "song-liyu-bianzhou",
+                "date": "0975-12-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 15716,
+                "eventId": "song-liyu-bianzhou",
+                "date": "0975-12-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s4",
+          "eventIds": [
+            "song-liyu-bianzhou"
+          ],
+          "atlasTime": "0975-12-01",
+          "audio": "audio/c12s4-yunjian.m4a",
+          "text": {
+            "zh": "李煜在汴州的囚居生活中，写下了许多追忆故国的词章。他的词风由早年的绮丽转为沉痛，境界为之一变。南唐虽亡，其词学与文脉却影响了北宋一代。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "song-liyu-bianzhou",
+                "date": "0975-12-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 5768,
+                "eventId": "song-liyu-bianzhou",
+                "date": "0975-12-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              },
+              {
+                "atMs": 11289,
+                "eventId": "song-liyu-bianzhou",
+                "date": "0975-12-01",
+                "zoom": 6.2,
+                "lng": 111.117,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "title": {
+        "zh": "第十四章 吴越纳土与北汉灭亡（978—979）",
+        "en": "Chapter 14: Wuyue’s Submission and the Fall of Northern Han (978–979)"
+      },
+      "music": {
+        "src": "audio/music/wd-13.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c13s1",
+          "eventIds": [
+            "wu-yue-surrenders-978",
+            "song-wuyue-qianshu",
+            "chen-hongjin-978"
+          ],
+          "atlasTime": "0978-05-01",
+          "audio": "audio/c13s1-yunjian.m4a",
+          "text": {
+            "zh": "南唐灭亡后，吴越国王钱俶见大势已去。公元九七八年，钱俶纳土归宋，两浙兵不血刃实现和平统一。同年，清源军节度使陈洪进纳土，泉、漳二州归宋。南方割据至此基本结束，北宋的目光转向北方。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wu-yue-surrenders-978",
+                "date": "0978-05-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 4538,
+                "eventId": "song-wuyue-qianshu",
+                "date": "0978-05-01",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.446
+              },
+              {
+                "atMs": 11291,
+                "eventId": "chen-hongjin-978",
+                "date": "0978-05-01",
+                "zoom": 6.2,
+                "lng": 115.457,
+                "lat": 23.994
+              },
+              {
+                "atMs": 17387,
+                "eventId": "chen-hongjin-978",
+                "date": "0978-05-01",
+                "zoom": 6.2,
+                "lng": 115.457,
+                "lat": 23.994
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s2",
+          "eventIds": [
+            "song-destroyed-bei-han-979",
+            "song-beihan-taiyuan"
+          ],
+          "atlasTime": "0979-06-03",
+          "audio": "audio/c13s2-yunjian.m4a",
+          "text": {
+            "zh": "公元九七九年，宋太宗赵光义亲征太原，攻打北汉。宋军先击败辽国援军，随后攻破太原城。北汉末帝刘继元出降，五代十国至此终结。从公元九零七年朱温建后梁算起，分裂局面延续了七十余年。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "song-destroyed-bei-han-979",
+                "date": "0979-06-03",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 6226,
+                "eventId": "song-beihan-taiyuan",
+                "date": "0979-06-03",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 11127,
+                "eventId": "song-destroyed-bei-han-979",
+                "date": "0979-06-03",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 15538,
+                "eventId": "song-destroyed-bei-han-979",
+                "date": "0979-06-03",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s3",
+          "eventIds": [
+            "song-liao-gaolianghe"
+          ],
+          "atlasTime": "0979-07-01",
+          "audio": "audio/c13s3-yunjian.m4a",
+          "text": {
+            "zh": "灭北汉后，赵光义乘胜北伐辽国，意图收复燕云。宋军在高梁河惨败，赵光义乘驴车南逃。此后二十五年，宋辽维持对峙，北宋未能收复燕云。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "song-liao-gaolianghe",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 112.977,
+                "lat": 39.209
+              },
+              {
+                "atMs": 5597,
+                "eventId": "song-liao-gaolianghe",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 112.977,
+                "lat": 39.209
+              },
+              {
+                "atMs": 10416,
+                "eventId": "song-liao-gaolianghe",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 112.977,
+                "lat": 39.209
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c13s4",
+          "eventIds": [
+            "song-liao-gaolianghe",
+            "jin-xiongzhou-cession-936"
+          ],
+          "atlasTime": "0979-07-01",
+          "audio": "audio/c13s4-yunjian.m4a",
+          "text": {
+            "zh": "五代十国七十余年的分裂，至此告一段落。中原五次易代，南方诸国先后归宋，统一成为大势。但燕云十六州仍在辽国手中，宋辽对峙的局面长期延续。这段分裂与重组的经历，为北宋的制度与边防留下了深刻印记。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "song-liao-gaolianghe",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 112.977,
+                "lat": 39.209
+              },
+              {
+                "atMs": 4501,
+                "eventId": "song-liao-gaolianghe",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 112.977,
+                "lat": 39.209
+              },
+              {
+                "atMs": 10070,
+                "eventId": "song-liao-gaolianghe",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 112.777,
+                "lat": 39.26
+              },
+              {
+                "atMs": 16349,
+                "eventId": "song-liao-gaolianghe",
+                "date": "0979-07-01",
+                "zoom": 6.2,
+                "lng": 112.977,
+                "lat": 39.209
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}

@@ -293,6 +293,17 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
+五代十国专题首版讲解音频（14 章 / 50 段 / 195 句 / 4597 字 / 约 19.2 分钟；2026-12-19）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+
+- 文本：由 `scripts/story-src/wu-dai-shi-guo-ch0-4.mjs`、`wu-dai-shi-guo-ch5-9.mjs`、`wu-dai-shi-guo-ch10-13.mjs` 生成，对照
+  `data/atlases/wu-dai-shi-guo/events/events.json` 全部 97 条既有事件（893 钱镠镇海至 979 高梁河之战，未新增或改写事件、路线、疆域面），
+  经 `scripts/build-wu-dai-shi-guo-story.mjs` 写入 `data/atlases/wu-dai-shi-guo/stories/wu-dai-shi-guo.json`；
+- 音频：`data/atlases/wu-dai-shi-guo/audio/<段id>-yunjian.m4a`（与长征专题同规格：
+  `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
+- 配乐：`data/atlases/wu-dai-shi-guo/audio/music/wd-00.m4a` … `wd-13.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps 立体声，
+  时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
+- 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
+
 ## 背景音乐（原创合成）
 
 长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：

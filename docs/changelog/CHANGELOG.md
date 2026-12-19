@@ -1,3 +1,21 @@
+## 2026-12-19 · 五代十国语音讲解上线（14 章 / 50 段）
+
+### Added
+- 新增 `data/atlases/wu-dai-shi-guo/stories/wu-dai-shi-guo.json`：14 章 / 50 段 / 195 句 / 4597 字 / 约 19.2 分钟，覆盖 `events.json` 全部 97 条既有事件（893 钱镠任镇海军节度使至 979 高梁河之战）。
+- 分章源文件 `scripts/story-src/wu-dai-shi-guo-ch0-4.mjs`、`wu-dai-shi-guo-ch5-9.mjs`、`wu-dai-shi-guo-ch10-13.mjs`；生成器 `scripts/build-wu-dai-shi-guo-story.mjs`，按句自动求命中事件包围盒写入安全区镜头，段内 cue 日期严格非降序。
+- 50 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；`c0s2` 实测 −19.4 LUFS / −1.4 dBTP，`c8s2` −19.4 / −1.0，`c10s3` −19.6 / −1.0）；14 章原创配乐 `wd-00..13.m4a`（`score.py`，AAC 64kbps 立体声，D/C/E/G 小调轮换，均比对应章旁白多 2.0 秒）。
+- 5 段免费试听（10.0%）：`c0s3`、`c8s2`、`c10s3`、`c12s3`、`c13s2`；`manifest.story` 登记 `stories/wu-dai-shi-guo.json`，`updatedAt` 2026-12-19；沿用 `access: members` + `requiredFeature: voice`。
+- 数据只做加法：`manifest.timeRange.end` 由 `0979-06-30` 扩至 `0979-12-31`，消除 `song-liao-gaolianghe`（0979-07-01）越界警告；97 条事件、69 段路线、73 个疆域面与 `route-endpoints.allow.json`（1 条）均未增删或改写，未新增 `land-legs` 豁免。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（13 个专题 / 2895 事件 / 1720 路线段；12 个故事 / 647 段）；`pnpm check:story --atlas wu-dai-shi-guo --strict`：段 50 / 句 195 / 时长 1154.1s，J1 未绑定 0 / 本段无命中 0（无地名叙述句 126）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；`check:land --atlas wu-dai-shi-guo` 1 条航线 0 段穿越陆地、0 处待处理。
+- 录音前模拟审计订正事件 id、7 处段内日期倒退与「魏州」未绑定；正式录音 50 段一次成功后，逐句复核史实，同批重录 13 段（`c0s2`、`c0s3`、`c1s1`、`c1s2`、`c1s4`、`c2s1`、`c2s3`、`c3s2`、`c3s3`、`c4s2`、`c6s3`、`c9s1`、`c10s4`）：修正 907 年「后梁册封前蜀/南汉/闽/马楚」的时代错置、937 年「正月」改「一月」、941 年石敬瑭死后时间错置、杨吴「禅让」、杯酒释兵权补「通行说法」等；同步重建 timing、cues 与 14 章配乐。50 份 timing 与文本逐字一致。
+- `pnpm build:search-index`：`dataVersion` `2026-12-19-1c6c9b6b5c98`；纯数据/脚本/文档提交，版本保持 `1.0.368`。
+
+### Docs
+- `docs/research/2026-12-19-五代十国语音讲解核对与审听.md`、`docs/conversations/2026-12-19-五代十国语音讲解制作.md`；更新 `ATTRIBUTION.md`、分期计划执行状态。
+
 ## 2026-12-19 · 明清语音讲解上线（15 章 / 58 段）
 
 ### Added
