@@ -23,7 +23,7 @@ export const ch8 = {
         { t: '九月五日，第一野战军解放西宁，青海全境解放。', event: 'xining-liberation-1949-09-05' },
         { t: '九月二十三日，第一野战军第十九兵团解放银川，宁夏战役胜利结束。', event: 'yinchuan-liberation-1949-09-23' },
         { t: '九月二十五日、二十六日，国民党新疆警备总司令陶峙岳和省政府主席包尔汉分别通电起义，新疆和平解放。', event: 'xinjiang-peaceful-liberation-1949-09-25' },
-        { t: '随后第一野战军第一兵团进军新疆，西北全境获得解放。', event: 'xinjiang-peaceful-liberation-1949-09-25' },
+        { t: '西北全境获得解放，为新中国成立创造了有利条件。', event: 'xinjiang-peaceful-liberation-1949-09-25' },
       ],
     },
     {

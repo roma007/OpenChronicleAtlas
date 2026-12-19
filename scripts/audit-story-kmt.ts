@@ -38,7 +38,7 @@ const TROOP =
   /(国民党军|敌军|蒋军|中央军|湘军|粤军|桂军|川军|黔军|滇军|陕军|晋绥军|东北军|西北军|马家军|白军|民团|保安团|保安队|嫡系部队|十九路军|蒋介石|蒋中正|薛岳|周浑元|吴奇伟|郭勋祺|孙渡|刘湘|顾祝同|陈济棠|何键|井岳秀|高桂滋|傅作义|阎锡山|孙楚|李生达|汤恩伯|蒋鼎文|卫立煌|张治中|胡宗南|毛炳文|马鸿逵|马鸿宾|马步芳|马步青|鲁大昌|李默庵|俞济时|余汉谋|陈诚|白崇禧|黄绍竑|何柱国|王以哲|董英斌|杨虎城|冯钦哉|宋希濂|李延年|李玉堂|刘建绪|李云杰|万耀煌|王家烈|侯之担|龙云|刘文辉|杨森|骑兵旅|骑兵团)/;
 
 /** 已逐条确认「无需国民党军路线」的句子（政治评论、指挥机构、红军自身行动等）。 */
-const NO_ROUTE_SENTENCES: Array<{ segmentId: string; match: string; reason: string }> = [
+const LONG_MARCH_NO_ROUTE_SENTENCES: Array<{ segmentId: string; match: string; reason: string }> = [
   { segmentId: 'c1s3d', match: '铁桶计划', reason: '军事会议与计划，已有国民党军事件标记' },
   { segmentId: 'c3s8b', match: '参谋团入川', reason: '指挥机构入川，已有国民党军事件标记' },
   { segmentId: 'c3s8b', match: '各有各的算盘', reason: '评论句' },
@@ -60,6 +60,33 @@ const NO_ROUTE_SENTENCES: Array<{ segmentId: string; match: string; reason: stri
   { segmentId: 'c15s4', match: '牵制了国民党军一批兵力', reason: '政治评价句（红十军团牵制作用，无具体国民党军路线）' },
   { segmentId: 'c1s2', match: '草签', reason: '国共初步协定（已有国民党军事件）' },
 ];
+interface AllowEntry {
+  segmentId: string;
+  match: string;
+  reason: string;
+}
+
+/** 非 long-march 专题可从 `<atlas>/kmt-story.allow.json` 读取逐句豁免；每条必须写 reason。 */
+function loadAllowlist(atlasId: string): AllowEntry[] {
+  if (atlasId === 'long-march') return LONG_MARCH_NO_ROUTE_SENTENCES;
+  const file = path.resolve('data/atlases', atlasId, 'kmt-story.allow.json');
+  if (!fs.existsSync(file)) return [];
+  const entries = JSON.parse(fs.readFileSync(file, 'utf8')) as AllowEntry[];
+  for (const entry of entries) {
+    if (!entry.segmentId || !entry.match || !entry.reason?.trim()) {
+      throw new Error(`${file} 每条豁免须包含 segmentId / match / reason：${JSON.stringify(entry)}`);
+    }
+  }
+  return entries;
+}
+
+function parseAtlasId(argv: string[]): string {
+  const index = argv.indexOf('--atlas');
+  if (index < 0) return 'long-march';
+  const value = argv[index + 1];
+  if (!value) throw new Error('--atlas 需要专题 id');
+  return value;
+}
 
 function pxPerDegree(zoom: number): number {
   return (256 * 2 ** zoom) / 360;
@@ -93,8 +120,9 @@ interface Row {
   hasKmtEvent: boolean;
 }
 
-async function audit(): Promise<{ total: number; ok: number; rows: Row[]; allowed: number }> {
-  const root = path.resolve('data/atlases/long-march');
+async function audit(atlasId: string): Promise<{ total: number; ok: number; rows: Row[]; allowed: number }> {
+  const root = path.resolve('data/atlases', atlasId);
+  const noRouteSentences = loadAllowlist(atlasId);
   const dataset = await loadAtlas(path.join(root, 'manifest.json'), {
     dataSource: new FsDataSource(),
   });
@@ -162,7 +190,7 @@ async function audit(): Promise<{ total: number; ok: number; rows: Row[]; allowe
         for (const [i, cue] of timing.cues.entries()) {
           applyCue(cueAt(cue.startMs));
           if (!TROOP.test(cue.text)) continue;
-          const allow = NO_ROUTE_SENTENCES.find(
+          const allow = noRouteSentences.find(
             (item) => item.segmentId === segment.id && cue.text.includes(item.match),
           );
           if (allow) {
@@ -222,10 +250,18 @@ async function audit(): Promise<{ total: number; ok: number; rows: Row[]; allowe
   return { total, ok, rows, allowed };
 }
 
-void audit()
+let atlasId = 'long-march';
+try {
+  atlasId = parseAtlasId(process.argv.slice(2));
+} catch (error) {
+  console.error((error as Error).message);
+  process.exit(2);
+}
+
+void audit(atlasId)
   .then(({ total, ok, rows, allowed }) => {
     console.log(
-      `== 讲解 × 国民党军路线审计 ==\n检查 ${total} 句（另登记无需路线 ${allowed} 句）：` +
+      `== 讲解 × 国民党军路线审计 · ${atlasId} ==\n检查 ${total} 句（另登记无需路线 ${allowed} 句）：` +
         `有画面内有效国民党军路线 ${ok} 句，缺口 ${rows.length} 句`,
     );
     for (const r of rows) {

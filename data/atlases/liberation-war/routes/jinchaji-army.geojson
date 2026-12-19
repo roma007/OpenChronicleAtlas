@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.57,
+            38.14
+          ],
+          [
+            114.51,
+            38.04
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "jinchaji-army",
+        "startDate": "1947-11-06",
+        "endDate": "1947-11-12",
+        "order": 1,
+        "segmentType": "advance",
+        "name": {
+          "zh": "正定—石家庄",
+          "en": "Zhengding–Shijiazhuang"
+        },
+        "description": {
+          "zh": "晋察冀野战军攻克石家庄。路线为示意简化。",
+          "en": "Shanxi–Chahar–Hebei Field Army captures Shijiazhuang. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    }
+  ]
+}
