@@ -51,7 +51,7 @@ export const ch1 = {
         { t: '一九四六年十月十一日，国民党军傅作义部占领晋察冀解放区首府张家口。', event: 'kmt-capture-zhangjiakou-1946-10-11' },
         { t: '国民党当局随后不顾政协协议，筹备召开一党包办的国民大会，国共和谈濒于破裂。', event: 'kmt-capture-zhangjiakou-1946-10-11' },
         { t: '十二月二十四日，北平发生美军士兵强奸北京大学女学生沈崇事件，激起全国人民的愤怒。', event: 'shen-chong-incident-1946-12-24' },
-        { t: '十二月三十日，北平学生举行抗议美军暴行的游行，随后上海、南京等地学生纷纷响应。', event: 'shen-chong-incident-1946-12-24', bind: ['marshall-mission-1945-12-20', 'nanjing-surrender-1945-09-09'] },
+        { t: '十二月三十日，北平学生举行抗议美军暴行的游行，随后上海、南京等地学生纷纷响应。', event: 'beiping-student-protest-1946-12-30', bind: ['shen-chong-incident-1946-12-24', 'marshall-mission-1945-12-20', 'nanjing-surrender-1945-09-09'] },
       ],
     },
   ],

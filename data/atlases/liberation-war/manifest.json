@@ -37,6 +37,8 @@
     "routes/second-field-army.geojson",
     "routes/third-field-army.geojson",
     "routes/fourth-field-army.geojson",
+    "routes/jinchaji-army.geojson",
+    "routes/jinjiluyu-army.geojson",
     "routes/north-china-army.geojson",
     "routes/soviet-army.geojson",
     "routes/kmt-forces.geojson"
@@ -55,8 +57,8 @@
       "color": "#7F1D1D",
       "order": 1,
       "description": {
-        "zh": "中共中央机关、重大会议、政策文件与转战陕北、进驻北平的政治行程。",
-        "en": "CCP Central Committee organs, major meetings, policy documents and political movements from northern Shaanxi to Beiping."
+        "zh": "中共中央机关、重大会议、政策文件，以及 1945 年赴重庆谈判、1947—1948 年转战陕北、进驻西柏坡和北平的政治行程。",
+        "en": "CCP Central Committee organs, major meetings and policy documents, including the 1945 Chongqing negotiations and the 1947–49 moves from northern Shaanxi to Xibaipo and Beiping."
       }
     },
     {
@@ -68,8 +70,8 @@
       "color": "#B91C1C",
       "order": 2,
       "description": {
-        "zh": "西北野战军、第一野战军，转战陕北、收复延安、扶眉与兰州战役。",
-        "en": "Northwest Field Army and First Field Army in northern Shaanxi, the Fumei and Lanzhou campaigns."
+        "zh": "西北野战兵团（1947.3）、西北野战军（1947.7）与第一野战军（1949.2改称），转战陕北、收复延安、扶眉、兰州等战役。",
+        "en": "Northwest Field Corps (March 1947), Northwest Field Army (July 1947) and First Field Army (renamed February 1949); northern Shaanxi, Fumei and Lanzhou campaigns."
       }
     },
     {
@@ -81,8 +83,8 @@
       "color": "#DC2626",
       "order": 3,
       "description": {
-        "zh": "晋冀鲁豫野战军、中原野战军与第二野战军，上党、邯郸、定陶、鲁西南、千里跃进大别山、淮海与渡江。",
-        "en": "Shanxi–Hebei–Shandong–Henan, Central Plains and Second Field Army forces from Shangdang to the Yangtze crossing."
+        "zh": "晋冀鲁豫野战军、中原野战军（1948.5改称）与第二野战军（1949.2改称），上党、邯郸、定陶、鲁西南、千里跃进大别山、淮海与渡江。",
+        "en": "Jin–Ji–Lu–Yu Field Army, Central Plains Field Army (May 1948) and Second Field Army (February 1949); Shangdang, Handan, Dingtao, the Dabie Mountains advance, Huaihai and the Yangtze crossing."
       }
     },
     {
@@ -94,8 +96,8 @@
       "color": "#EA580C",
       "order": 4,
       "description": {
-        "zh": "华中野战军、华东野战军与第三野战军，苏中、莱芜、孟良崮、豫东、济南、淮海、渡江与上海。",
-        "en": "Central China, East China and Third Field Army forces from central Jiangsu to Shanghai."
+        "zh": "华中野战军、山东野战军合编为华东野战军（1947.1），后改称第三野战军（1949.2）；苏中、莱芜、孟良崮、豫东、济南、淮海、渡江与上海。",
+        "en": "Central China and Shandong field armies merged into the East China Field Army (January 1947), renamed Third Field Army (February 1949); central Jiangsu, Laiwu, Menglianggu, eastern Henan, Jinan, Huaihai, the Yangtze crossing and Shanghai."
       }
     },
     {
@@ -107,8 +109,8 @@
       "color": "#D97706",
       "order": 5,
       "description": {
-        "zh": "东北民主联军、东北野战军与第四野战军，四平、辽沈、平津、南下武汉与长沙。",
-        "en": "Northeast Democratic United Army, Northeast Field Army and Fourth Field Army from Siping and Liaoshen to Wuhan and Changsha."
+        "zh": "东北人民自治军（1945.10）、东北民主联军（1946.1）、东北野战军（1948.1）与第四野战军（1949.3改称）；四平、辽沈、平津、南下武汉与长沙。",
+        "en": "Northeast People’s Autonomous Army (October 1945), Northeast Democratic United Army (January 1946), Northeast Field Army (January 1948) and Fourth Field Army (March 1949); Siping, Liaoshen, Pingjin, Wuhan and Changsha."
       }
     },
     {
@@ -118,10 +120,36 @@
         "en": "North China Military Region Forces"
       },
       "color": "#CA8A04",
+      "order": 8,
+      "description": {
+        "zh": "华北军区（1948年5月由晋察冀军区与晋冀鲁豫军区合组）部队；晋中、太原与张家口战役。",
+        "en": "North China Military Region (formed in May 1948 from the Shanxi–Chahar–Hebei and Shanxi–Hebei–Shandong–Henan military regions); Jinzhong, Taiyuan and Zhangjiakou campaigns."
+      }
+    },
+    {
+      "id": "jinchaji-army",
+      "name": {
+        "zh": "晋察冀军区部队",
+        "en": "Shanxi–Chahar–Hebei Military Region Forces"
+      },
+      "color": "#B45309",
       "order": 6,
       "description": {
-        "zh": "晋察冀与晋冀鲁豫军区部队，石家庄、临汾、晋中、太原与张家口战役。",
-        "en": "Shanxi–Chahar–Hebei and Shanxi–Hebei–Shandong–Henan forces at Shijiazhuang, Linfen, Jinzhong, Taiyuan and Zhangjiakou."
+        "zh": "晋察冀军区部队（晋察冀野战军），1947年11月攻克石家庄；1948年5月并入华北军区。",
+        "en": "Shanxi–Chahar–Hebei Military Region forces (Field Army), capturing Shijiazhuang in November 1947; merged into the North China Military Region in May 1948."
+      }
+    },
+    {
+      "id": "jinjiluyu-army",
+      "name": {
+        "zh": "晋冀鲁豫军区部队",
+        "en": "Shanxi–Hebei–Shandong–Henan Military Region Forces"
+      },
+      "color": "#D97706",
+      "order": 7,
+      "description": {
+        "zh": "晋冀鲁豫军区部队（后为晋冀鲁豫野战军/中原野战军前身），1948年3—5月发起临汾战役；1948年5月并入华北军区。",
+        "en": "Shanxi–Hebei–Shandong–Henan Military Region forces, which launched the Linfen campaign in March–May 1948; merged into the North China Military Region in May 1948."
       }
     },
     {
@@ -133,8 +161,8 @@
       "color": "#1D4ED8",
       "order": 20,
       "description": {
-        "zh": "国民党军各战区部队的进攻、防御与退缩示意线，仅表示大势，不代表精确战线。",
-        "en": "Schematic attack and defence lines of Nationalist forces; they indicate broad trends, not exact fronts."
+        "zh": "国民党军各战区部队（中央军、绥靖区/剿总、晋绥军、桂军、马家军等）的进攻、防御与退缩示意线，仅表示大势，不代表精确战线或部队编制。",
+        "en": "Nationalist forces across war zones (central army, pacification/bandit-suppression commands, Shanxi–Suiyuan, Guangxi and Ma factions); schematic attack, defence and retreat lines, not exact fronts or orders of battle."
       }
     },
     {
@@ -146,8 +174,8 @@
       "color": "#1E3A8A",
       "order": 21,
       "description": {
-        "zh": "国民政府与国民党当局的政治、受降与谈判活动。",
-        "en": "Political, surrender and negotiation activities of the Nationalist government."
+        "zh": "国民政府与国民党当局的政治、受降、谈判与地方起义活动。",
+        "en": "Political, surrender, negotiation and local uprising activities of the Nationalist government."
       }
     },
     {
@@ -201,6 +229,22 @@
         "zh": "国统区学生、市民的反内战民主运动与全国人民的庆祝、建国活动。",
         "en": "Student and civic movements against civil war and the popular celebrations of victory and founding."
       }
+    },
+    {
+      "id": "base-liberated-areas",
+      "name": {
+        "zh": "解放区范围示意（控制区遮罩）",
+        "en": "Liberated Areas (schematic control-area overlay)"
+      },
+      "color": "#B45309",
+      "order": 60,
+      "description": {
+        "zh": "1945—1949 年解放区发展大势示意遮罩，分五个时段随地图时钟显隐；边界据史料大势手绘，非实际控制线，未覆盖区域不等于某一方完全控制。",
+        "en": "Schematic overlay of the liberated areas’ expansion from 1945 to 1949, shown in five phases with the map clock. Boundaries are illustrative, not actual control lines."
+      },
+      "extensions": {
+        "legend": false
+      }
     }
   ],
   "tags": [
@@ -221,7 +265,14 @@
       {
         "zh": "路线均为示意简化，仅表示主要行军或作战方向，不代表实际道路与精确战线。",
         "en": "All routes are schematic and indicate main lines of march or operations only."
+      },
+      {
+        "zh": "解放区范围遮罩为示意面，仅表示控制区发展大势，不代表精确控制线或行政区划；无外国占领区遮罩。",
+        "en": "The liberated-area overlay is schematic and shows broad trends only; it is not an exact control line or administrative boundary. No foreign occupation overlay applies to this period."
       }
     ]
-  }
+  },
+  "territories": [
+    "territories/liberated-areas.geojson"
+  ]
 }

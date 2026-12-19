@@ -1,3 +1,17 @@
+## 2026-12-19 · 解放战争专题多角色审视与修订
+
+### Changed / Fixed
+- 十维度审视（事件/路线/详情/主体/占领区遮罩/语音文本/时间轴/多主体对齐/事件对齐/路线对齐），报告：`docs/research/2026-12-19-解放战争专题多角色审视与修订.md`。
+- 事件 109→111：新增 `soviet-army-east-1945-08-09`、`beiping-student-protest-1946-12-30`；修正东北野战军入关兵力、临汾战役主体、三野中路渡江地点/名称；补马歇尔结束日、新疆结束日与多主体。
+- 实体 12→15：新增 `jinchaji-army`、`jinjiluyu-army`、`base-liberated-areas`；路线 59→82：国民党军路线 8→28，新增收复延安、陈谢兵团挺进豫西、苏军东线 3 段，82 段路线补英文说明；新增 `territories/liberated-areas.geojson` 5 期解放区示意遮罩。
+- 重录 `c3s3`、`c7s2`、`c8s2` 并重建 timing/cues/配乐 `lw-03`、`lw-07`、`lw-08`；故事 37 段 / 160 句 / 6608 字 / 1542.7s，5 段试听不变。
+- `scripts/audit-story-kmt.ts` 支持 `--atlas` + `kmt-story.allow.json`；`check:kmt --atlas liberation-war` 0 缺口（49 句 + 4 条非军事登记）。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3004 事件 / 1779 路线段；14 故事 / 732 段）；`check:story --atlas liberation-war --strict` J1/J2/J3/J4 全 0；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0；`check:kmt` 两专题均为 0 缺口。
+- 37 份 timing 与文本逐字一致；37 处 50—51ms 句间边界重叠已核记录；10 章配乐=旁白+2.0s。
+- `pnpm build:search-index` 更新 `dataVersion`；`build:mobile-data --check`、`check:versions`（1.0.368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-19 · 新增解放战争专题（109 事件 / 59 路线 / 10 章 37 段）
 
 ### Added

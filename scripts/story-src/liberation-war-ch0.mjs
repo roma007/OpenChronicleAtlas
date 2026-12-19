@@ -11,7 +11,7 @@ export const ch0 = {
     {
       id: 'c0s1',
       lines: [
-        { t: '一九四五年八月九日凌晨，苏联红军从满洲里、绥芬河等方向进入中国东北，向日本关东军发起进攻。', event: 'soviet-army-enters-dongbei-1945-08-09' },
+        { t: '一九四五年八月九日凌晨，苏联红军从满洲里、绥芬河等方向进入中国东北，向日本关东军发起进攻。', event: 'soviet-army-enters-dongbei-1945-08-09', bind: ['soviet-army-east-1945-08-09'] },
         { t: '八月十五日，日本天皇广播《终战诏书》，宣布无条件投降，中国人民历时十四年的抗日战争取得胜利。', event: 'japan-announces-surrender-1945-08-15' },
         { t: '八月二十日前后，苏联红军进占长春、吉林，随后进入沈阳，伪满洲国随之瓦解。', event: 'soviet-army-changchun-1945-08-20', bind: ['soviet-army-shenyang-1945-08-21'] },
         { t: '八月二十一日，湖南芷江，侵华日军代表今井武夫飞抵中国陆军总司令部洽降，中国战区受降由此拉开序幕。', event: 'zhijiang-surrender-1945-08-21' },
@@ -46,7 +46,7 @@ export const ch0 = {
         { t: '一九四五年十二月一日，昆明学生和教师在西南联合大学等地集会，反对内战、要求民主，遭到国民党军警镇压，四名师生遇害，一二·一运动由此兴起。', event: 'kunming-dec1-1945-12-01' },
         { t: '国统区的学生运动和民主运动此起彼伏，成为反对内战的重要力量。', event: 'kunming-dec1-1945-12-01' },
         { t: '十二月二十日，美国总统杜鲁门特使马歇尔抵达上海，随后赴南京、重庆调停国共冲突。', event: 'marshall-mission-1945-12-20', bind: ['nanjing-surrender-1945-09-09', 'chongqing-talks-1945-08-28'] },
-        { t: '马歇尔调停持续一年多，一九四七年一月离华，未能阻止全面内战爆发。', event: 'marshall-mission-1945-12-20' },
+        { t: '马歇尔调停持续一年多，一九四七年一月离华，未能阻止全面内战爆发。', event: 'marshall-mission-1945-12-20', date: '1947-01-07' },
       ],
     },
   ],

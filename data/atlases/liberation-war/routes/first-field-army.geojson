@@ -31,7 +31,8 @@
           "en": "Yan’an–Qinghuabian"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -68,7 +69,8 @@
           "en": "Qinghuabian–Yangmaju"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -105,7 +107,8 @@
           "en": "Yangmaju–Panlong"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -142,7 +145,8 @@
           "en": "Panlong–Shajiadian"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -187,7 +191,54 @@
           "en": "Shajiadian–Yichuan"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.16,
+            36.05
+          ],
+          [
+            109.43,
+            35.76
+          ],
+          [
+            109.38,
+            35.99
+          ],
+          [
+            109.35,
+            36.28
+          ],
+          [
+            109.49,
+            36.6
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1948-03-03",
+        "endDate": "1948-04-22",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "宜川—洛川—延安（收复延安）",
+          "en": "Yichuan–Luochuan–Yan’an (recovery of Yan’an)"
+        },
+        "description": {
+          "zh": "西北野战军在宜川战役后围攻洛川、出击西府，并收复延安。路线为示意简化。",
+          "en": "After Yichuan the Northwest Field Army besieged Luochuan and recovered Yan’an. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
@@ -232,7 +283,8 @@
           "en": "Yichuan–Baoji"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -269,7 +321,8 @@
           "en": "Baoji–Xi’an"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -310,7 +363,8 @@
           "en": "Xi’an–Meixian–Baoji"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -351,7 +405,8 @@
           "en": "Baoji–Tianshui–Lanzhou"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -388,7 +443,8 @@
           "en": "Lanzhou–Xining"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -429,7 +485,8 @@
           "en": "Lanzhou–Zhongning–Yinchuan"
         },
         "description": {
-          "zh": "路线为示意简化。"
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
