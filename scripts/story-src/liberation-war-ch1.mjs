@@ -1,0 +1,58 @@
+// 解放战争 · 第二章 和平破裂与全面内战（1946）
+
+export const ch1 = {
+  id: 'c1',
+  title: {
+    zh: '第二章 和平破裂与全面内战（1946）',
+    en: 'Chapter 2: The Peace Breaks Down and Full-Scale Civil War (1946)',
+  },
+  music: 'audio/music/lw-01.m4a',
+  segments: [
+    {
+      id: 'c1s1',
+      lines: [
+        { t: '一九四六年一月十日，国共双方代表在重庆签署停战协定并下达停战令，规定自一月十三日午夜起停止一切战斗。', event: 'ceasefire-order-1946-01-10' },
+        { t: '同一天，政治协商会议在重庆开幕，国民党、共产党、民主同盟、青年党和无党派人士参加。', event: 'pcc-conference-1946-01-10' },
+        { t: '政协会议通过政府组织案、和平建国纲领等五项协议，受到全国人民欢迎。', event: 'pcc-conference-1946-01-10' },
+        { t: '二月十日，重庆各界在较场口举行庆祝大会，国民党特务捣乱会场，打伤郭沫若、李公朴等六十余人。', event: 'jiaochangkou-1946-02-10' },
+      ],
+    },
+    {
+      id: 'c1s2',
+      lines: [
+        { t: '一九四六年三月中旬，东北民主联军在四平地区抗击国民党军进攻，四平保卫战历时一个多月。', event: 'siping-defence-1946-03-17' },
+        { t: '四月二十八日，东北民主联军进驻哈尔滨，随后中共中央东北局和联军总部北移，北满根据地逐步巩固。', event: 'harbin-liberation-1946-04-28' },
+        { t: '五月四日，中共中央在延安发出五四指示，决定把减租减息政策改为没收地主土地分配给农民。', event: 'may-fourth-directive-1946-05-04' },
+        { t: '解放区土地改革由此展开，翻身农民踊跃参军支前，为长期作战提供了人力物力。', event: 'may-fourth-directive-1946-05-04' },
+      ],
+    },
+    {
+      id: 'c1s3',
+      lines: [
+        { t: '一九四六年六月二十六日，国民党军二十余万人向湖北宣化店地区的中原解放区发动围攻，全面内战由此爆发。', event: 'kmt-attack-zhongyuan-1946-06-26', bind: ['zhongyuan-breakout-1946-06-26'] },
+        { t: '中原军区部队按照预定部署分路突围，主力向西越过平汉铁路，向鄂西北、陕南方向转移。', event: 'zhongyuan-breakout-1946-06-26' },
+        { t: '七月下旬，北路主力进入陕西商洛地区，随后与当地武装结合，开辟豫鄂陕根据地。', event: 'zhongyuan-enter-shaanxi-1946-07-29' },
+        { t: '中原突围牵制了国民党军大量兵力，为其他解放区调整部署、迎击敌人赢得了时间。', event: 'zhongyuan-enter-shaanxi-1946-07-29', bind: ['zhongyuan-breakout-1946-06-26'] },
+      ],
+    },
+    {
+      id: 'c1s4',
+      lines: [
+        { t: '一九四六年七月十三日，华中野战军在江苏泰兴、如皋等地迎击国民党军进攻，发起苏中战役。', event: 'suzhong-campaign-1946-07-13' },
+        { t: '华中野战军以三万余人连续作战，在泰兴、如皋、海安、李堡、邵伯等地七战七捷，歼灭国民党军五万余人。', event: 'suzhong-campaign-1946-07-13', bind: ['shaobo-battle-1946-08-26'] },
+        { t: '八月下旬，华中野战军一部坚守邵伯，挫败国民党军沿运河的进攻，取得苏中战役最后一战。', event: 'shaobo-battle-1946-08-26' },
+        { t: '九月初，晋冀鲁豫野战军又在山东定陶地区诱歼国民党军整编第三师，取得定陶战役胜利。', event: 'dingtao-campaign-1946-09-03' },
+        { t: '从苏中到鲁西南，人民解放军以运动战连续歼敌，国民党军的全面进攻开始受挫。', event: 'dingtao-campaign-1946-09-03' },
+      ],
+    },
+    {
+      id: 'c1s5',
+      lines: [
+        { t: '一九四六年十月十一日，国民党军傅作义部占领晋察冀解放区首府张家口。', event: 'kmt-capture-zhangjiakou-1946-10-11' },
+        { t: '国民党当局随后不顾政协协议，筹备召开一党包办的国民大会，国共和谈濒于破裂。', event: 'kmt-capture-zhangjiakou-1946-10-11' },
+        { t: '十二月二十四日，北平发生美军士兵强奸北京大学女学生沈崇事件，激起全国人民的愤怒。', event: 'shen-chong-incident-1946-12-24' },
+        { t: '十二月三十日，北平学生举行抗议美军暴行的游行，随后上海、南京等地学生纷纷响应。', event: 'shen-chong-incident-1946-12-24', bind: ['marshall-mission-1945-12-20', 'nanjing-surrender-1945-09-09'] },
+      ],
+    },
+  ],
+};

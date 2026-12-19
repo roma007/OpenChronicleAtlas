@@ -1,0 +1,440 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.49,
+            36.6
+          ],
+          [
+            109.6,
+            36.62
+          ],
+          [
+            109.72,
+            36.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1947-03-13",
+        "endDate": "1947-03-25",
+        "order": 1,
+        "segmentType": "advance",
+        "name": {
+          "zh": "延安—青化砭",
+          "en": "Yan’an–Qinghuabian"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.72,
+            36.62
+          ],
+          [
+            109.55,
+            36.85
+          ],
+          [
+            109.75,
+            37.12
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1947-03-25",
+        "endDate": "1947-04-14",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "青化砭—羊马河",
+          "en": "Qinghuabian–Yangmaju"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.75,
+            37.12
+          ],
+          [
+            109.62,
+            36.98
+          ],
+          [
+            109.55,
+            36.81
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1947-04-14",
+        "endDate": "1947-05-04",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "羊马河—蟠龙",
+          "en": "Yangmaju–Panlong"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.55,
+            36.81
+          ],
+          [
+            109.9,
+            37.3
+          ],
+          [
+            110.05,
+            37.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1947-05-04",
+        "endDate": "1947-08-20",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "蟠龙—沙家店",
+          "en": "Panlong–Shajiadian"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.05,
+            37.82
+          ],
+          [
+            110.2,
+            37.2
+          ],
+          [
+            109.72,
+            36.62
+          ],
+          [
+            109.38,
+            35.99
+          ],
+          [
+            110.16,
+            36.05
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1947-08-20",
+        "endDate": "1948-03-03",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "沙家店—宜川",
+          "en": "Shajiadian–Yichuan"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.16,
+            36.05
+          ],
+          [
+            109.84,
+            35.58
+          ],
+          [
+            109.43,
+            35.76
+          ],
+          [
+            108.08,
+            35.04
+          ],
+          [
+            107.15,
+            34.36
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1948-04-16",
+        "endDate": "1948-05-12",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "宜川—宝鸡（西府）",
+          "en": "Yichuan–Baoji"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.15,
+            34.36
+          ],
+          [
+            108.71,
+            34.33
+          ],
+          [
+            108.94,
+            34.34
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1949-05-12",
+        "endDate": "1949-05-20",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "宝鸡—西安",
+          "en": "Baoji–Xi’an"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.94,
+            34.34
+          ],
+          [
+            108.22,
+            34.16
+          ],
+          [
+            107.76,
+            34.27
+          ],
+          [
+            107.15,
+            34.36
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1949-07-10",
+        "endDate": "1949-07-14",
+        "order": 8,
+        "segmentType": "advance",
+        "name": {
+          "zh": "西安—眉县—宝鸡（扶眉）",
+          "en": "Xi’an–Meixian–Baoji"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.15,
+            34.36
+          ],
+          [
+            105.72,
+            34.58
+          ],
+          [
+            104.63,
+            35.58
+          ],
+          [
+            103.82,
+            36.06
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1949-07-14",
+        "endDate": "1949-08-26",
+        "order": 9,
+        "segmentType": "advance",
+        "name": {
+          "zh": "宝鸡—天水—兰州",
+          "en": "Baoji–Tianshui–Lanzhou"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.82,
+            36.06
+          ],
+          [
+            102.6,
+            36.5
+          ],
+          [
+            101.78,
+            36.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1949-08-26",
+        "endDate": "1949-09-05",
+        "order": 10,
+        "segmentType": "advance",
+        "name": {
+          "zh": "兰州—西宁",
+          "en": "Lanzhou–Xining"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.82,
+            36.06
+          ],
+          [
+            104.68,
+            36.57
+          ],
+          [
+            105.67,
+            37.49
+          ],
+          [
+            106.27,
+            38.47
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1949-08-26",
+        "endDate": "1949-09-23",
+        "order": 11,
+        "segmentType": "advance",
+        "name": {
+          "zh": "兰州—中宁—银川",
+          "en": "Lanzhou–Zhongning–Yinchuan"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    }
+  ]
+}

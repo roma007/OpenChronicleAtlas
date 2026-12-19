@@ -315,6 +315,18 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
+解放战争专题首版讲解音频（10 章 / 37 段 / 160 句 / 6607 字 / 约 25.7 分钟；2026-12-19）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+
+- 文本：由 `scripts/story-src/liberation-war-ch0.mjs` 至 `liberation-war-ch9.mjs` 生成，对照
+  `data/atlases/liberation-war/events/events.json` 全部 109 条事件（每条 3—4 条独立来源），
+  经 `scripts/build-liberation-war-story.mjs` 写入 `data/atlases/liberation-war/stories/liberation-war.json`；
+- 音频：`data/atlases/liberation-war/audio/<段id>-yunjian.m4a`（与长征专题同规格：
+  `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
+- 配乐：`data/atlases/liberation-war/audio/music/lw-00.m4a` … `lw-09.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps 立体声，
+  时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
+- 封面：`data/atlases/liberation-war/assets/cover-00d2dbe9.jpg`（1600×900，项目自绘程序化地图版式，非第三方图库；已含 `TC260:AIGC` 隐式标识）；
+- 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
+
 ## 背景音乐（原创合成）
 
 长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：

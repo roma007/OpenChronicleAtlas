@@ -1,0 +1,194 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.57,
+            38.14
+          ],
+          [
+            114.51,
+            38.04
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "north-china-army",
+        "startDate": "1947-11-06",
+        "endDate": "1947-11-12",
+        "order": 1,
+        "segmentType": "advance",
+        "name": {
+          "zh": "正定—石家庄",
+          "en": "Zhengding–Shijiazhuang"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.51,
+            36.08
+          ],
+          [
+            111.44,
+            35.88
+          ],
+          [
+            111.51,
+            36.08
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "north-china-army",
+        "startDate": "1948-03-07",
+        "endDate": "1948-05-17",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "临汾战役",
+          "en": "Linfen campaign"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.51,
+            36.08
+          ],
+          [
+            112.17,
+            37.19
+          ],
+          [
+            112.33,
+            37.36
+          ],
+          [
+            112.55,
+            37.42
+          ],
+          [
+            112.75,
+            37.69
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "north-china-army",
+        "startDate": "1948-06-11",
+        "endDate": "1948-07-21",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "临汾—晋中（榆次）",
+          "en": "Linfen–Jinzhong"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.55,
+            37.87
+          ],
+          [
+            112.75,
+            37.69
+          ],
+          [
+            112.55,
+            37.87
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "north-china-army",
+        "startDate": "1948-10-05",
+        "endDate": "1949-04-24",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "太原战役",
+          "en": "Taiyuan campaign"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.88,
+            40.81
+          ],
+          [
+            115.42,
+            40.42
+          ],
+          [
+            114.88,
+            40.81
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "north-china-army",
+        "startDate": "1948-11-29",
+        "endDate": "1948-12-24",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "张家口—新保安",
+          "en": "Zhangjiakou–Xinbaoan"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    }
+  ]
+}

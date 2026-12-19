@@ -1,0 +1,243 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.49,
+            36.6
+          ],
+          [
+            108.0,
+            34.3
+          ],
+          [
+            107.03,
+            33.07
+          ],
+          [
+            106.55,
+            29.56
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "ccp-central",
+        "startDate": "1945-08-28",
+        "endDate": "1945-10-10",
+        "order": 1,
+        "segmentType": "advance",
+        "name": {
+          "zh": "延安—重庆（谈判往返）",
+          "en": "Yan’an–Chongqing"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.49,
+            36.6
+          ],
+          [
+            109.32,
+            36.88
+          ],
+          [
+            109.05,
+            37.2
+          ],
+          [
+            108.95,
+            37.43
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "ccp-central",
+        "startDate": "1947-03-19",
+        "endDate": "1947-07-21",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "延安—靖边小河",
+          "en": "Yan’an–Xiaohe"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.95,
+            37.43
+          ],
+          [
+            109.7,
+            37.6
+          ],
+          [
+            110.17,
+            37.76
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "ccp-central",
+        "startDate": "1947-07-21",
+        "endDate": "1947-12-25",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "小河—米脂杨家沟",
+          "en": "Xiaohe–Yangjiagou"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.17,
+            37.76
+          ],
+          [
+            110.26,
+            37.51
+          ],
+          [
+            110.74,
+            37.45
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "ccp-central",
+        "startDate": "1947-12-25",
+        "endDate": "1948-03-23",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "杨家沟—吴堡川口",
+          "en": "Yangjiagou–Chuankou"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.74,
+            37.45
+          ],
+          [
+            111.14,
+            37.52
+          ],
+          [
+            112.55,
+            37.87
+          ],
+          [
+            113.71,
+            38.0
+          ],
+          [
+            114.03,
+            38.35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "ccp-central",
+        "startDate": "1948-03-23",
+        "endDate": "1948-05-26",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "川口—西柏坡",
+          "en": "Chuankou–Xibaipo"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.03,
+            38.35
+          ],
+          [
+            115.97,
+            39.49
+          ],
+          [
+            116.4,
+            39.9
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "ccp-central",
+        "startDate": "1949-03-23",
+        "endDate": "1949-03-25",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "西柏坡—北平",
+          "en": "Xibaipo–Beiping"
+        },
+        "description": {
+          "zh": "路线为示意简化。"
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    }
+  ]
+}
