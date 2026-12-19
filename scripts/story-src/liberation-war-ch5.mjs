@@ -21,7 +21,7 @@ export const ch5 = {
       id: 'c5s2',
       preview: true,
       lines: [
-        { t: '淮海战役第二阶段，中原野战军在华东野战军一部配合下，将国民党军第十二兵团包围在安徽濉溪双堆集地区。', event: 'shuangduiji-battle-1948-12-15' },
+        { t: '淮海战役第二阶段，中原野战军在华东野战军一部配合下，将国民党军第十二兵团包围在安徽濉溪双堆集地区。', event: 'shuangduiji-battle-1948-12-15', bind: ['huaihai-campaign-1948-11-06'] },
         { t: '经二十余日激战，中原野战军于十二月十五日全歼黄维兵团，生俘兵团司令黄维。', event: 'shuangduiji-battle-1948-12-15' },
         { t: '华东野战军同时在南线阻击李延年、刘汝明两兵团北援，保证了双堆集围歼战的胜利。', event: 'shuangduiji-battle-1948-12-15' },
         { t: '至此，淮海战役第二阶段结束，国民党军在徐蚌战场的主力陷入被动。', event: 'shuangduiji-battle-1948-12-15' },
@@ -30,7 +30,7 @@ export const ch5 = {
     {
       id: 'c5s3',
       lines: [
-        { t: '一九四九年一月六日，华东野战军对包围在河南永城陈官庄地区的杜聿明集团发起总攻。', event: 'chenguantun-battle-1949-01-10' },
+        { t: '一九四九年一月六日，华东野战军对包围在河南永城陈官庄地区的杜聿明集团发起总攻。', event: 'chenguantun-battle-1949-01-10', date: '1949-01-06', toDate: '1949-01-10' },
         { t: '至一月十日，全歼该敌，生俘杜聿明，击毙邱清泉，淮海战役胜利结束。', event: 'chenguantun-battle-1949-01-10' },
         { t: '淮海战役历时六十六天，共歼灭国民党军五十五万余人，基本解放了长江以北的华东、中原地区。', event: 'chenguantun-battle-1949-01-10', bind: ['huaihai-campaign-1948-11-06'] },
         { t: '战役的胜利使国民党统治中心直接暴露在人民解放军面前。', event: 'chenguantun-battle-1949-01-10' },

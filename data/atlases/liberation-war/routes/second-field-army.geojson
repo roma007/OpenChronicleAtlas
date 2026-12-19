@@ -355,6 +355,48 @@
         "type": "LineString",
         "coordinates": [
           [
+            115.65,
+            34.41
+          ],
+          [
+            116.95,
+            34.19
+          ],
+          [
+            116.98,
+            33.64
+          ],
+          [
+            116.78,
+            33.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-11-06",
+        "endDate": "1948-12-15",
+        "order": 10,
+        "segmentType": "advance",
+        "name": {
+          "zh": "商丘—萧县—宿州—双堆集",
+          "en": "Shangqiu–Xiaoxian–Suzhou–Shuangduiji"
+        },
+        "description": {
+          "zh": "中原野战军自商丘方向南下，经萧县、宿州地区切断徐蚌线并参加双堆集围歼战。路线为示意简化。",
+          "en": "The Central Plains Field Army advanced south via Xiaoxian and Suzhou to cut the Xuzhou–Bengbu railway and join the Shuangduiji battle. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             117.22,
             30.7
           ],
