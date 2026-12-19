@@ -1,3 +1,21 @@
+## 2026-12-19 · 唐宋八大家语音讲解上线（13 章 / 48 段）
+
+### Added
+- 新增 `data/atlases/tang-song-badajia/stories/tang-song-badajia.json`：13 章 / 48 段 / 336 句 / 9780 字 / 约 38.3 分钟（2297.8 秒），覆盖 `events.json` 全部 449 条既有事件（768 韩愈生至 1112 苏辙卒）；第 3 期最后一个专题，分期计划 11/11 全部完成。
+- 分章源文件 `scripts/story-src/tang-song-badajia-ch0.mjs` 至 `tang-song-badajia-ch12.mjs`；生成器 `scripts/build-tang-song-badajia-story.mjs`，按句自动求命中事件包围盒写入安全区镜头，段内 cue 日期严格非降序，不使用 `routeAnimation`。
+- 48 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata；`c0s1` 实测 −19.39 LUFS / −1.02 dBTP，`c9s2` −19.25 / −1.03，`c12s4` −19.38 / −1.03）；13 章原创配乐 `tsb-00..12.m4a`（`score.py`，AAC 64kbps 立体声，D/C/E/G 小调轮换，均比对应章旁白多 2.0 秒）。
+- 7 段免费试听（14.6%）：`c0s4`、`c1s4`、`c2s2`、`c3s3`、`c5s2`、`c7s3`、`c11s3`；`manifest.story` 登记 `stories/tang-song-badajia.json`，`updatedAt` 2026-12-19；沿用 `access: members` + `requiredFeature: voice`。
+- 数据保持只读：449 条事件（year 393 / month 34 / day 22，均≥2 来源）、93 段 `advance` 路线、8 个实体与既有 allowlist 均未增删或改写，未新增疆域面或海路豁免。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（13 个专题 / 2895 事件 / 1720 路线段；13 个故事 / 695 段）；`pnpm check:story --atlas tang-song-badajia --strict`：段 48 / 句 336 / 时长 2297.8s，J1 未绑定 0 / 本段无命中 0（无地名叙述句 38）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` 均 0；`check:land --atlas tang-song-badajia` 0 条航线、0 段穿越陆地。
+- 录音前模拟审计订正 7 处（`c0s4`/`c0s5`/`c2s4`/`c9s3`/`c11s1`/`c11s3` 文案与 `c7s2` 绑定，消除「江宁半山」未绑定及 1060 年「次年二月」日期矛盾）；正式录音 48 段一次成功后逐句复核未再改文案；48 份 timing 与文本逐字一致。
+- `pnpm build:search-index`：`dataVersion` `2026-12-19-2dd953e46f8a`；纯数据/脚本/文档提交，版本保持 `1.0.368`。
+
+### Docs
+- `docs/research/2026-12-19-唐宋八大家语音讲解核对与审听.md`、`docs/conversations/2026-12-19-唐宋八大家语音讲解制作.md`；更新 `ATTRIBUTION.md`、分期计划执行状态（11/11 完成）。
+
 ## 2026-12-19 · 修复 `ops:inbox` 在 macOS bash 3.2 下的变量解析
 
 ### Fixed
