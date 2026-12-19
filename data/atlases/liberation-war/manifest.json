@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "liberation-war",
+  "title": {
+    "zh": "解放战争",
+    "en": "The Chinese Liberation War"
+  },
+  "subtitle": {
+    "zh": "1945—1949",
+    "en": "1945–1949"
+  },
+  "timeRange": {
+    "start": "1945-08-09",
+    "end": "1949-10-01"
+  },
+  "cover": "assets/cover-00d2dbe9.jpg",
+  "coverText": {
+    "enTitle": "THE CHINESE LIBERATION WAR",
+    "years": "1945—1949",
+    "keywords": "重庆 · 延安 · 徐蚌 · 北平 · 南京",
+    "keywordsEn": "Chongqing · Yan’an · Xuzhou · Beiping · Nanjing"
+  },
+  "description": {
+    "zh": "1945 年抗日战争胜利至 1949 年中华人民共和国成立，中国经历了从和平谈判到全面内战、从战略防御到战略决战、从渡江作战到筹建新中国的历史进程。本专题以中共中央、人民解放军各野战军、国民党军、苏联红军、美国调停与国统区民众等主体为线索，呈现重庆谈判、土地改革、三路大军挺进中原、辽沈—淮海—平津三大战役、渡江战役与开国大典等重大事件，路线与事件点位均为示意简化，史料系年参见各事件来源与研究笔记。",
+    "en": "From the victory over Japan in 1945 to the founding of the People’s Republic of China in 1949, China moved from peace negotiations to full-scale civil war, from strategic defence to decisive campaigns, and from the Yangtze crossing to the founding of the new state. The atlas follows the CCP Central Committee, the PLA field armies, the Nationalist forces, the Soviet Red Army, US mediation and popular movements, covering the Chongqing talks, land reform, the three-pronged advance into the Central Plains, the Liaoshen, Huaihai and Pingjin campaigns, the Yangtze crossing and the founding ceremony. Routes and event points are schematic."
+  },
+  "defaultView": {
+    "center": [
+      112.5,
+      32.5
+    ],
+    "zoom": 3.8
+  },
+  "routes": [
+    "routes/ccp-central.geojson",
+    "routes/first-field-army.geojson",
+    "routes/second-field-army.geojson",
+    "routes/third-field-army.geojson",
+    "routes/fourth-field-army.geojson",
+    "routes/north-china-army.geojson",
+    "routes/soviet-army.geojson",
+    "routes/kmt-forces.geojson"
+  ],
+  "events": [
+    "events/events.json"
+  ],
+  "story": "stories/liberation-war.json",
+  "entities": [
+    {
+      "id": "ccp-central",
+      "name": {
+        "zh": "中共中央",
+        "en": "CCP Central Committee"
+      },
+      "color": "#7F1D1D",
+      "order": 1,
+      "description": {
+        "zh": "中共中央机关、重大会议、政策文件与转战陕北、进驻北平的政治行程。",
+        "en": "CCP Central Committee organs, major meetings, policy documents and political movements from northern Shaanxi to Beiping."
+      }
+    },
+    {
+      "id": "first-field-army",
+      "name": {
+        "zh": "第一野战军（西北野战军）",
+        "en": "First Field Army (Northwest Field Army)"
+      },
+      "color": "#B91C1C",
+      "order": 2,
+      "description": {
+        "zh": "西北野战军、第一野战军，转战陕北、收复延安、扶眉与兰州战役。",
+        "en": "Northwest Field Army and First Field Army in northern Shaanxi, the Fumei and Lanzhou campaigns."
+      }
+    },
+    {
+      "id": "second-field-army",
+      "name": {
+        "zh": "第二野战军（中原野战军）",
+        "en": "Second Field Army (Central Plains Field Army)"
+      },
+      "color": "#DC2626",
+      "order": 3,
+      "description": {
+        "zh": "晋冀鲁豫野战军、中原野战军与第二野战军，上党、邯郸、定陶、鲁西南、千里跃进大别山、淮海与渡江。",
+        "en": "Shanxi–Hebei–Shandong–Henan, Central Plains and Second Field Army forces from Shangdang to the Yangtze crossing."
+      }
+    },
+    {
+      "id": "third-field-army",
+      "name": {
+        "zh": "第三野战军（华东野战军）",
+        "en": "Third Field Army (East China Field Army)"
+      },
+      "color": "#EA580C",
+      "order": 4,
+      "description": {
+        "zh": "华中野战军、华东野战军与第三野战军，苏中、莱芜、孟良崮、豫东、济南、淮海、渡江与上海。",
+        "en": "Central China, East China and Third Field Army forces from central Jiangsu to Shanghai."
+      }
+    },
+    {
+      "id": "fourth-field-army",
+      "name": {
+        "zh": "第四野战军（东北野战军）",
+        "en": "Fourth Field Army (Northeast Field Army)"
+      },
+      "color": "#D97706",
+      "order": 5,
+      "description": {
+        "zh": "东北民主联军、东北野战军与第四野战军，四平、辽沈、平津、南下武汉与长沙。",
+        "en": "Northeast Democratic United Army, Northeast Field Army and Fourth Field Army from Siping and Liaoshen to Wuhan and Changsha."
+      }
+    },
+    {
+      "id": "north-china-army",
+      "name": {
+        "zh": "华北军区部队",
+        "en": "North China Military Region Forces"
+      },
+      "color": "#CA8A04",
+      "order": 6,
+      "description": {
+        "zh": "晋察冀与晋冀鲁豫军区部队，石家庄、临汾、晋中、太原与张家口战役。",
+        "en": "Shanxi–Chahar–Hebei and Shanxi–Hebei–Shandong–Henan forces at Shijiazhuang, Linfen, Jinzhong, Taiyuan and Zhangjiakou."
+      }
+    },
+    {
+      "id": "kmt-forces",
+      "name": {
+        "zh": "国民党军",
+        "en": "Nationalist Forces"
+      },
+      "color": "#1D4ED8",
+      "order": 20,
+      "description": {
+        "zh": "国民党军各战区部队的进攻、防御与退缩示意线，仅表示大势，不代表精确战线。",
+        "en": "Schematic attack and defence lines of Nationalist forces; they indicate broad trends, not exact fronts."
+      }
+    },
+    {
+      "id": "kmt-government",
+      "name": {
+        "zh": "国民政府",
+        "en": "Nationalist Government"
+      },
+      "color": "#1E3A8A",
+      "order": 21,
+      "description": {
+        "zh": "国民政府与国民党当局的政治、受降与谈判活动。",
+        "en": "Political, surrender and negotiation activities of the Nationalist government."
+      }
+    },
+    {
+      "id": "soviet-army",
+      "name": {
+        "zh": "苏联红军",
+        "en": "Soviet Red Army"
+      },
+      "color": "#475569",
+      "order": 30,
+      "description": {
+        "zh": "1945 年 8 月苏联红军出兵东北的示意进军路线。",
+        "en": "Schematic Soviet advance into Manchuria in August 1945."
+      }
+    },
+    {
+      "id": "us-mediation",
+      "name": {
+        "zh": "美国调停",
+        "en": "US Mediation"
+      },
+      "color": "#64748B",
+      "order": 31,
+      "description": {
+        "zh": "马歇尔使华与国共停战、政协期间的美国调停活动。",
+        "en": "The Marshall mission and US mediation during the ceasefire and Political Consultative Conference."
+      }
+    },
+    {
+      "id": "democratic-parties",
+      "name": {
+        "zh": "民主党派与民主人士",
+        "en": "Democratic Parties and Personages"
+      },
+      "color": "#7C3AED",
+      "order": 32,
+      "description": {
+        "zh": "各民主党派、无党派人士响应五一口号、参加新政协与筹建新中国的活动。",
+        "en": "Democratic parties and non-partisan figures responding to the May Day slogan and joining the new CPPCC."
+      }
+    },
+    {
+      "id": "china-people",
+      "name": {
+        "zh": "中国人民与国统区民众",
+        "en": "Chinese People and Popular Movements"
+      },
+      "color": "#92400E",
+      "order": 33,
+      "description": {
+        "zh": "国统区学生、市民的反内战民主运动与全国人民的庆祝、建国活动。",
+        "en": "Student and civic movements against civil war and the popular celebrations of victory and founding."
+      }
+    }
+  ],
+  "tags": [
+    "中国近代史",
+    "军事",
+    "解放战争",
+    "解放战争时期"
+  ],
+  "license": "All Rights Reserved（LicenseRef-Atlas-Proprietary-1.0；第三方内容见 ATTRIBUTION.md）",
+  "updatedAt": "2026-12-19",
+  "extensions": {
+    "datePrecision": "day",
+    "notes": [
+      {
+        "zh": "事件日期、地点与战役经过据《中国人民解放军战史》《中国共产党历史》等通行战史与党史著作；异说与待考处见 docs/research/2026-12-19-解放战争专题史料核对.md。",
+        "en": "Dates, places and campaign accounts follow standard PLA and CCP histories; variants are recorded in the research note."
+      },
+      {
+        "zh": "路线均为示意简化，仅表示主要行军或作战方向，不代表实际道路与精确战线。",
+        "en": "All routes are schematic and indicate main lines of march or operations only."
+      }
+    ]
+  }
+}

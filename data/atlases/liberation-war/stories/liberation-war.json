@@ -1,0 +1,2202 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "liberation-war-story",
+  "atlasId": "liberation-war",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "解放战争：从抗战胜利到开国大典",
+    "en": "The Chinese Liberation War: From Victory over Japan to the Founding of the PRC"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "第一章 抗战胜利与重庆谈判（1945.8—12）",
+        "en": "Chapter 1: Victory over Japan and the Chongqing Negotiations (Aug–Dec 1945)"
+      },
+      "music": {
+        "src": "audio/music/lw-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "soviet-army-enters-dongbei-1945-08-09",
+            "japan-announces-surrender-1945-08-15",
+            "soviet-army-changchun-1945-08-20",
+            "soviet-army-shenyang-1945-08-21",
+            "zhijiang-surrender-1945-08-21",
+            "japan-signs-surrender-1945-09-02",
+            "nanjing-surrender-1945-09-09"
+          ],
+          "atlasTime": "1945-08-09",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四五年八月九日凌晨，苏联红军从满洲里、绥芬河等方向进入中国东北，向日本关东军发起进攻。八月十五日，日本天皇广播《终战诏书》，宣布无条件投降，中国人民历时十四年的抗日战争取得胜利。八月二十日前后，苏联红军进占长春、吉林，随后进入沈阳，伪满洲国随之瓦解。八月二十一日，湖南芷江，侵华日军代表今井武夫飞抵中国陆军总司令部洽降，中国战区受降由此拉开序幕。九月二日，日本政府在东京湾美国军舰密苏里号上签署投降书，第二次世界大战宣告结束。九月九日，南京，中国战区日军投降签字仪式举行，冈村宁次在投降书上签字。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "soviet-army-enters-dongbei-1945-08-09",
+                "date": "1945-08-09",
+                "zoom": 4.94,
+                "lng": 120.846,
+                "lat": 40.764
+              },
+              {
+                "atMs": 10030,
+                "eventId": "japan-announces-surrender-1945-08-15",
+                "date": "1945-08-15",
+                "zoom": 6.2,
+                "lng": 136.497,
+                "lat": 34.734
+              },
+              {
+                "atMs": 20413,
+                "eventId": "soviet-army-changchun-1945-08-20",
+                "date": "1945-08-20",
+                "zoom": 5.73,
+                "lng": 116.886,
+                "lat": 44.76
+              },
+              {
+                "atMs": 29108,
+                "eventId": "zhijiang-surrender-1945-08-21",
+                "date": "1945-08-21",
+                "zoom": 6.2,
+                "lng": 106.457,
+                "lat": 26.583
+              },
+              {
+                "atMs": 40527,
+                "eventId": "japan-signs-surrender-1945-09-02",
+                "date": "1945-09-02",
+                "zoom": 6.2,
+                "lng": 136.497,
+                "lat": 34.734
+              },
+              {
+                "atMs": 49481,
+                "eventId": "nanjing-surrender-1945-09-09",
+                "date": "1945-09-09",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "ccp-declaration-1945-08-25",
+            "chongqing-talks-1945-08-28",
+            "shuangshi-agreement-1945-10-10"
+          ],
+          "atlasTime": "1945-08-25",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "八月二十五日，中共中央在延安发表《对目前时局的宣言》，提出和平、民主、团结三大口号。八月二十八日，毛泽东、周恩来等在美国大使赫尔利、国民政府代表张治中陪同下飞抵重庆，同蒋介石谈判。谈判持续四十三天，双方在军队整编、解放区政权和受降等问题上分歧严重。十月十日，双方签署《政府与中共代表会谈纪要》，也就是双十协定，确认和平建国的基本方针。协定墨迹未干，国民党军已经沿平汉、津浦等铁路向解放区推进，内战阴影迅速逼近。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ccp-declaration-1945-08-25",
+                "date": "1945-08-25",
+                "zoom": 6.2,
+                "lng": 106.267,
+                "lat": 35.824
+              },
+              {
+                "atMs": 9223,
+                "eventId": "chongqing-talks-1945-08-28",
+                "date": "1945-08-28",
+                "zoom": 6.2,
+                "lng": 103.327,
+                "lat": 28.72
+              },
+              {
+                "atMs": 20028,
+                "eventId": "chongqing-talks-1945-08-28",
+                "date": "1945-08-28",
+                "toDate": "1945-09-27",
+                "zoom": 6.2,
+                "lng": 103.327,
+                "lat": 28.72
+              },
+              {
+                "atMs": 28025,
+                "eventId": "shuangshi-agreement-1945-10-10",
+                "date": "1945-10-10",
+                "zoom": 6.2,
+                "lng": 103.327,
+                "lat": 28.72
+              },
+              {
+                "atMs": 37645,
+                "eventId": "shuangshi-agreement-1945-10-10",
+                "date": "1945-10-10",
+                "zoom": 6.2,
+                "lng": 103.327,
+                "lat": 28.72
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "shangdang-campaign-1945-09-10",
+            "chongqing-talks-1945-08-28",
+            "handan-campaign-1945-10-24"
+          ],
+          "atlasTime": "1945-09-10",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四五年九月十日，晋冀鲁豫军区部队在长治周边发起上党战役，围攻侵入上党地区的阎锡山部。战役先取屯留、潞城、长子等外围城镇，随后在老爷山、磨盘垴地区围歼援军，至十月十二日共歼敌三万五千余人。上党战役巩固了晋冀鲁豫解放区，也增强了中共在重庆谈判中的地位。十月二十四日，国民党军第十一战区部队沿平汉铁路北上，晋冀鲁豫军区部队在邯郸以南展开邯郸战役。战至十一月二日，国民党军新八军军长高树勋率部起义，第四十军等部被歼，国民党军沿平汉路北进的计划受挫。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shangdang-campaign-1945-09-10",
+                "date": "1945-09-10",
+                "zoom": 6.2,
+                "lng": 109.897,
+                "lat": 35.42
+              },
+              {
+                "atMs": 9985,
+                "eventId": "shangdang-campaign-1945-09-10",
+                "date": "1945-09-10",
+                "zoom": 6.2,
+                "lng": 109.897,
+                "lat": 35.42
+              },
+              {
+                "atMs": 21933,
+                "eventId": "shangdang-campaign-1945-09-10",
+                "date": "1945-09-10",
+                "toDate": "1945-10-10",
+                "zoom": 6.2,
+                "lng": 106.612,
+                "lat": 32.069
+              },
+              {
+                "atMs": 29112,
+                "eventId": "handan-campaign-1945-10-24",
+                "date": "1945-10-24",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              },
+              {
+                "atMs": 39616,
+                "eventId": "handan-campaign-1945-10-24",
+                "date": "1945-10-24",
+                "toDate": "1945-11-02",
+                "zoom": 6.2,
+                "lng": 111.267,
+                "lat": 35.835
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s4",
+          "eventIds": [
+            "kunming-dec1-1945-12-01",
+            "marshall-mission-1945-12-20",
+            "nanjing-surrender-1945-09-09",
+            "chongqing-talks-1945-08-28"
+          ],
+          "atlasTime": "1945-12-01",
+          "audio": "audio/c0s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四五年十二月一日，昆明学生和教师在西南联合大学等地集会，反对内战、要求民主，遭到国民党军警镇压，四名师生遇害，一二·一运动由此兴起。国统区的学生运动和民主运动此起彼伏，成为反对内战的重要力量。十二月二十日，美国总统杜鲁门特使马歇尔抵达上海，随后赴南京、重庆调停国共冲突。马歇尔调停持续一年多，一九四七年一月离华，未能阻止全面内战爆发。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kunming-dec1-1945-12-01",
+                "date": "1945-12-01",
+                "zoom": 6.2,
+                "lng": 99.487,
+                "lat": 24.165
+              },
+              {
+                "atMs": 14804,
+                "eventId": "kunming-dec1-1945-12-01",
+                "date": "1945-12-01",
+                "zoom": 6.2,
+                "lng": 99.487,
+                "lat": 24.165
+              },
+              {
+                "atMs": 21954,
+                "eventId": "marshall-mission-1945-12-20",
+                "date": "1945-12-20",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 30932,
+                "eventId": "marshall-mission-1945-12-20",
+                "date": "1945-12-20",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第二章 和平破裂与全面内战（1946）",
+        "en": "Chapter 2: The Peace Breaks Down and Full-Scale Civil War (1946)"
+      },
+      "music": {
+        "src": "audio/music/lw-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "ceasefire-order-1946-01-10",
+            "pcc-conference-1946-01-10",
+            "jiaochangkou-1946-02-10"
+          ],
+          "atlasTime": "1946-01-10",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四六年一月十日，国共双方代表在重庆签署停战协定并下达停战令，规定自一月十三日午夜起停止一切战斗。同一天，政治协商会议在重庆开幕，国民党、共产党、民主同盟、青年党和无党派人士参加。政协会议通过政府组织案、和平建国纲领等五项协议，受到全国人民欢迎。二月十日，重庆各界在较场口举行庆祝大会，国民党特务捣乱会场，打伤郭沫若、李公朴等六十余人。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ceasefire-order-1946-01-10",
+                "date": "1946-01-10",
+                "zoom": 6.2,
+                "lng": 103.327,
+                "lat": 28.72
+              },
+              {
+                "atMs": 11605,
+                "eventId": "pcc-conference-1946-01-10",
+                "date": "1946-01-10",
+                "zoom": 6.2,
+                "lng": 103.327,
+                "lat": 28.72
+              },
+              {
+                "atMs": 21521,
+                "eventId": "pcc-conference-1946-01-10",
+                "date": "1946-01-10",
+                "toDate": "1946-01-31",
+                "zoom": 6.2,
+                "lng": 103.327,
+                "lat": 28.72
+              },
+              {
+                "atMs": 29490,
+                "eventId": "jiaochangkou-1946-02-10",
+                "date": "1946-02-10",
+                "zoom": 6.2,
+                "lng": 103.327,
+                "lat": 28.72
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "siping-defence-1946-03-17",
+            "harbin-liberation-1946-04-28",
+            "may-fourth-directive-1946-05-04"
+          ],
+          "atlasTime": "1946-03-17",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四六年三月中旬，东北民主联军在四平地区抗击国民党军进攻，四平保卫战历时一个多月。四月二十八日，东北民主联军进驻哈尔滨，随后中共中央东北局和联军总部北移，北满根据地逐步巩固。五月四日，中共中央在延安发出五四指示，决定把减租减息政策改为没收地主土地分配给农民。解放区土地改革由此展开，翻身农民踊跃参军支前，为长期作战提供了人力物力。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "siping-defence-1946-03-17",
+                "date": "1946-03-17",
+                "toDate": "1946-04-16",
+                "zoom": 6.2,
+                "lng": 121.127,
+                "lat": 42.465
+              },
+              {
+                "atMs": 9865,
+                "eventId": "harbin-liberation-1946-04-28",
+                "date": "1946-04-28",
+                "zoom": 6.2,
+                "lng": 123.407,
+                "lat": 45.076
+              },
+              {
+                "atMs": 20547,
+                "eventId": "may-fourth-directive-1946-05-04",
+                "date": "1946-05-04",
+                "zoom": 6.2,
+                "lng": 106.267,
+                "lat": 35.824
+              },
+              {
+                "atMs": 30125,
+                "eventId": "may-fourth-directive-1946-05-04",
+                "date": "1946-05-04",
+                "zoom": 6.2,
+                "lng": 106.267,
+                "lat": 35.824
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "kmt-attack-zhongyuan-1946-06-26",
+            "zhongyuan-breakout-1946-06-26",
+            "zhongyuan-enter-shaanxi-1946-07-29"
+          ],
+          "atlasTime": "1946-06-26",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四六年六月二十六日，国民党军二十余万人向湖北宣化店地区的中原解放区发动围攻，全面内战由此爆发。中原军区部队按照预定部署分路突围，主力向西越过平汉铁路，向鄂西北、陕南方向转移。七月下旬，北路主力进入陕西商洛地区，随后与当地武装结合，开辟豫鄂陕根据地。中原突围牵制了国民党军大量兵力，为其他解放区调整部署、迎击敌人赢得了时间。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kmt-attack-zhongyuan-1946-06-26",
+                "date": "1946-06-26",
+                "zoom": 6.2,
+                "lng": 111.227,
+                "lat": 30.777
+              },
+              {
+                "atMs": 10903,
+                "eventId": "zhongyuan-breakout-1946-06-26",
+                "date": "1946-06-26",
+                "toDate": "1946-07-26",
+                "zoom": 6.2,
+                "lng": 111.227,
+                "lat": 30.777
+              },
+              {
+                "atMs": 20374,
+                "eventId": "zhongyuan-enter-shaanxi-1946-07-29",
+                "date": "1946-07-29",
+                "zoom": 6.2,
+                "lng": 106.717,
+                "lat": 33.068
+              },
+              {
+                "atMs": 28755,
+                "eventId": "zhongyuan-enter-shaanxi-1946-07-29",
+                "date": "1946-07-29",
+                "zoom": 6.2,
+                "lng": 111.227,
+                "lat": 30.777
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "suzhong-campaign-1946-07-13",
+            "shaobo-battle-1946-08-26",
+            "dingtao-campaign-1946-09-03"
+          ],
+          "atlasTime": "1946-07-13",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四六年七月十三日，华中野战军在江苏泰兴、如皋等地迎击国民党军进攻，发起苏中战役。华中野战军以三万余人连续作战，在泰兴、如皋、海安、李堡、邵伯等地七战七捷，歼灭国民党军五万余人。八月下旬，华中野战军一部坚守邵伯，挫败国民党军沿运河的进攻，取得苏中战役最后一战。九月初，晋冀鲁豫野战军又在山东定陶地区诱歼国民党军整编第三师，取得定陶战役胜利。从苏中到鲁西南，人民解放军以运动战连续歼敌，国民党军的全面进攻开始受挫。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suzhong-campaign-1946-07-13",
+                "date": "1946-07-13",
+                "zoom": 6.2,
+                "lng": 116.827,
+                "lat": 31.352
+              },
+              {
+                "atMs": 10286,
+                "eventId": "suzhong-campaign-1946-07-13",
+                "date": "1946-07-13",
+                "toDate": "1946-08-12",
+                "zoom": 6.2,
+                "lng": 116.522,
+                "lat": 31.559
+              },
+              {
+                "atMs": 22344,
+                "eventId": "shaobo-battle-1946-08-26",
+                "date": "1946-08-26",
+                "toDate": "1946-08-31",
+                "zoom": 6.2,
+                "lng": 116.217,
+                "lat": 31.766
+              },
+              {
+                "atMs": 32140,
+                "eventId": "dingtao-campaign-1946-09-03",
+                "date": "1946-09-03",
+                "zoom": 6.2,
+                "lng": 112.347,
+                "lat": 34.279
+              },
+              {
+                "atMs": 41840,
+                "eventId": "dingtao-campaign-1946-09-03",
+                "date": "1946-09-03",
+                "toDate": "1946-09-08",
+                "zoom": 6.2,
+                "lng": 112.347,
+                "lat": 34.279
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s5",
+          "eventIds": [
+            "kmt-capture-zhangjiakou-1946-10-11",
+            "shen-chong-incident-1946-12-24",
+            "marshall-mission-1945-12-20",
+            "nanjing-surrender-1945-09-09"
+          ],
+          "atlasTime": "1946-10-11",
+          "audio": "audio/c1s5-yunjian.m4a",
+          "text": {
+            "zh": "一九四六年十月十一日，国民党军傅作义部占领晋察冀解放区首府张家口。国民党当局随后不顾政协协议，筹备召开一党包办的国民大会，国共和谈濒于破裂。十二月二十四日，北平发生美军士兵强奸北京大学女学生沈崇事件，激起全国人民的愤怒。十二月三十日，北平学生举行抗议美军暴行的游行，随后上海、南京等地学生纷纷响应。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kmt-capture-zhangjiakou-1946-10-11",
+                "date": "1946-10-11",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 40.079
+              },
+              {
+                "atMs": 7379,
+                "eventId": "kmt-capture-zhangjiakou-1946-10-11",
+                "date": "1946-10-11",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 40.079
+              },
+              {
+                "atMs": 15821,
+                "eventId": "shen-chong-incident-1946-12-24",
+                "date": "1946-12-24",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 24849,
+                "eventId": "shen-chong-incident-1946-12-24",
+                "date": "1946-12-24",
+                "zoom": 5.93,
+                "lng": 113.704,
+                "lat": 35.037
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第三章 重点进攻与陕北转战（1947）",
+        "en": "Chapter 3: The Key Offensives and the Northern Shaanxi Campaign (1947)"
+      },
+      "music": {
+        "src": "audio/music/lw-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "kmt-yanan-offensive-1947-03-13",
+            "yanan-defence-1947-03-13",
+            "ccp-leave-yanan-1947-03-19"
+          ],
+          "atlasTime": "1947-03-13",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四七年三月十三日，国民党军胡宗南部二十余万人从洛川、宜川一线向陕北发动重点进攻，延安保卫战打响。西北野战兵团在延安以南节节抗击，掩护中共中央机关和群众转移。三月十九日，中共中央主动撤离延安，毛泽东等开始转战陕北，国民党军随后进入延安城。国民党军占领延安，并未能消灭中共中央和西北野战兵团，反而背上了沉重包袱。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "kmt-yanan-offensive-1947-03-13",
+                "date": "1947-03-13",
+                "zoom": 6.2,
+                "lng": 106.267,
+                "lat": 35.824
+              },
+              {
+                "atMs": 11606,
+                "eventId": "yanan-defence-1947-03-13",
+                "date": "1947-03-13",
+                "toDate": "1947-03-19",
+                "zoom": 6.2,
+                "lng": 106.267,
+                "lat": 35.824
+              },
+              {
+                "atMs": 18966,
+                "eventId": "ccp-leave-yanan-1947-03-19",
+                "date": "1947-03-19",
+                "zoom": 6.2,
+                "lng": 106.267,
+                "lat": 35.824
+              },
+              {
+                "atMs": 27811,
+                "eventId": "ccp-leave-yanan-1947-03-19",
+                "date": "1947-03-19",
+                "zoom": 6.2,
+                "lng": 106.267,
+                "lat": 35.824
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "qinghuabian-1947-03-25",
+            "yangmaju-1947-04-14",
+            "panlong-1947-05-04"
+          ],
+          "atlasTime": "1947-03-25",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "三月二十五日，西北野战兵团在延安东北青化砭地区设伏，全歼国民党军第三十一旅，取得撤出延安后的第一个胜利。四月十四日，西北野战兵团在子长县羊马河地区再次设伏，全歼国民党军第一三五旅。五月四日，西北野战兵团攻克延安东北的蟠龙补给基地，缴获大批粮食和军用物资。三战三捷稳定了陕北战局，西北野战兵团由防御逐步转入反攻。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "qinghuabian-1947-03-25",
+                "date": "1947-03-25",
+                "zoom": 6.2,
+                "lng": 106.412,
+                "lat": 35.941
+              },
+              {
+                "atMs": 10752,
+                "eventId": "yangmaju-1947-04-14",
+                "date": "1947-04-14",
+                "zoom": 6.2,
+                "lng": 106.527,
+                "lat": 36.35
+              },
+              {
+                "atMs": 20033,
+                "eventId": "panlong-1947-05-04",
+                "date": "1947-05-04",
+                "zoom": 6.2,
+                "lng": 106.412,
+                "lat": 35.941
+              },
+              {
+                "atMs": 28563,
+                "eventId": "panlong-1947-05-04",
+                "date": "1947-05-04",
+                "zoom": 6.2,
+                "lng": 106.327,
+                "lat": 36.037
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "laiwu-campaign-1947-02-20",
+            "kmt-shandong-offensive-1947-03-15",
+            "inner-mongolia-autonomous-1947-05-01",
+            "menglianggu-1947-05-13",
+            "may-20-movement-1947-05-20"
+          ],
+          "atlasTime": "1947-02-20",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四七年二月二十日至二十三日，华东野战军在山东莱芜地区包围并全歼国民党军李仙洲集团五万六千余人。三月，国民党军集中重兵对山东解放区发动重点进攻，企图把华东野战军压在沂蒙山区决战。五月一日，内蒙古自治政府在王爷庙成立，乌兰夫任主席，成为最早成立的省级民族自治区。五月十三日至十六日，华东野战军在蒙阴孟良崮地区全歼国民党军整编第七十四师，击毙师长张灵甫。五月二十日，南京等地学生举行反饥饿、反内战、反迫害游行，五二〇运动席卷国统区。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "laiwu-campaign-1947-02-20",
+                "date": "1947-02-20",
+                "toDate": "1947-02-23",
+                "zoom": 6.2,
+                "lng": 114.457,
+                "lat": 35.431
+              },
+              {
+                "atMs": 11000,
+                "eventId": "kmt-shandong-offensive-1947-03-15",
+                "date": "1947-03-15",
+                "toDate": "1947-04-14",
+                "zoom": 6.2,
+                "lng": 115.137,
+                "lat": 34.31
+              },
+              {
+                "atMs": 21102,
+                "eventId": "inner-mongolia-autonomous-1947-05-01",
+                "date": "1947-05-01",
+                "zoom": 6.2,
+                "lng": 118.847,
+                "lat": 45.41
+              },
+              {
+                "atMs": 30578,
+                "eventId": "menglianggu-1947-05-13",
+                "date": "1947-05-13",
+                "toDate": "1947-05-16",
+                "zoom": 6.2,
+                "lng": 114.857,
+                "lat": 34.936
+              },
+              {
+                "atMs": 41129,
+                "eventId": "may-20-movement-1947-05-20",
+                "date": "1947-05-20",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "luyuxi-campaign-1947-06-30",
+            "yangshanjii-1947-07-28",
+            "dingtao-campaign-1946-09-03",
+            "liudeng-dabieshan-1947-08-07",
+            "chenxie-yuxi-1947-08-22",
+            "cross-ruhe-1947-08-23"
+          ],
+          "atlasTime": "1947-06-30",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四七年六月三十日夜，刘伯承、邓小平率晋冀鲁豫野战军主力在山东阳谷一带强渡黄河，发起鲁西南战役。经郓城、定陶、羊山集等战斗，至七月二十八日共歼敌六万余人，打开了中原门户。八月七日，刘邓大军分三路南下，越过陇海铁路和黄泛区，开始千里跃进大别山。八月二十二日，陈赓、谢富治率部南渡黄河，挺进豫西，与刘邓大军、华东野战军形成三路大军经略中原的态势。八月二十三日，刘邓大军先头部队在汝河强行突破国民党军堵击，继续向大别山挺进。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "luyuxi-campaign-1947-06-30",
+                "date": "1947-06-30",
+                "toDate": "1947-07-28",
+                "zoom": 6.2,
+                "lng": 112.567,
+                "lat": 35.33
+              },
+              {
+                "atMs": 11550,
+                "eventId": "yangshanjii-1947-07-28",
+                "date": "1947-07-28",
+                "zoom": 6.2,
+                "lng": 112.717,
+                "lat": 34.279
+              },
+              {
+                "atMs": 20579,
+                "eventId": "liudeng-dabieshan-1947-08-07",
+                "date": "1947-08-07",
+                "toDate": "1947-08-22",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 30.818
+              },
+              {
+                "atMs": 29296,
+                "eventId": "chenxie-yuxi-1947-08-22",
+                "date": "1947-08-22",
+                "zoom": 6.2,
+                "lng": 108.527,
+                "lat": 33.976
+              },
+              {
+                "atMs": 41648,
+                "eventId": "cross-ruhe-1947-08-23",
+                "date": "1947-08-23",
+                "zoom": 6.2,
+                "lng": 111.137,
+                "lat": 31.796
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s5",
+          "eventIds": [
+            "national-land-conference-1947-07-17",
+            "xiaohe-meeting-1947-07-21",
+            "shajiadian-1947-08-20"
+          ],
+          "atlasTime": "1947-07-17",
+          "audio": "audio/c2s5-yunjian.m4a",
+          "text": {
+            "zh": "七月十七日，中共中央工作委员会在河北平山西柏坡召开全国土地会议，讨论解放区土地改革。七月二十一日，中共中央在陕北靖边小河村召开扩大会议，部署战略进攻，决定陈谢兵团挺进豫西。会议还研究了土地改革、整党和统一战线等政策，为转入战略进攻作准备。八月二十日，西北野战军在米脂沙家店全歼国民党军整编第三十六师，结束了国民党军对陕北的重点进攻。西北战场由防御转入反攻，中共中央转战陕北的局面逐步好转。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "national-land-conference-1947-07-17",
+                "date": "1947-07-17",
+                "toDate": "1947-07-21",
+                "zoom": 6.2,
+                "lng": 110.807,
+                "lat": 37.592
+              },
+              {
+                "atMs": 9716,
+                "eventId": "xiaohe-meeting-1947-07-21",
+                "date": "1947-07-21",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 36.663
+              },
+              {
+                "atMs": 19785,
+                "eventId": "xiaohe-meeting-1947-07-21",
+                "date": "1947-07-21",
+                "zoom": 6.2,
+                "lng": 105.727,
+                "lat": 36.663
+              },
+              {
+                "atMs": 27610,
+                "eventId": "shajiadian-1947-08-20",
+                "date": "1947-08-20",
+                "zoom": 6.2,
+                "lng": 106.827,
+                "lat": 37.057
+              },
+              {
+                "atMs": 38564,
+                "eventId": "shajiadian-1947-08-20",
+                "date": "1947-08-20",
+                "zoom": 6.2,
+                "lng": 106.827,
+                "lat": 37.057
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第四章 战略进攻与城市攻坚（1947.9—1948.7）",
+        "en": "Chapter 4: Strategic Offensives and City Battles (Sep 1947–Jul 1948)"
+      },
+      "music": {
+        "src": "audio/music/lw-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "pla-declaration-1947-10-10",
+            "land-law-outline-1947-10-10",
+            "december-meeting-1947-12-25"
+          ],
+          "atlasTime": "1947-10-10",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四七年十月十日，中共中央在陕北佳县神泉堡公布《中国人民解放军宣言》，提出打倒蒋介石、解放全中国的口号。同一天，《中国土地法大纲》公布，规定废除封建性及半封建性剥削的土地制度，实行耕者有其田。解放区土地改革运动深入开展，翻身农民踊跃参军，支援前线。十二月二十五日，中共中央在米脂杨家沟召开十二月会议，毛泽东作《目前形势和我们的任务》报告。报告指出人民解放军已经转入战略进攻，并提出土地改革、整党和新民主主义革命的三大经济纲领。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "pla-declaration-1947-10-10",
+                "date": "1947-10-10",
+                "zoom": 6.2,
+                "lng": 107.267,
+                "lat": 37.259
+              },
+              {
+                "atMs": 11741,
+                "eventId": "land-law-outline-1947-10-10",
+                "date": "1947-10-10",
+                "zoom": 6.2,
+                "lng": 110.807,
+                "lat": 37.592
+              },
+              {
+                "atMs": 21371,
+                "eventId": "land-law-outline-1947-10-10",
+                "date": "1947-10-10",
+                "zoom": 6.2,
+                "lng": 110.807,
+                "lat": 37.592
+              },
+              {
+                "atMs": 28317,
+                "eventId": "december-meeting-1947-12-25",
+                "date": "1947-12-25",
+                "zoom": 6.2,
+                "lng": 106.947,
+                "lat": 36.996
+              },
+              {
+                "atMs": 37484,
+                "eventId": "december-meeting-1947-12-25",
+                "date": "1947-12-25",
+                "toDate": "1947-12-28",
+                "zoom": 6.2,
+                "lng": 106.947,
+                "lat": 36.996
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "shijiazhuang-campaign-1947-11-06",
+            "yichuan-campaign-1948-02-24"
+          ],
+          "atlasTime": "1947-11-06",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四七年十一月六日，晋察冀野战军向石家庄发起攻坚，经过六昼夜激战攻克这座华北重镇，开了解放军攻占大城市的先例。石家庄战役全歼守敌两万四千余人，使晋察冀与晋冀鲁豫两大解放区连成一片。一九四八年二月二十四日，西北野战军发起宜川战役，采取围城打援战法，在瓦子街地区全歼国民党军整编第二十九军。三月三日攻克宜川，军长刘戡被击毙，西北野战军转入外线进攻。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shijiazhuang-campaign-1947-11-06",
+                "date": "1947-11-06",
+                "zoom": 6.2,
+                "lng": 111.287,
+                "lat": 37.279
+              },
+              {
+                "atMs": 12357,
+                "eventId": "shijiazhuang-campaign-1947-11-06",
+                "date": "1947-11-06",
+                "toDate": "1947-11-12",
+                "zoom": 6.2,
+                "lng": 111.287,
+                "lat": 37.279
+              },
+              {
+                "atMs": 20599,
+                "eventId": "yichuan-campaign-1948-02-24",
+                "date": "1948-02-24",
+                "zoom": 6.2,
+                "lng": 106.937,
+                "lat": 35.269
+              },
+              {
+                "atMs": 32752,
+                "eventId": "yichuan-campaign-1948-02-24",
+                "date": "1948-02-24",
+                "toDate": "1948-03-03",
+                "zoom": 6.2,
+                "lng": 106.937,
+                "lat": 35.269
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "linfen-campaign-1948-03-07",
+            "ccp-east-cross-yellow-river-1948-03-23",
+            "xifu-campaign-1948-04-16",
+            "recover-yanan-1948-04-22"
+          ],
+          "atlasTime": "1948-03-07",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四八年三月七日，华北军区部队对山西临汾发起攻坚作战，经过七十余天激战于五月十七日攻克临汾。三月二十三日，毛泽东、周恩来、任弼时率中共中央机关在吴堡川口东渡黄河，离开转战一年多的陕北。四月十六日，西北野战军向国民党军后方西府地区出击，一度攻占宝鸡，切断西兰公路。四月二十二日，西北野战军收复延安，中共中央转战陕北取得胜利。五月十七日，临汾战役结束，晋南全境解放，为随后晋中作战创造了条件。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "linfen-campaign-1948-03-07",
+                "date": "1948-03-07",
+                "toDate": "1948-03-23",
+                "zoom": 6.2,
+                "lng": 108.287,
+                "lat": 35.299
+              },
+              {
+                "atMs": 10551,
+                "eventId": "ccp-east-cross-yellow-river-1948-03-23",
+                "date": "1948-03-23",
+                "zoom": 6.2,
+                "lng": 107.517,
+                "lat": 36.683
+              },
+              {
+                "atMs": 20885,
+                "eventId": "xifu-campaign-1948-04-16",
+                "date": "1948-04-16",
+                "toDate": "1948-04-22",
+                "zoom": 6.2,
+                "lng": 103.927,
+                "lat": 33.563
+              },
+              {
+                "atMs": 30196,
+                "eventId": "recover-yanan-1948-04-22",
+                "date": "1948-04-22",
+                "zoom": 6.2,
+                "lng": 106.267,
+                "lat": 35.824
+              },
+              {
+                "atMs": 37121,
+                "eventId": "linfen-campaign-1948-03-07",
+                "date": "1948-05-17",
+                "zoom": 6.2,
+                "lng": 108.287,
+                "lat": 35.299
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s4",
+          "eventIds": [
+            "may-first-slogan-1948-04-30",
+            "ccp-arrive-xibaipo-1948-05-26",
+            "jinzhong-campaign-1948-06-11",
+            "yudong-campaign-1948-06-17",
+            "suixian-qixian-1948-07-06"
+          ],
+          "atlasTime": "1948-04-30",
+          "audio": "audio/c3s4-yunjian.m4a",
+          "text": {
+            "zh": "一九四八年四月三十日，中共中央发布「五一口号」，号召各民主党派、人民团体召开新的政治协商会议，成立民主联合政府。五月二十六日，中共中央机关到达河北平山西柏坡，与中央工委汇合。六月十一日，华北军区第一兵团发起晋中战役，在平遥、祁县、太谷、榆次之间连续歼敌，至七月二十一日歼敌十万余人。六月十七日，华东野战军发起豫东战役，首克河南省会开封，随后在睢县、杞县地区围歼援敌。七月六日，华东野战军在睢县、杞县地区歼敌九万余人，豫东战役胜利结束。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "may-first-slogan-1948-04-30",
+                "date": "1948-04-30",
+                "zoom": 6.2,
+                "lng": 110.807,
+                "lat": 37.592
+              },
+              {
+                "atMs": 12299,
+                "eventId": "ccp-arrive-xibaipo-1948-05-26",
+                "date": "1948-05-26",
+                "zoom": 6.2,
+                "lng": 110.807,
+                "lat": 37.592
+              },
+              {
+                "atMs": 19182,
+                "eventId": "jinzhong-campaign-1948-06-11",
+                "date": "1948-06-11",
+                "toDate": "1948-06-17",
+                "zoom": 6.2,
+                "lng": 109.527,
+                "lat": 36.926
+              },
+              {
+                "atMs": 31589,
+                "eventId": "yudong-campaign-1948-06-17",
+                "date": "1948-06-17",
+                "toDate": "1948-07-06",
+                "zoom": 6.2,
+                "lng": 111.467,
+                "lat": 33.83
+              },
+              {
+                "atMs": 41220,
+                "eventId": "suixian-qixian-1948-07-06",
+                "date": "1948-07-06",
+                "zoom": 6.2,
+                "lng": 111.467,
+                "lat": 33.83
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第五章 战略决战：济南与辽沈（1948.9—11）",
+        "en": "Chapter 5: The Decisive Campaigns: Jinan and Liaoshen (Sep–Nov 1948)"
+      },
+      "music": {
+        "src": "audio/music/lw-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "liaoshen-campaign-1948-09-12",
+            "jinan-campaign-1948-09-16",
+            "tashan-battle-1948-10-10",
+            "jinzhou-liberation-1948-10-15",
+            "changchun-liberation-1948-10-19"
+          ],
+          "atlasTime": "1948-09-12",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四八年九月十二日，东北野战军按照「关门打狗」的方针在北宁线锦州外围发起攻势，先后攻克义县、兴城、绥中等地，切断国民党军退路。九月十六日，华东野战军对山东济南发起攻坚，经过八昼夜激战，于二十四日攻克济南，全歼守敌十万四千余人。十月十日，东北野战军一部在锦州西南塔山地区阻击国民党军东进兵团，坚守阵地六昼夜。十月十四日，东北野战军对锦州发起总攻，经过三十一小时激战，于十五日攻克锦州，全歼守敌，封闭了东北国民党军退往关内的通道。锦州失守后，长春守军第六十军军长曾泽生率部起义，其余部队投诚，十月十九日长春和平解放。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liaoshen-campaign-1948-09-12",
+                "date": "1948-09-12",
+                "toDate": "1948-09-16",
+                "zoom": 6.2,
+                "lng": 117.907,
+                "lat": 40.372
+              },
+              {
+                "atMs": 14001,
+                "eventId": "jinan-campaign-1948-09-16",
+                "date": "1948-09-16",
+                "toDate": "1948-09-24",
+                "zoom": 6.2,
+                "lng": 113.777,
+                "lat": 35.895
+              },
+              {
+                "atMs": 25499,
+                "eventId": "tashan-battle-1948-10-10",
+                "date": "1948-10-10",
+                "toDate": "1948-10-15",
+                "zoom": 6.2,
+                "lng": 117.767,
+                "lat": 40.246
+              },
+              {
+                "atMs": 35854,
+                "eventId": "jinzhou-liberation-1948-10-15",
+                "date": "1948-10-15",
+                "zoom": 6.2,
+                "lng": 117.907,
+                "lat": 40.372
+              },
+              {
+                "atMs": 49393,
+                "eventId": "changchun-liberation-1948-10-19",
+                "date": "1948-10-19",
+                "zoom": 6.2,
+                "lng": 120.002,
+                "lat": 41.747
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "heishan-battle-1948-10-24",
+            "liaoxi-battle-1948-10-28",
+            "shenyang-liberation-1948-11-02",
+            "liaoshen-campaign-1948-09-12"
+          ],
+          "atlasTime": "1948-10-24",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "十月二十四日，东北野战军第十纵队等部在黑山、大虎山地区顽强阻击国民党军廖耀湘兵团，黑山阻击战就此展开。十月二十六日至二十八日，东北野战军主力将廖耀湘兵团合围于黑山、大虎山以东地区，经两日激战全歼该敌，俘廖耀湘。十一月二日，东北野战军解放沈阳，同日解放营口，辽沈战役胜利结束，东北全境解放。辽沈战役历时五十余天，共歼灭国民党军四十七万余人，东北成为全国解放战争的巩固后方。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "heishan-battle-1948-10-24",
+                "date": "1948-10-24",
+                "toDate": "1948-10-25",
+                "zoom": 6.2,
+                "lng": 118.912,
+                "lat": 40.903
+              },
+              {
+                "atMs": 12013,
+                "eventId": "liaoxi-battle-1948-10-28",
+                "date": "1948-10-28",
+                "zoom": 6.2,
+                "lng": 118.912,
+                "lat": 40.903
+              },
+              {
+                "atMs": 24692,
+                "eventId": "shenyang-liberation-1948-11-02",
+                "date": "1948-11-02",
+                "zoom": 6.2,
+                "lng": 119.057,
+                "lat": 40.726
+              },
+              {
+                "atMs": 34035,
+                "eventId": "shenyang-liberation-1948-11-02",
+                "date": "1948-11-02",
+                "zoom": 6.2,
+                "lng": 117.907,
+                "lat": 40.372
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "fourth-army-enters-pass-1948-11-23",
+            "jinzhou-liberation-1948-10-15",
+            "shenyang-liberation-1948-11-02",
+            "pingjin-campaign-1948-11-29",
+            "tianjin-liberation-1949-01-15",
+            "zhangjiakou-encirclement-1948-11-29",
+            "xinbaoan-battle-1948-12-22"
+          ],
+          "atlasTime": "1948-11-23",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "辽沈战役结束后，东北野战军主力从锦州、营口、沈阳等地陆续南下，于十一月二十三日经山海关进入关内。入关部队与华北军区部队会合，准备发起平津战役，首先切断北平、天津、张家口、塘沽之间的联系。平津战役采取「围而不打」「隔而不围」的方针，先把国民党军分割包围在北平、天津、张家口、新保安、塘沽五点。东北野战军入关改变了华北兵力对比，使国民党军南撤或西逃的退路被切断。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "fourth-army-enters-pass-1948-11-23",
+                "date": "1948-11-23",
+                "zoom": 6.2,
+                "lng": 118.367,
+                "lat": 40.175
+              },
+              {
+                "atMs": 10939,
+                "eventId": "pingjin-campaign-1948-11-29",
+                "date": "1948-11-29",
+                "zoom": 6.2,
+                "lng": 112.417,
+                "lat": 39.619
+              },
+              {
+                "atMs": 21183,
+                "eventId": "pingjin-campaign-1948-11-29",
+                "date": "1948-11-29",
+                "zoom": 6.2,
+                "lng": 112.417,
+                "lat": 39.619
+              },
+              {
+                "atMs": 32368,
+                "eventId": "pingjin-campaign-1948-11-29",
+                "date": "1948-11-29",
+                "toDate": "1948-12-29",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第六章 淮海战役（1948.11—1949.1）",
+        "en": "Chapter 6: The Huaihai Campaign (Nov 1948–Jan 1949)"
+      },
+      "music": {
+        "src": "audio/music/lw-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "zhengzhou-liberation-1948-10-22",
+            "huaihai-campaign-1948-11-06",
+            "nianzhuang-battle-1948-11-22"
+          ],
+          "atlasTime": "1948-10-22",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四八年十月二十二日，中原野战军解放郑州，随后挥师东进，与华东野战军会合于淮海前线。十一月六日，华东野战军和中原野战军在以徐州为中心的广大地区发起淮海战役，国民党军先后集结八十万人应战。战役第一阶段，华东野战军主力围追堵截黄百韬兵团，将其包围在碾庄地区。十一月二十二日，华东野战军全歼黄百韬兵团，击毙黄百韬，完成淮海战役第一阶段。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhengzhou-liberation-1948-10-22",
+                "date": "1948-10-22",
+                "zoom": 6.2,
+                "lng": 110.407,
+                "lat": 33.956
+              },
+              {
+                "atMs": 9832,
+                "eventId": "huaihai-campaign-1948-11-06",
+                "date": "1948-11-06",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 21681,
+                "eventId": "huaihai-campaign-1948-11-06",
+                "date": "1948-11-06",
+                "toDate": "1948-11-22",
+                "zoom": 6.2,
+                "lng": 114.577,
+                "lat": 33.563
+              },
+              {
+                "atMs": 29564,
+                "eventId": "nianzhuang-battle-1948-11-22",
+                "date": "1948-11-22",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "shuangduiji-battle-1948-12-15"
+          ],
+          "atlasTime": "1948-12-15",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "淮海战役第二阶段，中原野战军在华东野战军一部配合下，将国民党军第十二兵团包围在安徽濉溪双堆集地区。经二十余日激战，中原野战军于十二月十五日全歼黄维兵团，生俘兵团司令黄维。华东野战军同时在南线阻击李延年、刘汝明两兵团北援，保证了双堆集围歼战的胜利。至此，淮海战役第二阶段结束，国民党军在徐蚌战场的主力陷入被动。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "shuangduiji-battle-1948-12-15",
+                "date": "1948-12-15",
+                "zoom": 6.2,
+                "lng": 113.557,
+                "lat": 32.816
+              },
+              {
+                "atMs": 11281,
+                "eventId": "shuangduiji-battle-1948-12-15",
+                "date": "1948-12-15",
+                "zoom": 6.2,
+                "lng": 113.557,
+                "lat": 32.816
+              },
+              {
+                "atMs": 20124,
+                "eventId": "shuangduiji-battle-1948-12-15",
+                "date": "1948-12-15",
+                "zoom": 6.2,
+                "lng": 113.557,
+                "lat": 32.816
+              },
+              {
+                "atMs": 29103,
+                "eventId": "shuangduiji-battle-1948-12-15",
+                "date": "1948-12-15",
+                "zoom": 6.2,
+                "lng": 113.557,
+                "lat": 32.816
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "chenguantun-battle-1949-01-10",
+            "huaihai-campaign-1948-11-06"
+          ],
+          "atlasTime": "1949-01-10",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年一月六日，华东野战军对包围在河南永城陈官庄地区的杜聿明集团发起总攻。至一月十日，全歼该敌，生俘杜聿明，击毙邱清泉，淮海战役胜利结束。淮海战役历时六十六天，共歼灭国民党军五十五万余人，基本解放了长江以北的华东、中原地区。战役的胜利使国民党统治中心直接暴露在人民解放军面前。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "chenguantun-battle-1949-01-10",
+                "date": "1949-01-10",
+                "zoom": 6.2,
+                "lng": 113.227,
+                "lat": 33.149
+              },
+              {
+                "atMs": 8903,
+                "eventId": "chenguantun-battle-1949-01-10",
+                "date": "1949-01-10",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 16607,
+                "eventId": "chenguantun-battle-1949-01-10",
+                "date": "1949-01-10",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 26820,
+                "eventId": "chenguantun-battle-1949-01-10",
+                "date": "1949-01-10",
+                "zoom": 6.2,
+                "lng": 113.227,
+                "lat": 33.149
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第七章 平津战役与华北解放（1948.11—1949.4）",
+        "en": "Chapter 7: The Pingjin Campaign and the Liberation of North China (Nov 1948–Apr 1949)"
+      },
+      "music": {
+        "src": "audio/music/lw-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "zhangjiakou-encirclement-1948-11-29",
+            "pingjin-campaign-1948-11-29",
+            "tianjin-liberation-1949-01-15",
+            "xinbaoan-battle-1948-12-22",
+            "zhangjiakou-liberation-1948-12-24"
+          ],
+          "atlasTime": "1948-11-29",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四八年十一月二十九日，华北军区第三兵团向张家口外围国民党军发起进攻，平津战役由此开始。华北军区部队采取围而不打、隔而不围的做法，把国民党军分割包围在张家口、新保安、北平、天津等孤立据点。十二月二十二日，华北军区第二兵团攻克新保安，全歼国民党军第三十五军，切断北平守军西逃通道。十二月二十四日，华北军区部队解放张家口，歼灭国民党军五万余人，察哈尔全境解放。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zhangjiakou-encirclement-1948-11-29",
+                "date": "1948-11-29",
+                "zoom": 6.2,
+                "lng": 112.417,
+                "lat": 39.619
+              },
+              {
+                "atMs": 9787,
+                "eventId": "zhangjiakou-encirclement-1948-11-29",
+                "date": "1948-11-29",
+                "toDate": "1948-12-22",
+                "zoom": 6.2,
+                "lng": 112.417,
+                "lat": 39.619
+              },
+              {
+                "atMs": 21129,
+                "eventId": "xinbaoan-battle-1948-12-22",
+                "date": "1948-12-22",
+                "zoom": 6.2,
+                "lng": 112.687,
+                "lat": 39.422
+              },
+              {
+                "atMs": 31775,
+                "eventId": "zhangjiakou-liberation-1948-12-24",
+                "date": "1948-12-24",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 40.079
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "tianjin-liberation-1949-01-15",
+            "beiping-peaceful-liberation-1949-01-31",
+            "pingjin-campaign-1948-11-29"
+          ],
+          "atlasTime": "1949-01-15",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年一月十四日，东北野战军对天津发起总攻，经过二十九小时激战，于十五日攻克天津，全歼守敌十三万余人。天津解放后，北平国民党守军陷入绝境，傅作义接受和平改编条件，双方签署关于和平解决北平问题的协议。一月三十一日，人民解放军进驻北平，平津战役胜利结束，北平这座文化古都免遭战火。平津战役共歼灭和改编国民党军五十二万余人，华北大部分地区获得解放。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "tianjin-liberation-1949-01-15",
+                "date": "1949-01-15",
+                "zoom": 6.2,
+                "lng": 113.977,
+                "lat": 38.381
+              },
+              {
+                "atMs": 11480,
+                "eventId": "beiping-peaceful-liberation-1949-01-31",
+                "date": "1949-01-31",
+                "zoom": 6.2,
+                "lng": 113.577,
+                "lat": 38.77
+              },
+              {
+                "atMs": 22252,
+                "eventId": "beiping-peaceful-liberation-1949-01-31",
+                "date": "1949-01-31",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 31673,
+                "eventId": "beiping-peaceful-liberation-1949-01-31",
+                "date": "1949-01-31",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "taiyuan-campaign-1948-10-05",
+            "pingjin-campaign-1948-11-29",
+            "taiyuan-liberation-1949-04-24"
+          ],
+          "atlasTime": "1948-10-05",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "早在一九四八年十月五日，华北军区第一兵团等部就对山西太原发起进攻，逐步扫清外围据点。为配合平津战役，围城部队暂缓攻城，随后继续围困并展开政治攻势。一九四九年四月二十日，人民解放军对太原发起总攻，二十四日攻克太原，全歼守敌十三万余人，山西全境解放。华北各解放区连成一片，为全国规模的渡江作战和向西北、西南进军提供了稳固后方。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "taiyuan-campaign-1948-10-05",
+                "date": "1948-10-05",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 9608,
+                "eventId": "taiyuan-campaign-1948-10-05",
+                "date": "1948-10-05",
+                "toDate": "1948-11-04",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 17158,
+                "eventId": "taiyuan-liberation-1949-04-24",
+                "date": "1949-04-24",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              },
+              {
+                "atMs": 28211,
+                "eventId": "taiyuan-liberation-1949-04-24",
+                "date": "1949-04-24",
+                "zoom": 6.2,
+                "lng": 109.327,
+                "lat": 37.107
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第八章 渡江战役与南京解放（1949.3—5）",
+        "en": "Chapter 8: The Yangtze Crossing and the Liberation of Nanjing (Mar–May 1949)"
+      },
+      "music": {
+        "src": "audio/music/lw-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "seven-second-plenum-1949-03-05",
+            "ccp-enter-beiping-1949-03-25"
+          ],
+          "atlasTime": "1949-03-05",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年三月五日至十三日，中共七届二中全会在河北平山西柏坡举行，决定党的工作重心由乡村转移到城市。全会提出「两个务必」，要求全党在胜利面前保持谦虚谨慎、艰苦奋斗的作风。三月二十三日，中共中央机关离开西柏坡前往北平，二十五日毛泽东等抵达北平，进驻西郊香山。中共中央进驻北平，开始筹备召开新政治协商会议，商讨建立新中国。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "seven-second-plenum-1949-03-05",
+                "date": "1949-03-05",
+                "zoom": 6.2,
+                "lng": 111.992,
+                "lat": 38.376
+              },
+              {
+                "atMs": 11342,
+                "eventId": "seven-second-plenum-1949-03-05",
+                "date": "1949-03-05",
+                "toDate": "1949-03-13",
+                "zoom": 6.2,
+                "lng": 110.807,
+                "lat": 37.592
+              },
+              {
+                "atMs": 19291,
+                "eventId": "ccp-enter-beiping-1949-03-25",
+                "date": "1949-03-25",
+                "zoom": 6.2,
+                "lng": 111.992,
+                "lat": 38.376
+              },
+              {
+                "atMs": 29147,
+                "eventId": "ccp-enter-beiping-1949-03-25",
+                "date": "1949-03-25",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "peiping-peace-talks-1949-04-01",
+            "dujiang-campaign-1949-04-20",
+            "anqing-crossing-1949-04-21",
+            "er-ye-cross-yangtze-1949-04-21"
+          ],
+          "atlasTime": "1949-04-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年四月一日，国共双方代表在北平开始和平谈判，中共代表团提出《国内和平协定》草案。四月二十日，国民党政府拒绝在协定上签字，和平谈判宣告破裂。当夜，人民解放军第二、第三野战军在西起湖口、东至江阴的千里战线上强渡长江，发起渡江战役。中路集团在安庆、芜湖段突破江防，占领铜陵、繁昌、芜湖，向南京推进。四月二十一日，第二野战军西集团在枞阳、望江段强渡长江，随后向浙赣线追击。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "peiping-peace-talks-1949-04-01",
+                "date": "1949-04-01",
+                "toDate": "1949-04-20",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 9916,
+                "eventId": "peiping-peace-talks-1949-04-01",
+                "date": "1949-04-20",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 16904,
+                "eventId": "dujiang-campaign-1949-04-20",
+                "date": "1949-04-20",
+                "toDate": "1949-04-21",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 27297,
+                "eventId": "anqing-crossing-1949-04-21",
+                "date": "1949-04-21",
+                "zoom": 6.2,
+                "lng": 114.692,
+                "lat": 30.465
+              },
+              {
+                "atMs": 36164,
+                "eventId": "er-ye-cross-yangtze-1949-04-21",
+                "date": "1949-04-21",
+                "zoom": 6.2,
+                "lng": 113.997,
+                "lat": 29.869
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "nanjing-liberation-1949-04-23",
+            "hangzhou-liberation-1949-05-03",
+            "shanghai-campaign-1949-05-12",
+            "shanghai-liberation-1949-05-27"
+          ],
+          "atlasTime": "1949-04-23",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年四月二十三日，第三野战军部队占领南京，国民党政权在大陆的统治宣告覆灭。五月三日，第三野战军解放杭州，随后向浙东、浙南进军。五月十二日，第三野战军发起上海战役，经过十六昼夜激战，于二十七日解放上海。上海解放后，第三野战军继续向福建进军，为解放东南沿海地区作准备。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "nanjing-liberation-1949-04-23",
+                "date": "1949-04-23",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 8723,
+                "eventId": "hangzhou-liberation-1949-05-03",
+                "date": "1949-05-03",
+                "zoom": 6.2,
+                "lng": 116.927,
+                "lat": 29.436
+              },
+              {
+                "atMs": 15032,
+                "eventId": "shanghai-campaign-1949-05-12",
+                "date": "1949-05-12",
+                "toDate": "1949-05-27",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              },
+              {
+                "atMs": 23482,
+                "eventId": "shanghai-liberation-1949-05-27",
+                "date": "1949-05-27",
+                "zoom": 6.2,
+                "lng": 118.247,
+                "lat": 30.404
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s4",
+          "eventIds": [
+            "dujiang-campaign-1949-04-20",
+            "wuhan-liberation-1949-05-17",
+            "nanchang-liberation-1949-05-22"
+          ],
+          "atlasTime": "1949-04-20",
+          "audio": "audio/c7s4-yunjian.m4a",
+          "text": {
+            "zh": "渡江战役胜利后，国民党军长江防线全面崩溃，其主力大部被歼，残部向西南、华南撤退。一九四九年五月十七日，第四野战军先遣兵团解放武汉三镇，为大军南下打开了前进基地。五月二十二日，第二野战军部队解放江西省会南昌，随后继续向华南、西南挺进。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "dujiang-campaign-1949-04-20",
+                "date": "1949-04-20",
+                "toDate": "1949-05-17",
+                "zoom": 6.2,
+                "lng": 115.557,
+                "lat": 31.241
+              },
+              {
+                "atMs": 9872,
+                "eventId": "wuhan-liberation-1949-05-17",
+                "date": "1949-05-17",
+                "zoom": 6.2,
+                "lng": 111.077,
+                "lat": 29.758
+              },
+              {
+                "atMs": 19144,
+                "eventId": "nanchang-liberation-1949-05-22",
+                "date": "1949-05-22",
+                "zoom": 6.2,
+                "lng": 112.667,
+                "lat": 27.833
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第九章 向西北与东南进军（1949.5—9）",
+        "en": "Chapter 9: Advance into the Northwest and Southeast (May–Sep 1949)"
+      },
+      "music": {
+        "src": "audio/music/lw-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "xian-liberation-1949-05-20",
+            "fumei-campaign-1949-07-10",
+            "lanzhou-campaign-1949-08-25"
+          ],
+          "atlasTime": "1949-05-20",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年五月二十日，第一野战军解放西安，随后第十八、十九兵团由华北西进，加强西北作战力量。七月十日，第一野战军发起扶眉战役，在扶风、眉县地区歼灭国民党军胡宗南部主力四万三千余人。八月二十五日至二十六日，第一野战军经过两天激战攻克兰州，歼灭国民党军马步芳部主力，为进军青海、宁夏、新疆打开通道。兰州战役是西北战场上规模最大、战斗最激烈的一次城市攻坚战。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xian-liberation-1949-05-20",
+                "date": "1949-05-20",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 10418,
+                "eventId": "fumei-campaign-1949-07-10",
+                "date": "1949-07-10",
+                "toDate": "1949-07-14",
+                "zoom": 6.2,
+                "lng": 104.537,
+                "lat": 33.472
+              },
+              {
+                "atMs": 20727,
+                "eventId": "lanzhou-campaign-1949-08-25",
+                "date": "1949-08-25",
+                "zoom": 6.2,
+                "lng": 100.597,
+                "lat": 35.279
+              },
+              {
+                "atMs": 33655,
+                "eventId": "lanzhou-campaign-1949-08-25",
+                "date": "1949-08-25",
+                "toDate": "1949-08-26",
+                "zoom": 6.2,
+                "lng": 100.597,
+                "lat": 35.279
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "xining-liberation-1949-09-05",
+            "yinchuan-liberation-1949-09-23",
+            "xinjiang-peaceful-liberation-1949-09-25"
+          ],
+          "atlasTime": "1949-09-05",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "九月五日，第一野战军解放西宁，青海全境解放。九月二十三日，第一野战军第十九兵团解放银川，宁夏战役胜利结束。九月二十五日、二十六日，国民党新疆警备总司令陶峙岳和省政府主席包尔汉分别通电起义，新疆和平解放。随后第一野战军第一兵团进军新疆，西北全境获得解放。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "xining-liberation-1949-09-05",
+                "date": "1949-09-05",
+                "zoom": 6.2,
+                "lng": 98.557,
+                "lat": 35.845
+              },
+              {
+                "atMs": 5722,
+                "eventId": "yinchuan-liberation-1949-09-23",
+                "date": "1949-09-23",
+                "zoom": 6.2,
+                "lng": 103.047,
+                "lat": 37.714
+              },
+              {
+                "atMs": 12723,
+                "eventId": "xinjiang-peaceful-liberation-1949-09-25",
+                "date": "1949-09-25",
+                "zoom": 6.2,
+                "lng": 84.397,
+                "lat": 43.133
+              },
+              {
+                "atMs": 23675,
+                "eventId": "xinjiang-peaceful-liberation-1949-09-25",
+                "date": "1949-09-25",
+                "zoom": 6.2,
+                "lng": 84.397,
+                "lat": 43.133
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "changsha-liberation-1949-08-04",
+            "fuzhou-campaign-1949-08-06",
+            "fuzhou-liberation-1949-08-17"
+          ],
+          "atlasTime": "1949-08-04",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年八月四日，国民党湖南省政府主席程潜、国民党军第一兵团司令陈明仁率部在长沙起义，长沙和平解放。八月六日，第三野战军第十兵团从建瓯、古田等地出发，发起福州战役。八月十七日，第十兵团解放福建省会福州，随后继续向闽南进军。从长沙到福州，人民解放军在南方各省追歼国民党军残部，为新中国成立创造了有利条件。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "changsha-liberation-1949-08-04",
+                "date": "1949-08-04",
+                "zoom": 6.2,
+                "lng": 109.717,
+                "lat": 27.379
+              },
+              {
+                "atMs": 11799,
+                "eventId": "fuzhou-campaign-1949-08-06",
+                "date": "1949-08-06",
+                "zoom": 6.2,
+                "lng": 115.587,
+                "lat": 25.691
+              },
+              {
+                "atMs": 19396,
+                "eventId": "fuzhou-liberation-1949-08-17",
+                "date": "1949-08-17",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 26052,
+                "eventId": "fuzhou-liberation-1949-08-17",
+                "date": "1949-08-17",
+                "zoom": 6.2,
+                "lng": 112.897,
+                "lat": 26.295
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第十章 筹建新中国与开国大典（1949.6—10）",
+        "en": "Chapter 10: Preparing the New China and the Founding Ceremony (Jun–Oct 1949)"
+      },
+      "music": {
+        "src": "audio/music/lw-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "on-people-democratic-dictatorship-1949-06-30",
+            "may-first-slogan-1948-04-30"
+          ],
+          "atlasTime": "1949-06-30",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年六月三十日，毛泽东在北平发表《论人民民主专政》，总结中国共产党领导革命的经验，阐明新中国的国家性质。文章指出，即将成立的新中国是工人阶级领导的、以工农联盟为基础的人民民主专政的国家。各民主党派、各人民团体和各界民主人士纷纷响应中共号召，参与筹备新政治协商会议。新中国的国体、政体和各项基本政策在反复协商中逐步确定。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "on-people-democratic-dictatorship-1949-06-30",
+                "date": "1949-06-30",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 11431,
+                "eventId": "on-people-democratic-dictatorship-1949-06-30",
+                "date": "1949-06-30",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 20616,
+                "eventId": "on-people-democratic-dictatorship-1949-06-30",
+                "date": "1949-06-30",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 30006,
+                "eventId": "on-people-democratic-dictatorship-1949-06-30",
+                "date": "1949-06-30",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "cppcc-first-session-1949-09-21",
+            "common-program-1949-09-29",
+            "monument-foundation-1949-09-30",
+            "prc-founding-1949-10-01"
+          ],
+          "atlasTime": "1949-09-21",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年九月二十一日，中国人民政治协商会议第一届全体会议在北平中南海怀仁堂开幕，代行全国人民代表大会职权。会议通过《中国人民政治协商会议共同纲领》，规定中华人民共和国的国体、政体和各项基本政策，起临时宪法作用。会议决定国都定于北平并改名北京，采用公元纪年，以《义勇军进行曲》为代国歌，五星红旗为国旗。九月三十日，全体代表在天安门广场举行人民英雄纪念碑奠基典礼，缅怀为民族独立和人民解放牺牲的英雄。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "cppcc-first-session-1949-09-21",
+                "date": "1949-09-21",
+                "toDate": "1949-09-29",
+                "zoom": 6.2,
+                "lng": 113.175,
+                "lat": 39.16
+              },
+              {
+                "atMs": 11727,
+                "eventId": "common-program-1949-09-29",
+                "date": "1949-09-29",
+                "zoom": 6.2,
+                "lng": 113.177,
+                "lat": 39.159
+              },
+              {
+                "atMs": 23781,
+                "eventId": "common-program-1949-09-29",
+                "date": "1949-09-29",
+                "zoom": 6.2,
+                "lng": 113.175,
+                "lat": 39.16
+              },
+              {
+                "atMs": 34067,
+                "eventId": "monument-foundation-1949-09-30",
+                "date": "1949-09-30",
+                "zoom": 6.2,
+                "lng": 113.174,
+                "lat": 39.162
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s3",
+          "eventIds": [
+            "prc-founding-1949-10-01"
+          ],
+          "atlasTime": "1949-10-01",
+          "audio": "audio/c9s3-yunjian.m4a",
+          "text": {
+            "zh": "一九四九年十月一日下午，北京天安门广场举行开国大典，毛泽东主席庄严宣告中华人民共和国中央人民政府成立。随后举行阅兵式和群众游行，人民解放军受阅部队和各界群众接受检阅。新中国的成立，标志着中国新民主主义革命取得伟大胜利，中国人民从此站起来了。从抗日战争胜利到新中国成立，四年时间里中国经历了从和平谈判到战略决战、从旧政权覆灭到新国家诞生的历史巨变。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "prc-founding-1949-10-01",
+                "date": "1949-10-01",
+                "zoom": 6.2,
+                "lng": 113.174,
+                "lat": 39.162
+              },
+              {
+                "atMs": 11176,
+                "eventId": "prc-founding-1949-10-01",
+                "date": "1949-10-01",
+                "zoom": 6.2,
+                "lng": 113.174,
+                "lat": 39.162
+              },
+              {
+                "atMs": 18349,
+                "eventId": "prc-founding-1949-10-01",
+                "date": "1949-10-01",
+                "zoom": 6.2,
+                "lng": 113.174,
+                "lat": 39.162
+              },
+              {
+                "atMs": 26762,
+                "eventId": "prc-founding-1949-10-01",
+                "date": "1949-10-01",
+                "zoom": 6.2,
+                "lng": 113.174,
+                "lat": 39.162
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}

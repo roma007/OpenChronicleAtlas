@@ -1,3 +1,20 @@
+## 2026-12-19 · 新增解放战争专题（109 事件 / 59 路线 / 10 章 37 段）
+
+### Added
+- 新增 `data/atlases/liberation-war/`：标题「解放战争 / The Chinese Liberation War」，副标题 1945—1949，`timeRange` 1945-08-09（苏联出兵东北）→ 1949-10-01（开国大典），schemaVersion 1.2.0；109 条事件（每条 3—4 条独立来源）、59 段示意路线、12 个实体；无疆域面、无 allowlist 豁免。
+- 路线：`routes/ccp-central.geojson`（6）、`first-field-army.geojson`（11）、`second-field-army.geojson`（8）、`third-field-army.geojson`（11）、`fourth-field-army.geojson`（9）、`north-china-army.geojson`（5）、`soviet-army.geojson`（1）、`kmt-forces.geojson`（8）。
+- 封面 `assets/cover-00d2dbe9.jpg`（1600×900，项目自绘，含 `TC260:AIGC` 隐式标识并登记 `ai-content.json`）。
+- 语音讲解 `stories/liberation-war.json`：10 章 / 37 段 / 160 句 / 6607 字 / 1542.7 秒（约 25.7 分钟），覆盖全部 109 条事件；分章源文件 `scripts/story-src/liberation-war-ch0.mjs` 至 `-ch9.mjs`，生成器 `scripts/build-liberation-war-story.mjs`。
+- 37 段 Edge TTS `zh-CN-YunjianNeural` 音频与时间戳（`loudnorm=-19/-1/11`、44.1kHz 单声道 AAC 96kbps、AIGC metadata）；10 章原创配乐 `lw-00..09.m4a`（`score.py`，AAC 64kbps 立体声，D/C/E/G 小调轮换，时长＝各章旁白 +2.0s）。
+- 5 段免费试听（13.5%）：`c0s2`、`c2s3`、`c5s2`、`c7s2`、`c9s3`；`manifest.story` 登记故事路径，`access: members`、`requiredFeature: voice`。
+- 文档：`docs/research/2026-12-19-解放战争专题史料核对.md`、`docs/conversations/2026-12-19-解放战争专题制作.md`；更新 `ATTRIBUTION.md`。
+
+### Fixed / Verification
+- `pnpm validate:data` 通过（14 个专题 / 3004 事件 / 1779 路线段；14 个故事 / 732 段）；`pnpm check:story --atlas liberation-war --strict`：段 37 / 句 160 / 1542.7s，J1 未绑定 0 / 本段无命中 0（无地名叙述句 39）、J2 全 0、J3 0、J4 0。
+- `check:routes` / `check:heads` / `check:route-time --days 15 --fail` / `check:land` 均 0；`check:versions` 保持 `1.0.368`。
+- 录音后订正 `c4s1`「十点四万余人」→「十万四千余人」并同批重录、重建 timing/cues/`lw-04.m4a`；`c1s3` 锚点调整与 `c9s2` 补绑未改音频。37 份 timing 与文本逐字一致；10 章配乐均比对应章旁白多 2.0 秒。
+- `pnpm build:search-index`：`dataVersion` `2026-12-19-d61c44151e7b`；`pnpm build:mobile-data --check` 通过；`pnpm typecheck`、`pnpm lint`、`pnpm test` 通过。
+
 ## 2026-12-19 · 唐宋八大家语音讲解上线（13 章 / 48 段）
 
 ### Added
