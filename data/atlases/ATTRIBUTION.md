@@ -304,6 +304,17 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
+唐宋八大家专题首版讲解音频（13 章 / 48 段 / 336 句 / 9780 字 / 约 38.3 分钟；2026-12-19）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+
+- 文本：由 `scripts/story-src/tang-song-badajia-ch0.mjs` 至 `tang-song-badajia-ch12.mjs` 生成，对照
+  `data/atlases/tang-song-badajia/events/events.json` 全部 449 条既有事件（768 韩愈生至 1112 苏辙卒，未新增或改写事件、路线），
+  经 `scripts/build-tang-song-badajia-story.mjs` 写入 `data/atlases/tang-song-badajia/stories/tang-song-badajia.json`；
+- 音频：`data/atlases/tang-song-badajia/audio/<段id>-yunjian.m4a`（与长征专题同规格：
+  `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
+- 配乐：`data/atlases/tang-song-badajia/audio/music/tsb-00.m4a` … `tsb-12.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps 立体声，
+  时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
+- 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
+
 ## 背景音乐（原创合成）
 
 长征专题 15 章背景音床由 `scripts/promo/docu/score.py` 生成：

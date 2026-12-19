@@ -1,0 +1,4113 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "tang-song-badajia-story",
+  "atlasId": "tang-song-badajia",
+  "access": "members",
+  "requiredFeature": "voice",
+  "title": {
+    "zh": "唐宋八大家：古文运动的群星",
+    "en": "The Eight Great Prose Masters of Tang and Song: Voices of the Classical Prose Movement"
+  },
+  "subtitle": {
+    "zh": "纪录片式语音讲解 · 地图 · 时间轴 · 配乐",
+    "en": "Documentary narration with map, timeline and score"
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": {
+        "zh": "第一章 韩愈早年：孤苦少年与古文运动（768—805）",
+        "en": "Chapter 1: Han Yu’s Early Years and the Rise of the Classical Prose Movement (768–805)"
+      },
+      "music": {
+        "src": "audio/music/tsb-00.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c0s1",
+          "eventIds": [
+            "hanyu-birth-0768",
+            "hanyu-father-death-0771",
+            "hanyu-shaozhou-0777",
+            "hanyu-xuancheng-0779",
+            "hanyu-changan-0786",
+            "hanyu-hezhong-0786"
+          ],
+          "atlasTime": "0768-01-01",
+          "audio": "audio/c0s1-yunjian.m4a",
+          "text": {
+            "zh": "公元七六八年，韩愈生于河南河阳，郡望昌黎，后来世称韩昌黎。他三岁丧父，由长兄韩会与嫂嫂郑氏抚养长大。公元七七七年，韩会受元载一案牵连，贬为韶州刺史，韩愈随兄南下韶州。两年后兄长去世，嫂嫂郑氏带他迁居宣州宣城，韩愈在那里读书习文。公元七八六年，十九岁的韩愈离开宣城，赴长安参加进士考试。同年他又到河中府投奔族兄韩弇，希望通过浑瑊荐举入仕，却没有结果。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-birth-0768",
+                "date": "0768-01-01",
+                "zoom": 6.2,
+                "lng": 109.567,
+                "lat": 34.118
+              },
+              {
+                "atMs": 7194,
+                "eventId": "hanyu-father-death-0771",
+                "date": "0771-01-01",
+                "zoom": 6.2,
+                "lng": 109.567,
+                "lat": 34.118
+              },
+              {
+                "atMs": 12398,
+                "eventId": "hanyu-shaozhou-0777",
+                "date": "0777-04-01",
+                "zoom": 6.2,
+                "lng": 110.377,
+                "lat": 23.933
+              },
+              {
+                "atMs": 20368,
+                "eventId": "hanyu-xuancheng-0779",
+                "date": "0779-01-01",
+                "zoom": 6.2,
+                "lng": 115.537,
+                "lat": 30.122
+              },
+              {
+                "atMs": 27917,
+                "eventId": "hanyu-changan-0786",
+                "date": "0786-02-01",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 31.832
+              },
+              {
+                "atMs": 34402,
+                "eventId": "hanyu-hezhong-0786",
+                "date": "0786-06-01",
+                "zoom": 6.2,
+                "lng": 107.227,
+                "lat": 34.037
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s2",
+          "eventIds": [
+            "hanyu-jinshi-0792",
+            "hanyu-yingkemu-0792",
+            "hanyu-zhengchenlun-0793",
+            "hanyu-bohongci-0795",
+            "hanyu-mashuo-0795",
+            "hanyu-huolinjie-0795",
+            "hanyu-shangzaixiang-0795"
+          ],
+          "atlasTime": "0792-02-01",
+          "audio": "audio/c0s2-yunjian.m4a",
+          "text": {
+            "zh": "公元七九二年，韩愈第四次应进士试，终于登第，主考官为陆贽、梁肃。同年他作《应科目时与人书》，以干谒求荐，论相须相资之道。公元七九三年，他作《争臣论》，批评谏议大夫阳城居位多年不言政事。此后他三次应吏部博学宏词科都落选，仍困居长安。困顿之中，他作《获麟解》，又作《马说》，并三上宰相书求荐。这些文字抒发怀才不遇之感，也标志着他散文创作的成熟。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-jinshi-0792",
+                "date": "0792-02-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 7596,
+                "eventId": "hanyu-yingkemu-0792",
+                "date": "0792-06-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 13841,
+                "eventId": "hanyu-zhengchenlun-0793",
+                "date": "0793-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 21082,
+                "eventId": "hanyu-bohongci-0795",
+                "date": "0795-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 26768,
+                "eventId": "hanyu-mashuo-0795",
+                "date": "0795-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 32932,
+                "eventId": "hanyu-mashuo-0795",
+                "date": "0795-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s3",
+          "eventIds": [
+            "hanyu-bianzhou-0796",
+            "hanyu-luoyang-0796",
+            "hanyu-dongjin-death-0799",
+            "hanyu-bianzhouluan-0799",
+            "hanyu-xuzhou-0799",
+            "hanyu-cirizu-0800",
+            "hanyu-shangzhangpushe-0800",
+            "hanyu-zhidaijian-0800",
+            "hanyu-zhangjianfeng-death-0800"
+          ],
+          "atlasTime": "0796-03-01",
+          "audio": "audio/c0s3-yunjian.m4a",
+          "text": {
+            "zh": "公元七九六年，韩愈东归洛阳，随后入汴州宣武军节度使董晋幕府，任观察推官。公元七九九年，董晋去世，韩愈护丧离开汴州，四日后宣武军果然作乱。他作《汴州乱》记这次兵变，陆长源等官员遇害。同年九月，他转投徐州武宁军节度使张建封幕府，任节度推官。在徐州，他作《此日足可惜赠张籍》，又作《上张仆射书》《雉带箭》。公元八零零年张建封去世，徐州军乱，韩愈离开徐州返回洛阳。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-bianzhou-0796",
+                "date": "0796-07-01",
+                "zoom": 6.2,
+                "lng": 110.157,
+                "lat": 33.916
+              },
+              {
+                "atMs": 8942,
+                "eventId": "hanyu-dongjin-death-0799",
+                "date": "0799-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 16588,
+                "eventId": "hanyu-bianzhouluan-0799",
+                "date": "0799-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 21414,
+                "eventId": "hanyu-xuzhou-0799",
+                "date": "0799-09-01",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 28379,
+                "eventId": "hanyu-cirizu-0800",
+                "date": "0800-01-01",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 35262,
+                "eventId": "hanyu-zhangjianfeng-death-0800",
+                "date": "0800-05-01",
+                "zoom": 6.2,
+                "lng": 111.592,
+                "lat": 33.643
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s4",
+          "eventIds": [
+            "hanyu-shanashi-0801",
+            "hanyu-songliyuan-0801",
+            "hanyu-simenboshi-0802",
+            "hanyu-daliyishu-0802",
+            "hanyu-shishuo-0802",
+            "hanyu-yuandao-0802",
+            "hanyu-yuanduan-0802",
+            "hanyu-yuanxing-0802",
+            "hanyu-songmengdongye-0802",
+            "hanyu-jishierlang-0803",
+            "hanyu-songdongshaonan-0803",
+            "hanyu-songwenchang-0803",
+            "hanyu-yushitai-0803",
+            "hanyu-bian-yangshan-0803",
+            "hanyu-tianhan-0803"
+          ],
+          "atlasTime": "0801-07-01",
+          "audio": "audio/c0s4-yunjian.m4a",
+          "text": {
+            "zh": "公元八零一年，韩愈在洛阳作《山石》。年底，他在长安作《送李愿归盘谷序》，借送李愿归隐讽刺官场奔竞。公元八零二年春，他授四门博士，在长安收召后学，倡导古文，并作《答李翊书》。他作《师说》，提出师者所以传道受业解惑；又作《原道》《原毁》《原性》《送孟东野序》。公元八零三年，他作《祭十二郎文》悼念侄儿韩老成，又作《送董邵南序》《送浮屠文畅师序》。同年二月，他任监察御史。年底，他上《论天旱人饥状》请减赋税，被贬为连州阳山令。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-shanashi-0801",
+                "date": "0801-07-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 4261,
+                "eventId": "hanyu-songliyuan-0801",
+                "date": "0801-12-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 11449,
+                "eventId": "hanyu-simenboshi-0802",
+                "date": "0802-03-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 19602,
+                "eventId": "hanyu-shishuo-0802",
+                "date": "0802-06-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 28273,
+                "eventId": "hanyu-jishierlang-0803",
+                "date": "0803-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 37244,
+                "eventId": "hanyu-yushitai-0803",
+                "date": "0803-02-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 40498,
+                "eventId": "hanyu-bian-yangshan-0803",
+                "date": "0803-12-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c0s5",
+          "eventIds": [
+            "hanyu-songquce-0804",
+            "hanyu-xianzhai-0804",
+            "hanyu-yanxiting-0804",
+            "hanyu-yangshan-0804",
+            "hanyu-chenzhou-0805",
+            "hanyu-jingtan-0805",
+            "hanyu-xiangzhong-0805",
+            "hanyu-jiangling-0805",
+            "hanyu-yueheng-0805",
+            "hanyu-bayue-0805"
+          ],
+          "atlasTime": "0804-01-01",
+          "audio": "audio/c0s5-yunjian.m4a",
+          "text": {
+            "zh": "公元八零四年正月，韩愈作《送区册序》《县斋有怀》《燕喜亭记》。三月，他抵达阳山任所，兴学爱民，约一年后遇赦。公元八零五年，他遇赦离阳山，在郴州待命，又作《荆潭唱和诗序》《湘中》。八月，韩愈授江陵府法曹参军，途经衡山作《谒衡岳庙遂宿岳寺题门楼》。八月十五，他在郴州作《八月十五夜赠张功曹》，写下一年明月今宵多之句。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-songquce-0804",
+                "date": "0804-01-01",
+                "zoom": 6.2,
+                "lng": 109.417,
+                "lat": 23.591
+              },
+              {
+                "atMs": 6766,
+                "eventId": "hanyu-yangshan-0804",
+                "date": "0804-03-01",
+                "zoom": 6.2,
+                "lng": 109.417,
+                "lat": 23.591
+              },
+              {
+                "atMs": 12646,
+                "eventId": "hanyu-chenzhou-0805",
+                "date": "0805-05-01",
+                "zoom": 6.2,
+                "lng": 109.382,
+                "lat": 26.552
+              },
+              {
+                "atMs": 20530,
+                "eventId": "hanyu-jiangling-0805",
+                "date": "0805-08-01",
+                "zoom": 6.2,
+                "lng": 109.237,
+                "lat": 27.954
+              },
+              {
+                "atMs": 28252,
+                "eventId": "hanyu-bayue-0805",
+                "date": "0805-08-15",
+                "zoom": 6.2,
+                "lng": 109.797,
+                "lat": 24.9
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "zh": "第二章 韩愈中晚年：平淮西与谏佛骨（806—824）",
+        "en": "Chapter 2: Han Yu’s Later Career—The Huaxi Campaign and the Memorial Against Buddhism (806–824)"
+      },
+      "music": {
+        "src": "audio/music/tsb-01.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c1s1",
+          "eventIds": [
+            "hanyu-nanshan-0806",
+            "hanyu-yuanheshengde-0806",
+            "hanyu-guoziboshi-0806",
+            "hanyu-huibian-0807",
+            "hanyu-yucuiqun-0807",
+            "hanyu-zhangzhongcheng-0807",
+            "hanyu-duguan-0809"
+          ],
+          "atlasTime": "0806-01-01",
+          "audio": "audio/c1s1-yunjian.m4a",
+          "text": {
+            "zh": "公元八零六年，韩愈在长安作《南山诗》铺写终南奇险，又作《元和圣德诗》颂宪宗平乱。同年六月，他被召回长安，权知国子博士。公元八零七年，他作《讳辩》为李贺应举辩护，又作《与崔群书》论交友出处。同年他又作《张中丞传后叙》，补李翰《张巡传》之阙，辨许远之诬。公元八零九年六月，改都官员外郎，分司东都洛阳，兼判祠部。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-nanshan-0806",
+                "date": "0806-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 9132,
+                "eventId": "hanyu-guoziboshi-0806",
+                "date": "0806-06-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 13977,
+                "eventId": "hanyu-huibian-0807",
+                "date": "0807-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 22224,
+                "eventId": "hanyu-zhangzhongcheng-0807",
+                "date": "0807-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 29492,
+                "eventId": "hanyu-duguan-0809",
+                "date": "0809-06-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s2",
+          "eventIds": [
+            "hanyu-henanling-0810",
+            "hanyu-huashannv-0810",
+            "hanyu-luhunshanhuo-0810",
+            "hanyu-shuishizi-0810",
+            "hanyu-songshichushi-0810",
+            "hanyu-songwenshushi-0810",
+            "hanyu-zhifang-0811",
+            "hanyu-shiguge-0811",
+            "hanyu-songqiongwen-0811",
+            "hanyu-fu-boshi-0812",
+            "hanyu-diaozhangji-0813",
+            "hanyu-jinxuejie-0813",
+            "hanyu-maoyingzhuan-0813",
+            "hanyu-bibu-0813",
+            "hanyu-shunzongshilu-0813"
+          ],
+          "atlasTime": "0810-01-01",
+          "audio": "audio/c1s2-yunjian.m4a",
+          "text": {
+            "zh": "公元八一零年，韩愈降授河南县令，抑制藩镇军人，兴学施教。这一年他作《华山女》讥讽女道士惑众，作《陆浑山火和皇甫湜用其韵》写山火奇景。他又作《谁氏子》讥士人弃亲学仙，作《送石处士序》《送温处士赴河阳军序》送贤士入幕。公元八一一年，他迁职方员外郎，作《石鼓歌》叹古文湮没，又作《送穷文》自嘲困顿。公元八一二年二月，因论柳涧事，复为国子博士。公元八一三年，他作《调张籍》盛赞李杜文章，又作《进学解》发业精于勤之叹。同年三月改比部郎中、史馆修撰，修成《顺宗实录》五卷。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-henanling-0810",
+                "date": "0810-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 6961,
+                "eventId": "hanyu-huashannv-0810",
+                "date": "0810-01-01",
+                "zoom": 6.2,
+                "lng": 107.472,
+                "lat": 33.684
+              },
+              {
+                "atMs": 15871,
+                "eventId": "hanyu-shuishizi-0810",
+                "date": "0810-01-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 25434,
+                "eventId": "hanyu-zhifang-0811",
+                "date": "0811-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 34847,
+                "eventId": "hanyu-fu-boshi-0812",
+                "date": "0812-02-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 40065,
+                "eventId": "hanyu-diaozhangji-0813",
+                "date": "0813-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 48266,
+                "eventId": "hanyu-bibu-0813",
+                "date": "0813-03-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s3",
+          "eventIds": [
+            "hanyu-zhenyao-0814",
+            "hanyu-kaogong-0814",
+            "hanyu-lantiancheng-0815",
+            "hanyu-zhongshu-0815",
+            "hanyu-lunhuaixi-0816",
+            "hanyu-taiziyoushuzi-0816",
+            "hanyu-tingyingshi-0816",
+            "hanyu-caizhou-0817",
+            "hanyu-citongguan-0817",
+            "hanyu-xingbu-0817",
+            "hanyu-pinghuaixibei-0818"
+          ],
+          "atlasTime": "0814-01-01",
+          "audio": "audio/c1s3-yunjian.m4a",
+          "text": {
+            "zh": "公元八一四年，韩愈为孟郊作《贞曜先生墓志铭》，痛悼诗友；十月转考功郎中、知制诰。公元八一五年，他作《蓝田县丞厅壁记》讽县丞有职无权，进拜中书舍人。公元八一六年，上《论淮西事宜状》主张速平淮西；因与执政不合改太子右庶子。公元八一七年，任彰义军行军司马，随裴度平定淮西吴元济；凯旋过潼关作诗，十二月迁刑部侍郎。公元八一八年，奉诏撰《平淮西碑》，后因李愬妻诉碑辞不实遭磨改。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-zhenyao-0814",
+                "date": "0814-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 9162,
+                "eventId": "hanyu-lantiancheng-0815",
+                "date": "0815-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 16269,
+                "eventId": "hanyu-lunhuaixi-0816",
+                "date": "0816-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 24601,
+                "eventId": "hanyu-caizhou-0817",
+                "date": "0817-08-01",
+                "zoom": 6.2,
+                "lng": 106.372,
+                "lat": 33.648
+              },
+              {
+                "atMs": 34825,
+                "eventId": "hanyu-pinghuaixibei-0818",
+                "date": "0818-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s4",
+          "eventIds": [
+            "hanyu-fogubiao-0819",
+            "hanyu-lunfogubiao-0819",
+            "hanyu-languan-0819",
+            "hanyu-zuoqianlanguan-0819",
+            "hanyu-nvna-0819",
+            "hanyu-chaozhou-0819",
+            "hanyu-chaozhouxieshang-0819",
+            "hanyu-chaozhouxuexiao-0819",
+            "hanyu-jiyuwen-0819",
+            "hanyu-yuanzhou-0819",
+            "hanyu-liuzihou-0820",
+            "hanyu-nanhai-0820",
+            "hanyu-tengwangge-0820",
+            "hanyu-yuanzhouxieshang-0820",
+            "hanyu-jijiu-0820",
+            "hanyu-liuzhouluochi-0821"
+          ],
+          "atlasTime": "0819-01-01",
+          "audio": "audio/c1s4-yunjian.m4a",
+          "text": {
+            "zh": "公元八一九年正月，宪宗迎佛骨入宫，韩愈上《论佛骨表》力谏，触怒宪宗，被贬潮州刺史。赴潮州途中经过蓝田关遇雪，写下《左迁至蓝关示侄孙湘》；幼女挐病卒于商州层峰驿，他作《女挐圹铭》。三月抵达潮州，任刺史八个月，上《潮州刺史谢上表》。他在潮州请置乡校，以赵德为师，又作《祭鳄鱼文》驱鳄南徙。十月量移袁州刺史。公元八二零年，他在袁州为柳宗元作《柳子厚墓志铭》，又作《南海神庙碑》《新修滕王阁记》。到袁州后上《袁州刺史谢上表》，陈说地方凋敝；同年九月召拜国子祭酒，十一月回到长安。公元八二一年，为柳宗元作《柳州罗池庙碑》。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-fogubiao-0819",
+                "date": "0819-01-15",
+                "zoom": 5.6,
+                "lng": 107.895,
+                "lat": 27.719
+              },
+              {
+                "atMs": 9187,
+                "eventId": "hanyu-languan-0819",
+                "date": "0819-02-01",
+                "zoom": 5.62,
+                "lng": 108.152,
+                "lat": 27.641
+              },
+              {
+                "atMs": 20592,
+                "eventId": "hanyu-chaozhou-0819",
+                "date": "0819-03-01",
+                "zoom": 6.2,
+                "lng": 113.397,
+                "lat": 22.775
+              },
+              {
+                "atMs": 26241,
+                "eventId": "hanyu-chaozhouxuexiao-0819",
+                "date": "0819-04-01",
+                "zoom": 6.2,
+                "lng": 113.397,
+                "lat": 22.775
+              },
+              {
+                "atMs": 32950,
+                "eventId": "hanyu-yuanzhou-0819",
+                "date": "0819-10-01",
+                "zoom": 6.2,
+                "lng": 111.197,
+                "lat": 26.956
+              },
+              {
+                "atMs": 35482,
+                "eventId": "hanyu-liuzihou-0820",
+                "date": "0820-01-01",
+                "zoom": 6.2,
+                "lng": 111.197,
+                "lat": 26.956
+              },
+              {
+                "atMs": 44778,
+                "eventId": "hanyu-yuanzhouxieshang-0820",
+                "date": "0820-01-01",
+                "zoom": 6.2,
+                "lng": 108.457,
+                "lat": 30.248
+              },
+              {
+                "atMs": 53788,
+                "eventId": "hanyu-liuzhouluochi-0821",
+                "date": "0821-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c1s5",
+          "eventIds": [
+            "hanyu-bingbu-0821",
+            "hanyu-lunyanfa-0822",
+            "hanyu-zhenzhou-0822",
+            "hanyu-libu-0822",
+            "hanyu-nanxi-0823",
+            "hanyu-songgaoxian-0823",
+            "hanyu-songyangshaoyin-0823",
+            "hanyu-zaochun-0823",
+            "hanyu-chunxue-0823",
+            "hanyu-wanchun-0823",
+            "hanyu-jingzhaoyin-0823",
+            "hanyu-death-0824"
+          ],
+          "atlasTime": "0821-07-01",
+          "audio": "audio/c1s5-yunjian.m4a",
+          "text": {
+            "zh": "公元八二一年七月，韩愈转兵部侍郎。公元八二二年，上《论变盐法事宜状》，驳张平叔官自卖盐之议。二月奉使宣慰镇州，折服王廷凑，不费一兵。九月转吏部侍郎。公元八二三年，他作《南溪始泛》，又作《送高闲上人序》论张旭草书，作《送杨少尹序》送杨巨源致仕。这年春天，他作《春雪》《早春呈水部张十八员外》《晚春》，写长安春景。六月为京兆尹兼御史大夫，与李绅争，罢复吏部侍郎。公元八二四年十二月二十五日，韩愈病逝于长安靖安里，年五十七，谥号文。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "hanyu-bingbu-0821",
+                "date": "0821-07-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 4137,
+                "eventId": "hanyu-lunyanfa-0822",
+                "date": "0822-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 10642,
+                "eventId": "hanyu-zhenzhou-0822",
+                "date": "0822-02-01",
+                "zoom": 6.2,
+                "lng": 111.347,
+                "lat": 37.38
+              },
+              {
+                "atMs": 15596,
+                "eventId": "hanyu-libu-0822",
+                "date": "0822-09-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 17732,
+                "eventId": "hanyu-nanxi-0823",
+                "date": "0823-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 27843,
+                "eventId": "hanyu-zaochun-0823",
+                "date": "0823-02-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 35532,
+                "eventId": "hanyu-jingzhaoyin-0823",
+                "date": "0823-06-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 41438,
+                "eventId": "hanyu-death-0824",
+                "date": "0824-12-25",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "zh": "第三章 柳宗元：永州十年与柳州遗爱（773—819）",
+        "en": "Chapter 3: Liu Zongyuan—Ten Years at Yongzhou and His Legacy at Liuzhou (773–819)"
+      },
+      "music": {
+        "src": "audio/music/tsb-02.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c2s1",
+          "eventIds": [
+            "liuzongyuan-birth-0773",
+            "liuzongyuan-youxue-0785",
+            "liuzongyuan-jinshi-0793",
+            "liuzongyuan-father-death-0793",
+            "liuzongyuan-marriage-0796",
+            "liuzongyuan-bohongci-0798",
+            "liuzongyuan-yushitai-0803",
+            "liuzongyuan-guotuotuo-0804",
+            "liuzongyuan-zirenzhuan-0804"
+          ],
+          "atlasTime": "0773-01-01",
+          "audio": "audio/c2s1-yunjian.m4a",
+          "text": {
+            "zh": "公元七七三年，柳宗元生于长安，祖籍河东解县，父柳镇、母卢氏。公元七八五年，柳镇赴江西任职，柳宗元随父宦游江右。公元七九三年，柳宗元二十一岁登进士第，与刘禹锡同榜。同年五月父亲柳镇去世，他丁忧守制三年。公元七九六年，他娶弘农杨氏，岳父为京兆尹杨凭。公元七九八年，中博学宏词科，授集贤殿正字，开始入仕。公元八零三年，他由蓝田尉擢监察御史里行，与韩愈、刘禹锡同为御史台官。公元八零四年，他作《种树郭橐驼传》，借种树之道讽官吏烦令扰民，又作《梓人传》论宰相治国。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liuzongyuan-birth-0773",
+                "date": "0773-01-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 7319,
+                "eventId": "liuzongyuan-youxue-0785",
+                "date": "0785-06-01",
+                "zoom": 6.2,
+                "lng": 112.667,
+                "lat": 27.833
+              },
+              {
+                "atMs": 13387,
+                "eventId": "liuzongyuan-jinshi-0793",
+                "date": "0793-02-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 19128,
+                "eventId": "liuzongyuan-father-death-0793",
+                "date": "0793-05-17",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 23835,
+                "eventId": "liuzongyuan-marriage-0796",
+                "date": "0796-10-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 29793,
+                "eventId": "liuzongyuan-bohongci-0798",
+                "date": "0798-03-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 36066,
+                "eventId": "liuzongyuan-yushitai-0803",
+                "date": "0803-10-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 44160,
+                "eventId": "liuzongyuan-guotuotuo-0804",
+                "date": "0804-06-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s2",
+          "eventIds": [
+            "liuzongyuan-yongzhen-0805",
+            "liuzongyuan-bian-shaozhou-0805",
+            "liuzongyuan-yongzhou-0806",
+            "liuzongyuan-jiangxue-0807",
+            "liuzongyuan-tianshuo-0807",
+            "liuzongyuan-fengjianlun-0808",
+            "liuzongyuan-yuweng-0808",
+            "liuzongyuan-bushezhe-0809",
+            "liuzongyuan-shidexishan-0809",
+            "liuzongyuan-gumutan-0809",
+            "liuzongyuan-xiaoqiu-0809",
+            "liuzongyuan-xiaoshitan-0809"
+          ],
+          "atlasTime": "0805-01-01",
+          "audio": "audio/c2s2-yunjian.m4a",
+          "text": {
+            "zh": "公元八零五年，柳宗元任礼部员外郎，参与王叔文集团的新政。八月宪宗即位，革新失败，他先贬邵州刺史，赴任途中再贬永州司马。公元八零六年春，柳宗元抵达永州，此后在此谪居十年。公元八零七年，他作《江雪》，写下孤舟蓑笠翁、独钓寒江雪；六月作《天说》答韩愈。公元八零八年，他作《封建论》论郡县优于封建，又作《渔翁》写山水清音。公元八零九年，他作《捕蛇者说》讽苛政猛于虎；九月游西山作《始得西山宴游记》。十月又作《钴鉧潭记》《钴鉧潭西小丘记》《小石潭记》，连写永州山水。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liuzongyuan-yongzhen-0805",
+                "date": "0805-08-01",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 6378,
+                "eventId": "liuzongyuan-bian-shaozhou-0805",
+                "date": "0805-09-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 13790,
+                "eventId": "liuzongyuan-yongzhou-0806",
+                "date": "0806-03-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 19745,
+                "eventId": "liuzongyuan-jiangxue-0807",
+                "date": "0807-01-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 28725,
+                "eventId": "liuzongyuan-fengjianlun-0808",
+                "date": "0808-06-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 36683,
+                "eventId": "liuzongyuan-bushezhe-0809",
+                "date": "0809-06-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 45010,
+                "eventId": "liuzongyuan-gumutan-0809",
+                "date": "0809-10-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s3",
+          "eventIds": [
+            "liuzongyuan-yuxi-0810",
+            "liuzongyuan-yuxi-shi-0810",
+            "liuzongyuan-sanji-0810",
+            "liuzongyuan-feiguoyu-0810",
+            "liuzongyuan-yuanjiahe-0812",
+            "liuzongyuan-shiqu-0812",
+            "liuzongyuan-shijian-0812",
+            "liuzongyuan-xiaoshicheng-0812",
+            "liuzongyuan-tongquji-0812",
+            "liuzongyuan-daweizhongli-0813",
+            "liuzongyuan-yuhanyu-shiguan-0814",
+            "liuzongyuan-duantaiwei-0814"
+          ],
+          "atlasTime": "0810-03-01",
+          "audio": "audio/c2s3-yunjian.m4a",
+          "text": {
+            "zh": "公元八一零年，柳宗元于永州西郊得冉溪，改名愚溪，作《八愚诗》与《愚溪诗序》。同年他作《三戒》，借临江之麋、黔之驴、永某氏之鼠寄寓讽喻；又作《非国语》条辨六十七则。公元八一二年，他续作《袁家渴记》《石渠记》《石涧记》《小石城山记》，补足《永州八记》。同年九月，他作《童区寄传》，记郴州牧童杀贼自救之事。公元八一三年六月，他作《答韦中立论师道书》，论为文当本经、参诸子、慎取去。公元八一四年，他作《与韩愈论史官书》，又作《段太尉逸事状》补正史之阙。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liuzongyuan-yuxi-0810",
+                "date": "0810-03-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 8383,
+                "eventId": "liuzongyuan-sanji-0810",
+                "date": "0810-06-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 18098,
+                "eventId": "liuzongyuan-yuanjiahe-0812",
+                "date": "0812-03-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 26575,
+                "eventId": "liuzongyuan-tongquji-0812",
+                "date": "0812-09-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 32712,
+                "eventId": "liuzongyuan-daweizhongli-0813",
+                "date": "0813-06-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              },
+              {
+                "atMs": 41285,
+                "eventId": "liuzongyuan-yuhanyu-shiguan-0814",
+                "date": "0814-06-01",
+                "zoom": 6.2,
+                "lng": 108.387,
+                "lat": 25.555
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c2s4",
+          "eventIds": [
+            "liuzongyuan-zhaohuan-0815",
+            "liuzongyuan-hengyang-0815",
+            "liuzongyuan-hengyang-shi-0815",
+            "liuzongyuan-liuzhou-0815",
+            "liuzongyuan-dengliuzhou-0815",
+            "liuzongyuan-bieshedi-0816",
+            "liuzongyuan-haochu-0816",
+            "liuzongyuan-rongye-0817",
+            "liuzongyuan-zongzhi-0819",
+            "liuzongyuan-death-0819"
+          ],
+          "atlasTime": "0815-01-15",
+          "audio": "audio/c2s4-yunjian.m4a",
+          "text": {
+            "zh": "公元八一五年正月，柳宗元奉召还京，二月与刘禹锡等五人同至长安。三月赴柳州途中，他与刘禹锡同行至衡阳，分路各赴贬所，作《衡阳与梦得分路赠别》。六月抵达柳州任所，释放奴婢、凿井、兴学、开荒。九月登柳州城楼，作诗寄漳、汀、封、连四州刺史。公元八一六年，他作《别舍弟宗一》，又作《与浩初上人同看山寄京华亲故》。公元八一七年春，他作《柳州二月榕叶落尽偶题》，写山城雨后春深。公元八一八年，从弟柳宗直随至柳州，次年七月病卒，柳宗元为之作祭文。公元八一九年十一月二十八日，柳宗元病逝于柳州，年四十七。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "liuzongyuan-zhaohuan-0815",
+                "date": "0815-01-15",
+                "toDate": "0815-02-14",
+                "zoom": 6.2,
+                "lng": 105.717,
+                "lat": 33.542
+              },
+              {
+                "atMs": 7581,
+                "eventId": "liuzongyuan-hengyang-0815",
+                "date": "0815-03-15",
+                "zoom": 6.2,
+                "lng": 107.767,
+                "lat": 24.739
+              },
+              {
+                "atMs": 16795,
+                "eventId": "liuzongyuan-liuzhou-0815",
+                "date": "0815-06-01",
+                "zoom": 6.2,
+                "lng": 106.187,
+                "lat": 23.45
+              },
+              {
+                "atMs": 22770,
+                "eventId": "liuzongyuan-dengliuzhou-0815",
+                "date": "0815-09-01",
+                "zoom": 6.2,
+                "lng": 106.187,
+                "lat": 23.45
+              },
+              {
+                "atMs": 29140,
+                "eventId": "liuzongyuan-bieshedi-0816",
+                "date": "0816-03-01",
+                "zoom": 6.2,
+                "lng": 106.187,
+                "lat": 23.45
+              },
+              {
+                "atMs": 36558,
+                "eventId": "liuzongyuan-rongye-0817",
+                "date": "0817-03-01",
+                "zoom": 6.2,
+                "lng": 106.187,
+                "lat": 23.45
+              },
+              {
+                "atMs": 43117,
+                "eventId": "liuzongyuan-zongzhi-0819",
+                "date": "0819-07-01",
+                "zoom": 6.2,
+                "lng": 106.187,
+                "lat": 23.45
+              },
+              {
+                "atMs": 51080,
+                "eventId": "liuzongyuan-death-0819",
+                "date": "0819-11-28",
+                "zoom": 6.2,
+                "lng": 106.187,
+                "lat": 23.45
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": {
+        "zh": "第四章 欧阳修早年：画荻教子与庆历新政（1007—1048）",
+        "en": "Chapter 4: Ouyang Xiu’s Early Years—Childhood, Examinations and the Qingli Reform (1007–1048)"
+      },
+      "music": {
+        "src": "audio/music/tsb-03.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c3s1",
+          "eventIds": [
+            "ouyangxiu-birth-1007",
+            "ouyangxiu-suizhou-1010",
+            "ouyangxiu-jinshi-1030",
+            "ouyangxiu-luoyang-1030",
+            "ouyangxiu-yulouchun-1034",
+            "ouyangxiu-mudanji-1034",
+            "ouyangxiu-tashaxing-1035",
+            "ouyangxiu-yiling-1036",
+            "ouyangxiu-yugaosijian-1036",
+            "ouyangxiu-xidayuanzhen-1037"
+          ],
+          "atlasTime": "1007-08-06",
+          "audio": "audio/c3s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零零七年，欧阳修生于绵州，父亲欧阳观时任绵州军事推官。父亲早逝后，他随母投奔随州叔父欧阳晔，母亲郑氏画荻教子。公元一零三零年，欧阳修进士及第，省试第一、殿试甲科第十四名。同年赴洛阳任西京留守推官，与尹洙、梅尧臣交游，开始倡导古文。公元一零三四年，他作《玉楼春·尊前拟把归期说》，又作《洛阳牡丹记》记牡丹品种风俗。公元一零三五年，他作《踏莎行·候馆梅残》，写行人远思。公元一零三六年，因支持范仲淹、作《与高司谏书》责高若讷，被贬夷陵县令。公元一零三七年，他在夷陵作《戏答元珍》，写下春风疑不到天涯之句。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ouyangxiu-birth-1007",
+                "date": "1007-08-06",
+                "zoom": 6.2,
+                "lng": 101.457,
+                "lat": 30.646
+              },
+              {
+                "atMs": 6890,
+                "eventId": "ouyangxiu-suizhou-1010",
+                "date": "1010-06-01",
+                "zoom": 6.2,
+                "lng": 110.157,
+                "lat": 30.868
+              },
+              {
+                "atMs": 13400,
+                "eventId": "ouyangxiu-jinshi-1030",
+                "date": "1030-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 19935,
+                "eventId": "ouyangxiu-luoyang-1030",
+                "date": "1030-05-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 27207,
+                "eventId": "ouyangxiu-yulouchun-1034",
+                "date": "1034-03-01",
+                "zoom": 6.2,
+                "lng": 109.227,
+                "lat": 33.825
+              },
+              {
+                "atMs": 35622,
+                "eventId": "ouyangxiu-tashaxing-1035",
+                "date": "1035-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 42036,
+                "eventId": "ouyangxiu-yiling-1036",
+                "date": "1036-05-01",
+                "zoom": 6.2,
+                "lng": 109.577,
+                "lat": 31.933
+              },
+              {
+                "atMs": 50247,
+                "eventId": "ouyangxiu-xidayuanzhen-1037",
+                "date": "1037-02-01",
+                "zoom": 6.2,
+                "lng": 108.067,
+                "lat": 29.859
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s2",
+          "eventIds": [
+            "ouyangxiu-huichao-1040",
+            "ouyangxiu-jianyuan-1043",
+            "ouyangxiu-pengdanglun-1044",
+            "ouyangxiu-lunduyan-1045",
+            "ouyangxiu-chuzhou-1045"
+          ],
+          "atlasTime": "1040-06-01",
+          "audio": "audio/c3s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一零四零年，欧阳修被召还京师，复任馆阁校勘，预修《崇文总目》。公元一零四三年，他知谏院，连上奏疏，赞助范仲淹庆历新政。公元一零四四年，他作《朋党论》，倡君子有党、小人无党之说，为新政辩护。公元一零四五年，新政诸公罢政，他上《论杜衍范仲淹等罢政事状》力争。同年他出知滁州，为政宽简，自号醉翁。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ouyangxiu-huichao-1040",
+                "date": "1040-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 7631,
+                "eventId": "ouyangxiu-jianyuan-1043",
+                "date": "1043-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 14388,
+                "eventId": "ouyangxiu-pengdanglun-1044",
+                "date": "1044-04-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 22373,
+                "eventId": "ouyangxiu-lunduyan-1045",
+                "date": "1045-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 29608,
+                "eventId": "ouyangxiu-chuzhou-1045",
+                "date": "1045-10-01",
+                "zoom": 6.2,
+                "lng": 115.087,
+                "lat": 31.483
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c3s3",
+          "eventIds": [
+            "ouyangxiu-zuiweng-1046",
+            "ouyangxiu-fengle-1046",
+            "ouyangxiu-lingxi-1046",
+            "ouyangxiu-yanhong-1046",
+            "ouyangxiu-meishengyu-1046",
+            "ouyangxiu-fengleyouchun-1047",
+            "ouyangxiu-huameiniao-1047",
+            "ouyangxiu-songyangzhi-1047",
+            "ouyangxiu-biechu-1048"
+          ],
+          "atlasTime": "1046-01-01",
+          "audio": "audio/c3s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一零四六年，欧阳修在滁州作《醉翁亭记》，写下醉翁之意不在酒，在乎山水之间。同年他作《丰乐亭记》写滁人游乐，又作《菱溪石记》借怪石寄慨。他又作《偃虹堤记》称滕宗谅筑堤之利，作《梅圣俞诗集序》提出诗穷而后工。公元一零四七年，他作《丰乐亭游春》《画眉鸟》，又作《送杨寘序》论琴声导和。公元一零四八年，他作《别滁》，写下我亦且如常日醉、莫教弦管作离声。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ouyangxiu-zuiweng-1046",
+                "date": "1046-01-01",
+                "zoom": 6.2,
+                "lng": 115.087,
+                "lat": 31.483
+              },
+              {
+                "atMs": 8439,
+                "eventId": "ouyangxiu-fengle-1046",
+                "date": "1046-06-01",
+                "zoom": 6.2,
+                "lng": 115.087,
+                "lat": 31.483
+              },
+              {
+                "atMs": 15324,
+                "eventId": "ouyangxiu-yanhong-1046",
+                "date": "1046-10-01",
+                "zoom": 6.2,
+                "lng": 115.087,
+                "lat": 31.483
+              },
+              {
+                "atMs": 23463,
+                "eventId": "ouyangxiu-fengleyouchun-1047",
+                "date": "1047-03-01",
+                "zoom": 6.2,
+                "lng": 115.087,
+                "lat": 31.483
+              },
+              {
+                "atMs": 31574,
+                "eventId": "ouyangxiu-biechu-1048",
+                "date": "1048-01-01",
+                "zoom": 6.2,
+                "lng": 115.087,
+                "lat": 31.483
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "第五章 欧阳修中晚年：主修唐书与六一居士（1049—1072）",
+        "en": "Chapter 5: Ouyang Xiu’s Later Years—Historian, Statesman and Recluse of the Six Ones (1049–1072)"
+      },
+      "music": {
+        "src": "audio/music/tsb-04.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c4s1",
+          "eventIds": [
+            "ouyangxiu-jisumei-1049",
+            "ouyangxiu-yingzhou-1049",
+            "ouyangxiu-dawuchong-1050",
+            "ouyangxiu-musang-1052",
+            "ouyangxiu-sushiji-1052",
+            "ouyangxiu-wudaishi-1053",
+            "ouyangxiu-huichao-1054",
+            "ouyangxiu-songxuwudang-1055"
+          ],
+          "atlasTime": "1049-01-01",
+          "audio": "audio/c4s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零四九年，欧阳修作《祭苏子美文》哭悼苏舜钦，又自扬州移知颍州。公元一零五零年，他作《答吴充秀才书》，论学道与为文。公元一零五二年，母亲郑氏去世，他去职守制，归葬吉州泷冈。同年他作《苏氏文集序》，叹苏舜钦之文自成一家。公元一零五三年，他开始私撰《新五代史》，以春秋笔法寓褒贬。公元一零五四年，服除入朝，任翰林学士，主修《新唐书》。公元一零五五年，他作《送徐无党南归序》，论三不朽，谓文辞不足以恃。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ouyangxiu-jisumei-1049",
+                "date": "1049-01-01",
+                "zoom": 6.2,
+                "lng": 114.392,
+                "lat": 31.827
+              },
+              {
+                "atMs": 7837,
+                "eventId": "ouyangxiu-dawuchong-1050",
+                "date": "1050-06-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.613
+              },
+              {
+                "atMs": 13590,
+                "eventId": "ouyangxiu-musang-1052",
+                "date": "1052-03-01",
+                "zoom": 6.2,
+                "lng": 112.587,
+                "lat": 32.079
+              },
+              {
+                "atMs": 20160,
+                "eventId": "ouyangxiu-sushiji-1052",
+                "date": "1052-06-01",
+                "zoom": 6.2,
+                "lng": 112.587,
+                "lat": 32.079
+              },
+              {
+                "atMs": 25462,
+                "eventId": "ouyangxiu-wudaishi-1053",
+                "date": "1053-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 31815,
+                "eventId": "ouyangxiu-huichao-1054",
+                "date": "1054-05-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 38385,
+                "eventId": "ouyangxiu-songxuwudang-1055",
+                "date": "1055-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s2",
+          "eventIds": [
+            "ouyangxiu-gongju-1057",
+            "ouyangxiu-gongyuan-1057",
+            "ouyangxiu-qiusheng-1059",
+            "ouyangxiu-xintang-1060",
+            "ouyangxiu-canzheng-1061",
+            "ouyangxiu-jigulu-1063",
+            "ouyangxiu-puyi-1065",
+            "ouyangxiu-puyiwen-1065"
+          ],
+          "atlasTime": "1057-01-01",
+          "audio": "audio/c4s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一零五七年，欧阳修知贡举，痛抑险怪太学体，取苏轼、苏辙、曾巩等。二月他作《礼部贡院阅进士就试》，写下下笔春蚕食叶声。公元一零五九年，他作《秋声赋》，以秋声写人生迟暮之感。公元一零六零年，他主修的《新唐书》书成进呈。公元一零六一年，他拜枢密副使、参知政事，与韩琦同心辅政。公元一零六三年，他作《集古录目序》，为所藏金石拓本编目，开宋代金石学。公元一零六五年，英宗诏议生父濮王典礼，欧阳修主张称皇考，遭台谏围攻。同年他编《濮议》，记述濮王典礼之争。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ouyangxiu-gongju-1057",
+                "date": "1057-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 8464,
+                "eventId": "ouyangxiu-gongyuan-1057",
+                "date": "1057-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 14357,
+                "eventId": "ouyangxiu-qiusheng-1059",
+                "date": "1059-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 20508,
+                "eventId": "ouyangxiu-xintang-1060",
+                "date": "1060-07-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 25488,
+                "eventId": "ouyangxiu-canzheng-1061",
+                "date": "1061-08-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 32347,
+                "eventId": "ouyangxiu-jigulu-1063",
+                "date": "1063-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 40389,
+                "eventId": "ouyangxiu-puyi-1065",
+                "date": "1065-04-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 48446,
+                "eventId": "ouyangxiu-puyiwen-1065",
+                "date": "1065-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c4s3",
+          "eventIds": [
+            "ouyangxiu-bozhou-1067",
+            "ouyangxiu-qingzhou-1068",
+            "ouyangxiu-longgang-1070",
+            "ouyangxiu-caizhou-1070",
+            "ouyangxiu-guilaoying-1071",
+            "ouyangxiu-liuyi-1071",
+            "ouyangxiu-caisangzi-1071",
+            "ouyangxiu-guilinlu-1071",
+            "ouyangxiu-death-1072"
+          ],
+          "atlasTime": "1067-04-01",
+          "audio": "audio/c4s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一零六七年，欧阳修罢参政，出知亳州。公元一零六八年，知青州，上疏论青苗法扰民。公元一零七零年，他在青州作《泷冈阡表》，表先君之德，为宋代碑表名篇。同年七月改知蔡州，连章告老。公元一零七一年，他以太子少师致仕，归居颍州，自号六一居士。他作《六一居士传》，又作《采桑子·轻舟短棹西湖好》咏颍州西湖。同年撰《归田录》，记朝野轶闻与典章制度。公元一零七二年九月二十二日，欧阳修病逝于颍州，年六十六，谥号文忠。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "ouyangxiu-bozhou-1067",
+                "date": "1067-04-01",
+                "zoom": 6.2,
+                "lng": 112.557,
+                "lat": 33.038
+              },
+              {
+                "atMs": 4960,
+                "eventId": "ouyangxiu-qingzhou-1068",
+                "date": "1068-08-01",
+                "zoom": 6.2,
+                "lng": 115.257,
+                "lat": 35.926
+              },
+              {
+                "atMs": 10424,
+                "eventId": "ouyangxiu-longgang-1070",
+                "date": "1070-04-01",
+                "zoom": 6.2,
+                "lng": 115.257,
+                "lat": 35.926
+              },
+              {
+                "atMs": 18259,
+                "eventId": "ouyangxiu-caizhou-1070",
+                "date": "1070-07-01",
+                "zoom": 6.2,
+                "lng": 111.137,
+                "lat": 32.17
+              },
+              {
+                "atMs": 22143,
+                "eventId": "ouyangxiu-guilaoying-1071",
+                "date": "1071-07-01",
+                "zoom": 6.2,
+                "lng": 112.587,
+                "lat": 32.079
+              },
+              {
+                "atMs": 28765,
+                "eventId": "ouyangxiu-liuyi-1071",
+                "date": "1071-08-01",
+                "zoom": 6.2,
+                "lng": 112.587,
+                "lat": 32.079
+              },
+              {
+                "atMs": 36068,
+                "eventId": "ouyangxiu-guilinlu-1071",
+                "date": "1071-10-01",
+                "zoom": 6.2,
+                "lng": 112.587,
+                "lat": 32.079
+              },
+              {
+                "atMs": 40660,
+                "eventId": "ouyangxiu-death-1072",
+                "date": "1072-09-22",
+                "zoom": 6.2,
+                "lng": 112.587,
+                "lat": 32.079
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": {
+        "zh": "第六章 苏洵：二十七岁发愤与老泉文章（1009—1066）",
+        "en": "Chapter 6: Su Xun—Late Awakening and the Prose of Old Spring (1009–1066)"
+      },
+      "music": {
+        "src": "audio/music/tsb-05.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c5s1",
+          "eventIds": [
+            "suxun-birth-1009",
+            "suxun-marriage-1028",
+            "suxun-chengdu-1030",
+            "suxun-mother-death-1032",
+            "suxun-fazen-1035",
+            "suxun-keju-fail-1038",
+            "suxun-liuguolun-1045"
+          ],
+          "atlasTime": "1009-05-22",
+          "audio": "audio/c5s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零零九年，苏洵生于眉州眉山，父苏序、母史氏。公元一零二八年，他娶眉山程文应之女程氏，时年十九。公元一零三零年重阳，他游成都玉局观，得张仙画像祈子。公元一零三二年，母亲史氏去世，葬于眉山修文乡苏氏祖坟。公元一零三五年，二十七岁的苏洵始发愤读书，尽焚旧稿，闭户苦读六七年。公元一零三八年，他举进士、又举茂才异等，皆不中，遂绝意功名。公元一零四五年，他作《六国论》，借六国赂秦而亡讽北宋岁币之弊。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suxun-birth-1009",
+                "date": "1009-05-22",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 6172,
+                "eventId": "suxun-marriage-1028",
+                "date": "1028-09-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 11881,
+                "eventId": "suxun-chengdu-1030",
+                "date": "1030-09-09",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.738
+              },
+              {
+                "atMs": 18080,
+                "eventId": "suxun-mother-death-1032",
+                "date": "1032-04-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 24428,
+                "eventId": "suxun-fazen-1035",
+                "date": "1035-01-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 32141,
+                "eventId": "suxun-keju-fail-1038",
+                "date": "1038-06-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 39335,
+                "eventId": "suxun-liuguolun-1045",
+                "date": "1045-01-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s2",
+          "eventIds": [
+            "suxun-ming-erzi-1049",
+            "suxun-mujiashan-1054",
+            "suxun-zupu-1055",
+            "suxun-zupu-tingji-1055",
+            "suxun-chengdu-zhang-1055",
+            "suxun-rujing-1056",
+            "suxun-henglun-1056",
+            "suxun-hongfanlun-1056",
+            "suxun-jice-1056",
+            "suxun-quanshu-1056",
+            "suxun-shilun-1056",
+            "suxun-shangouyang-1056",
+            "suxun-zhangyizhou-1056",
+            "suxun-shanghan-1056",
+            "suxun-erzi-jinshi-1057",
+            "suxun-qi-zusi-1057",
+            "suxun-jiaqiwencheng-1057"
+          ],
+          "atlasTime": "1049-06-01",
+          "audio": "audio/c5s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一零四九年，苏洵为二子命名作《名二子说》，以轼、辙二字寓戒。公元一零五四年，他作《木假山记》，借木之遭际喻士之遇合。公元一零五五年，他修苏氏族谱，作《族谱引》与《苏氏族谱亭记》。同年五月，他携苏轼、苏辙至成都谒张方平，张方平奇其文，劝父子入京。公元一零五六年，苏洵携二子入京，献文得欧阳修赏识。他献《衡论》十篇、《几策》二篇、《权书》十篇，又作《洪范论》《史论》。同年他上欧阳修书，又作《张益州画像记》，并上《上韩枢密书》论治军之道。公元一零五七年，苏轼、苏辙同榜进士及第，父子名动京师。同年四月，妻子程氏卒于眉山，父子仓皇归蜀；六月他作《祭亡妻程氏文》。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suxun-ming-erzi-1049",
+                "date": "1049-06-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 7618,
+                "eventId": "suxun-mujiashan-1054",
+                "date": "1054-06-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 13943,
+                "eventId": "suxun-zupu-1055",
+                "date": "1055-03-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 21043,
+                "eventId": "suxun-chengdu-zhang-1055",
+                "date": "1055-05-01",
+                "zoom": 6.2,
+                "lng": 100.847,
+                "lat": 29.738
+              },
+              {
+                "atMs": 29368,
+                "eventId": "suxun-rujing-1056",
+                "date": "1056-05-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 35612,
+                "eventId": "suxun-henglun-1056",
+                "date": "1056-05-15",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 42848,
+                "eventId": "suxun-shangouyang-1056",
+                "date": "1056-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 50942,
+                "eventId": "suxun-erzi-jinshi-1057",
+                "date": "1057-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 57743,
+                "eventId": "suxun-qi-zusi-1057",
+                "date": "1057-04-08",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c5s3",
+          "eventIds": [
+            "suxun-zhaoshi-1058",
+            "suxun-shanghuangdi-1058",
+            "suxun-jianlun-1058",
+            "suxun-guanzhonglun-1059",
+            "suxun-shichangyan-1059",
+            "suxun-liujinglun-1059",
+            "suxun-chushu-1059",
+            "suxun-jiangling-1059",
+            "suxun-xiaoshulang-1060",
+            "suxun-wenanjie-1061",
+            "suxun-yixiu-1061",
+            "suxun-shanling-1063",
+            "suxun-jiugiri-1064",
+            "suxun-taichang-1066",
+            "suxun-death-1066"
+          ],
+          "atlasTime": "1058-06-01",
+          "audio": "audio/c5s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一零五八年，仁宗召试舍人院，苏洵辞疾不赴，上《上皇帝书》陈审势、用人诸事。同年他又作《谏论》，论谏诤之术。公元一零五九年，他作《管仲论》，论管仲不能荐贤；又作《送石昌言使北引》勉其不屈。同年八月作《六经论》，分论六经而归本于礼。十月服除，苏洵携全家舟行出蜀，经嘉州、三峡至江陵，岁末寓居度岁。公元一零六零年，苏洵至京师，经韩琦荐授试秘书省校书郎。公元一零六一年，除霸州文安县主簿，留京与姚辟同修《太常因革礼》，并上《议修礼书状》。公元一零六三年，仁宗崩，他上《上韩昭文论山陵书》，请省厚葬之费。公元一零六四年重阳，他作《九日和韩魏公》，写壮心偶傍醉中来。公元一零六六年，与姚辟同修的《太常因革礼》一百卷书成。同年五月二十一日，苏洵病逝于京师，年五十八。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suxun-zhaoshi-1058",
+                "date": "1058-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 9333,
+                "eventId": "suxun-jianlun-1058",
+                "date": "1058-09-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 13387,
+                "eventId": "suxun-guanzhonglun-1059",
+                "date": "1059-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 22420,
+                "eventId": "suxun-liujinglun-1059",
+                "date": "1059-08-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 27399,
+                "eventId": "suxun-chushu-1059",
+                "date": "1059-10-01",
+                "zoom": 6.2,
+                "lng": 108.967,
+                "lat": 29.516
+              },
+              {
+                "atMs": 35698,
+                "eventId": "suxun-xiaoshulang-1060",
+                "date": "1060-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 42133,
+                "eventId": "suxun-wenanjie-1061",
+                "date": "1061-07-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 50975,
+                "eventId": "suxun-shanling-1063",
+                "date": "1063-04-23",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 58485,
+                "eventId": "suxun-jiugiri-1064",
+                "date": "1064-09-09",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 65369,
+                "eventId": "suxun-taichang-1066",
+                "date": "1066-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 71750,
+                "eventId": "suxun-death-1066",
+                "date": "1066-05-21",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": {
+        "zh": "第七章 王安石早年：鄞县兴水利与万言书（1021—1068）",
+        "en": "Chapter 7: Wang Anshi’s Early Career—Waterworks at Yin County and the Ten-Thousand-Word Memorial (1021–1068)"
+      },
+      "music": {
+        "src": "audio/music/tsb-06.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c6s1",
+          "eventIds": [
+            "wanganshi-birth-1021",
+            "wanganshi-father-death-1039",
+            "wanganshi-jinshi-1042",
+            "wanganshi-huainan-1042",
+            "wanganshi-shangzhongyong-1043",
+            "wanganshi-yinxian-1047",
+            "wanganshi-kaike-1047",
+            "wanganshi-yinxianguoji-1047",
+            "wanganshi-cixi-1048",
+            "wanganshi-hangzhou-1050",
+            "wanganshi-feilaifeng-1050",
+            "wanganshi-gexieyi-1050"
+          ],
+          "atlasTime": "1021-12-18",
+          "audio": "audio/c6s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零二一年，王安石生于抚州临川。公元一零三九年，父亲王益去世，他奉母寓居江宁。公元一零四二年，王安石进士及第，签书淮南判官。同年七月赴扬州任职，佐韩琦幕府。公元一零四三年，他作《伤仲永》，记神童方仲永因不学而泯然众人。公元一零四七年，他知鄞县，兴水利、贷谷与民，为日后变法试验。同年他作《上杜学士言开河书》论开河浚湖，又作《鄞县经游记》记巡行水利行程。公元一零四八年，他作《慈溪县学记》，论学校为教化之本。公元一零五零年，鄞县任满归途过杭州，登飞来峰作诗，又作《葛溪驿》写羁旅。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wanganshi-birth-1021",
+                "date": "1021-12-18",
+                "zoom": 6.2,
+                "lng": 113.137,
+                "lat": 27.097
+              },
+              {
+                "atMs": 4356,
+                "eventId": "wanganshi-father-death-1039",
+                "date": "1039-02-01",
+                "zoom": 6.2,
+                "lng": 116.952,
+                "lat": 30.137
+              },
+              {
+                "atMs": 9910,
+                "eventId": "wanganshi-jinshi-1042",
+                "date": "1042-04-01",
+                "zoom": 6.2,
+                "lng": 113.642,
+                "lat": 32.79
+              },
+              {
+                "atMs": 15478,
+                "eventId": "wanganshi-huainan-1042",
+                "date": "1042-07-01",
+                "zoom": 6.2,
+                "lng": 116.197,
+                "lat": 31.574
+              },
+              {
+                "atMs": 19739,
+                "eventId": "wanganshi-shangzhongyong-1043",
+                "date": "1043-06-01",
+                "zoom": 6.2,
+                "lng": 116.197,
+                "lat": 31.574
+              },
+              {
+                "atMs": 26764,
+                "eventId": "wanganshi-yinxian-1047",
+                "date": "1047-04-01",
+                "zoom": 6.2,
+                "lng": 118.327,
+                "lat": 29.032
+              },
+              {
+                "atMs": 34184,
+                "eventId": "wanganshi-kaike-1047",
+                "date": "1047-08-01",
+                "zoom": 6.2,
+                "lng": 118.327,
+                "lat": 29.032
+              },
+              {
+                "atMs": 42337,
+                "eventId": "wanganshi-cixi-1048",
+                "date": "1048-06-01",
+                "zoom": 6.2,
+                "lng": 118.027,
+                "lat": 29.335
+              },
+              {
+                "atMs": 48491,
+                "eventId": "wanganshi-hangzhou-1050",
+                "date": "1050-05-01",
+                "zoom": 6.2,
+                "lng": 116.267,
+                "lat": 28.493
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s2",
+          "eventIds": [
+            "wanganshi-shuzhou-1051",
+            "wanganshi-baochanshan-1054",
+            "wanganshi-baochanshanji-1054",
+            "wanganshi-wujiangting-1054",
+            "wanganshi-duzhi-1058",
+            "wanganshi-wanyanshu-1058",
+            "wanganshi-mingfeiqu-1059",
+            "wanganshi-baigou-1060",
+            "wanganshi-shichangjun-1060",
+            "wanganshi-shangshizheng-1061",
+            "wanganshi-dingyou-1063"
+          ],
+          "atlasTime": "1051-04-01",
+          "audio": "audio/c6s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一零五一年，王安石通判舒州，屡辞馆职。公元一零五四年，舒州任满，他游褒禅山华山洞，作《游褒禅山记》发尽吾志而无悔之论。同年他过乌江亭作诗吊项羽，翻杜牧诗意。公元一零五八年，他作《度支副使厅壁题名记》，论理财、法与吏三者相须。同年十月，他入为度支判官，上仁宗《万言书》主张变法。公元一零五九年，他作《明妃曲二首》，咏王昭君出塞翻新旧题。公元一零六零年，他送伴辽使至白沟，作《白沟行》讥边备废弛。同年九月，他作《示长安君》赠妹王文淑，写兄妹聚散之情。公元一零六一年，他上《上时政疏》，以三朝致乱为鉴，请及时变法。公元一零六三年，母亲去世，他丁忧归江宁守制讲学。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wanganshi-shuzhou-1051",
+                "date": "1051-04-01",
+                "zoom": 6.2,
+                "lng": 113.347,
+                "lat": 29.799
+              },
+              {
+                "atMs": 5313,
+                "eventId": "wanganshi-baochanshan-1054",
+                "date": "1054-07-01",
+                "zoom": 6.2,
+                "lng": 114.112,
+                "lat": 30.354
+              },
+              {
+                "atMs": 14466,
+                "eventId": "wanganshi-wujiangting-1054",
+                "date": "1054-08-01",
+                "zoom": 6.2,
+                "lng": 115.137,
+                "lat": 30.898
+              },
+              {
+                "atMs": 19208,
+                "eventId": "wanganshi-duzhi-1058",
+                "date": "1058-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 26591,
+                "eventId": "wanganshi-wanyanshu-1058",
+                "date": "1058-10-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 32680,
+                "eventId": "wanganshi-mingfeiqu-1059",
+                "date": "1059-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 39150,
+                "eventId": "wanganshi-baigou-1060",
+                "date": "1060-02-01",
+                "zoom": 6.2,
+                "lng": 112.827,
+                "lat": 38.3
+              },
+              {
+                "atMs": 45853,
+                "eventId": "wanganshi-shichangjun-1060",
+                "date": "1060-09-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 52663,
+                "eventId": "wanganshi-shangshizheng-1061",
+                "date": "1061-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 59870,
+                "eventId": "wanganshi-dingyou-1063",
+                "date": "1063-08-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c6s3",
+          "eventIds": [
+            "wanganshi-hanlin-1067",
+            "wanganshi-benzhao-1068",
+            "wanganshi-xitaiyi-1068"
+          ],
+          "atlasTime": "1067-09-01",
+          "audio": "audio/c6s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一零六七年，王安石被召为翰林学士，次年入对延和殿。公元一零六八年，他作《本朝百年无事札子》，历陈本朝因循之弊，劝神宗大有为。同年七月，他作《题西太一宫壁二首》，题壁怀旧，寄江南之思。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "wanganshi-hanlin-1067",
+                "date": "1067-09-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 6034,
+                "eventId": "wanganshi-benzhao-1068",
+                "date": "1068-05-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 14491,
+                "eventId": "wanganshi-xitaiyi-1068",
+                "date": "1068-07-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": {
+        "zh": "第八章 王安石：熙宁变法与半山晚境（1069—1086）",
+        "en": "Chapter 8: Wang Anshi—The Xining Reforms and His Retirement at Banshan (1069–1086)"
+      },
+      "music": {
+        "src": "audio/music/tsb-07.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c7s1",
+          "eventIds": [
+            "wanganshi-canzheng-1069",
+            "wanganshi-yezhi-1069",
+            "wanganshi-yuanri-1070",
+            "wanganshi-dasima-1070",
+            "wanganshi-shangyang-1070",
+            "wanganshi-dazenggong-1070",
+            "wanganshi-baixiang-1070"
+          ],
+          "atlasTime": "1069-02-01",
+          "audio": "audio/c7s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零六九年，王安石任参知政事，设制置三司条例司，推行新法。同年三月，他作《夜直》，写翰林夜直、春夜不寐。公元一零七零年元日，他作《元日》，写新岁气象，寓除旧布新之意。同年六月，他作《答司马谏议书》，逐条辩驳司马光侵官、生事、征利、拒谏之责。八月他作《商鞅》，借徙木立信论政令必行；十月作《答曾公立书》论青苗取息。十二月，王安石拜同中书门下平章事，正式拜相。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wanganshi-canzheng-1069",
+                "date": "1069-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 7503,
+                "eventId": "wanganshi-yezhi-1069",
+                "date": "1069-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 12999,
+                "eventId": "wanganshi-yuanri-1070",
+                "date": "1070-01-15",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 20025,
+                "eventId": "wanganshi-dasima-1070",
+                "date": "1070-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 28441,
+                "eventId": "wanganshi-shangyang-1070",
+                "date": "1070-08-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 36694,
+                "eventId": "wanganshi-baixiang-1070",
+                "date": "1070-12-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s2",
+          "eventIds": [
+            "wanganshi-jiangning-1074",
+            "wanganshi-guizhixiang-1074",
+            "wanganshi-guazhou-1075",
+            "wanganshi-bochuanguazhou-1075",
+            "wanganshi-zhouguan-1075",
+            "wanganshi-tuiju-1076",
+            "wanganshi-huyin-1082"
+          ],
+          "atlasTime": "1074-06-01",
+          "audio": "audio/c7s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一零七四年，王安石罢相，出知江宁府。同年九月，他作《桂枝香·金陵怀古》，叹六朝旧事随流水。公元一零七五年，他复相北上，途经瓜洲，作《泊船瓜洲》，写下春风又绿江南岸。同年十月，他撰《周官新义》，以周礼立说，为变法提供经义依据。公元一零七六年，他再罢相，退居江宁半山园。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wanganshi-jiangning-1074",
+                "date": "1074-06-01",
+                "zoom": 6.2,
+                "lng": 115.602,
+                "lat": 31.251
+              },
+              {
+                "atMs": 5108,
+                "eventId": "wanganshi-guizhixiang-1074",
+                "date": "1074-09-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 11607,
+                "eventId": "wanganshi-guazhou-1075",
+                "date": "1075-02-01",
+                "zoom": 6.2,
+                "lng": 116.187,
+                "lat": 31.423
+              },
+              {
+                "atMs": 19916,
+                "eventId": "wanganshi-zhouguan-1075",
+                "date": "1075-10-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 26687,
+                "eventId": "wanganshi-tuiju-1076",
+                "date": "1076-10-01",
+                "zoom": 6.2,
+                "lng": 115.602,
+                "lat": 31.251
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c7s3",
+          "eventIds": [
+            "wanganshi-beibei-1080",
+            "wanganshi-zhongshan-1080",
+            "wanganshi-zishuo-1080",
+            "wanganshi-xiegongdun-1081",
+            "wanganshi-meihua-1082",
+            "wanganshi-huyin-1082",
+            "wanganshi-jiangshang-1082",
+            "wanganshi-sushi-1084",
+            "wanganshi-death-1086"
+          ],
+          "atlasTime": "1080-03-01",
+          "audio": "audio/c7s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一零八零年，王安石作《北陂杏花》咏杏花零落，又作《钟山即事》写钟山春静。同年六月，他著《字说》，以会意说字，统一经义解释。公元一零八一年，他作《谢公墩》，借谢安旧墩写身世偶合之趣。公元一零八二年，他作《梅花》咏墙角寒梅，又作《书湖阴先生壁》写田园清景。同年九月，他作《江上》，写秋阴云雨、忽见千帆。公元一零八四年八月，苏轼过访金陵，到半山园拜会王安石。公元一零八六年五月二十一日，王安石病逝于江宁，年六十六。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "wanganshi-beibei-1080",
+                "date": "1080-03-01",
+                "zoom": 6.2,
+                "lng": 115.602,
+                "lat": 31.246
+              },
+              {
+                "atMs": 8750,
+                "eventId": "wanganshi-zishuo-1080",
+                "date": "1080-06-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 14283,
+                "eventId": "wanganshi-xiegongdun-1081",
+                "date": "1081-04-01",
+                "zoom": 6.2,
+                "lng": 115.627,
+                "lat": 31.262
+              },
+              {
+                "atMs": 20879,
+                "eventId": "wanganshi-meihua-1082",
+                "date": "1082-01-01",
+                "zoom": 6.2,
+                "lng": 115.602,
+                "lat": 31.251
+              },
+              {
+                "atMs": 28948,
+                "eventId": "wanganshi-jiangshang-1082",
+                "date": "1082-09-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 34685,
+                "eventId": "wanganshi-sushi-1084",
+                "date": "1084-08-01",
+                "zoom": 6.2,
+                "lng": 115.602,
+                "lat": 31.251
+              },
+              {
+                "atMs": 40886,
+                "eventId": "wanganshi-death-1086",
+                "date": "1086-05-21",
+                "zoom": 6.2,
+                "lng": 115.602,
+                "lat": 31.251
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": {
+        "zh": "第九章 曾巩：南丰耕读与史馆校书（1019—1083）",
+        "en": "Chapter 9: Zeng Gong—Scholarship at Nanfeng and Editorial Work in the History Office (1019–1083)"
+      },
+      "music": {
+        "src": "audio/music/tsb-08.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c8s1",
+          "eventIds": [
+            "zenggong-birth-1019",
+            "zenggong-rujing-1042",
+            "zenggong-shangouyang-1042",
+            "zenggong-xueheji-1046",
+            "zenggong-nanxuan-1046",
+            "zenggong-father-death-1047",
+            "zenggong-xingxinting-1047",
+            "zenggong-mochi-1048",
+            "zenggong-jiouyang-1048"
+          ],
+          "atlasTime": "1019-09-30",
+          "audio": "audio/c8s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零一九年，曾巩生于建昌军南丰。公元一零四二年，他入京应举落第，以文谒欧阳修。同年六月，他作《上欧阳舍人书》，自陈志学。公元一零四六年，他作《学舍记》自述少时家贫力学，又作《南轩记》写安贫乐道之志。公元一零四七年，父亲曾易占去世，他归南丰守丧，奉母抚弟，耕读十余年。同年他作《醒心亭记》，为欧阳修滁州醒心亭作记。公元一零四八年，他作《墨池记》记王羲之墨池遗迹，论学贵专心。同年十月，他作《寄欧阳舍人书》，论墓志铭写作必公且是。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zenggong-birth-1019",
+                "date": "1019-09-30",
+                "zoom": 6.2,
+                "lng": 113.307,
+                "lat": 26.361
+              },
+              {
+                "atMs": 4615,
+                "eventId": "zenggong-rujing-1042",
+                "date": "1042-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 10102,
+                "eventId": "zenggong-shangouyang-1042",
+                "date": "1042-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 14989,
+                "eventId": "zenggong-xueheji-1046",
+                "date": "1046-03-01",
+                "zoom": 6.2,
+                "lng": 113.307,
+                "lat": 26.361
+              },
+              {
+                "atMs": 23825,
+                "eventId": "zenggong-father-death-1047",
+                "date": "1047-01-01",
+                "zoom": 6.2,
+                "lng": 113.307,
+                "lat": 26.361
+              },
+              {
+                "atMs": 31898,
+                "eventId": "zenggong-xingxinting-1047",
+                "date": "1047-06-01",
+                "zoom": 6.2,
+                "lng": 113.307,
+                "lat": 26.361
+              },
+              {
+                "atMs": 37317,
+                "eventId": "zenggong-mochi-1048",
+                "date": "1048-09-01",
+                "zoom": 6.2,
+                "lng": 113.137,
+                "lat": 27.097
+              },
+              {
+                "atMs": 44287,
+                "eventId": "zenggong-jiouyang-1048",
+                "date": "1048-10-01",
+                "zoom": 6.2,
+                "lng": 113.307,
+                "lat": 26.361
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s2",
+          "eventIds": [
+            "zenggong-jinshi-1057",
+            "zenggong-nixiantai-1057",
+            "zenggong-yanlugong-1058",
+            "zenggong-zenglier-1059",
+            "zenggong-dangtu-1060",
+            "zenggong-shiguan-1061",
+            "zenggong-zhanguoce-1063",
+            "zenggong-lienvzhuan-1063",
+            "zenggong-shuoyuan-1063",
+            "zenggong-xinxu-1063",
+            "zenggong-chenshu-1063"
+          ],
+          "atlasTime": "1057-03-01",
+          "audio": "audio/c8s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一零五七年，欧阳修主考，曾巩兄弟同登进士第。同年六月，他作《拟岘台记》，记抚州拟岘台形胜。公元一零五八年，他作《抚州颜鲁公祠堂记》，表彰颜真卿忠义。公元一零五九年，他作《赠黎安二生序》，赠落第归蜀的二生，论学以明道。公元一零六零年，他任太平州司法参军，治狱有声。公元一零六一年，他召编校史馆书籍，遍览秘府藏书。公元一零六三年，他校《战国策》作《战国策目录序》，又作《列女传目录序》论妇德教化。同年又作《说苑目录序》《新序目录序》，并校《陈书》作《陈书目录序》论陈亡之由。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zenggong-jinshi-1057",
+                "date": "1057-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 5922,
+                "eventId": "zenggong-nixiantai-1057",
+                "date": "1057-06-01",
+                "zoom": 6.2,
+                "lng": 113.137,
+                "lat": 27.097
+              },
+              {
+                "atMs": 10974,
+                "eventId": "zenggong-yanlugong-1058",
+                "date": "1058-03-01",
+                "zoom": 6.2,
+                "lng": 113.137,
+                "lat": 27.097
+              },
+              {
+                "atMs": 17454,
+                "eventId": "zenggong-zenglier-1059",
+                "date": "1059-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 25052,
+                "eventId": "zenggong-dangtu-1060",
+                "date": "1060-06-01",
+                "zoom": 6.2,
+                "lng": 115.277,
+                "lat": 30.747
+              },
+              {
+                "atMs": 30648,
+                "eventId": "zenggong-shiguan-1061",
+                "date": "1061-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 36503,
+                "eventId": "zenggong-zhanguoce-1063",
+                "date": "1063-01-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 45869,
+                "eventId": "zenggong-shuoyuan-1063",
+                "date": "1063-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s3",
+          "eventIds": [
+            "zenggong-guangdehu-1068",
+            "zenggong-yuezhou-1069",
+            "zenggong-jianhu-1069",
+            "zenggong-yongliu-1070",
+            "zenggong-zhaogong-1070",
+            "zenggong-duojinglou-1070",
+            "zenggong-qizhou-1071",
+            "zenggong-baotu-1072",
+            "zenggong-beishuimen-1072",
+            "zenggong-xihu-1072",
+            "zenggong-qizhouertang-1073"
+          ],
+          "atlasTime": "1068-06-01",
+          "audio": "audio/c8s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一零六八年，曾巩作《广德湖记》，记鄞县修复水利。公元一零六九年，他通判越州，赈灾有法，并作《越州鉴湖图序》考鉴湖水利之弊。公元一零七零年，他作《咏柳》讽依附得势者，又作《越州赵公救灾记》记赵抃救灾之法。同年十月，他登润州北固山甘露寺多景楼，作诗写江山形胜。公元一零七一年，他知齐州，整治治安、兴修水利。公元一零七二年，他作《趵突泉》《齐州北水门记》《西湖》，咏齐州泉湖风物。公元一零七三年，他作《齐州二堂记》，记泺源、历山二堂。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zenggong-guangdehu-1068",
+                "date": "1068-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 6129,
+                "eventId": "zenggong-yuezhou-1069",
+                "date": "1069-06-01",
+                "zoom": 6.2,
+                "lng": 117.357,
+                "lat": 29.163
+              },
+              {
+                "atMs": 14846,
+                "eventId": "zenggong-yongliu-1070",
+                "date": "1070-03-01",
+                "zoom": 6.2,
+                "lng": 117.357,
+                "lat": 29.163
+              },
+              {
+                "atMs": 23740,
+                "eventId": "zenggong-duojinglou-1070",
+                "date": "1070-10-01",
+                "zoom": 6.2,
+                "lng": 116.227,
+                "lat": 31.383
+              },
+              {
+                "atMs": 30223,
+                "eventId": "zenggong-qizhou-1071",
+                "date": "1071-06-01",
+                "zoom": 6.2,
+                "lng": 113.777,
+                "lat": 35.895
+              },
+              {
+                "atMs": 36012,
+                "eventId": "zenggong-baotu-1072",
+                "date": "1072-05-01",
+                "zoom": 6.2,
+                "lng": 115.002,
+                "lat": 33.638
+              },
+              {
+                "atMs": 43843,
+                "eventId": "zenggong-qizhouertang-1073",
+                "date": "1073-03-01",
+                "zoom": 6.2,
+                "lng": 113.777,
+                "lat": 35.895
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c8s4",
+          "eventIds": [
+            "zenggong-xiangzhou-1074",
+            "zenggong-changqu-1076",
+            "zenggong-hongzhou-1077",
+            "zenggong-hongzhoudongmen-1078",
+            "zenggong-fuzhou-1079",
+            "zenggong-fuzhoushang-1079",
+            "zenggong-daoshan-1079",
+            "zenggong-mingzhou-1080",
+            "zenggong-chengnan-1080",
+            "zenggong-xilou-1080",
+            "zenggong-bozhou-1080",
+            "zenggong-cangzhou-1080",
+            "zenggong-shiguan-1081",
+            "zenggong-yijiangfei-1081",
+            "zenggong-bianjing-1082",
+            "zenggong-muyou-1082",
+            "zenggong-death-1083"
+          ],
+          "atlasTime": "1074-06-01",
+          "audio": "audio/c8s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一零七四年，曾巩知襄州。公元一零七六年，他作《襄州宜城县长渠记》，记长渠修复始末。公元一零七七年，他知洪州，时疫盛行，设药局救治。公元一零七八年，他作《洪州东门记》，记洪州重修东门。公元一零七九年，他知福州，整顿佛寺、兴办学校。同年他上《福州上执政书》论寺观占田之弊，又作《道山亭记》写闽中形胜风俗。公元一零八零年，他知明州，作《城南》写暮春景物。同年七月作《西楼》写海畔急雨，八月徙知亳州，政尚宽简。十二月，他除知沧州，过阙入对，被留判三班院。公元一零八一年，他以史馆修撰典五朝国史，又上《议经费札子》论裁节冗费。公元一零八二年，曾巩擢中书舍人，诏令多出其手；同年九月丁母忧去官，归江宁。公元一零八三年四月三十日，曾巩病逝于江宁，年六十五。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "zenggong-xiangzhou-1074",
+                "date": "1074-06-01",
+                "zoom": 6.2,
+                "lng": 108.917,
+                "lat": 31.221
+              },
+              {
+                "atMs": 3729,
+                "eventId": "zenggong-changqu-1076",
+                "date": "1076-06-01",
+                "zoom": 6.2,
+                "lng": 108.917,
+                "lat": 31.221
+              },
+              {
+                "atMs": 10411,
+                "eventId": "zenggong-hongzhou-1077",
+                "date": "1077-06-01",
+                "zoom": 6.2,
+                "lng": 112.637,
+                "lat": 27.833
+              },
+              {
+                "atMs": 16480,
+                "eventId": "zenggong-hongzhoudongmen-1078",
+                "date": "1078-06-01",
+                "zoom": 6.2,
+                "lng": 112.637,
+                "lat": 27.833
+              },
+              {
+                "atMs": 22658,
+                "eventId": "zenggong-fuzhou-1079",
+                "date": "1079-06-01",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 28578,
+                "eventId": "zenggong-fuzhoushang-1079",
+                "date": "1079-08-01",
+                "zoom": 6.2,
+                "lng": 116.077,
+                "lat": 25.212
+              },
+              {
+                "atMs": 36702,
+                "eventId": "zenggong-mingzhou-1080",
+                "date": "1080-04-01",
+                "zoom": 6.2,
+                "lng": 118.327,
+                "lat": 29.032
+              },
+              {
+                "atMs": 42962,
+                "eventId": "zenggong-xilou-1080",
+                "date": "1080-07-01",
+                "zoom": 6.2,
+                "lng": 115.442,
+                "lat": 31.035
+              },
+              {
+                "atMs": 49699,
+                "eventId": "zenggong-cangzhou-1080",
+                "date": "1080-12-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 54978,
+                "eventId": "zenggong-shiguan-1081",
+                "date": "1081-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 62709,
+                "eventId": "zenggong-bianjing-1082",
+                "date": "1082-04-01",
+                "zoom": 6.2,
+                "lng": 114.707,
+                "lat": 31.519
+              },
+              {
+                "atMs": 71609,
+                "eventId": "zenggong-death-1083",
+                "date": "1083-04-30",
+                "zoom": 6.2,
+                "lng": 116.952,
+                "lat": 30.137
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": {
+        "zh": "第十章 苏辙早年：制科及第与贬谪筠州（1039—1091）",
+        "en": "Chapter 10: Su Zhe’s Early Career—The Special Examination and Exile at Junzhou (1039–1091)"
+      },
+      "music": {
+        "src": "audio/music/tsb-09.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c9s1",
+          "eventIds": [
+            "suzhe-birth-1039",
+            "suzhe-jinshi-1057",
+            "suzhe-musang-1057",
+            "suzhe-shanghanshu-1057",
+            "suzhe-zhuzhige-1059",
+            "suzhe-nanxing-1060",
+            "suzhe-liuguolun-1061",
+            "suzhe-sanguolun-1061",
+            "suzhe-zhike-1061",
+            "suzhe-mianchi-1061",
+            "suzhe-damingfu-1061"
+          ],
+          "atlasTime": "1039-03-18",
+          "audio": "audio/c9s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零三九年，苏辙生于眉山，为苏洵次子、苏轼之弟。公元一零五七年，他与兄苏轼同登进士第。同年四月母亲程夫人去世，兄弟扶丧归蜀守制三年。六月他作《上枢密韩太尉书》，提出文者气之所形、论文须养气。公元一零五九年，他舟行至江陵，作《竹枝歌》，写楚地舟行与民生。公元一零六零年，他编次南行诗赋七十三篇，作《南行后集引》。公元一零六一年，他作《六国论》借古讽今，又作《三国论》论天下之势在量力。同年八月，他应制科入第四等，授商州推官，乞留京侍父。十一月他作《怀渑池寄子瞻兄》，写下相携话别郑原上、共道长途怕雪泥。公元一零六五年，他出任大名府推官，又差管勾安抚总管司机宜文字。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suzhe-birth-1039",
+                "date": "1039-03-18",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 6510,
+                "eventId": "suzhe-jinshi-1057",
+                "date": "1057-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 11372,
+                "eventId": "suzhe-musang-1057",
+                "date": "1057-04-08",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 16997,
+                "eventId": "suzhe-shanghanshu-1057",
+                "date": "1057-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 24051,
+                "eventId": "suzhe-zhuzhige-1059",
+                "date": "1059-12-01",
+                "zoom": 6.2,
+                "lng": 109.017,
+                "lat": 29.496
+              },
+              {
+                "atMs": 31228,
+                "eventId": "suzhe-nanxing-1060",
+                "date": "1060-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 37956,
+                "eventId": "suzhe-liuguolun-1061",
+                "date": "1061-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 45922,
+                "eventId": "suzhe-zhike-1061",
+                "date": "1061-08-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 51956,
+                "eventId": "suzhe-mianchi-1061",
+                "date": "1061-11-01",
+                "zoom": 6.2,
+                "lng": 110.427,
+                "lat": 33.966
+              },
+              {
+                "atMs": 59528,
+                "eventId": "suzhe-damingfu-1061",
+                "date": "1065-06-01",
+                "zoom": 6.2,
+                "lng": 111.927,
+                "lat": 35.501
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s2",
+          "eventIds": [
+            "suzhe-fusang-1066",
+            "suzhe-henan-1069",
+            "suzhe-chenzhou-1070",
+            "suzhe-qizhou-1073",
+            "suzhe-chaorantai-1075",
+            "suzhe-luoyuan-1075",
+            "suzhe-minzi-1075",
+            "suzhe-xiaoyaotang-1077",
+            "suzhe-shuidiaoge-1077",
+            "suzhe-nanjing-1077",
+            "suzhe-mozhu-1078",
+            "suzhe-huanglou-1078",
+            "suzhe-junzhou-1079",
+            "suzhe-dongxuan-1080"
+          ],
+          "atlasTime": "1066-06-01",
+          "audio": "audio/c9s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一零六六年，父亲苏洵去世，苏辙兄弟自汴河入淮、溯江归蜀，次年葬于彭山。公元一零六九年，他上书论新法，与王安石不合，出为河南府留守推官。公元一零七零年，张方平知陈州，辟苏辙为州学教授。公元一零七三年，他因慕济南泉石，求为齐州掌书记，居齐州三年。公元一零七五年，他为兄苏轼密州超然台命名并作《超然台赋》。同年他作《齐州泺源石桥记》兼论新旧役法之弊，又作《齐州闵子祠堂记》倡礼义教化。公元一零七七年，他至徐州与兄相会，作《逍遥堂会宿二首》与《水调歌头·徐州中秋》。同年九月，他改著作佐郎，随张方平签书应天府判官。公元一零七八年，他作《墨竹赋》论技进于道，又作《黄楼赋》颂兄苏轼抗洪守城之功。公元一零七九年，因兄苏轼乌台诗案牵连，苏辙被贬监筠州盐酒税。公元一零八零年，他作《东轩记》，记贬所东轩，自嘲颜子之乐难企。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suzhe-fusang-1066",
+                "date": "1066-06-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 8985,
+                "eventId": "suzhe-henan-1069",
+                "date": "1069-08-01",
+                "zoom": 6.2,
+                "lng": 110.827,
+                "lat": 33.376
+              },
+              {
+                "atMs": 16555,
+                "eventId": "suzhe-chenzhou-1070",
+                "date": "1070-02-01",
+                "zoom": 6.2,
+                "lng": 111.667,
+                "lat": 32.927
+              },
+              {
+                "atMs": 22314,
+                "eventId": "suzhe-qizhou-1073",
+                "date": "1073-06-01",
+                "zoom": 6.2,
+                "lng": 113.797,
+                "lat": 35.875
+              },
+              {
+                "atMs": 29529,
+                "eventId": "suzhe-chaorantai-1075",
+                "date": "1075-06-01",
+                "zoom": 6.2,
+                "lng": 113.797,
+                "lat": 35.875
+              },
+              {
+                "atMs": 36459,
+                "eventId": "suzhe-luoyuan-1075",
+                "date": "1075-09-01",
+                "zoom": 6.2,
+                "lng": 113.797,
+                "lat": 35.875
+              },
+              {
+                "atMs": 45444,
+                "eventId": "suzhe-xiaoyaotang-1077",
+                "date": "1077-07-01",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 54566,
+                "eventId": "suzhe-nanjing-1077",
+                "date": "1077-09-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.613
+              },
+              {
+                "atMs": 60433,
+                "eventId": "suzhe-mozhu-1078",
+                "date": "1078-06-01",
+                "zoom": 6.2,
+                "lng": 112.427,
+                "lat": 33.613
+              },
+              {
+                "atMs": 69214,
+                "eventId": "suzhe-junzhou-1079",
+                "date": "1079-08-01",
+                "zoom": 6.2,
+                "lng": 112.157,
+                "lat": 27.57
+              },
+              {
+                "atMs": 76417,
+                "eventId": "suzhe-dongxuan-1080",
+                "date": "1080-06-01",
+                "zoom": 6.2,
+                "lng": 112.157,
+                "lat": 27.57
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c9s3",
+          "eventIds": [
+            "suzhe-jiuqu-1082",
+            "suzhe-kuaizaiting-1083",
+            "suzhe-gushi-1085",
+            "suzhe-huichao-1085",
+            "suzhe-yousheng-1091"
+          ],
+          "atlasTime": "1082-09-01",
+          "audio": "audio/c9s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一零八二年，苏辙作《武昌九曲亭记》，谓以适意为悦。公元一零八三年，他作《黄州快哉亭记》，寄寓贬谪中的旷达。公元一零八五年，他嫌《史记》上古事疏略，采经传重撰《古史》。同年八月，他召还为秘书省校书郎，此后改右司谏。公元一零九一年，苏辙拜尚书右丞，元祐七年又进门下侍郎，位列执政。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suzhe-jiuqu-1082",
+                "date": "1082-09-01",
+                "zoom": 6.2,
+                "lng": 111.307,
+                "lat": 29.567
+              },
+              {
+                "atMs": 6036,
+                "eventId": "suzhe-kuaizaiting-1083",
+                "date": "1083-06-01",
+                "zoom": 6.2,
+                "lng": 112.157,
+                "lat": 27.57
+              },
+              {
+                "atMs": 12262,
+                "eventId": "suzhe-gushi-1085",
+                "date": "1085-01-01",
+                "zoom": 6.2,
+                "lng": 112.157,
+                "lat": 27.57
+              },
+              {
+                "atMs": 18980,
+                "eventId": "suzhe-huichao-1085",
+                "date": "1085-08-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 24361,
+                "eventId": "suzhe-yousheng-1091",
+                "date": "1091-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "title": {
+        "zh": "第十一章 苏辙晚年：雷州循州与颍滨著述（1094—1112）",
+        "en": "Chapter 11: Su Zhe’s Later Years—Exile to Leizhou and Xunzhou and His Final Writings (1094–1112)"
+      },
+      "music": {
+        "src": "audio/music/tsb-10.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c10s1",
+          "eventIds": [
+            "suzhe-ruzhou-1094",
+            "suzhe-leizhou-1094",
+            "suzhe-xunzhou-1097",
+            "suzhe-longchuanlue-1099",
+            "suzhe-longchuanbie-1099"
+          ],
+          "atlasTime": "1094-04-01",
+          "audio": "audio/c10s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零九四年，苏辙上书谏复新法，落职知汝州，再贬袁州，未至而分司筠州。公元一零九七年，他责授化州别驾、雷州安置，南下途中与兄苏轼相遇于藤州。公元一零九八年，苏辙再移循州安置，闭门著述。公元一零九九年，他作《龙川略志》，记平生所历政事，多涉朝章国故。同年又作《龙川别志》，续记朝野轶闻，与《略志》互补。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suzhe-ruzhou-1094",
+                "date": "1094-04-01",
+                "zoom": 6.2,
+                "lng": 109.617,
+                "lat": 33.371
+              },
+              {
+                "atMs": 8524,
+                "eventId": "suzhe-leizhou-1094",
+                "date": "1097-02-01",
+                "zoom": 6.2,
+                "lng": 106.877,
+                "lat": 20.008
+              },
+              {
+                "atMs": 17008,
+                "eventId": "suzhe-xunzhou-1097",
+                "date": "1098-02-01",
+                "zoom": 6.2,
+                "lng": 112.037,
+                "lat": 23.218
+              },
+              {
+                "atMs": 22510,
+                "eventId": "suzhe-longchuanlue-1099",
+                "date": "1099-01-01",
+                "zoom": 6.2,
+                "lng": 112.037,
+                "lat": 23.218
+              },
+              {
+                "atMs": 30000,
+                "eventId": "suzhe-longchuanbie-1099",
+                "date": "1099-04-01",
+                "zoom": 6.2,
+                "lng": 112.037,
+                "lat": 23.218
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s2",
+          "eventIds": [
+            "suzhe-yingchang-1100",
+            "suzhe-jiwaxiong-1101",
+            "suzhe-muzhiming-1102",
+            "suzhe-luanchengji-1104",
+            "suzhe-shizhuan-1105",
+            "suzhe-chunqiu-1105",
+            "suzhe-laozi-1105"
+          ],
+          "atlasTime": "1100-11-01",
+          "audio": "audio/c10s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一一零零年，苏辙遇赦北归，定居颍昌，自号颍滨遗老。公元一一零一年八月，他作《祭亡兄端明文》，哭悼苏轼，追念四十余年手足之谊。公元一一零二年，他作《亡兄子瞻端明墓志铭》，为苏轼撰铭，叙其生平、政事与文学。公元一一零四年，苏辙自编诗文为《栾城集》，后有《后集》《三集》。公元一一零五年，他著《诗传》，说《诗》自成一家，不取《小序》，开宋代疑序之风。同年三月著《春秋传》，会通三传而断以己意。六月又著《老子解》，以儒解老，调和孔老，为其晚年思想总结。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suzhe-yingchang-1100",
+                "date": "1100-11-01",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 6414,
+                "eventId": "suzhe-jiwaxiong-1101",
+                "date": "1101-08-01",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 14191,
+                "eventId": "suzhe-muzhiming-1102",
+                "date": "1102-06-01",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 23030,
+                "eventId": "suzhe-luanchengji-1104",
+                "date": "1104-01-01",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 29703,
+                "eventId": "suzhe-shizhuan-1105",
+                "date": "1105-01-01",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 37929,
+                "eventId": "suzhe-chunqiu-1105",
+                "date": "1105-03-01",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 42968,
+                "eventId": "suzhe-laozi-1105",
+                "date": "1105-06-01",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c10s3",
+          "eventIds": [
+            "suzhe-death-1112"
+          ],
+          "atlasTime": "1112-10-25",
+          "audio": "audio/c10s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一一一二年十月二十五日，苏辙病逝于颍昌，年七十四，谥号文定。自韩愈倡导古文，经柳宗元、欧阳修相继开拓，至北宋嘉祐年间文章大盛。欧阳修主考取士，苏轼、苏辙、曾巩同榜登第，王安石、苏洵也各以文章名世。八家虽仕途浮沉各异，却都以平易畅达的散文，把古文传统延续为后世典范。唐宋八大家的文章，由此跨越三百余年，成为中国散文史上的一座高峰。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "suzhe-death-1112",
+                "date": "1112-10-25",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 6725,
+                "eventId": "suzhe-death-1112",
+                "date": "1112-10-25",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 14855,
+                "eventId": "suzhe-death-1112",
+                "date": "1112-10-25",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 23517,
+                "eventId": "suzhe-death-1112",
+                "date": "1112-10-25",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              },
+              {
+                "atMs": 31880,
+                "eventId": "suzhe-death-1112",
+                "date": "1112-10-25",
+                "zoom": 6.2,
+                "lng": 110.627,
+                "lat": 33.24
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "title": {
+        "zh": "第十二章 苏轼早年：凤翔签判到乌台诗案（1037—1079）",
+        "en": "Chapter 12: Su Shi’s Early Career—From Fengxiang to the Crow Terrace Poetry Case (1037–1079)"
+      },
+      "music": {
+        "src": "audio/music/tsb-11.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c11s1",
+          "eventIds": [
+            "sushi-birth-1037",
+            "sushi-marriage-1054",
+            "sushi-jinshi-1057",
+            "sushi-xingshang-1057",
+            "sushi-mufu-1057",
+            "sushi-huanchao-1060",
+            "sushi-fengxiang-1061",
+            "sushi-heziyou-1061",
+            "sushi-fengxiang-baguan-1062",
+            "sushi-xiyuting-1062",
+            "sushi-lingxutai-1063"
+          ],
+          "atlasTime": "1037-01-08",
+          "audio": "audio/c11s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零三七年，苏轼生于眉山纱縠行。公元一零五四年，他娶眉州青神王弗为妻。公元一零五七年，苏轼进士及第，礼部试文《刑赏忠厚之至论》得欧阳修激赏。同年四月母亲程夫人去世，父子归蜀守制。公元一零六零年二月，苏轼服除还朝，抵达汴京。公元一零六一年，他制科入三等，签书凤翔府判官；十一月作《和子由渑池怀旧》。公元一零六二年，他在凤翔作《凤翔八观》，又因久旱得雨作《喜雨亭记》。公元一零六三年，他为凤翔太守陈希亮作《凌虚台记》。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sushi-birth-1037",
+                "date": "1037-01-08",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 4334,
+                "eventId": "sushi-marriage-1054",
+                "date": "1054-01-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 9144,
+                "eventId": "sushi-jinshi-1057",
+                "date": "1057-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 16871,
+                "eventId": "sushi-mufu-1057",
+                "date": "1057-04-08",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 21777,
+                "eventId": "sushi-huanchao-1060",
+                "date": "1060-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 26969,
+                "eventId": "sushi-fengxiang-1061",
+                "date": "1061-11-01",
+                "zoom": 6.2,
+                "lng": 106.277,
+                "lat": 33.85
+              },
+              {
+                "atMs": 35445,
+                "eventId": "sushi-fengxiang-baguan-1062",
+                "date": "1062-01-01",
+                "zoom": 6.2,
+                "lng": 104.017,
+                "lat": 33.724
+              },
+              {
+                "atMs": 42654,
+                "eventId": "sushi-lingxutai-1063",
+                "date": "1063-01-01",
+                "zoom": 6.2,
+                "lng": 104.017,
+                "lat": 33.724
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s2",
+          "eventIds": [
+            "sushi-huichao-1065",
+            "sushi-wangfu-1065",
+            "sushi-fusang-1066",
+            "sushi-wangfu-ming-1066",
+            "sushi-huanchao-1068",
+            "sushi-shang-shenzong-1070",
+            "sushi-xinfa-1070",
+            "sushi-hangzhou-1071",
+            "sushi-wanghulou-1072",
+            "sushi-wuzhong-1073",
+            "sushi-xingxiangzi-1073",
+            "sushi-yinhu-1073"
+          ],
+          "atlasTime": "1065-02-01",
+          "audio": "audio/c11s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一零六五年，苏轼还朝直史馆。同年五月，妻子王弗卒于京师，年二十七。公元一零六六年，父亲苏洵卒，苏轼兄弟扶丧归蜀，葬于眉山。同年八月，他为亡妻王弗作《亡妻王氏墓志铭》。公元一零六八年，他服除还朝。公元一零七零年，他上《上神宗皇帝书》论新法之弊，又屡上书论新法不便。公元一零七一年，因反对新法，他出为杭州通判。公元一零七二年六月二十七日，他作《六月二十七日望湖楼醉书》。公元一零七三年，他作《吴中田妇叹》写田妇苦于秋潦赋税，又作《行香子·过七里濑》。同年六月，他作《饮湖上初晴后雨》，以西湖比西子。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sushi-huichao-1065",
+                "date": "1065-02-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 3935,
+                "eventId": "sushi-wangfu-1065",
+                "date": "1065-05-28",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 8550,
+                "eventId": "sushi-fusang-1066",
+                "date": "1066-07-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 15561,
+                "eventId": "sushi-wangfu-ming-1066",
+                "date": "1066-08-01",
+                "zoom": 6.2,
+                "lng": 100.607,
+                "lat": 29.214
+              },
+              {
+                "atMs": 20857,
+                "eventId": "sushi-huanchao-1068",
+                "date": "1068-07-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 24519,
+                "eventId": "sushi-shang-shenzong-1070",
+                "date": "1070-12-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 32388,
+                "eventId": "sushi-hangzhou-1071",
+                "date": "1071-11-01",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              },
+              {
+                "atMs": 37712,
+                "eventId": "sushi-wanghulou-1072",
+                "date": "1072-06-27",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              },
+              {
+                "atMs": 44247,
+                "eventId": "sushi-wuzhong-1073",
+                "date": "1073-01-01",
+                "zoom": 6.2,
+                "lng": 116.697,
+                "lat": 29.199
+              },
+              {
+                "atMs": 53259,
+                "eventId": "sushi-yinhu-1073",
+                "date": "1073-06-01",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s3",
+          "eventIds": [
+            "sushi-mizhou-1074",
+            "sushi-chaorantai-1075",
+            "sushi-jiangchengzi-1075",
+            "sushi-chumlie-1075",
+            "sushi-wangjiangnan-1076",
+            "sushi-shuidiaogetou-1076"
+          ],
+          "atlasTime": "1074-11-01",
+          "audio": "audio/c11s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一零七四年，苏轼出知密州。公元一零七五年，他修葺密州超然台并作《超然台记》。同年二月，他作《江城子·十年生死两茫茫》悼念亡妻王弗。十月，他作《江城子·密州出猎》，写下老夫聊发少年狂。公元一零七六年春，他作《望江南·超然台作》。中秋，他作《水调歌头·明月几时有》，怀念弟苏辙。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sushi-mizhou-1074",
+                "date": "1074-11-01",
+                "zoom": 6.2,
+                "lng": 116.187,
+                "lat": 35.208
+              },
+              {
+                "atMs": 3883,
+                "eventId": "sushi-chaorantai-1075",
+                "date": "1075-01-01",
+                "zoom": 6.2,
+                "lng": 116.187,
+                "lat": 35.208
+              },
+              {
+                "atMs": 9417,
+                "eventId": "sushi-jiangchengzi-1075",
+                "date": "1075-02-01",
+                "zoom": 6.2,
+                "lng": 116.187,
+                "lat": 35.208
+              },
+              {
+                "atMs": 16216,
+                "eventId": "sushi-chumlie-1075",
+                "date": "1075-10-01",
+                "zoom": 6.2,
+                "lng": 116.187,
+                "lat": 35.208
+              },
+              {
+                "atMs": 22430,
+                "eventId": "sushi-wangjiangnan-1076",
+                "date": "1076-03-01",
+                "zoom": 6.2,
+                "lng": 116.187,
+                "lat": 35.208
+              },
+              {
+                "atMs": 27663,
+                "eventId": "sushi-shuidiaogetou-1076",
+                "date": "1076-09-15",
+                "zoom": 6.2,
+                "lng": 116.187,
+                "lat": 35.208
+              }
+            ]
+          },
+          "preview": true,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s4",
+          "eventIds": [
+            "sushi-xuzhou-1077",
+            "sushi-xuzhou-flood-1077",
+            "sushi-huanxisha-1078",
+            "sushi-fangheting-1078"
+          ],
+          "atlasTime": "1077-04-01",
+          "audio": "audio/c11s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一零七七年，苏轼知徐州。同年秋黄河决口，他率军民守城抗洪。公元一零七八年，他作《浣溪沙·徐门石潭谢雨》，写村南村北响缫车。十一月，他为云龙山隐士张天骥作《放鹤亭记》。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sushi-xuzhou-1077",
+                "date": "1077-04-01",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 3726,
+                "eventId": "sushi-xuzhou-flood-1077",
+                "date": "1077-08-01",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 8286,
+                "eventId": "sushi-huanxisha-1078",
+                "date": "1078-05-01",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              },
+              {
+                "atMs": 15589,
+                "eventId": "sushi-fangheting-1078",
+                "date": "1078-11-01",
+                "zoom": 6.2,
+                "lng": 113.957,
+                "lat": 33.462
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c11s5",
+          "eventIds": [
+            "sushi-huzhou-1079",
+            "sushi-wutaian-arrest-1079",
+            "sushi-wutaian-1079"
+          ],
+          "atlasTime": "1079-04-01",
+          "audio": "audio/c11s5-yunjian.m4a",
+          "text": {
+            "zh": "公元一零七九年四月，苏轼到任湖州。七月，御史台吏至湖州逮捕苏轼，押赴汴京。八月下御史台狱，十二月贬为黄州团练副使，史称乌台诗案。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 101,
+                "eventId": "sushi-huzhou-1079",
+                "date": "1079-04-01",
+                "zoom": 6.2,
+                "lng": 116.867,
+                "lat": 30.061
+              },
+              {
+                "atMs": 4332,
+                "eventId": "sushi-wutaian-arrest-1079",
+                "date": "1079-07-01",
+                "zoom": 6.2,
+                "lng": 113.977,
+                "lat": 32.033
+              },
+              {
+                "atMs": 9665,
+                "eventId": "sushi-wutaian-1079",
+                "date": "1079-08-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "title": {
+        "zh": "第十三章 苏轼晚年：黄州东坡到北归常州（1080—1101）",
+        "en": "Chapter 13: Su Shi’s Later Years—Dongpo at Huangzhou to His Final Return at Changzhou (1080–1101)"
+      },
+      "music": {
+        "src": "audio/music/tsb-12.m4a",
+        "volume": 0.26,
+        "fadeMs": 2000
+      },
+      "segments": [
+        {
+          "id": "c12s1",
+          "eventIds": [
+            "sushi-huangzhou-1080",
+            "sushi-busuanzi-1080",
+            "sushi-dongpo-bashou-1081",
+            "sushi-hanshi-1082",
+            "sushi-dingfengbo-1082",
+            "sushi-niannujiao-1082",
+            "sushi-chibifu-1082",
+            "sushi-houchibifu-1082",
+            "sushi-chengtiansi-1083"
+          ],
+          "atlasTime": "1080-02-01",
+          "audio": "audio/c12s1-yunjian.m4a",
+          "text": {
+            "zh": "公元一零八零年，苏轼贬黄州团练副使，躬耕东坡，自号东坡居士。同年二月，他作《卜算子·黄州定慧院寓居作》，写下拣尽寒枝不肯栖。公元一零八一年，他躬耕东坡，作《东坡八首》。公元一零八二年寒食，他作诗二首，后书成《黄州寒食诗帖》。同年四月，他作《定风波·莫听穿林打叶声》，写沙湖道中遇雨吟啸徐行。七月，他作《念奴娇·赤壁怀古》，八月与客泛舟赤壁作《赤壁赋》。十月十五日，他再游赤壁，作《后赤壁赋》。公元一零八三年十月十二日，他与张怀民夜游承天寺，作《记承天寺夜游》。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sushi-huangzhou-1080",
+                "date": "1080-02-01",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 29.617
+              },
+              {
+                "atMs": 7215,
+                "eventId": "sushi-busuanzi-1080",
+                "date": "1080-02-01",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 29.617
+              },
+              {
+                "atMs": 14445,
+                "eventId": "sushi-dongpo-bashou-1081",
+                "date": "1081-01-01",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 29.617
+              },
+              {
+                "atMs": 19563,
+                "eventId": "sushi-hanshi-1082",
+                "date": "1082-03-01",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 29.617
+              },
+              {
+                "atMs": 26221,
+                "eventId": "sushi-dingfengbo-1082",
+                "date": "1082-04-01",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 29.617
+              },
+              {
+                "atMs": 33940,
+                "eventId": "sushi-niannujiao-1082",
+                "date": "1082-07-01",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 29.617
+              },
+              {
+                "atMs": 40829,
+                "eventId": "sushi-houchibifu-1082",
+                "date": "1082-10-15",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 29.617
+              },
+              {
+                "atMs": 45444,
+                "eventId": "sushi-chengtiansi-1083",
+                "date": "1083-10-12",
+                "zoom": 6.2,
+                "lng": 111.657,
+                "lat": 29.617
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s2",
+          "eventIds": [
+            "sushi-lushan-1084",
+            "sushi-tixilinbi-1084",
+            "sushi-shizhongshan-1084",
+            "sushi-huichong-1085",
+            "sushi-changzhou-1085",
+            "sushi-dengzhou-1085",
+            "sushi-dengzhou-haishi-1085",
+            "sushi-dida-jing-1085",
+            "sushi-huichao-1086"
+          ],
+          "atlasTime": "1084-04-01",
+          "audio": "audio/c12s2-yunjian.m4a",
+          "text": {
+            "zh": "公元一零八四年，苏轼量移汝州途中游庐山，作《题西林壁》，写下不识庐山真面目。同年六月过湖口，他探石钟山得名之由，作《石钟山记》。公元一零八五年春，他作《惠崇春江晚景》，写下春江水暖鸭先知。五月得旨居常州；十月到登州任上五日，见海市作《登州海市》。十二月抵京，任礼部郎中、起居舍人。公元一零八六年九月，他擢翰林学士。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sushi-lushan-1084",
+                "date": "1084-04-01",
+                "zoom": 6.2,
+                "lng": 112.757,
+                "lat": 28.71
+              },
+              {
+                "atMs": 8450,
+                "eventId": "sushi-shizhongshan-1084",
+                "date": "1084-06-01",
+                "zoom": 6.2,
+                "lng": 112.997,
+                "lat": 28.891
+              },
+              {
+                "atMs": 14706,
+                "eventId": "sushi-huichong-1085",
+                "date": "1085-03-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 21575,
+                "eventId": "sushi-changzhou-1085",
+                "date": "1085-05-01",
+                "zoom": 6.2,
+                "lng": 117.137,
+                "lat": 34.017
+              },
+              {
+                "atMs": 28377,
+                "eventId": "sushi-dida-jing-1085",
+                "date": "1085-12-01",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              },
+              {
+                "atMs": 32875,
+                "eventId": "sushi-huichao-1086",
+                "date": "1086-09-12",
+                "zoom": 6.2,
+                "lng": 111.087,
+                "lat": 34.007
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s3",
+          "eventIds": [
+            "sushi-hangzhou-1089",
+            "sushi-zengliujingwen-1090",
+            "sushi-bashengganzhou-1091",
+            "sushi-yingzhou-1091",
+            "sushi-yangzhou-1092",
+            "sushi-zhaohuan-1092",
+            "sushi-chuzhi-dingzhou-1093",
+            "sushi-dingzhou-1093",
+            "sushi-huizhou-1094",
+            "sushi-huizhoujueju-1096",
+            "sushi-chaoyun-1096"
+          ],
+          "atlasTime": "1089-07-01",
+          "audio": "audio/c12s3-yunjian.m4a",
+          "text": {
+            "zh": "公元一零八九年，苏轼再知杭州，疏浚西湖、筑苏堤。公元一零九零年，他作《赠刘景文》，写下一年好景君须记。公元一零九一年，他作《八声甘州·寄参寥子》，写下有情风万里卷潮来。同年八月，他知颍州，继续治水。公元一零九二年，他移知扬州，罢扬州积欠；八月召还，任兵部尚书。公元一零九三年，他出知定州，整饬边防。公元一零九四年，苏轼贬惠州，居三年。公元一零九六年，他作《惠州一绝》，写下日啖荔枝三百颗；七月侍妾王朝云卒于惠州。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sushi-hangzhou-1089",
+                "date": "1089-07-01",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              },
+              {
+                "atMs": 6121,
+                "eventId": "sushi-zengliujingwen-1090",
+                "date": "1090-01-01",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              },
+              {
+                "atMs": 12420,
+                "eventId": "sushi-bashengganzhou-1091",
+                "date": "1091-01-01",
+                "zoom": 6.2,
+                "lng": 116.937,
+                "lat": 29.436
+              },
+              {
+                "atMs": 19875,
+                "eventId": "sushi-yingzhou-1091",
+                "date": "1091-08-01",
+                "zoom": 6.2,
+                "lng": 112.587,
+                "lat": 32.079
+              },
+              {
+                "atMs": 23819,
+                "eventId": "sushi-yangzhou-1092",
+                "date": "1092-02-01",
+                "zoom": 6.2,
+                "lng": 116.197,
+                "lat": 31.574
+              },
+              {
+                "atMs": 31273,
+                "eventId": "sushi-chuzhi-dingzhou-1093",
+                "date": "1093-09-01",
+                "zoom": 6.2,
+                "lng": 111.427,
+                "lat": 35.885
+              },
+              {
+                "atMs": 36144,
+                "eventId": "sushi-huizhou-1094",
+                "date": "1094-10-01",
+                "zoom": 6.2,
+                "lng": 111.187,
+                "lat": 22.222
+              },
+              {
+                "atMs": 40769,
+                "eventId": "sushi-huizhoujueju-1096",
+                "date": "1096-04-01",
+                "zoom": 6.2,
+                "lng": 111.187,
+                "lat": 22.222
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "c12s4",
+          "eventIds": [
+            "sushi-danzhou-1097",
+            "sushi-duhai-1100",
+            "sushi-beigui-jinling-1101",
+            "sushi-zibi-1101",
+            "sushi-changzhou-arrival-1101",
+            "sushi-death-1101"
+          ],
+          "atlasTime": "1097-07-01",
+          "audio": "audio/c12s4-yunjian.m4a",
+          "text": {
+            "zh": "公元一零九七年，苏轼再贬儋州，居三年，讲学授徒。公元一一零零年，他北归渡琼州海峡，作《六月二十日夜渡海》，写下九死南荒吾不恨。公元一一零一年春，他北归过金陵、真州。六月，他在镇江金山寺作《自题金山画像》，问汝平生功业，黄州惠州儋州。七月，他北归抵常州，寓居孙氏宅，七月二十八日病逝，年六十六。"
+          },
+          "camera": {
+            "mode": "event",
+            "cues": [
+              {
+                "atMs": 100,
+                "eventId": "sushi-danzhou-1097",
+                "date": "1097-07-01",
+                "zoom": 6.2,
+                "lng": 106.357,
+                "lat": 18.61
+              },
+              {
+                "atMs": 6302,
+                "eventId": "sushi-duhai-1100",
+                "date": "1100-07-01",
+                "zoom": 6.2,
+                "lng": 106.357,
+                "lat": 18.61
+              },
+              {
+                "atMs": 14794,
+                "eventId": "sushi-beigui-jinling-1101",
+                "date": "1101-04-01",
+                "zoom": 6.2,
+                "lng": 115.577,
+                "lat": 31.241
+              },
+              {
+                "atMs": 19407,
+                "eventId": "sushi-zibi-1101",
+                "date": "1101-06-01",
+                "zoom": 5.39,
+                "lng": 108.864,
+                "lat": 24.336
+              },
+              {
+                "atMs": 27532,
+                "eventId": "sushi-changzhou-arrival-1101",
+                "date": "1101-07-01",
+                "zoom": 6.2,
+                "lng": 116.747,
+                "lat": 30.989
+              }
+            ]
+          },
+          "pauseAfterMs": 700
+        }
+      ]
+    }
+  ]
+}
