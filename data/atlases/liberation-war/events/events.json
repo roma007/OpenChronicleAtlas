@@ -2086,6 +2086,57 @@
     "endDate": "1946-09-08"
   },
   {
+    "id": "dingtao-staging-1946-09-03",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "晋冀鲁豫野战军集结菏泽、定陶地区",
+      "en": "Jin–Ji–Lu–Yu Field Army concentrates at Heze and Dingtao"
+    },
+    "date": "1946-09-03",
+    "location": {
+      "lng": 115.48,
+      "lat": 35.24,
+      "place": {
+        "zh": "山东菏泽",
+        "en": "Heze, Shandong"
+      }
+    },
+    "entityIds": [
+      "second-field-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "晋冀鲁豫野战军主力自菏泽地区向定陶方向开进，诱歼国民党军整编第三师。",
+      "en": "The Jin–Ji–Lu–Yu Field Army advanced from the Heze area towards Dingtao to destroy the Nationalist Reorganized 3rd Division."
+    },
+    "description": {
+      "zh": "1946 年 9 月 3 日，晋冀鲁豫野战军主力在菏泽、定陶地区隐蔽待机，以一部诱敌深入，主力向定陶方向开进，至 8 日全歼国民党军整编第三师。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "各战役开进与作战经过"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "解放战争各战役"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "kmt-capture-zhangjiakou-1946-10-11",
     "atlasId": "liberation-war",
     "name": {
@@ -2237,6 +2288,57 @@
     "extensions": {
       "datePrecision": "day",
       "routeEvent": false
+    }
+  },
+  {
+    "id": "laiwu-approach-1947-02-10",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "华东野战军主力自临沂北上",
+      "en": "Main force of the East China Field Army moves north from Linyi"
+    },
+    "date": "1947-02-10",
+    "location": {
+      "lng": 118.36,
+      "lat": 35.1,
+      "place": {
+        "zh": "山东临沂",
+        "en": "Linyi, Shandong"
+      }
+    },
+    "entityIds": [
+      "third-field-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "华东野战军主力自临沂地区隐蔽北上，向新泰、莱芜方向集结。",
+      "en": "The main force of the East China Field Army moved north from Linyi towards Xintai and Laiwu."
+    },
+    "description": {
+      "zh": "1947 年 2 月中旬，华东野战军以一部在南线佯动，主力自临沂地区隐蔽北上，经新泰向莱芜地区集结，2 月 20 日至 23 日包围并全歼国民党军李仙洲集团。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "各战役开进与作战经过"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "解放战争各战役"
+      },
+      {
+        "title": "中国军网「军史上的今天」",
+        "author": "解放军报·中国军网",
+        "note": "战役日期与经过核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
     }
   },
   {
@@ -2710,6 +2812,57 @@
       "routeEvent": true
     },
     "endDate": "1947-05-04"
+  },
+  {
+    "id": "menglianggu-approach-1947-05-12",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "华东野战军自坦埠、界湖地区向孟良崮开进",
+      "en": "East China Field Army advances towards Menglianggu from Tanbu and Jiehu"
+    },
+    "date": "1947-05-12",
+    "location": {
+      "lng": 118.13,
+      "lat": 35.82,
+      "place": {
+        "zh": "山东蒙阴坦埠",
+        "en": "Tanbu, Mengyin, Shandong"
+      }
+    },
+    "entityIds": [
+      "third-field-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "华东野战军主力自坦埠、界湖地区向孟良崮方向开进，包围国民党军整编第七十四师。",
+      "en": "The East China Field Army advanced from Tanbu and Jiehu towards Menglianggu and encircled the Nationalist Reorganized 74th Division."
+    },
+    "description": {
+      "zh": "1947 年 5 月 12 日至 13 日，华东野战军主力自坦埠、界湖地区向孟良崮方向开进，以第 6 纵队自费县方向急进夺取垛庄，切断整编第七十四师退路，将其包围于孟良崮地区。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "各战役开进与作战经过"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "解放战争各战役"
+      },
+      {
+        "title": "中国军网「军史上的今天」",
+        "author": "解放军报·中国军网",
+        "note": "战役日期与经过核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
   },
   {
     "id": "menglianggu-1947-05-13",
@@ -3232,6 +3385,57 @@
     }
   },
   {
+    "id": "shatuji-approach-1947-09-05",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "华东野战军西线兵团自郓城向沙土集开进",
+      "en": "East China Field Army western group advances from Yuncheng to Shatuji"
+    },
+    "date": "1947-09-05",
+    "location": {
+      "lng": 115.94,
+      "lat": 35.6,
+      "place": {
+        "zh": "山东郓城",
+        "en": "Yuncheng, Shandong"
+      }
+    },
+    "entityIds": [
+      "third-field-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "华东野战军西线兵团自郓城地区向沙土集方向开进，9 月 7 日至 9 日围歼国民党军整编第五十七师。",
+      "en": "The East China Field Army’s western group advanced from Yuncheng towards Shatuji and destroyed the Nationalist Reorganized 57th Division on 7–9 September."
+    },
+    "description": {
+      "zh": "1947 年 9 月初，华东野战军西线兵团在郓城、梁山地区集结后向沙土集方向开进，9 月 7 日至 9 日围歼国民党军整编第五十七师。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "各战役开进与作战经过"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "解放战争各战役"
+      },
+      {
+        "title": "中国军网「军史上的今天」",
+        "author": "解放军报·中国军网",
+        "note": "战役日期与经过核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "shatuji-campaign-1947-09-07",
     "atlasId": "liberation-war",
     "name": {
@@ -3249,7 +3453,8 @@
       }
     },
     "entityIds": [
-      "third-field-army"
+      "third-field-army",
+      "kmt-forces"
     ],
     "category": "战役",
     "summary": {
@@ -3701,6 +3906,57 @@
     "endDate": "1948-03-03"
   },
   {
+    "id": "linfen-approach-1948-03-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "晋冀鲁豫军区部队自翼城向临汾开进",
+      "en": "Jin–Ji–Lu–Yu Military Region troops advance from Yicheng to Linfen"
+    },
+    "date": "1948-03-01",
+    "location": {
+      "lng": 111.72,
+      "lat": 35.74,
+      "place": {
+        "zh": "山西翼城",
+        "en": "Yicheng, Shanxi"
+      }
+    },
+    "entityIds": [
+      "jinjiluyu-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "晋冀鲁豫军区部队在翼城地区集结，3 月 7 日向临汾发起攻坚。",
+      "en": "Jin–Ji–Lu–Yu Military Region troops concentrated at Yicheng and launched the assault on Linfen on 7 March."
+    },
+    "description": {
+      "zh": "1948 年 3 月初，晋冀鲁豫军区部队在翼城地区集结，3 月 7 日向临汾发起攻坚作战，经七十余天激战于 5 月 17 日攻克临汾。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "各战役开进与作战经过"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "解放战争各战役"
+      },
+      {
+        "title": "中国军网「军史上的今天」",
+        "author": "解放军报·中国军网",
+        "note": "战役日期与经过核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "linfen-campaign-1948-03-07",
     "atlasId": "liberation-war",
     "name": {
@@ -3717,7 +3973,8 @@
       }
     },
     "entityIds": [
-      "jinjiluyu-army"
+      "jinjiluyu-army",
+      "kmt-forces"
     ],
     "category": "战役",
     "summary": {
@@ -4321,6 +4578,57 @@
       "routeEvent": true
     },
     "endDate": "1948-11-02"
+  },
+  {
+    "id": "jinan-approach-1948-09-15",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "华东野战军攻城集团自泰安向济南开进",
+      "en": "East China Field Army assault group advances from Tai’an to Jinan"
+    },
+    "date": "1948-09-15",
+    "location": {
+      "lng": 117.09,
+      "lat": 36.2,
+      "place": {
+        "zh": "山东泰安",
+        "en": "Tai’an, Shandong"
+      }
+    },
+    "entityIds": [
+      "third-field-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "华东野战军攻城集团自泰安、莱芜地区向济南开进，9 月 16 日发起济南战役。",
+      "en": "The East China Field Army assault group advanced from Tai’an and Laiwu towards Jinan and launched the Jinan campaign on 16 September."
+    },
+    "description": {
+      "zh": "1948 年 9 月 15 日，华东野战军攻城集团自泰安、莱芜地区向济南开进，9 月 16 日对济南发起进攻；打援集团在济宁、兖州地区准备阻击徐州方向援军。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "各战役开进与作战经过"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "解放战争各战役"
+      },
+      {
+        "title": "中国军网「军史上的今天」",
+        "author": "解放军报·中国军网",
+        "note": "战役日期与经过核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
   },
   {
     "id": "jinan-campaign-1948-09-16",
@@ -4934,6 +5242,57 @@
         "title": "中国军网「军史上的今天」",
         "author": "解放军报·中国军网",
         "note": "战史日期与经过核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "zhangjiakou-approach-1948-11-25",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "华北军区第三兵团自涞源向张家口外围开进",
+      "en": "North China Military Region 3rd Corps advances from Laiyuan towards Zhangjiakou"
+    },
+    "date": "1948-11-25",
+    "location": {
+      "lng": 114.69,
+      "lat": 39.36,
+      "place": {
+        "zh": "河北涞源",
+        "en": "Laiyuan, Hebei"
+      }
+    },
+    "entityIds": [
+      "north-china-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "华北军区第三兵团自涞源、易县地区向张家口外围开进，11 月 29 日发起张家口外围战役。",
+      "en": "The North China Military Region 3rd Corps advanced from Laiyuan and Yixian towards Zhangjiakou and launched the encirclement on 29 November."
+    },
+    "description": {
+      "zh": "1948 年 11 月下旬，华北军区第三兵团自涞源、易县地区向张家口外围开进，11 月 29 日向张家口外围国民党军发起进攻；第二兵团同时向新保安方向机动，切断张家口与北平联系。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "各战役开进与作战经过"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "解放战争各战役"
+      },
+      {
+        "title": "中国军网「军史上的今天」",
+        "author": "解放军报·中国军网",
+        "note": "战役日期与经过核对"
       }
     ],
     "importance": 2,

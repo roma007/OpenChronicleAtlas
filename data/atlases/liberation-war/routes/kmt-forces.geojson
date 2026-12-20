@@ -7,16 +7,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            113.12,
-            36.2
+            112.7,
+            36.77
+          ],
+          [
+            113.05,
+            36.53
           ],
           [
             112.89,
             36.31
           ],
           [
-            112.88,
-            36.12
+            112.95,
+            36.28
           ],
           [
             113.12,
@@ -31,12 +35,12 @@
         "order": 9,
         "segmentType": "defense",
         "name": {
-          "zh": "长治防线",
-          "en": "Changzhi defence line"
+          "zh": "沁县—襄垣—屯留—长治（阎锡山部援军与守军）",
+          "en": "Qinxian–Xiangyuan–Tunliu–Changzhi (Yan Xishan relief and garrison)"
         },
         "description": {
-          "zh": "国民党军阎锡山部长治外围防御态势。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
+          "zh": "国民党军阎锡山部长治守军与自沁县方向南下的援军，被歼于老爷山、磨盘垴及长治突围途中。路线为示意简化。",
+          "en": "Yan Xishan’s Changzhi garrison and relief column from Qinxian, destroyed at Laoyeshan and during the breakout. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
@@ -647,6 +651,40 @@
         "type": "LineString",
         "coordinates": [
           [
+            115.48,
+            35.24
+          ],
+          [
+            115.56,
+            35.23
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-09-05",
+        "endDate": "1947-09-09",
+        "order": 32,
+        "segmentType": "defense",
+        "name": {
+          "zh": "菏泽—沙土集防御",
+          "en": "Heze–Shatuji defence"
+        },
+        "description": {
+          "zh": "国民党军整编第五十七师在菏泽—沙土集地区的防御。路线为示意简化。",
+          "en": "Nationalist Reorganized 57th Division defence between Heze and Shatuji. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             109.43,
             35.76
           ],
@@ -677,6 +715,44 @@
         "description": {
           "zh": "国民党军整编第二十九军由洛川方向东援宜川。 路线为示意简化。",
           "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.51,
+            36.08
+          ],
+          [
+            111.44,
+            35.88
+          ],
+          [
+            111.51,
+            36.08
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-03-07",
+        "endDate": "1948-05-17",
+        "order": 33,
+        "segmentType": "defense",
+        "name": {
+          "zh": "临汾防御",
+          "en": "Linfen defence"
+        },
+        "description": {
+          "zh": "国民党军临汾守军防御态势。路线为示意简化。",
+          "en": "Nationalist Linfen garrison defence. Schematic route."
         },
         "extensions": {
           "precision": "schematic"

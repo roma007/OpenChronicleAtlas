@@ -1,3 +1,16 @@
+## 2026-12-20 · 其他战役行军路线审视与补全（137 事件 / 92 路线）
+
+### Changed / Fixed
+- 按四平思路审视其他战役「开战前双方不在战场、需先开进/集结」：新增 7 条集结/开进事件（定陶菏泽、莱芜临沂、孟良崮坦埠、沙土集郓城、济南泰安、临汾翼城、张家口涞源），事件 130→**137**。
+- 修改 10 个战役的解放军开进路线（上党、邯郸、定陶、莱芜、孟良崮、沙土集、济南、临汾、太原、张家口），上党/临汾补国民党军援军/防御线；新增国民党军 #32 菏泽—沙土集、#33 临汾防御，路线 90→**92**；`linfen-campaign`、`shatuji-campaign` 补 `kmt-forces`。
+- 新增事件以 `bind` 绑入既有旁白段，不改文本、不重录音频与时间轴；故事仍 12 章 43 段 / 192 句 / 8273 字 / 1918.7 秒，5 段试听不变。
+- 文档：`docs/research/2026-12-20-解放战争其他战役行军路线审视与补全.md`、`docs/conversations/2026-12-20-其他战役行军路线补全.md`；更新 `ATTRIBUTION.md` 与前序笔记口径。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3032 事件 / 1779 路线段；14 故事 / 738 段；liberation-war 137 事件 / 92 路线段 / 16 实体）。
+- `check:story --atlas liberation-war --strict` J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`：`dataVersion` `2026-12-20-47363363fa4c`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
+
 ## 2026-12-20 · 四平战役部队行军路线补正（4 事件 / 路线 90 / 重录 2 段）
 
 ### Fixed
