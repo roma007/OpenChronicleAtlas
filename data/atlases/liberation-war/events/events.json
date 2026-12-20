@@ -1845,11 +1845,11 @@
     ],
     "category": "会议",
     "summary": {
-      "zh": "东北局扩大会议通过陈云起草的决议，决定把工作重心放在农村，发动群众建立巩固的东北根据地。",
-      "en": "The enlarged Northeast Bureau meeting adopted a resolution drafted by Chen Yun to put the work focus in the countryside and build consolidated base areas."
+      "zh": "中共中央东北局在哈尔滨召开扩大会议，决议稿上报中共中央，毛泽东亲自修改定稿为《东北的形势和任务》，即七七决议。",
+      "en": "The Northeast Bureau met in Harbin; its draft was sent to the CCP Central Committee and personally revised by Mao Zedong into the July 7 Resolution."
     },
     "description": {
-      "zh": "1946 年 7 月 7 日，中共中央东北局在哈尔滨召开扩大会议，通过陈云起草的《东北的形势和任务》决议，即七七决议。决议总结四平撤退后的形势，提出把工作重心放在农村，发动农民群众、实行土地改革、建立巩固的东北根据地，为东北解放战争转入长期斗争奠定基础。"
+      "zh": "1946 年 7 月，中共中央东北局在哈尔滨召开扩大会议，就东北的形势及下一步工作形成决议稿并上报党中央。毛泽东接到报告后亲自执笔修改，形成《东北的形势和任务》，于 7 月 7 日通过，通称七七决议。决议澄清了在和战问题上的混乱思想，确立发动群众、建立巩固根据地的工作方针和实行运动战的作战方针，成为夺取东北解放战争胜利的纲领性文件。"
     },
     "sources": [
       {
@@ -1868,6 +1868,12 @@
         "title": "中国共产党新闻网「党史上的今天」",
         "author": "人民网·中国共产党新闻网",
         "note": "日期与事件要点核对"
+      },
+      {
+        "title": "《毛泽东年谱（1893—1949）》下卷",
+        "author": "中共中央文献研究室",
+        "year": 2013,
+        "note": "修改东北局七七决议稿"
       }
     ],
     "importance": 2,
@@ -1930,6 +1936,57 @@
     "endDate": "1946-08-31"
   },
   {
+    "id": "northeast-cadres-countryside-1946-07-15",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "东北局抽调一万二千名干部组成下乡工作团",
+      "en": "Northeast Bureau sends 12,000 cadres to the countryside"
+    },
+    "date": "1946-07-15",
+    "location": {
+      "lng": 126.63,
+      "lat": 45.75,
+      "place": {
+        "zh": "黑龙江哈尔滨",
+        "en": "Harbin, Heilongjiang"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "群众运动",
+    "summary": {
+      "zh": "七七决议后，一万二千名党员干部走出城市，换上农民衣服，组成下乡工作团，深入农村开展土地改革。",
+      "en": "After the July 7 Resolution, 12,000 Party cadres left the cities in peasant clothes as rural work teams to carry out land reform."
+    },
+    "description": {
+      "zh": "七七决议后，中共中央东北局抽调一万二千名党员干部走出城市，换上农民衣服，组成下乡工作团，深入东北农村发动群众、清匪反霸、分配土地、建立基层政权。工作团把土地改革与支前动员结合起来，掀起轰轰烈烈的土地改革运动，为建立巩固的东北根据地奠定了基础。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北根据地建设与土地改革"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "七七决议后干部下乡与土改"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "东北解放区土地改革"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "zhongyuan-enter-shaanxi-1946-07-29",
     "atlasId": "liberation-war",
     "name": {
@@ -1979,6 +2036,58 @@
     "extensions": {
       "datePrecision": "day",
       "routeEvent": true
+    }
+  },
+  {
+    "id": "fuyu-land-reform-1946-08-15",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "吉林扶余县土地改革",
+      "en": "Land reform in Fuyu County, Jilin"
+    },
+    "date": "1946-08-15",
+    "location": {
+      "lng": 126.04,
+      "lat": 44.98,
+      "place": {
+        "zh": "吉林扶余",
+        "en": "Fuyu, Jilin"
+      }
+    },
+    "entityIds": [
+      "ccp-central",
+      "liberated-peasants"
+    ],
+    "category": "群众运动",
+    "summary": {
+      "zh": "吉林扶余县翻身农民在土改工作团发动下分配土地、建立农会，掀起参军支前热潮。",
+      "en": "Peasants in Fuyu County, Jilin, divided land and formed peasant associations under the land-reform work teams, boosting recruitment and front support."
+    },
+    "description": {
+      "zh": "1946 年夏，东北解放区土地改革运动展开后，吉林扶余县等地的下乡工作团深入村屯，发动农民清算地主、分配土地，建立农会与基层政权。翻身农民踊跃参军支前，土地改革与根据地建设相互推动，成为东北解放战争胜利的重要基础。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北解放区土地改革"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "吉林扶余县土地改革"
+      },
+      {
+        "title": "《扶余县志》",
+        "author": "扶余县地方志编纂委员会",
+        "note": "解放战争时期扶余县土地改革与参军支前"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
     }
   },
   {

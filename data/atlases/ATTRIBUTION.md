@@ -315,10 +315,10 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
-解放战争专题讲解音频（12 章 / 43 段 / 192 句 / 8273 字 / 约 32.0 分钟；2026-12-19 初版，2026-12-20 增补土地改革章与四平战役决策章）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+解放战争专题讲解音频（12 章 / 43 段 / 194 句 / 8427 字 / 约 32.5 分钟；2026-12-19 初版，2026-12-20 增补土地改革章、四平战役决策章与七七决议补全）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
 
 - 文本：由 `scripts/story-src/liberation-war-ch0.mjs` 至 `liberation-war-ch11.mjs` 生成，对照
-  `data/atlases/liberation-war/events/events.json` 全部 137 条事件（每条 3—4 条独立来源，含 2026-12-20 补入的 6 条土地改革事件、11 条四平战役决策/集结事件与 7 条其他战役开进事件），
+  `data/atlases/liberation-war/events/events.json` 全部 139 条事件（每条 3—4 条独立来源，含 2026-12-20 补入的 6 条土地改革事件、11 条四平战役决策/集结事件、7 条其他战役开进事件与 2 条七七决议/东北土改事件），
   经 `scripts/build-liberation-war-story.mjs` 写入 `data/atlases/liberation-war/stories/liberation-war.json`；
 - 音频：`data/atlases/liberation-war/audio/<段id>-yunjian.m4a`（与长征专题同规格：
   `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；

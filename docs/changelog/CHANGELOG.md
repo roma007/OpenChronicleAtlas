@@ -1,3 +1,16 @@
+## 2026-12-20 · 七七决议与东北土地改革补全（2 事件 / 重录 c11s1）
+
+### Added / Fixed
+- 修订 `ccp-july-7-resolution-1946-07-07`：东北局 1946 年 7 月哈尔滨扩大会议形成决议稿上报党中央，毛泽东亲自执笔修改定稿为《东北的形势和任务》，7 月 7 日通过；澄清和战问题混乱思想，确立发动群众、建立巩固根据地工作方针与运动战作战方针；补《毛泽东年谱》来源。
+- 新增事件 137→**139**：`northeast-cadres-countryside-1946-07-15`（一万二千名干部走出城市、换上农民衣服、组成下乡工作团）、`fuyu-land-reform-1946-08-15`（吉林扶余县土地改革、参军支前），均月精度、`routeEvent:false`、3 条来源；`fuyu` 挂 `liberated-peasants`。
+- 重录 `c11s1`（原第 6 句改为 3 句：东北局会议/毛泽东修改、决议意义、干部下乡与扶余土改），重建 timing/cues 与配乐 `lw-11.m4a`（189.1s）；故事 **12 章 43 段 / 194 句 / 8427 字 / 1952.4 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-20-七七决议与东北土改补全.md`、`docs/conversations/2026-12-20-七七决议与东北土改补全.md`；更新 `ATTRIBUTION.md` 与前序笔记口径。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3034 事件 / 1779 路线段；14 故事 / 738 段；liberation-war 139 事件 / 92 路线段 / 16 实体）。
+- `check:story --atlas liberation-war --strict` J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`：`dataVersion` `2026-12-20-96b03d68b1ba`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
+
 ## 2026-12-20 · 其他战役行军路线审视与补全（137 事件 / 92 路线）
 
 ### Changed / Fixed
