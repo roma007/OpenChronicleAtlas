@@ -11,7 +11,7 @@ export const ch6 = {
     {
       id: 'c6s1',
       lines: [
-        { t: '一九四八年十一月二十九日，华北军区第三兵团向张家口外围国民党军发起进攻，平津战役由此开始。', event: 'zhangjiakou-encirclement-1948-11-29', bind: ['zhangjiakou-approach-1948-11-25'] },
+        { t: '一九四八年十一月二十九日，华北军区第三兵团向张家口外围国民党军发起进攻，平津战役由此开始。', event: 'zhangjiakou-encirclement-1948-11-29' },
         { t: '华北军区部队采取围而不打、隔而不围的做法，把国民党军分割包围在张家口、新保安、北平、天津等孤立据点。', event: 'zhangjiakou-encirclement-1948-11-29', bind: ['pingjin-campaign-1948-11-29', 'tianjin-liberation-1949-01-15'] },
         { t: '十二月二十二日，华北军区第二兵团攻克新保安，全歼国民党军第三十五军，切断北平守军西逃通道。', event: 'xinbaoan-battle-1948-12-22' },
         { t: '十二月二十四日，华北军区部队解放张家口，歼灭国民党军五万余人，察哈尔全境解放。', event: 'zhangjiakou-liberation-1948-12-24' },

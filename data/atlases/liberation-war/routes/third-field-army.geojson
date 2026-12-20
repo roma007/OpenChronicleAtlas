@@ -53,14 +53,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            118.36,
-            35.1
-          ],
-          [
-            117.77,
-            35.91
-          ],
-          [
             117.68,
             36.21
           ],
@@ -80,17 +72,17 @@
       },
       "properties": {
         "entityId": "third-field-army",
-        "startDate": "1947-02-10",
+        "startDate": "1947-02-20",
         "endDate": "1947-02-23",
         "order": 2,
         "segmentType": "advance",
         "name": {
-          "zh": "临沂—新泰—莱芜（莱芜战役）",
-          "en": "Linyi–Xintai–Laiwu (Laiwu campaign)"
+          "zh": "莱芜战役",
+          "en": "Laiwu campaign"
         },
         "description": {
-          "zh": "华东野战军主力自临沂地区隐蔽北上，经新泰向莱芜地区集结，围歼国民党军李仙洲集团。路线为示意简化。",
-          "en": "The East China Field Army moved north from Linyi via Xintai to Laiwu and destroyed Li Xianzhou’s group. Schematic route."
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -103,12 +95,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            118.13,
-            35.82
-          ],
-          [
             118.08,
             35.72
+          ],
+          [
+            118.13,
+            35.82
           ],
           [
             118.05,
@@ -122,17 +114,17 @@
       },
       "properties": {
         "entityId": "third-field-army",
-        "startDate": "1947-05-12",
+        "startDate": "1947-05-13",
         "endDate": "1947-05-16",
         "order": 3,
         "segmentType": "advance",
         "name": {
-          "zh": "坦埠—孟良崮—垛庄—孟良崮（孟良崮战役）",
-          "en": "Tanbu–Menglianggu–Duozhuang–Menglianggu (Menglianggu campaign)"
+          "zh": "孟良崮战役",
+          "en": "Menglianggu campaign"
         },
         "description": {
-          "zh": "华东野战军主力自坦埠、界湖地区向孟良崮开进，第 6 纵队急进垛庄断敌退路。路线为示意简化。",
-          "en": "The East China Field Army advanced from Tanbu towards Menglianggu while the 6th Corps seized Duozhuang. Schematic route."
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -145,8 +137,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            115.94,
-            35.6
+            115.56,
+            35.23
+          ],
+          [
+            115.48,
+            35.24
           ],
           [
             115.56,
@@ -156,17 +152,17 @@
       },
       "properties": {
         "entityId": "third-field-army",
-        "startDate": "1947-09-05",
+        "startDate": "1947-09-07",
         "endDate": "1947-09-09",
         "order": 13,
         "segmentType": "advance",
         "name": {
-          "zh": "郓城—沙土集（沙土集战役）",
-          "en": "Yuncheng–Shatuji (Shatuji campaign)"
+          "zh": "沙土集战役",
+          "en": "Shatuji campaign"
         },
         "description": {
-          "zh": "华东野战军西线兵团自郓城地区向沙土集开进，围歼国民党军整编第五十七师。路线为示意简化。",
-          "en": "The East China Field Army western group advanced from Yuncheng to Shatuji and destroyed the Reorganized 57th Division. Schematic route."
+          "zh": "华东野战军西线兵团在沙土集地区歼敌并准备挺进豫皖苏。路线为示意简化。",
+          "en": "The East China Field Army’s western group fought at Shatuji and prepared to advance into the Yu–Wan–Su border area. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
@@ -217,10 +213,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            117.09,
-            36.2
-          ],
-          [
             117.0,
             36.67
           ],
@@ -236,17 +228,17 @@
       },
       "properties": {
         "entityId": "third-field-army",
-        "startDate": "1948-09-15",
+        "startDate": "1948-09-16",
         "endDate": "1948-09-24",
         "order": 5,
         "segmentType": "advance",
         "name": {
-          "zh": "泰安—济南（济南战役）",
-          "en": "Tai’an–Jinan (Jinan campaign)"
+          "zh": "济南战役",
+          "en": "Jinan campaign"
         },
         "description": {
-          "zh": "华东野战军攻城集团自泰安、莱芜地区向济南开进并发起攻坚。路线为示意简化。",
-          "en": "The East China Field Army assault group advanced from Tai’an and Laiwu towards Jinan. Schematic route."
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
         },
         "extensions": {
           "precision": "schematic"

@@ -7,178 +7,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            112.7,
-            36.77
-          ],
-          [
-            113.05,
-            36.53
-          ],
-          [
-            112.89,
-            36.31
-          ],
-          [
-            112.95,
-            36.28
-          ],
-          [
-            113.12,
-            36.2
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1945-09-10",
-        "endDate": "1945-10-12",
-        "order": 9,
-        "segmentType": "defense",
-        "name": {
-          "zh": "沁县—襄垣—屯留—长治（阎锡山部援军与守军）",
-          "en": "Qinxian–Xiangyuan–Tunliu–Changzhi (Yan Xishan relief and garrison)"
-        },
-        "description": {
-          "zh": "国民党军阎锡山部长治守军与自沁县方向南下的援军，被歼于老爷山、磨盘垴及长治突围途中。路线为示意简化。",
-          "en": "Yan Xishan’s Changzhi garrison and relief column from Qinxian, destroyed at Laoyeshan and during the breakout. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            113.93,
-            35.3
-          ],
-          [
-            114.35,
-            36.1
-          ],
-          [
-            114.37,
-            36.37
-          ],
-          [
-            114.49,
-            36.61
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1945-10-10",
-        "endDate": "1945-11-02",
-        "order": 10,
-        "segmentType": "advance",
-        "name": {
-          "zh": "平汉线北进",
-          "en": "Advance along the Pinghan railway"
-        },
-        "description": {
-          "zh": "国民党军第十一战区等部沿平汉铁路北进。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            123.43,
-            41.8
-          ],
-          [
-            123.84,
-            42.29
-          ],
-          [
-            124.04,
-            42.55
-          ],
-          [
-            124.11,
-            42.78
-          ],
-          [
-            124.35,
-            43.17
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1946-03-13",
-        "endDate": "1946-04-18",
-        "order": 11,
-        "segmentType": "advance",
-        "name": {
-          "zh": "沈阳—铁岭—开原—昌图—四平（进攻四平）",
-          "en": "Shenyang–Tieling–Kaiyuan–Changtu–Siping (advance on Siping)"
-        },
-        "description": {
-          "zh": "国民党军自 3 月 13 日进占沈阳后，沿中长铁路经铁岭、开原、昌图向四平推进，4 月 18 日向四平发起进攻。路线为示意简化。",
-          "en": "After entering Shenyang on 13 March, Nationalist forces advanced along the Chinese Eastern Railway via Tieling, Kaiyuan and Changtu to attack Siping on 18 April. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            124.35,
-            43.17
-          ],
-          [
-            124.82,
-            43.5
-          ],
-          [
-            125.32,
-            43.82
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1946-05-19",
-        "endDate": "1946-05-23",
-        "order": 31,
-        "segmentType": "advance",
-        "name": {
-          "zh": "四平—长春",
-          "en": "Siping–Changchun"
-        },
-        "description": {
-          "zh": "国民党军自四平沿中长铁路北进，5 月 23 日占领长春。路线为示意简化。",
-          "en": "Nationalist forces advanced north from Siping along the Chinese Eastern Railway and occupied Changchun on 23 May. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             114.45,
             31.6
           ],
@@ -201,128 +29,6 @@
         "description": {
           "zh": "国民党军向宣化店地区围攻进攻。路线为示意简化。",
           "en": "Nationalist forces attacked towards Xuanhuadian. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            112.53,
-            32.99
-          ],
-          [
-            111.47,
-            33.3
-          ],
-          [
-            109.94,
-            33.87
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1946-06-26",
-        "endDate": "1946-07-29",
-        "order": 14,
-        "segmentType": "advance",
-        "name": {
-          "zh": "追击中原突围部队",
-          "en": "Pursuit of the Central Plains breakout"
-        },
-        "description": {
-          "zh": "国民党军追堵中原突围北路部队。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            119.92,
-            32.49
-          ],
-          [
-            120.05,
-            32.17
-          ],
-          [
-            120.57,
-            32.39
-          ],
-          [
-            120.47,
-            32.54
-          ],
-          [
-            119.44,
-            32.58
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1946-07-13",
-        "endDate": "1946-08-31",
-        "order": 12,
-        "segmentType": "advance",
-        "name": {
-          "zh": "苏中进攻",
-          "en": "Offensive in central Jiangsu"
-        },
-        "description": {
-          "zh": "国民党军在苏中泰兴、如皋、海安、邵伯一线进攻。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            115.48,
-            35.24
-          ],
-          [
-            115.57,
-            35.07
-          ],
-          [
-            115.54,
-            34.83
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1946-09-03",
-        "endDate": "1946-09-08",
-        "order": 13,
-        "segmentType": "advance",
-        "name": {
-          "zh": "定陶进攻",
-          "en": "Advance at Dingtao"
-        },
-        "description": {
-          "zh": "国民党军整编第三师等部由菏泽向定陶方向进攻。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
         },
         "extensions": {
           "precision": "schematic"
@@ -364,40 +70,6 @@
         },
         "description": {
           "zh": "路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            117.53,
-            36.72
-          ],
-          [
-            117.68,
-            36.21
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1947-02-20",
-        "endDate": "1947-02-23",
-        "order": 15,
-        "segmentType": "advance",
-        "name": {
-          "zh": "莱芜方向进攻",
-          "en": "Advance toward Laiwu"
-        },
-        "description": {
-          "zh": "国民党军李仙洲集团自明水、莱芜方向南进。 路线为示意简化。",
           "en": "Schematic line of Nationalist forces, for illustration only."
         },
         "extensions": {
@@ -495,314 +167,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            109.49,
-            36.6
-          ],
-          [
-            109.72,
-            36.62
-          ],
-          [
-            109.75,
-            37.12
-          ],
-          [
-            109.55,
-            36.81
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1947-03-20",
-        "endDate": "1947-05-04",
-        "order": 29,
-        "segmentType": "advance",
-        "name": {
-          "zh": "延安—青化砭—羊马河—蟠龙",
-          "en": "Yan’an–Qinghuabian–Yangmaju–Panlong"
-        },
-        "description": {
-          "zh": "国民党军胡宗南部在陕北寻歼西北野战兵团，沿青化砭、羊马河、蟠龙方向机动。路线为示意简化。",
-          "en": "Hu Zongnan’s Nationalist forces manoeuvred through Qinghuabian, Yangmaju and Panlong in northern Shaanxi. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            116.09,
-            35.4
-          ],
-          [
-            116.31,
-            35.07
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1947-07-20",
-        "endDate": "1947-07-28",
-        "order": 30,
-        "segmentType": "defense",
-        "name": {
-          "zh": "鲁西南防御",
-          "en": "Southwestern Shandong defence"
-        },
-        "description": {
-          "zh": "国民党军整编第六十六师等部在羊山集地区防御。路线为示意简化。",
-          "en": "Nationalist Reorganized 66th Division and other units defended the Yangshanji area. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            109.73,
-            38.28
-          ],
-          [
-            110.49,
-            38.02
-          ],
-          [
-            110.18,
-            37.76
-          ],
-          [
-            110.05,
-            37.82
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1947-08-18",
-        "endDate": "1947-08-20",
-        "order": 17,
-        "segmentType": "advance",
-        "name": {
-          "zh": "沙家店进犯",
-          "en": "Advance to Shajiadian"
-        },
-        "description": {
-          "zh": "国民党军整编第三十六师由榆林方向进至沙家店地区。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            114.02,
-            32.98
-          ],
-          [
-            114.36,
-            32.61
-          ],
-          [
-            114.39,
-            32.6
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1947-08-23",
-        "endDate": "1947-08-24",
-        "order": 16,
-        "segmentType": "defense",
-        "name": {
-          "zh": "汝河堵击",
-          "en": "Blocking line on the Ru River"
-        },
-        "description": {
-          "zh": "国民党军在汝河沿线堵击刘邓大军。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            115.48,
-            35.24
-          ],
-          [
-            115.56,
-            35.23
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1947-09-05",
-        "endDate": "1947-09-09",
-        "order": 32,
-        "segmentType": "defense",
-        "name": {
-          "zh": "菏泽—沙土集防御",
-          "en": "Heze–Shatuji defence"
-        },
-        "description": {
-          "zh": "国民党军整编第五十七师在菏泽—沙土集地区的防御。路线为示意简化。",
-          "en": "Nationalist Reorganized 57th Division defence between Heze and Shatuji. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            109.43,
-            35.76
-          ],
-          [
-            110.0,
-            35.58
-          ],
-          [
-            110.02,
-            35.95
-          ],
-          [
-            110.16,
-            36.05
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1948-02-24",
-        "endDate": "1948-03-01",
-        "order": 18,
-        "segmentType": "advance",
-        "name": {
-          "zh": "宜川增援",
-          "en": "Relief toward Yichuan"
-        },
-        "description": {
-          "zh": "国民党军整编第二十九军由洛川方向东援宜川。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            111.51,
-            36.08
-          ],
-          [
-            111.44,
-            35.88
-          ],
-          [
-            111.51,
-            36.08
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1948-03-07",
-        "endDate": "1948-05-17",
-        "order": 33,
-        "segmentType": "defense",
-        "name": {
-          "zh": "临汾防御",
-          "en": "Linfen defence"
-        },
-        "description": {
-          "zh": "国民党军临汾守军防御态势。路线为示意简化。",
-          "en": "Nationalist Linfen garrison defence. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            108.94,
-            34.34
-          ],
-          [
-            108.71,
-            34.33
-          ],
-          [
-            107.15,
-            34.36
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1948-04-16",
-        "endDate": "1948-05-12",
-        "order": 19,
-        "segmentType": "defense",
-        "name": {
-          "zh": "西府防线与反击",
-          "en": "Western Shaanxi defence and counterstroke"
-        },
-        "description": {
-          "zh": "国民党军在西兰公路沿线防御并随后反击宝鸡。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             125.32,
             43.82
           ],
@@ -832,162 +196,6 @@
         },
         "description": {
           "zh": "路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            117.0,
-            36.67
-          ],
-          [
-            116.75,
-            36.55
-          ],
-          [
-            117.0,
-            36.67
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1948-09-16",
-        "endDate": "1948-09-24",
-        "order": 20,
-        "segmentType": "defense",
-        "name": {
-          "zh": "济南防御",
-          "en": "Jinan defence"
-        },
-        "description": {
-          "zh": "国民党军王耀武部济南防御态势。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            112.55,
-            37.87
-          ],
-          [
-            112.75,
-            37.69
-          ],
-          [
-            112.55,
-            37.87
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1948-10-05",
-        "endDate": "1949-04-24",
-        "order": 24,
-        "segmentType": "defense",
-        "name": {
-          "zh": "太原防御",
-          "en": "Taiyuan defence"
-        },
-        "description": {
-          "zh": "国民党军太原守军防御态势。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.84,
-            40.71
-          ],
-          [
-            120.85,
-            40.85
-          ],
-          [
-            121.13,
-            41.1
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1948-10-10",
-        "endDate": "1948-10-15",
-        "order": 21,
-        "segmentType": "advance",
-        "name": {
-          "zh": "锦西—塔山—锦州增援",
-          "en": "Relief from Jinxi through Tashan to Jinzhou"
-        },
-        "description": {
-          "zh": "国民党军东进兵团自锦西、葫芦岛经塔山向锦州增援。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            123.43,
-            41.8
-          ],
-          [
-            122.83,
-            41.99
-          ],
-          [
-            122.12,
-            41.69
-          ],
-          [
-            122.15,
-            41.56
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1948-10-23",
-        "endDate": "1948-10-28",
-        "order": 22,
-        "segmentType": "advance",
-        "name": {
-          "zh": "廖耀湘兵团西进",
-          "en": "Liao Yaoxiang’s corps advances west"
-        },
-        "description": {
-          "zh": "国民党军廖耀湘兵团自沈阳西进黑山、大虎山地区。 路线为示意简化。",
           "en": "Schematic line of Nationalist forces, for illustration only."
         },
         "extensions": {
@@ -1081,44 +289,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            114.88,
-            40.81
-          ],
-          [
-            115.1,
-            40.61
-          ],
-          [
-            115.42,
-            40.42
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "kmt-forces",
-        "startDate": "1948-11-29",
-        "endDate": "1948-12-24",
-        "order": 23,
-        "segmentType": "defense",
-        "name": {
-          "zh": "张家口—新保安防御",
-          "en": "Zhangjiakou–Xinbaoan defence"
-        },
-        "description": {
-          "zh": "国民党军傅作义部张家口、新保安防线态势。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             116.22,
             29.74
           ],
@@ -1168,6 +338,638 @@
         },
         "description": {
           "zh": "国民党军长江防线示意，非精确防线。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.12,
+            36.2
+          ],
+          [
+            112.89,
+            36.31
+          ],
+          [
+            112.88,
+            36.12
+          ],
+          [
+            113.12,
+            36.2
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-09-10",
+        "endDate": "1945-10-12",
+        "order": 9,
+        "segmentType": "defense",
+        "name": {
+          "zh": "长治防线",
+          "en": "Changzhi defence line"
+        },
+        "description": {
+          "zh": "国民党军阎锡山部长治外围防御态势。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.93,
+            35.3
+          ],
+          [
+            114.35,
+            36.1
+          ],
+          [
+            114.37,
+            36.37
+          ],
+          [
+            114.49,
+            36.61
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-10-10",
+        "endDate": "1945-11-02",
+        "order": 10,
+        "segmentType": "advance",
+        "name": {
+          "zh": "平汉线北进",
+          "en": "Advance along the Pinghan railway"
+        },
+        "description": {
+          "zh": "国民党军第十一战区等部沿平汉铁路北进。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            123.43,
+            41.8
+          ],
+          [
+            123.84,
+            42.29
+          ],
+          [
+            124.35,
+            43.17
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1946-03-17",
+        "endDate": "1946-05-18",
+        "order": 11,
+        "segmentType": "advance",
+        "name": {
+          "zh": "四平进攻",
+          "en": "Advance on Siping"
+        },
+        "description": {
+          "zh": "国民党军自沈阳向四平方向进攻。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            119.92,
+            32.49
+          ],
+          [
+            120.05,
+            32.17
+          ],
+          [
+            120.57,
+            32.39
+          ],
+          [
+            120.47,
+            32.54
+          ],
+          [
+            119.44,
+            32.58
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1946-07-13",
+        "endDate": "1946-08-31",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "苏中进攻",
+          "en": "Offensive in central Jiangsu"
+        },
+        "description": {
+          "zh": "国民党军在苏中泰兴、如皋、海安、邵伯一线进攻。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.48,
+            35.24
+          ],
+          [
+            115.57,
+            35.07
+          ],
+          [
+            115.54,
+            34.83
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1946-09-03",
+        "endDate": "1946-09-08",
+        "order": 13,
+        "segmentType": "advance",
+        "name": {
+          "zh": "定陶进攻",
+          "en": "Advance at Dingtao"
+        },
+        "description": {
+          "zh": "国民党军整编第三师等部由菏泽向定陶方向进攻。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.53,
+            32.99
+          ],
+          [
+            111.47,
+            33.3
+          ],
+          [
+            109.94,
+            33.87
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1946-06-26",
+        "endDate": "1946-07-29",
+        "order": 14,
+        "segmentType": "advance",
+        "name": {
+          "zh": "追击中原突围部队",
+          "en": "Pursuit of the Central Plains breakout"
+        },
+        "description": {
+          "zh": "国民党军追堵中原突围北路部队。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.53,
+            36.72
+          ],
+          [
+            117.68,
+            36.21
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-02-20",
+        "endDate": "1947-02-23",
+        "order": 15,
+        "segmentType": "advance",
+        "name": {
+          "zh": "莱芜方向进攻",
+          "en": "Advance toward Laiwu"
+        },
+        "description": {
+          "zh": "国民党军李仙洲集团自明水、莱芜方向南进。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.02,
+            32.98
+          ],
+          [
+            114.36,
+            32.61
+          ],
+          [
+            114.39,
+            32.6
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-08-23",
+        "endDate": "1947-08-24",
+        "order": 16,
+        "segmentType": "defense",
+        "name": {
+          "zh": "汝河堵击",
+          "en": "Blocking line on the Ru River"
+        },
+        "description": {
+          "zh": "国民党军在汝河沿线堵击刘邓大军。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.73,
+            38.28
+          ],
+          [
+            110.49,
+            38.02
+          ],
+          [
+            110.18,
+            37.76
+          ],
+          [
+            110.05,
+            37.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-08-18",
+        "endDate": "1947-08-20",
+        "order": 17,
+        "segmentType": "advance",
+        "name": {
+          "zh": "沙家店进犯",
+          "en": "Advance to Shajiadian"
+        },
+        "description": {
+          "zh": "国民党军整编第三十六师由榆林方向进至沙家店地区。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.43,
+            35.76
+          ],
+          [
+            110.0,
+            35.58
+          ],
+          [
+            110.02,
+            35.95
+          ],
+          [
+            110.16,
+            36.05
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-02-24",
+        "endDate": "1948-03-01",
+        "order": 18,
+        "segmentType": "advance",
+        "name": {
+          "zh": "宜川增援",
+          "en": "Relief toward Yichuan"
+        },
+        "description": {
+          "zh": "国民党军整编第二十九军由洛川方向东援宜川。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.94,
+            34.34
+          ],
+          [
+            108.71,
+            34.33
+          ],
+          [
+            107.15,
+            34.36
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-04-16",
+        "endDate": "1948-05-12",
+        "order": 19,
+        "segmentType": "defense",
+        "name": {
+          "zh": "西府防线与反击",
+          "en": "Western Shaanxi defence and counterstroke"
+        },
+        "description": {
+          "zh": "国民党军在西兰公路沿线防御并随后反击宝鸡。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.0,
+            36.67
+          ],
+          [
+            116.75,
+            36.55
+          ],
+          [
+            117.0,
+            36.67
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-09-16",
+        "endDate": "1948-09-24",
+        "order": 20,
+        "segmentType": "defense",
+        "name": {
+          "zh": "济南防御",
+          "en": "Jinan defence"
+        },
+        "description": {
+          "zh": "国民党军王耀武部济南防御态势。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.84,
+            40.71
+          ],
+          [
+            120.85,
+            40.85
+          ],
+          [
+            121.13,
+            41.1
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-10-10",
+        "endDate": "1948-10-15",
+        "order": 21,
+        "segmentType": "advance",
+        "name": {
+          "zh": "锦西—塔山—锦州增援",
+          "en": "Relief from Jinxi through Tashan to Jinzhou"
+        },
+        "description": {
+          "zh": "国民党军东进兵团自锦西、葫芦岛经塔山向锦州增援。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            123.43,
+            41.8
+          ],
+          [
+            122.83,
+            41.99
+          ],
+          [
+            122.12,
+            41.69
+          ],
+          [
+            122.15,
+            41.56
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-10-23",
+        "endDate": "1948-10-28",
+        "order": 22,
+        "segmentType": "advance",
+        "name": {
+          "zh": "廖耀湘兵团西进",
+          "en": "Liao Yaoxiang’s corps advances west"
+        },
+        "description": {
+          "zh": "国民党军廖耀湘兵团自沈阳西进黑山、大虎山地区。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.88,
+            40.81
+          ],
+          [
+            115.1,
+            40.61
+          ],
+          [
+            115.42,
+            40.42
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-11-29",
+        "endDate": "1948-12-24",
+        "order": 23,
+        "segmentType": "defense",
+        "name": {
+          "zh": "张家口—新保安防御",
+          "en": "Zhangjiakou–Xinbaoan defence"
+        },
+        "description": {
+          "zh": "国民党军傅作义部张家口、新保安防线态势。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.55,
+            37.87
+          ],
+          [
+            112.75,
+            37.69
+          ],
+          [
+            112.55,
+            37.87
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-10-05",
+        "endDate": "1949-04-24",
+        "order": 24,
+        "segmentType": "defense",
+        "name": {
+          "zh": "太原防御",
+          "en": "Taiyuan defence"
+        },
+        "description": {
+          "zh": "国民党军太原守军防御态势。 路线为示意简化。",
           "en": "Schematic line of Nationalist forces, for illustration only."
         },
         "extensions": {
@@ -1261,6 +1063,48 @@
         "type": "LineString",
         "coordinates": [
           [
+            103.82,
+            36.06
+          ],
+          [
+            103.95,
+            36.33
+          ],
+          [
+            104.11,
+            35.84
+          ],
+          [
+            103.82,
+            36.06
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1949-08-25",
+        "endDate": "1949-08-26",
+        "order": 27,
+        "segmentType": "defense",
+        "name": {
+          "zh": "兰州防御",
+          "en": "Lanzhou defence"
+        },
+        "description": {
+          "zh": "国民党军马步芳部兰州防御态势。 路线为示意简化。",
+          "en": "Schematic line of Nationalist forces, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             118.32,
             27.03
           ],
@@ -1299,36 +1143,70 @@
         "type": "LineString",
         "coordinates": [
           [
-            103.82,
-            36.06
+            109.49,
+            36.6
           ],
           [
-            103.95,
-            36.33
+            109.72,
+            36.62
           ],
           [
-            104.11,
-            35.84
+            109.75,
+            37.12
           ],
           [
-            103.82,
-            36.06
+            109.55,
+            36.81
           ]
         ]
       },
       "properties": {
         "entityId": "kmt-forces",
-        "startDate": "1949-08-25",
-        "endDate": "1949-08-26",
-        "order": 27,
-        "segmentType": "defense",
+        "startDate": "1947-03-20",
+        "endDate": "1947-05-04",
+        "order": 29,
+        "segmentType": "advance",
         "name": {
-          "zh": "兰州防御",
-          "en": "Lanzhou defence"
+          "zh": "延安—青化砭—羊马河—蟠龙",
+          "en": "Yan’an–Qinghuabian–Yangmaju–Panlong"
         },
         "description": {
-          "zh": "国民党军马步芳部兰州防御态势。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
+          "zh": "国民党军胡宗南部在陕北寻歼西北野战兵团，沿青化砭、羊马河、蟠龙方向机动。路线为示意简化。",
+          "en": "Hu Zongnan’s Nationalist forces manoeuvred through Qinghuabian, Yangmaju and Panlong in northern Shaanxi. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.09,
+            35.4
+          ],
+          [
+            116.31,
+            35.07
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-07-20",
+        "endDate": "1947-07-28",
+        "order": 30,
+        "segmentType": "defense",
+        "name": {
+          "zh": "鲁西南防御",
+          "en": "Southwestern Shandong defence"
+        },
+        "description": {
+          "zh": "国民党军整编第六十六师等部在羊山集地区防御。路线为示意简化。",
+          "en": "Nationalist Reorganized 66th Division and other units defended the Yangshanji area. Schematic route."
         },
         "extensions": {
           "precision": "schematic"

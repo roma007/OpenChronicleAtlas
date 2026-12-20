@@ -729,59 +729,6 @@
     "endDate": "1945-11-02"
   },
   {
-    "id": "rent-reduction-production-1945-11-07",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "减租和生产是保卫解放区的两件大事",
-      "en": "Rent reduction and production are two major tasks in defending the liberated areas"
-    },
-    "date": "1945-11-07",
-    "location": {
-      "lng": 109.49,
-      "lat": 36.6,
-      "place": {
-        "zh": "陕西延安",
-        "en": "Yan’an, Shaanxi"
-      }
-    },
-    "entityIds": [
-      "ccp-central",
-      "liberated-peasants"
-    ],
-    "category": "政策",
-    "summary": {
-      "zh": "中共中央强调减租和生产是保卫解放区的两件大事，各解放区继续开展减租减息运动。",
-      "en": "The CCP Central Committee stressed rent reduction and production as two major tasks in defending the liberated areas."
-    },
-    "description": {
-      "zh": "1945 年 11 月 7 日，毛泽东为中共中央起草党内指示《减租和生产是保卫解放区的两件大事》，指出只有减租和生产两件大事办好了，才能克服困难、援助战争。各解放区继续开展减租减息，减轻农民负担，为随后土地政策的转变准备了条件。"
-    },
-    "sources": [
-      {
-        "title": "《毛泽东选集》第四卷",
-        "author": "毛泽东",
-        "year": 1991,
-        "note": "解放战争时期著作与党内指示"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "土地改革与解放区建设"
-      },
-      {
-        "title": "新华网「党史上的今天」专栏",
-        "author": "新华网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    }
-  },
-  {
     "id": "kunming-dec1-1945-12-01",
     "atlasId": "liberation-war",
     "name": {
@@ -885,58 +832,6 @@
       "routeEvent": false
     },
     "endDate": "1947-01-07"
-  },
-  {
-    "id": "ccp-northeast-base-policy-1945-12-28",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "中共中央发出《建立巩固的东北根据地》指示",
-      "en": "CCP Central Committee issues directive on building consolidated base areas in the Northeast"
-    },
-    "date": "1945-12-28",
-    "location": {
-      "lng": 109.49,
-      "lat": 36.6,
-      "place": {
-        "zh": "陕西延安",
-        "en": "Yan’an, Shaanxi"
-      }
-    },
-    "entityIds": [
-      "ccp-central"
-    ],
-    "category": "政策",
-    "summary": {
-      "zh": "毛泽东为中共中央起草指示，提出把东北工作重心放在距离国民党占领中心较远的城市和广大乡村。",
-      "en": "Mao Zedong drafted a Central Committee directive to place the Northeast work focus in cities and rural areas distant from Nationalist-held centres."
-    },
-    "description": {
-      "zh": "1945 年 12 月 28 日，毛泽东为中共中央起草《建立巩固的东北根据地》的党内指示，提出把工作重心放在距离国民党占领中心较远的城市和广大乡村，发动群众、建立巩固的根据地。这一方针后来被概括为「让开大路，占领两厢」。"
-    },
-    "sources": [
-      {
-        "title": "《毛泽东选集》第四卷",
-        "author": "毛泽东",
-        "year": 1991,
-        "note": "解放战争时期著作与党内指示"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    }
   },
   {
     "id": "ceasefire-order-1946-01-10",
@@ -1102,161 +997,6 @@
     }
   },
   {
-    "id": "kmt-cec-second-plenum-1946-03-01",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "国民党六届二中全会",
-      "en": "Second Plenary Session of the KMT Sixth Central Executive Committee"
-    },
-    "date": "1946-03-01",
-    "location": {
-      "lng": 106.55,
-      "lat": 29.56,
-      "place": {
-        "zh": "重庆",
-        "en": "Chongqing"
-      }
-    },
-    "entityIds": [
-      "kmt-government"
-    ],
-    "category": "会议",
-    "summary": {
-      "zh": "国民党六届二中全会在重庆举行，通过决议坚持一党专政和军令政令统一，否定政协协议的部分民主原则。",
-      "en": "The KMT Sixth Central Executive Committee’s Second Plenum met in Chongqing and reaffirmed one-party rule and unified military-administrative authority."
-    },
-    "description": {
-      "zh": "1946 年 3 月 1 日至 17 日，国民党六届二中全会在重庆举行。会议通过《对于政协会议报告之决议》等文件，坚持国民党一党专政和军令政令统一，否定政协协议中关于宪法草案等民主原则，为国民党在东北坚持武力接收、扩大军事行动提供了党内依据。"
-    },
-    "sources": [
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      },
-      {
-        "title": "新华网「党史上的今天」专栏",
-        "author": "新华网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    },
-    "endDate": "1946-03-17"
-  },
-  {
-    "id": "kmt-enters-shenyang-1946-03-13",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "国民党军进占沈阳",
-      "en": "Nationalist troops enter Shenyang"
-    },
-    "date": "1946-03-13",
-    "location": {
-      "lng": 123.43,
-      "lat": 41.8,
-      "place": {
-        "zh": "辽宁沈阳",
-        "en": "Shenyang, Liaoning"
-      }
-    },
-    "entityIds": [
-      "kmt-forces"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "苏军撤出沈阳后，国民党军进占沈阳，作为沿中长铁路北进的基地。",
-      "en": "After Soviet troops withdrew from Shenyang, Nationalist forces entered the city and used it as a base for advancing north along the Chinese Eastern Railway."
-    },
-    "description": {
-      "zh": "1946 年 3 月 13 日，苏军撤出沈阳，国民党军进占沈阳。此后国民党军以沈阳为基地，沿中长铁路经铁岭、开原、昌图向四平方向推进，向四平发起进攻。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "东北战场进军与四平作战"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "四平战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
-  },
-  {
-    "id": "liaobei-march-siping-1946-03-15",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "辽北军区部队从郑家屯向四平开进",
-      "en": "Liaobei Military Region troops advance from Zhengjiatun to Siping"
-    },
-    "date": "1946-03-15",
-    "location": {
-      "lng": 123.5,
-      "lat": 43.52,
-      "place": {
-        "zh": "吉林双辽（郑家屯）",
-        "en": "Zhengjiatun (Shuangliao), Jilin"
-      }
-    },
-    "entityIds": [
-      "fourth-field-army"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "东北民主联军辽北军区部队自郑家屯向四平开进，3 月 17 日进占四平。",
-      "en": "Troops of the Liaobei Military Region advanced from Zhengjiatun towards Siping and entered the city on 17 March."
-    },
-    "description": {
-      "zh": "1946 年 3 月中旬，东北民主联军辽北军区部队自郑家屯（今吉林双辽）向四平开进，3 月 17 日进占四平。四平是中长、四梅、四洮等铁路交会点，为东北中部交通枢纽，此后成为国共双方争夺的焦点。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "东北战场进军与四平作战"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "四平战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    },
-    "endDate": "1946-03-17"
-  },
-  {
     "id": "siping-defence-1946-03-17",
     "atlasId": "liberation-war",
     "name": {
@@ -1282,7 +1022,7 @@
       "en": "The Northeast Democratic United Army fought a defensive battle at Siping."
     },
     "description": {
-      "zh": "1946 年 3 月 17 日东北民主联军进占四平；4 月 18 日国民党军新编第一军、第七十一军等部向四平发起进攻。中共中央从东北全局和国共谈判需要出发，连续电示东北局和林彪，要求坚守四平、争取有利条件；东北民主联军在四平地区顽强抗击一个多月，5 月 18 日撤出四平，保存了有生力量。路线为示意简化。"
+      "zh": "1946 年 3 月至 5 月，东北民主联军在四平地区抗击国民党军进攻。四平保卫战历时月余，东北民主联军随后撤出四平、长春，主力转向松花江以北建立根据地。路线为示意简化。"
     },
     "sources": [
       {
@@ -1307,159 +1047,6 @@
       "routeEvent": true
     },
     "endDate": "1946-05-18"
-  },
-  {
-    "id": "siping-liberation-1946-03-17",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "东北民主联军进占四平",
-      "en": "Northeast Democratic United Army enters Siping"
-    },
-    "date": "1946-03-17",
-    "location": {
-      "lng": 124.35,
-      "lat": 43.17,
-      "place": {
-        "zh": "吉林四平",
-        "en": "Siping, Jilin"
-      }
-    },
-    "entityIds": [
-      "fourth-field-army"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "东北民主联军辽北军区部队进占四平，四平成为随后四平保卫战的战场。",
-      "en": "The Liaobei Military Region troops of the Northeast Democratic United Army entered Siping, which became the battlefield of the ensuing defence."
-    },
-    "description": {
-      "zh": "1946 年 3 月 17 日，东北民主联军辽北军区部队进占四平。此时东北民主联军各部尚分布在北满、西满、东满、南满各地，随后从多个方向调集兵力向四平地区集结，准备抗击国民党军北进。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "东北战场进军与四平作战"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "四平战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
-  },
-  {
-    "id": "kmt-chiang-report-1946-04-01",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "蒋介石在国民参政会作报告",
-      "en": "Chiang Kai-shek reports to the People’s Political Council"
-    },
-    "date": "1946-04-01",
-    "location": {
-      "lng": 106.55,
-      "lat": 29.56,
-      "place": {
-        "zh": "重庆",
-        "en": "Chongqing"
-      }
-    },
-    "entityIds": [
-      "kmt-government"
-    ],
-    "category": "政治",
-    "summary": {
-      "zh": "蒋介石在重庆国民参政会作报告，坚持东北主权必须由国民政府完整接收，拒绝中共及中间党派关于东北停战的建议。",
-      "en": "Chiang Kai-shek insisted in his report that the National Government receive full sovereignty in the Northeast and rejected proposals for a ceasefire there."
-    },
-    "description": {
-      "zh": "1946 年 4 月 1 日，蒋介石在重庆国民参政会第四届第二次会议上作报告，坚持东北主权必须由国民政府完整接收，拒绝中共及中间党派关于东北停战的建议，宣称在东北接收完成前不能停止军事行动，为国民党军在东北扩大进攻定下基调。"
-    },
-    "sources": [
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      },
-      {
-        "title": "新华网「党史上的今天」专栏",
-        "author": "新华网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    }
-  },
-  {
-    "id": "kmt-siping-offensive-1946-04-18",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "国民党军向四平发起进攻",
-      "en": "Nationalist troops launch attack on Siping"
-    },
-    "date": "1946-04-18",
-    "location": {
-      "lng": 124.35,
-      "lat": 43.17,
-      "place": {
-        "zh": "吉林四平",
-        "en": "Siping, Jilin"
-      }
-    },
-    "entityIds": [
-      "kmt-forces"
-    ],
-    "category": "战役",
-    "summary": {
-      "zh": "国民党军新编第一军、第七十一军等部沿中长铁路北进至四平，4 月 18 日向四平发起进攻。",
-      "en": "Nationalist New 1st Army and 71st Army troops advanced north along the Chinese Eastern Railway and attacked Siping on 18 April."
-    },
-    "description": {
-      "zh": "1946 年 3 月 13 日进占沈阳后，国民党军新编第一军、第七十一军等部沿中长铁路经铁岭、开原、昌图向四平推进，4 月 18 日向四平发起进攻，四平保卫战全面展开。国民党军兵力沿铁路线展开，东北民主联军则从北满、西满等方向调集部队向四平地区集结。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "东北战场进军与四平作战"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "四平战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
   },
   {
     "id": "harbin-liberation-1946-04-28",
@@ -1528,8 +1115,7 @@
       }
     },
     "entityIds": [
-      "ccp-central",
-      "liberated-peasants"
+      "ccp-central"
     ],
     "category": "政策",
     "summary": {
@@ -1556,161 +1142,6 @@
         "title": "《中国新民主主义革命时期根据地法制文献选编》",
         "author": "韩延龙、常兆儒编",
         "note": "土地政策与共同纲领文献"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    }
-  },
-  {
-    "id": "kmt-capture-siping-1946-05-19",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "国民党军进占四平",
-      "en": "Nationalist troops enter Siping"
-    },
-    "date": "1946-05-19",
-    "location": {
-      "lng": 124.35,
-      "lat": 43.17,
-      "place": {
-        "zh": "吉林四平",
-        "en": "Siping, Jilin"
-      }
-    },
-    "entityIds": [
-      "kmt-forces"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "东北民主联军撤出后，国民党军进占四平。",
-      "en": "After the Northeast Democratic United Army withdrew, Nationalist troops entered Siping."
-    },
-    "description": {
-      "zh": "1946 年 5 月 19 日，国民党军进占四平。此前东北民主联军在四平地区抗击国民党军进攻一个多月，5 月 18 日撤出四平，主力向北转移至松花江以北。"
-    },
-    "sources": [
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "四平保卫战与东北战场日期核对"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
-  },
-  {
-    "id": "kmt-capture-changchun-1946-05-23",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "国民党军占领长春",
-      "en": "Nationalist troops occupy Changchun"
-    },
-    "date": "1946-05-23",
-    "location": {
-      "lng": 125.32,
-      "lat": 43.82,
-      "place": {
-        "zh": "吉林长春",
-        "en": "Changchun, Jilin"
-      }
-    },
-    "entityIds": [
-      "kmt-forces"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "国民党军进占长春，东北民主联军主力撤至松花江以北。",
-      "en": "Nationalist troops occupied Changchun as the Northeast Democratic United Army withdrew north of the Songhua River."
-    },
-    "description": {
-      "zh": "1946 年 5 月 23 日，国民党军占领长春。东北民主联军主力撤至松花江以北，逐步转入农村根据地建设，东北战局进入长期对峙阶段。"
-    },
-    "sources": [
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "四平保卫战与东北战场日期核对"
-      },
-      {
-        "title": "新华网「党史上的今天」专栏",
-        "author": "新华网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
-  },
-  {
-    "id": "northeast-ceasefire-1946-06-06",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "东北停战十五天协议",
-      "en": "Fifteen-day truce in the Northeast"
-    },
-    "date": "1946-06-06",
-    "location": {
-      "lng": 118.78,
-      "lat": 32.06,
-      "place": {
-        "zh": "江苏南京",
-        "en": "Nanjing, Jiangsu"
-      }
-    },
-    "entityIds": [
-      "ccp-central",
-      "kmt-government",
-      "us-mediation"
-    ],
-    "category": "外交",
-    "summary": {
-      "zh": "在国内外压力与马歇尔调停下，国共双方同意自六月七日起在东北停战十五天。",
-      "en": "Under domestic and international pressure and Marshall’s mediation, the KMT and CCP agreed to a fifteen-day truce in the Northeast from 7 June."
-    },
-    "description": {
-      "zh": "1946 年 6 月 6 日，在国内外舆论压力和美国特使马歇尔调停下，国共双方分别发表声明，同意自 6 月 7 日正午起在东北停战十五天。停战并未解决东北根本分歧，6 月 26 日国民党军大举进攻中原解放区，全面内战爆发。"
-    },
-    "sources": [
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "新华网「党史上的今天」专栏",
-        "author": "新华网",
-        "note": "日期与事件要点核对"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
       }
     ],
     "importance": 2,
@@ -1825,64 +1256,6 @@
     "endDate": "1946-07-29"
   },
   {
-    "id": "ccp-july-7-resolution-1946-07-07",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "东北局通过《东北的形势和任务》（七七决议）",
-      "en": "Northeast Bureau adopts the July 7 Resolution"
-    },
-    "date": "1946-07-07",
-    "location": {
-      "lng": 126.63,
-      "lat": 45.75,
-      "place": {
-        "zh": "黑龙江哈尔滨",
-        "en": "Harbin, Heilongjiang"
-      }
-    },
-    "entityIds": [
-      "ccp-central"
-    ],
-    "category": "会议",
-    "summary": {
-      "zh": "中共中央东北局在哈尔滨召开扩大会议，决议稿上报中共中央，毛泽东亲自修改定稿为《东北的形势和任务》，即七七决议。",
-      "en": "The Northeast Bureau met in Harbin; its draft was sent to the CCP Central Committee and personally revised by Mao Zedong into the July 7 Resolution."
-    },
-    "description": {
-      "zh": "1946 年 7 月，中共中央东北局在哈尔滨召开扩大会议，就东北的形势及下一步工作形成决议稿并上报党中央。毛泽东接到报告后亲自执笔修改，形成《东北的形势和任务》，于 7 月 7 日通过，通称七七决议。决议澄清了在和战问题上的混乱思想，确立发动群众、建立巩固根据地的工作方针和实行运动战的作战方针，成为夺取东北解放战争胜利的纲领性文件。"
-    },
-    "sources": [
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地与四平保卫战"
-      },
-      {
-        "title": "《陈云文选》第一卷",
-        "author": "陈云",
-        "year": 1984,
-        "note": "《东北的形势和任务》（1946-07-07）"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      },
-      {
-        "title": "《毛泽东年谱（1893—1949）》下卷",
-        "author": "中共中央文献研究室",
-        "year": 2013,
-        "note": "修改东北局七七决议稿"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    }
-  },
-  {
     "id": "suzhong-campaign-1946-07-13",
     "atlasId": "liberation-war",
     "name": {
@@ -1936,57 +1309,6 @@
     "endDate": "1946-08-31"
   },
   {
-    "id": "northeast-cadres-countryside-1946-07-15",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "东北局抽调一万二千名干部组成下乡工作团",
-      "en": "Northeast Bureau sends 12,000 cadres to the countryside"
-    },
-    "date": "1946-07-15",
-    "location": {
-      "lng": 126.63,
-      "lat": 45.75,
-      "place": {
-        "zh": "黑龙江哈尔滨",
-        "en": "Harbin, Heilongjiang"
-      }
-    },
-    "entityIds": [
-      "ccp-central"
-    ],
-    "category": "群众运动",
-    "summary": {
-      "zh": "七七决议后，一万二千名党员干部走出城市，换上农民衣服，组成下乡工作团，深入农村开展土地改革。",
-      "en": "After the July 7 Resolution, 12,000 Party cadres left the cities in peasant clothes as rural work teams to carry out land reform."
-    },
-    "description": {
-      "zh": "七七决议后，中共中央东北局抽调一万二千名党员干部走出城市，换上农民衣服，组成下乡工作团，深入东北农村发动群众、清匪反霸、分配土地、建立基层政权。工作团把土地改革与支前动员结合起来，掀起轰轰烈烈的土地改革运动，为建立巩固的东北根据地奠定了基础。"
-    },
-    "sources": [
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北根据地建设与土地改革"
-      },
-      {
-        "title": "《东北解放战争史》",
-        "author": "军事科学院军事历史研究部",
-        "note": "七七决议后干部下乡与土改"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "东北解放区土地改革"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "month",
-      "routeEvent": false
-    }
-  },
-  {
     "id": "zhongyuan-enter-shaanxi-1946-07-29",
     "atlasId": "liberation-war",
     "name": {
@@ -2036,58 +1358,6 @@
     "extensions": {
       "datePrecision": "day",
       "routeEvent": true
-    }
-  },
-  {
-    "id": "fuyu-land-reform-1946-08-15",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "吉林扶余县土地改革",
-      "en": "Land reform in Fuyu County, Jilin"
-    },
-    "date": "1946-08-15",
-    "location": {
-      "lng": 126.04,
-      "lat": 44.98,
-      "place": {
-        "zh": "吉林扶余",
-        "en": "Fuyu, Jilin"
-      }
-    },
-    "entityIds": [
-      "ccp-central",
-      "liberated-peasants"
-    ],
-    "category": "群众运动",
-    "summary": {
-      "zh": "吉林扶余县翻身农民在土改工作团发动下分配土地、建立农会，掀起参军支前热潮。",
-      "en": "Peasants in Fuyu County, Jilin, divided land and formed peasant associations under the land-reform work teams, boosting recruitment and front support."
-    },
-    "description": {
-      "zh": "1946 年夏，东北解放区土地改革运动展开后，吉林扶余县等地的下乡工作团深入村屯，发动农民清算地主、分配土地，建立农会与基层政权。翻身农民踊跃参军支前，土地改革与根据地建设相互推动，成为东北解放战争胜利的重要基础。"
-    },
-    "sources": [
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "东北解放区土地改革"
-      },
-      {
-        "title": "《东北解放战争史》",
-        "author": "军事科学院军事历史研究部",
-        "note": "吉林扶余县土地改革"
-      },
-      {
-        "title": "《扶余县志》",
-        "author": "扶余县地方志编纂委员会",
-        "note": "解放战争时期扶余县土地改革与参军支前"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "month",
-      "routeEvent": false
     }
   },
   {
@@ -2193,57 +1463,6 @@
       "routeEvent": true
     },
     "endDate": "1946-09-08"
-  },
-  {
-    "id": "dingtao-staging-1946-09-03",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "晋冀鲁豫野战军集结菏泽、定陶地区",
-      "en": "Jin–Ji–Lu–Yu Field Army concentrates at Heze and Dingtao"
-    },
-    "date": "1946-09-03",
-    "location": {
-      "lng": 115.48,
-      "lat": 35.24,
-      "place": {
-        "zh": "山东菏泽",
-        "en": "Heze, Shandong"
-      }
-    },
-    "entityIds": [
-      "second-field-army"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "晋冀鲁豫野战军主力自菏泽地区向定陶方向开进，诱歼国民党军整编第三师。",
-      "en": "The Jin–Ji–Lu–Yu Field Army advanced from the Heze area towards Dingtao to destroy the Nationalist Reorganized 3rd Division."
-    },
-    "description": {
-      "zh": "1946 年 9 月 3 日，晋冀鲁豫野战军主力在菏泽、定陶地区隐蔽待机，以一部诱敌深入，主力向定陶方向开进，至 8 日全歼国民党军整编第三师。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "各战役开进与作战经过"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "解放战争各战役"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
   },
   {
     "id": "kmt-capture-zhangjiakou-1946-10-11",
@@ -2397,57 +1616,6 @@
     "extensions": {
       "datePrecision": "day",
       "routeEvent": false
-    }
-  },
-  {
-    "id": "laiwu-approach-1947-02-10",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "华东野战军主力自临沂北上",
-      "en": "Main force of the East China Field Army moves north from Linyi"
-    },
-    "date": "1947-02-10",
-    "location": {
-      "lng": 118.36,
-      "lat": 35.1,
-      "place": {
-        "zh": "山东临沂",
-        "en": "Linyi, Shandong"
-      }
-    },
-    "entityIds": [
-      "third-field-army"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "华东野战军主力自临沂地区隐蔽北上，向新泰、莱芜方向集结。",
-      "en": "The main force of the East China Field Army moved north from Linyi towards Xintai and Laiwu."
-    },
-    "description": {
-      "zh": "1947 年 2 月中旬，华东野战军以一部在南线佯动，主力自临沂地区隐蔽北上，经新泰向莱芜地区集结，2 月 20 日至 23 日包围并全歼国民党军李仙洲集团。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "各战役开进与作战经过"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "解放战争各战役"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
     }
   },
   {
@@ -2921,57 +2089,6 @@
       "routeEvent": true
     },
     "endDate": "1947-05-04"
-  },
-  {
-    "id": "menglianggu-approach-1947-05-12",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "华东野战军自坦埠、界湖地区向孟良崮开进",
-      "en": "East China Field Army advances towards Menglianggu from Tanbu and Jiehu"
-    },
-    "date": "1947-05-12",
-    "location": {
-      "lng": 118.13,
-      "lat": 35.82,
-      "place": {
-        "zh": "山东蒙阴坦埠",
-        "en": "Tanbu, Mengyin, Shandong"
-      }
-    },
-    "entityIds": [
-      "third-field-army"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "华东野战军主力自坦埠、界湖地区向孟良崮方向开进，包围国民党军整编第七十四师。",
-      "en": "The East China Field Army advanced from Tanbu and Jiehu towards Menglianggu and encircled the Nationalist Reorganized 74th Division."
-    },
-    "description": {
-      "zh": "1947 年 5 月 12 日至 13 日，华东野战军主力自坦埠、界湖地区向孟良崮方向开进，以第 6 纵队自费县方向急进夺取垛庄，切断整编第七十四师退路，将其包围于孟良崮地区。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "各战役开进与作战经过"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "解放战争各战役"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
   },
   {
     "id": "menglianggu-1947-05-13",
@@ -3494,57 +2611,6 @@
     }
   },
   {
-    "id": "shatuji-approach-1947-09-05",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "华东野战军西线兵团自郓城向沙土集开进",
-      "en": "East China Field Army western group advances from Yuncheng to Shatuji"
-    },
-    "date": "1947-09-05",
-    "location": {
-      "lng": 115.94,
-      "lat": 35.6,
-      "place": {
-        "zh": "山东郓城",
-        "en": "Yuncheng, Shandong"
-      }
-    },
-    "entityIds": [
-      "third-field-army"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "华东野战军西线兵团自郓城地区向沙土集方向开进，9 月 7 日至 9 日围歼国民党军整编第五十七师。",
-      "en": "The East China Field Army’s western group advanced from Yuncheng towards Shatuji and destroyed the Nationalist Reorganized 57th Division on 7–9 September."
-    },
-    "description": {
-      "zh": "1947 年 9 月初，华东野战军西线兵团在郓城、梁山地区集结后向沙土集方向开进，9 月 7 日至 9 日围歼国民党军整编第五十七师。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "各战役开进与作战经过"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "解放战争各战役"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
-  },
-  {
     "id": "shatuji-campaign-1947-09-07",
     "atlasId": "liberation-war",
     "name": {
@@ -3562,8 +2628,7 @@
       }
     },
     "entityIds": [
-      "third-field-army",
-      "kmt-forces"
+      "third-field-army"
     ],
     "category": "战役",
     "summary": {
@@ -3613,8 +2678,7 @@
       }
     },
     "entityIds": [
-      "ccp-central",
-      "liberated-peasants"
+      "ccp-central"
     ],
     "category": "政策",
     "summary": {
@@ -3622,7 +2686,7 @@
       "en": "The CCP Central Committee promulgated the Outline Land Law abolishing feudal and semi-feudal land exploitation."
     },
     "description": {
-      "zh": "1947 年 10 月 10 日，中共中央公布《中国土地法大纲》，规定废除封建性及半封建性剥削的土地制度，没收地主土地并按人口平均分配，实行耕者有其田；同时规定保护工商业者的财产及其合法营业，不得侵犯。大纲公布后，解放区土地改革运动全面展开。"
+      "zh": "1947 年 10 月 10 日，中共中央公布《中国土地法大纲》，规定废除封建性及半封建性剥削的土地制度，实行耕者有其田的土地制度。此后解放区土地改革运动深入开展。"
     },
     "sources": [
       {
@@ -3807,162 +2871,6 @@
     "endDate": "1947-12-28"
   },
   {
-    "id": "land-reform-left-deviation-1948-01-12",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "任弼时作《土地改革中的几个问题》报告",
-      "en": "Ren Bishi delivers “Several Questions on Land Reform”"
-    },
-    "date": "1948-01-12",
-    "location": {
-      "lng": 110.17,
-      "lat": 37.76,
-      "place": {
-        "zh": "陕西米脂杨家沟",
-        "en": "Yangjiagou, Mizhi, Shaanxi"
-      }
-    },
-    "entityIds": [
-      "ccp-central"
-    ],
-    "category": "政策",
-    "summary": {
-      "zh": "任弼时在西北野战军前委扩大会议上就土地改革中的划阶级、团结中农和保护工商业等问题作报告。",
-      "en": "Ren Bishi reported on class analysis, uniting with middle peasants and protecting industry and commerce in land reform."
-    },
-    "description": {
-      "zh": "1948 年 1 月 12 日，任弼时在西北野战军前委扩大会议上作《土地改革中的几个问题》的报告，阐述划分阶级的标准，强调必须巩固地团结中农、保护工商业，纠正土地改革中出现的「左」的偏向。"
-    },
-    "sources": [
-      {
-        "title": "《任弼时选集》",
-        "author": "任弼时",
-        "year": 1987,
-        "note": "《土地改革中的几个问题》（1948-01-12）"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "土地改革与解放区建设"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    }
-  },
-  {
-    "id": "party-policy-issues-1948-01-18",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "中共中央《关于目前党的政策中的几个重要问题》",
-      "en": "CCP Central Committee issues “Several Important Questions in the Party’s Present Policy”"
-    },
-    "date": "1948-01-18",
-    "location": {
-      "lng": 110.17,
-      "lat": 37.76,
-      "place": {
-        "zh": "陕西米脂杨家沟",
-        "en": "Yangjiagou, Mizhi, Shaanxi"
-      }
-    },
-    "entityIds": [
-      "ccp-central"
-    ],
-    "category": "政策",
-    "summary": {
-      "zh": "中共中央发出党内指示，强调土地改革中必须避免对中农和中小工商业者的冒险政策。",
-      "en": "The CCP Central Committee stressed avoiding adventurist policies toward middle peasants and small and medium industry and commerce in land reform."
-    },
-    "description": {
-      "zh": "1948 年 1 月 18 日，中共中央发出毛泽东起草的《关于目前党的政策中的几个重要问题》的指示，对土地改革中的阶级路线、统一战线、政权建设和工商业政策等作出规定，要求避免对中农和中小工商业者采取任何冒险政策，保证土地改革健康发展。"
-    },
-    "sources": [
-      {
-        "title": "《毛泽东选集》第四卷",
-        "author": "毛泽东",
-        "year": 1991,
-        "note": "解放战争时期著作与党内指示"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "土地改革与解放区建设"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    }
-  },
-  {
-    "id": "new-area-land-reform-outline-1948-02-15",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "中共中央《新解放区土地改革要点》",
-      "en": "CCP Central Committee issues “Main Points of Land Reform in Newly Liberated Areas”"
-    },
-    "date": "1948-02-15",
-    "location": {
-      "lng": 110.17,
-      "lat": 37.76,
-      "place": {
-        "zh": "陕西米脂杨家沟",
-        "en": "Yangjiagou, Mizhi, Shaanxi"
-      }
-    },
-    "entityIds": [
-      "ccp-central"
-    ],
-    "category": "政策",
-    "summary": {
-      "zh": "中共中央提出新解放区土地改革要点，要求新区土改有步骤、有区别地进行。",
-      "en": "The CCP Central Committee set out step-by-step and differentiated guidelines for land reform in newly liberated areas."
-    },
-    "description": {
-      "zh": "1948 年 2 月 15 日，中共中央提出《新解放区土地改革要点》，规定新解放区土地改革应分阶段进行：先打击地主反动武装、清匪反霸，再实行减租减息，条件成熟后进行土地分配；同时强调中立富农、保护工商业，不得照搬老解放区办法。"
-    },
-    "sources": [
-      {
-        "title": "《毛泽东选集》第四卷",
-        "author": "毛泽东",
-        "year": 1991,
-        "note": "解放战争时期著作与党内指示"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "土地改革与解放区建设"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    }
-  },
-  {
     "id": "yichuan-campaign-1948-02-24",
     "atlasId": "liberation-war",
     "name": {
@@ -4015,57 +2923,6 @@
     "endDate": "1948-03-03"
   },
   {
-    "id": "linfen-approach-1948-03-01",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "晋冀鲁豫军区部队自翼城向临汾开进",
-      "en": "Jin–Ji–Lu–Yu Military Region troops advance from Yicheng to Linfen"
-    },
-    "date": "1948-03-01",
-    "location": {
-      "lng": 111.72,
-      "lat": 35.74,
-      "place": {
-        "zh": "山西翼城",
-        "en": "Yicheng, Shanxi"
-      }
-    },
-    "entityIds": [
-      "jinjiluyu-army"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "晋冀鲁豫军区部队在翼城地区集结，3 月 7 日向临汾发起攻坚。",
-      "en": "Jin–Ji–Lu–Yu Military Region troops concentrated at Yicheng and launched the assault on Linfen on 7 March."
-    },
-    "description": {
-      "zh": "1948 年 3 月初，晋冀鲁豫军区部队在翼城地区集结，3 月 7 日向临汾发起攻坚作战，经七十余天激战于 5 月 17 日攻克临汾。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "各战役开进与作战经过"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "解放战争各战役"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
-  },
-  {
     "id": "linfen-campaign-1948-03-07",
     "atlasId": "liberation-war",
     "name": {
@@ -4082,8 +2939,7 @@
       }
     },
     "entityIds": [
-      "jinjiluyu-army",
-      "kmt-forces"
+      "jinjiluyu-army"
     ],
     "category": "战役",
     "summary": {
@@ -4168,58 +3024,6 @@
     "extensions": {
       "datePrecision": "day",
       "routeEvent": true
-    }
-  },
-  {
-    "id": "jinsui-cadre-speech-1948-04-01",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "毛泽东《在晋绥干部会议上的讲话》",
-      "en": "Mao Zedong speaks at the Jinsui Cadre Conference"
-    },
-    "date": "1948-04-01",
-    "location": {
-      "lng": 111.08,
-      "lat": 38.47,
-      "place": {
-        "zh": "山西兴县蔡家崖",
-        "en": "Caijiaya, Xingxian, Shanxi"
-      }
-    },
-    "entityIds": [
-      "ccp-central"
-    ],
-    "category": "政策",
-    "summary": {
-      "zh": "毛泽东在晋绥干部会议上完整提出土地改革总路线。",
-      "en": "Mao Zedong set out the general line for land reform at the Jinsui cadre conference."
-    },
-    "description": {
-      "zh": "1948 年 4 月 1 日，毛泽东在山西兴县蔡家崖召开的晋绥干部会议上讲话，完整提出土地改革总路线：依靠贫农，团结中农，有步骤地、有分别地消灭封建剥削制度，发展农业生产。讲话同时强调土地改革必须保护工商业和团结知识分子。"
-    },
-    "sources": [
-      {
-        "title": "《毛泽东选集》第四卷",
-        "author": "毛泽东",
-        "year": 1991,
-        "note": "解放战争时期著作与党内指示"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "土地改革与解放区建设"
-      },
-      {
-        "title": "新华网「党史上的今天」专栏",
-        "author": "新华网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
     }
   },
   {
@@ -4365,58 +3169,6 @@
         "author": "周恩来",
         "year": 1980,
         "note": "重庆谈判、政协与国共谈判文献"
-      },
-      {
-        "title": "中国共产党新闻网「党史上的今天」",
-        "author": "人民网·中国共产党新闻网",
-        "note": "日期与事件要点核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": false
-    }
-  },
-  {
-    "id": "land-reform-and-party-rectification-1948-05-25",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "中共中央《一九四八年的土地改革工作和整党工作》",
-      "en": "CCP Central Committee issues the directive on land reform and Party consolidation in 1948"
-    },
-    "date": "1948-05-25",
-    "location": {
-      "lng": 114.03,
-      "lat": 38.35,
-      "place": {
-        "zh": "河北平山西柏坡",
-        "en": "Xibaipo, Pingshan, Hebei"
-      }
-    },
-    "entityIds": [
-      "ccp-central"
-    ],
-    "category": "政策",
-    "summary": {
-      "zh": "中共中央发出指示，部署一九四八年土地改革和整党工作，规定新区土改分阶段进行。",
-      "en": "The CCP Central Committee issued a directive on land reform and Party consolidation in 1948, setting stages for land reform in newly liberated areas."
-    },
-    "description": {
-      "zh": "1948 年 5 月 25 日，中共中央发出《一九四八年的土地改革工作和整党工作》的指示，要求老区、半老区继续完成土地改革和整党任务，新区则先进行清匪反霸、减租减息，再根据需要和可能条件分配土地，把土地改革与生产、支前和政权建设结合起来。"
-    },
-    "sources": [
-      {
-        "title": "《毛泽东选集》第四卷",
-        "author": "毛泽东",
-        "year": 1991,
-        "note": "解放战争时期著作与党内指示"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "土地改革与解放区建设"
       },
       {
         "title": "中国共产党新闻网「党史上的今天」",
@@ -4687,57 +3439,6 @@
       "routeEvent": true
     },
     "endDate": "1948-11-02"
-  },
-  {
-    "id": "jinan-approach-1948-09-15",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "华东野战军攻城集团自泰安向济南开进",
-      "en": "East China Field Army assault group advances from Tai’an to Jinan"
-    },
-    "date": "1948-09-15",
-    "location": {
-      "lng": 117.09,
-      "lat": 36.2,
-      "place": {
-        "zh": "山东泰安",
-        "en": "Tai’an, Shandong"
-      }
-    },
-    "entityIds": [
-      "third-field-army"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "华东野战军攻城集团自泰安、莱芜地区向济南开进，9 月 16 日发起济南战役。",
-      "en": "The East China Field Army assault group advanced from Tai’an and Laiwu towards Jinan and launched the Jinan campaign on 16 September."
-    },
-    "description": {
-      "zh": "1948 年 9 月 15 日，华东野战军攻城集团自泰安、莱芜地区向济南开进，9 月 16 日对济南发起进攻；打援集团在济宁、兖州地区准备阻击徐州方向援军。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "各战役开进与作战经过"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "解放战争各战役"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
   },
   {
     "id": "jinan-campaign-1948-09-16",
@@ -5360,57 +4061,6 @@
     }
   },
   {
-    "id": "zhangjiakou-approach-1948-11-25",
-    "atlasId": "liberation-war",
-    "name": {
-      "zh": "华北军区第三兵团自涞源向张家口外围开进",
-      "en": "North China Military Region 3rd Corps advances from Laiyuan towards Zhangjiakou"
-    },
-    "date": "1948-11-25",
-    "location": {
-      "lng": 114.69,
-      "lat": 39.36,
-      "place": {
-        "zh": "河北涞源",
-        "en": "Laiyuan, Hebei"
-      }
-    },
-    "entityIds": [
-      "north-china-army"
-    ],
-    "category": "军事",
-    "summary": {
-      "zh": "华北军区第三兵团自涞源、易县地区向张家口外围开进，11 月 29 日发起张家口外围战役。",
-      "en": "The North China Military Region 3rd Corps advanced from Laiyuan and Yixian towards Zhangjiakou and launched the encirclement on 29 November."
-    },
-    "description": {
-      "zh": "1948 年 11 月下旬，华北军区第三兵团自涞源、易县地区向张家口外围开进，11 月 29 日向张家口外围国民党军发起进攻；第二兵团同时向新保安方向机动，切断张家口与北平联系。路线为示意简化。"
-    },
-    "sources": [
-      {
-        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
-        "author": "军事科学院军事历史研究部",
-        "note": "各战役开进与作战经过"
-      },
-      {
-        "title": "《中国共产党历史》第一卷（1921—1949）",
-        "author": "中共中央党史研究室",
-        "year": 2011,
-        "note": "解放战争各战役"
-      },
-      {
-        "title": "中国军网「军史上的今天」",
-        "author": "解放军报·中国军网",
-        "note": "战役日期与经过核对"
-      }
-    ],
-    "importance": 2,
-    "extensions": {
-      "datePrecision": "day",
-      "routeEvent": true
-    }
-  },
-  {
     "id": "pingjin-campaign-1948-11-29",
     "atlasId": "liberation-war",
     "name": {
@@ -5852,7 +4502,7 @@
       "en": "The Second Plenary Session of the Seventh Central Committee met at Xibaipo and decided to shift the Party’s focus from countryside to cities."
     },
     "description": {
-      "zh": "1949 年 3 月 5 日至 13 日，中国共产党第七届中央委员会第二次全体会议在河北平山西柏坡举行。毛泽东作报告，提出夺取全国胜利后的基本政策，决定党的工作重心由乡村转移到城市，并指出新解放区应当先完成减租减息、条件成熟后再进行土地改革。"
+      "zh": "1949 年 3 月 5 日至 13 日，中国共产党第七届中央委员会第二次全体会议在河北平山西柏坡举行。毛泽东作报告，提出夺取全国胜利后的基本政策，决定党的工作重心由乡村转移到城市。"
     },
     "sources": [
       {
@@ -7091,8 +5741,7 @@
     },
     "entityIds": [
       "ccp-central",
-      "democratic-parties",
-      "liberated-peasants"
+      "democratic-parties"
     ],
     "category": "政治",
     "summary": {
@@ -7100,7 +5749,7 @@
       "en": "The CPPCC adopted the Common Program, serving as a provisional constitution."
     },
     "description": {
-      "zh": "1949 年 9 月 29 日，中国人民政治协商会议第一届全体会议通过《中国人民政治协商会议共同纲领》，规定中华人民共和国的国体、政体、经济政策和民族政策，明确「有步骤地将封建半封建的土地所有制改变为农民的土地所有制」，在建国初期起临时宪法作用。"
+      "zh": "1949 年 9 月 29 日，中国人民政治协商会议第一届全体会议通过《中国人民政治协商会议共同纲领》，规定中华人民共和国的国体、政体、经济政策和民族政策，在建国初期起临时宪法作用。"
     },
     "sources": [
       {

@@ -448,8 +448,7 @@
           "eventIds": [
             "suzhong-campaign-1946-07-13",
             "shaobo-battle-1946-08-26",
-            "dingtao-campaign-1946-09-03",
-            "dingtao-staging-1946-09-03"
+            "dingtao-campaign-1946-09-03"
           ],
           "atlasTime": "1946-07-13",
           "audio": "audio/c1s4-yunjian.m4a",
@@ -680,11 +679,9 @@
           "id": "c2s3",
           "eventIds": [
             "laiwu-campaign-1947-02-20",
-            "laiwu-approach-1947-02-10",
             "kmt-shandong-offensive-1947-03-15",
             "inner-mongolia-autonomous-1947-05-01",
             "menglianggu-1947-05-13",
-            "menglianggu-approach-1947-05-12",
             "may-20-movement-1947-05-20"
           ],
           "atlasTime": "1947-02-20",
@@ -727,8 +724,8 @@
                 "date": "1947-05-13",
                 "toDate": "1947-05-16",
                 "zoom": 6.2,
-                "lng": 114.882,
-                "lat": 34.986
+                "lng": 114.857,
+                "lat": 34.936
               },
               {
                 "atMs": 41129,
@@ -752,7 +749,6 @@
             "liudeng-dabieshan-1947-08-07",
             "chenxie-yuxi-1947-08-22",
             "shatuji-campaign-1947-09-07",
-            "shatuji-approach-1947-09-05",
             "cross-ruhe-1947-08-23"
           ],
           "atlasTime": "1947-06-30",
@@ -778,7 +774,7 @@
                 "date": "1947-07-28",
                 "zoom": 6.2,
                 "lng": 112.717,
-                "lat": 34.547
+                "lat": 34.279
               },
               {
                 "atMs": 20579,
@@ -999,7 +995,6 @@
           "id": "c3s3",
           "eventIds": [
             "linfen-campaign-1948-03-07",
-            "linfen-approach-1948-03-01",
             "ccp-east-cross-yellow-river-1948-03-23",
             "xifu-campaign-1948-04-16",
             "recover-yanan-1948-04-22"
@@ -1140,7 +1135,6 @@
           "eventIds": [
             "liaoshen-campaign-1948-09-12",
             "jinan-campaign-1948-09-16",
-            "jinan-approach-1948-09-15",
             "tashan-battle-1948-10-10",
             "jinzhou-liberation-1948-10-15",
             "changchun-liberation-1948-10-19"
@@ -1496,7 +1490,6 @@
           "id": "c6s1",
           "eventIds": [
             "zhangjiakou-encirclement-1948-11-29",
-            "zhangjiakou-approach-1948-11-25",
             "pingjin-campaign-1948-11-29",
             "tianjin-liberation-1949-01-15",
             "xinbaoan-battle-1948-12-22",
@@ -2213,434 +2206,6 @@
             ]
           },
           "preview": true,
-          "pauseAfterMs": 700
-        }
-      ]
-    },
-    {
-      "id": "c10",
-      "title": {
-        "zh": "第十一章 土地改革：从减租减息到耕者有其田（1945—1949）",
-        "en": "Chapter 11: Land Reform: From Rent Reduction to Land to the Tiller (1945–1949)"
-      },
-      "music": {
-        "src": "audio/music/lw-10.m4a",
-        "volume": 0.26,
-        "fadeMs": 2000
-      },
-      "segments": [
-        {
-          "id": "c10s1",
-          "eventIds": [
-            "rent-reduction-production-1945-11-07",
-            "may-fourth-directive-1946-05-04"
-          ],
-          "atlasTime": "1945-11-07",
-          "audio": "audio/c10s1-yunjian.m4a",
-          "text": {
-            "zh": "一九四五年十一月七日，中共中央提出减租和生产是保卫解放区的两件大事，各解放区继续开展减租减息运动。减租减息减轻了农民负担，但并未触动封建土地所有制，农民要求获得土地的愿望日益强烈。一九四六年五月四日，中共中央发出五四指示，决定支持农民直接从地主手中取得土地，实现耕者有其田。五四指示标志着解放区土地政策由减租减息转向没收地主土地分配给农民，各解放区随即抽调干部组成工作队，开展土地改革运动。土地改革与参军支前相互推动，翻身农民成为保卫和建设解放区的重要力量。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "rent-reduction-production-1945-11-07",
-                "date": "1945-11-07",
-                "zoom": 6.2,
-                "lng": 106.267,
-                "lat": 35.824
-              },
-              {
-                "atMs": 10869,
-                "eventId": "rent-reduction-production-1945-11-07",
-                "date": "1945-11-07",
-                "zoom": 6.2,
-                "lng": 106.267,
-                "lat": 35.824
-              },
-              {
-                "atMs": 20391,
-                "eventId": "may-fourth-directive-1946-05-04",
-                "date": "1946-05-04",
-                "zoom": 6.2,
-                "lng": 106.267,
-                "lat": 35.824
-              },
-              {
-                "atMs": 30961,
-                "eventId": "may-fourth-directive-1946-05-04",
-                "date": "1946-05-04",
-                "zoom": 6.2,
-                "lng": 106.267,
-                "lat": 35.824
-              },
-              {
-                "atMs": 44569,
-                "eventId": "may-fourth-directive-1946-05-04",
-                "date": "1946-05-04",
-                "zoom": 6.2,
-                "lng": 106.267,
-                "lat": 35.824
-              }
-            ]
-          },
-          "pauseAfterMs": 700
-        },
-        {
-          "id": "c10s2",
-          "eventIds": [
-            "national-land-conference-1947-07-17",
-            "land-law-outline-1947-10-10"
-          ],
-          "atlasTime": "1947-07-17",
-          "audio": "audio/c10s2-yunjian.m4a",
-          "text": {
-            "zh": "一九四七年七月十七日，中共中央工作委员会在河北平山西柏坡召开全国土地会议，总结土地改革经验，讨论土地政策。会议历时近两个月，于九月十三日通过《中国土地法大纲（草案）》，明确废除封建性及半封建性剥削的土地制度。十月十日，中共中央公布《中国土地法大纲》，规定没收地主土地、按人口平均分配，实行耕者有其田。大纲还规定保护工商业者的财产及其合法营业，地主兼营的工商业及其直接用于经营工商业的土地财产不得没收。土地法大纲公布后，解放区土地改革运动全面展开，翻身农民踊跃参军支前，为战略进攻提供了人力物力。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "national-land-conference-1947-07-17",
-                "date": "1947-07-17",
-                "toDate": "1947-08-16",
-                "zoom": 6.2,
-                "lng": 110.807,
-                "lat": 37.592
-              },
-              {
-                "atMs": 12095,
-                "eventId": "national-land-conference-1947-07-17",
-                "date": "1947-09-13",
-                "zoom": 6.2,
-                "lng": 110.807,
-                "lat": 37.592
-              },
-              {
-                "atMs": 23087,
-                "eventId": "land-law-outline-1947-10-10",
-                "date": "1947-10-10",
-                "zoom": 6.2,
-                "lng": 110.807,
-                "lat": 37.592
-              },
-              {
-                "atMs": 32964,
-                "eventId": "land-law-outline-1947-10-10",
-                "date": "1947-10-10",
-                "zoom": 6.2,
-                "lng": 110.807,
-                "lat": 37.592
-              },
-              {
-                "atMs": 43890,
-                "eventId": "land-law-outline-1947-10-10",
-                "date": "1947-10-10",
-                "zoom": 6.2,
-                "lng": 110.807,
-                "lat": 37.592
-              }
-            ]
-          },
-          "pauseAfterMs": 700
-        },
-        {
-          "id": "c10s3",
-          "eventIds": [
-            "land-reform-left-deviation-1948-01-12",
-            "party-policy-issues-1948-01-18",
-            "new-area-land-reform-outline-1948-02-15",
-            "jinsui-cadre-speech-1948-04-01"
-          ],
-          "atlasTime": "1948-01-12",
-          "audio": "audio/c10s3-yunjian.m4a",
-          "text": {
-            "zh": "土地改革迅速推进中也出现划分阶级标准不一、侵犯中农和部分工商业者利益等「左」的偏向。一九四八年一月十二日，任弼时在西北野战军前委扩大会议上作《土地改革中的几个问题》的报告，阐述划分阶级标准，强调巩固地团结中农、保护工商业。一月十八日，中共中央发出《关于目前党的政策中的几个重要问题》，强调必须避免对中农和中小工商业者采取冒险政策。二月十五日，中共中央提出《新解放区土地改革要点》，要求新区土改有步骤、有区别地进行。四月一日，毛泽东在晋绥干部会议上完整提出土地改革总路线：依靠贫农，团结中农，有步骤地、有分别地消灭封建剥削制度，发展农业生产。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "land-reform-left-deviation-1948-01-12",
-                "date": "1948-01-12",
-                "zoom": 6.2,
-                "lng": 106.947,
-                "lat": 36.996
-              },
-              {
-                "atMs": 9252,
-                "eventId": "land-reform-left-deviation-1948-01-12",
-                "date": "1948-01-12",
-                "zoom": 6.2,
-                "lng": 106.947,
-                "lat": 36.996
-              },
-              {
-                "atMs": 23988,
-                "eventId": "party-policy-issues-1948-01-18",
-                "date": "1948-01-18",
-                "zoom": 6.2,
-                "lng": 106.947,
-                "lat": 36.996
-              },
-              {
-                "atMs": 35527,
-                "eventId": "new-area-land-reform-outline-1948-02-15",
-                "date": "1948-02-15",
-                "zoom": 6.2,
-                "lng": 106.947,
-                "lat": 36.996
-              },
-              {
-                "atMs": 44982,
-                "eventId": "jinsui-cadre-speech-1948-04-01",
-                "date": "1948-04-01",
-                "zoom": 6.2,
-                "lng": 107.857,
-                "lat": 37.714
-              }
-            ]
-          },
-          "pauseAfterMs": 700
-        },
-        {
-          "id": "c10s4",
-          "eventIds": [
-            "land-reform-and-party-rectification-1948-05-25",
-            "seven-second-plenum-1949-03-05",
-            "common-program-1949-09-29"
-          ],
-          "atlasTime": "1948-05-25",
-          "audio": "audio/c10s4-yunjian.m4a",
-          "text": {
-            "zh": "一九四八年五月二十五日，中共中央发出《一九四八年的土地改革工作和整党工作》指示，要求新区先清匪反霸、减租减息，再在条件成熟后分配土地。一九四九年三月，中共七届二中全会进一步明确，新解放区应当先完成减租减息，条件成熟后再实行土地改革。九月二十九日，中国人民政治协商会议第一届全体会议通过《共同纲领》，规定有步骤地将封建半封建的土地所有制改变为农民的土地所有制。从减租减息到耕者有其田，土地改革使亿万农民获得土地，巩固了解放区，也为新中国成立后的土地改革奠定了基础。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "land-reform-and-party-rectification-1948-05-25",
-                "date": "1948-05-25",
-                "zoom": 6.2,
-                "lng": 110.807,
-                "lat": 37.592
-              },
-              {
-                "atMs": 14637,
-                "eventId": "seven-second-plenum-1949-03-05",
-                "date": "1949-03-05",
-                "toDate": "1949-03-13",
-                "zoom": 6.2,
-                "lng": 110.807,
-                "lat": 37.592
-              },
-              {
-                "atMs": 25857,
-                "eventId": "common-program-1949-09-29",
-                "date": "1949-09-29",
-                "zoom": 6.2,
-                "lng": 113.177,
-                "lat": 39.159
-              },
-              {
-                "atMs": 39145,
-                "eventId": "common-program-1949-09-29",
-                "date": "1949-09-29",
-                "zoom": 6.2,
-                "lng": 113.177,
-                "lat": 39.159
-              }
-            ]
-          },
-          "pauseAfterMs": 700
-        }
-      ]
-    },
-    {
-      "id": "c11",
-      "title": {
-        "zh": "第十二章 四平战役：国共双方如何决策（1945—1946）",
-        "en": "Chapter 12: The Battle of Siping: How the CCP and KMT Centres Decided (1945–1946)"
-      },
-      "music": {
-        "src": "audio/music/lw-11.m4a",
-        "volume": 0.26,
-        "fadeMs": 2000
-      },
-      "segments": [
-        {
-          "id": "c11s1",
-          "eventIds": [
-            "ccp-northeast-base-policy-1945-12-28",
-            "liaobei-march-siping-1946-03-15",
-            "siping-liberation-1946-03-17",
-            "siping-defence-1946-03-17",
-            "ccp-july-7-resolution-1946-07-07",
-            "northeast-cadres-countryside-1946-07-15",
-            "fuyu-land-reform-1946-08-15"
-          ],
-          "atlasTime": "1945-12-28",
-          "audio": "audio/c11s1-yunjian.m4a",
-          "text": {
-            "zh": "一九四五年十二月二十八日，毛泽东为中共中央起草《建立巩固的东北根据地》指示，提出把东北工作重心放在距离国民党占领中心较远的城市和广大乡村。一九四六年初，东北民主联军各部已分布在北满、西满、东满和南满各地，并未集中驻守四平。三月中旬，辽北军区部队从郑家屯向四平开进，十七日进占四平；随后东北民主联军从北满、西满等方向调集部队，向四平地区集结。四平保卫战期间，中共中央连续电示东北局和林彪，强调四平街关系东北全局，要求坚决守住，把四平街变成「马德里」，以配合谈判争取有利条件。东北民主联军在四平顽强抗击国民党军进攻，至五月十八日撤出四平，保存了有生力量。一九四六年七月，中共中央东北局在哈尔滨召开扩大会议，就东北的形势及下一步工作形成决议稿并上报党中央；毛泽东接到报告后亲自执笔修改，形成《东北的形势和任务》，于七月七日通过，通称七七决议。七七决议澄清了在和战问题上的混乱思想，确立发动群众、建立巩固根据地的工作方针和实行运动战的作战方针，成为夺取东北解放战争胜利的纲领性文件。此后，一万二千名党员干部走出城市，换上农民衣服，组成下乡工作团，掀起轰轰烈烈的土地改革运动，吉林扶余县等地农民翻身分地、参军支前。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "ccp-northeast-base-policy-1945-12-28",
-                "date": "1945-12-28",
-                "zoom": 6.2,
-                "lng": 106.267,
-                "lat": 35.824
-              },
-              {
-                "atMs": 14642,
-                "eventId": "liaobei-march-siping-1946-03-15",
-                "date": "1946-03-15",
-                "zoom": 6.2,
-                "lng": 121.127,
-                "lat": 42.465
-              },
-              {
-                "atMs": 24826,
-                "eventId": "liaobei-march-siping-1946-03-15",
-                "date": "1946-03-15",
-                "toDate": "1946-03-17",
-                "zoom": 6.2,
-                "lng": 120.702,
-                "lat": 42.643
-              },
-              {
-                "atMs": 38775,
-                "eventId": "siping-defence-1946-03-17",
-                "date": "1946-04-18",
-                "toDate": "1946-05-18",
-                "zoom": 6.2,
-                "lng": 121.127,
-                "lat": 42.465
-              },
-              {
-                "atMs": 52683,
-                "eventId": "siping-defence-1946-03-17",
-                "date": "1946-05-18",
-                "zoom": 6.2,
-                "lng": 121.127,
-                "lat": 42.465
-              },
-              {
-                "atMs": 62160,
-                "eventId": "ccp-july-7-resolution-1946-07-07",
-                "date": "1946-07-07",
-                "zoom": 6.2,
-                "lng": 123.407,
-                "lat": 45.076
-              },
-              {
-                "atMs": 82096,
-                "eventId": "ccp-july-7-resolution-1946-07-07",
-                "date": "1946-07-07",
-                "zoom": 6.2,
-                "lng": 123.407,
-                "lat": 45.076
-              },
-              {
-                "atMs": 97295,
-                "eventId": "northeast-cadres-countryside-1946-07-15",
-                "date": "1946-07-15",
-                "zoom": 6.2,
-                "lng": 122.817,
-                "lat": 44.297
-              }
-            ]
-          },
-          "pauseAfterMs": 700
-        },
-        {
-          "id": "c11s2",
-          "eventIds": [
-            "kmt-cec-second-plenum-1946-03-01",
-            "kmt-chiang-report-1946-04-01",
-            "kmt-siping-offensive-1946-04-18",
-            "kmt-enters-shenyang-1946-03-13",
-            "kmt-capture-siping-1946-05-19",
-            "kmt-capture-changchun-1946-05-23",
-            "northeast-ceasefire-1946-06-06",
-            "kmt-attack-zhongyuan-1946-06-26"
-          ],
-          "atlasTime": "1946-03-01",
-          "audio": "audio/c11s2-yunjian.m4a",
-          "text": {
-            "zh": "一九四六年三月一日至十七日，国民党六届二中全会在重庆举行，通过决议坚持一党专政和军令政令统一，否定政协协议的若干民主原则。四月一日，蒋介石在重庆国民参政会作报告，坚持东北主权必须由国民政府完整接收，拒绝中共及中间党派关于东北停战的建议。国民党中央将东北接收交由东北行营主任熊式辉、东北保安司令长官杜聿明负责，国民党军自沈阳沿中长铁路经铁岭、开原、昌图向四平推进，四月十八日向四平发起进攻。五月十九日，国民党军进占四平，东北民主联军主力向北转移。五月二十三日，国民党军占领长春，东北民主联军主力撤至松花江以北。一九四六年六月六日，在国内外停战压力和马歇尔调停下，国共双方同意在东北停战十五天。但六月二十六日，国民党军大举进攻中原解放区，全面内战爆发。"
-          },
-          "camera": {
-            "mode": "event",
-            "cues": [
-              {
-                "atMs": 100,
-                "eventId": "kmt-cec-second-plenum-1946-03-01",
-                "date": "1946-03-01",
-                "toDate": "1946-03-17",
-                "zoom": 6.2,
-                "lng": 103.327,
-                "lat": 28.72
-              },
-              {
-                "atMs": 13872,
-                "eventId": "kmt-chiang-report-1946-04-01",
-                "date": "1946-04-01",
-                "zoom": 6.2,
-                "lng": 103.327,
-                "lat": 28.72
-              },
-              {
-                "atMs": 26833,
-                "eventId": "kmt-siping-offensive-1946-04-18",
-                "date": "1946-04-18",
-                "zoom": 6.2,
-                "lng": 120.667,
-                "lat": 41.773
-              },
-              {
-                "atMs": 43932,
-                "eventId": "kmt-capture-siping-1946-05-19",
-                "date": "1946-05-19",
-                "zoom": 6.2,
-                "lng": 121.127,
-                "lat": 42.465
-              },
-              {
-                "atMs": 50835,
-                "eventId": "kmt-capture-changchun-1946-05-23",
-                "date": "1946-05-23",
-                "zoom": 6.2,
-                "lng": 122.097,
-                "lat": 43.123
-              },
-              {
-                "atMs": 58363,
-                "eventId": "northeast-ceasefire-1946-06-06",
-                "date": "1946-06-06",
-                "zoom": 6.2,
-                "lng": 115.557,
-                "lat": 31.241
-              },
-              {
-                "atMs": 67634,
-                "eventId": "kmt-attack-zhongyuan-1946-06-26",
-                "date": "1946-06-26",
-                "toDate": "1946-07-10",
-                "zoom": 6.2,
-                "lng": 111.227,
-                "lat": 30.777
-              }
-            ]
-          },
           "pauseAfterMs": 700
         }
       ]

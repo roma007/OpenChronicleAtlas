@@ -1,68 +1,15 @@
-## 2026-12-20 · 七七决议与东北土地改革补全（2 事件 / 重录 c11s1）
+## 2026-12-20 · 解放战争专题回滚未经实证补全（恢复 113 事件 / 88 路线）
 
-### Added / Fixed
-- 修订 `ccp-july-7-resolution-1946-07-07`：东北局 1946 年 7 月哈尔滨扩大会议形成决议稿上报党中央，毛泽东亲自执笔修改定稿为《东北的形势和任务》，7 月 7 日通过；澄清和战问题混乱思想，确立发动群众、建立巩固根据地工作方针与运动战作战方针；补《毛泽东年谱》来源。
-- 新增事件 137→**139**：`northeast-cadres-countryside-1946-07-15`（一万二千名干部走出城市、换上农民衣服、组成下乡工作团）、`fuyu-land-reform-1946-08-15`（吉林扶余县土地改革、参军支前），均月精度、`routeEvent:false`、3 条来源；`fuyu` 挂 `liberated-peasants`。
-- 重录 `c11s1`（原第 6 句改为 3 句：东北局会议/毛泽东修改、决议意义、干部下乡与扶余土改），重建 timing/cues 与配乐 `lw-11.m4a`（189.1s）；故事 **12 章 43 段 / 194 句 / 8427 字 / 1952.4 秒**，5 段试听不变。
-- 文档：`docs/research/2026-12-20-七七决议与东北土改补全.md`、`docs/conversations/2026-12-20-七七决议与东北土改补全.md`；更新 `ATTRIBUTION.md` 与前序笔记口径。
-
-### Verification
-- `pnpm validate:data` 通过（14 专题 / 3034 事件 / 1779 路线段；14 故事 / 738 段；liberation-war 139 事件 / 92 路线段 / 16 实体）。
-- `check:story --atlas liberation-war --strict` J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
-- `pnpm build:search-index`：`dataVersion` `2026-12-20-96b03d68b1ba`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
-
-## 2026-12-20 · 其他战役行军路线审视与补全（137 事件 / 92 路线）
-
-### Changed / Fixed
-- 按四平思路审视其他战役「开战前双方不在战场、需先开进/集结」：新增 7 条集结/开进事件（定陶菏泽、莱芜临沂、孟良崮坦埠、沙土集郓城、济南泰安、临汾翼城、张家口涞源），事件 130→**137**。
-- 修改 10 个战役的解放军开进路线（上党、邯郸、定陶、莱芜、孟良崮、沙土集、济南、临汾、太原、张家口），上党/临汾补国民党军援军/防御线；新增国民党军 #32 菏泽—沙土集、#33 临汾防御，路线 90→**92**；`linfen-campaign`、`shatuji-campaign` 补 `kmt-forces`。
-- 新增事件以 `bind` 绑入既有旁白段，不改文本、不重录音频与时间轴；故事仍 12 章 43 段 / 192 句 / 8273 字 / 1918.7 秒，5 段试听不变。
-- 文档：`docs/research/2026-12-20-解放战争其他战役行军路线审视与补全.md`、`docs/conversations/2026-12-20-其他战役行军路线补全.md`；更新 `ATTRIBUTION.md` 与前序笔记口径。
+### Removed / Reverted
+- 因后续 5 次补全（土地改革章、四平决策章、四平路线补正、其他战役开进路线、七七决议与东北土改）缺少逐条原始文献实证，按「实证不够宁可不要」原则回滚至 `b3b3de24` 基线。
+- 事件 139→**113**（移除 26 条新增事件并恢复既有事件字段）、路线 92→**88**、实体 16→**15**（移除 `liberated-peasants`）；故事 12 章 43 段→**10 章 37 段 / 160 句 / 6624 字 / 1546.6 秒**。
+- 删除新增音频 `c10s1..c10s4`、`c11s1..c11s2` 及 timing、配乐 `lw-10.m4a`、`lw-11.m4a`、故事源 `liberation-war-ch10.mjs`、`liberation-war-ch11.mjs` 与对应研究/对话文档。
+- 文档：`docs/research/2026-12-20-解放战争专题回滚未经实证补全.md`、`docs/conversations/2026-12-20-回滚未经实证补全.md`；更新 `ATTRIBUTION.md`。
 
 ### Verification
-- `pnpm validate:data` 通过（14 专题 / 3032 事件 / 1779 路线段；14 故事 / 738 段；liberation-war 137 事件 / 92 路线段 / 16 实体）。
-- `check:story --atlas liberation-war --strict` J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
-- `pnpm build:search-index`：`dataVersion` `2026-12-20-47363363fa4c`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
-
-## 2026-12-20 · 四平战役部队行军路线补正（4 事件 / 路线 90 / 重录 2 段）
-
-### Fixed
-- 事件 126→**130**：新增 `liaobei-march-siping-1946-03-15`、`siping-liberation-1946-03-17`、`kmt-enters-shenyang-1946-03-13`、`kmt-siping-offensive-1946-04-18`；说明四平保卫战前国共双方部队并不都在四平：民主联军原分散北满/西满/东满/南满，辽北军区部队 3 月中旬自郑家屯开进、3 月 17 日进占四平；国民党军 3 月 13 日进占沈阳后沿中长铁路经铁岭、开原、昌图推进，4 月 18 日进攻四平。
-- 路线 89→**90**：新增第四野战军 #10「郑家屯—四平」1946-03-15—03-17；修订第四野战军 #1 为北满部队增援；国民党军 #11 细化为「沈阳—铁岭—开原—昌图—四平」1946-03-13—04-18；保留 #31 四平—长春。
-- 重录 `c11s1`（6 句，增补双方部署与集结说明）、`c11s2`（7 句，第 3 句细化国民党军自沈阳推进）并重建 timing/cues 与 `lw-11.m4a`（155.4s）；故事 **12 章 43 段 / 192 句 / 8273 字 / 1918.7 秒**。
-- 文档：`docs/research/2026-12-20-四平战役部队行军路线补正.md`、`docs/conversations/2026-12-20-四平战役部队行军路线补正.md`；更新 `ATTRIBUTION.md` 与审视笔记口径。
-
-### Verification
-- `pnpm validate:data` 通过（14 专题 / 3025 事件 / 1779 路线段；liberation-war 130 事件 / 90 路线段 / 16 实体）。
-- `check:story --atlas liberation-war --strict`：43 段 / 192 句 / 1918.7s，J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 54 句 + 5 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
-- `pnpm build:search-index`：`dataVersion` `2026-12-20-17578c7f0a5d`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
-
-## 2026-12-20 · 四平战役决策补全（7 事件 / 第 12 章 2 段）
-
-### Added
-- 事件 119→**126**：新增 `ccp-northeast-base-policy-1945-12-28`、`ccp-july-7-resolution-1946-07-07`、`kmt-cec-second-plenum-1946-03-01`、`kmt-chiang-report-1946-04-01`、`kmt-capture-siping-1946-05-19`、`kmt-capture-changchun-1946-05-23`、`northeast-ceasefire-1946-06-06`；补全 `siping-defence-1946-03-17` 决策与战役经过。
-- 路线 88→**89**：国民党军 #11 四平进攻结束日延至 1946-05-19；新增 #31 四平—长春。
-- 语音讲解 11 章 41 段→**12 章 43 段 / 191 句 / 8193 字 / 1899.8 秒**：新增 `scripts/story-src/liberation-war-ch11.mjs`「四平战役：国共双方如何决策（1945—1946）」2 段；录 `c11s1`、`c11s2` 与 timing；新增配乐 `audio/music/lw-11.m4a`（136.5s）。
-- 文档：`docs/research/2026-12-20-解放战争专题四平战役决策补全.md`、`docs/conversations/2026-12-20-四平战役决策补全.md`；更新 `ATTRIBUTION.md` 与前序笔记口径。
-
-### Verification
-- `pnpm validate:data` 通过（14 专题 / 3021 事件 / 1779 路线段；14 故事 / 736 段；liberation-war 126 事件 / 89 路线段 / 16 实体）。
-- `check:story --atlas liberation-war --strict`：43 段 / 191 句 / 1899.8s，J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 54 句 + 5 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm validate:data` 通过（14 专题 / 3008 事件 / 1779 路线段；14 故事 / 732 段；liberation-war 113 事件 / 88 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 160 句 / 1546.6s，J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 49 句 + 4 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
 - `pnpm build:search-index` 更新 `dataVersion`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
-
-## 2026-12-20 · 解放战争专题补全土地改革（6 事件 / 第 11 章 4 段）
-
-### Added
-- 事件 113→**119**：新增 `rent-reduction-production-1945-11-07`、`land-reform-left-deviation-1948-01-12`、`party-policy-issues-1948-01-18`、`new-area-land-reform-outline-1948-02-15`、`jinsui-cadre-speech-1948-04-01`、`land-reform-and-party-rectification-1948-05-25`（均 3 条来源、`routeEvent:false`）；补写 `common-program` 土地所有制条款、`land-law-outline` 分配与保护工商业条款、`seven-second-plenum` 新区土改方针。
-- 主体 15→**16**：新增 `liberated-peasants`「解放区农民」；五四指示、土地法大纲、共同纲领等事件并挂该主体。
-- 语音讲解 10 章 37 段→**11 章 41 段 / 179 句 / 7601 字 / 1765.3 秒**：新增 `scripts/story-src/liberation-war-ch10.mjs`「土地改革：从减租减息到耕者有其田（1945—1949）」4 段；录 `c10s1..c10s4` 并生成 4 份 timing；新增配乐 `audio/music/lw-10.m4a`（E 小调，220.7s）。
-- 文档：`docs/research/2026-12-20-解放战争专题土地改革补全.md`、`docs/conversations/2026-12-20-解放战争专题土地改革补全.md`；更新 `ATTRIBUTION.md` 与研究笔记口径。
-
-### Verification
-- `pnpm validate:data` 通过（14 专题 / 3014 事件 / 1779 路线段；14 故事 / 736 段；liberation-war 119 事件 / 88 路线段 / 16 实体）。
-- `check:story --atlas liberation-war --strict`：41 段 / 179 句 / 1765.3s，J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 49 句 + 4 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
-- 41 份 timing 与文本逐字一致；41 处 50—51ms 句间边界重叠；11 章配乐=旁白+2.0s；5 段试听 12.2%。
-- `pnpm build:search-index`：`dataVersion` `2026-12-20-d6d9a5b727b5`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
 
 ## 2026-12-20 · 解放战争专题第二轮多角色再审视与修订
 
