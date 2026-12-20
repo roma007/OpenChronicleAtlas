@@ -1,3 +1,16 @@
+## 2026-12-20 · 四平战役部队行军路线补正（4 事件 / 路线 90 / 重录 2 段）
+
+### Fixed
+- 事件 126→**130**：新增 `liaobei-march-siping-1946-03-15`、`siping-liberation-1946-03-17`、`kmt-enters-shenyang-1946-03-13`、`kmt-siping-offensive-1946-04-18`；说明四平保卫战前国共双方部队并不都在四平：民主联军原分散北满/西满/东满/南满，辽北军区部队 3 月中旬自郑家屯开进、3 月 17 日进占四平；国民党军 3 月 13 日进占沈阳后沿中长铁路经铁岭、开原、昌图推进，4 月 18 日进攻四平。
+- 路线 89→**90**：新增第四野战军 #10「郑家屯—四平」1946-03-15—03-17；修订第四野战军 #1 为北满部队增援；国民党军 #11 细化为「沈阳—铁岭—开原—昌图—四平」1946-03-13—04-18；保留 #31 四平—长春。
+- 重录 `c11s1`（6 句，增补双方部署与集结说明）、`c11s2`（7 句，第 3 句细化国民党军自沈阳推进）并重建 timing/cues 与 `lw-11.m4a`（155.4s）；故事 **12 章 43 段 / 192 句 / 8273 字 / 1918.7 秒**。
+- 文档：`docs/research/2026-12-20-四平战役部队行军路线补正.md`、`docs/conversations/2026-12-20-四平战役部队行军路线补正.md`；更新 `ATTRIBUTION.md` 与审视笔记口径。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3025 事件 / 1779 路线段；liberation-war 130 事件 / 90 路线段 / 16 实体）。
+- `check:story --atlas liberation-war --strict`：43 段 / 192 句 / 1918.7s，J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 54 句 + 5 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`：`dataVersion` `2026-12-20-17578c7f0a5d`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
+
 ## 2026-12-20 · 四平战役决策补全（7 事件 / 第 12 章 2 段）
 
 ### Added

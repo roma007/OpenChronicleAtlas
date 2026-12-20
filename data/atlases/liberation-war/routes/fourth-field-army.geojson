@@ -7,6 +7,44 @@
         "type": "LineString",
         "coordinates": [
           [
+            123.5,
+            43.52
+          ],
+          [
+            123.95,
+            43.35
+          ],
+          [
+            124.35,
+            43.17
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1946-03-15",
+        "endDate": "1946-03-17",
+        "order": 10,
+        "segmentType": "advance",
+        "name": {
+          "zh": "郑家屯—四平（辽北军区部队开进）",
+          "en": "Zhengjiatun–Siping (Liaobei troops advance)"
+        },
+        "description": {
+          "zh": "辽北军区部队自郑家屯（今吉林双辽）向四平开进，3 月 17 日进占四平。路线为示意简化。",
+          "en": "Liaobei Military Region troops advanced from Zhengjiatun towards Siping and entered the city on 17 March. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             126.63,
             45.75
           ],
@@ -27,12 +65,12 @@
         "order": 1,
         "segmentType": "advance",
         "name": {
-          "zh": "哈尔滨—四平",
-          "en": "Harbin–Siping"
+          "zh": "哈尔滨—长春—四平（北满部队增援）",
+          "en": "Harbin–Changchun–Siping (northern Manchuria reinforcement)"
         },
         "description": {
-          "zh": "路线为示意简化。",
-          "en": "Schematic route, for illustration only."
+          "zh": "东北民主联军北满部队自哈尔滨经长春向四平方向增援；路线为示意简化，不代表全部参战部队。",
+          "en": "Northeast Democratic United Army troops from northern Manchuria moved from Harbin via Changchun towards Siping; schematic route, not all participating units."
         },
         "extensions": {
           "precision": "schematic"
