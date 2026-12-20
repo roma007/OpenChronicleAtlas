@@ -29,6 +29,7 @@ import { ch7 } from './story-src/liberation-war-ch7.mjs';
 import { ch8 } from './story-src/liberation-war-ch8.mjs';
 import { ch9 } from './story-src/liberation-war-ch9.mjs';
 import { ch10 } from './story-src/liberation-war-ch10.mjs';
+import { ch11 } from './story-src/liberation-war-ch11.mjs';
 
 const root = process.cwd();
 const atlasDir = path.join(root, 'data/atlases/liberation-war');
@@ -36,7 +37,7 @@ const events = JSON.parse(fs.readFileSync(path.join(atlasDir, 'events/events.jso
 const eventsById = new Map(events.map((e) => [e.id, e]));
 const manifest = JSON.parse(fs.readFileSync(path.join(atlasDir, 'manifest.json'), 'utf8'));
 
-const chapters = [ch0, ch1, ch2, ch3, ch4, ch5, ch6, ch7, ch8, ch9, ch10];
+const chapters = [ch0, ch1, ch2, ch3, ch4, ch5, ch6, ch7, ch8, ch9, ch10, ch11];
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);

@@ -1,3 +1,16 @@
+## 2026-12-20 · 四平战役决策补全（7 事件 / 第 12 章 2 段）
+
+### Added
+- 事件 119→**126**：新增 `ccp-northeast-base-policy-1945-12-28`、`ccp-july-7-resolution-1946-07-07`、`kmt-cec-second-plenum-1946-03-01`、`kmt-chiang-report-1946-04-01`、`kmt-capture-siping-1946-05-19`、`kmt-capture-changchun-1946-05-23`、`northeast-ceasefire-1946-06-06`；补全 `siping-defence-1946-03-17` 决策与战役经过。
+- 路线 88→**89**：国民党军 #11 四平进攻结束日延至 1946-05-19；新增 #31 四平—长春。
+- 语音讲解 11 章 41 段→**12 章 43 段 / 191 句 / 8193 字 / 1899.8 秒**：新增 `scripts/story-src/liberation-war-ch11.mjs`「四平战役：国共双方如何决策（1945—1946）」2 段；录 `c11s1`、`c11s2` 与 timing；新增配乐 `audio/music/lw-11.m4a`（136.5s）。
+- 文档：`docs/research/2026-12-20-解放战争专题四平战役决策补全.md`、`docs/conversations/2026-12-20-四平战役决策补全.md`；更新 `ATTRIBUTION.md` 与前序笔记口径。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3021 事件 / 1779 路线段；14 故事 / 736 段；liberation-war 126 事件 / 89 路线段 / 16 实体）。
+- `check:story --atlas liberation-war --strict`：43 段 / 191 句 / 1899.8s，J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 54 句 + 5 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index` 更新 `dataVersion`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
+
 ## 2026-12-20 · 解放战争专题补全土地改革（6 事件 / 第 11 章 4 段）
 
 ### Added

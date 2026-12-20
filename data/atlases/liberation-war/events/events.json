@@ -887,6 +887,58 @@
     "endDate": "1947-01-07"
   },
   {
+    "id": "ccp-northeast-base-policy-1945-12-28",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央发出《建立巩固的东北根据地》指示",
+      "en": "CCP Central Committee issues directive on building consolidated base areas in the Northeast"
+    },
+    "date": "1945-12-28",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "毛泽东为中共中央起草指示，提出把东北工作重心放在距离国民党占领中心较远的城市和广大乡村。",
+      "en": "Mao Zedong drafted a Central Committee directive to place the Northeast work focus in cities and rural areas distant from Nationalist-held centres."
+    },
+    "description": {
+      "zh": "1945 年 12 月 28 日，毛泽东为中共中央起草《建立巩固的东北根据地》的党内指示，提出把工作重心放在距离国民党占领中心较远的城市和广大乡村，发动群众、建立巩固的根据地。这一方针后来被概括为「让开大路，占领两厢」。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "解放战争时期著作与党内指示"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北根据地与四平保卫战"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "ceasefire-order-1946-01-10",
     "atlasId": "liberation-war",
     "name": {
@@ -1050,6 +1102,58 @@
     }
   },
   {
+    "id": "kmt-cec-second-plenum-1946-03-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党六届二中全会",
+      "en": "Second Plenary Session of the KMT Sixth Central Executive Committee"
+    },
+    "date": "1946-03-01",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "kmt-government"
+    ],
+    "category": "会议",
+    "summary": {
+      "zh": "国民党六届二中全会在重庆举行，通过决议坚持一党专政和军令政令统一，否定政协协议的部分民主原则。",
+      "en": "The KMT Sixth Central Executive Committee’s Second Plenum met in Chongqing and reaffirmed one-party rule and unified military-administrative authority."
+    },
+    "description": {
+      "zh": "1946 年 3 月 1 日至 17 日，国民党六届二中全会在重庆举行。会议通过《对于政协会议报告之决议》等文件，坚持国民党一党专政和军令政令统一，否定政协协议中关于宪法草案等民主原则，为国民党在东北坚持武力接收、扩大军事行动提供了党内依据。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北根据地与四平保卫战"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      },
+      {
+        "title": "新华网「党史上的今天」专栏",
+        "author": "新华网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    },
+    "endDate": "1946-03-17"
+  },
+  {
     "id": "siping-defence-1946-03-17",
     "atlasId": "liberation-war",
     "name": {
@@ -1075,7 +1179,7 @@
       "en": "The Northeast Democratic United Army fought a defensive battle at Siping."
     },
     "description": {
-      "zh": "1946 年 3 月至 5 月，东北民主联军在四平地区抗击国民党军进攻。四平保卫战历时月余，东北民主联军随后撤出四平、长春，主力转向松花江以北建立根据地。路线为示意简化。"
+      "zh": "1946 年 3 月 17 日东北民主联军进占四平；4 月 18 日国民党军新编第一军、第七十一军等部向四平发起进攻。中共中央从东北全局和国共谈判需要出发，连续电示东北局和林彪，要求坚守四平、争取有利条件；东北民主联军在四平地区顽强抗击一个多月，5 月 18 日撤出四平，保存了有生力量。路线为示意简化。"
     },
     "sources": [
       {
@@ -1100,6 +1204,57 @@
       "routeEvent": true
     },
     "endDate": "1946-05-18"
+  },
+  {
+    "id": "kmt-chiang-report-1946-04-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "蒋介石在国民参政会作报告",
+      "en": "Chiang Kai-shek reports to the People’s Political Council"
+    },
+    "date": "1946-04-01",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "kmt-government"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "蒋介石在重庆国民参政会作报告，坚持东北主权必须由国民政府完整接收，拒绝中共及中间党派关于东北停战的建议。",
+      "en": "Chiang Kai-shek insisted in his report that the National Government receive full sovereignty in the Northeast and rejected proposals for a ceasefire there."
+    },
+    "description": {
+      "zh": "1946 年 4 月 1 日，蒋介石在重庆国民参政会第四届第二次会议上作报告，坚持东北主权必须由国民政府完整接收，拒绝中共及中间党派关于东北停战的建议，宣称在东北接收完成前不能停止军事行动，为国民党军在东北扩大进攻定下基调。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北根据地与四平保卫战"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      },
+      {
+        "title": "新华网「党史上的今天」专栏",
+        "author": "新华网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
   },
   {
     "id": "harbin-liberation-1946-04-28",
@@ -1196,6 +1351,161 @@
         "title": "《中国新民主主义革命时期根据地法制文献选编》",
         "author": "韩延龙、常兆儒编",
         "note": "土地政策与共同纲领文献"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "kmt-capture-siping-1946-05-19",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军进占四平",
+      "en": "Nationalist troops enter Siping"
+    },
+    "date": "1946-05-19",
+    "location": {
+      "lng": 124.35,
+      "lat": 43.17,
+      "place": {
+        "zh": "吉林四平",
+        "en": "Siping, Jilin"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "东北民主联军撤出后，国民党军进占四平。",
+      "en": "After the Northeast Democratic United Army withdrew, Nationalist troops entered Siping."
+    },
+    "description": {
+      "zh": "1946 年 5 月 19 日，国民党军进占四平。此前东北民主联军在四平地区抗击国民党军进攻一个多月，5 月 18 日撤出四平，主力向北转移至松花江以北。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北根据地与四平保卫战"
+      },
+      {
+        "title": "中国军网「军史上的今天」",
+        "author": "解放军报·中国军网",
+        "note": "四平保卫战与东北战场日期核对"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "kmt-capture-changchun-1946-05-23",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军占领长春",
+      "en": "Nationalist troops occupy Changchun"
+    },
+    "date": "1946-05-23",
+    "location": {
+      "lng": 125.32,
+      "lat": 43.82,
+      "place": {
+        "zh": "吉林长春",
+        "en": "Changchun, Jilin"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "国民党军进占长春，东北民主联军主力撤至松花江以北。",
+      "en": "Nationalist troops occupied Changchun as the Northeast Democratic United Army withdrew north of the Songhua River."
+    },
+    "description": {
+      "zh": "1946 年 5 月 23 日，国民党军占领长春。东北民主联军主力撤至松花江以北，逐步转入农村根据地建设，东北战局进入长期对峙阶段。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北根据地与四平保卫战"
+      },
+      {
+        "title": "中国军网「军史上的今天」",
+        "author": "解放军报·中国军网",
+        "note": "四平保卫战与东北战场日期核对"
+      },
+      {
+        "title": "新华网「党史上的今天」专栏",
+        "author": "新华网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "northeast-ceasefire-1946-06-06",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "东北停战十五天协议",
+      "en": "Fifteen-day truce in the Northeast"
+    },
+    "date": "1946-06-06",
+    "location": {
+      "lng": 118.78,
+      "lat": 32.06,
+      "place": {
+        "zh": "江苏南京",
+        "en": "Nanjing, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "ccp-central",
+      "kmt-government",
+      "us-mediation"
+    ],
+    "category": "外交",
+    "summary": {
+      "zh": "在国内外压力与马歇尔调停下，国共双方同意自六月七日起在东北停战十五天。",
+      "en": "Under domestic and international pressure and Marshall’s mediation, the KMT and CCP agreed to a fifteen-day truce in the Northeast from 7 June."
+    },
+    "description": {
+      "zh": "1946 年 6 月 6 日，在国内外舆论压力和美国特使马歇尔调停下，国共双方分别发表声明，同意自 6 月 7 日正午起在东北停战十五天。停战并未解决东北根本分歧，6 月 26 日国民党军大举进攻中原解放区，全面内战爆发。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北根据地与四平保卫战"
+      },
+      {
+        "title": "新华网「党史上的今天」专栏",
+        "author": "新华网",
+        "note": "日期与事件要点核对"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
       }
     ],
     "importance": 2,
@@ -1308,6 +1618,58 @@
       "routeEvent": true
     },
     "endDate": "1946-07-29"
+  },
+  {
+    "id": "ccp-july-7-resolution-1946-07-07",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "东北局通过《东北的形势和任务》（七七决议）",
+      "en": "Northeast Bureau adopts the July 7 Resolution"
+    },
+    "date": "1946-07-07",
+    "location": {
+      "lng": 126.63,
+      "lat": 45.75,
+      "place": {
+        "zh": "黑龙江哈尔滨",
+        "en": "Harbin, Heilongjiang"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "会议",
+    "summary": {
+      "zh": "东北局扩大会议通过陈云起草的决议，决定把工作重心放在农村，发动群众建立巩固的东北根据地。",
+      "en": "The enlarged Northeast Bureau meeting adopted a resolution drafted by Chen Yun to put the work focus in the countryside and build consolidated base areas."
+    },
+    "description": {
+      "zh": "1946 年 7 月 7 日，中共中央东北局在哈尔滨召开扩大会议，通过陈云起草的《东北的形势和任务》决议，即七七决议。决议总结四平撤退后的形势，提出把工作重心放在农村，发动农民群众、实行土地改革、建立巩固的东北根据地，为东北解放战争转入长期斗争奠定基础。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北根据地与四平保卫战"
+      },
+      {
+        "title": "《陈云文选》第一卷",
+        "author": "陈云",
+        "year": 1984,
+        "note": "《东北的形势和任务》（1946-07-07）"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
   },
   {
     "id": "suzhong-campaign-1946-07-13",
