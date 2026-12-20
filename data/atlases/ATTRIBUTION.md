@@ -315,14 +315,14 @@ ODbL 只适用于上述 OSM 派生几何；事件文本（项目自有）按 [`L
   时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
 - 显式标识：播放器显示「AI 语音」；隐式标识：m4a `comment` 写入 `TC260:AIGC`。
 
-解放战争专题首版讲解音频（10 章 / 37 段 / 160 句 / 6607 字 / 约 25.7 分钟；2026-12-19）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
+解放战争专题讲解音频（11 章 / 41 段 / 179 句 / 7601 字 / 约 29.4 分钟；2026-12-19 初版，2026-12-20 增补土地改革章）同由 Edge TTS `zh-CN-YunjianNeural` 生成：
 
-- 文本：由 `scripts/story-src/liberation-war-ch0.mjs` 至 `liberation-war-ch9.mjs` 生成，对照
-  `data/atlases/liberation-war/events/events.json` 全部 109 条事件（每条 3—4 条独立来源），
+- 文本：由 `scripts/story-src/liberation-war-ch0.mjs` 至 `liberation-war-ch10.mjs` 生成，对照
+  `data/atlases/liberation-war/events/events.json` 全部 119 条事件（每条 3—4 条独立来源，含 2026-12-20 补入的 6 条土地改革事件），
   经 `scripts/build-liberation-war-story.mjs` 写入 `data/atlases/liberation-war/stories/liberation-war.json`；
 - 音频：`data/atlases/liberation-war/audio/<段id>-yunjian.m4a`（与长征专题同规格：
   `loudnorm=I=-19:TP=-1:LRA=11`、44.1kHz 单声道 AAC 96kbps），句级时间戳 `<段id>-yunjian.timing.json`；
-- 配乐：`data/atlases/liberation-war/audio/music/lw-00.m4a` … `lw-09.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps 立体声，
+- 配乐：`data/atlases/liberation-war/audio/music/lw-00.m4a` … `lw-10.m4a`（`scripts/promo/docu/score.py` 原创合成，AAC 64kbps 立体声，
   时长＝各章旁白 + 2s，D/C/E/G 小调轮换）；
 - 2026-12-20 第二轮再审视：重绘解放区遮罩阶段三/四（补陕北、江淮、西安、长沙、南昌、福州），仍为示意面；重录 `c3s2`、`c9s2` 并重建 `lw-03`、`lw-09`。
 - 遮罩：`data/atlases/liberation-war/territories/liberated-areas.geojson`（5 期解放区范围示意面，本项目据 1945—1949 年大势手绘，`precision: schematic`，非实际控制线；无外国占领区遮罩）。

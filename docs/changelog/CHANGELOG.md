@@ -1,3 +1,17 @@
+## 2026-12-20 · 解放战争专题补全土地改革（6 事件 / 第 11 章 4 段）
+
+### Added
+- 事件 113→**119**：新增 `rent-reduction-production-1945-11-07`、`land-reform-left-deviation-1948-01-12`、`party-policy-issues-1948-01-18`、`new-area-land-reform-outline-1948-02-15`、`jinsui-cadre-speech-1948-04-01`、`land-reform-and-party-rectification-1948-05-25`（均 3 条来源、`routeEvent:false`）；补写 `common-program` 土地所有制条款、`land-law-outline` 分配与保护工商业条款、`seven-second-plenum` 新区土改方针。
+- 主体 15→**16**：新增 `liberated-peasants`「解放区农民」；五四指示、土地法大纲、共同纲领等事件并挂该主体。
+- 语音讲解 10 章 37 段→**11 章 41 段 / 179 句 / 7601 字 / 1765.3 秒**：新增 `scripts/story-src/liberation-war-ch10.mjs`「土地改革：从减租减息到耕者有其田（1945—1949）」4 段；录 `c10s1..c10s4` 并生成 4 份 timing；新增配乐 `audio/music/lw-10.m4a`（E 小调，220.7s）。
+- 文档：`docs/research/2026-12-20-解放战争专题土地改革补全.md`、`docs/conversations/2026-12-20-解放战争专题土地改革补全.md`；更新 `ATTRIBUTION.md` 与研究笔记口径。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3014 事件 / 1779 路线段；14 故事 / 736 段；liberation-war 119 事件 / 88 路线段 / 16 实体）。
+- `check:story --atlas liberation-war --strict`：41 段 / 179 句 / 1765.3s，J1/J2/J3/J4 全 0；`check:kmt --atlas liberation-war` 49 句 + 4 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- 41 份 timing 与文本逐字一致；41 处 50—51ms 句间边界重叠；11 章配乐=旁白+2.0s；5 段试听 12.2%。
+- `pnpm build:search-index`：`dataVersion` `2026-12-20-d6d9a5b727b5`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
+
 ## 2026-12-20 · 解放战争专题第二轮多角色再审视与修订
 
 ### Changed / Fixed

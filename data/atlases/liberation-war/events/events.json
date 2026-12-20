@@ -729,6 +729,59 @@
     "endDate": "1945-11-02"
   },
   {
+    "id": "rent-reduction-production-1945-11-07",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "减租和生产是保卫解放区的两件大事",
+      "en": "Rent reduction and production are two major tasks in defending the liberated areas"
+    },
+    "date": "1945-11-07",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central",
+      "liberated-peasants"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "中共中央强调减租和生产是保卫解放区的两件大事，各解放区继续开展减租减息运动。",
+      "en": "The CCP Central Committee stressed rent reduction and production as two major tasks in defending the liberated areas."
+    },
+    "description": {
+      "zh": "1945 年 11 月 7 日，毛泽东为中共中央起草党内指示《减租和生产是保卫解放区的两件大事》，指出只有减租和生产两件大事办好了，才能克服困难、援助战争。各解放区继续开展减租减息，减轻农民负担，为随后土地政策的转变准备了条件。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "解放战争时期著作与党内指示"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "土地改革与解放区建设"
+      },
+      {
+        "title": "新华网「党史上的今天」专栏",
+        "author": "新华网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "kunming-dec1-1945-12-01",
     "atlasId": "liberation-war",
     "name": {
@@ -1115,7 +1168,8 @@
       }
     },
     "entityIds": [
-      "ccp-central"
+      "ccp-central",
+      "liberated-peasants"
     ],
     "category": "政策",
     "summary": {
@@ -2678,7 +2732,8 @@
       }
     },
     "entityIds": [
-      "ccp-central"
+      "ccp-central",
+      "liberated-peasants"
     ],
     "category": "政策",
     "summary": {
@@ -2686,7 +2741,7 @@
       "en": "The CCP Central Committee promulgated the Outline Land Law abolishing feudal and semi-feudal land exploitation."
     },
     "description": {
-      "zh": "1947 年 10 月 10 日，中共中央公布《中国土地法大纲》，规定废除封建性及半封建性剥削的土地制度，实行耕者有其田的土地制度。此后解放区土地改革运动深入开展。"
+      "zh": "1947 年 10 月 10 日，中共中央公布《中国土地法大纲》，规定废除封建性及半封建性剥削的土地制度，没收地主土地并按人口平均分配，实行耕者有其田；同时规定保护工商业者的财产及其合法营业，不得侵犯。大纲公布后，解放区土地改革运动全面展开。"
     },
     "sources": [
       {
@@ -2871,6 +2926,162 @@
     "endDate": "1947-12-28"
   },
   {
+    "id": "land-reform-left-deviation-1948-01-12",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "任弼时作《土地改革中的几个问题》报告",
+      "en": "Ren Bishi delivers “Several Questions on Land Reform”"
+    },
+    "date": "1948-01-12",
+    "location": {
+      "lng": 110.17,
+      "lat": 37.76,
+      "place": {
+        "zh": "陕西米脂杨家沟",
+        "en": "Yangjiagou, Mizhi, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "任弼时在西北野战军前委扩大会议上就土地改革中的划阶级、团结中农和保护工商业等问题作报告。",
+      "en": "Ren Bishi reported on class analysis, uniting with middle peasants and protecting industry and commerce in land reform."
+    },
+    "description": {
+      "zh": "1948 年 1 月 12 日，任弼时在西北野战军前委扩大会议上作《土地改革中的几个问题》的报告，阐述划分阶级的标准，强调必须巩固地团结中农、保护工商业，纠正土地改革中出现的「左」的偏向。"
+    },
+    "sources": [
+      {
+        "title": "《任弼时选集》",
+        "author": "任弼时",
+        "year": 1987,
+        "note": "《土地改革中的几个问题》（1948-01-12）"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "土地改革与解放区建设"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "party-policy-issues-1948-01-18",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央《关于目前党的政策中的几个重要问题》",
+      "en": "CCP Central Committee issues “Several Important Questions in the Party’s Present Policy”"
+    },
+    "date": "1948-01-18",
+    "location": {
+      "lng": 110.17,
+      "lat": 37.76,
+      "place": {
+        "zh": "陕西米脂杨家沟",
+        "en": "Yangjiagou, Mizhi, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "中共中央发出党内指示，强调土地改革中必须避免对中农和中小工商业者的冒险政策。",
+      "en": "The CCP Central Committee stressed avoiding adventurist policies toward middle peasants and small and medium industry and commerce in land reform."
+    },
+    "description": {
+      "zh": "1948 年 1 月 18 日，中共中央发出毛泽东起草的《关于目前党的政策中的几个重要问题》的指示，对土地改革中的阶级路线、统一战线、政权建设和工商业政策等作出规定，要求避免对中农和中小工商业者采取任何冒险政策，保证土地改革健康发展。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "解放战争时期著作与党内指示"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "土地改革与解放区建设"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "new-area-land-reform-outline-1948-02-15",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央《新解放区土地改革要点》",
+      "en": "CCP Central Committee issues “Main Points of Land Reform in Newly Liberated Areas”"
+    },
+    "date": "1948-02-15",
+    "location": {
+      "lng": 110.17,
+      "lat": 37.76,
+      "place": {
+        "zh": "陕西米脂杨家沟",
+        "en": "Yangjiagou, Mizhi, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "中共中央提出新解放区土地改革要点，要求新区土改有步骤、有区别地进行。",
+      "en": "The CCP Central Committee set out step-by-step and differentiated guidelines for land reform in newly liberated areas."
+    },
+    "description": {
+      "zh": "1948 年 2 月 15 日，中共中央提出《新解放区土地改革要点》，规定新解放区土地改革应分阶段进行：先打击地主反动武装、清匪反霸，再实行减租减息，条件成熟后进行土地分配；同时强调中立富农、保护工商业，不得照搬老解放区办法。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "解放战争时期著作与党内指示"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "土地改革与解放区建设"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "yichuan-campaign-1948-02-24",
     "atlasId": "liberation-war",
     "name": {
@@ -3027,6 +3238,58 @@
     }
   },
   {
+    "id": "jinsui-cadre-speech-1948-04-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "毛泽东《在晋绥干部会议上的讲话》",
+      "en": "Mao Zedong speaks at the Jinsui Cadre Conference"
+    },
+    "date": "1948-04-01",
+    "location": {
+      "lng": 111.08,
+      "lat": 38.47,
+      "place": {
+        "zh": "山西兴县蔡家崖",
+        "en": "Caijiaya, Xingxian, Shanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "毛泽东在晋绥干部会议上完整提出土地改革总路线。",
+      "en": "Mao Zedong set out the general line for land reform at the Jinsui cadre conference."
+    },
+    "description": {
+      "zh": "1948 年 4 月 1 日，毛泽东在山西兴县蔡家崖召开的晋绥干部会议上讲话，完整提出土地改革总路线：依靠贫农，团结中农，有步骤地、有分别地消灭封建剥削制度，发展农业生产。讲话同时强调土地改革必须保护工商业和团结知识分子。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "解放战争时期著作与党内指示"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "土地改革与解放区建设"
+      },
+      {
+        "title": "新华网「党史上的今天」专栏",
+        "author": "新华网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "xifu-campaign-1948-04-16",
     "atlasId": "liberation-war",
     "name": {
@@ -3169,6 +3432,58 @@
         "author": "周恩来",
         "year": 1980,
         "note": "重庆谈判、政协与国共谈判文献"
+      },
+      {
+        "title": "中国共产党新闻网「党史上的今天」",
+        "author": "人民网·中国共产党新闻网",
+        "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "land-reform-and-party-rectification-1948-05-25",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央《一九四八年的土地改革工作和整党工作》",
+      "en": "CCP Central Committee issues the directive on land reform and Party consolidation in 1948"
+    },
+    "date": "1948-05-25",
+    "location": {
+      "lng": 114.03,
+      "lat": 38.35,
+      "place": {
+        "zh": "河北平山西柏坡",
+        "en": "Xibaipo, Pingshan, Hebei"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "中共中央发出指示，部署一九四八年土地改革和整党工作，规定新区土改分阶段进行。",
+      "en": "The CCP Central Committee issued a directive on land reform and Party consolidation in 1948, setting stages for land reform in newly liberated areas."
+    },
+    "description": {
+      "zh": "1948 年 5 月 25 日，中共中央发出《一九四八年的土地改革工作和整党工作》的指示，要求老区、半老区继续完成土地改革和整党任务，新区则先进行清匪反霸、减租减息，再根据需要和可能条件分配土地，把土地改革与生产、支前和政权建设结合起来。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "解放战争时期著作与党内指示"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "土地改革与解放区建设"
       },
       {
         "title": "中国共产党新闻网「党史上的今天」",
@@ -4502,7 +4817,7 @@
       "en": "The Second Plenary Session of the Seventh Central Committee met at Xibaipo and decided to shift the Party’s focus from countryside to cities."
     },
     "description": {
-      "zh": "1949 年 3 月 5 日至 13 日，中国共产党第七届中央委员会第二次全体会议在河北平山西柏坡举行。毛泽东作报告，提出夺取全国胜利后的基本政策，决定党的工作重心由乡村转移到城市。"
+      "zh": "1949 年 3 月 5 日至 13 日，中国共产党第七届中央委员会第二次全体会议在河北平山西柏坡举行。毛泽东作报告，提出夺取全国胜利后的基本政策，决定党的工作重心由乡村转移到城市，并指出新解放区应当先完成减租减息、条件成熟后再进行土地改革。"
     },
     "sources": [
       {
@@ -5741,7 +6056,8 @@
     },
     "entityIds": [
       "ccp-central",
-      "democratic-parties"
+      "democratic-parties",
+      "liberated-peasants"
     ],
     "category": "政治",
     "summary": {
@@ -5749,7 +6065,7 @@
       "en": "The CPPCC adopted the Common Program, serving as a provisional constitution."
     },
     "description": {
-      "zh": "1949 年 9 月 29 日，中国人民政治协商会议第一届全体会议通过《中国人民政治协商会议共同纲领》，规定中华人民共和国的国体、政体、经济政策和民族政策，在建国初期起临时宪法作用。"
+      "zh": "1949 年 9 月 29 日，中国人民政治协商会议第一届全体会议通过《中国人民政治协商会议共同纲领》，规定中华人民共和国的国体、政体、经济政策和民族政策，明确「有步骤地将封建半封建的土地所有制改变为农民的土地所有制」，在建国初期起临时宪法作用。"
     },
     "sources": [
       {
