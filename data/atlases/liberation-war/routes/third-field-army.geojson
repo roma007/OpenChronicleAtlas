@@ -546,6 +546,52 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.71,
+            36.98
+          ],
+          [
+            119.96,
+            36.79
+          ],
+          [
+            119.94,
+            37.18
+          ],
+          [
+            119.75,
+            36.38
+          ],
+          [
+            120.71,
+            36.98
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1947-09-01",
+        "endDate": "1947-12-26",
+        "order": 14,
+        "segmentType": "advance",
+        "name": {
+          "zh": "胶东保卫战（莱阳—平度—掖县—高密—莱阳）",
+          "en": "Jiaodong defence (Laiyang–Pingdu–Yexian–Gaomi–Laiyang)"
+        },
+        "description": {
+          "zh": "华东野战军东线兵团在胶东内线运动防御并转至外线，先后进行胶河战役、胶高追击战和莱阳战役。路线为示意简化。",
+          "en": "The East Front Corps defended Jiaodong in depth and shifted to the exterior, fighting the Jiaohe, Jiaoxian–Gaomi and Laiyang battles. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

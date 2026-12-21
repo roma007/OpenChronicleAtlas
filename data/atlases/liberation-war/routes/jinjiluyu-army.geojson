@@ -38,6 +38,40 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.99,
+            35.03
+          ],
+          [
+            111.51,
+            36.08
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "jinjiluyu-army",
+        "startDate": "1947-12-16",
+        "endDate": "1948-03-07",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "运城—临汾（转兵临汾）",
+          "en": "Yuncheng–Linfen (turning towards Linfen)"
+        },
+        "description": {
+          "zh": "运城战役后，晋冀鲁豫军区部队转兵临汾方向，1948年3月发起临汾战役。路线为示意简化。",
+          "en": "After the Yuncheng campaign the Shanxi–Hebei–Shandong–Henan Military Area forces turned towards Linfen, attacking it in March 1948. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

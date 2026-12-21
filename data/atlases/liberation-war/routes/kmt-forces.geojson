@@ -1250,6 +1250,136 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            119.1,
+            36.7
+          ],
+          [
+            119.75,
+            36.38
+          ],
+          [
+            119.96,
+            36.79
+          ],
+          [
+            120.71,
+            36.98
+          ],
+          [
+            121.39,
+            37.54
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-09-01",
+        "endDate": "1947-09-30",
+        "order": 32,
+        "segmentType": "advance",
+        "name": {
+          "zh": "胶东兵团九月攻势（潍县—高密—平度—莱阳—烟台）",
+          "en": "Jiaodong Army Group September offensive (Weixian–Gaomi–Pingdu–Laiyang–Yantai)"
+        },
+        "description": {
+          "zh": "国民党军胶东兵团整编第八、第九、第二十五、第五十四、第六十四师等部由潍县、高密、胶县一线向胶东解放区进攻。路线为示意简化。",
+          "en": "The Nationalist Jiaodong Army Group advanced from Weixian, Gaomi and Jiaoxian into the Jiaodong Liberated Area. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.51,
+            38.04
+          ],
+          [
+            114.99,
+            38.52
+          ],
+          [
+            115.03,
+            38.61
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-10-16",
+        "endDate": "1947-10-22",
+        "order": 33,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第三军北进清风店（石家庄—定县—清风店）",
+          "en": "3rd Army north to Qingfengdian (Shijiazhuang–Dingxian–Qingfengdian)"
+        },
+        "description": {
+          "zh": "国民党军第三军主力由石家庄北上，于清风店地区被围歼。路线为示意简化。",
+          "en": "The main force of the Nationalist 3rd Army moved north from Shijiazhuang and was destroyed at Qingfengdian. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.94,
+            35.01
+          ],
+          [
+            111.03,
+            35.01
+          ],
+          [
+            111.03,
+            35.06
+          ],
+          [
+            110.94,
+            35.06
+          ],
+          [
+            110.94,
+            35.01
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-12-16",
+        "endDate": "1947-12-28",
+        "order": 34,
+        "segmentType": "defense",
+        "name": {
+          "zh": "运城防御",
+          "en": "Defence of Yuncheng"
+        },
+        "description": {
+          "zh": "国民党军运城守军防御态势示意，非精确防线。",
+          "en": "Schematic Nationalist defence at Yuncheng, not an exact defence line."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

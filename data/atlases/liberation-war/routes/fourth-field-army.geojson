@@ -354,6 +354,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            126.63,
+            45.75
+          ],
+          [
+            125.32,
+            43.82
+          ],
+          [
+            124.35,
+            43.17
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1947-09-14",
+        "endDate": "1947-11-05",
+        "order": 10,
+        "segmentType": "advance",
+        "name": {
+          "zh": "哈尔滨—长春—四平（秋季攻势）",
+          "en": "Harbin–Changchun–Siping (autumn offensive)"
+        },
+        "description": {
+          "zh": "东北民主联军在中长、北宁两路沿线发动秋季攻势；本线仅示北满沿中长路方向。路线为示意简化。",
+          "en": "The Northeast Democratic United Army launched its autumn offensive along the Changchun–Shenyang and Beiping–Shenyang railways; this line shows only the northern axis along the Changchun–Shenyang railway. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
