@@ -1212,6 +1212,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.49,
+            36.6
+          ],
+          [
+            109.42,
+            36.78
+          ],
+          [
+            109.3207,
+            36.8639
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-03-21",
+        "endDate": "1947-03-21",
+        "order": 31,
+        "segmentType": "advance",
+        "name": {
+          "zh": "延安—安塞（西进寻战）",
+          "en": "Yan’an–Ansai (westward advance seeking battle)"
+        },
+        "description": {
+          "zh": "胡宗南误判西北野战兵团主力向安塞撤退，以5个旅向安塞方向急进寻战。路线为示意简化。",
+          "en": "Mistaking the feint for the main body, Hu Zongnan sent five brigades towards Ansai seeking battle. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

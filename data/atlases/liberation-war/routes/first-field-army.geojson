@@ -27,12 +27,12 @@
         "order": 1,
         "segmentType": "advance",
         "name": {
-          "zh": "延安—青化砭",
-          "en": "Yan’an–Qinghuabian"
+          "zh": "延安—青化砭（主力隐蔽集结）",
+          "en": "Yan’an–Qinghuabian (secret assembly of the main force)"
         },
         "description": {
-          "zh": "路线为示意简化。",
-          "en": "Schematic route, for illustration only."
+          "zh": "西北野战兵团撤出延安后，主力隐蔽集结于延安东北的甘谷驿、青化砭地区。路线为示意简化。",
+          "en": "After leaving Yan’an the main body of the Northwest Field Corps assembled secretly at Ganguyi and Qinghuabian northeast of Yan’an. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
@@ -487,6 +487,44 @@
         "description": {
           "zh": "路线为示意简化。",
           "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.49,
+            36.6
+          ],
+          [
+            109.42,
+            36.78
+          ],
+          [
+            109.3207,
+            36.8639
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1947-03-19",
+        "endDate": "1947-03-21",
+        "order": 13,
+        "segmentType": "advance",
+        "name": {
+          "zh": "延安—安塞（小部佯动诱敌）",
+          "en": "Yan’an–Ansai (feint by a small force)"
+        },
+        "description": {
+          "zh": "西北野战兵团以第一纵队独立第一旅第二团第二营佯装主力，向延安西北的安塞转移以迷惑敌人。路线为示意简化。",
+          "en": "A small force of the Northwest Field Corps feinted towards Ansai northwest of Yan’an to mislead the enemy. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
