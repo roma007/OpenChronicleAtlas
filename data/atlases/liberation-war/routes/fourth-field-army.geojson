@@ -430,6 +430,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            126.63,
+            45.75
+          ],
+          [
+            122.54,
+            42.38
+          ],
+          [
+            123.43,
+            41.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1947-12-15",
+        "endDate": "1948-03-15",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "哈尔滨—彰武—沈阳（冬季攻势）",
+          "en": "Harbin–Zhangwu–Shenyang (winter offensive)"
+        },
+        "description": {
+          "zh": "东北民主联军（1948年1月1日改称东北人民解放军）发起冬季攻势，首战包围法库、攻克彰武，后转兵辽南并收复四平、吉林，将敌压缩于长春、沈阳、锦州等孤立据点。路线为示意简化。",
+          "en": "The Northeast Democratic United Army (renamed Northeast PLA on 1 January 1948) launched its winter offensive, first taking Zhangwu, then turning south and recovering Siping and Jilin. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
