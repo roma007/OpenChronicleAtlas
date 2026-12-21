@@ -252,6 +252,48 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.1,
+            37.22
+          ],
+          [
+            110.99,
+            37.95
+          ],
+          [
+            114.2,
+            38.85
+          ],
+          [
+            114.03,
+            38.35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "ccp-central",
+        "startDate": "1947-03-29",
+        "endDate": "1947-07-12",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "枣林沟—晋绥—晋察冀—西柏坡（中央工委东进）",
+          "en": "Zaolingu–Jinsui–Jin-Cha-Ji–Xibaipo (Central Work Committee eastward)"
+        },
+        "description": {
+          "zh": "枣林沟会议后，刘少奇、朱德率中央工作委员会东渡黄河，经晋绥、晋察冀进入河北平山，后进驻西柏坡。路线为示意简化。",
+          "en": "After the Zaolingu meeting Liu Shaoqi and Zhu De led the Central Work Committee east across the Yellow River via Jinsui and Jin-Cha-Ji to Pingshan, Hebei, and then Xibaipo. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
