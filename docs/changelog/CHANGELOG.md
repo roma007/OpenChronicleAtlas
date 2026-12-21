@@ -1,3 +1,16 @@
+## 2026-12-21 · 陕北山东两翼重点进攻史实补正（重录 c2s1）
+
+### Fixed
+- 据共产党员网、党史学习教育官网（国家林业和草原局转载）、中国军网-中国国防报、中国共产党新闻网《中国共产党大事记·1947年》官方公开文本，修订 `kmt-yanan-offensive-1947-03-13`：名称改为「蒋介石令胡宗南三面进攻陕北解放区」，明确「二十五万人」「从南、西、北三面进攻陕北解放区」「国民党全面进攻改变为向陕北、山东两翼重点进攻」；来源补 4 条官方网络来源（含 URL 与访问日期）。
+- 修订 `kmt-shandong-offensive-1947-03-15` 摘要/描述，补明全面进攻受挫后改为两翼重点进攻及中国军网来源；`kmt-forces` #3 洛川—延安描述注明为南线主攻方向（几何未改，仍示意）。
+- 重写并重录 `c2s1` 第 1 句，重建 timing/cues 与第 2 章配乐 `lw-02.m4a`（227.4s，E 小调）；故事 **10 章 37 段 / 160 句 / 6648 字 / 1551.9 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-21-陕北山东两翼重点进攻史实补正.md`、`docs/conversations/2026-12-21-陕北山东两翼重点进攻史实补正.md`；更新 `ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3008 事件 / 1779 路线段；14 故事 / 732 段；liberation-war 113 事件 / 88 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 160 句 / 1551.9s，J1/J2/J3/J4 全 0；`check:kmt` 49 句 + 4 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`：`dataVersion` `2026-12-21-6ce5b5593045`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
+
 ## 2026-12-20 · 解放战争专题回滚未经实证补全（恢复 113 事件 / 88 路线）
 
 ### Removed / Reverted
