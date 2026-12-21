@@ -1380,6 +1380,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            124.72,
+            42.74
+          ],
+          [
+            124.5,
+            42.68
+          ],
+          [
+            124.35,
+            42.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-09-29",
+        "endDate": "1947-10-02",
+        "order": 35,
+        "segmentType": "defense",
+        "name": {
+          "zh": "第五十三军第一一六师西丰—郜家店—威远堡防御",
+          "en": "53rd Army 116th Division defence at Xifeng–Gaojiadian–Weiyuanbao"
+        },
+        "description": {
+          "zh": "国民党军第53军第116师在威远堡、郜家店、西丰一带的防御态势，师部驻威远堡；非精确防线。",
+          "en": "Schematic Nationalist 116th Division dispositions at Weiyuanbao, Gaojiadian and Xifeng, with the division HQ at Weiyuanbao."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

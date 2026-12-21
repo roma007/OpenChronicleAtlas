@@ -392,6 +392,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            125.13,
+            42.92
+          ],
+          [
+            125.53,
+            42.68
+          ],
+          [
+            124.35,
+            42.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1947-09-29",
+        "endDate": "1947-10-02",
+        "order": 11,
+        "segmentType": "advance",
+        "name": {
+          "zh": "辽源—东丰—威远堡（隐蔽奔袭）",
+          "en": "Liaoyuan–Dongfeng–Weiyuanbao (covert march)"
+        },
+        "description": {
+          "zh": "东北民主联军第3纵队从西安（今辽源）、东丰一带出发，冒雨昼夜强行军120余公里，直插威远堡。路线为示意简化。",
+          "en": "The 3rd Column marched over 120 km in rain from Xi’an (modern Liaoyuan) and Dongfeng straight to Weiyuanbao. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
