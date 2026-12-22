@@ -1,3 +1,20 @@
+## 2026-12-22 · 子养电、华野临颍整军与东南野战军决策补入（128 事件 / 100 路线 / 重录 c3s2）
+
+### Added / Fixed
+- 据中共延安市委党史研究室、中国青年报、文汇报/CCTV、中国军网、人民网党史《豫东战役》《粟裕“斗胆直陈”二三事》、学习时报、CCTV《粟裕与淮海战役》等官方公开来源，新增 4 条事件：
+  - `three-armies-central-plains-1947-12-30`（河南确山，军事）：刘邓、陈粟、陈谢三路大军各一部会师确山，五块新解放区连通，挺进中原战略展开基本完成；
+  - `huaye-rest-rectification-1948-01-08`（河南临颍，政治）：华野指挥机关及四个纵队在许昌、临颍、漯河一带休整约一个月，临颍前委扩大会议布置「三查三整」新式整军；
+  - `su-yu-ziyang-telegram-1948-01-22`（河南临颍，军事）：粟裕发出《对今后作战建军之意见》（子养电），建议三军忽集忽分、集中兵力在中原打大歼灭战；
+  - `southeast-field-army-order-1948-01-27`（陕西米脂杨家沟，军事，routeEvent:true）：中央军委电令粟裕率叶、王、陶三纵渡江南进，组成东南野战军，吸引敌20—30个旅回防江南（2月4日组建人事决定在描述注明）。
+- 事件 124→**128**；军事类 34→37、政治类 23→24、多主体 73→74、routeEvent:false 33→36；路线维持 100（东南野战军命令沿用 ccp-central 杨家沟既有路线）。
+- 语音：`c3s2` 10→14 句（新增确山会师、临颍整军、子养电、东南野战军电令四句），重录并重建 timing/cues 与第4章配乐 `lw-03.m4a`（383.2s，G小调）；`kmt-story.allow.json` 增「中央军委」误触发说明（例外 6→8）。故事 **10 章 37 段 / 177 句 / 7835 字 / 1817.1 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-22-子养电、华野临颍整军与东南野战军决策补入.md`、`docs/conversations/2026-12-22-子养电、华野临颍整军与东南野战军决策补入.md`；更新 `ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3023 事件 / 1820 路线段；14 故事 / 732 段；liberation-war 128 事件 / 100 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 177 句 / 1817.1s，J1/J2/J3/J4 全 0；`check:kmt` 51 句 + 8 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`：`dataVersion` `2026-12-22-b42bbbc32a82`；`typecheck`/`lint`/`test`/Web/桌面构建通过。
+
 ## 2026-12-21 · 神泉堡宣言细化与陈诚元旦文告、冬季攻势补正（124 事件 / 100 路线 / 重录 c3s1、c3s2）
 
 ### Added / Fixed
