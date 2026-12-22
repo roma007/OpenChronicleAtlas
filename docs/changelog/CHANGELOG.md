@@ -1,3 +1,36 @@
+## 2026-12-22 · 按书分节补全 P9：国共关系的最终破裂（229 事件 / 重录 c1s3—c1s6）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第二章第四节「国共关系的最终破裂」并参照《周恩来选集》上卷、《毛泽东选集》第四卷、《中国共产党历史》第一卷（1921—1949）、《中华民国史》第三编第六卷、《中美关系资料汇编》第一辑，新增 20 条事件（209→**229**）：
+  - `stuart-ambassador-1946-07-15`（南京，外交）：司徒雷登出任美国驻华大使；
+  - `stuart-five-person-proposal-1946-08-01`（南京，外交）：司徒雷登建议五人非正式小组，蒋介石提出最后通牒式条件；
+  - `truman-letter-arms-embargo-1946-08-10`（华盛顿，外交）：杜鲁门致蒋介石亲笔信并对华实施军火禁运；
+  - `five-person-group-formed-1946-08-29`（南京，政治）：国共美非正式五人小组成立但无法开谈；
+  - `marshall-shanghai-mediation-1946-10-09`（上海，外交）：马歇尔赴上海促周恩来回宁，调停渐趋淡出；
+  - `chiang-oct16-statement-1946-10-16`（南京，政治）：蒋介石发表处理时局八点办法；
+  - `ccp-oct18-statement-1946-10-18`（延安，政策）：中共中央声明拒绝蒋介石八点办法；
+  - `zhou-enlai-returns-nanjing-1946-10-21`（南京，政治）：周恩来返回南京继续谈判；
+  - `zhi-xian-guoda-opens-1946-11-15`（南京，会议）：国民党主导的制宪国大在南京开幕；
+  - `zhou-enlai-leaves-nanjing-1946-11-19`（南京，政治）：周恩来举行记者招待会并飞返延安，国共谈判实际中断；
+  - `zaoyuan-meeting-1946-11-21`（延安，会议）：枣园会议与中共中央确定「打」的方针；
+  - `truman-china-policy-statement-1946-12-18`（华盛顿，外交）：杜鲁门再次发表对华政策声明；
+  - `chiang-new-year-message-1947-01-01`（南京，政治）：蒋介石发表元旦文告与国民党和平攻势；
+  - `marshall-leaves-china-1947-01-08`（南京，外交）：马歇尔离华返美并发表声明；
+  - `kmt-peace-proposal-1947-01-15`（南京，政治）：蒋介石召集国民党政协代表商定重开谈判方案；
+  - `ccp-reject-peace-proposal-1947-01-16`（延安，政策）：中共中央指示对国民党和谈攻势绝不相信，陆定一声明重申条件；
+  - `military-executive-headquarters-dissolved-1947-01-29`（北平，军事）：军调部解散，中共人员撤离北平；
+  - `ccp-feb1-political-bureau-1947-02-01`（延安，会议）：中共中央政治局会议通过《关于时局和任务的指示》；
+  - `ccp-feb1-statement-1947-02-01`（延安，政策）：中共中央公开声明不承认国民党单独订立的外交协定；
+  - `kmt-expel-ccp-delegations-1947-02-27`（南京，政治）：国民党限令中共代表撤离，董必武一行离开南京。
+  - 路线维持 **130** 段：本节均为政治、会议、外交与机构撤并事项，全部 `routeEvent:false`，不硬造路线；未删除任何既有事件或路线。
+  - 语音：`c1s3` 13→14 句、`c1s4` 13→16 句、`c1s5` 9→17 句，新增 `c1s6` 8 句，重录并重建 timing/cues 与第 2 章配乐 `lw-01.m4a`（978.2s，C 小调）；`kmt-story.allow.json` 增 3 条说明（20→23 条）。故事 **10 章 38 段 / 273 句 / 13175 字 / 3028.6 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P9-国共关系的最终破裂.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P9-国共关系的最终破裂.md`；更新总计划、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3124 事件 / 1850 路线段；14 故事 / 733 段；liberation-war 229 事件 / 130 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：38 段 / 273 句 / 3028.6s，J1/J2/J3/J4 全 0；`check:kmt` 72 句 + 28 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-bba960bd71ac`）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P8：国民党的全面军事进攻（209 事件 / 130 路线 / 重录 c1s3、c1s4、c1s5）
 
 ### Added / Fixed
