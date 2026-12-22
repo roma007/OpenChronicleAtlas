@@ -436,6 +436,132 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.81,
+            34.81
+          ],
+          [
+            115.15,
+            34.65
+          ],
+          [
+            115.65,
+            34.41
+          ],
+          [
+            115.86,
+            34.4
+          ],
+          [
+            115.57,
+            35.07
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1946-08-10",
+        "endDate": "1946-08-22",
+        "order": 11,
+        "segmentType": "advance",
+        "name": {
+          "zh": "陇海战役（兰封—民权—商丘—虞城—定陶）",
+          "en": "Longhai campaign (Lanfeng–Minquan–Shangqiu–Yucheng–Dingtao)"
+        },
+        "description": {
+          "zh": "晋冀鲁豫野战军主力 3 个纵队出击陇海路豫东段，破路 300 余里后转至鲁西南。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.57,
+            35.07
+          ],
+          [
+            116.08,
+            35.43
+          ],
+          [
+            116.08,
+            35.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1946-09-29",
+        "endDate": "1946-10-07",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "巨野战役（定陶—龙堌集—巨野）",
+          "en": "Juye campaign (Dingtao–Longguji–Juye)"
+        },
+        "description": {
+          "zh": "晋冀鲁豫野战军自定陶东进，以 1 个纵队阻第 5 军于龙堌集，3 个纵队围攻整编第 11 师于张凤集。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.22,
+            35.35
+          ],
+          [
+            111.37,
+            35.62
+          ],
+          [
+            111.48,
+            35.64
+          ],
+          [
+            111.22,
+            35.35
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1946-07-13",
+        "endDate": "1946-09-30",
+        "order": 13,
+        "segmentType": "advance",
+        "name": {
+          "zh": "晋南三战三捷（闻喜—侯马—曲沃）",
+          "en": "Three victories in southern Shanxi (Wenxi–Houma–Quwo)"
+        },
+        "description": {
+          "zh": "陈赓部在同蒲路南段进行闻夏、同蒲、临浮等战役，三战三捷。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

@@ -76,6 +76,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.3,
+            40.08
+          ],
+          [
+            113.11,
+            40.99
+          ],
+          [
+            113.3,
+            40.08
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "jinchaji-army",
+        "startDate": "1946-08-01",
+        "endDate": "1946-09-16",
+        "order": 3,
+        "segmentType": "advance",
+        "name": {
+          "zh": "大同集宁战役（大同—集宁—大同）",
+          "en": "Datong–Jining campaign"
+        },
+        "description": {
+          "zh": "晋察冀、晋绥部队围攻大同，后集中兵力在集宁打援，9 月 13 日撤出集宁、16 日撤围大同。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

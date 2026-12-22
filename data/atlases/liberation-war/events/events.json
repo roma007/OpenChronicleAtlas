@@ -3274,6 +3274,68 @@
     }
   },
   {
+    "id": "wuhan-agreement-1946-05-10",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国共美三方宣化店调查并达成汉口协议",
+      "en": "Three-party inspection of Xuanhuadian and the Hankou agreement"
+    },
+    "date": "1946-05-10",
+    "location": {
+      "lng": 114.3,
+      "lat": 30.6,
+      "place": {
+        "zh": "湖北汉口",
+        "en": "Hankou, Hubei"
+      }
+    },
+    "entityIds": [
+      "ccp-central",
+      "kmt-government",
+      "us-mediation"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "5 月 5 日三方代表赴宣化店调查，10 日在汉口达成停止冲突、停止调动并划定对峙界线的协议。",
+      "en": "After inspecting Xuanhuadian on 5 May, the three parties agreed at Hankou on 10 May to stop fighting and troop movements and fix lines of contact."
+    },
+    "description": {
+      "zh": "1946 年 5 月 5 日，国、共、美三方代表前往宣化店实地调查中原地区局势；5 月 10 日在汉口达成协议，要求立即停止该地区的战斗和冲突、立即停止部队调动，并确定对峙部队之界线。协议只是暂时缓解了中原地区的紧张局势，并未使国民党放弃围歼中原部队的计划；陈诚即对俞大维表示，政府不能同意放一条路让李先念部去延安。此后随着东北战事进行，中原局势再度升温。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "中原调停与汉口协议"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "1946 年 5 月中原停战交涉"
+      },
+      {
+        "title": "《中原解放战争史》",
+        "author": "编写组",
+        "year": 2000,
+        "note": "宣化店调查与汉口协议"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "military-mediation-directive-1946-05-14",
     "atlasId": "liberation-war",
     "name": {
@@ -3751,6 +3813,66 @@
     }
   },
   {
+    "id": "ccp-zhongyuan-breakout-order-1946-06-23",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央指示中原部队立即突围",
+      "en": "CCP Central Committee orders the Central Plains forces to break out immediately"
+    },
+    "date": "1946-06-23",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.59,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan'an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "国民党军围攻部署为中共获悉后，中共中央指示中原部队「立即突围，愈快愈好」。",
+      "en": "After learning of the Nationalist encirclement plan, the CCP Central Committee ordered the Central Plains forces to break out at once."
+    },
+    "description": {
+      "zh": "1946 年 6 月 23 日，国民党军围歼中原部队的部署通过秘密情报渠道为中共获悉，中共中央指示中原部队「立即突围，愈快愈好」。中原军区遂在十分秘密的情况下集结部队，决定出乎国民党军意料，以主力向西越过平汉路，从国民党军部署的薄弱处突围，再转向豫、陕、鄂交界山区活动。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《毛泽东军事文集》第三卷",
+        "author": "毛泽东",
+        "year": 1993,
+        "note": "1946 年 6 月 23 日中共中央致中原局电"
+      },
+      {
+        "title": "《中原解放战争史》",
+        "author": "编写组",
+        "year": 2000,
+        "note": "中原突围决策"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "全面内战爆发与中原突围"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "june-truce-agreements-1946-06-24",
     "atlasId": "liberation-war",
     "name": {
@@ -3813,6 +3935,61 @@
     }
   },
   {
+    "id": "kmt-jiaoji-offensive-1946-06-25",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军打通胶济铁路",
+      "en": "Nationalist forces open the Qingdao–Jinan railway"
+    },
+    "date": "1946-06-25",
+    "endDate": "1946-10-10",
+    "location": {
+      "lng": 118.05,
+      "lat": 36.81,
+      "place": {
+        "zh": "山东张店",
+        "en": "Zhangdian, Shandong"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "国民党军第 8、第 54 军等部自昌乐、济南东西对进，7 月 6 日打通胶济路西段，10 月 10 日打通全线。",
+      "en": "Nationalist forces advanced from Changle and Jinan, opening the western section on 6 July and the whole Qingdao–Jinan railway by 10 October."
+    },
+    "description": {
+      "zh": "1946 年 6 月 25 日开始，国民党军第二绥靖区以第 12 军防守济南、第 54 军扫荡胶东，以第 8 军军长李弥指挥东兵团、第 20 集团军总司令夏楚中指挥西兵团第 73、96 军，分由东端昌乐和西端济南发起胶济路作战，7 月 6 日在张店西会合，打通胶济路西段。9 月底，第 8 军自坊子、第 54 军自胶县东西对进，于 10 月 10 日打通全部胶济路。鲁南方面，整编第 59 师于 9 月 2 日占领台儿庄，10 月 8 日占领峄县、枣庄，取得进一步攻击的前进基地。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "胶济路作战与鲁南进攻"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年山东战场"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "kmt-attack-zhongyuan-1946-06-26",
     "atlasId": "liberation-war",
     "name": {
@@ -3837,7 +4014,7 @@
       "en": "Nationalist forces with more than 200,000 troops attacked the Central Plains Liberated Area, starting full-scale civil war."
     },
     "description": {
-      "zh": "1946 年 6 月 26 日，国民党军以郑州绥靖公署部队为主，向宣化店地区的中原解放区发动大举围攻。中原军区部队被迫突围，全面内战由此爆发。防御线为示意简化。"
+      "zh": "1946 年 6 月 26 日，国民党军以郑州绥靖公署部队为主，向宣化店地区的中原解放区发动大举围攻。6 月 7 日蒋介石下令东北停战后，注意力转向关内；18 日电令郑州绥署主任刘峙统一指挥第五、六绥靖区部队围歼中原部队，刘峙动员 8 个整编师 18 万人，后又增至 6 个整编师、总数达 30 万人。20 日刘峙下达「四面对进，将匪分割为三部分，同时击灭」的作战计划，要求各部 6 月 25 日前进抵指定地区；21 日蒋介石再电令将完成进攻准备提前至 22 日。中原军区部队被迫突围，全面内战由此爆发。防御线为示意简化。"
     },
     "sources": [
       {
@@ -3855,6 +4032,13 @@
         "title": "《中原解放战争史》",
         "author": "军事科学院军事历史研究部",
         "note": "中原战区战役经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
       }
     ],
     "importance": 2,
@@ -3890,7 +4074,7 @@
       "en": "Central Plains Military Region forces broke out of the Nationalist encirclement in several columns, opening the full-scale civil war."
     },
     "description": {
-      "zh": "1946 年 6 月 26 日，国民党军围攻中原解放区，中原军区部队按预定部署分路突围。北路主力经桐柏、唐河转战陕南，另部向东、向西策应。中原突围牵制了大量国民党军，标志着全面内战爆发。路线为示意简化。"
+      "zh": "1946 年 6 月 26 日国民党军围攻中原解放区，当晚中原军区部队开始向平汉路运动。6 月 23 日中共中央已指示「立即突围，愈快愈好」，主力出乎意料调头向西，6 月 29 日、7 月 1 日李先念、王震部与王树声部分别在平汉路信阳南柳林、花园北王家店越过平汉路；担任牵制的皮定均部声东击西向东突围，突入苏皖。此后李先念部到陕南商南，王震部到商县后长驱千里回延安，王树声部到鄂西北，皮定均部到淮南。中原部队在国民党军围追堵截中减员过半，但保持基干力量突围而出，牵制了大量国民党军。路线为示意简化。"
     },
     "sources": [
       {
@@ -3908,6 +4092,13 @@
         "title": "《中原解放战争史》",
         "author": "军事科学院军事历史研究部",
         "note": "中原战区战役经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
       }
     ],
     "importance": 3,
@@ -3980,6 +4171,60 @@
     }
   },
   {
+    "id": "xuzhou-2nd-operation-order-1946-07-04",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "徐州绥署下达第二号作战命令",
+      "en": "Xuzhou Pacification Headquarters issues its No. 2 operation order"
+    },
+    "date": "1946-07-04",
+    "location": {
+      "lng": 117.18,
+      "lat": 34.26,
+      "place": {
+        "zh": "江苏徐州",
+        "en": "Xuzhou, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "徐州绥署规定第一期作战以确保京沪、津浦和长江交通，肃清苏中、淮南部分地区；因计划泄露与美方施压一度暂缓。",
+      "en": "The first phase aimed to secure Nanjing–Shanghai, the Tianjin–Pukou railway and the Yangtze, clearing parts of central Jiangsu and Huainan; leaks and US pressure delayed it."
+    },
+    "description": {
+      "zh": "1946 年 7 月 4 日，徐州绥署发出第二号作战命令，以确保京沪、津浦和长江交通，拱卫南京安全为目的，规定肃清长江以北之东台、兴化、高邮、盱眙以南地区以及津浦路南段铁道两侧地区，作为第一期作战计划。由于国民党军进攻计划事先为中共侦知，并在军调部提出交涉，马歇尔向蒋介石施加压力，蒋下令暂缓行动。这一延误使华中野战军抓住战机，于 7 月 13 日主动出击宣家堡、泰兴。此前第一绥靖区司令汤恩伯 5 月初已拟订进攻苏北方案，因东北激战、蒋介石顾虑「全面冲突多处无把握」未予批准。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "苏中战役前的国民党军部署"
+      },
+      {
+        "title": "《粟裕战争回忆录》",
+        "author": "粟裕",
+        "year": 1988,
+        "note": "苏中战役的决策与首战"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "suzhong-campaign-1946-07-13",
     "atlasId": "liberation-war",
     "name": {
@@ -4005,7 +4250,7 @@
       "en": "The Central China Field Army won seven successive battles in central Jiangsu."
     },
     "description": {
-      "zh": "1946 年 7 月 13 日至 8 月 31 日，华中野战军以三万余人迎击国民党军十二万人的进攻，在泰兴、如皋、海安、李堡、邵伯等地七战七捷，歼敌五万余人，为解放战争初期的运动战提供了经验。路线为示意简化。"
+      "zh": "1946 年 7 月 13 日至 8 月 31 日，华中野战军以三万余人迎击国民党军十二万人的进攻。7 月 4 日徐州绥署第二号作战命令下达后因计划泄露与美方施压暂缓，华中野战军抓住战机于 7 月 13 日主动攻击宣家堡、泰兴整编第 83 师 2 个团，至 15 日基本歼灭；7 月 19 日奔袭如皋整编第 49 师，歼第 26 旅、重创第 79 旅；海安坚守 5 天；8 月 10 日李堡歼 3 个团；21 日丁堰、林梓歼 5 个交通警察大队；25—27 日如黄公路歼整编第 69 师第 99 旅、整编第 65 师第 187 旅及 1 个团。七战七捷共歼国民党军 5 万余人，为解放战争初期的运动战提供了经验。路线为示意简化。"
     },
     "sources": [
       {
@@ -4023,6 +4268,13 @@
         "title": "《华东解放战争史》",
         "author": "军事科学院军事历史研究部",
         "note": "华东战区战役经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
       }
     ],
     "importance": 3,
@@ -4031,6 +4283,184 @@
       "routeEvent": true
     },
     "endDate": "1946-08-31"
+  },
+  {
+    "id": "chen-geng-jinnan-campaign-1946-07-13",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "陈赓部晋南三战三捷",
+      "en": "Chen Geng's three victories in southern Shanxi"
+    },
+    "date": "1946-07-13",
+    "endDate": "1946-09-30",
+    "location": {
+      "lng": 111.22,
+      "lat": 35.35,
+      "place": {
+        "zh": "山西闻喜",
+        "en": "Wenxi, Shanxi"
+      }
+    },
+    "entityIds": [
+      "second-field-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "晋冀鲁豫野战军第四纵队陈赓部在闻喜、侯马、曲沃一带同蒲路南段三战三捷，10 月国民党军南北对进方才打通同蒲路南段。",
+      "en": "Chen Geng's 4th Column won three victories along the southern Tongpu railway; Nationalist forces opened the line only in October."
+    },
+    "description": {
+      "zh": "1946 年 7 月中旬至 9 月底，晋冀鲁豫野战军第四纵队陈赓部在晋南同蒲路南段进行闻夏、同蒲、临浮等战役，三战三捷，连克多座县城，挫败了胡宗南部自运城沿同蒲路北进与阎锡山部会合打通同蒲路南段的企图。直至 10 月，国民党军集中兵力南北对进，方才打通同蒲路南段。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "晋南作战"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "晋南三战三捷"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年晋南军事"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "kmt-huainan-offensive-1946-07-16",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军进攻淮南解放区",
+      "en": "Nationalist offensive in the Huainan Liberated Area"
+    },
+    "date": "1946-07-16",
+    "endDate": "1946-07-31",
+    "location": {
+      "lng": 119.0,
+      "lat": 32.69,
+      "place": {
+        "zh": "安徽天长",
+        "en": "Tianchang, Anhui"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "国民党军第 5 军、整编第 74 师第 58 旅进攻淮南，7 月底占领天长、盱眙，中共守军撤往淮安。",
+      "en": "The Nationalist 5th Army and 58th Brigade attacked Huainan, taking Tianchang and Xuyi by late July; the CCP garrison withdrew to Huai'an."
+    },
+    "description": {
+      "zh": "1946 年 7 月 16 日，国民党军以精锐主力第 5 军和整编第 74 师第 58 旅在淮南发起进攻，作战目的是「确保津浦南段交通及首都安全」。中共守卫淮南的部队只有 1 个师，兵力与装备远不及对手，处境孤立，在优势国民党军进迫下被迫撤退，转进至苏北淮安。国民党军于当月底占领天长、盱眙，解除了中共部队对津浦铁路南段和南京的直接威胁。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "淮南作战"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 7 月淮南进攻"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "kmt-attack-huaibei-1946-07-18",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军进攻淮北，泗县攻城受挫",
+      "en": "Nationalist offensive in Huaibei and the failed assault on Sixian"
+    },
+    "date": "1946-07-18",
+    "endDate": "1946-08-09",
+    "location": {
+      "lng": 117.91,
+      "lat": 33.48,
+      "place": {
+        "zh": "安徽泗县",
+        "en": "Sixian, Anhui"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "徐州绥署指挥 1 个军又 3 个整编师进攻淮北，7 月 27 日朝阳集被歼一部；山东野战军 8 月 7 日攻泗县未克，9 日撤围。",
+      "en": "Nationalist forces attacked Huaibei from 18 July; one brigade was destroyed at Chaoyangji on 27 July, while the Shandong Field Army failed to take Sixian on 7–9 August."
+    },
+    "description": {
+      "zh": "1946 年 7 月 18 日，国民党军徐州绥署直接指挥 1 个军和 3 个整编师从西、北两面进攻淮北，直指中共华中解放区首府淮阴：南路第 7 军先后占领灵璧、泗县、五河，中路整编第 58 师占濉溪口、整编第 69 师占朝阳集，北路整编第 28 师占曹八集。陈毅指挥山东野战军于 7 月 27 日初战朝阳集，歼灭整编第 69 师第 92 旅。随后陈毅决定以主力攻击泗县，守军为桂系第 7 军第 172 师；8 月 7 日攻城，因兵力分散、连降大雨、火炮辎重受阻，第 7 军第 171 师援军逼近，9 日停止攻击后撤休整。山东野战军伤亡较大，被迫退出淮北。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "淮北作战与泗县战斗"
+      },
+      {
+        "title": "《陈毅传》",
+        "author": "编写组",
+        "year": 1991,
+        "note": "淮北作战与泗县战斗"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "华东解放战争初期的作战"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
   },
   {
     "id": "zhongyuan-enter-shaanxi-1946-07-29",
@@ -4076,6 +4506,68 @@
         "title": "《中原解放战争史》",
         "author": "军事科学院军事历史研究部",
         "note": "中原战区战役经过"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "datong-jining-campaign-1946-08-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "大同集宁战役",
+      "en": "Datong–Jining campaign"
+    },
+    "date": "1946-08-01",
+    "endDate": "1946-09-16",
+    "location": {
+      "lng": 113.3,
+      "lat": 40.08,
+      "place": {
+        "zh": "山西大同",
+        "en": "Datong, Shanxi"
+      }
+    },
+    "entityIds": [
+      "jinchaji-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "晋察冀、晋绥部队围攻大同，傅作义部自归绥东援，在集宁击退中共打援部队，中共 9 月 16 日撤围大同。",
+      "en": "Shanxi–Chahar–Hebei and Shanxi–Suiyuan forces besieged Datong; Fu Zuoyi's relief force won at Jining, and the siege was lifted on 16 September."
+    },
+    "description": {
+      "zh": "1946 年 8 月初，中共晋察冀 5 个旅和晋绥 4 个旅开始攻击大同外围，守军为阎锡山部楚溪春指挥的 3 个师 2 万余人，依托城郊、外廓、内城三道防线固守。中共部队火力不足、攻坚经验欠缺，用 20 天至 9 月初才攻至城垣。大同被围后，蒋介石将大同划归第十二战区傅作义统属，傅部于 9 月 1 日以集宁为目标自归绥向东攻击，5 日进至卓资山。中共前线指挥部暂停攻大同，集中 7 个旅 4 万余人于 9 月 7 日起在集宁四周与傅军激战；12 日傅部第 35 军第 101 师增援，中共临时转兵打援导致兵力分散，13 日撤出集宁，16 日撤围大同。此役失利直接影响后来的张家口作战。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "大同集宁战役"
+      },
+      {
+        "title": "《聂荣臻回忆录》",
+        "author": "聂荣臻",
+        "year": 1983,
+        "note": "大同集宁战役"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 8—9 月华北军事"
       }
     ],
     "importance": 2,
@@ -4145,6 +4637,67 @@
     }
   },
   {
+    "id": "longhai-campaign-1946-08-10",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "晋冀鲁豫野战军出击陇海路豫东段",
+      "en": "Jin–Ji–Lu–Yu Field Army strikes the eastern Henan section of the Longhai railway"
+    },
+    "date": "1946-08-10",
+    "endDate": "1946-08-22",
+    "location": {
+      "lng": 114.81,
+      "lat": 34.81,
+      "place": {
+        "zh": "河南兰封",
+        "en": "Lanfeng, Henan"
+      }
+    },
+    "entityIds": [
+      "second-field-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "刘伯承、邓小平率 3 个纵队出击陇海路豫东段，半个月内连续破路 300 余里，威胁徐州侧翼。",
+      "en": "Liu Bocheng and Deng Xiaoping led three columns against the Longhai railway in eastern Henan, destroying over 150 km of track and threatening Xuzhou."
+    },
+    "description": {
+      "zh": "1946 年 8 月 10 日，刘伯承、邓小平率晋冀鲁豫野战军主力 3 个纵队出击陇海路豫东段。国民党军在此兵力部署单薄，只有战斗力不强的原西北军刘汝明部整编第 55、68 师，且地处徐州、郑州两绥署结合部，缺乏协调。刘邓部行动顺利，在半个月之内连续破路 300 多里，直接威胁徐州侧翼安全。随后国民党军整编第 11 师于 8 月 19 日占砀山、第 5 军于 21 日占夏邑，刘邓部队主动撤退，转入鲁西南作战。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "陇海战役"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "1946 年 8 月陇海战役"
+      },
+      {
+        "title": "《中原解放战争史》",
+        "author": "编写组",
+        "year": 2000,
+        "note": "陇海路破击战"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "shaobo-battle-1946-08-26",
     "atlasId": "liberation-war",
     "name": {
@@ -4197,6 +4750,116 @@
     "endDate": "1946-08-31"
   },
   {
+    "id": "kmt-capture-chengde-1946-08-28",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军占领承德、赤峰、多伦",
+      "en": "Nationalist forces capture Chengde, Chifeng and Duolun"
+    },
+    "date": "1946-08-28",
+    "endDate": "1946-10-12",
+    "location": {
+      "lng": 117.94,
+      "lat": 40.98,
+      "place": {
+        "zh": "热河承德",
+        "en": "Chengde, Rehe"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "国民党军第 13、93 军及第 53 军进攻热河，8 月 28 日占承德，10 月 10 日占赤峰、12 日占多伦。",
+      "en": "Nationalist 13th, 93rd and 53rd armies took Chengde on 28 August, Chifeng on 10 October and Duolun on 12 October."
+    },
+    "description": {
+      "zh": "1946 年 8 月下旬起，国民党东北保安司令长官部以第 13、第 93 军和第十一战区第 53 军进攻热河，以第 13 军由凌源沿锦承路主攻承德，第 53 军、第 93 军分由绥中攻都山、由锦西攻凌南策应。中共冀热辽地方部队 7 个旅无力硬拼，8 月 28 日第 13 军占领热河省会承德。随后第 53 军、第 93 军会同第十一战区部队进攻冀东根据地，至 9 月底基本占领冀东各县城。10 月，第 93 军于 10 日占领赤峰，第 13 军于 12 日占领多伦，打通与察境国民党军的联系。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "热河与冀东作战"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年热河军事"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "kmt-lunan-offensive-1946-09-02",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军占领台儿庄、峄县、枣庄",
+      "en": "Nationalist forces capture Taierzhuang, Yixian and Zaozhuang"
+    },
+    "date": "1946-09-02",
+    "endDate": "1946-10-08",
+    "location": {
+      "lng": 117.32,
+      "lat": 34.81,
+      "place": {
+        "zh": "山东枣庄",
+        "en": "Zaozhuang, Shandong"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "国民党军整编第 59 师 9 月 2 日占台儿庄，10 月 8 日占峄县、枣庄，取得进攻鲁南的前进基地。",
+      "en": "The Nationalist 59th Reorganised Division took Taierzhuang on 2 September and Yixian and Zaozhuang on 8 October, gaining a base for operations in southern Shandong."
+    },
+    "description": {
+      "zh": "1946 年 9 月 2 日，国民党军整编第 59 师占领台儿庄，10 月 8 日占领峄县、枣庄，在鲁南取得进一步攻击的前进基地。此后国共双方在山东战场暂时转入休整，以等待苏北战事发展。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "鲁南作战"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 9—10 月鲁南军事"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "dingtao-campaign-1946-09-03",
     "atlasId": "liberation-war",
     "name": {
@@ -4222,7 +4885,7 @@
       "en": "The Shanxi–Hebei–Shandong–Henan Field Army destroyed the Nationalist Reorganized 3rd Division at Dingtao."
     },
     "description": {
-      "zh": "1946 年 9 月 3 日至 8 日，晋冀鲁豫野战军在鲁西南定陶地区诱敌深入，全歼国民党军整编第三师，俘师长赵锡田，随后又歼整编第四十七师一部。"
+      "zh": "1946 年 9 月 3 日至 8 日，晋冀鲁豫野战军在鲁西南定陶地区诱敌深入。8 月 19 日整编第 11 师占砀山、21 日第 5 军占夏邑后，刘峙却令整编第 3、47 师分头攻击菏泽、定陶，两部间距拉大到 20 余公里。刘伯承、邓小平集中 4 个纵队于 9 月 3 日分左右两路向心攻击，6 日全歼整编第 3 师，俘师长赵锡田，随后又歼退却中的整编第 41、47 师各 1 个旅，共 1.7 万余人。刘峙因指挥无能于 9 月 14 日被免去郑州绥署主任，改由顾祝同兼任；国民党军东线于 9 月 12 日占定陶、20 日占菏泽。"
     },
     "sources": [
       {
@@ -4239,6 +4902,13 @@
         "title": "中国军网「军史上的今天」",
         "author": "解放军报·中国军网",
         "note": "战史日期与经过核对"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
       }
     ],
     "importance": 2,
@@ -4247,6 +4917,354 @@
       "routeEvent": true
     },
     "endDate": "1946-09-08"
+  },
+  {
+    "id": "lianghuai-fall-1946-09-10",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军进攻两淮，淮阴、淮安失守",
+      "en": "Nationalist capture of Huaiyin and Huai'an"
+    },
+    "date": "1946-09-10",
+    "endDate": "1946-09-22",
+    "location": {
+      "lng": 119.02,
+      "lat": 33.61,
+      "place": {
+        "zh": "江苏淮阴",
+        "en": "Huaiyin, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "徐州绥署以整编第 74 师为主力进攻苏北首府淮阴、淮安，9 月 19 日占淮阴、22 日占淮安。",
+      "en": "The Nationalist 74th Reorganised Division led the attack on Huaiyin and Huai'an, taking them on 19 and 22 September."
+    },
+    "description": {
+      "zh": "1946 年 9 月，徐州绥署实施第三期作战计划，将淮北 1 个军又 3 个整编师转用于苏北，由副主任李延年指挥，以整编第 74 师为主力正面攻击苏北根据地中心城市淮阴和淮安，另以第 7 军掩护侧翼、整编第 69 师守备宿迁、整编第 28 师为预备队。9 月 10 日整编第 74 师自运河西岸南下会同第 7 军进攻泗阳，山东野战军判断失误、正在北移途中，中共中央急令粟裕自苏中北上增援但缓不济急，12 日泗阳失守。13 日整编第 74 师猛攻淮阴，在优势炮火、坦克及空军掩护下于 19 日攻下淮阴，22 日占领淮安，两淮失守，中共苏北局势迅速恶化。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "两淮保卫战"
+      },
+      {
+        "title": "《粟裕战争回忆录》",
+        "author": "粟裕",
+        "year": 1988,
+        "note": "两淮失守与华东野战军统一指挥"
+      },
+      {
+        "title": "《陈毅传》",
+        "author": "编写组",
+        "year": 1991,
+        "note": "两淮作战检讨"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "ccp-east-china-unified-command-1946-09-22",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央决定陈毅、粟裕统一指挥华东野战军",
+      "en": "CCP Central Committee places the East China forces under Chen Yi and Su Yu"
+    },
+    "date": "1946-09-22",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.59,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan'an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "两淮失守后，中共中央指示由陈毅任司令员、粟裕任副司令员，集中山东、华中野战军统一指挥，战役指挥交粟裕负责。",
+      "en": "After the fall of Huaiyin and Huai'an, the CCP put the Shandong and Central China field armies under Chen Yi and Su Yu, with Su Yu handling campaign command."
+    },
+    "description": {
+      "zh": "1946 年 9 月，山东野战军与华中野战军在作战地域和战术应用上出现分歧，粟裕率华中野战军主力北上后建议集中两个野战军共同作战，陈毅表示赞成并建议指挥部合而为一。中共中央审时度势，决定由陈毅、粟裕继续指挥华东作战，9 月 22 日指示由陈毅担任司令员、粟裕担任副司令员，集中两个野战军统一指挥，「在淮海地区打几个大仗，开展局面」，并特别要求华东各负责同志「团结协和极为必要。在陈领导下，大政方针共同决定……战役指挥交粟负责」。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《毛泽东军事文集》第三卷",
+        "author": "毛泽东",
+        "year": 1993,
+        "note": "1946 年 9 月 22 日中共中央指示"
+      },
+      {
+        "title": "《粟裕战争回忆录》",
+        "author": "粟裕",
+        "year": 1988,
+        "note": "华东野战军统一指挥"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "华东战场的统一指挥"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "zhangjiakou-campaign-1946-09-27",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "傅作义部奔袭张北、攻占张家口",
+      "en": "Fu Zuoyi's surprise advance through Zhangbei to Zhangjiakou"
+    },
+    "date": "1946-09-27",
+    "endDate": "1946-10-14",
+    "location": {
+      "lng": 114.72,
+      "lat": 41.16,
+      "place": {
+        "zh": "察哈尔张北",
+        "en": "Zhangbei, Chahar"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "傅作义部避开平绥铁路，经兴和、尚义奔袭张北，10 月 8 日占张北，11 日占张家口，14 日与东线会师宣化东。",
+      "en": "Fu Zuoyi's forces bypassed the railway through Xinghe and Shangyi, took Zhangbei on 8 October and Zhangjiakou on 11 October, linking with the eastern line at Xuanhua on 14 October."
+    },
+    "description": {
+      "zh": "1946 年 9 月中旬，北平行辕制定张垣会战计划：东线由第 34 集团军总司令李文指挥第 16、53、94 军由南口、怀柔向张家口进攻，9 月 30 日第 16 军进占康庄，10 月 11 日第 53 军占延庆；西线由第十二战区傅作义部负责。傅作义以声东击西之法，表面布置沿平绥路东援，实际命董其武指挥第 35 军 2 个师、暂三军 1 个师及骑兵集团秘密集结于集宁，绕道长城外直扑张北：9 月 27 日占兴和，10 月 6 日占尚义，8 日占张北。中共对张家口北翼防务薄弱，晋察冀各机关于 10 日晚仓促撤离，11 日傅部进入张家口；14 日国民党军东西两线会师于宣化东，打通平绥路。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "张家口战役"
+      },
+      {
+        "title": "《聂荣臻回忆录》",
+        "author": "聂荣臻",
+        "year": 1983,
+        "note": "张家口失守"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 10 月张垣会战"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "juye-campaign-1946-09-29",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "巨野战役（龙堌集、张凤集）",
+      "en": "Juye campaign (Longguji and Zhangfengji)"
+    },
+    "date": "1946-09-29",
+    "endDate": "1946-10-07",
+    "location": {
+      "lng": 116.08,
+      "lat": 35.4,
+      "place": {
+        "zh": "山东巨野",
+        "en": "Juye, Shandong"
+      }
+    },
+    "entityIds": [
+      "second-field-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "晋冀鲁豫野战军围攻整编第 11 师于张凤集、阻第 5 军于龙堌集，未能全歼，整编第 11 师突围。",
+      "en": "The Jin–Ji–Lu–Yu Field Army attacked the 11th Reorganised Division at Zhangfengji and blocked the 5th Army at Longguji, but the 11th escaped."
+    },
+    "description": {
+      "zh": "1946 年 9 月 12 日、20 日国民党军第 5 军和整编第 11 师先后攻占定陶、菏泽，随后沿菏泽、济宁公路两侧自西向东攻击巨野、嘉祥。因整编第 11 师态势稍为突出，晋冀鲁豫野战军集中 3 个纵队求歼该师，并以 1 个纵队阻击第 5 军增援。自 9 月 29 日至 10 月 7 日，晋冀鲁豫部队以龙堌集为核心顽强抵抗第 5 军增援，但对张凤集整编第 11 师的围攻未能一鼓而下，致其突围而出。此役表明第 5 军和整编第 11 师确有较强战斗力。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "巨野战役"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "巨野战役与鲁西南作战"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "kmt-yubei-offensive-1946-09-30",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军进攻豫北",
+      "en": "Nationalist offensive in northern Henan"
+    },
+    "date": "1946-09-30",
+    "endDate": "1946-10-31",
+    "location": {
+      "lng": 113.24,
+      "lat": 35.22,
+      "place": {
+        "zh": "河南焦作",
+        "en": "Jiaozuo, Henan"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "郑州绥署以王仲廉指挥 4 个师，9 月底占道口、浚县，10 月占焦作、博爱、沁阳、鹤壁。",
+      "en": "Wang Zhonglian's four divisions took Daokou and Xunxian in late September and Jiaozuo, Bo'ai, Qinyang and Hebi in October."
+    },
+    "description": {
+      "zh": "1946 年 9 月底，郑州绥署命令整编第 26 军军长王仲廉指挥 4 个师，占领平汉路东的道口、浚县；10 月又占领平汉路西的焦作、博爱、沁阳、鹤壁等地，扩大了国民党军在豫北的占领地域。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "豫北作战"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 9—10 月豫北军事"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "kmt-capture-suzhong-1946-10-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军占领苏中重镇高邮、东台、兴化",
+      "en": "Nationalist forces capture Gaoyou, Dongtai and Xinghua"
+    },
+    "date": "1946-10-01",
+    "endDate": "1946-10-31",
+    "location": {
+      "lng": 120.32,
+      "lat": 32.78,
+      "place": {
+        "zh": "江苏东台",
+        "en": "Dongtai, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "李默庵部自 10 月初再攻苏中，至月底先后占领高邮、东台、兴化，中共苏中根据地尽失。",
+      "en": "Li Mo'an's forces renewed the offensive in central Jiangsu in early October, taking Gaoyou, Dongtai and Xinghua by month's end."
+    },
+    "description": {
+      "zh": "1946 年 10 月初起，第一绥靖区李默庵所部再次发动进攻，至当月底先后攻占高邮、东台、兴化等地，向北压迫中共部队。中共苏中根据地尽失，部队撤至以盐城为中心的狭窄地域，战局出现对国民党军有利的转变。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "苏中沦陷与苏北作战"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 10 月苏中军事"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
   },
   {
     "id": "kmt-capture-zhangjiakou-1946-10-11",
@@ -4273,7 +5291,7 @@
       "en": "Fu Zuoyi’s Nationalist troops captured Zhangjiakou, capital of the Shanxi–Chahar–Hebei Liberated Area."
     },
     "description": {
-      "zh": "1946 年 10 月 11 日，国民党军傅作义部占领张家口。占领张家口后，国民党当局宣布于 11 月召开一党包办的国民大会，国共和谈濒于破裂。"
+      "zh": "1946 年 10 月 11 日，国民党军傅作义部占领晋察冀解放区首府张家口。会战自 9 月中旬北平行辕制定张垣会战计划开始，东线李文指挥第 16、53、94 军自南口、怀柔进攻，9 月 30 日占康庄，10 月 11 日占延庆；西线傅作义部以声东击西之法秘密经集宁、兴和、尚义奔袭张北，10 月 8 日占张北，10 日晚晋察冀机关仓促撤离，11 日傅部进入张家口，14 日东西两线会师宣化东，打通平绥路。占领张家口后，国民党当局宣布于 11 月召开一党包办的国民大会，国共和谈濒于破裂；陈诚在北平宣称继续作战至多 5 个月便能解决中共问题。"
     },
     "sources": [
       {
@@ -4291,6 +5309,13 @@
         "title": "中国共产党新闻网「党史上的今天」",
         "author": "人民网·中国共产党新闻网",
         "note": "日期与事件要点核对"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
       }
     ],
     "importance": 1,
@@ -4299,6 +5324,240 @@
       "routeEvent": true
     },
     "endDate": "1946-10-11"
+  },
+  {
+    "id": "lianshui-defence-1946-10-19",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "第一次涟水保卫战",
+      "en": "First Battle of Lianshui"
+    },
+    "date": "1946-10-19",
+    "endDate": "1946-10-27",
+    "location": {
+      "lng": 119.26,
+      "lat": 33.78,
+      "place": {
+        "zh": "江苏涟水",
+        "en": "Lianshui, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "third-field-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "华中野战军坚守涟水近十天，迫使整编第 74 师暂停进攻，纵队司令员谢祥军阵亡。",
+      "en": "The Central China Field Army held Lianshui for nearly ten days against the 74th Reorganised Division; column commander Xie Xiangjun was killed."
+    },
+    "description": {
+      "zh": "1946 年 10 月中旬起，整编第 74 师倾全力向东攻击涟水，企图危及整个苏北根据地并切断中共部队北撤山东的后路。粟裕部署华中野战军坚守涟水，自 10 月 19 日至 27 日近十天，整编第 74 师在强大地面及空中火力支援下分三路猛攻，守城部队顽强抵抗，双方反复拉锯并展开白刃战。23 日整编第 74 师一部突入城内，未能扩大突破口；24 日华中野战军第十纵队司令员谢祥军战死城下，成为内战期间阵亡于战场的唯一一位中共野战部队纵队级指挥官。守城部队以伤亡 6000 多人的代价，迫使整编第 74 师暂停进攻。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "涟水保卫战"
+      },
+      {
+        "title": "《粟裕战争回忆录》",
+        "author": "粟裕",
+        "year": 1988,
+        "note": "涟水保卫战"
+      },
+      {
+        "title": "《陈毅传》",
+        "author": "编写组",
+        "year": 1991,
+        "note": "涟水作战"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "chiang-dec1-directive-1946-12-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "蒋介石电陈诚提出继续全面进攻的八个重点地区",
+      "en": "Chiang Kai-shek names eight priority areas for continued offensive operations"
+    },
+    "date": "1946-12-01",
+    "location": {
+      "lng": 118.78,
+      "lat": 32.06,
+      "place": {
+        "zh": "江苏南京",
+        "en": "Nanjing, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-government",
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "蒋介石致电陈诚，以北满、太行、鲁南、胶东、五台山、冀南、晋北、陕北八区为今后作战重点，限次年 3 月 15 日前完成准备。",
+      "en": "Chiang ordered Chen Cheng to prepare eight priority areas for future offensives by 15 March 1947."
+    },
+    "description": {
+      "zh": "1946 年 12 月 1 日，蒋介石致电陈诚，认为国民党军正按预定计划取得进展，提出继续作战的基本设想：以北满，太行山的山西长治、晋城与河北涉县，鲁南，胶东的烟台、威海卫、龙口，五台山的涞源、灵丘、阜平，冀南，晋北，陕北八个地区为今后作战重点；每区以 1 个军或 1 个整编师进行整补、装备与训练，准备此后之进攻，期于次年 3 月 15 日前完成作战准备。这说明国民党仍企图以全面进攻方式从速解决问题，并注重发挥重装机械化部队的优势。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "全面进攻后期的国民党军部署"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 12 月国民党军事决策"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "kmt-recapture-lianshui-1946-12-03",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军再攻涟水并占领盐城、阜宁",
+      "en": "Nationalist forces retake Lianshui and capture Yancheng and Funing"
+    },
+    "date": "1946-12-03",
+    "endDate": "1946-12-27",
+    "location": {
+      "lng": 119.26,
+      "lat": 33.78,
+      "place": {
+        "zh": "江苏涟水",
+        "en": "Lianshui, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "整编第 74 师 12 月 16 日攻占涟水，整编第 83 师 18 日占盐城，整编第 25 师 27 日占阜宁，基本控制苏北。",
+      "en": "The 74th Division took Lianshui on 16 December, the 83rd took Yancheng on 18 December and the 25th took Funing on 27 December, completing control of northern Jiangsu."
+    },
+    "description": {
+      "zh": "1946 年 12 月，徐州绥署部署以副主任吴奇伟指挥整编第 11、69 师进攻沭阳，副主任李延年指挥整编第 74、28 师和第 7 军进攻涟水，第一绥靖区李默庵指挥整编第 65、83、25 师进攻盐城。12 月 3 日，整编第 74 师改以侧翼攻击方式再攻涟水，经多日苦战于 16 日攻占涟水；整编第 83 师于 18 日攻占盐城，整编第 25 师于 27 日攻占阜宁，基本控制了苏北全境。中共华中野战军和山东野战军此时已会集一处统一指挥，转入宿北作战。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "第二次涟水战斗与苏北作战"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 12 月苏北军事"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "subei-campaign-1946-12-15",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "宿北战役",
+      "en": "Battle of Subei (Suqian)"
+    },
+    "date": "1946-12-15",
+    "endDate": "1946-12-19",
+    "location": {
+      "lng": 118.3,
+      "lat": 33.96,
+      "place": {
+        "zh": "江苏宿迁",
+        "en": "Suqian, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "third-field-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "山东、华中野战军集中优势兵力包围整编第 69 师于宿北人和圩，19 日全歼 2 万余人，师长戴之奇自杀。",
+      "en": "The Shandong and Central China field armies surrounded and destroyed the Nationalist 69th Division at Renhewei north of Suqian, some 20,000 men; its commander Dai Zhiqi took his own life."
+    },
+    "description": {
+      "zh": "1946 年 12 月，宿北战役前，陈毅、粟裕决定不与国民党军在阵地战中硬拼，选择宿迁北面的整编第 69 师为打击对象。该师原建制不一、协同较差，师长戴之奇缺乏实战历练。12 月 15 日，粟裕指挥山东和华中野战军 3 个纵队又 2 个师，隐蔽开进、突然出击，切断整编第 69 师与整编第 11 师的联系，将整编第 69 师分割包围于宿北人和圩。19 日晨全歼该师 2 万余人，师长戴之奇自杀。此役是华中与山东野战军统一行动后第一次大规模作战，粟裕称其为「华东战区第一个转折的开端」。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第三节「国民党的全面军事进攻」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "宿北战役"
+      },
+      {
+        "title": "《粟裕战争回忆录》",
+        "author": "粟裕",
+        "year": 1988,
+        "note": "宿北战役"
+      },
+      {
+        "title": "《陈毅传》",
+        "author": "编写组",
+        "year": 1991,
+        "note": "宿北战役与华东统一指挥"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
   },
   {
     "id": "shen-chong-incident-1946-12-24",

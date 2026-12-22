@@ -646,6 +646,86 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            119.26,
+            33.78
+          ],
+          [
+            119.28,
+            33.74
+          ],
+          [
+            119.3,
+            33.8
+          ],
+          [
+            119.26,
+            33.78
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1946-10-19",
+        "endDate": "1946-10-27",
+        "order": 16,
+        "segmentType": "advance",
+        "name": {
+          "zh": "涟水保卫战（涟水城—城郊）",
+          "en": "Defence of Lianshui"
+        },
+        "description": {
+          "zh": "华中野战军坚守涟水近十天，挫败整编第 74 师的三路猛攻。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.3,
+            33.96
+          ],
+          [
+            118.42,
+            34.02
+          ],
+          [
+            118.3,
+            33.96
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1946-12-15",
+        "endDate": "1946-12-19",
+        "order": 17,
+        "segmentType": "advance",
+        "name": {
+          "zh": "宿北战役（宿迁—人和圩）",
+          "en": "Subei (Suqian) campaign"
+        },
+        "description": {
+          "zh": "山东、华中野战军隐蔽开进，切断整编第 69 师与第 11 师联系，将其分割包围于人和圩。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

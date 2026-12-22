@@ -1,3 +1,38 @@
+## 2026-12-22 · 按书分节补全 P8：国民党的全面军事进攻（209 事件 / 130 路线 / 重录 c1s3、c1s4、c1s5）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第二章第三节「国民党的全面军事进攻」并参照《中国人民解放军战史》第三卷、《中国共产党历史》第一卷、《中华民国史》第三编第六卷、《中原解放战争史》、《毛泽东军事文集》第三卷、《周恩来选集》上卷、《粟裕战争回忆录》、《陈毅传》、《聂荣臻回忆录》，新增 21 条事件（188→**209**）：
+  - `wuhan-agreement-1946-05-10`（汉口，军事）：三方宣化店调查与汉口协议；
+  - `ccp-zhongyuan-breakout-order-1946-06-23`（延安，政策）：中共中央指示中原部队立即突围；
+  - `kmt-jiaoji-offensive-1946-06-25`（张店，战役）：国民党军打通胶济路；
+  - `kmt-huainan-offensive-1946-07-16`（天长，战役）：国民党军进攻淮南；
+  - `kmt-attack-huaibei-1946-07-18`（泗县，战役）：国民党军进攻淮北、泗县攻城受挫；
+  - `xuzhou-2nd-operation-order-1946-07-04`（徐州，军事）：徐州绥署第二号作战命令；
+  - `chen-geng-jinnan-campaign-1946-07-13`（闻喜，战役）：陈赓部晋南三战三捷；
+  - `datong-jining-campaign-1946-08-01`（大同，战役）：大同集宁战役；
+  - `longhai-campaign-1946-08-10`（兰封，战役）：晋冀鲁豫野战军出击陇海路豫东段；
+  - `kmt-capture-chengde-1946-08-28`（承德，战役）：国民党军占领承德、赤峰、多伦；
+  - `kmt-lunan-offensive-1946-09-02`（枣庄，战役）：国民党军占领台儿庄、峄县、枣庄；
+  - `lianghuai-fall-1946-09-10`（淮阴，战役）：两淮失守；
+  - `ccp-east-china-unified-command-1946-09-22`（延安，政策）：陈毅、粟裕统一指挥华东野战军；
+  - `zhangjiakou-campaign-1946-09-27`（张北，战役）：傅作义部奔袭张北、攻占张家口；
+  - `juye-campaign-1946-09-29`（巨野，战役）：巨野战役（龙堌集、张凤集）；
+  - `kmt-yubei-offensive-1946-09-30`（焦作，军事，月精度）：国民党军进攻豫北；
+  - `kmt-capture-suzhong-1946-10-01`（东台，战役）：国民党军再攻苏中，占高邮、东台、兴化；
+  - `lianshui-defence-1946-10-19`（涟水，战役）：第一次涟水保卫战；
+  - `chiang-dec1-directive-1946-12-01`（南京，军事）：蒋介石电陈诚提出八个重点作战区；
+  - `kmt-recapture-lianshui-1946-12-03`（涟水，战役）：国民党军再攻涟水并占盐城、阜宁；
+  - `subei-campaign-1946-12-15`（宿迁，战役）：宿北战役。
+  - 修订 `kmt-attack-zhongyuan-1946-06-26`、`zhongyuan-breakout-1946-06-26`、`suzhong-campaign-1946-07-13`、`dingtao-campaign-1946-09-03`、`kmt-capture-zhangjiakou-1946-10-11` 描述并补充书来源，保留原 id。
+  - 路线 109→**130**（+21）：`kmt-forces` +15、`second-field-army` +3、`third-field-army` +2、`jinchaji-army` +1，全部 `precision: schematic`；未删除任何既有事件或路线。
+  - 语音：`c1s3` 9→13 句、`c1s4` 5→13 句、`c1s5` 3→9 句，重录并重建 timing/cues 与第 2 章配乐 `lw-01.m4a`（726.0s，C 小调）；`kmt-story.allow.json` 例外维持 25 条。故事 **10 章 37 段 / 253 句 / 12056 字 / 2776.4 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P8-国民党的全面军事进攻.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P8-国民党的全面军事进攻.md`；更新总计划、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3104 事件 / 1850 路线段；14 故事 / 732 段；liberation-war 209 事件 / 130 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 253 句 / 2776.4s，J1/J2/J3/J4 全 0；`check:kmt` 68 句 + 25 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-750677c515c9`）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P7：国共双方的军事动员（188 事件 / 109 路线 / 重录 c1s1、c1s2、c1s3）
 
 ### Added / Fixed
