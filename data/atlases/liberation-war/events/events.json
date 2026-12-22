@@ -1665,6 +1665,68 @@
     }
   },
   {
+    "id": "three-person-group-1946-01-03",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国共美三方组成最高三人会议",
+      "en": "KMT, CCP and US form the three-person highest military council"
+    },
+    "date": "1946-01-03",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "ccp-central",
+      "kmt-government",
+      "us-mediation"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "马歇尔、张群、周恩来组成最高三人会议，讨论停战及整编军队事宜。",
+      "en": "Marshall, Zhang Qun and Zhou Enlai formed the highest three-person body to discuss the ceasefire and army reorganization."
+    },
+    "description": {
+      "zh": "1946 年 1 月 3 日，国共美三方决定，由美方马歇尔、国方张群、共方周恩来组成最高三人会议，讨论停战及整编军队事宜。在停战原则上双方同意无条件就地停战，在实施方法上同意由国、共、美三方在北平组织军事调处执行部监督执行。主要争执在东北：国民党坚持停战令中停止军队调动的规定不适用于东北，中共为使停战尽早实现作出让步。1 月 10 日，张群与周恩来签署《关于停止冲突恢复交通的命令与声明》，规定自 1 月 13 日起停止一切战斗行动与军事调动。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "停战谈判与三人会议文献"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于停战令与政协会议的文稿"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "停战协定与三人会议"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第三节「国共停战与政协会议」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "ceasefire-order-1946-01-10",
     "atlasId": "liberation-war",
     "name": {
@@ -1691,7 +1753,7 @@
       "en": "The KMT and CCP signed an agreement halting military conflict and issued a ceasefire order."
     },
     "description": {
-      "zh": "1946 年 1 月 10 日，国民党政府代表张群与中共代表周恩来签署《关于停止国内军事冲突、恢复交通的命令和声明》，双方下达停战令，规定自 1 月 13 日午夜起停止一切战斗。"
+      "zh": "1946 年 1 月 10 日，国共代表张群、周恩来签署《关于停止冲突恢复交通的命令与声明》，规定国共部队应即停止一切战斗行动与军事调动、停止破坏交通；在北平设立军事调处执行部实行停战协定。双方同意该命令对政府在扬子江以南整军计划之继续实施及其军队为恢复中国主权而开入东北或在东北境内调动并不影响。当天蒋介石与毛泽东分别下达停战令，命令所属部队自 1 月 13 日起停止一切战斗行动，关内出现短暂和平时光。"
     },
     "sources": [
       {
@@ -1711,6 +1773,13 @@
         "author": "中共中央党史研究室",
         "year": 2011,
         "note": "党史通行叙事与会议文献"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第三节「国共停战与政协会议」"
       }
     ],
     "importance": 2,
@@ -1746,7 +1815,7 @@
       "en": "The Political Consultative Conference opened in Chongqing with Kuomintang, CCP, Democratic League, Youth Party and non-partisan delegates."
     },
     "description": {
-      "zh": "1946 年 1 月 10 日至 31 日，政治协商会议在重庆举行，通过政府组织案、国民大会案、和平建国纲领、军事问题案和宪法草案五项协议。政协决议随后被国民党当局逐步破坏。"
+      "zh": "1946 年 1 月 6 日，国民政府公布《政治协商会议召开办法》，规定代表 38 人。1 月 10 日，政治协商会议在重庆开幕，国民党、共产党、民主同盟、青年党和无党派人士参加，蒋介石在开幕词中宣布人民自由、党派平等、地方普选、释放政治犯四项诺言。会议围绕改组政府、施政纲领、军事、国民大会、宪法草案五个小组展开讨论，1 月 31 日通过五项决议后闭幕。"
     },
     "sources": [
       {
@@ -1765,6 +1834,13 @@
         "title": "新华网「党史上的今天」专栏",
         "author": "新华网",
         "note": "日期与事件要点核对"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第三节「国共停战与政协会议」"
       }
     ],
     "importance": 2,
@@ -1773,6 +1849,68 @@
       "routeEvent": false
     },
     "endDate": "1946-01-31"
+  },
+  {
+    "id": "pcc-resolutions-1946-01-31",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "政治协商会议通过五项决议闭幕",
+      "en": "The Political Consultative Conference closes after passing five resolutions"
+    },
+    "date": "1946-01-31",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "ccp-central",
+      "kmt-government",
+      "democratic-parties"
+    ],
+    "category": "会议",
+    "summary": {
+      "zh": "政协会议通过政府组织案、国民大会案、和平建国纲领、军事问题案、宪法草案案五项决议后闭幕。",
+      "en": "The PCC adopted five resolutions on government organization, the National Assembly, the peace-building programme, military issues and the draft constitution."
+    },
+    "description": {
+      "zh": "1946 年 1 月 31 日，政治协商会议在通过政府组织案、国民大会案、和平建国纲领、军事问题案、宪法草案案五项决议后闭幕。会议决定当年 5 月 5 日召开国民大会，在原当选代表外增加党派及社会贤达代表 700 名；宪草原则放弃「五五宪草」总统制，改行国会制、责任内阁制与省自治；政府组织案规定国民政府委员 40 人，国民党占半数，其他方面合占半数。各项决议为和平建国展示前景，但此后国民党六届二中全会推翻宪草原则，政协决议实施受阻。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "政协会议与五项决议"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于政协会议与和平建国纲领"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "政治协商会议经过与决议"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第三节「国共停战与政协会议」"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
   },
   {
     "id": "jiaochangkou-1946-02-10",
@@ -1819,9 +1957,78 @@
         "title": "中国共产党新闻网「党史上的今天」",
         "author": "人民网·中国共产党新闻网",
         "note": "日期与事件要点核对"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第三节「国共停战与政协会议」"
       }
     ],
     "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "military-reorganization-agreement-1946-02-25",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国共美签署军队整编及统编中共部队基本方案",
+      "en": "KMT, CCP and US sign the army reorganization and integration agreement"
+    },
+    "date": "1946-02-25",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "ccp-central",
+      "kmt-government",
+      "us-mediation"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "张治中、周恩来、马歇尔签署整军方案，规定一年内政府军缩编为 90 师、中共军 18 师，最终合编为 20 个军。",
+      "en": "Zhang Zhizhong, Zhou Enlai and Marshall signed an agreement to reduce government forces to 90 divisions and CCP forces to 18, later integrating them into 20 armies."
+    },
+    "description": {
+      "zh": "1946 年 2 月 25 日，国民政府代表张治中、中共代表周恩来与美国总统特使马歇尔在重庆签署《关于军队整编及统编中共部队为国军之基本方案》。协定规定：公布后 12 个月内政府军缩编为 90 个师、中共军缩编为 18 个师；此后 6 个月政府军缩编为 50 个师、中共军缩编为 10 个师，合编为 20 个军；军调部为本协定执行机关，协定生效后政府及任何党派不得保持或支持秘密或独立武力。该协定是政协后军队国家化谈判的高峰，后因全面内战爆发未及实施。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "军队整编谈判与整军方案"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于整军方案的方针"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "整军协定签署经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第三节「国共停战与政协会议」"
+      }
+    ],
+    "importance": 2,
     "extensions": {
       "datePrecision": "day",
       "routeEvent": false

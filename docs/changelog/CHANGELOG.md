@@ -1,3 +1,19 @@
+## 2026-12-22 · 按书分节补全 P3：停战与政协会议（159 事件 / 106 路线 / 重录 c1s1）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第一章第三节「国共停战与政协会议」并参照《毛泽东选集》第四卷、《周恩来选集》上卷、《中国共产党历史》第一卷，新增 3 条事件（156→**159**）：
+  - `three-person-group-1946-01-03`（重庆，政治）：马歇尔、张群、周恩来组成最高三人会议，讨论停战与整军；
+  - `pcc-resolutions-1946-01-31`（重庆，会议）：政协通过政府组织案、国民大会案、和平建国纲领、军事问题案、宪法草案案五项决议后闭幕；
+  - `military-reorganization-agreement-1946-02-25`（重庆，军事）：张治中、周恩来、马歇尔签署整军方案（一年内政府军 90 师、中共军 18 师，最终合编 20 个军）。
+  - 修订 `ceasefire-order-1946-01-10`、`pcc-conference-1946-01-10`、`jiaochangkou-1946-02-10` 描述并补充书来源；路线维持 106 段，未删除任何既有事件或路线。
+  - 语音：`c1s1` 4→7 句，重录并重建 timing/cues 与第 2 章配乐 `lw-01.m4a`（240.4s，C 小调）；`kmt-story.allow.json` 增 c1s1 误触发说明（例外 14→15）。故事 **10 章 37 段 / 206 句 / 9709 字 / 2238.9 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P3-停战与政协.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P3-停战与政协.md`；更新总计划、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3054 事件 / 1826 路线段；14 故事 / 732 段；liberation-war 159 事件 / 106 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 206 句 / 2238.9s，J1/J2/J3/J4 全 0；`check:kmt` 54 句 + 15 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P2：边打边谈（156 事件 / 106 路线 / 重录 c0s2、c0s3、c0s4）
 
 ### Added / Fixed
