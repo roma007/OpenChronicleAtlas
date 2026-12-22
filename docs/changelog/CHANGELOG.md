@@ -1,3 +1,24 @@
+## 2026-12-22 · 按书分节补全 P17：胜利后的弱势外交（380 事件 / 新增第十七章 c16）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第三章第七节「胜利后的弱势外交」，并参照中华人民共和国外交部、联合国官网、中国社会科学院近代史研究所（侯中军、葛夫平、张炜、汪朝光、吴景平）、美国 FRUS 1946—1949 各卷、中华民国外交部条约协定数据库、全国法规资料库、国立故宫博物院、国史馆档案（赔偿委员会、「三六」海防事件）、国家档案局/中国第二历史档案馆、人民网、最高人民检察院、清华大学校友总会、中国文化研究院、张毅、白林、栾景河、上官小红、张世均、梁俊艳、韩国国史编纂委员会、中正文教基金会、张其昀《菲韩纪行》、USNI Proceedings 等来源，新增 23 条事件（357→**380**），全部 `routeEvent:false`，路线维持 **160** 段：
+  - 国际地位与废约：`united-nations-founded-china-1945-10-24`（美国旧金山，外交）、`kmt-second-plenum-foreign-policy-1946-03-01`（重庆，外交，月精度）、`sino-french-treaty-1946-02-28`（重庆，外交）、`sino-portuguese-exchange-1947-04-01`（南京，外交）；
+  - 中美商约：`sino-us-treaty-talks-1946-02-05`（重庆，外交）、`sino-us-treaty-signed-1946-11-04`（南京，外交，止 11/9）、`sino-us-treaty-exchange-1948-11-30`（南京，外交）；
+  - 香港与越南：`hongkong-surrender-authorization-1945-08-29`（重庆，外交）、`hongkong-surrender-1945-09-16`（香港，外交）、`guangzhouwan-returned-1945-08-18`（重庆，外交）、`hanoi-surrender-1945-09-28`（越南河内，外交）、`haiphong-incident-1946-03-06`（越南海防，外交）；
+  - 外蒙古：`mongolia-referendum-1945-10-20`（外蒙古乌兰巴托，外交）、`roc-recognizes-mongolia-1946-01-05`（重庆，外交）；
+  - 周边国家：`sino-thai-treaty-1946-01-23`（泰国曼谷，外交）、`sino-philippine-treaty-1947-04-18`（菲律宾马尼拉，外交）、`india-independence-1947-08-15`（印度新德里，外交）、`rok-recognized-1949-01-01`（南京，外交，止 1/3）、`chiang-philippines-visit-1949-07-11`（菲律宾碧瑶，外交，止 7/12）、`chiang-korea-visit-1949-08-08`（韩国镇海，外交）；
+  - 日本：`tokyo-trial-opens-1946-05-03`（日本东京，政治）、`tokyo-trial-verdict-1948-11-12`（日本东京，政治，止 12/23）、`japan-reparations-claim-1946-12-01`（美国华盛顿，外交，月精度）。
+  - 类别：政治 99→101、外交 14→35；战役 89、军事 72、政策 45、会议 26、群众运动 12 不变。
+  - 语音：新建独立第十七章 `scripts/story-src/liberation-war-ch16.mjs`（`c16`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c16s1`（10 句，181.0s）、`c16s2`（9 句，174.6s）、`c16s3`（11 句，202.1s），重录并重建 timing/cues；新建配乐 `lw-16.m4a`（559.7s，G 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 4 条说明（37→41 条），`check:kmt --strict` 检查 101 句 + 46 例外，缺口 0。故事 **17 章 61 段 / 536 句 / 30182 字 / 6841.3 秒**（约 114.0 分钟）。
+  - 口径：中美商约签字日通行作 1946-11-04（侯中军研究指出实际签字仪式 11/2、11/4 公布）；外蒙古公投官方公布 100% 赞成（白林研究指出存在涂改、代签与统计造假）；海防事件舰艇损失与伤亡中方、法方记述不一（事件与旁白对“击沉 1 伤 2”加“据中方记载”）；承认韩国日期 1949-01-01（另有 1/4 转达说）；蒋介石访菲联合声明 7/11 晚 vs 7/12 公布；详见研究笔记。
+  - 兼容性：仅新增事件与来源、追加语音章节与配乐；既有 357 条事件 id、日期与全部 160 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P17-胜利后的弱势外交.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P17-胜利后的弱势外交.md`；更新总计划（勾选 P17 并补执行状态 P17 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3275 事件 / 1880 路线段；14 故事 / 756 段；liberation-war 380 事件 / 160 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：61 段 / 536 句 / 6841.3s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 101 句 + 46 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-c694a067ca42`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P16：经济恢复重建之困难（357 事件 / 新增第十六章 c15）
 
 ### Added / Fixed
