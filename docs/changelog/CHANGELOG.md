@@ -1,3 +1,21 @@
+## 2026-12-22 · 按书分节补全 P20：国民党统治之衰颓（417 事件 / 163 路线 / 新增第二十章 c19）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第四章第三节「国民党统治之衰颓」，并参照徐秀丽《中国国民党党团述论》、贾维《三民主义青年团史稿》、中国社会科学院近代史研究所党政革新运动研究、《兩岸發展史研究》论文、王奇生《弱势独裁政党的历史命运》、中国第二历史档案馆《行政院》、国史馆档案、美国 FRUS 1947 Vol. VII / 1948 Vol. VIII、Truman 图书馆特别咨文、中国社会科学院美国研究所《中美关系史（1911—1949）》、刘大禹《论魏德迈使华与战后国民政府改革》、中国文化大学 PCCU 硕士论文等，新增 14 条事件（403→**417**），全部 `routeEvent:false`，路线维持 **163** 段：
+  - 党务革新与党团合并：`kmt-party-youth-league-conflict-1946-03`（重庆，政治，月精度）、`kmt-party-reform-movement-1947-03`（南京，政治，月精度）、`kmt-party-league-merger-decision-1947-06-27`（南京，政治，6/27—6/30）、`kmt-party-league-merger-process-1947-07-09`（南京，政治，7/9—7/23）、`kmt-sixth-fourth-plenum-1947-09-09`（南京，会议，9/9—9/13）；
+  - 党员重新登记与组织涣散：`kmt-party-reregistration-1947-10-15`（南京，政策）、`kmt-party-reregistration-stalled-1948-11-01`（南京，政治，月精度）；
+  - 对美依赖与美援：`kmt-us-loan-request-1947-05`（南京，外交，月精度）、`wedemeyer-mission-1947-07-11`（南京，外交，7/11—9/14）、`beizuyi-us-technical-mission-1948-01-01`（美国华盛顿，外交，月精度）、`us-china-aid-bill-request-1948-02-06`（华盛顿，外交）、`china-aid-act-1948-04-01`（华盛顿，外交）、`aid-utilization-committee-1948-05-15`（南京，政策）、`sino-us-economic-aid-agreement-1948-07-03`（南京，外交）。
+  - 类别：政治 105→110、会议 27→28、政策 56→58、外交 35→41；战役 91、军事 77、群众运动 12 不变。
+  - 语音：新建独立第二十章 `scripts/story-src/liberation-war-ch19.mjs`（`c19`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c19s1`（12 句，262.3s）、`c19s2`（6 句，119.9s）、`c19s3`（13 句，259.6s），重录并重建 timing/cues；新建配乐 `lw-19.m4a`（643.8s，E 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 8 条说明（52→60 条），`check:kmt --strict` 检查 118 句 + 65 例外，缺口 0。故事 **20 章 70 段 / 638 句 / 38806 字 / 8760.3 秒**（约 146.0 分钟）。
+  - 口径：党员和团员总数取本书 669 万，并注王奇生 862 万党员 + 154 万三青团员说；重新登记分 1947-10-15 开始与 1948-11 停滞两事件（132 万）；美援运用委员会取 5/15 并注 6/4、7/1 说；5.7 亿美元援华法案取 2/6 国务院宣布并注杜鲁门 2/18 正式咨文；4.63 亿美元法案取 4/1 通过并注 4/2 通过、4/3 签署及实际拨付 4 亿美元；贝祖诒计划取 3 年 15 亿美元并注 4 年说；魏德迈使华取 7/11—9/14 并注 9/19 报告；详见研究笔记。
+  - 兼容性：仅新增事件与来源、追加语音章节与配乐；既有 403 条事件 id、日期与全部 163 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P20-国民党统治之衰颓.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P20-国民党统治之衰颓.md`；更新总计划（勾选 P20 并补执行状态 P20 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3312 事件 / 1883 路线段；14 故事 / 765 段；liberation-war 417 事件 / 163 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：70 段 / 638 句 / 8760.3s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 118 句 + 65 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-94d6f06903fc`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P19：国民党实行“戡乱动员”（403 事件 / 163 路线 / 新增第十九章 c18）
 
 ### Added / Fixed
