@@ -102,6 +102,67 @@
     }
   },
   {
+    "id": "surrender-order-controversy-1945-08-11",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国共受降之争：蒋介石令中共部队原地待命",
+      "en": "The surrender dispute: Chiang orders CCP forces to stand fast"
+    },
+    "date": "1945-08-11",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "kmt-government",
+      "ccp-central"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "蒋介石令第十八集团军就地驻防待命，中共延安总部命令部队向敌伪占领区受降。",
+      "en": "Chiang ordered the Eighteenth Group Army to stand fast while the CCP's Yan'an headquarters ordered its forces to accept Japanese surrender."
+    },
+    "description": {
+      "zh": "1945 年 8 月 10 日晚，蒋介石电令各战区迅即展开接收部署，并警告日军不得向非指定部队缴械。11 日，蒋介石致电第十八集团军总司令朱德，命令该集团军所属部队「就原地驻防待命」；同一天，中共以延安总部名义命令部队对任何敌伪所占城镇交通要道「全权派兵接受」，实行军事管制。国民党力图垄断受降接收权，中共则力图通过受降扩大解放区，国共受降之争迅速激化。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于受降与自卫战争的文稿"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "抗战胜利后国共关系文献"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后受降与国共关系"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "kmt-three-telegrams-1945-08-14",
     "atlasId": "liberation-war",
     "name": {
@@ -878,6 +939,13 @@
         "title": "《中原解放战争史》",
         "author": "军事科学院军事历史研究部",
         "note": "中原战区战役经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
       }
     ],
     "importance": 3,
@@ -886,6 +954,65 @@
       "routeEvent": true
     },
     "endDate": "1945-10-12"
+  },
+  {
+    "id": "zengkelin-yanan-report-1945-09-14",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "曾克林与苏军代表飞抵延安通报东北情况",
+      "en": "Zeng Kelin and a Soviet representative report to Yan'an on Manchuria"
+    },
+    "date": "1945-09-14",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "先期进入东北的曾克林与苏军代表到延安，使中共中央了解东北实情并加快出兵东北。",
+      "en": "Zeng Kelin and a Soviet representative reached Yan'an, giving the CCP leadership first-hand information on Manchuria."
+    },
+    "description": {
+      "zh": "1945 年 9 月 14 日，首先进入东北的中共部队负责人曾克林和东北苏军总司令马林诺夫斯基的代表贝鲁罗索夫飞抵延安，向中共中央通报东北实情。苏军代表未提及将东北交给国民党，其不干涉中国内政的说法实际默认了中共军队可在不公开情况下进入东北。黄克诚、饶漱石等也建议向东北发展。此后中共加快了调兵进入东北和经营东北的步伐。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后中共中央经营东北的决策"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "中共部队进入东北经过"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于建立东北根据地的电报"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
   },
   {
     "id": "ccp-chongqing-concession-1945-09-19",
@@ -948,6 +1075,65 @@
     }
   },
   {
+    "id": "northward-development-southward-defense-1945-09-19",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央确定「向北发展，向南防御」战略方针",
+      "en": "The CCP adopts the strategy of developing northward and defending southward"
+    },
+    "date": "1945-09-19",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "会议",
+    "summary": {
+      "zh": "中共中央政治局会议确定向北发展、向南防御，控制热察、争取东北，江南主力撤返江北。",
+      "en": "The CCP Politburo resolved to develop northward and defend southward, control Rehe and Chahar and withdraw southern forces north of the Yangtze."
+    },
+    "description": {
+      "zh": "1945 年 9 月 17 日，刘少奇致电在重庆的毛泽东、周恩来，提出全国战略必须确定「向北推进，向南防御」，建议新四军江南主力立即转移到江北，并调华东、山东、冀鲁豫部队向冀东、热河及东北出动。9 月 19 日，毛泽东等回电「完全同意」，同日中共中央政治局会议正式确定「向北发展，向南防御」的总方针，要求控制热河、察哈尔两省，争取控制东北，江南主力撤返江北，晋冀鲁豫部队阻滞国民党军北上并准备一部调往东北。这一方针成为中共战后战略布局的核心。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于向北发展向南防御的电报"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后战略方针的确定"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "中共经营东北的战略部署"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "kmt-advance-pinghan-1945-10-10",
     "atlasId": "liberation-war",
     "name": {
@@ -972,7 +1158,7 @@
       "en": "After the Double Tenth Agreement, Nationalist forces advanced along the Pinghan and Jinpu railways towards the North China and East China liberated areas."
     },
     "description": {
-      "zh": "1945 年 10 月 10 日双十协定签署后，国民党军并未停止调动，第十一战区等部沿平汉铁路北上，另部沿津浦铁路推进，企图抢占华北、华东战略要地与交通线。晋冀鲁豫、山东等解放区部队随后展开自卫作战。路线为示意简化。"
+      "zh": "1945 年 10 月 10 日双十协定签署后，国民党军并未停止调动，第十一战区等部沿平汉铁路北上，另部沿津浦、平绥、胶济等铁路推进，企图抢占华北、华东战略要地与交通线。山东军区、晋冀鲁豫等解放区部队随后展开自卫作战，先后攻占津浦路邹县、滕县、曲阜等地，围困临城、枣庄、兖州、泰安，一度使国民党军在山东只能保有济南、青岛等孤立据点。路线为示意简化。"
     },
     "sources": [
       {
@@ -990,6 +1176,13 @@
         "title": "新华网「党史上的今天」专栏",
         "author": "新华网",
         "note": "1945-10-10 双十协定与局部冲突"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
       }
     ],
     "importance": 2,
@@ -1060,6 +1253,126 @@
     }
   },
   {
+    "id": "kmt-oct13-anti-ccp-telegram-1945-10-13",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "蒋介石密电各战区「进剿」，印发《剿匪手本》",
+      "en": "Chiang secretly orders anti-communist operations and issues the anti-bandit handbook"
+    },
+    "date": "1945-10-13",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "kmt-government",
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "蒋介石向各战区密发「剿共」动员电，要求「努力进剿」。",
+      "en": "Chiang secretly mobilized war-zone commanders to suppress Communist forces."
+    },
+    "description": {
+      "zh": "1945 年 10 月 13 日，蒋介石向各战区长官发去密电，进行「剿共」动员，要求「务本以往抗战之精神，遵照中正所订《剿匪手本》，督励所属，努力进剿」。同时，国民党军在美国帮助下继续向华北空运海运，并沿平汉、平绥、津浦、胶济等铁路向华北推进，与中共部队在铁路沿线发生大规模武装冲突。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "抗战胜利后国民党军进攻与自卫作战"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "双十协定后的国共军事冲突"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于自卫战争的文稿"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "pingzhui-campaign-1945-10-18",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "平绥战役",
+      "en": "Ping–Sui railway campaign"
+    },
+    "date": "1945-10-18",
+    "endDate": "1945-12-04",
+    "location": {
+      "lng": 112.58,
+      "lat": 40.9,
+      "place": {
+        "zh": "内蒙古卓资山",
+        "en": "Zhuozishan, Inner Mongolia"
+      }
+    },
+    "entityIds": [
+      "jinchaji-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "晋察冀、晋绥部队向平绥路出击，占集宁、卓资山，围攻归绥、包头未克。",
+      "en": "Jin–Chahar–Hebei and Shanxi–Suiyuan forces struck along the Ping–Sui railway, taking Jining and Zhuozishan but failing to take Guisui and Baotou."
+    },
+    "description": {
+      "zh": "1945 年 10 月中旬起，晋察冀军区聂荣臻部和晋绥军区贺龙部集中 5 万余人向平绥路出击，先后占领集宁、卓资山等地，迫使傅作义部向归绥收缩。随后中共部队围攻归绥、包头、五原、大同诸点，因国民党军据坚固守、中共部队攻坚火力不足，多次攻击未克，12 月上旬结束战役，未达成原定战役目标。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "平绥战役经过与结果"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "平绥路作战"
+      },
+      {
+        "title": "《晋察冀解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "晋察冀部队平绥作战"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "handan-campaign-1945-10-24",
     "atlasId": "liberation-war",
     "name": {
@@ -1085,7 +1398,7 @@
       "en": "Forces of the Shanxi–Hebei–Shandong–Henan Military Region blocked Nationalist troops advancing north along the Pinghan railway."
     },
     "description": {
-      "zh": "1945 年 10 月 24 日至 11 月 2 日，晋冀鲁豫军区部队在邯郸以南、漳河以北的马头镇、崔曲地区进行邯郸战役，歼灭国民党军第四十军等部，并争取第十一战区副司令长官高树勋率新八军起义，迫使马法五等部投降。"
+      "zh": "1945 年 10 月 24 日，国民党军第十一战区第 40、30 军和新 8 军自河南新乡集结北进，25 日到达邯郸以南马头镇时被晋冀鲁豫军区部队包围。第十一战区副司令长官兼新 8 军军长高树勋于 10 月 30 日率部起义；第十一战区副司令长官兼第 40 军军长马法五率部突围，11 月 2 日大部被歼、马法五被俘。此役挫败了国民党军沿平汉路北进、打通平汉线的计划。"
     },
     "sources": [
       {
@@ -1103,6 +1416,13 @@
         "title": "《中原解放战争史》",
         "author": "军事科学院军事历史研究部",
         "note": "中原战区战役经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
       }
     ],
     "importance": 2,
@@ -1166,6 +1486,65 @@
     }
   },
   {
+    "id": "truman-china-policy-statement-1945-12-15",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "杜鲁门发表对华政策声明",
+      "en": "Truman issues his statement on US policy toward China"
+    },
+    "date": "1945-12-15",
+    "location": {
+      "lng": -77.04,
+      "lat": 38.9,
+      "place": {
+        "zh": "美国华盛顿",
+        "en": "Washington, D.C., USA"
+      }
+    },
+    "entityIds": [
+      "us-mediation"
+    ],
+    "category": "外交",
+    "summary": {
+      "zh": "美国总统杜鲁门要求国共停火、召开各党派会议，表示继续支持国民政府但不进行军事干涉。",
+      "en": "President Truman called for a KMT–CCP ceasefire and a national conference, supporting the Nationalist government while ruling out military intervention."
+    },
+    "description": {
+      "zh": "1945 年 12 月 15 日，美国总统杜鲁门发表对华政策声明，强调一个强盛、团结和民主的中国对世界和平的重要性，要求国共军队停止冲突，召开包括各主要政治力量代表参加的全国会议，筹商解决内争的办法。声明表示美国将继续支持国民政府，但不会进行军事干涉，并认为国民党一党专政的政府应扩大基础、容纳其他政治力量。随后美国任命马歇尔为特使赴华调停。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "马歇尔使华与杜鲁门对华政策声明"
+      },
+      {
+        "title": "《中美关系资料汇编》第一辑",
+        "author": "世界知识出版社",
+        "note": "杜鲁门 1945-12-15 对华政策声明"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "对杜鲁门声明与马歇尔使华的评论"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "marshall-mission-1945-12-20",
     "atlasId": "liberation-war",
     "name": {
@@ -1190,7 +1569,7 @@
       "en": "George C. Marshall, special envoy of US President Truman, arrived in China to mediate the KMT–CCP conflict."
     },
     "description": {
-      "zh": "1945 年 12 月 20 日，美国总统特使马歇尔抵达上海，随后赴南京、重庆调停。1946 年 1 月，国共双方签署停战协定并召开政治协商会议，但调停未能阻止全面内战爆发。1947 年 1 月马歇尔离华。"
+      "zh": "1945 年 12 月 15 日，美国总统杜鲁门发表对华政策声明；随后任命前参谋长联席会议主席马歇尔为特使赴华调停。12 月 20 日，马歇尔抵达上海，随后赴南京、重庆调停国共冲突（书中记 12 月 17 日来华，通行抵华为 12 月 20 日）。1946 年 1 月，国共双方签署停战协定并召开政治协商会议，但调停未能阻止全面内战爆发。1947 年 1 月马歇尔离华。"
     },
     "sources": [
       {
@@ -1208,6 +1587,13 @@
         "title": "中国共产党新闻网「党史上的今天」",
         "author": "人民网·中国共产党新闻网",
         "note": "日期与事件要点核对"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
       }
     ],
     "importance": 2,
@@ -1216,6 +1602,67 @@
       "routeEvent": false
     },
     "endDate": "1947-01-07"
+  },
+  {
+    "id": "moscow-foreign-ministers-1945-12-26",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "美英苏三国外长莫斯科会议发表公报",
+      "en": "The Moscow conference of US, British and Soviet foreign ministers issues a communiqué"
+    },
+    "date": "1945-12-26",
+    "location": {
+      "lng": 37.62,
+      "lat": 55.75,
+      "place": {
+        "zh": "苏联莫斯科",
+        "en": "Moscow, USSR"
+      }
+    },
+    "entityIds": [
+      "us-mediation",
+      "ccp-central",
+      "kmt-government"
+    ],
+    "category": "外交",
+    "summary": {
+      "zh": "美英苏三国外长会议公报重申中国统一民主与停止内部冲突之必要，宣布不干涉中国内政。",
+      "en": "The Moscow communiqué reaffirmed the need for a unified, democratic China and an end to internal conflict, while pledging non-interference."
+    },
+    "description": {
+      "zh": "1945 年 12 月 26 日，美国、英国、苏联三国外长会议在莫斯科发表公报，重申在国民政府之下实现统一与民主之中国、国民政府中民主党派之广泛参与以及内部冲突之停止均属必要，并表示三国不干涉中国内部事务。公报对国共双方形成一定国际压力，与杜鲁门 12 月 15 日对华政策声明一道，推动国共恢复停战谈判。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "莫斯科三国外长会议公报与国共谈判"
+      },
+      {
+        "title": "《国际条约集（1945—1947）》",
+        "author": "世界知识出版社",
+        "note": "莫斯科三国外长会议公报"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "抗战胜利后的国际与国共关系"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第二节「边打边谈」"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
   },
   {
     "id": "ceasefire-order-1946-01-10",

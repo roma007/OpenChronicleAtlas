@@ -1,3 +1,24 @@
+## 2026-12-22 · 按书分节补全 P2：边打边谈（156 事件 / 106 路线 / 重录 c0s2、c0s3、c0s4）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第一章第二节「边打边谈」并参照《毛泽东选集》第四卷、《周恩来选集》上卷、《中国共产党历史》第一卷、《中国人民解放军战史》第三卷等，新增 7 条事件（149→**156**）：
+  - `surrender-order-controversy-1945-08-11`（重庆，军事）：蒋介石令第十八集团军原地驻防，中共延安总部令部队向敌伪占领区受降；
+  - `zengkelin-yanan-report-1945-09-14`（延安，军事）：曾克林与苏军代表飞抵延安通报东北情况；
+  - `northward-development-southward-defense-1945-09-19`（延安，会议）：中共中央确定「向北发展，向南防御」战略方针；
+  - `kmt-oct13-anti-ccp-telegram-1945-10-13`（重庆，军事）：蒋介石密电各战区「努力进剿」；
+  - `pingzhui-campaign-1945-10-18`（内蒙古卓资山，10/18—12/04，战役）：平绥战役，占集宁、卓资山，围攻归绥、包头未克；
+  - `truman-china-policy-statement-1945-12-15`（华盛顿，外交）：杜鲁门对华政策声明；
+  - `moscow-foreign-ministers-1945-12-26`（莫斯科，外交）：美英苏三国外长会议公报。
+  - 修订 `shangdang-campaign-1945-09-10`、`handan-campaign-1945-10-24`、`kmt-advance-pinghan-1945-10-10`、`marshall-mission-1945-12-20` 描述并补充书来源。
+  - 路线 104→**106**：`jinchaji-army` #2 平绥战役（张家口—集宁—卓资山）、`kmt-forces` #39 平绥路守备与收缩（集宁—卓资山—归绥）。
+  - 语音：`c0s2` 9→10 句、`c0s3` 5→9 句、`c0s4` 4→6 句，重录并重建 timing/cues 与第 1 章配乐 `lw-00.m4a`（316.1s，D 小调）。故事 **10 章 37 段 / 203 句 / 9540 字 / 2202.0 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P2-边打边谈.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P2-边打边谈.md`；更新总计划、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3051 事件 / 1826 路线段；14 故事 / 732 段；liberation-war 156 事件 / 106 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 203 句 / 2202.0s，J1/J2/J3/J4 全 0；`check:kmt` 54 句 + 14 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P1：国共重庆谈判决策链（149 事件 / 104 路线 / 重录 c0s2）
 
 ### Added / Fixed

@@ -38,6 +38,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.89,
+            40.82
+          ],
+          [
+            113.11,
+            40.99
+          ],
+          [
+            112.58,
+            40.9
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "jinchaji-army",
+        "startDate": "1945-10-18",
+        "endDate": "1945-12-04",
+        "order": 2,
+        "segmentType": "advance",
+        "name": {
+          "zh": "平绥战役（张家口—集宁—卓资山）",
+          "en": "Ping–Sui campaign (Zhangjiakou–Jining–Zhuozishan)"
+        },
+        "description": {
+          "zh": "晋察冀、晋绥部队向平绥路出击，占集宁、卓资山，围攻归绥、包头未克。路线为示意简化。",
+          "en": "Schematic route of Jin–Chahar–Hebei and Shanxi–Suiyuan forces along the Ping–Sui railway."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

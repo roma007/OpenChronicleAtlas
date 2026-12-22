@@ -1536,6 +1536,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.11,
+            40.99
+          ],
+          [
+            112.58,
+            40.9
+          ],
+          [
+            111.67,
+            40.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-10-18",
+        "endDate": "1945-12-04",
+        "order": 39,
+        "segmentType": "defense",
+        "name": {
+          "zh": "平绥路守备与收缩（集宁—卓资山—归绥）",
+          "en": "Ping–Sui railway defence and contraction (Jining–Zhuozishan–Guisui)"
+        },
+        "description": {
+          "zh": "傅作义部在平绥路东段防守失利后向归绥收缩。路线为示意简化。",
+          "en": "Schematic retreat of Fu Zuoyi's forces toward Guisui after losing Jining and Zhuozishan."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
