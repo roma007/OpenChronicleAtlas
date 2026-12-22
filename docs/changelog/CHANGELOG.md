@@ -1,3 +1,21 @@
+## 2026-12-22 · 按书分节补全 P21：“训政”终结与“行宪”开场（431 事件 / 163 路线 / 新增第二十一章 c20）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第四章第四节「“训政”终结与“行宪”开场」，并参照汪朝光《“行宪”乱局与国民党统治的衰颓》、国立台湾图书馆《行宪国民大会第一次会议》《第一届总统大选》《李宗仁年表》《第一届立法委员选举》、中华民国总统府《第1~5任 蒋总统中正先生》、《中华民国史》第十二卷、维基百科 1947 国大选举/1948 立委选举、维基文库《总统副总统选举罢免法》、中国第二历史档案馆《南京国民政府》《总统府》、中国新闻网就职典礼报道、FRUS 1948 Vol. VII、陈红民/吴萍翁文灏研究、南京民间抗日战争博物馆、第一街杂志副总统选举等，新增 14 条事件（417→**431**），全部 `routeEvent:false`，路线维持 **163** 段：
+  - 选举筹备与选举：`kmt-minor-party-quota-agreement-1947-08-06`（南京，政治，8/6—12/5）、`kmt-election-laws-1947-10-30`（南京，政策）、`kmt-guoda-election-decision-1947-11-04`（南京，政治）、`kmt-guoda-representatives-election-1947-11-21`（南京，政治，11/21—23）、`kmt-legislative-yuan-election-1948-01-21`（南京，政治，1/21—23）、`kmt-guoda-delegate-seat-dispute-1948-03-27`（南京，政治）；
+  - 行宪国大与选举：`chiang-presidential-candidate-1948-04-04`（南京，政治，4/4—16）、`kmt-guoda-report-and-questions-1948-04-09`（南京，会议）、`kmt-guoda-constitution-amendment-dispute-1948-04-15`（南京，会议，4/15—17）、`kmt-vice-presidential-withdrawal-crisis-1948-04-25`（南京，政治，4/23—29）；
+  - 总统府与政府组建：`chiang-inaugurated-president-1948-05-20`（南京，政治）、`yuan-heads-elected-1948-05-08`（南京，政治，5/8—7/13）、`weng-wenhao-cabinet-1948-05-24`（南京，政治，5/24—6/1）、`weng-cabinet-policy-report-1948-06-11`（南京，政策）。
+  - 类别：政治 110→120、会议 28→30、政策 58→60；战役 91、军事 77、外交 41、群众运动 12 不变。
+  - 语音：新建独立第二十一章 `scripts/story-src/liberation-war-ch20.mjs`（`c20`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c20s1`（8 句，223.9s）、`c20s2`（14 句，245.5s）、`c20s3`（7 句，127.3s），重录并重建 timing/cues；新建配乐 `lw-20.m4a`（598.7s，D 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 15 条说明（60→75 条），`check:kmt --strict` 检查 118 句 + 80 例外，缺口 0。故事 **21 章 73 段 / 667 句 / 41457 字 / 9357.0 秒**（约 155.9 分钟）。
+  - 口径：《总统副总统选举罢免法》实为 1947-03-25 制定、1947-03-31 公布，本书 1948 年叙述中作 3 月 25 日公布，本轮不另立 1948-03-25 事件；国大代表选举取本书应选 3045 人并注实选 2961 人说；立委选举取本书 773 人并注 759 席说；副总统选举新增事件覆盖 4/23—4/29（4/20 为候选人公告），与既有 `li-elected-vice-president` 并存；就职典礼地点不写具体场所；翁文灏提名取 5/24 并注 5/23 通知说；详见研究笔记。
+  - 兼容性：仅新增事件与来源、追加语音章节与配乐；既有 417 条事件 id、日期与全部 163 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P21-训政终结与行宪开场.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P21-训政终结与行宪开场.md`；更新总计划（勾选 P21 并补执行状态 P21 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3326 事件 / 1883 路线段；14 故事 / 768 段；liberation-war 431 事件 / 163 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：73 段 / 667 句 / 9357.0s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 118 句 + 80 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-50370ed0db9b`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P20：国民党统治之衰颓（417 事件 / 163 路线 / 新增第二十章 c19）
 
 ### Added / Fixed
