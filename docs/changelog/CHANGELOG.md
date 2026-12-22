@@ -1,3 +1,22 @@
+## 2026-12-22 · 按书分节补全 P1：国共重庆谈判决策链（149 事件 / 104 路线 / 重录 c0s2）
+
+### Added / Fixed
+- 据汪朝光《中国近代通史》第十卷《中国命运的决战（1945—1949）》第一章第一节「国共重庆谈判」，并参照《毛泽东选集》第四卷、《周恩来选集》上卷、《中国共产党历史》第一卷，新增 6 条事件（143→**149**）：
+  - `kmt-three-telegrams-1945-08-14`（8/14—8/23，重庆）：蒋介石三次电邀毛泽东赴重庆谈判；
+  - `ccp-politburo-meeting-1945-08-23`（延安）：中共中央政治局扩大会议讨论谈判方针；
+  - `ccp-politburo-decide-chongqing-1945-08-26`（延安）：政治局会议正式决定毛泽东赴渝，确定北占优势、南方次第让步与准备自卫；
+  - `ccp-chongqing-proposal-1945-09-03`（重庆）：中共提出 16 军 48 师等谈判方案；
+  - `kmt-chongqing-guidelines-1945-09-04`（重庆）：蒋介石四项指示，双方开始正式磋商；
+  - `ccp-chongqing-concession-1945-09-19`（重庆）：中共提出南方八省部队分步北撤方案。
+  - 修订 `ccp-declaration-1945-08-25`、`chongqing-talks-1945-08-28`、`shuangshi-agreement-1945-10-10` 描述并补充书来源；路线维持 104 段，未删除任何既有事件或路线。
+  - 语音：`c0s2` 5→9 句，重录并重建 timing/cues 与第 1 章配乐 `lw-00.m4a`（239.7s，D 小调）。故事 **10 章 37 段 / 196 句 / 9206 字 / 2125.6 秒**，5 段试听不变。
+- 文档：`docs/plans/2026-12-22-解放战争专题按书分节补全实施计划.md`（按书三十七节分期）、`docs/research/2026-12-22-解放战争按书分节补全-P1-重庆谈判.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P1-重庆谈判.md`；更新 `ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3044 事件 / 1824 路线段；14 故事 / 732 段；liberation-war 149 事件 / 104 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 196 句 / 2125.6s，J1/J2/J3/J4 全 0；`check:kmt` 53 句 + 13 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 济南战役全过程、部队线路、双方决策与吴化文起义补全（143 事件 / 104 路线 / 重录 c4s1）
 
 ### Added / Fixed

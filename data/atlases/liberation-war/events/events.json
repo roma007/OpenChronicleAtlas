@@ -102,6 +102,68 @@
     }
   },
   {
+    "id": "kmt-three-telegrams-1945-08-14",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "蒋介石三次电邀毛泽东赴重庆",
+      "en": "Chiang Kai-shek's three invitations to Mao Zedong"
+    },
+    "date": "1945-08-14",
+    "endDate": "1945-08-23",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "kmt-government",
+      "ccp-central"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "蒋介石于 8 月 14、20、23 日三次致电邀请毛泽东赴重庆谈判。",
+      "en": "Chiang Kai-shek telegraphed Mao Zedong three times, on 14, 20 and 23 August, inviting him to Chongqing."
+    },
+    "description": {
+      "zh": "1945 年 8 月 14 日、20 日、23 日，蒋介石三次致电毛泽东，邀请其赴重庆共商国是，并表示已备飞机迎迓。中共方面起初对蒋介石的和谈诚意存有疑虑，后在国内外形势变化与斯大林两次来电敦促下，逐步转向接受邀请。这三封电报成为重庆谈判的直接起因。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "重庆谈判前后电报与著作"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "重庆谈判与国共谈判文献"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "重庆谈判过程通行叙事"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第一节「国共重庆谈判」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "japan-announces-surrender-1945-08-15",
     "atlasId": "liberation-war",
     "name": {
@@ -307,6 +369,66 @@
     }
   },
   {
+    "id": "ccp-politburo-meeting-1945-08-23",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央政治局扩大会议讨论重庆谈判方针",
+      "en": "CCP Politburo enlarged meeting on the Chongqing negotiations"
+    },
+    "date": "1945-08-23",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "会议",
+    "summary": {
+      "zh": "中共中央在延安讨论蒋介石邀请与国共关系，确定以斗争求团结、力争和平的方针。",
+      "en": "The CCP leadership discussed Chiang's invitation and set a policy of seeking peace while preparing to struggle."
+    },
+    "description": {
+      "zh": "1945 年 8 月 23 日，中共中央在延安举行政治局扩大会议，讨论国共关系及如何应对蒋介石邀请。毛泽东判断蒋介石消灭中共的方针未变，但当前存在兵力分散、人民反对内战、国际反对等条件，内战可以避免和必须避免；提出利用暂时和平时期，坚持「蒋反我亦反，蒋停我亦停」，以斗争达到团结，有理有利有节，并准备在数量上作让步以换取合法地位。与会中央领导人支持其意见，确定力争主动、迫使蒋介石妥协的方针。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "抗战胜利后的时局与谈判方针"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "重庆谈判前后党的方针"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "中共中央政治局会议记载"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第一节「国共重庆谈判」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "ccp-declaration-1945-08-25",
     "atlasId": "liberation-war",
     "name": {
@@ -331,7 +453,7 @@
       "en": "The CCP Central Committee put forward the three slogans of peace, democracy and unity."
     },
     "description": {
-      "zh": "1945 年 8 月 25 日，中共中央发表《对目前时局的宣言》，提出「和平、民主、团结」三大口号，主张建设独立、自由和富强的新中国。随后毛泽东应邀赴重庆同蒋介石谈判。"
+      "zh": "1945 年 8 月 25 日，中共中央发表《对目前时局的宣言》，提出「和平、民主、团结」三大口号，号召在和平民主团结的基础上实现全国统一，建设独立自由与富强的新中国；宣言并提出承认解放区民选政府和军队、承认各党派合法、召开各党派和无党派代表人物会议、成立联合政府等六项具体要求。随后毛泽东应邀赴重庆同蒋介石谈判。"
     },
     "sources": [
       {
@@ -350,9 +472,76 @@
         "title": "中国共产党新闻网「党史上的今天」",
         "author": "人民网·中国共产党新闻网",
         "note": "日期与事件要点核对"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第一节「国共重庆谈判」"
       }
     ],
     "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "ccp-politburo-decide-chongqing-1945-08-26",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央政治局会议决定毛泽东赴重庆谈判",
+      "en": "CCP Politburo decides that Mao will go to Chongqing"
+    },
+    "date": "1945-08-26",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "会议",
+    "summary": {
+      "zh": "中共中央正式决定毛泽东赴渝，并确定北占优势、南方次第让步的谈判底线。",
+      "en": "The CCP Central Committee formally decided Mao would go to Chongqing, seeking northern advantage while prepared for concessions in the south."
+    },
+    "description": {
+      "zh": "1945 年 8 月 26 日，中共中央政治局在延安举行会议，正式决定毛泽东赴重庆谈判。会议决定中共在北方从陇海路到东北一定要占优势，在南方从广东到河南、江南、江北可依情形次第让步；同日发出党内通知，强调力争和平，但如国民党发动内战则坚决自卫。随后毛泽东将赴渝信息通过魏德迈转达蒋介石。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "中共中央关于同国民党进行和平谈判的通知"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "重庆谈判文献"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "决定赴渝谈判经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第一节「国共重庆谈判」"
+      }
+    ],
+    "importance": 3,
     "extensions": {
       "datePrecision": "day",
       "routeEvent": false
@@ -385,7 +574,7 @@
       "en": "Mao Zedong and Zhou Enlai went to Chongqing for forty-three days of negotiations with the Nationalist government."
     },
     "description": {
-      "zh": "1945 年 8 月 28 日，毛泽东、周恩来、王若飞在张治中、赫尔利陪同下抵达重庆，同蒋介石等谈判。双方于 10 月 10 日签署《国共双方代表会谈纪要》（双十协定），确认和平建国的基本方针，但在人民军队和解放区政权问题上未达成一致。"
+      "zh": "1945 年 8 月 28 日，毛泽东、周恩来、王若飞在国民政府代表张治中和美国驻华大使赫尔利陪同下飞抵重庆，同蒋介石等谈判。毛泽东与蒋介石多次会见，实际谈判主要在周恩来、王若飞与张群、张治中、邵力子等之间进行。9 月 3 日中共提出谈判方案，9 月 4 日双方开始正式磋商，9 月 19 日中共提出南方八省部队北撤方案；双方在军队整编、解放区政权和受降等问题上分歧严重。10 月 10 日签署《政府与中共代表会谈纪要》（双十协定），历时四十三天。"
     },
     "sources": [
       {
@@ -405,6 +594,13 @@
         "author": "中共中央党史研究室",
         "year": 2011,
         "note": "党史通行叙事与会议文献"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第一节「国共重庆谈判」"
       }
     ],
     "importance": 3,
@@ -458,6 +654,127 @@
         "title": "中国共产党新闻网「党史上的今天」",
         "author": "人民网·中国共产党新闻网",
         "note": "日期与事件要点核对"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "ccp-chongqing-proposal-1945-09-03",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共代表团提出重庆谈判方案",
+      "en": "CCP delegates present their negotiating proposals in Chongqing"
+    },
+    "date": "1945-09-03",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "周恩来、王若飞提出中共方案，要求承认解放区政权与军队、召开政治会议等。",
+      "en": "Zhou Enlai and Wang Ruofei presented CCP proposals on the liberated areas, armed forces and a political conference."
+    },
+    "description": {
+      "zh": "1945 年 9 月 3 日，周恩来、王若飞向国民党代表提出中共谈判方案，表示在和平、民主、团结基础上实现全国统一，拥护蒋介石的领导地位；要求承认各党派合法、承认解放区政权及部队、严惩汉奸、重划受降地区、停止武装冲突、结束党治、保障人民自由。方案提出召开各党派及无党派人士参加的政治会议，中共部队编为 16 个军 48 个师，并推选省主席、省市副主席及参加东北行政组织等具体办法。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "中共代表团在重庆谈判中的方案"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "重庆谈判方针与让步限度"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "重庆谈判经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第一节「国共重庆谈判」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "kmt-chongqing-guidelines-1945-09-04",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "蒋介石指示谈判原则，国共开始正式磋商",
+      "en": "Chiang sets KMT negotiating guidelines as formal talks begin"
+    },
+    "date": "1945-09-04",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "kmt-government",
+      "ccp-central"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "蒋介石提出军队最多编 12 个师等四项指示，双方自 9 月 4 日起正式谈判。",
+      "en": "Chiang capped CCP forces at twelve divisions; formal negotiations began on 4 September."
+    },
+    "description": {
+      "zh": "1945 年 9 月 4 日，蒋介石就中共方案向国民党谈判代表作出四项指示：中共军队最多编 12 个师，驻地由双方商讨；解放区须做到军令政令统一，县级行政人员可酌予留任；改组国防最高委员会为政治会议；旧国大代表仍然有效，中共方面可酌增名额。同日国共双方开始正式谈判，国民党代表先后有张群、邵力子、张治中、叶楚伧、张厉生等，中共代表为周恩来、王若飞。双方在军队数量与解放区政权问题上距离甚远。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "重庆谈判正式磋商记录"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "重庆谈判方针"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "重庆谈判经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第一节「国共重庆谈判」"
       }
     ],
     "importance": 2,
@@ -571,6 +888,66 @@
     "endDate": "1945-10-12"
   },
   {
+    "id": "ccp-chongqing-concession-1945-09-19",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共在重庆谈判中提出南方八省部队北撤方案",
+      "en": "CCP proposes withdrawing forces from eight southern areas"
+    },
+    "date": "1945-09-19",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "中共提出南方八个地区部队分步北撤、解放区随军队驻地合一的大幅让步方案。",
+      "en": "The CCP offered to withdraw troops from eight southern regions in stages, with liberated areas adjusted accordingly."
+    },
+    "description": {
+      "zh": "1945 年 9 月 19 日，中共代表团主动提出让步方案：海南岛、广东、浙江、苏南、皖南、湖北、湖南、豫南八个地区的部队第一步撤至苏北、皖北及陇海路以北，第二步再撤至鲁、冀、察、热、晋省之大部、绥远省小部与陕甘宁边区；解放区亦随军队驻地合一，由中共推荐鲁、冀、察、热省主席，晋、绥省副主席及平、津、青市副市长。国民党方面仍拒绝承认解放区政权，指责中共「割据地盘」，谈判一度停顿，9 月 27 日始恢复。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "重庆谈判中的让步方案与谈判经过"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "重庆谈判方针与底线"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "重庆谈判经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第一节「国共重庆谈判」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "kmt-advance-pinghan-1945-10-10",
     "atlasId": "liberation-war",
     "name": {
@@ -647,7 +1024,7 @@
       "en": "The Kuomintang and CCP signed the joint minutes known as the Double Tenth Agreement."
     },
     "description": {
-      "zh": "1945 年 10 月 10 日，《政府与中共代表会谈纪要》在重庆签署。协定规定和平建国、坚决避免内战、召开政治协商会议等原则，但解放区政权、人民军队及受降等问题仍未解决。"
+      "zh": "1945 年 10 月 10 日，国民党代表王世杰、张群、张治中、邵力子与中共代表周恩来、王若飞在重庆签署《政府与中共代表会谈纪要》，即双十协定，共 12 条。双方确认以和平、民主、团结、统一为基础，长期合作，坚决避免内战，建设独立、自由和富强的新中国；同意召开政治协商会议、保障人民自由、承认党派合法、释放政治犯等，同意提交政协讨论国民大会问题；中共提出将部队缩编至 20 个师，并同意由军令部、军政部及第十八集团军各派一人组成三人小组商谈。解放区地方政府问题，中共先后提出四种方案均被国民党拒绝，军队与解放区政权问题仍未解决。"
     },
     "sources": [
       {
@@ -667,6 +1044,13 @@
         "author": "中共中央党史研究室",
         "year": 2011,
         "note": "党史通行叙事与会议文献"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第一节「国共重庆谈判」"
       }
     ],
     "importance": 3,
