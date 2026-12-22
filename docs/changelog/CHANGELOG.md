@@ -1,3 +1,21 @@
+## 2026-12-22 · 按书分节补全 P23：国共内战与土地改革（455 事件 / 163 路线 / 新增第二十三章 c22）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第四章第六节「国共内战与土地改革」，并参照《中华民国史》第三编第六卷/第十二卷、《中国国民党历次代表大会及中央全会资料》、台北市《土地法》（1946-04-29 修正原文）、维基文库《绥靖区行政法令汇编（第一辑）》、土地改革纪念馆萧铮生平与电子报、人民网吕臻、晋绥文化教育发展基金会杨晓哲、毛泽东《新解放区农村工作的策略问题》《一九四八年的土地改革工作和整党工作》、中共中央党史和文献研究院冷溶等，**新增 10 条事件（445→455）**，全部 `routeEvent:false`，路线维持 **163** 段，并**修订扩充 4 条既有事件描述且补入书章来源**：
+  - 国民党土地政策：`kmt-rent-reduction-order-1945-10-23`（重庆，政策）、`kmt-land-law-revised-1946-04-29`（重庆，政策）、`suijing-area-land-program-1946-10-31`（南京，政策）、`china-land-reform-association-1947-04`（南京，政治，月精度）、`land-reform-association-plan-1948-03-20`（南京，政策）、`kmt-legislative-land-reform-bill-1948-07-04`（南京，政治，7/4—10/01）；
+  - 中共土改纠偏、新区与统计：`land-reform-left-deviations-1947-12`（河北平山西柏坡，政治，月精度）、`ccp-land-reform-correction-1948-03`（陕西米脂杨家沟，政策，月精度）、`ccp-new-area-land-policy-1948-05`（河北平山西柏坡，政策，月精度）、`land-reform-statistics-1949-06`（北平，政治，月精度）；
+  - 修订既有：`may-fourth-directive-1946-05-04`、`national-land-conference-1947-07-17`、`land-law-outline-1947-10-10`、`december-meeting-1947-12-25`（仅扩充描述与来源，id/日期/类别不变）。
+  - 类别：政治 123→127、政策 71→77；会议 30、战役 91、军事 77、外交 41、群众运动 12 不变。
+  - 语音：新建独立第二十三章 `scripts/story-src/liberation-war-ch22.mjs`（`c22`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c22s1`（10 句，268.6s）、`c22s2`（10 句，229.5s）、`c22s3`（10 句，271.3s），重录并重建 timing/cues；新建配乐 `lw-22.m4a`（771.4s，G 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 5 条说明（82→87 条），`check:kmt --strict` 检查 118 句 + 92 例外，缺口 0。故事 **23 章 79 段 / 728 句 / 47960 字 / 10800.8 秒**（约 180.0 分钟）。
+  - 口径：二五减租令从本书取 10/23 并注 10/30 说；土地改革协会取 1947-04（4/7 成立说），1948 方案取 3/20 发表（2/19 通过说）；《绥靖区施政纲领》取 10/31，注土地处理办法 10/25、1947/2/19 修正；土改左倾统计为党史总结与当时估计；新区政策取 1948-05 并注 5/24、5/25、6/6 指示；1949/6 土改统计照录本书；详见研究笔记。
+  - 兼容性：仅新增事件与来源、扩充既有事件描述与语音章节配乐；既有 445 条事件 id、日期与全部 163 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P23-国共内战与土地改革.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P23-国共内战与土地改革.md`；更新总计划（勾选 P23 并补执行状态 P23 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3350 事件 / 1883 路线段；14 故事 / 774 段；liberation-war 455 事件 / 163 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：79 段 / 728 句 / 10800.8s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 118 句 + 92 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-94da4621a043`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P22：一败涂地的币制改革（445 事件 / 163 路线 / 新增第二十二章 c21）
 
 ### Added / Fixed
