@@ -7,44 +7,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            115.03,
-            38.61
-          ],
-          [
-            114.57,
-            38.14
-          ],
-          [
-            114.51,
-            38.04
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "jinchaji-army",
-        "startDate": "1947-10-11",
-        "endDate": "1947-11-12",
-        "order": 1,
-        "segmentType": "advance",
-        "name": {
-          "zh": "清风店—正定—石家庄（清风店战役与石家庄攻坚）",
-          "en": "Qingfengdian–Zhengding–Shijiazhuang (Qingfengdian campaign and Shijiazhuang assault)"
-        },
-        "description": {
-          "zh": "晋察冀野战军主力兼程南下，在清风店地区围歼国民党军第三军主力；战役后乘胜南下，于11月6日发起石家庄战役。路线为示意简化。",
-          "en": "The main force of the Shanxi–Chahar–Hebei Field Army marched south to destroy the Nationalist 3rd Army at Qingfengdian, then moved on Shijiazhuang, attacking it on 6 November. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             114.89,
             40.82
           ],
@@ -109,6 +71,170 @@
         "description": {
           "zh": "晋察冀、晋绥部队围攻大同，后集中兵力在集宁打援，9 月 13 日撤出集宁、16 日撤围大同。路线为示意简化。",
           "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.88,
+            37.96
+          ],
+          [
+            113.58,
+            37.86
+          ],
+          [
+            113.18,
+            37.89
+          ],
+          [
+            112.75,
+            37.69
+          ],
+          [
+            113.88,
+            37.96
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "jinchaji-army",
+        "startDate": "1947-04-08",
+        "endDate": "1947-05-04",
+        "order": 4,
+        "segmentType": "advance",
+        "name": {
+          "zh": "正太战役（娘子关—阳泉—寿阳—榆次）",
+          "en": "Zhengding–Taiyuan railway campaign (Niangziguan–Yangquan–Shouyang–Yuci)"
+        },
+        "description": {
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.83,
+            38.58
+          ],
+          [
+            116.84,
+            38.3
+          ],
+          [
+            116.83,
+            38.58
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "jinchaji-army",
+        "startDate": "1947-06-12",
+        "endDate": "1947-06-15",
+        "order": 5,
+        "segmentType": "advance",
+        "name": {
+          "zh": "青沧战役（青县—沧县）",
+          "en": "Qingxian–Cangxian campaign"
+        },
+        "description": {
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.65,
+            39.02
+          ],
+          [
+            115.5,
+            39.35
+          ],
+          [
+            115.32,
+            38.95
+          ],
+          [
+            115.65,
+            39.02
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "jinchaji-army",
+        "startDate": "1947-06-25",
+        "endDate": "1947-07-06",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "保北战役（徐水—易县—满城）",
+          "en": "Baoding-north campaign (Xushui–Yixian–Mancheng)"
+        },
+        "description": {
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.03,
+            38.61
+          ],
+          [
+            114.57,
+            38.14
+          ],
+          [
+            114.51,
+            38.04
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "jinchaji-army",
+        "startDate": "1947-10-11",
+        "endDate": "1947-11-12",
+        "order": 1,
+        "segmentType": "advance",
+        "name": {
+          "zh": "清风店—正定—石家庄（清风店战役与石家庄攻坚）",
+          "en": "Qingfengdian–Zhengding–Shijiazhuang (Qingfengdian campaign and Shijiazhuang assault)"
+        },
+        "description": {
+          "zh": "晋察冀野战军主力兼程南下，在清风店地区围歼国民党军第三军主力；战役后乘胜南下，于11月6日发起石家庄战役。路线为示意简化。",
+          "en": "The main force of the Shanxi–Chahar–Hebei Field Army marched south to destroy the Nationalist 3rd Army at Qingfengdian, then moved on Shijiazhuang, attacking it on 6 November. Schematic route."
         },
         "extensions": {
           "precision": "schematic"

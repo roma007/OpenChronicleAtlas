@@ -7,6 +7,40 @@
         "type": "LineString",
         "coordinates": [
           [
+            124.35,
+            43.17
+          ],
+          [
+            125.32,
+            43.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1946-04-18",
+        "endDate": "1946-04-24",
+        "order": 13,
+        "segmentType": "advance",
+        "name": {
+          "zh": "东北民主联军四平—长春（攻占长春、齐齐哈尔）",
+          "en": "Northeast Democratic United Army: Siping–Changchun"
+        },
+        "description": {
+          "zh": "苏军撤离后东北民主联军围攻并占领长春，随后占领齐齐哈尔。路线为示意简化。",
+          "en": "Schematic route of the Northeast Democratic United Army taking Changchun."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             126.63,
             45.75
           ],
@@ -33,6 +67,250 @@
         "description": {
           "zh": "路线为示意简化。",
           "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            127.19,
+            41.81
+          ],
+          [
+            125.94,
+            41.73
+          ],
+          [
+            126.42,
+            41.94
+          ],
+          [
+            127.19,
+            41.81
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1946-12-17",
+        "endDate": "1947-04-03",
+        "order": 15,
+        "segmentType": "advance",
+        "name": {
+          "zh": "四保临江（临江—通化）",
+          "en": "Four defences of Linjiang (Linjiang–Tonghua)"
+        },
+        "description": {
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            126.63,
+            45.75
+          ],
+          [
+            126.1,
+            45.3
+          ],
+          [
+            125.7,
+            44.54
+          ],
+          [
+            125.84,
+            44.15
+          ],
+          [
+            125.32,
+            43.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1947-01-05",
+        "endDate": "1947-03-16",
+        "order": 14,
+        "segmentType": "advance",
+        "name": {
+          "zh": "三下江南（哈尔滨—松花江—德惠—长春）",
+          "en": "Three crossings of the Songhua (Harbin–Songhua–Dehui–Changchun)"
+        },
+        "description": {
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            126.63,
+            45.75
+          ],
+          [
+            125.7,
+            44.54
+          ],
+          [
+            125.32,
+            43.82
+          ],
+          [
+            124.35,
+            43.17
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1947-05-13",
+        "endDate": "1947-07-01",
+        "order": 16,
+        "segmentType": "advance",
+        "name": {
+          "zh": "夏季攻势（哈尔滨—长春—四平）",
+          "en": "Summer offensive (Harbin–Changchun–Siping)"
+        },
+        "description": {
+          "zh": "路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            126.63,
+            45.75
+          ],
+          [
+            125.32,
+            43.82
+          ],
+          [
+            124.35,
+            43.17
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1947-09-14",
+        "endDate": "1947-11-05",
+        "order": 10,
+        "segmentType": "advance",
+        "name": {
+          "zh": "哈尔滨—长春—四平（秋季攻势）",
+          "en": "Harbin–Changchun–Siping (autumn offensive)"
+        },
+        "description": {
+          "zh": "东北民主联军在中长、北宁两路沿线发动秋季攻势；本线仅示北满沿中长路方向。路线为示意简化。",
+          "en": "The Northeast Democratic United Army launched its autumn offensive along the Changchun–Shenyang and Beiping–Shenyang railways; this line shows only the northern axis along the Changchun–Shenyang railway. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            125.13,
+            42.92
+          ],
+          [
+            125.53,
+            42.68
+          ],
+          [
+            124.35,
+            42.65
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1947-09-29",
+        "endDate": "1947-10-02",
+        "order": 11,
+        "segmentType": "advance",
+        "name": {
+          "zh": "辽源—东丰—威远堡（隐蔽奔袭）",
+          "en": "Liaoyuan–Dongfeng–Weiyuanbao (covert march)"
+        },
+        "description": {
+          "zh": "东北民主联军第3纵队从西安（今辽源）、东丰一带出发，冒雨昼夜强行军120余公里，直插威远堡。路线为示意简化。",
+          "en": "The 3rd Column marched over 120 km in rain from Xi’an (modern Liaoyuan) and Dongfeng straight to Weiyuanbao. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            126.63,
+            45.75
+          ],
+          [
+            122.54,
+            42.38
+          ],
+          [
+            123.43,
+            41.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1947-12-15",
+        "endDate": "1948-03-15",
+        "order": 12,
+        "segmentType": "advance",
+        "name": {
+          "zh": "哈尔滨—彰武—沈阳（冬季攻势）",
+          "en": "Harbin–Zhangwu–Shenyang (winter offensive)"
+        },
+        "description": {
+          "zh": "东北民主联军（1948年1月1日改称东北人民解放军）发起冬季攻势，首战包围法库、攻克彰武，后转兵辽南并收复四平、吉林，将敌压缩于长春、沈阳、锦州等孤立据点。路线为示意简化。",
+          "en": "The Northeast Democratic United Army (renamed Northeast PLA on 1 January 1948) launched its winter offensive, first taking Zhangwu, then turning south and recovering Siping and Jilin. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
@@ -349,154 +627,6 @@
         "description": {
           "zh": "路线为示意简化。",
           "en": "Schematic route, for illustration only."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            126.63,
-            45.75
-          ],
-          [
-            125.32,
-            43.82
-          ],
-          [
-            124.35,
-            43.17
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "fourth-field-army",
-        "startDate": "1947-09-14",
-        "endDate": "1947-11-05",
-        "order": 10,
-        "segmentType": "advance",
-        "name": {
-          "zh": "哈尔滨—长春—四平（秋季攻势）",
-          "en": "Harbin–Changchun–Siping (autumn offensive)"
-        },
-        "description": {
-          "zh": "东北民主联军在中长、北宁两路沿线发动秋季攻势；本线仅示北满沿中长路方向。路线为示意简化。",
-          "en": "The Northeast Democratic United Army launched its autumn offensive along the Changchun–Shenyang and Beiping–Shenyang railways; this line shows only the northern axis along the Changchun–Shenyang railway. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            125.13,
-            42.92
-          ],
-          [
-            125.53,
-            42.68
-          ],
-          [
-            124.35,
-            42.65
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "fourth-field-army",
-        "startDate": "1947-09-29",
-        "endDate": "1947-10-02",
-        "order": 11,
-        "segmentType": "advance",
-        "name": {
-          "zh": "辽源—东丰—威远堡（隐蔽奔袭）",
-          "en": "Liaoyuan–Dongfeng–Weiyuanbao (covert march)"
-        },
-        "description": {
-          "zh": "东北民主联军第3纵队从西安（今辽源）、东丰一带出发，冒雨昼夜强行军120余公里，直插威远堡。路线为示意简化。",
-          "en": "The 3rd Column marched over 120 km in rain from Xi’an (modern Liaoyuan) and Dongfeng straight to Weiyuanbao. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            126.63,
-            45.75
-          ],
-          [
-            122.54,
-            42.38
-          ],
-          [
-            123.43,
-            41.8
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "fourth-field-army",
-        "startDate": "1947-12-15",
-        "endDate": "1948-03-15",
-        "order": 12,
-        "segmentType": "advance",
-        "name": {
-          "zh": "哈尔滨—彰武—沈阳（冬季攻势）",
-          "en": "Harbin–Zhangwu–Shenyang (winter offensive)"
-        },
-        "description": {
-          "zh": "东北民主联军（1948年1月1日改称东北人民解放军）发起冬季攻势，首战包围法库、攻克彰武，后转兵辽南并收复四平、吉林，将敌压缩于长春、沈阳、锦州等孤立据点。路线为示意简化。",
-          "en": "The Northeast Democratic United Army (renamed Northeast PLA on 1 January 1948) launched its winter offensive, first taking Zhangwu, then turning south and recovering Siping and Jilin. Schematic route."
-        },
-        "extensions": {
-          "precision": "schematic"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            124.35,
-            43.17
-          ],
-          [
-            125.32,
-            43.82
-          ]
-        ]
-      },
-      "properties": {
-        "entityId": "fourth-field-army",
-        "startDate": "1946-04-18",
-        "endDate": "1946-04-24",
-        "order": 13,
-        "segmentType": "advance",
-        "name": {
-          "zh": "东北民主联军四平—长春（攻占长春、齐齐哈尔）",
-          "en": "Northeast Democratic United Army: Siping–Changchun"
-        },
-        "description": {
-          "zh": "苏军撤离后东北民主联军围攻并占领长春，随后占领齐齐哈尔。路线为示意简化。",
-          "en": "Schematic route of the Northeast Democratic United Army taking Changchun."
         },
         "extensions": {
           "precision": "schematic"

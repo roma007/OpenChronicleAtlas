@@ -1,3 +1,34 @@
+## 2026-12-22 · 按书分节补全 P10：国民党的重点军事进攻（246 事件 / 160 路线 / 新增重录 c2s6、c2s7）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第二章第五节「国民党的重点军事进攻」并参照《中国人民解放军战史》第三卷、《中国共产党历史》第一卷、《中国共产党大事记·1947年》、《华东解放战争史》、《第三野战军战史》、《粟裕战争回忆录》、《聂荣臻回忆录》、《东北解放战争史》、《中华民国史》第三编第六卷等，新增 17 条事件（229→**246**）：
+  - `kmt-south-manchuria-offensive-1946-10-25`（安东/通化，军事）：国民党军「南攻北守，先南后北」进攻南满，10/25 占安东、11/2 占通化；
+  - `chengcheng-defense-report-1946-11-15`（南京/北平，会议）：陈诚主持国防部作战会报与北平秘密军事会议；
+  - `south-manchuria-defense-1946-12-17`（临江，战役）：三下江南、四保临江；
+  - `jujinyu-campaign-1946-12-22`（金乡，战役）：巨金鱼战役，歼敌 1.6 万余人；
+  - `lunan-campaign-1947-01-02`（峄县，战役）：鲁南战役，歼敌 5.3 万余人；
+  - `kmt-lunan-convention-1947-01-30`（临沂，军事）：鲁南会战计划与 2/15 占临沂空城虚报战果；
+  - `east-china-field-army-formed-1947-02-03`（临沂，军事）：山东、华中野战军合编为华东野战军；
+  - `kmt-xuzhou-command-1947-03-03`（徐州，军事）：薛岳免职，撤销徐、郑两绥署，设陆军总部徐州司令部；
+  - `yubei-counteroffensive-1947-03-23`（安阳，战役）：豫北反攻，歼敌 4.5 万余人；
+  - `jinnan-counteroffensive-1947-04-04`（运城，战役）：晋南反攻，歼敌 1.4 万余人，收复县城 20 余座；
+  - `zhengding-taiyuan-campaign-1947-04-08`（娘子关，战役）：正太战役，控制正太路大部，歼敌 3.5 万余人；
+  - `northeast-summer-offensive-1947-05-13`（四平，战役）：东北民主联军夏季攻势，歼敌 8.3 万余人，收复城镇 42 座；
+  - `qingcang-campaign-1947-06-12`（青县，战役）：青沧战役，克青县、沧县，歼敌 9500 余人；
+  - `kmt-luzhong-offensive-1947-06-24`（沂水，军事）：国民党军再攻鲁中，7/11 占沂水；
+  - `baobei-campaign-1947-06-25`（徐水，战役）：保北战役，歼敌 8200 余人；
+  - `nanma-campaign-1947-07-17`（南麻，战役）：华野进攻整编第 11 师，暴雨与援军逼近撤围；
+  - `linqu-campaign-1947-07-24`（临朐，战役）：华野转攻临朐第 8 军，久攻不克撤离。
+  - 修订 5 条既有事件（不删 id）：`laiwu-campaign-1947-02-20`、`kmt-shandong-offensive-1947-03-15`、`menglianggu-1947-05-13`、`jiaodong-defense-1947-09-01`、`kmt-yanan-offensive-1947-03-13`（补部署、兵力异说与战后整训）。
+  - 路线 130→**160** 段（+30）：`third-field-army` +3、`second-field-army` +3、`fourth-field-army` +3、`jinchaji-army` +3、`kmt-forces` +18；非 kmt 新增路线采用事件坐标循环端点，kmt 路线以 `advance`/`defense` 示意。
+  - 语音：新增 `c2s6`（12 句）、`c2s7`（6 句）并重录、重建 timing/cues；重建第 3 章配乐 `lw-02.m4a`（545.0s，C 小调）；5 段试听（含 `c2s3`）不变；`kmt-story.allow.json` 维持 23 条，缺口 0。故事 **10 章 40 段 / 291 句 / 14250 字 / 3275.1 秒**（约 54.6 分钟）。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P10-国民党的重点军事进攻.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P10-国民党的重点军事进攻.md`；更新总计划、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3141 事件 / 1880 路线段；14 故事 / 735 段；liberation-war 246 事件 / 160 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：40 段 / 291 句 / 3275.1s，J1/J2/J3/J4 全 0；`check:kmt --strict` 86 句 + 28 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-aa1f9b760c60`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P9：国共关系的最终破裂（229 事件 / 重录 c1s3—c1s6）
 
 ### Added / Fixed
