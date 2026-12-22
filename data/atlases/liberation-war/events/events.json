@@ -1913,6 +1913,66 @@
     }
   },
   {
+    "id": "ccp-feb1-directive-1946-02-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央发出《关于目前形势与任务的指示》",
+      "en": "CCP Central Committee issues its directive on the current situation and tasks"
+    },
+    "date": "1946-02-01",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "中共中央提出「和平民主新阶段」，要求全党学习合法斗争、议会斗争。",
+      "en": "The CCP leadership proclaimed a \"new stage of peace and democracy\" and called on the Party to master legal and parliamentary struggle."
+    },
+    "description": {
+      "zh": "1946 年 2 月 1 日，中共中央发出《关于目前形势与任务的指示》，提出中国革命的主要斗争形式已由武装斗争转变到非武装的群众与议会的斗争，国内问题由政治方式解决；认为政协决议的实施将开始破坏国民党一党独裁，使中共及其军队和解放区走上合法化，中国走上和平民主建设的新阶段。同日刘少奇在延安向高级干部作报告，解释军队统一整编是必要让步，强调反对狭隘的关门主义；次日又在中共中央书记处会议上强调与国民党诚意合作、同时寸土必争。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "抗战胜利后的时局与方针"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "政协后的形势与任务"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "「和平民主新阶段」的提出"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第四节「政治协商进程之顿挫」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "jiaochangkou-1946-02-10",
     "atlasId": "liberation-war",
     "name": {
@@ -1964,6 +2024,65 @@
         "year": 2009,
         "publisher": "江苏人民出版社",
         "note": "第一章第三节「国共停战与政协会议」"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "kmt-military-reorganization-conference-1946-02-16",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党在南京召开军事整编会议",
+      "en": "Nationalists hold a military reorganization conference in Nanjing"
+    },
+    "date": "1946-02-16",
+    "location": {
+      "lng": 118.78,
+      "lat": 32.06,
+      "place": {
+        "zh": "江苏南京",
+        "en": "Nanjing, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-forces",
+      "kmt-government"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "国民党决定将军缩编为师，分批整编裁减部队。",
+      "en": "The Nationalists decided to downsize corps into divisions and carry out reorganization in batches."
+    },
+    "description": {
+      "zh": "1946 年 2 月 16 日，国民党在南京召开军事整编会议，蒋介石在致词中提出「重质不重量」的整军方针。国民党军将三师九团制的军缩编为二旅六团制或三旅六团制的师，裁减约三分之一员额。3 月起陆续实施：4 月底完成第一期陇海路沿线 27 个军 67 个师的缩编，6 月底基本完成第二期长江以南 30 个军 84 个师的缩编；第三期陇海路以北 32 个军的缩编因全面内战爆发而停止。整编裁员导致大量复员官兵流落社会、生活无着，对当局心怀怨恨。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "国民党军整编与兵力变化"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "内战爆发前双方军事动员"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "note": "国民党军事整编会议"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第四节「政治协商进程之顿挫」"
       }
     ],
     "importance": 1,
@@ -2035,6 +2154,186 @@
     }
   },
   {
+    "id": "kmt-second-plenum-1946-03-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党六届二中全会推翻政协宪草原则",
+      "en": "The KMT Second Plenary Session overturns the PCC constitutional principles"
+    },
+    "date": "1946-03-01",
+    "endDate": "1946-03-17",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "kmt-government"
+    ],
+    "category": "会议",
+    "summary": {
+      "zh": "国民党六届二中全会通过决议案，坚持五五宪草原则，实际否定政协宪法草案决议。",
+      "en": "The KMT Second Plenary Session passed a resolution upholding the 1936 draft constitution, effectively negating the PCC constitutional agreement."
+    },
+    "description": {
+      "zh": "1946 年 3 月 1 日至 17 日，国民党六届二中全会在重庆举行。会上强硬派猛烈攻击政协决议与宪法草案。3 月 16 日通过《对于政治协商会议报告之决议案》，称对政协决议「竭诚信守」，却要求「所有对于五五宪草之任何修改意见，皆应依照建国大纲与五权宪法之基本原则而拟订，提由国民大会讨论决定」，实际推翻了政协的宪草原则；并要求国民大会为有形组织、立法院对行政院无同意权与不信任权、监察院无同意权、省无须制定省宪。全会还决定国府委员由国府主席提请国民党中央执行委员会选任，恢复设立中央政治委员会，以保证国民党对政府人事与决策的控制。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "对国民党六届二中全会的评论"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于时局与反击国民党进攻的文稿"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "六届二中全会与政协决议的顿挫"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第四节「政治协商进程之顿挫」"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "kmt-reorganization-plan-1946-03-10",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "陈布雷、张治中呈交改组政府案",
+      "en": "Chen Bulei and Zhang Zhizhong submit a government reorganization plan"
+    },
+    "date": "1946-03-10",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "kmt-government"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "国民党拟定改组政府案，将行政院部会分为三类，要害部门仍由国民党掌握。",
+      "en": "The KMT drafted a government reorganization plan dividing cabinet posts into three categories while retaining key ministries."
+    },
+    "description": {
+      "zh": "1946 年 3 月 10 日，陈布雷、张治中将研究拟订的改组政府案呈蒋介石，主张为确保国民党在政府中的主导地位，提高无党派人士名额并选择同情国民党者担任；将行政院十一部三委员会分为三类：军政、财政、教育、经济、交通、外交、内政、司法、社会等部为国民党必须掌握，粮食部、蒙藏委员会、侨务委员会可让友党或无党派者担任，农林部、水利委员会等在万不得已时可让中共担任。改组政府难产的关键在于国府委员名额分配：中共和民盟要求合占三分之一（14 名）以保证否决权，国民党方面否认有此谅解。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "改组政府谈判与国府委员名额之争"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "改组政府交涉"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "note": "国民党改组政府案"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第四节「政治协商进程之顿挫」"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "ccp-charter-compromise-1946-03-15",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共代表团在宪草审议中作出让步",
+      "en": "CCP delegates make constitutional concessions in the draft review"
+    },
+    "date": "1946-03-15",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "中共同意国大由无形改为有形、删去不信任权条文、省宪改为省自治法。",
+      "en": "The CCP agreed to a有形 National Assembly, dropping the no-confidence clause and replacing provincial constitutions with provincial autonomy laws."
+    },
+    "description": {
+      "zh": "1946 年 3 月 15 日，为争取国民党多数认可政协决议、稳定大局，周恩来指示中共代表团在宪草审议中作出重要让步：将国民大会由无形改为有形，删去立法院对行政院全体不信任时行政院或辞职或提请总统解散立法院的条文，将省得制定省宪改为省自治法。中共同时要求国民党承诺不再提出其他修改要求、各党派约束党员在国大投票赞成此宪草、国府委员选任除国民党员外不提交国民党中常会、国民政府组织法依政协协议制定。但国民党六届二中全会决议未作应有回应，中共中央遂于 3 月 18 日指示周恩来迅速挽救上述让步。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "宪草审议中的让步与交涉"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于宪草与国大问题的方针"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "宪草审议经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第四节「政治协商进程之顿挫」"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "siping-defence-1946-03-17",
     "atlasId": "liberation-war",
     "name": {
@@ -2085,6 +2384,128 @@
       "routeEvent": true
     },
     "endDate": "1946-05-18"
+  },
+  {
+    "id": "ccp-march18-directive-1946-03-18",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央指示改变「和平民主新阶段」估计",
+      "en": "CCP Central Committee revises its assessment of the \"new stage of peace and democracy\""
+    },
+    "date": "1946-03-18",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "中共中央通报六届二中全会情况，认为蒋介石反动方针一时不会改变，要求精神上准备应付分裂与内战。",
+      "en": "The CCP Central Committee concluded that Chiang's reactionary policy would not change soon and called for mental preparation for split and civil war."
+    },
+    "description": {
+      "zh": "1946 年 3 月 15 日，毛泽东在中共中央政治局会议上分析时局，强调反苏、反共、反民主势力是当前主要敌人，军队缩编不是越少越好。国民党六届二中全会闭幕后，中共中央于 3 月 18 日向各地负责人发出指示，通报二中全会情况，认为蒋介石反苏、反共、反民主的方针一时不会改变，只有经过严重斗争才能使其知难而退；指示改变此前对「和平民主新阶段」的估计，提出「我们反对分裂，反对内战，但我们不怕分裂，不怕内战，我们在精神上必须有这种准备」。此后中共公开批评六届二中全会是对政协的倒退。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于时局与斗争方针的文稿"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "对六届二中全会的评论"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "政协决议顿挫与中共方针调整"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第四节「政治协商进程之顿挫」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "ccp-refuse-government-lists-1946-04-21",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共拒绝提出参加政府及国大名单",
+      "en": "CCP refuses to submit lists for the government and National Assembly"
+    },
+    "date": "1946-04-21",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "ccp-central",
+      "democratic-parties",
+      "kmt-government"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "中共正式通知国民党，在政协决议、停战协议与整军方案被破坏情况下无法提出名单；国大再度延期。",
+      "en": "The CCP formally refused to submit lists while the PCC, ceasefire and army reorganization agreements were being undermined; the National Assembly was postponed again."
+    },
+    "description": {
+      "zh": "1946 年 4 月 15 日，蒋介石召集各党政协代表座谈，催促提出国大代表和国府委员名单。中共认为「决无考虑之余地」，并于 4 月 21 日正式通知国民党方面：在政协决议、停战协议及整军方案被破坏、内战重新扩大、民主毫无保障的情况下，中共目前已无提出参加政府及国大名单之可能。民盟同时提出东北停战、改组国民政府和行政院、由改组后的政府召开国大三项条件，否则不提名单。蒋介石不得不决定将原定 5 月 5 日召开的国大再度延期，政协综合小组和宪草审议委员会会议从此未再举行，政协决议实际被束之高阁。"
+    },
+    "sources": [
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "拒绝提交国大与国府名单的经过"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于国大与改组政府问题的方针"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "政协决议实施停顿"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第四节「政治协商进程之顿挫」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
   },
   {
     "id": "harbin-liberation-1946-04-28",
@@ -2183,6 +2604,65 @@
       }
     ],
     "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "national-defense-ministry-organic-law-1946-05-29",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国防最高委员会通过《国防部组织法》",
+      "en": "Supreme National Defense Council adopts the Ministry of National Defense organic law"
+    },
+    "date": "1946-05-29",
+    "location": {
+      "lng": 118.78,
+      "lat": 32.06,
+      "place": {
+        "zh": "江苏南京",
+        "en": "Nanjing, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-government",
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "国民党裁撤军事委员会，改组为国防部和参谋本部为中心的军事指挥机构。",
+      "en": "The Nationalists abolished the Military Affairs Commission and reorganized military command around the Ministry of National Defense and the General Staff."
+    },
+    "description": {
+      "zh": "1946 年 5 月 29 日，国防最高委员会通过《国防部组织法》，决定裁撤军事委员会及所属各部会和行政院军政部，另于行政院设国防部，承国民政府主席之命综理军令、承行政院院长之命综理军政；设参谋总长及陆、海、空军和联合勤务总司令部。参谋总长实居军事指挥核心，国防部长主要负责审定军事预算与计划。蒋介石以桂系白崇禧为第一任国防部长，以亲信陈诚为参谋总长兼海军总司令，顾祝同为陆军总司令，周至柔为空军总司令，黄镇球为联合勤务总司令。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "国民党军事机构改组"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "note": "国防部组织法与人事安排"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "全面内战爆发前国民党军事准备"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第四节「政治协商进程之顿挫」"
+      }
+    ],
+    "importance": 1,
     "extensions": {
       "datePrecision": "day",
       "routeEvent": false

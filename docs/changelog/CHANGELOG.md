@@ -1,3 +1,24 @@
+## 2026-12-22 · 按书分节补全 P4：政治协商进程之顿挫（167 事件 / 106 路线 / 重录 c1s1、c1s2）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第一章第四节「政治协商进程之顿挫」并参照《毛泽东选集》第四卷、《周恩来选集》上卷、《中国共产党历史》第一卷、《中国人民解放军战史》第三卷、《中华民国史》第三编第六卷，新增 8 条事件（159→**167**）：
+  - `ccp-feb1-directive-1946-02-01`（延安，政策）：中共中央《关于目前形势与任务的指示》提出「和平民主新阶段」；
+  - `kmt-military-reorganization-conference-1946-02-16`（南京，军事）：国民党军事整编会议，分批缩编；
+  - `kmt-second-plenum-1946-03-01`（重庆，3/1—3/17，会议）：六届二中全会通过决议案推翻政协宪草原则；
+  - `kmt-reorganization-plan-1946-03-10`（重庆，政治）：陈布雷、张治中呈改组政府案；
+  - `ccp-charter-compromise-1946-03-15`（重庆，政治）：中共在宪草审议中作出让步；
+  - `ccp-march18-directive-1946-03-18`（延安，政策）：中共中央通报二中全会、改变对时局估计；
+  - `ccp-refuse-government-lists-1946-04-21`（重庆，政治）：中共拒提参加政府及国大名单，国大再度延期；
+  - `national-defense-ministry-organic-law-1946-05-29`（南京，军事）：《国防部组织法》通过，军事指挥机构改组。
+  - 路线维持 106 段，未删除任何既有事件或路线。
+  - 语音：`c1s1` 7→9 句、`c1s2` 4→9 句，重录并重建 timing/cues 与第 2 章配乐 `lw-01.m4a`（317.9s，C 小调）；`kmt-story.allow.json` 增 c1s2 两条政治句说明（例外 15→17）。故事 **10 章 37 段 / 213 句 / 10049 字 / 2316.4 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P4-政治协商进程之顿挫.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P4-政治协商进程之顿挫.md`；更新总计划、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3062 事件 / 1826 路线段；14 故事 / 732 段；liberation-war 167 事件 / 106 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 213 句 / 2316.4s，J1/J2/J3/J4 全 0；`check:kmt` 54 句 + 17 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P3：停战与政协会议（159 事件 / 106 路线 / 重录 c1s1）
 
 ### Added / Fixed
