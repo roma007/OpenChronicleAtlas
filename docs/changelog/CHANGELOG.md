@@ -1,3 +1,20 @@
+## 2026-12-22 · 按书分节补全 P6：军事调处的失败（181 事件 / 109 路线 / 重录 c1s1、c1s2、c1s3）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第二章第一节「军事调处的失败」并参照《周恩来选集》上卷、《毛泽东选集》第四卷、《中国共产党历史》第一卷、《中国人民解放军战史》第三卷，新增 4 条事件（177→**181**）：
+  - `military-executive-headquarters-1946-01-13`（北平，军事）：军事调处执行部成立，三方委员与五项任务、执行小组、东江纵队北撤；
+  - `military-mediation-directive-1946-05-14`（南京，军事）：中原调停与三人会议五项规定；
+  - `june-truce-agreements-1946-06-24`（南京，政治）：三方草签恢复华北华中交通线指令、执行小组争执条款、终止东北冲突训令；
+  - `july-1946-talks-collapse-1946-07-02`（南京，7/2—7/10，政治）：南京会谈破裂，7/13 苏北战事爆发，全面内战扩大。
+  - 修订 `marshall-mission-1945-12-20`、`northeast-truce-1946-06-07` 补充书来源；路线维持 109 段。
+  - 语音：`c1s1` 9→10 句、`c1s2` 13→15 句、`c1s3` 4→5 句，重录并重建 timing/cues 与第 2 章配乐 `lw-01.m4a`（402.4s，C 小调）。故事 **10 章 37 段 / 226 句 / 10631 字 / 2452.8 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P6-军事调处的失败.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P6-军事调处的失败.md`；更新总计划、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3076 事件 / 1829 路线段；14 故事 / 732 段；liberation-war 181 事件 / 109 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 226 句 / 2452.8s，J1/J2/J3/J4 全 0；`check:kmt` 56 句 + 20 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P5：东北局势的演进（177 事件 / 109 路线 / 重录 c0s3、c0s4、c1s2）
 
 ### Added / Fixed
