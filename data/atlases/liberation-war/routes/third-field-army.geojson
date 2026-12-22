@@ -844,6 +844,48 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.63,
+            35.79
+          ],
+          [
+            117.98,
+            35.27
+          ],
+          [
+            117.6,
+            34.86
+          ],
+          [
+            116.59,
+            35.41
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1947-06-30",
+        "endDate": "1947-08-01",
+        "order": 21,
+        "segmentType": "advance",
+        "name": {
+          "zh": "外线分兵与济宁会合（沂水—鲁南—济宁）",
+          "en": "External-line split and junction at Jining (Menglianggu–Lunan–Jining)"
+        },
+        "description": {
+          "zh": "1947年6月30日华东野战军分兵外线出击，第1、第4纵队经鲁南西进，第3、第8、第10纵队出鲁西，8月1日在济宁附近会合。路线为示意简化。",
+          "en": "Schematic route of the East China Field Army external-line split and junction near Jining."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

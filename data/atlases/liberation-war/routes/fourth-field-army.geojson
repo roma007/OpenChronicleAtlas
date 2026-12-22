@@ -632,6 +632,40 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            125.32,
+            43.82
+          ],
+          [
+            124.35,
+            43.17
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1947-06-10",
+        "endDate": "1947-06-30",
+        "order": 17,
+        "segmentType": "advance",
+        "name": {
+          "zh": "四平攻坚战（长春—四平）",
+          "en": "Siping assault (Changchun–Siping)"
+        },
+        "description": {
+          "zh": "1947年6月东北民主联军四平攻坚战示意路线：北满主力由长春方向南下，与南满、西满部队会攻四平；6月30日撤围。路线为示意简化。",
+          "en": "Schematic route of the June 1947 Siping assault."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

@@ -530,6 +530,40 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.05,
+            37.82
+          ],
+          [
+            109.73,
+            38.29
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1947-08-06",
+        "endDate": "1947-08-12",
+        "order": 14,
+        "segmentType": "advance",
+        "name": {
+          "zh": "榆林战役（沙家店—榆林）",
+          "en": "Yulin campaign (Shajiadian–Yulin)"
+        },
+        "description": {
+          "zh": "1947年8月6日至12日西北野战军由米脂、沙家店方向北上围攻榆林，调动胡宗南主力北上后于8月12日撤围。路线为示意简化。",
+          "en": "Schematic route of the Northwest Field Army's Yulin campaign, August 1947."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
