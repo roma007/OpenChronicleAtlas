@@ -1,3 +1,36 @@
+## 2026-12-22 · 按书分节补全 P12：此起彼伏的学潮（285 事件 / 新增第十二章 c11）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第三章第二节「此起彼伏的学潮」，并参照黄伟《抗战胜利后国民政府对收复区大学生教育甄审研究》、南京大学档案馆、上海交通大学校史、云南省档案馆、清华大学校史馆、闻黎明、江沛、重庆党史网、左双文、人民网党史频道、中国新闻网、中国农业大学校史馆、清华校友总会、人民日报、时空档案、《申报》、国立政治大学图书馆民国剪报、《中华民国史》第十二卷、严海建、《李宗仁回忆录》、《毛泽东选集》第四卷、陕西省图书馆等来源，新增 18 条事件（267→**285**），全部 `routeEvent:false`，路线维持 **160** 段：
+  - `kmt-recovered-area-student-screening-1945-09`（重庆，政策，月精度）：教育部公布收复区学生甄审办法；
+  - `anti-screening-movement-1945-10`（南京，群众运动，月精度）：收复区学生反甄审运动；
+  - `kmt-revised-screening-measures-1946-01`（重庆，政策，月精度）：教育部修订甄审办法，取消集中考试；
+  - `kmt-dec10-punishment-1945-12-10`（昆明，政治）：关麟徵停职议处、霍揆彰代理，李宗黄随后调离；
+  - `yalta-secret-agreement-published-1946-02-11`（华盛顿，外交）：《雅尔塔密约》正式公布；
+  - `kmt-guide-anti-soviet-movement-1946-02-20`（重庆，政治）：国民党党务系统部署引导反苏反共游行；
+  - `chongqing-anti-soviet-protest-1946-02-22`（重庆，群众运动）：26 校两万余人反苏游行，《新华日报》《民主报》营业部被捣毁；
+  - `shen-chong-trial-1947-01-17`（北平，外交）：美军军事法庭 1/17 开庭、1/22 判强奸罪、3/3 核准 15 年劳役与开除军籍；
+  - `kmt-response-shen-chong-1946-12-28`（北平，政治）：北平市政府抗议、1947-01-04 行政院「私人行为」训令与陈雪屏失言；
+  - `pearson-acquittal-1947-08-11`（华盛顿，外交）：美国海军部撤销皮尔逊原判、恢复职务；
+  - `central-university-subsidy-petition-1947-05-13`（南京，群众运动）：中央大学请愿增加副食费与甘乃光回应；
+  - `nanjing-hunger-protest-1947-05-15`（南京，群众运动）：南京连续饥饿请愿游行、中大无限期罢课、16 校联席会议；
+  - `beiping-student-strike-1947-05-17`（北平，群众运动）：北平学生罢课与五·一八血案；
+  - `kmt-maintain-social-order-measures-1947-05-18`（南京，政策）：《维持社会秩序临时办法》六条；
+  - `kmt-compensation-measures-1947-05-23`（南京，政策）：追加公费学生膳费与调整文武职人员待遇案；
+  - `chiang-li-summer-telegram-1947-05-24`（北平，政治）：蒋介石电李宗仁与李宗仁复电的软硬分歧；
+  - `shanghai-wen-hui-pao-suspension-1947-05-25`（上海，政治）：《文汇报》《联合晚报》《新民晚报》三报停刊；
+  - `mao-second-front-article-1947-05-30`（陕西安塞，政治）：毛泽东《蒋介石政府已处在全民的包围中》提出第二条战线。
+  - 修订 4 条既有学潮事件（不删 id、不改日期）：`kunming-dec1-1945-12-01`、`shen-chong-incident-1946-12-24`、`beiping-student-protest-1946-12-30`、`may-20-movement-1947-05-20`。
+  - 类别：政治 55→61、政策 21→25、外交 11→14、群众运动 4→9；战役 89、军事 70、会议 17 不变。
+  - 语音：新建独立第十二章 `scripts/story-src/liberation-war-ch11.mjs`（`c11`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c11s1`（12 句，170.7s）、`c11s2`（11 句，144.5s）、`c11s3`（17 句，232.3s），重录并重建 timing/cues；新建配乐 `lw-11.m4a`（549.5s，E 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 增 1 条（24→25 条），缺口 0。故事 **12 章 46 段 / 366 句 / 18623 字 / 4248.2 秒**（约 70.8 分钟）。
+  - 兼容性：仅新增事件与来源、补正描述与来源、追加语音章节与配乐；既有事件 id 与日期、全部 160 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P12-此起彼伏的学潮.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P12-此起彼伏的学潮.md`；更新总计划（勾选 P12 并补执行状态 P12 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3180 事件 / 1880 路线段；14 故事 / 741 段；liberation-war 285 事件 / 160 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：46 段 / 366 句 / 4248.2s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 89 句 + 30 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-8cd135ca888d`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P11：怨声四起之接收与复员（267 事件 / 新增第十一章 c10 / 时间范围放宽至 1951）
 
 ### Added / Fixed
