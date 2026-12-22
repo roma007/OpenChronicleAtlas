@@ -704,6 +704,120 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.45,
+            34.62
+          ],
+          [
+            112.48,
+            34.65
+          ],
+          [
+            112.45,
+            34.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-03-08",
+        "endDate": "1948-03-14",
+        "order": 17,
+        "segmentType": "advance",
+        "name": {
+          "zh": "洛阳战役",
+          "en": "Luoyang campaign"
+        },
+        "description": {
+          "zh": "1948年3月8日至14日陈谢集团配合华东野战军陈唐兵团攻克洛阳。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.45,
+            34.62
+          ],
+          [
+            112.47,
+            34.63
+          ],
+          [
+            112.45,
+            34.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-04-05",
+        "endDate": "1948-04-05",
+        "order": 18,
+        "segmentType": "advance",
+        "name": {
+          "zh": "再克洛阳",
+          "en": "Retaking Luoyang"
+        },
+        "description": {
+          "zh": "1948年4月5日陈谢集团再克洛阳。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.14,
+            32.02
+          ],
+          [
+            112.16,
+            32.06
+          ],
+          [
+            112.14,
+            32.02
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-07-06",
+        "endDate": "1948-07-16",
+        "order": 19,
+        "segmentType": "advance",
+        "name": {
+          "zh": "襄樊战役（襄阳—樊城）",
+          "en": "Xiangfan campaign (Xiangyang–Fancheng)"
+        },
+        "description": {
+          "zh": "1948年7月6日至16日中原野战军攻克襄阳、樊城。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

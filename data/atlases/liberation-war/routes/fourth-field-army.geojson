@@ -666,6 +666,82 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            122.98,
+            42.08
+          ],
+          [
+            122.78,
+            42.0
+          ],
+          [
+            122.98,
+            42.08
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1948-01-05",
+        "endDate": "1948-01-07",
+        "order": 18,
+        "segmentType": "advance",
+        "name": {
+          "zh": "公主屯战役",
+          "en": "Gongzhutun battle"
+        },
+        "description": {
+          "zh": "1948年1月5日至7日东北野战军围歼新民公主屯地区新编第五军。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            124.35,
+            43.17
+          ],
+          [
+            124.45,
+            43.22
+          ],
+          [
+            124.35,
+            43.17
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1948-03-04",
+        "endDate": "1948-03-13",
+        "order": 19,
+        "segmentType": "advance",
+        "name": {
+          "zh": "四平战役（冬季攻势）",
+          "en": "Siping campaign (winter offensive)"
+        },
+        "description": {
+          "zh": "1948年3月4日至13日东北野战军攻克四平。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

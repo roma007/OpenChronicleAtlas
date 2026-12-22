@@ -1,3 +1,22 @@
+## 2026-12-22 · 按书分节补全 P25：决战前的国共两军争夺（487 事件 / 186 路线 / 新增第二十五章 c24）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第五章第一节「决战前的国共两军争夺」，并参照《中国共产党历史》第一卷、《中国人民解放军战史》第三卷、《中华民国史》第十二卷、《中华民国史大事记》、《国防部作战会报纪录（1946—1948）》、《中华民国政治制度史》及延安党史网、人民网、中国军网、国防部网、湖北党史网、山东地情档案、辽宁省志、吉林省志、沈阳市档案馆、人民日报历史版、申报/中央日报剪报等，**新增 20 条事件（467→487）**，路线由 163 增至 **186** 段（新增 23 段：中共方面 11 段、国民党军 12 段），并**修订扩充 16 条既有事件**（不改 id、日期；其中晋中战役增补 `kmt-forces` 与国民党军晋中防御路线）：
+  - 国民党战略与指挥：`kmt-oct3-operation-conference-1947-10-03`（南京，军事）、`kmt-dabie-encirclement-1947-11`（大别山，军事，月精度，routeEvent:true）、`kmt-north-china-hq-1947-12-01`（北平，军事）、`kmt-1948-operations-plan-1948-01`（南京，军事，月精度）、`chiang-shenyang-wei-lihuang-1948-01-10`（沈阳，军事）、`kmt-regional-hq-reorganization-1948-05`（南京，军事，月精度，5—6 月）、`kmt-overall-war-plan-1948-05-11`（南京，政策）；
+  - 中原与东北：`liu-deng-dabie-split-1947-12`（大别山，军事，月精度）、`northeast-field-army-renamed-1948-01-01`（哈尔滨，军事）、`ccp-central-plains-bureau-reorg-1948-05-09`（西柏坡，政治）；
+  - 西北、华北与山东、中原攻坚：`yanchuan-qingjian-campaign-1947-10`（清涧，战役，10/1—10/11）、`yulin-second-campaign-1947-10`（榆林元大滩，战役，10/27—11/16）、`gongzhutun-battle-1948-01-05`（新民公主屯，战役，1/5—1/7）、`luoyang-campaign-1948-03-08`（洛阳，战役，3/8—3/14）、`jiaoji-west-campaign-1948-03`（淄博周村，战役，3/11—3/21）、`siping-recovered-1948-03-13`（四平，战役，含吉林第 60 军撤退）、`jiaoji-middle-weixian-campaign-1948-04`（潍县，战役，4/2—5/8）、`luoyang-recovered-1948-04-05`（洛阳，军事，4/5）、`yanzhou-campaign-1948-06-20`（兖州，战役，5/29—7/15）、`xiangfan-campaign-1948-07-06`（襄阳，战役，7/6—7/16）。
+  - 修订既有 16 条：`qingfengdian-campaign-1947-10-11`、`shijiazhuang-campaign-1947-11-06`、`yuncheng-campaign-1947-12-16`、`linfen-campaign-1948-03-07`、`jinzhong-campaign-1948-06-11`、`yichuan-campaign-1948-02-24`、`xifu-campaign-1948-04-16`、`recover-yanan-1948-04-22`、`northeast-winter-offensive-1947-12-15`、`three-armies-central-plains-1947-12-30`、`kmt-guoda-report-and-questions-1948-04-09`、`southeast-field-army-order-1948-01-27`、`southeast-field-army-formation-1948-02-04`、`su-yu-second-direct-letter-1948-04-18`、`chengnanzhuang-meeting-1948-04-30`、`cmc-defer-yangtze-crossing-1948-05-05`。
+  - 类别：政治 134→135、政策 79→80、战役 91→100、军事 77→86；群众运动 14、会议 31、外交 41 不变。
+  - 语音：新建独立第二十五章 `scripts/story-src/liberation-war-ch24.mjs`（`c24`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c24s1`（11 句，184.0s）、`c24s2`（14 句，225.5s）、`c24s3`（16 句，308.0s），重录并重建 timing/cues；新建配乐 `lw-24.m4a`（719.5s，D 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 7 条说明（94→101 条），`check:kmt --strict` 检查 136 句 + 106 例外，缺口 0。故事 **25 章 / 85 段 / 795 句 / 54294 字 / 12215.3 秒**（约 203.6 分钟）。
+  - 口径：延清 8000 余 vs 清涧 5300 余；第二次榆林 10/27—11/16 vs 10/22 发起、11/20 马部抵榆林；大别山 15 个整编师 vs 14 个整编师 33 旅；华北剿总 12/1 决定 vs 12/2 明令；东北改称 74 万（35+8+31）vs 野战 42 万；公主屯歼敌 2 万/1.6 万/1.9 万；潍县 4.6 万；兖州 2.7 万 vs 2.8 万、全役 6.3 万；襄樊 7/6 vs 7/2 发起、1.4/2.1/2 万；既有清风店、收复延安、确山会师日期差异保留并在描述注明；详见研究笔记。
+  - 兼容性：仅新增事件、路线与来源、扩充既有事件描述与语音章节配乐；既有 467 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P25-决战前的国共两军争夺.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P25-决战前的国共两军争夺.md`；更新总计划（勾选 P25 并补执行状态 P25 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3382 事件 / 1906 路线段；14 故事 / 780 段；liberation-war 487 事件 / 186 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：85 段 / 795 句 / 12215.3s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 136 句 + 106 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-e978ebfdf435`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web 与桌面构建均通过。
+
 ## 2026-12-22 · 按书分节补全 P24：中共力量的全面崛起（467 事件 / 163 路线 / 新增第二十四章 c23）
 
 ### Added / Fixed

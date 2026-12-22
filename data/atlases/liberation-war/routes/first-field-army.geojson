@@ -564,6 +564,86 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.12,
+            37.09
+          ],
+          [
+            110.19,
+            36.88
+          ],
+          [
+            110.0,
+            36.58
+          ],
+          [
+            110.12,
+            37.09
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1947-10-01",
+        "endDate": "1947-10-11",
+        "order": 15,
+        "segmentType": "advance",
+        "name": {
+          "zh": "延清战役（清涧—延川—延长）",
+          "en": "Yan–Qing campaign (Qingjian–Yanchuan–Yanchang)"
+        },
+        "description": {
+          "zh": "1947年10月1日至11日西北野战军攻克延川、延长、清涧。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.34,
+            38.1
+          ],
+          [
+            109.73,
+            38.29
+          ],
+          [
+            109.34,
+            38.1
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "first-field-army",
+        "startDate": "1947-10-27",
+        "endDate": "1947-11-16",
+        "order": 16,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第二次榆林战役（榆林—元大滩）",
+          "en": "Second Yulin campaign (Yulin–Yuandatan)"
+        },
+        "description": {
+          "zh": "1947年10月下旬至11月西北野战军再攻榆林并在元大滩打援。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
