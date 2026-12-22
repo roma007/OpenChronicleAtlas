@@ -468,6 +468,40 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            124.35,
+            43.17
+          ],
+          [
+            125.32,
+            43.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1946-04-18",
+        "endDate": "1946-04-24",
+        "order": 13,
+        "segmentType": "advance",
+        "name": {
+          "zh": "东北民主联军四平—长春（攻占长春、齐齐哈尔）",
+          "en": "Northeast Democratic United Army: Siping–Changchun"
+        },
+        "description": {
+          "zh": "苏军撤离后东北民主联军围攻并占领长春，随后占领齐齐哈尔。路线为示意简化。",
+          "en": "Schematic route of the Northeast Democratic United Army taking Changchun."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

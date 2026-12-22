@@ -672,6 +672,64 @@
     "endDate": "1945-10-10"
   },
   {
+    "id": "kmt-recover-northeast-plan-1945-08-31",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党通过《收复东北各省处理办法纲要》",
+      "en": "Nationalists adopt the outline for recovering the Northeastern provinces"
+    },
+    "date": "1945-08-31",
+    "location": {
+      "lng": 106.55,
+      "lat": 29.56,
+      "place": {
+        "zh": "重庆",
+        "en": "Chongqing"
+      }
+    },
+    "entityIds": [
+      "kmt-government"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "国民党决定在长春设东北行营，将东北划为九省，准备接收东北。",
+      "en": "The Nationalists decided to set up a Northeast Headquarters in Changchun and divide Manchuria into nine provinces."
+    },
+    "description": {
+      "zh": "1945 年 8 月 31 日，国民党中常会暨国防最高委员会通过《收复东北各省处理办法纲要》，决定在长春设立军事委员会委员长东北行营，处理东北各省收复事宜，并将东北行政区划改为辽宁、安东、辽北、吉林、松江、合江、黑龙江、嫩江、兴安九省。随后任命熊式辉为东北行营主任，张嘉璈为经济委员会主任委员，蒋经国为外交特派员，关麟徵（后为杜聿明）为东北保安司令长官。这是国民党接收东北的组织准备。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后东北局势"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "国民党接收东北的部署"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "note": "东北行营与东北九省"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "japan-signs-surrender-1945-09-02",
     "atlasId": "liberation-war",
     "name": {
@@ -1015,6 +1073,65 @@
     }
   },
   {
+    "id": "ccp-northeast-bureau-shenyang-1945-09-18",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共东北局负责人到达沈阳，加快经营东北",
+      "en": "CCP Northeast Bureau leaders arrive in Shenyang to consolidate Manchuria"
+    },
+    "date": "1945-09-18",
+    "location": {
+      "lng": 123.43,
+      "lat": 41.8,
+      "place": {
+        "zh": "辽宁沈阳",
+        "en": "Shenyang, Liaoning"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "彭真、陈云等到达沈阳，中共大规模调兵进入东北，年底出关部队近十一万人。",
+      "en": "Peng Zhen and Chen Yun reached Shenyang; by late 1945 nearly 110,000 CCP troops had entered Manchuria."
+    },
+    "description": {
+      "zh": "1945 年 9 月 18 日，中共东北局负责人彭真、陈云等到达沈阳。此前中共已派冀热辽军区部队进入东北并于 8 月 30 日占领山海关；东北局到沈阳后，苏方表示对中共活动持放任态度，中共中央进一步决定从各解放区抽调主力及大批干部赶赴东北。到 1945 年底，中共出关部队近 11 万人，连同干部和扩军共 27 万余人，控制东北近一半县份。1946 年 1 月 14 日，东北人民自治军改称东北民主联军，林彪任总司令，彭真任第一政委，罗荣桓任第二政委。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "中共中央经营东北与东北局"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "中共部队进入东北与东北民主联军"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "关于建立东北根据地的电报"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "ccp-chongqing-concession-1945-09-19",
     "atlasId": "liberation-war",
     "name": {
@@ -1253,6 +1370,65 @@
     }
   },
   {
+    "id": "kmt-northeast-reception-failure-1945-10-12",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党东北接收受挫，东北行营迁往山海关",
+      "en": "Nationalist reception in Manchuria stalls and the Northeast Headquarters moves to Shanhaiguan"
+    },
+    "date": "1945-10-12",
+    "endDate": "1945-11-15",
+    "location": {
+      "lng": 125.32,
+      "lat": 43.82,
+      "place": {
+        "zh": "吉林长春",
+        "en": "Changchun, Jilin"
+      }
+    },
+    "entityIds": [
+      "kmt-government"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "熊式辉等赴长春接收遭苏方拒绝登陆合作，11 月中旬东北行营迁往山海关。",
+      "en": "Xiong Shihui's reception mission in Changchun met Soviet refusal; in mid-November the Northeast Headquarters moved to Shanhaiguan."
+    },
+    "description": {
+      "zh": "1945 年 10 月 12 日，熊式辉、张嘉璈、蒋经国等接收大员飞抵长春。13 日与苏军总司令马林诺夫斯基会谈时，苏方拒绝国民党军在大连、营口等东北港口登陆；10 月下旬起苏方态度转向冷淡，11 月 5 日更表示对国民党军登陆「不能负责」。由于中共部队已占领山海关并进入东北，缺乏军队随行的国民党接收人员处处受制。11 月 14 日蒋介石决定将东北行营迁往山海关，15 日外交部照会苏联驻华大使馆，东北行营全体迁移山海关，接收东北计划遭受重大挫折。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后国民党接收东北受挫"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "东北行营与中苏交涉"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "note": "国民党接收东北经过"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "kmt-oct13-anti-ccp-telegram-1945-10-13",
     "atlasId": "liberation-war",
     "name": {
@@ -1431,6 +1607,65 @@
       "routeEvent": true
     },
     "endDate": "1945-11-02"
+  },
+  {
+    "id": "kmt-capture-jinzhou-1945-11-15",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军攻占山海关、锦州",
+      "en": "Nationalist forces capture Shanhaiguan and Jinzhou"
+    },
+    "date": "1945-11-15",
+    "endDate": "1945-11-26",
+    "location": {
+      "lng": 121.13,
+      "lat": 41.1,
+      "place": {
+        "zh": "辽宁锦州",
+        "en": "Jinzhou, Liaoning"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "国民党军第13、第52军由山海关沿辽西走廊推进，11 月 26 日占领锦州。",
+      "en": "Nationalist 13th and 52nd Armies advanced along the Liaoxi corridor from Shanhaiguan and took Jinzhou on 26 November."
+    },
+    "description": {
+      "zh": "1945 年 10 月间，国民党军第 13 军、第 52 军共 7 万余人在美军运输和掩护下于秦皇岛登陆，迫近山海关。11 月 15 日，杜聿明指挥国民党军向山海关侧翼九门口、义院口攻击，16 日向山海关正面发起进攻，中共守军 6 个团 1 万余人当晚撤离阵地。国民党军随后沿铁路、公路推进，19 日占绥中，22 日占兴城、锦西、葫芦岛，26 日占领锦州。此后因苏联态度与美国顾虑，国民党军暂止于锦州附近。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "山海关、锦州作战经过"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "国民党军进入东北"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后东北局势"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
   },
   {
     "id": "kunming-dec1-1945-12-01",
@@ -1656,6 +1891,123 @@
         "year": 2009,
         "publisher": "江苏人民出版社",
         "note": "第一章第二节「边打边谈」"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "ccp-establish-northeast-base-1945-12-28",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央指示建立巩固的东北根据地",
+      "en": "CCP Central Committee calls for building a consolidated Northeast base area"
+    },
+    "date": "1945-12-28",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "中共中央提出「让开大路，占领两厢」，在东满、北满、西满建立巩固根据地。",
+      "en": "The CCP called for yielding the main roads and occupying the two flanks to build base areas in eastern, northern and western Manchuria."
+    },
+    "description": {
+      "zh": "1945 年 12 月 28 日，毛泽东为中共中央起草致东北局指示，提出中共在东北的任务是建立根据地，在东满、北满、西满建立巩固的军事政治根据地。此前刘少奇已电告彭真，要求放弃争取东北大城市的企图，把中心任务放在建立可靠的根据地、站稳脚跟；中共中央并指示将长春路沿线及大城市让给国民党军。这些指示后被概括为「让开大路，占领两厢」，成为中共经营东北的基本方针。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "《建立巩固的东北根据地》1945-12-28"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "建立东北根据地方针"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "让开大路、占领两厢"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "chiang-ching-kuo-moscow-1945-12-30",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "蒋经国访苏与斯大林会谈",
+      "en": "Chiang Ching-kuo visits Moscow for talks with Stalin"
+    },
+    "date": "1945-12-30",
+    "location": {
+      "lng": 37.62,
+      "lat": 55.75,
+      "place": {
+        "zh": "苏联莫斯科",
+        "en": "Moscow, USSR"
+      }
+    },
+    "entityIds": [
+      "kmt-government"
+    ],
+    "category": "外交",
+    "summary": {
+      "zh": "蒋经国代表蒋介石访苏，请斯大林劝告中共合作，未获满意承诺。",
+      "en": "Chiang Ching-kuo visited Moscow seeking Stalin's good offices with the CCP but obtained no satisfactory commitment."
+    },
+    "description": {
+      "zh": "1945 年 12 月 30 日，蒋经国抵达莫斯科与斯大林会谈，代表蒋介石希望双方彼此谅解、加强关系，并请斯大林劝告中共与国民党合作。斯大林反复表示苏联不干涉中国内政、支持国民政府，但在东北问题上未作使国民党满意的承诺。此前国民党还就东北经济合作问题与苏联交涉，苏方提出中苏合办经营原日本满洲重工业、满洲电力等产业，中方拖延未决；美国于 1946 年 2 月照会反对，3 月发表声明不承认「战利品」包括工业设备，中苏经济合作交涉中断。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "中苏关系与东北问题"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "国民党对苏外交"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "note": "蒋经国访苏与中苏东北经济交涉"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
       }
     ],
     "importance": 1,
@@ -2274,6 +2626,65 @@
     }
   },
   {
+    "id": "soviet-withdraw-dongbei-1946-05-03",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "苏军撤离东北完毕",
+      "en": "Soviet troops complete their withdrawal from Manchuria"
+    },
+    "date": "1946-03-13",
+    "endDate": "1946-05-03",
+    "location": {
+      "lng": 125.32,
+      "lat": 43.82,
+      "place": {
+        "zh": "吉林长春",
+        "en": "Changchun, Jilin"
+      }
+    },
+    "entityIds": [
+      "soviet-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "苏军自沈阳、长春、哈尔滨等地陆续撤退，5 月 3 日全部撤离东北。",
+      "en": "Soviet forces withdrew from Shenyang, Changchun and Harbin, completing withdrawal from Manchuria on 3 May."
+    },
+    "description": {
+      "zh": "1946 年 3 月中旬，苏军在没有预先告知的情况下自沈阳开始向北撤退，4 月 14 日撤离长春，25 日撤离哈尔滨。5 月 23 日苏联驻华大使照会中国外交部，宣布苏军已于 5 月 3 日自东北撤退完毕。随着苏军撤离，国民党军步步跟进，先后进驻沈阳、辽阳、抚顺、铁岭等地，并准备沿长春铁路向北进军；中共部队亦于 4 月 14 日围攻长春、18 日占领长春，24 日占领齐齐哈尔，28 日进驻哈尔滨，控制北满。东北问题由中苏矛盾转为国共矛盾。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "苏军撤离东北与国共争夺"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "苏军撤退与东北局势"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "note": "苏军撤离东北时间"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "ccp-charter-compromise-1946-03-15",
     "atlasId": "liberation-war",
     "name": {
@@ -2359,7 +2770,7 @@
       "en": "The Northeast Democratic United Army fought a defensive battle at Siping."
     },
     "description": {
-      "zh": "1946 年 3 月至 5 月，东北民主联军在四平地区抗击国民党军进攻。四平保卫战历时月余，东北民主联军随后撤出四平、长春，主力转向松花江以北建立根据地。路线为示意简化。"
+      "zh": "1946 年 3 月中旬苏军自沈阳撤退后，东北国共冲突升级。4 月中旬国民党军进至四平外围，4 月 17 日起以新 1 军 3 个师正面主攻、第 71 军 2 个师迂回，东北民主联军先后集中 14 个师（旅）在四平正面构成百里防线。5 月 3 日国民党军攻占本溪后转用兵力于四平，5 月 10 日以新 1 军、新 6 军、第 71 军三路合围，18 日夜东北民主联军全线撤出四平；19 日国民党军进入四平。此役历时约两个月，中共部队虽未能守住四平，但为北满根据地建设赢得时间；国民党军占领四平后继续北进，5 月 23 日占长春。"
     },
     "sources": [
       {
@@ -2376,6 +2787,13 @@
         "title": "中国共产党新闻网「党史上的今天」",
         "author": "人民网·中国共产党新闻网",
         "note": "日期与事件要点核对"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」及第二章第一节相关"
       }
     ],
     "importance": 2,
@@ -2443,6 +2861,65 @@
     "extensions": {
       "datePrecision": "day",
       "routeEvent": false
+    }
+  },
+  {
+    "id": "changchun-liberation-1946-04-18",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "东北民主联军攻占长春、齐齐哈尔",
+      "en": "Northeast Democratic United Army takes Changchun and Qiqihar"
+    },
+    "date": "1946-04-18",
+    "endDate": "1946-04-24",
+    "location": {
+      "lng": 125.32,
+      "lat": 43.82,
+      "place": {
+        "zh": "吉林长春",
+        "en": "Changchun, Jilin"
+      }
+    },
+    "entityIds": [
+      "fourth-field-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "苏军撤离长春当天东北民主联军发起围攻，4 月 18 日占领长春，24 日占领齐齐哈尔。",
+      "en": "The Northeast Democratic United Army attacked Changchun as Soviet troops left, taking it on 18 April and Qiqihar on 24 April."
+    },
+    "description": {
+      "zh": "1946 年 4 月 14 日苏军撤离长春当天，东北民主联军围攻长春，4 月 18 日占领长春；4 月 24 日占领齐齐哈尔；4 月 28 日进驻哈尔滨，控制了北满。此前 3 月 18 日东北民主联军已攻占四平，长春铁路以北的交通为中共所控制。东北民主联军随后与国民党军在四平展开长达一个多月的保卫战。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "东北民主联军占领长春、齐齐哈尔"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "苏军撤退后东北国共争夺"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北局势演变"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
     }
   },
   {
@@ -2549,6 +3026,13 @@
         "title": "新华网「党史上的今天」专栏",
         "author": "新华网",
         "note": "日期与事件要点核对"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」及第二章第一节相关"
       }
     ],
     "importance": 2,
@@ -2610,6 +3094,65 @@
     }
   },
   {
+    "id": "kmt-capture-changchun-1946-05-23",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军占领长春、永吉、德惠",
+      "en": "Nationalist forces capture Changchun, Yongji and Dehui"
+    },
+    "date": "1946-05-23",
+    "endDate": "1946-05-29",
+    "location": {
+      "lng": 125.32,
+      "lat": 43.82,
+      "place": {
+        "zh": "吉林长春",
+        "en": "Changchun, Jilin"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "四平撤守后国民党军沿中长路北进，5 月 23 日占长春，28 日占永吉，29 日占德惠。",
+      "en": "After the fall of Siping, Nationalist forces advanced north along the railway, taking Changchun on 23 May, Yongji on 28 May and Dehui on 29 May."
+    },
+    "description": {
+      "zh": "1946 年 5 月 18 日夜，东北民主联军撤出四平；19 日国民党军进入四平，随后沿长春铁路分路向长春追击前进。中共东北党政军负责人决定放弃坚守长春，部队于 21 日撤离公主岭并向松花江北撤退。国民党新 6 军于 5 月 23 日占领长春，28 日占领永吉；新 1 军于 29 日占领德惠，进至松花江南岸，与中共部队隔江对峙。国民党军进攻止于松花江南岸，北满广大地区仍掌握在中共手中。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "四平战后国民党军北进"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "长春、永吉、德惠易手"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北停战前局势"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "national-defense-ministry-organic-law-1946-05-29",
     "atlasId": "liberation-war",
     "name": {
@@ -2663,6 +3206,67 @@
       }
     ],
     "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "northeast-truce-1946-06-07",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "蒋介石宣布东北停战十五天",
+      "en": "Chiang Kai-shek declares a fifteen-day truce in Manchuria"
+    },
+    "date": "1946-06-07",
+    "location": {
+      "lng": 118.78,
+      "lat": 32.06,
+      "place": {
+        "zh": "江苏南京",
+        "en": "Nanjing, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-government",
+      "ccp-central",
+      "us-mediation"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "在美国停止援助压力下，蒋介石宣布自 6 月 7 日正午起东北停战十五天。",
+      "en": "Under US pressure, Chiang Kai-shek declared a fifteen-day truce in Manchuria from noon on 7 June."
+    },
+    "description": {
+      "zh": "国民党军占领长春后，蒋介石一度意图继续北进哈尔滨，但顾念苏联反应与美国态度未敢遽行。1946 年 6 月 4 日，马歇尔向蒋介石表示在东北停战问题解决前，美方不再安排为国民党运输军队及补给到东北。6 月 7 日，蒋介石宣布自当日正午起，政府军以 15 日为期停止追击、前进及攻击。东北战场暂时平静，但国共双方均利用停战期调整部署，随后东北停战期满，全面内战在关内爆发。"
+    },
+    "sources": [
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "东北停战与马歇尔调处"
+      },
+      {
+        "title": "《周恩来选集》上卷",
+        "author": "周恩来",
+        "year": 1980,
+        "note": "东北停战谈判文献"
+      },
+      {
+        "title": "《东北解放战争史》",
+        "author": "军事科学院军事历史研究部",
+        "note": "1946 年 6 月东北停战"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第一章第五节「东北局势的演进」"
+      }
+    ],
+    "importance": 2,
     "extensions": {
       "datePrecision": "day",
       "routeEvent": false

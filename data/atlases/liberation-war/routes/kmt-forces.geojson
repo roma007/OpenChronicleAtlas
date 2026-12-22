@@ -1574,6 +1574,90 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            119.75,
+            40.0
+          ],
+          [
+            120.33,
+            40.33
+          ],
+          [
+            120.73,
+            40.62
+          ],
+          [
+            120.85,
+            40.75
+          ],
+          [
+            121.13,
+            41.1
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-11-15",
+        "endDate": "1945-11-26",
+        "order": 40,
+        "segmentType": "advance",
+        "name": {
+          "zh": "国民党军进攻山海关—绥中—锦州",
+          "en": "Nationalist advance on Shanhaiguan–Suizhong–Jinzhou"
+        },
+        "description": {
+          "zh": "国民党军第13、第52军由秦皇岛登陆后攻占山海关，沿辽西走廊推进至锦州。路线为示意简化。",
+          "en": "Schematic Nationalist advance from Shanhaiguan to Jinzhou."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            124.35,
+            43.17
+          ],
+          [
+            125.32,
+            43.82
+          ],
+          [
+            126.57,
+            43.84
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1946-05-19",
+        "endDate": "1946-05-28",
+        "order": 41,
+        "segmentType": "advance",
+        "name": {
+          "zh": "国民党军北进长春—永吉",
+          "en": "Nationalist northward advance to Changchun and Yongji"
+        },
+        "description": {
+          "zh": "四平战后国民党军沿长春铁路北进，占领长春、永吉、德惠，止于松花江南岸。路线为示意简化。",
+          "en": "Schematic Nationalist advance to Changchun, Yongji and Dehui after Siping."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

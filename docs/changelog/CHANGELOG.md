@@ -1,3 +1,27 @@
+## 2026-12-22 · 按书分节补全 P5：东北局势的演进（177 事件 / 109 路线 / 重录 c0s3、c0s4、c1s2）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第一章第五节「东北局势的演进」并参照《毛泽东选集》第四卷、《周恩来选集》上卷、《中国共产党历史》第一卷、《中国人民解放军战史》第三卷、《东北解放战争史》、《中华民国史》第三编第六卷，新增 10 条事件（167→**177**）：
+  - `kmt-recover-northeast-plan-1945-08-31`（重庆，政策）：《收复东北各省处理办法纲要》，长春设东北行营，东北划九省；
+  - `ccp-northeast-bureau-shenyang-1945-09-18`（沈阳，政治）：彭真、陈云等东北局负责人到沈阳，加快经营东北；
+  - `kmt-northeast-reception-failure-1945-10-12`（长春，10/12—11/15，政治）：国民党接收东北受挫，东北行营迁山海关；
+  - `kmt-capture-jinzhou-1945-11-15`（锦州，11/15—11/26，战役）：国民党军攻占山海关、锦州；
+  - `ccp-establish-northeast-base-1945-12-28`（延安，政策）：建立巩固的东北根据地，「让开大路，占领两厢」；
+  - `chiang-ching-kuo-moscow-1945-12-30`（莫斯科，外交）：蒋经国访苏与斯大林会谈；
+  - `soviet-withdraw-dongbei-1946-05-03`（长春，3/13—5/3，军事）：苏军撤离东北完毕；
+  - `changchun-liberation-1946-04-18`（长春，4/18—4/24，战役）：东北民主联军占领长春、齐齐哈尔；
+  - `kmt-capture-changchun-1946-05-23`（长春，5/23—5/29，战役）：国民党军占领长春、永吉、德惠；
+  - `northeast-truce-1946-06-07`（南京，军事）：蒋介石宣布东北停战十五天。
+  - 修订 `siping-defence-1946-03-17`、`harbin-liberation-1946-04-28` 描述并补书来源。
+  - 路线 106→**109**：`kmt-forces` #40 国民党军进攻山海关—锦州、#41 国民党军北进长春—永吉；`fourth-field-army` #13 四平—长春。
+  - 语音：`c0s3` 9→12 句、`c0s4` 6→8 句、`c1s2` 9→13 句，重录并重建 timing/cues 与 `lw-00`（368.0s，D 小调）、`lw-01`（351.9s，C 小调）；`kmt-story.allow.json` 增 3 条说明（例外 17→20）。故事 **10 章 37 段 / 222 句 / 10415 字 / 2402.3 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P5-东北局势的演进.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P5-东北局势的演进.md`；更新总计划、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3072 事件 / 1829 路线段；14 故事 / 732 段；liberation-war 177 事件 / 109 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 222 句 / 2402.3s，J1/J2/J3/J4 全 0；`check:kmt` 56 句 + 20 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P4：政治协商进程之顿挫（167 事件 / 106 路线 / 重录 c1s1、c1s2）
 
 ### Added / Fixed
