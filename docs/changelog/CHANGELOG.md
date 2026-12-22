@@ -1,3 +1,21 @@
+## 2026-12-22 · 按书分节补全 P19：国民党实行“戡乱动员”（403 事件 / 163 路线 / 新增第十九章 c18）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第四章第二节「国民党实行“戡乱动员”」，并参照汪朝光《简论国共内战时期国民党的“戡乱动员”》《“行宪”乱局与国民党统治的衰颓》、国家人权记忆库《動員戡亂法制》、中国台湾网《动员戡乱时期临时条款》、维基文库《動員戡亂完成憲政實施綱要》、海峡两岸关系法学研究会、中共江苏省委统战部、中国民主促进会《民进简史》、复旦大学上海红色文化资源网、上海档案信息网、香港话剧团、新浪新闻、北京市委党史研究室、天津大学新闻网、民盟广西区委、九三学社江苏省委、教育百科、《中国经济立法史》、《中国近代法制史资料选辑》、《人民日报》1947-07-16/07-22/11-04 等来源，新增 15 条事件（388→**403**），全部 `routeEvent:false`，路线维持 **163** 段：
+  - 总动员决策：`kmt-third-plenum-anti-ccp-1947-03-01`（南京，会议，月精度）、`kmt-central-joint-meeting-mobilization-1947-06-30`（南京，政治）、`kmt-national-mobilization-1947-07-04`（南京，政策）、`sun-ke-cdl-statement-1947-07-07`（上海，政治）、`mobilization-outline-1947-07-18`（南京，政策）、`kmt-mobilization-plan-1947-08-20`（南京，政策）；
+  - 后方控制与特刑庭：`rear-ccp-disposal-measures-1947-09-05`、`labor-dispute-measures-1947-11-01`、`student-autonomy-rules-1947-12-06`、`defense-military-measures-1947-12-09`、`shanghai-special-criminal-court-1948-03-12`、`special-criminal-court-regulations-1948-04-01`（月精度）、`executive-yuan-extraordinary-measures-1948-08-17`、`emergency-punishment-national-1948-11-04`；
+  - 民盟舆论压制：`dong-xianguang-cdl-statement-1947-10-01`。
+  - 类别：政治 102→105、会议 26→27、政策 45→56；战役 91、军事 77、外交 35、群众运动 12 不变。
+  - 语音：新建独立第十九章 `scripts/story-src/liberation-war-ch18.mjs`（`c18`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c18s1`（11 句，182.6s）、`c18s2`（16 句，291.8s）、`c18s3`（13 句，226.4s），重录并重建 timing/cues；新建配乐 `lw-18.m4a`（702.8s，C 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 6 条说明（46→52 条），`check:kmt --strict` 检查 118 句 + 57 例外，缺口 0。故事 **19 章 67 段 / 607 句 / 35907 字 / 8118.5 秒**（约 135.3 分钟）。
+  - 口径：全国总动员案取 7/4 通过，并注 7/5 公布说；7/18 纲要从该书取 7/18 事件日，描述与旁白写明 7/18 国务会议通过、次日公布，并注 7/18 公布说（7/27 国防部命令并入 7/18 描述与旁白日期，不另立独立事件）；六届三中全会采用月精度并与既有制宪准备案事件分开；《学生自治会规则》取 12/6，注 12/14 修正说；上海特刑庭取 3/12 办公，注 3/11 成立说；紧急治罪条例施行全国取 11/4，注 10/30 说；8/17 行政院命令并列 8/10 四项注意与 8/19 大逮捕记载；详见研究笔记。
+  - 兼容性：仅新增事件与来源、追加语音章节与配乐；既有 388 条事件 id、日期与全部 163 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P19-国民党实行戡乱动员.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P19-国民党实行戡乱动员.md`；更新总计划（勾选 P19 并补执行状态 P19 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3298 事件 / 1883 路线段；14 故事 / 762 段；liberation-war 403 事件 / 163 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：67 段 / 607 句 / 8118.5s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 118 句 + 57 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-435a375b81e1`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P18：国共军事攻守之易位（388 事件 / 163 路线 / 新增第十八章 c17）
 
 ### Added / Fixed
