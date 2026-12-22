@@ -1,3 +1,39 @@
+## 2026-12-22 · 按书分节补全 P13：中间势力的活跃与分化（306 事件 / 新增第十三章 c12）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第三章第三节「中间势力的活跃与分化」，并参照民盟中央及上海/广西/山东/福建等地方组织资料、张澜纪念馆文献、《中国民主同盟历史文献（1941—1949）》、民建中央、民进中央、民革中央、九三学社中央、中国政协文史馆、云南省档案馆、闻黎明、陈红民/王丛丛、新华网、人民周刊、西安市地方志、四川省志、中国台湾网、国立政治大学图书馆民国剪报等来源，新增 21 条事件（285→**306**），全部 `routeEvent:false`，路线维持 **160** 段：
+  - `cdl-temp-national-congress-1945-10-01`（重庆，会议）：民盟临时全国代表大会，纲领与组织规程；
+  - `three-principles-comrades-founded-1945-10-28`（重庆，政治）：三民主义同志联合会成立；
+  - `youth-party-tenth-congress-1945-12-02`（重庆，会议）：青年党第十次全国代表大会、曾琦任主席与退出民盟；
+  - `cdm-founded-1945-12-16`（重庆，政治）：民主建国会成立；
+  - `capd-founded-1945-12-30`（上海，政治）：中国民主促进会成立；
+  - `kmt-democratic-promotion-founded-1946-04-14`（广州，政治）：中国国民党民主促进会成立；
+  - `cdl-internal-party-relations-measures-1946-04-28`（重庆，政策）：民盟中常会通过《调整盟内党派问题施行办法》；
+  - `li-furen-assassination-attempt-1946-05-01`（西安，政治）：李敷仁遭特务绑架枪杀幸免；
+  - `qinfeng-daily-suspended-1946-05-03`（西安，政治）：《秦风工商日报》联合版被捣毁停刊；
+  - `jiusan-society-founded-1946-05-04`（重庆，政治）：九三学社成立；
+  - `li-gongpu-assassinated-1946-07-11`（昆明，政治）：李公朴遇刺；
+  - `wen-yiduo-assassinated-1946-07-15`（昆明，政治）：闻一多遇刺；
+  - `li-wen-case-aftermath-1946-08-25`（昆明，政治）：李闻案善后、霍揆彰革职与公审判决；
+  - `cdsp-founded-1946-08-15`（上海，政治）：中国民主社会党成立；
+  - `cdl-expels-cdsp-1946-12-24`（上海，政治）：民盟开除参加制宪国大的民社党党员盟籍；
+  - `cdl-second-plenum-1947-01-06`（上海，会议）：民盟一届二中全会；
+  - `du-bincheng-assassinated-1947-10-07`（西安，政治）：杜斌丞遇害；
+  - `cdl-outlawed-1947-10-27`（南京，政治）：国民政府宣布民盟为非法团体；
+  - `cdl-headquarters-dissolved-1947-11-06`（上海，政治）：民盟总部被迫解散；
+  - `rcc-founded-1948-01-01`（香港，政治）：中国国民党革命委员会成立；
+  - `cdl-third-plenum-hongkong-1948-01-05`（香港，会议）：民盟一届三中全会，恢复总部、转向与中共合作。
+  - 修订 1 条既有事件（不删 id、不改日期）：`zhi-xian-guoda-opens-1946-11-15` 补充民盟拒绝参加、青年党/民社党参加及宪法通过后中共和民盟声明不承认，主体增列 `democratic-parties`。
+  - 类别：政治 61→77、政策 25→26、会议 17→21；战役 89、军事 70、外交 14、群众运动 9 不变。
+  - 语音：新建独立第十三章 `scripts/story-src/liberation-war-ch12.mjs`（`c12`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c12s1`（14 句，180.7s）、`c12s2`（12 句，149.6s）、`c12s3`（11 句，162.0s），重录并重建 timing/cues；新建配乐 `lw-12.m4a`（494.3s，G 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 维持 25 条，缺口 0。故事 **13 章 49 段 / 403 句 / 20783 字 / 4740.5 秒**（约 79.0 分钟）。
+  - 兼容性：仅新增事件与来源、补正描述与来源、追加语音章节与配乐；既有事件 id 与日期、全部 160 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P13-中间势力的活跃与分化.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P13-中间势力的活跃与分化.md`；更新总计划（勾选 P13 并补执行状态 P13 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3201 事件 / 1880 路线段；14 故事 / 744 段；liberation-war 306 事件 / 160 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：49 段 / 403 句 / 4740.5s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 89 句 + 30 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-6a266616497e`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P12：此起彼伏的学潮（285 事件 / 新增第十二章 c11）
 
 ### Added / Fixed
