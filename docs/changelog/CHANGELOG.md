@@ -1,3 +1,21 @@
+## 2026-12-22 · 按书分节补全 P15：地方与边疆问题（340 事件 / 新增第十五章 c14）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第三章第五节「地方与边疆问题」，并参照中国社会科学院近代史研究所段金生、杨天石、贺渊、陈晓清等研究，四川省情网、人民网、人民日报 1989 年赛福鼎文章、中国军网、共产党员网、人民政协网、北京统战、国史网、中国民族文化资源库，以及中国第二历史档案馆、国史馆台湾文献馆、国家发展委员会档案管理局、台北二二八纪念馆、中研院台史所、二二八事件纪念基金会等来源，新增 18 条事件（322→**340**），全部 `routeEvent:false`，路线维持 **160** 段：
+  - 云南：`long-yun-removed-1945-10-02`（昆明，政治）：龙云被免省主席、调军事参议院院长，杜聿明包围五华山，10/6 龙云离昆赴渝；
+  - 新疆：`three-districts-control-1945-09-10`（伊宁，政治）、`zhang-zhizhong-mission-xinjiang-1945-09-13`（迪化，政治）、`xinjiang-peace-terms-1946-01-02`（迪化，政策，止 6/6）、`zhang-zhizhong-appointed-xinjiang-chair-1946-03-29`（南京，政治）、`xinjiang-coalition-government-1946-07-01`（迪化，政治）、`masud-xinjiang-chair-1947-05-28`（迪化，政治）、`turpan-shanshan-toksun-uprising-1947-07-08`（吐鲁番，军事，止 7/14）、`xinjiang-coalition-collapse-1947-08-12`（迪化，政治）；
+  - 台湾：`chen-yi-appointed-taiwan-chief-1945-08-29`（重庆，政治）、`taiwan-retrocession-1945-10-25`（台北，政治）、`taiwan-chief-executive-policies-1945-11-01`（台北，政策，月精度）、`taiwan-228-incident-1947-02-27`（台北，群众运动）、`taiwan-228-uprising-1947-02-28`（台北，群众运动，止 3/4）、`taiwan-228-reform-proposal-1947-03-05`（台北，政治，止 3/7）、`taiwan-228-suppression-1947-03-08`（台北，军事，止 3/10）、`taiwan-provincial-government-1947-04-22`（南京，政策，止 5/16）、`taiwan-lift-martial-law-1947-05-16`（台北，政治）。
+  - 类别：政治 84→95、政策 31→34、军事 70→72、群众运动 9→11；战役 89、会议 25、外交 14 不变。
+  - 语音：新建独立第十五章 `scripts/story-src/liberation-war-ch14.mjs`（`c14`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c14s1`（6 句，85.8s）、`c14s2`（14 句，204.8s）、`c14s3`（13 句，204.1s），重录并重建 timing/cues；新建配乐 `lw-14.m4a`（496.7s，C 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 12 条说明（25→37 条），`check:kmt --strict` 98 句 + 42 例外，缺口 0。故事 **15 章 55 段 / 471 句 / 25112 字 / 5710.4 秒**（约 95.2 分钟）。
+  - 范围说明：本书本节原文只及云南、新疆、台湾，未述西藏；本轮不硬造西藏事件，已在计划 P15 与研究笔记注明留待 P33/P37 或专门章节补入。
+  - 兼容性：仅新增事件与来源、追加语音章节与配乐；既有事件 id 与日期、全部 160 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P15-地方与边疆问题.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P15-地方与边疆问题.md`；更新总计划（勾选 P15 并补执行状态 P15 行、注明西藏留待后续）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3235 事件 / 1880 路线段；14 故事 / 750 段；liberation-war 340 事件 / 160 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：55 段 / 471 句 / 5710.4s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 98 句 + 42 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-747876113c58`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P14：国民党一党制宪之纷争（322 事件 / 新增第十四章 c13）
 
 ### Added / Fixed
