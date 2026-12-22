@@ -2272,6 +2272,61 @@
     }
   },
   {
+    "id": "kmt-secret-war-preparation-1946-01-14",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "白崇禧召集军事会议秘密备战",
+      "en": "Bai Chongxi convenes a secret military preparation meeting"
+    },
+    "date": "1946-01-14",
+    "location": {
+      "lng": 118.78,
+      "lat": 32.06,
+      "place": {
+        "zh": "江苏南京",
+        "en": "Nanjing, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-forces",
+      "kmt-government"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "停战令生效次日，白崇禧召集各部门官员会议，秘密筹划陆军整编、空军储油储弹与海军封锁渤海。",
+      "en": "The day after the ceasefire took effect, Bai Chongxi convened officials to secretly prepare army reorganization, air force fuel and ammunition reserves, and a naval blockade of the Bohai Sea."
+    },
+    "description": {
+      "zh": "1946 年 1 月 14 日，停战令刚刚生效，国民党军副参谋总长白崇禧即召集各部门主要官员开会，提出三项秘密准备：陆军以整训名义迅速整编、充实粮弹、赶运各师武器并多制游动铁丝网，以适应北方作战；空军应多储油、弹于各重要基地；海军第一舰队已在渤海口游弋，继续阻绝中共海上运输。会议明确这些准备「系密为准备」，如中共听命则趁机充实整训，如中共「背信抗命」则有充分准备。这说明停战的实现并未影响国民党的战争部署。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第二节「国共双方的军事动员」"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年初国民党军事准备"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "全面内战爆发前的国民党军备战"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "pcc-resolutions-1946-01-31",
     "atlasId": "liberation-war",
     "name": {
@@ -2390,6 +2445,62 @@
     "importance": 2,
     "extensions": {
       "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "kmt-three-phase-war-plan-1946-02",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军方拟订三步作战方案",
+      "en": "Nationalist military drafts a three-phase war plan"
+    },
+    "date": "1946-02-01",
+    "endDate": "1946-02-28",
+    "location": {
+      "lng": 118.78,
+      "lat": 32.06,
+      "place": {
+        "zh": "江苏南京",
+        "en": "Nanjing, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-forces",
+      "kmt-government"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "1946 年 2 月，国民党军方拟订先取承德、张家口，再打通津浦、击灭冀南豫北的三步方案，并研究在政治破裂时进攻延安。",
+      "en": "In February 1946 the Nationalist military drafted a three-phase plan: seize Chengde and Zhangjiakou, open the Tianjin–Pukou railway, then destroy Communist forces in southern Hebei and northern Henan, while studying an attack on Yan'an."
+    },
+    "description": {
+      "zh": "1946 年 2 月，国民党军方拟订方案，将未来军事行动分为三步：第一步攻占热河赤峰、承德及察哈尔多伦、张家口，同时以数军由海道运至连云港登陆，拊苏北、鲁南中共部队之背；第二步打通津浦线；第三步击灭冀南、豫北中共部队。对于延安，认为应在政治全面破裂时「一举而攻略之」。蒋介石将此案批交军政、军令、军训三部秘密研究准备。同月，白崇禧到北平与李宗仁、孙连仲等商讨军事，认为停战前途毫无把握，军队一经改编非半年不能恢复战力，建议整军计划缓行两三个月；目前应完成平津地区粮弹准备，集中兵力于京沪，准备数个军于秦皇岛、山海关地区以便适时出关。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第二节「国共双方的军事动员」"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年国民党军事方案"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "国民党军全面进攻的部署"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
       "routeEvent": false
     }
   },
@@ -3342,6 +3453,121 @@
     }
   },
   {
+    "id": "ccp-military-preparation-directive-1946-05-29",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央军委要求各战略区一个月内完成战备",
+      "en": "CCP Central Military Commission orders war preparations within one month"
+    },
+    "date": "1946-05-29",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.59,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan'an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "中央军委要求各战略区在半个月至一个月内完成侦察敌情、配备兵力与武器弹药、预拟作战计划。",
+      "en": "The Central Military Commission required each strategic region to complete enemy reconnaissance, troop and ammunition allocation, and draft operations plans within half a month to a month."
+    },
+    "description": {
+      "zh": "1946 年 5 月 29 日，中共中央军委对各军区发出指示，要求「各战略区应于电到半月至一月内完成侦察敌情、配备兵力、配备武器弹药（例如黄色炸药）及预拟作战计划等项准备工作，不得有误」。这一指示说明中共对国民党发动全面内战的时间估计相当精确，各根据地由此从和平状态转入战时状态。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第二节「国共双方的军事动员」"
+      },
+      {
+        "title": "《毛泽东军事文集》第三卷",
+        "author": "毛泽东",
+        "year": 1993,
+        "note": "1946 年 5 月 29 日军委指示"
+      },
+      {
+        "title": "《中共中央文件选集》第十三册",
+        "author": "中央档案馆",
+        "year": 1987,
+        "note": "1946 年战备指示"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "全面内战爆发前的准备"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "li-tsung-jen-war-memo-1946-06-01",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "李宗仁致函蒋介石主张一面协议一面备战",
+      "en": "Li Zongren urges Chiang Kai-shek to negotiate while preparing for war"
+    },
+    "date": "1946-06-01",
+    "location": {
+      "lng": 116.4,
+      "lat": 39.9,
+      "place": {
+        "zh": "北平",
+        "en": "Beiping"
+      }
+    },
+    "entityIds": [
+      "kmt-government",
+      "kmt-forces"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "李宗仁建议不受协议拘束，确保主动，一面进行协议，一面部署军事，并提出扫荡热河、山东与进攻张家口、延安的设想。",
+      "en": "Li Zongren advised Chiang Kai-shek to keep the initiative, negotiate and deploy forces simultaneously, and outlined operations in Rehe, Shandong, Zhangjiakou and Yan'an."
+    },
+    "description": {
+      "zh": "1946 年 6 月 1 日，北平行辕主任李宗仁致函蒋介石，认为「不应再受协议之拘束，确保主动，运用军政，导时局于有利，即一面进行协议，一面部署准备军事」。如协议顺利，则以政治为主、军事为辅，完成北方各省守备、监督中共部队改编、恢复交通；如协议不能进行，则以军事为主、政治为辅，迅即增调兵力于华北，先扫荡热河、解除平津北面威胁、隔断张家口与东北联络，再以津浦南北段、胶济路及鲁西四路进军扫荡山东中共主力，以新乡、德州、石门三路进攻磁县、邯郸、封锁太行山区、打通平汉交通，最后由南口、归绥、大同三面夹击张家口、打通平绥路，再回师会攻延安。他并建议作战准备及小规模绥靖行动可不受协议限制。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第二节「国共双方的军事动员」"
+      },
+      {
+        "title": "《李宗仁回忆录》",
+        "author": "李宗仁口述、唐德刚撰写",
+        "year": 1980,
+        "note": "北平行辕与全面内战部署"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 6 月国民党军事决策"
+      }
+    ],
+    "importance": 1,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "northeast-truce-1946-06-07",
     "atlasId": "liberation-war",
     "name": {
@@ -3401,6 +3627,121 @@
         "year": 2009,
         "publisher": "江苏人民出版社",
         "note": "第二章第一节「军事调处的失败」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "chen-cheng-operation-conference-1946-06-13",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "陈诚主持国防部作战会报确定用兵方向",
+      "en": "Chen Cheng presides over a defence ministry operations conference"
+    },
+    "date": "1946-06-13",
+    "location": {
+      "lng": 118.78,
+      "lat": 32.06,
+      "place": {
+        "zh": "江苏南京",
+        "en": "Nanjing, Jiangsu"
+      }
+    },
+    "entityIds": [
+      "kmt-forces",
+      "kmt-government"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "国防部确定关内重于关外、先打通津浦胶济、肃清山东半岛的用兵方向，一线攻击兵力仅约正规军三成。",
+      "en": "The defence ministry decided that the interior mattered more than Manchuria, prioritizing the Tianjin–Pukou and Qingdao–Jinan railways and Shandong; only about 30 percent of regular forces were committed."
+    },
+    "description": {
+      "zh": "1946 年 6 月 13 日，参谋总长陈诚在国防部作战会报上提出：东北应军事、政治、经济、外交平衡发展；长江以北以军事为主、政治经济为辅；长江以南以政治为主，但仍配合军事要求。参谋次长刘斐具体说明作战计划为「关内重于关外」，关内首先打通津浦、胶济两铁路，肃清山东半岛，控制沿海口岸。据此，国民党军在战争之初未能全面行动，战场由南向北、自中原向苏北再向华北、东北逐次用兵。全面内战爆发之初，国民党军用于一线的攻击部队不过 26 个整编师 72 个整编旅，约为其正规军总兵力的 30%；最高峰时也不过 43 个整编师 117 个整编旅，约为正规军总兵力的一半。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第二节「国共双方的军事动员」"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "year": 1987,
+        "note": "国民党军全面进攻的兵力与方向"
+      },
+      {
+        "title": "《中华民国史》第三编第六卷",
+        "author": "中国社会科学院近代史研究所",
+        "year": 2000,
+        "note": "1946 年 6 月国防部作战会报"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "ccp-june19-directive-1946-06-19",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央指示准备大打、争取六个月内外议和",
+      "en": "CCP Central Committee directive prepares for all-out war and a possible peace within six months"
+    },
+    "date": "1946-06-19",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.59,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan'an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "全面内战爆发前夕，中共中央判断蒋介石准备大打，要求部队必须战胜进攻，争取六个月内外议和的前途。",
+      "en": "On the eve of full-scale civil war, the CCP Central Committee judged that Chiang was preparing for all-out war and ordered the army to defeat the offensive and strive for peace within about six months."
+    },
+    "description": {
+      "zh": "1946 年 6 月 19 日，全面内战即将爆发前夕，中共中央指示各地负责人：「观察近日形势，蒋介石准备大打，恐难挽回；大打后，估计六个月内外时间如我军大胜，必可议和；如胜负相当，亦可能议和；如蒋军大胜，则不能议和。因此，我军必须战胜蒋军进攻，争取和平前途。」至此，中共全党上下对即将来临的战争已有心理和实际准备。中共中央同时要求各地迅速行动，从和平状态转入战时状态。"
+    },
+    "sources": [
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第二节「国共双方的军事动员」"
+      },
+      {
+        "title": "《毛泽东军事文集》第三卷",
+        "author": "毛泽东",
+        "year": 1993,
+        "note": "1946 年 6 月 19 日中共中央指示"
+      },
+      {
+        "title": "《中共中央文件选集》第十三册",
+        "author": "中央档案馆",
+        "year": 1987,
+        "note": "全面内战爆发前夕的指示"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "争取和平前途与准备自卫战争"
       }
     ],
     "importance": 2,
@@ -3741,6 +4082,66 @@
     "extensions": {
       "datePrecision": "day",
       "routeEvent": true
+    }
+  },
+  {
+    "id": "mao-paper-tiger-1946-08-06",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "毛泽东提出「一切反动派都是纸老虎」",
+      "en": "Mao Zedong declares that all reactionaries are paper tigers"
+    },
+    "date": "1946-08-06",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.59,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan'an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政策",
+    "summary": {
+      "zh": "毛泽东在延安同美国记者安娜·路易斯·斯特朗谈话，提出一切反动派都是纸老虎，从长远看真正强大的力量属于人民。",
+      "en": "In Yan'an, Mao Zedong told US journalist Anna Louise Strong that all reactionaries are paper tigers and that in the long run the truly powerful force belongs to the people."
+    },
+    "description": {
+      "zh": "1946 年 8 月 6 日，毛泽东在延安杨家岭同美国记者安娜·路易斯·斯特朗谈话，针对国民党军的绝对优势指出：「一切反动派都是纸老虎。看起来，反动派的样子是可怕的，但是实际上并没有什么了不起的力量。从长远的观点看问题，真正强大的力量不是属于反动派，而是属于人民。」这一论断在全面内战爆发之初鼓舞了全党全军的士气，也确立了战略上藐视对手、战术上重视对手的基本态度。"
+    },
+    "sources": [
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "《和美国记者安娜·路易斯·斯特朗的谈话》"
+      },
+      {
+        "title": "《毛泽东年谱（1893—1949）》下卷",
+        "author": "中共中央文献研究室",
+        "year": 2013,
+        "note": "1946 年 8 月 6 日谈话"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "战略上藐视敌人"
+      },
+      {
+        "title": "《中国近代通史》第十卷《中国命运的决战（1945—1949）》",
+        "author": "汪朝光（张海鹏主编）",
+        "year": 2009,
+        "publisher": "江苏人民出版社",
+        "note": "第二章第二节「国共双方的军事动员」"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
     }
   },
   {

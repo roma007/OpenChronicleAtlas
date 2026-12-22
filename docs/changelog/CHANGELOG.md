@@ -1,3 +1,23 @@
+## 2026-12-22 · 按书分节补全 P7：国共双方的军事动员（188 事件 / 109 路线 / 重录 c1s1、c1s2、c1s3）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第二章第二节「国共双方的军事动员」并参照《毛泽东选集》第四卷、《毛泽东军事文集》第三卷、《中共中央文件选集》第十三册、《中国共产党历史》第一卷、《中国人民解放军战史》第三卷、《中华民国史》第三编第六卷、《李宗仁回忆录》，新增 7 条事件（181→**188**）：
+  - `kmt-secret-war-preparation-1946-01-14`（南京，军事）：白崇禧秘密备战会议；
+  - `kmt-three-phase-war-plan-1946-02`（南京，1946-02 月精度，军事）：国民党军方三步作战方案与白崇禧北平军事会议；
+  - `ccp-military-preparation-directive-1946-05-29`（延安，政策）：中央军委要求一月内完成战备；
+  - `li-tsung-jen-war-memo-1946-06-01`（北平，政治）：李宗仁致函蒋介石主张一面协议一面备战；
+  - `chen-cheng-operation-conference-1946-06-13`（南京，军事）：陈诚作战会报确定关内重于关外与逐次用兵；
+  - `ccp-june19-directive-1946-06-19`（延安，政策）：中共中央判断「大打」并争取六个月内外议和；
+  - `mao-paper-tiger-1946-08-06`（延安，政策）：毛泽东同斯特朗谈话「一切反动派都是纸老虎」。
+  - 路线维持 109 段；兵力对比与战略分析写入事件描述和研究笔记，不硬造事件；未删除任何既有事件或路线。
+  - 语音：`c1s1` 10→12 句、`c1s2` 15→19 句、`c1s3` 5→6 句，重录并重建 timing/cues 与第 2 章配乐 `lw-01.m4a`（493.5s，C 小调）；`kmt-story.allow.json` 增 5 条说明（例外 20→25）。故事 **10 章 37 段 / 233 句 / 11031 字 / 2543.9 秒**，5 段试听不变。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P7-国共双方的军事动员.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P7-国共双方的军事动员.md`；更新总计划、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3083 事件 / 1829 路线段；14 故事 / 732 段；liberation-war 188 事件 / 109 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：37 段 / 233 句 / 2543.9s，J1/J2/J3/J4 全 0；`check:kmt` 57 句 + 25 例外 0 缺口；`check:routes`/`check:heads`/`check:route-time --fail`/`check:land` 全 0。
+- `pnpm build:search-index`、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P6：军事调处的失败（181 事件 / 109 路线 / 重录 c1s1、c1s2、c1s3）
 
 ### Added / Fixed
