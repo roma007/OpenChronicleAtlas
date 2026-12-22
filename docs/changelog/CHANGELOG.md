@@ -1,3 +1,22 @@
+## 2026-12-22 · 按书分节补全 P24：中共力量的全面崛起（467 事件 / 163 路线 / 新增第二十四章 c23）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第四章第七节「中共力量的全面崛起」，并参照《中国共产党历史》第一卷、《毛泽东选集》第四卷、《中国共产党一百年大事记》、人民网吕臻《“政策和策略是党的生命”》、求是网《关于情况的通报》、中共中央党史和文献研究院、中国人民革命军事博物馆、人民网理论《土地改革与整党运动》、山东地情档案、人民网/中国军网淮海战役支前、《邓小平文选》、《中共中央文件选集》第十七册等，**新增 12 条事件（455→467）**，全部 `routeEvent:false`，路线维持 **163** 段，并**修订扩充 4 条既有事件描述且补入书章来源**：
+  - 政治与纲领：`ccp-renames-pla-1947-07-07`（小河村，政治）、`mao-policy-tactics-1948-03-20`（杨家沟，政治）、`mao-1948-situation-summary-1948-01`（杨家沟，政治，月精度）、`north-china-liberated-area-1948-05-09`（西柏坡，政治）、`north-china-people-government-1948-08`（石家庄，政治，月精度）；
+  - 城市工作与整党：`ccp-city-work-left-errors-1947-11`（石家庄，政治）、`mao-luoyang-telegram-1948-04-08`（洛阳，政策）、`ccp-city-military-control-1948-06-10`（西柏坡，政策）、`ccp-party-rectification-1947-12`（西柏坡，政治，月精度）；
+  - 组织动员与九月会议：`ccp-shandong-mass-mobilization-1945-09`（临沂，群众运动，1945/09—1949/12）、`huaihai-campaign-mass-support-1948-11`（徐州，群众运动，1948/11—1949/01）、`ccp-september-politburo-meeting-1948-09-08`（西柏坡，会议，9/8—9/13）；
+  - 修订既有：`xiaohe-meeting-1947-07-21`、`pla-declaration-1947-10-10`、`december-meeting-1947-12-25`、`ccp-arrive-xibaipo-1948-05-26`（仅扩充描述与来源，id/日期/类别不变）。
+  - 类别：政治 127→134、政策 77→79、群众运动 12→14、会议 30→31；战役 91、军事 77、外交 41 不变。
+  - 语音：新建独立第二十四章 `scripts/story-src/liberation-war-ch23.mjs`（`c23`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c23s1`（9 句，224.9s）、`c23s2`（9 句，229.8s）、`c23s3`（8 句，242.3s），重录并重建 timing/cues；新建配乐 `lw-23.m4a`（699.0s，E 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 7 条说明（87→94 条），`check:kmt --strict` 检查 118 句 + 99 例外，缺口 0。故事 **24 章 82 段 / 754 句 / 51138 字 / 11497.8 秒**（约 191.6 分钟）。
+  - 口径：整党“三查”（查阶级、查思想、查作风）与整军“三查”（查阶级、查工作、查斗志）按本书区分并注文献说法；淮海支前数字从本书并列人民网/中国军网差异；华北人民政府采用月精度 1948-08；九月会议 9/8—9/13；详见研究笔记。
+  - 兼容性：仅新增事件与来源、扩充既有事件描述与语音章节配乐；既有 455 条事件 id、日期与全部 163 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P24-中共力量的全面崛起.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P24-中共力量的全面崛起.md`；更新总计划（勾选 P24 并补执行状态 P24 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3362 事件 / 1883 路线段；14 故事 / 777 段；liberation-war 467 事件 / 163 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：82 段 / 754 句 / 11497.8s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 118 句 + 99 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-de12f421cf64`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P23：国共内战与土地改革（455 事件 / 163 路线 / 新增第二十三章 c22）
 
 ### Added / Fixed
