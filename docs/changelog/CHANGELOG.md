@@ -1,3 +1,38 @@
+## 2026-12-22 · 按书分节补全 P11：怨声四起之接收与复员（267 事件 / 新增第十一章 c10 / 时间范围放宽至 1951）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第三章第一节「怨声四起之接收与复员」，并参照《中华民国史》第三编第六卷、《中国共产党历史》第一卷（1921—1949）、《中国人民解放军战史》第三卷，以及人民网党史频道、人民网·《环球人物》、中国社会科学院近代史研究所、国家文化记忆库、招商局历史博物馆（孙宅巍）、南京民间抗日战争博物馆（吕迅）、山东省情资料库、抗日战争纪念网、澎湃新闻等来源，新增 21 条事件（246→**267**），全部 `routeEvent:false`，路线维持 **160** 段：
+  - `kmt-party-reception-committee-1945-09-05`（芷江，政治）：陆军总部党政接收计划委员会，何应钦兼主任委员；
+  - `song-siwen-reception-centralization-1945-09-22`（重庆，政治）：宋子文返渝部署行政院统一接收，10/12 设驻沪办事处；
+  - `cstc-notes-exchange-1945-09-27`（上海，政策）：中储券收换办法，法币 1 元兑 200 元；
+  - `kmt-national-utilities-reception-committee-1945-10-23`（重庆，政治）：收复区全国性事业接收委员会，翁文灏主持；
+  - `frb-notes-exchange-1945-11-22`（北平，政策）：联银券收换办法，法币 1 元兑 5 元；
+  - `kmt-enemy-property-handling-measures-1945-11-23`（重庆，政策）：《收复区敌伪产业处理办法》与分区处理局；
+  - `kmt-return-capital-measures-1946-02-21`（重庆，政策）：《中央党政机关还都办法》；
+  - `kmt-return-nanjing-ceremony-1946-05-05`（南京，政治）：国民政府还都大典与蒋介石演说；
+  - `kmt-reception-inspection-teams-1946-06`（南京，政治，月精度）：接收清查团分 7 区 18 组清查，成效有限；
+  - `chiang-victory-broadcast-1945-08-15`（重庆，政治）：胜利广播「不念旧恶」「与人为善」，被概括为对日「以德报怨」；
+  - `japanese-repatriation-1945-11-01`（上海，外交，月精度）：1945-11 至 1946 年底遣返日本军人约 123 万、日侨约 175 万；
+  - `war-crimes-trial-committee-1945-11-06`（重庆，政策）：战争罪犯处理委员会成立，秦德纯任主任委员；
+  - `japan-war-crimes-policy-conference-1946-10-25`（南京，会议）：对日战犯处理政策会议「从大处着眼」；
+  - `tani-hisao-trial-1947-03-10`（南京，政治）：谷寿夫 3/10 判死、4/26 雨花台枪决；
+  - `end-war-crimes-prosecution-1947-10-15`（南京，政策）：停止检举日本战犯，判有期 167 人、无期 41 人、死刑 110 人；
+  - `okamura-yasuji-acquittal-1949-01-26`（上海，政治）：冈村宁次 1/26 判无罪、1/30 遣返，中共 1/27 抗议；
+  - `kmt-reorganize-puppet-troops-1945-09`（南京，军事，月精度）：收编伪军，孙良诚、吴化文、张岚峰、孙殿英等部保留原编制，合计约 101.8 万人；
+  - `he-yingqin-arrest-traitors-order-1945-09-26`（南京，政治）：何应钦下令拘捕汉奸；
+  - `traitor-regulations-1945-11-23`（重庆，政策）：11/23《处理汉奸案件条例》、12/6《惩治汉奸条例》；
+  - `zhou-fohai-trial-1946-11-07`（南京，政治）：周佛海 1946-11-07 判死、1947-01-20 复判、02-26 减无期、1948-02-28 病死狱中；
+  - `ding-mocun-trial-1947-02-08`（南京，政治）：丁默邨 1947-02-08 判死、05-01 复判、07-05 执行。
+  - 类别：政治 44→55、政策 14→21、会议 16→17、外交 10→11、军事 69→70；战役 89、群众运动 4 不变。
+  - 语音：新建独立第十一章 `scripts/story-src/liberation-war-ch10.mjs`（`c10`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c10s1`（11 句）、`c10s2`（11 句）、`c10s3`（13 句），重录并重建 timing/cues；新建配乐 `lw-10.m4a`（427.6s，C 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 增 1 条（23→24 条），缺口 0。故事 **11 章 43 段 / 326 句 / 16123 字 / 3700.7 秒**（约 61.7 分钟）。
+  - 专题范围：按用户要求去掉「截至 1949-10-01」限制，`manifest.timeRange.end` 放宽至 `1951-12-31`，`subtitle`/`coverText.years` 改为「1945—1951」/「1945–1951」，`description` 中英文说明开国后继续向华南、西南、西北、西藏进军；总计划 P34/P37 备注同步更新。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P11-怨声四起之接收与复员.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P11-怨声四起之接收与复员.md`；更新总计划（勾选 P11 并补执行状态 P9/P10/P11）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3162 事件 / 1880 路线段；14 故事 / 738 段；liberation-war 267 事件 / 160 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：43 段 / 326 句 / 3700.7s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 88 句 + 29 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-69581cbf0f83`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P10：国民党的重点军事进攻（246 事件 / 160 路线 / 新增重录 c2s6、c2s7）
 
 ### Added / Fixed
