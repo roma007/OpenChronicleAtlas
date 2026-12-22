@@ -1,3 +1,33 @@
+## 2026-12-22 · 按书分节补全 P14：国民党一党制宪之纷争（322 事件 / 新增第十四章 c13）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第三章第四节「国民党一党制宪之纷争」，并参照《中华民国史》第三编第六卷和第十二卷、《申报》1946—1947 年多期（维基文库 OCR 整理）、中国民主同盟山东/广西组织资料、汪朝光 *Chiang Kai-shek and the 1947 Reorganization of the National Government*（*Frontiers of History in China*, 2012）、刘大禹、师家兴《1947 国民政府改组之政党杯葛》、西安邮电大学马克思主义学院、中华民国总统府、国立台湾图书馆民国近代史等来源，新增 16 条事件（306→**322**），全部 `routeEvent:false`，路线维持 **160** 段：
+  - `kmt-guoda-postponed-1946-07-04`（南京，政治）：国防最高委员会决定国大延期至 11 月 12 日；
+  - `chiang-guoda-nov12-1946-10-11`（南京，政治）：国民党军占领张家口当日，蒋介石宣布国大如期召开；
+  - `cdl-refuse-guoda-1946-11-14`（上海，政治）：民盟总部紧急通告拒绝参加制宪国大；
+  - `constitution-draft-submitted-1946-11-28`（南京，会议）：宪法草案提交制宪国大；
+  - `roc-constitution-adopted-1946-12-25`（南京，会议）：制宪国大三读通过《中华民国宪法》并闭幕；
+  - `kmt-expand-slots-1947-03-01`（南京，政策）：增加立法委员 50、监察委员 25、国民参政员 44；
+  - `kmt-sixth-third-plenum-1947-03-15`（南京，会议）：国民党六届三中全会通过《宪政实施准备案》；
+  - `kmt-five-yuan-organic-laws-1947-03-31`（南京，政策）：国民政府公布五院组织法等十项行宪法规；
+  - `common-policy-program-1947-04-16`（南京，政策）：国民党、青年党、民社党及社会贤达签署《共同施政纲领》；
+  - `kmt-government-reorganization-1947-04-18`（南京，政治）：国民政府改组，蒋介石任主席，青年党、民社党及无党派入府；
+  - `kmt-executive-yuan-reshuffle-1947-04-23`（南京，政治）：改组后行政院名单公布；
+  - `constitution-effective-1947-12-25`（南京，政策）：《中华民国宪法》施行与《戡乱时期危害国家紧急治罪条例》公布；
+  - `first-guoda-opens-1948-03-29`（南京，会议）：第一届国民大会第一次会议（行宪国大）开幕；
+  - `temporary-provisions-1948-04-18`（南京，政策）：行宪国大通过《动员戡乱时期临时条款》；
+  - `chiang-elected-president-1948-04-19`（南京，政治）：蒋介石当选行宪后首任总统；
+  - `li-elected-vice-president-1948-04-29`（南京，政治）：李宗仁当选行宪后首任副总统。
+  - 类别：政治 77→84、政策 26→31、会议 21→25；战役 89、军事 70、外交 14、群众运动 9 不变。
+  - 语音：新建独立第十四章 `scripts/story-src/liberation-war-ch13.mjs`（`c13`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c13s1`（13 句，158.2s）、`c13s2`（13 句，196.1s）、`c13s3`（9 句，120.9s），重录并重建 timing/cues；新建配乐 `lw-13.m4a`（477.2s，D 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 维持 25 条，缺口 0。故事 **14 章 52 段 / 438 句 / 22917 字 / 5215.7 秒**（约 86.9 分钟）。
+  - 兼容性：仅新增事件与来源、追加语音章节与配乐；既有事件 id 与日期、全部 160 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P14-国民党一党制宪之纷争.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P14-国民党一党制宪之纷争.md`；更新总计划（勾选 P14 并补执行状态 P14 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3217 事件 / 1880 路线段；14 故事 / 747 段；liberation-war 322 事件 / 160 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：52 段 / 438 句 / 5215.7s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 98 句 + 30 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-cfeaddc8d660`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P13：中间势力的活跃与分化（306 事件 / 新增第十三章 c12）
 
 ### Added / Fixed
