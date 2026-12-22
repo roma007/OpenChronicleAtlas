@@ -1,3 +1,21 @@
+## 2026-12-22 · 按书分节补全 P16：经济恢复重建之困难（357 事件 / 新增第十六章 c15）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第三章第六节「经济恢复重建之困难」，并参照中国社会科学院近代史研究所汪朝光《简论 1947 年的黄金风潮》《关于“官僚资本”的争论与国民党执政的危机》《宋子文出任行政院长之经纬》《以腐亡国》、石涛《金圆券改革与打金融老虎运动》、吴景平《金圆券劫局与民心聚散》、杨天石《蒋经国“打虎”为何失败》、陈宁骏《蒋介石四任行政院长始末》，以及中共中央党史和文献研究院、中国第二历史档案馆、湖北省政协、上海档案信息网、上海市民政局、国家发展委员会档案管理局、中央银行（台湾）券币数位博物馆、人民网、中国新闻网、国史网、四川省地方志、上观新闻、东亚泉志、《申报》1945-11-27/1946-05-15/1947-03-24、美国 FRUS 1946 X-749/1947 VII-867 等来源，新增 17 条事件（340→**357**），全部 `routeEvent:false`，路线维持 **160** 段：
+  - 经济体制与国营资本：`supreme-economic-council-1945-11-26`（重庆，政治）、`ctidc-established-1945-12-04`（重庆，政策）、`kmt-second-plenum-bureaucratic-capital-1946-03-05`（重庆，政治，止 3/8）、`resource-committee-affiliated-executive-yuan-1946-05-14`（南京，政策）；
+  - 外汇与黄金开放：`kmt-open-forex-market-1946-02-25`（重庆，政策）、`central-bank-opens-gold-forex-1946-03-04`（上海，政策，止 3/8）、`fabi-devaluation-3350-1946-08-19`（南京，政策）、`import-licensing-1946-11-17`（南京，政策）；
+  - 黄金风潮与善后：`gold-rush-1947-02-10`（上海，政策，止 2/15）、`economic-emergency-measures-1947-02-16`（南京，政策）、`song-siwen-resigns-1947-03-01`（南京，政治）、`kmt-third-plenum-gold-rush-motion-1947-03-23`（南京，会议）、`gold-rush-trial-1947-07-12`（上海，政治）；
+  - 金圆券与银元券：`gold-yuan-reform-1948-08-19`（南京，政策）、`gold-yuan-panic-shanghai-1948-10-02`（上海，群众运动）、`gold-yuan-limit-abandoned-1948-10-31`（南京，政策，止 11/11）、`silver-yuan-note-1949-07-02`（广州，政策）。
+  - 类别：政治 95→99、政策 34→45、会议 25→26、群众运动 11→12；战役 89、军事 72、外交 14 不变。
+  - 语音：新建独立第十六章 `scripts/story-src/liberation-war-ch15.mjs`（`c15`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c15s1`（11 句，191.9s）、`c15s2`（13 句，215.1s）、`c15s3`（11 句，166.2s），重录并重建 timing/cues；新建配乐 `lw-15.m4a`（575.2s，E 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 保持 37 条，`check:kmt --strict` 检查 100 句 + 42 例外，缺口 0。故事 **16 章 58 段 / 506 句 / 27690 字 / 6283.6 秒**（约 104.7 分钟）。
+  - 兼容性：仅新增事件与来源、追加语音章节与配乐；既有 340 条事件 id、日期与全部 160 段路线均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-22-解放战争按书分节补全-P16-经济恢复重建之困难.md`、`docs/conversations/2026-12-22-解放战争按书分节补全-P16-经济恢复重建之困难.md`；更新总计划（勾选 P16 并补执行状态 P16 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3252 事件 / 1880 路线段；14 故事 / 753 段；liberation-war 357 事件 / 160 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：58 段 / 506 句 / 6283.6s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 100 句 + 42 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-22-d08340b2598a`）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-22 · 按书分节补全 P15：地方与边疆问题（340 事件 / 新增第十五章 c14）
 
 ### Added / Fixed
