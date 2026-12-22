@@ -789,16 +789,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            117.0,
-            36.67
+            116.98,
+            36.66
           ],
           [
-            116.75,
-            36.55
+            117.02,
+            36.66
           ],
           [
-            117.0,
-            36.67
+            117.02,
+            36.68
+          ],
+          [
+            116.98,
+            36.66
           ]
         ]
       },
@@ -809,12 +813,12 @@
         "order": 20,
         "segmentType": "defense",
         "name": {
-          "zh": "济南防御",
-          "en": "Jinan defence"
+          "zh": "济南核心防御（商埠—外城—内城）",
+          "en": "Jinan core defence (Shangbu–outer city–inner city)"
         },
         "description": {
-          "zh": "国民党军王耀武部济南防御态势。 路线为示意简化。",
-          "en": "Schematic line of Nationalist forces, for illustration only."
+          "zh": "国民党军第二绥靖区王耀武部以商埠、外城、内城构成基本防御阵地；路线为示意简化，非精确防线。",
+          "en": "Nationalist 2nd Pacification Area forces under Wang Yaowu defended Shangbu, the outer city and inner city in depth. Schematic, not an exact defence line."
         },
         "extensions": {
           "precision": "schematic"
@@ -1413,6 +1417,120 @@
         "description": {
           "zh": "国民党军第53军第116师在威远堡、郜家店、西丰一带的防御态势，师部驻威远堡；非精确防线。",
           "en": "Schematic Nationalist 116th Division dispositions at Weiyuanbao, Gaojiadian and Xifeng, with the division HQ at Weiyuanbao."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.65,
+            34.44
+          ],
+          [
+            115.89,
+            34.95
+          ],
+          [
+            115.54,
+            34.83
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-09-17",
+        "endDate": "1948-09-24",
+        "order": 36,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第二兵团北援（商丘—成武—曹县）",
+          "en": "2nd Corps relief advance (Shangqiu–Chengwu–Caoxian)"
+        },
+        "description": {
+          "zh": "徐州剿总副总司令杜聿明率第二兵团由商丘经鲁西南北援济南，进至成武、曹县地区即被抑留；路线为示意简化。",
+          "en": "Du Yuming’s 2nd Corps advanced north from Shangqiu through southwestern Shandong to relieve Jinan but was checked around Chengwu and Caoxian. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.75,
+            36.55
+          ],
+          [
+            116.9,
+            36.64
+          ],
+          [
+            116.98,
+            36.66
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-09-16",
+        "endDate": "1948-09-19",
+        "order": 37,
+        "segmentType": "defense",
+        "name": {
+          "zh": "西守备区（长清—西郊机场—商埠）",
+          "en": "Western defence zone (Changqing–western airfield–Shangbu)"
+        },
+        "description": {
+          "zh": "国民党军整编第九十六军军长吴化文指挥的西守备区防御态势，9月19日吴化文率部起义；非精确防线。",
+          "en": "Schematic western defence zone commanded by Nationalist 96th Army commander Wu Huawen, who rose in uprising on 19 September."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.2,
+            36.7
+          ],
+          [
+            117.08,
+            36.68
+          ],
+          [
+            117.02,
+            36.67
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-09-16",
+        "endDate": "1948-09-24",
+        "order": 38,
+        "segmentType": "defense",
+        "name": {
+          "zh": "东守备区（茂岭山—砚池山—内城东）",
+          "en": "Eastern defence zone (Maolingshan–Yanchishan–east inner city)"
+        },
+        "description": {
+          "zh": "国民党军整编第七十三师师长曹振铎指挥的东守备区防御态势，以茂岭山、砚池山、千佛山等为主阵地；非精确防线。",
+          "en": "Schematic eastern defence zone commanded by Nationalist 73rd Division commander Cao Zhenduo, anchored on Maolingshan, Yanchishan and Qianfoshan."
         },
         "extensions": {
           "precision": "schematic"

@@ -213,12 +213,24 @@
         "type": "LineString",
         "coordinates": [
           [
-            117.0,
-            36.67
+            116.59,
+            35.41
+          ],
+          [
+            116.49,
+            35.73
           ],
           [
             116.75,
             36.55
+          ],
+          [
+            116.9,
+            36.64
+          ],
+          [
+            116.98,
+            36.66
           ],
           [
             117.0,
@@ -228,17 +240,17 @@
       },
       "properties": {
         "entityId": "third-field-army",
-        "startDate": "1948-09-16",
+        "startDate": "1948-09-09",
         "endDate": "1948-09-24",
         "order": 5,
         "segmentType": "advance",
         "name": {
-          "zh": "济南战役",
-          "en": "Jinan campaign"
+          "zh": "济南战役西集团（济宁—汶上—长清—西郊机场—商埠—内城）",
+          "en": "Jinan western group (Jining–Wenshang–Changqing–airfield–Shangbu–inner city)"
         },
         "description": {
-          "zh": "路线为示意简化。",
-          "en": "Schematic route, for illustration only."
+          "zh": "攻城西集团以第三、第十纵队及鲁中南纵队等组成，第十纵队司令员宋时轮、政委刘培善指挥，自济宁、汶上方向开进，主攻西郊机场，经长清、机场、商埠攻入济南内城。路线为示意简化。",
+          "en": "Western assault group (3rd, 10th, Central-South Shandong columns) under Song Shilun and Liu Peishan advanced from Jining/Wenshang, took Changqing and the western airfield, fought through Shangbu and entered the inner city. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
@@ -587,6 +599,48 @@
         "description": {
           "zh": "华东野战军东线兵团在胶东内线运动防御并转至外线，先后进行胶河战役、胶高追击战和莱阳战役。路线为示意简化。",
           "en": "The East Front Corps defended Jiaodong in depth and shifted to the exterior, fighting the Jiaohe, Jiaoxian–Gaomi and Laiyang battles. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.68,
+            36.21
+          ],
+          [
+            117.53,
+            36.72
+          ],
+          [
+            117.08,
+            36.67
+          ],
+          [
+            117.0,
+            36.67
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1948-09-13",
+        "endDate": "1948-09-24",
+        "order": 15,
+        "segmentType": "advance",
+        "name": {
+          "zh": "济南战役东集团（莱芜—章丘—茂岭山—砚池山—内城）",
+          "en": "Jinan eastern group (Laiwu–Zhangqiu–Maolingshan–Yanchishan–inner city)"
+        },
+        "description": {
+          "zh": "攻城东集团以第九纵队、渤海纵队等组成，第九纵队司令员聂凤智、政委刘浩天指挥，自泰安、莱芜、章丘方向开进，攻克茂岭山、砚池山，协同西集团攻入内城。路线为示意简化。",
+          "en": "Eastern assault group (9th and Bohai columns) under Nie Fengzhi and Liu Haotian advanced via Tai’an, Laiwu and Zhangqiu, took Maolingshan and Yanchishan and entered the inner city. Schematic route."
         },
         "extensions": {
           "precision": "schematic"
