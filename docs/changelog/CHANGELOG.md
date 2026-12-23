@@ -1,3 +1,24 @@
+## 2026-12-23 · 按书分节补全 P33：国民党军事的全面败退（653 事件 / 210 路线 / 新增第三十三章 c32）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第六章第四节「国民党军事的全面败退」，并参照《中国人民解放军战史》第三卷、《中国共产党历史》第一卷、应急管理部、人民网·中国共产党新闻网《中国共产党大事记·1949年》、中共中央党史和文献研究院《解放全国的胜利进军》、中国军网衡宝战役文、国防部广西战役文、广西壮族自治区档案馆《广西解放》等，**新增 41 条事件（612→653）**，**修订扩充 12 条既有事件**（不改 id、日期）；全部 `routeEvent:false`，路线维持 **210** 段：
+  - 全国进军与华东沿海：`kmt-guangzhou-defense-dispute-1949-05-14`（广州，军事）、`ccp-nationwide-advance-deployment-1949-05-23`（北平，军事）、`kmt-fujian-defense-reorganization-1949-05`（福州，军事，5—9 月）、`ccp-10th-corps-fujian-advance-1949-07`（建瓯，军事）、`xiamen-liberation-1949-10-17`（厦门，战役）、`jinmen-battle-1949-10-24`（金门，战役）、`dengbu-island-battle-1949-11-03`（舟山登步岛，战役）、`ccp-taiwan-preparation-1949-06-14`（北平，军事）、`kmt-zhoushan-withdrawal-1950-05-13`（舟山，军事）；
+  - 华北与绥远：`datong-liberation-1949-05-01`、`anyang-xinxiang-liberation-1949-05-06`、`qingdao-evacuation-1949-06-02`、`suiyuan-peace-agreement-1949-03-23`（3/23—6/8）、`fuzuoyi-suiyuan-mission-1949-08-25`（8/25—9/15）；
+  - 西北：`kmt-northwest-defense-deployment-1949-04`、`hu-ma-counterattack-1949-06-09`、`pingliang-plan-collapse-1949-07-30`、`jiuquan-uprising-1949-09-24`、`ningxia-campaign-1949-09-02`；
+  - 中南与海南：`kmt-central-south-defense-1949-05`、`ccp-yisha-campaign-1949-07-05`、`ccp-jiangxi-campaign-1949-07-13`、`ccp-hengbang-strategy-1949-07-16`、`qingshuping-battle-1949-08-15`、`hengbao-campaign-1949-10-02`、`ccp-guangdong-campaign-plan-1949-09-15`、`guangzhou-liberation-1949-10-14`、`yangjiang-battle-1949-10-24`、`guangxi-campaign-1949-11-05`（11/5—12/19）、`hainan-island-campaign-1950-04-16`；
+  - 西南与西藏：`kmt-southwest-defense-deployment-1949-08-29`、`ccp-southwest-advance-order-1949-08-19`、`ccp-southwest-campaign-1949-11-01`、`chongqing-liberation-1949-11-30`、`sichuan-xikang-uprisings-1949-12-09`、`chengdu-battle-1949-12-27`、`yunnan-uprising-1949-12-09`（12/9—1950/1/24）、`xichang-campaign-1950-03-12`、`ccp-chamdo-campaign-1950-10-06`、`ccp-tibet-peaceful-liberation-agreement-1951-05-23`、`pla-enters-lhasa-1951-09-09`。
+  - 修订既有 12 条：`taiyuan-campaign-1948-10-05`、`taiyuan-liberation-1949-04-24`、`suiyuan-peaceful-liberation-1949-09-19`、`xian-liberation-1949-05-20`、`fumei-campaign-1949-07-10`、`lanzhou-campaign-1949-08-25`、`xining-liberation-1949-09-05`、`yinchuan-liberation-1949-09-23`、`xinjiang-peaceful-liberation-1949-09-25`、`changsha-liberation-1949-08-04`、`fuzhou-campaign-1949-08-06`、`fuzhou-liberation-1949-08-17`。
+  - 类别：政治 177→181、军事 142→164、战役 114→129；政策 83、外交 43、会议 38、群众运动 15 不变。
+  - 语音：新建独立第三十三章 `scripts/story-src/liberation-war-ch32.mjs`（`c32`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c32s1`（13 行，327.7s）、`c32s2`（8 行，202.5s）、`c32s3`（9 行，300.3s）、`c32s4`（12 行，392.2s）、`c32s5`（12 行，399.9s），重录并重建 timing/cues；新建配乐 `lw-32.m4a`（1624.6s，C 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 25 条（127→152 条），`check:kmt --strict` 检查 258 句 + 156 例外，缺口 0。故事 **33 章 / 111 段 / 54 行（timing 1058 句）/ 85916 字 / 19303.6 秒**（约 321.7 分钟）。
+  - 口径：全国进军 5/23、防美干涉 5/28；福建 12 万/浙江 6 万；厦门 10/15—17、金门 10/24—28（9000 余人）、登步岛 11/3—5（1400 余）、舟山 1950/5/13—19；太原 1948/10 东山、1949/4/20 总攻、4/24 全歼；绥远协议 3/23、6/8 生效、9/19 起义；西北 40 万、胡马 6/9 反扑、扶眉 7/10—14、兰州 8/25（伤亡 8700 余）、宁夏 9/2—23、酒泉 9/24、新疆 9/25—26；中南 35 万、宜沙 7/5—16、江西 7/13—8/31、长沙 8/4、青树坪 8/15—17、衡宝 10/2—11、广州 10/14、阳江 10/24—26、广西 11/5—12/19（歼 17 万余自损 2000 余）、海南 1950/4/16—5/1；西南 8/29 重庆会议、11/1 发起、11/30 重庆、12/11 彭县起义、12/27 成都、卢汉 12/9 起义与 1950/1/24 第 8 军被歼、3/12 西昌、10/6 昌都、1951/5/23 十七条协议、9/9 拉萨；详见研究笔记。
+  - 兼容性：仅新增事件、来源、修订既有事件描述与语音章节配乐；既有 612 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P33-国民党军事的全面败退.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P33-国民党军事的全面败退.md`；更新总计划（勾选 P33 并补执行状态 P33 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3548 事件 / 1930 路线段；14 故事 / 806 段；liberation-war 653 事件 / 210 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：111 段 / 1058 句 / 19303.6s，J1 无命中 0、J2/J3/J4 全 0（另 4 处旧句地名提示）；`check:kmt --strict` 258 句 + 156 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-e408f34fbf87`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P32：渡江战役与淞沪战役（612 事件 / 210 路线 / 新增第三十二章 c31）
 
 ### Added / Fixed
