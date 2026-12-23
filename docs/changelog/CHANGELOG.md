@@ -13,6 +13,23 @@
 - `pnpm typecheck`、`pnpm lint`、`pnpm test` 通过。
 - `pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过（构建脚本如涉及 dataVersion 产物按契约还原，不纳入本次提交）。
 
+## 2026-12-23 · 按书分节补全 P34：国民党撤离大陆退守台湾（667 事件 / 210 路线 / 新增第三十四章 c33）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第六章第五节「国民党撤离大陆退守台湾」，并参照《中国人民解放军战史》第三卷、中共中央党史和文献研究院、应急管理部、盐田档案、中国新闻网、中研院台史所、抗战胜利七十周年纪念馆、中国台湾网、台湾内政部地政司、国史馆等，**新增 14 条事件（653→667）**，**修订扩充 2 条既有事件**（不改 id、日期）；全部 `routeEvent:false`，路线维持 **210** 段：
+  - 新增：`kmt-gold-taiwan-finance-dispute-1949-03-21`（广州，政策，3/21—5/10）、`li-zongren-resignation-letter-1949-04-10`（桂林，政治，4/10—23）、`taiwan-375-rent-reduction-1949-04-14`（台北，政策，4/14—7/31）、`he-yingqin-resigns-li-conditions-1949-04-29`（广州，政治，4/29—5/9）、`ju-zheng-cabinet-rejected-1949-05-29`（广州，政治，5/29—6/1）、`yan-xishan-cabinet-formed-1949-06-03`（广州，政治，6/1—13）、`taiwan-new-taiwan-dollar-reform-1949-06-15`（台北，政策）、`chiang-taipei-office-extraordinary-committee-1949-07-01`（台北，政治，7/1—18）、`us-taiwan-trusteeship-scheme-1949`（华盛顿，外交，1949/6—8 月精度）、`us-china-white-paper-1949-08-05`（华盛顿，外交，8/5—10/3）、`li-zongren-guilin-struggle-1949-10-13`（桂林，政治，10/13—11/20）、`kmt-government-relocates-chengdu-1949-11-22`（成都，政治，11/22—30）、`li-zongren-flies-united-states-1949-12-05`（香港，政治，11/27—12/5）、`kmt-government-relocates-taipei-1949-12-07`（台北，政治，12/7—10）。
+  - 修订既有 2 条：`silver-yuan-note-1949-07-02`、`gold-transferred-to-taiwan-1948-12-01`。
+  - 类别：政治 181→190、政策 83→86、外交 43→45；军事 164、战役 129、会议 38、群众运动 15 不变。
+  - 语音：新建独立第三十四章 `scripts/story-src/liberation-war-ch33.mjs`（`c33`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c33s1`（5 句，145.6s）、`c33s2`（5 句，137.7s）、`c33s3`（4 句，99.4s），重录并重建 timing/cues；新建配乐 `lw-33.m4a`（384.7s，G 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 11 条（152→163 条），`check:kmt --strict` 检查 259 句 + 167 例外，缺口 0。故事 **34 章 / 114 段 / 1072 句 / 87659 字 / 19686.3 秒**（约 328.1 分钟）。
+  - 口径：3/21 台湾金银之争、5/10 立委质询；4/10 李辞职函、4/22 杭州、4/23 飞桂林；4/14 三七五减租、7 月完成；4/29 何请辞、5/6 蒋复函、5/9 李返广州；5/29 居正被否、6/1 蒋支持阎、6/3 阎任、6/11 防长之争、6/13 阎阁；6/15 新台币（本书未记日期）、7/16 非常委员会；对台“托管”拟议月精度、8/5 白皮书、8/16 声明、10/3 美承认；10/13 李回桂、11/20 飞港、11/27 请蒋复职、12/5 飞美；11/22 迁成都、11/30 蒋飞成都、12/7 迁台北、12/10 蒋抵台北；详见研究笔记。
+  - 兼容性：仅新增事件、来源、修订既有事件描述与语音章节配乐；既有 653 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P34-国民党撤离大陆退守台湾.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P34-国民党撤离大陆退守台湾.md`；更新总计划（勾选 P34 并补执行状态 P34 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3562 事件 / 1930 路线段；14 故事 / 809 段；liberation-war 667 事件 / 210 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：114 段 / 1072 句 / 19686.3s，J1 无命中 0、J2/J3/J4 全 0（另 4 处旧句地名提示）；`check:kmt --strict` 259 句 + 167 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-d692de092986`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369，含并发提交 `62e7b779 fix(map)`）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P33：国民党军事的全面败退（653 事件 / 210 路线 / 新增第三十三章 c32）
 
 ### Added / Fixed

@@ -51,6 +51,7 @@ import { ch29 } from './story-src/liberation-war-ch29.mjs';
 import { ch30 } from './story-src/liberation-war-ch30.mjs';
 import { ch31 } from './story-src/liberation-war-ch31.mjs';
 import { ch32 } from './story-src/liberation-war-ch32.mjs';
+import { ch33 } from './story-src/liberation-war-ch33.mjs';
 
 const root = process.cwd();
 const atlasDir = path.join(root, 'data/atlases/liberation-war');
@@ -58,7 +59,7 @@ const events = JSON.parse(fs.readFileSync(path.join(atlasDir, 'events/events.jso
 const eventsById = new Map(events.map((e) => [e.id, e]));
 const manifest = JSON.parse(fs.readFileSync(path.join(atlasDir, 'manifest.json'), 'utf8'));
 
-const chapters = [ch0, ch1, ch2, ch3, ch4, ch5, ch6, ch7, ch8, ch9, ch10, ch11, ch12, ch13, ch14, ch15, ch16, ch17, ch18, ch19, ch20, ch21, ch22, ch23, ch24, ch25, ch26, ch27, ch28, ch29, ch30, ch31, ch32];
+const chapters = [ch0, ch1, ch2, ch3, ch4, ch5, ch6, ch7, ch8, ch9, ch10, ch11, ch12, ch13, ch14, ch15, ch16, ch17, ch18, ch19, ch20, ch21, ch22, ch23, ch24, ch25, ch26, ch27, ch28, ch29, ch30, ch31, ch32, ch33];
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
