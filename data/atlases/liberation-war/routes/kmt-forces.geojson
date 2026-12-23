@@ -3646,6 +3646,124 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            125.32,
+            43.82
+          ],
+          [
+            125.35,
+            43.85
+          ],
+          [
+            125.32,
+            43.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-06-25",
+        "endDate": "1948-10-19",
+        "order": 90,
+        "segmentType": "defense",
+        "name": {
+          "zh": "长春防御（郑洞国部）",
+          "en": "Changchun defense (Zheng Dongguo)"
+        },
+        "description": {
+          "zh": "1948年6月至10月国民党军第1兵团郑洞国部守备长春。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            121.24,
+            41.53
+          ],
+          [
+            121.26,
+            41.55
+          ],
+          [
+            121.24,
+            41.53
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-09-30",
+        "endDate": "1948-10-01",
+        "order": 91,
+        "segmentType": "defense",
+        "name": {
+          "zh": "义县防御",
+          "en": "Yixian defense"
+        },
+        "description": {
+          "zh": "1948年10月1日国民党军守备义县。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            122.54,
+            42.38
+          ],
+          [
+            122.83,
+            41.99
+          ],
+          [
+            122.75,
+            42.03
+          ],
+          [
+            122.54,
+            42.38
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-10-08",
+        "endDate": "1948-10-15",
+        "order": 92,
+        "segmentType": "advance",
+        "name": {
+          "zh": "廖耀湘西进兵团（沈阳—彰武—新立屯）",
+          "en": "Liao Yaoxiang West Advancing Corps (Shenyang–Zhangwu–Xinlitun)"
+        },
+        "description": {
+          "zh": "1948年10月8日至15日国民党军廖耀湘西进兵团进至彰武、新立屯后徘徊不前。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

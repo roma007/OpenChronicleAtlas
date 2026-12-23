@@ -1,3 +1,20 @@
+## 2026-12-23 · 按书分节补全 P27：辽沈战役（509 事件 / 197 路线 / 新增第二十七章 c26）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第五章第三节「辽沈战役」，并参照《中国人民解放军战史》第三卷、《东北解放战争史》、《中国共产党历史》第一卷、中共中央党史和文献研究院《辽沈战役》《战略决战前的形势和九月会议》《也论一九四八年卫立煌与中共的关系》《从战略上看毛泽东是如何指挥三大战役的（上）》《党史百年·天天读·11月14日》、南京党史网、人民网、中国军网、中国共产党新闻网、求是网、新华网、中国社会科学院近代史研究所、人民网辽宁频道、央视网等，**新增 14 条事件（495→509）**，路线由 192 增至 **197** 段（新增 5 段：东北野战军 2 段、国民党军 3 段），并**修订扩充 8 条既有事件**（不改 id、日期）：
+  - 新增：`kmt-military-review-conference-1948-08-03`（南京，会议）、`kmt-northeast-withdrawal-debate-1948-02-22`（南京，军事，2/22—7/19）、`ccp-changchun-long-siege-1948-06-25`（长春，军事，6/25—10/16，routeEvent:true）、`ccp-northeast-strategy-shift-1948-07-20`（西柏坡，军事）、`ccp-jinzhou-strategy-decision-1948-09-07`（西柏坡，军事）、`yixian-capture-1948-10-01`（义县，战役，routeEvent:true）、`ccp-jinzhou-decision-reaffirmed-1948-10-03`（锦州，军事）、`kmt-liaoshen-relief-deployment-1948-10-02`（沈阳，军事）、`kmt-liaoxi-stall-1948-10-11`（彰武，军事，routeEvent:true）、`changchun-60th-army-uprising-1948-10-17`（长春，军事，routeEvent:true）、`kmt-huludao-evacuation-1948-11-09`（葫芦岛，军事）、`kmt-wei-lihuang-dismissed-1948-11-10`（南京，政治）、`mao-china-military-situation-comment-1948-11-14`（西柏坡，政治）、`liaoshen-campaign-mass-support-1948-09`（锦州，群众运动，月精度）。
+  - 修订既有 8 条：`liaoshen-campaign`、`tashan-battle`、`jinzhou-liberation`、`changchun-liberation`、`heishan-battle`、`liaoxi-battle`、`shenyang-liberation`、`ccp-september-politburo-meeting-1948-09-08`。
+  - 类别：会议 31→32、军事 91→100、战役 103→104、政治 135→137、群众运动 14→15；政策 80、外交 41 不变。
+  - 语音：新建独立第二十七章 `scripts/story-src/liberation-war-ch26.mjs`（`c26`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c26s1`（10 句，264.3s）、`c26s2`（11 句，265.9s）、`c26s3`（10 句，228.2s），重录并重建 timing/cues；新建配乐 `lw-26.m4a`（760.4s，E 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 8 条说明（108→116 条），`check:kmt --strict` 检查 158 句 + 121 例外，缺口 0。故事 **27 章 / 91 段 / 858 句 / 61180 字 / 13766.5 秒**（约 229.4 分钟）。
+  - 口径：南京军事检讨会议 8/3—7（另作 8/2—7）；东北撤退争论合并 2/22—7/19；长春久困长围粮荒/尸体数字为当时估计；东北野战军 70+33=百万；攻锦决策 9/3—12；10/2 林彪动摇与 10/3 重申；塔山 2 纵队 vs 11 师、战果 7000/9000 余并列；锦州守军 10 万余、伤亡 2.4 万；义县 10/1、朱瑞牺牲；长春起义 10/19 与 10/21 异说；黑山/辽西/沈阳/营口/葫芦岛数字并列；卫立煌撤职 11/10 与 11/26 异说；毛泽东 11/14 评论与支前 183 万民工等；详见研究笔记。
+  - 兼容性：仅新增事件、路线与来源、扩充既有事件描述与语音章节配乐；既有 495 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P27-辽沈战役.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P27-辽沈战役.md`；更新总计划（勾选 P27 并补执行状态 P27 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3404 事件 / 1917 路线段；14 故事 / 786 段；liberation-war 509 事件 / 197 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：91 段 / 858 句 / 13766.5s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 158 句 + 121 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-c038d34bd870`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P26：豫东战役与济南战役（495 事件 / 192 路线 / 新增第二十六章 c25）
 
 ### Added / Fixed

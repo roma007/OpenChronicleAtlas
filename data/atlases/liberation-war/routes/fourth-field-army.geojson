@@ -742,6 +742,82 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            125.32,
+            43.82
+          ],
+          [
+            125.35,
+            43.85
+          ],
+          [
+            125.32,
+            43.82
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1948-06-25",
+        "endDate": "1948-10-19",
+        "order": 20,
+        "segmentType": "advance",
+        "name": {
+          "zh": "长春久困长围",
+          "en": "Long siege of Changchun"
+        },
+        "description": {
+          "zh": "1948年6月25日至10月19日东北野战军围困长春。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            121.24,
+            41.53
+          ],
+          [
+            121.26,
+            41.55
+          ],
+          [
+            121.24,
+            41.53
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1948-09-30",
+        "endDate": "1948-10-01",
+        "order": 21,
+        "segmentType": "advance",
+        "name": {
+          "zh": "义县战役",
+          "en": "Yixian campaign"
+        },
+        "description": {
+          "zh": "1948年10月1日东北野战军攻克义县。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
