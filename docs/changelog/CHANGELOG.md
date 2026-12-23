@@ -13,6 +13,23 @@
 - `pnpm typecheck`、`pnpm lint`、`pnpm test` 通过。
 - `pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过（构建脚本如涉及 dataVersion 产物按契约还原，不纳入本次提交）。
 
+## 2026-12-23 · 按书分节补全 P35：中共建国的理论准备（675 事件 / 210 路线 / 新增第三十五章 c34）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第七章第一节「中共建国的理论准备」，并参照《毛泽东选集》第四卷、《中国共产党历史》第一卷、应急管理部、人民网·中国共产党新闻网《中国共产党大事记·1949年》、中共中央党史和文献研究院《解放全国的胜利进军》、求是网、共产党员网、北京党建等，**新增 8 条事件（667→675）**，**修订扩充 6 条既有事件**（不改 id、日期）；全部 `routeEvent:false`，路线维持 **210** 段：
+  - 新增：`ccp-jan-politburo-meeting-1949-01-06`（西柏坡，会议，1/6—8）、`ccp-middle-parties-policy-1948-01-14`（杨家沟，政治）、`ccp-warns-us-third-force-1948-08-01`（西柏坡，政治）、`mao-general-line-1948-04-01`（蔡家崖，政治）、`democratic-parties-statement-1949-01-22`（沈阳，政治）、`ccp-leaves-xibaipo-1949-03-23`（西柏坡，政治，3/23—25）、`mao-seven-second-plenum-summary-1949-03-13`（西柏坡，政治）、`mao-white-paper-commentaries-1949-08-12`（北平，政治，8/12—9/16）。
+  - 修订既有 6 条：`ccp-jiang-revolution-to-end-1948-12-30`、`december-meeting-1947-12-25`、`ccp-september-politburo-meeting-1948-09-08`、`seven-second-plenum-1949-03-05`、`on-people-democratic-dictatorship-1949-06-30`、`ccp-enter-beiping-1949-03-25`。
+  - 类别：政治 190→197、会议 38→39；军事 164、战役 129、政策 86、外交 45、群众运动 15 不变。
+  - 语音：新建独立第三十五章 `scripts/story-src/liberation-war-ch34.mjs`（`c34`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c34s1`（7 句，225.8s）、`c34s2`（5 句，176.5s）、`c34s3`（3 句，107.6s），重录并重建 timing/cues；新建配乐 `lw-34.m4a`（511.9s，D 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 未新增（维持 163 条），`check:kmt --strict` 检查 261 句 + 167 例外，缺口 0。故事 **35 章 / 117 段 / 1087 句 / 90064 字 / 20196.2 秒**（约 336.6 分钟）。
+  - 口径：1947/12 十二月会议总路线；1948/1/14 中间派政策；1948/4 晋绥会议完整表述；1948/8/1 电上海局香港分局；1948/9 九月会议经济政策与国体政体；1948/12/30 建国目标原话；1949/1/6—8 政治局会议；1/22 民主党派 55 人声明（地点取沈阳）；3/5—13 七届二中全会；3/13 总结（反对个人崇拜、不祝寿）；3/23 离西柏坡“绝不当李自成”；6/30《论人民民主专政》；五评白皮书 8/12 vs 8/14 异说；详见研究笔记。
+  - 兼容性：仅新增事件、来源、修订既有事件描述与语音章节配乐；既有 667 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P35-中共建国的理论准备.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P35-中共建国的理论准备.md`；更新总计划（勾选 P35 并补执行状态 P35 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3570 事件 / 1930 路线段；14 故事 / 812 段；liberation-war 675 事件 / 210 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：117 段 / 1087 句 / 20196.2s，J1 无命中 0、J2/J3/J4 全 0（另 4 处旧句地名提示）；`check:kmt --strict` 261 句 + 167 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-7b6d96a3e9db`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P34：国民党撤离大陆退守台湾（667 事件 / 210 路线 / 新增第三十四章 c33）
 
 ### Added / Fixed
