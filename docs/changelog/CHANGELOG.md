@@ -1,5 +1,23 @@
 # 变更记录
 
+## 2026-12-23 · 按《解放战争（六册）》分章补全 Z1-02：针锋相对战上党（703→713 事件 / 210→215 路线）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第二章「针锋相对战上党」及其原注 [1]—[21]，并参照《毛泽东选集》第四卷、《毛泽东年谱》下卷、《邓小平年谱》上册、《中国共产党历史》第一卷、《中国人民解放军战史》第三卷、《中国人民解放军第二野战军战史》、《中共中央文件选集》第 15 册、《刘伯承传》《刘伯承军事文选》《陈赓大将军》《陈再道回忆录》（下）、《中国人民解放军第10军战史》《胡乔木回忆毛泽东》、晋城市人民政府史泽波被俘处遗址页等，**新增 10 条事件（703→713）**、**修订扩充 3 条既有事件**（不改 id、日期）、**新增 5 段路线（210→215）**：
+  - 新增：`kmt-troops-advance-north-aug-1945`（郑州，军事，8 月中旬、`datePrecision: month`、`routeEvent:false`）、`kmt-yan-xishan-seize-shangdang-1945-08-25`（长治，军事，占上党六城）、`liu-deng-shangdang-campaign-decision-1945-08-27`（涉县赤岸村，会议，8/27—31）、`shangdang-xiangyuan-battle-1945-08-30`（襄垣，战役，8/30—9/1）、`liu-bocheng-shangdang-tactical-instruction-1945-09-05`（襄垣，军事）、`shangdang-outer-cities-battle-1945-09-10`（屯留，战役，9/10—19，外围五城攻坚）、`shangdang-siege-changzhi-1945-09-20`（长治，战役，9/20—10/8）、`shangdang-laoyeling-reinforcement-battle-1945-10-02`（屯留老爷岭、磨盘垴，战役，10/2—6）、`shangdang-pursue-shi-zebo-1945-10-08`（沁水将军岭、桃川，战役，10/8—12）、`mao-on-chongqing-talks-1945-10-17`（延安，政治）。
+  - 修订既有 3 条：`chongqing-talks-1945-08-28`（补九龙坡降落时刻、蒋介石三条基调、毛泽东「人民的武装…不能交出去」、国民党密令三路推进）、`shangdang-campaign-1945-09-10`（按本书补全战役全过程与战果，保留原日期 9/10—10/12）、`shuangshi-agreement-1945-10-10`（补上党战役对双十协定的作用）；三条来源均增补本书第一卷第二章。
+  - 新增路线：`second-field-army` #21（长治—老爷岭—磨盘垴，9/28—10/6，advance）、#22（长治—沁水，10/8—10/12，advance）；`kmt-forces` #100（临汾—浮山—翼城—长治，8/15—8/25，advance）、#101（沁县—老爷岭—磨盘垴，9/28—10/6，advance）、#102（长治—沁水，10/8—10/12，retreat）。既有 #1/#9 与既有 order 均未改；#21/#22 起点共长治锚点 [113.12,36.2]、终点落在对应事件 0km。
+  - `check:route-time` 修复：`shangdang-outer-cities-battle-1945-09-10` 实体收窄为 `['second-field-army']`（该事件为解放军外围攻坚，避免 `kmt-forces` 的彭毓斌援军路线被误吸附到屯留），#101 终点按实际老爷岭坐标 `[112.775,36.457]` 校准后，路线-事件时间校验 0 错位。
+  - 类别：战役 129→134、军事 167→170、政治 208→209、会议 44→45；政策 89、外交 51、群众运动 15 不变。删除 / 合并：无。
+  - 语音：逐句核对受影响段 `c0s2`（第 6、9、10 句）与 `c0s3`（第 1—3 句），均与修订后史实一致；仅给 `c0s3` 第 2 句新增 `bind: ['shangdang-outer-cities-battle-1945-09-10','shangdang-laoyeling-reinforcement-battle-1945-10-02']` 并重建故事 JSON 的 `eventIds`/镜头 cues；**文案不改、音频不重录、timing 不变**。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 缺口 0。
+  - 兼容性：仅新增事件/路线与扩充既有事件描述和来源；既有 703 条事件 id/日期、既有路线 order 不改，新增 `datePrecision`/`sources`/`bind` 不影响旧客户端读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-23-解放战争按书分章-Z1-02-针锋相对战上党.md`、`docs/conversations/2026-12-23-解放战争按书分章-Z1-02-针锋相对战上党.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3608 事件 / 1935 路线段；14 故事 / 818 段；liberation-war 713 事件 / 215 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-23-4bf47ba583d1`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-23 · 按《解放战争（六册）》分章补全 Z1-01：飞返太行（698→703 事件 / 210 路线不变）
 
 ### Added / Fixed

@@ -856,6 +856,90 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.12,
+            36.2
+          ],
+          [
+            112.89,
+            36.31
+          ],
+          [
+            112.78,
+            36.42
+          ],
+          [
+            112.775,
+            36.457
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1945-09-28",
+        "endDate": "1945-10-06",
+        "order": 21,
+        "segmentType": "advance",
+        "name": {
+          "zh": "上党战役·主力北上打援（长治—老爷岭—磨盘垴）",
+          "en": "Shangdang campaign: main force moves north against relief column (Changzhi–Laoyeling–Mopannao)"
+        },
+        "description": {
+          "zh": "1945 年 9 月下旬，刘伯承、邓小平留一部继续围困长治，太行、太岳、冀南纵队主力北上屯留西北老爷岭、磨盘垴地区，围歼阎锡山援军彭毓斌部。路线为示意简化。",
+          "en": "In late September 1945, Liu Bocheng and Deng Xiaoping left part of their forces around Changzhi and moved the main forces north to Laoyeling and Mopannao to destroy Peng Yubin's relief column. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.12,
+            36.2
+          ],
+          [
+            112.65,
+            36.02
+          ],
+          [
+            112.35,
+            35.86
+          ],
+          [
+            112.19,
+            35.69
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1945-10-08",
+        "endDate": "1945-10-12",
+        "order": 22,
+        "segmentType": "advance",
+        "name": {
+          "zh": "上党战役·追歼史泽波（长治—沁水）",
+          "en": "Shangdang campaign: pursuit of Shi Zebo (Changzhi–Qinshui)"
+        },
+        "description": {
+          "zh": "1945 年 10 月 8 日史泽波部弃长治西逃，陈赓、谢富治率太岳纵队昼夜追歼，于沁水将军岭、桃川地区将其围歼。路线为示意简化。",
+          "en": "After Shi Zebo abandoned Changzhi on October 8, Chen Geng and Xie Fuzhi led the Taiyue Column in pursuit and destroyed his forces at Jiangjunling and Taochuan in Qinshui. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

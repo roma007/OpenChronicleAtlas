@@ -530,6 +530,66 @@
     }
   },
   {
+    "id": "kmt-troops-advance-north-aug-1945",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "国民党军分路向华北推进抢占受降区",
+      "en": "Nationalist forces advance on North China by several routes"
+    },
+    "date": "1945-08-15",
+    "location": {
+      "lng": 113.62,
+      "lat": 34.75,
+      "place": {
+        "zh": "河南郑州",
+        "en": "Zhengzhou, Henan"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "1945 年 8 月中旬起，国民党军胡宗南、阎锡山、孙连仲等部分路沿陇海、同蒲、平汉铁路推进，抢占华北与中原战略要地。",
+      "en": "From mid-August 1945, Nationalist forces under Hu Zongnan, Yan Xishan and Sun Lianzhong advanced along the Longhai, Tongpu and Pinghan railways to seize strategic points in North and Central China."
+    },
+    "description": {
+      "zh": "1945 年 8 月中旬起，国民党军多路向华北、中原推进：第一战区司令长官胡宗南以九个军沿陇海线东进郑州，并以一部由风陵渡入晋占领运城；第二战区司令长官阎锡山以主力沿同蒲线北上太原受降，另以第十九军军长史泽波率四个师由临汾、浮山、翼城进犯晋东南上党；第十一战区司令长官孙连仲以三个军沿平汉线推进新乡。各路国民党军与解放区部队争夺抗战胜利果实，中共中央判断必须针锋相对，保卫华北解放区。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后国民党军抢占华北与受降部署"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "国民党军沿铁路推进与解放区自卫部署"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "publisher": "人民出版社",
+        "note": "《抗日战争胜利后的时局和我们的方针》（1945 年 8 月 13 日）"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "month",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "soviet-army-changchun-1945-08-20",
     "atlasId": "liberation-war",
     "name": {
@@ -931,6 +991,73 @@
     }
   },
   {
+    "id": "kmt-yan-xishan-seize-shangdang-1945-08-25",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "阎锡山部抢占上党六城",
+      "en": "Yan Xishan's troops seize six cities in Shangdang"
+    },
+    "date": "1945-08-25",
+    "location": {
+      "lng": 113.12,
+      "lat": 36.2,
+      "place": {
+        "zh": "山西长治",
+        "en": "Changzhi, Shanxi"
+      }
+    },
+    "entityIds": [
+      "kmt-forces"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "阎锡山部第十九军等部进占长治、长子、屯留、襄垣、潞城、壶关六城，企图楔入晋冀鲁豫解放区。",
+      "en": "Yan Xishan's Nineteenth Army and other units occupied six cities including Changzhi and Tunliu, seeking to drive a wedge into the Jin-Ji-Lu-Yu Liberated Area."
+    },
+    "description": {
+      "zh": "1945 年 8 月中旬起，阎锡山以第十九军军长史泽波指挥四个师及地方团队约一万七千人，由临汾、浮山、翼城向晋东南上党地区推进。至 8 月 25 日刘伯承、邓小平返回太行时，阎军已占领长治、长子、屯留、襄垣、潞城、壶关六城，以三个师一万一千余人守备长治，分兵把守其余五城，并利用日军遗留工事增修城垣、碉堡。上党地处太行、太岳两解放区之间，阎军企图以此切断两区联系、配合国民党军沿平汉路北上。路线为示意简化。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《邓小平年谱（1904—1974）》上册",
+        "author": "中共中央文献研究室",
+        "year": 2009,
+        "publisher": "中央文献出版社",
+        "note": "1945 年 8 月下旬上党敌情与刘邓返部"
+      },
+      {
+        "title": "《中国人民解放军第二野战军战史》",
+        "author": "《中国人民解放军第二野战军战史》编委会",
+        "year": 1990,
+        "publisher": "解放军出版社",
+        "note": "阎锡山部进占上党与晋冀鲁豫军区部署"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "上党战役序幕与阎军部署"
+      },
+      {
+        "title": "《上党战役俘获国民党将领史泽波处遗址》",
+        "author": "晋城市人民政府网站",
+        "url": "https://jcgov.gov.cn/dtxx/ztzl/2016nzt/sxsgmyztl/qsx/201310/t20131030_129669.shtml",
+        "note": "阎锡山部第19军等约1.7万人进占上党六城（访问日期 2026-12-23）"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "ccp-politburo-decide-chongqing-1945-08-26",
     "atlasId": "liberation-war",
     "name": {
@@ -998,6 +1125,78 @@
     }
   },
   {
+    "id": "liu-deng-shangdang-campaign-decision-1945-08-27",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "刘邓决定集中兵力发起上党战役",
+      "en": "Liu Bocheng and Deng Xiaoping decide to concentrate forces for the Shangdang campaign"
+    },
+    "date": "1945-08-27",
+    "endDate": "1945-08-31",
+    "location": {
+      "lng": 113.67,
+      "lat": 36.58,
+      "place": {
+        "zh": "河北涉县赤岸村",
+        "en": "Chi'an, Shexian, Hebei"
+      }
+    },
+    "entityIds": [
+      "second-field-army",
+      "ccp-central"
+    ],
+    "category": "会议",
+    "summary": {
+      "zh": "刘伯承、邓小平在涉县赤岸村决定集中太行、太岳、冀南约两万八千人先打上党，中央军委复电同意围城打援。",
+      "en": "Liu Bocheng and Deng Xiaoping decided at Chi'an to concentrate about 28,000 troops for Shangdang; the CMC approved the plan to besiege the city and strike relief columns."
+    },
+    "description": {
+      "zh": "1945 年 8 月 27 日，刘伯承、邓小平在涉县赤岸村晋冀鲁豫军区司令部召集薄一波、滕代远、李达、陈赓、陈锡联、陈再道等研究上党作战部署。针对中央军委 8 月 26 日要求太行主力夺取白晋路、收复上党全区的指示，刘邓认为分兵四面出击难以奏效，决定集中太行、太岳、冀南三区主力约两万八千人，先歼灭侵入上党之阎锡山部。8 月 29 日复电军委报告部署；8 月 31 日军委复电同意，指出阎部一万六千兵占长治周围六城乃心腹之患，必须坚决彻底全部消灭，攻城宜选择一两个城各个击破，如攻而不克可围城打援。随后刘邓赴前线指挥，滕代远、薄一波赴冀鲁豫平原，林彪、陈毅转赴山东。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《邓小平年谱（1904—1974）》上册",
+        "author": "中共中央文献研究室",
+        "year": 2009,
+        "publisher": "中央文献出版社",
+        "note": "1945 年 8 月 27 日至 31 日上党战役决心与电报"
+      },
+      {
+        "title": "《中共中央文件选集》第15册",
+        "author": "中央档案馆",
+        "year": 1992,
+        "publisher": "中共中央党校出版社",
+        "note": "第250页，1945 年 8 月 26 日军委指示及 8 月 31 日复电"
+      },
+      {
+        "title": "《刘伯承传》",
+        "author": "当代中国出版社",
+        "year": 1991,
+        "publisher": "当代中国出版社",
+        "note": "第460—461页，8 月 27 日上党战役部署会议"
+      },
+      {
+        "title": "《中国人民解放军第二野战军战史》",
+        "author": "《中国人民解放军第二野战军战史》编委会",
+        "year": 1990,
+        "publisher": "解放军出版社",
+        "note": "上党战役决策与兵力集结"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "chongqing-talks-1945-08-28",
     "atlasId": "liberation-war",
     "name": {
@@ -1024,7 +1223,7 @@
       "en": "Mao Zedong and Zhou Enlai went to Chongqing for forty-three days of negotiations with the Nationalist government."
     },
     "description": {
-      "zh": "1945 年 8 月 28 日，毛泽东、周恩来、王若飞在国民政府代表张治中和美国驻华大使赫尔利陪同下飞抵重庆，同蒋介石等谈判。毛泽东与蒋介石多次会见，实际谈判主要在周恩来、王若飞与张群、张治中、邵力子等之间进行。9 月 3 日中共提出谈判方案，9 月 4 日双方开始正式磋商，9 月 19 日中共提出南方八省部队北撤方案；双方在军队整编、解放区政权和受降等问题上分歧严重。10 月 10 日签署《政府与中共代表会谈纪要》（双十协定），历时四十三天。"
+      "zh": "1945 年 8 月 28 日 15 时 37 分，毛泽东、周恩来、王若飞在国民政府代表张治中、美国驻华大使赫尔利陪同下飞抵重庆九龙坡机场，同蒋介石等谈判。毛泽东与蒋介石多次会见，实际谈判主要在周恩来、王若飞与张群、张治中、邵力子等之间进行。蒋介石在召集国民党要员商议对策时定下三条基调：不得于现行政府法统之外谈改组政府问题，不得分期或局部解决而须现时整个解决一切问题，归结于政令、军令之统一；对中共政治要求可予宽容，军事统一则毫不迁就。毛泽东明确表示「人民的武装，一支枪，一粒子弹，都要保存，不能交出去」。谈判期间，国民党一面拖延，一面密令胡宗南、阎锡山、孙连仲等部沿陇海、同蒲、平汉铁路推进，抢占战略要地。9 月 3 日中共提出谈判方案，9 月 4 日双方开始正式磋商，9 月 19 日中共提出南方八省部队北撤方案；双方在军队整编、解放区政权和受降等问题上分歧严重。10 月 10 日签署《政府与中共代表会谈纪要》（双十协定），历时四十三天。"
     },
     "sources": [
       {
@@ -1051,6 +1250,13 @@
         "year": 2009,
         "publisher": "江苏人民出版社",
         "note": "第一章第一节「国共重庆谈判」"
+      },
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
       }
     ],
     "importance": 3,
@@ -1474,6 +1680,67 @@
     }
   },
   {
+    "id": "liu-bocheng-shangdang-tactical-instruction-1945-09-05",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "刘伯承起草上党战役战术指示，部队整编为三个野战纵队",
+      "en": "Liu Bocheng drafts tactical instructions and forces form three field columns"
+    },
+    "date": "1945-09-05",
+    "location": {
+      "lng": 113.05,
+      "lat": 36.54,
+      "place": {
+        "zh": "山西襄垣",
+        "en": "Xiangyuan, Shanxi"
+      }
+    },
+    "entityIds": [
+      "second-field-army"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "刘伯承总结襄垣攻坚教训，起草战术指示；晋冀鲁豫军区将三区主力编为太行、太岳、冀南三个野战纵队。",
+      "en": "Liu Bocheng summed up the lessons of Xiangyuan and drafted tactical instructions; the military region formed three field columns from Taihang, Taiyue and Jinnan forces."
+    },
+    "description": {
+      "zh": "1945 年 9 月 5 日，刘伯承针对襄垣攻坚暴露的问题，起草《晋冀鲁豫军区关于上党战役某些战术问题的指示》，要求充分侦察地形与敌工事，备足梯子、炸药，反对密集队伍一冲了事；详细规定隐蔽接近、爆破突破、突击队分工、抢占制高点、纵深巷战和围三阙一伏击等战法，并提出对阎军「三个老虎爪子」战法采取诱敌深入、围而歼之。军区将太行军区九个团编为太行纵队（李达任司令员、陈锡联任副司令员），太岳军区六个团编为太岳纵队（陈赓任司令员、谢富治任政治委员），冀南军区五个团编为冀南纵队（陈再道任司令员、杜义德任副司令员），另有韦杰、石志本支队及五个县独立营，总兵力约三万一千人，昼夜集结上党地区。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《刘伯承军事文选》",
+        "author": "刘伯承",
+        "year": 1982,
+        "publisher": "战士出版社",
+        "note": "《晋冀鲁豫军区关于上党战役某些战术问题的指示》（1945 年 9 月 5 日）"
+      },
+      {
+        "title": "《中国人民解放军第二野战军战史》",
+        "author": "《中国人民解放军第二野战军战史》编委会",
+        "year": 1990,
+        "publisher": "解放军出版社",
+        "note": "上党战役野战纵队编成与战前训练"
+      },
+      {
+        "title": "《上党战役资料汇编》",
+        "author": "西南军区战史编审委员会",
+        "note": "战术指示与部队编成"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "kmt-party-reception-committee-1945-09-05",
     "atlasId": "liberation-war",
     "name": {
@@ -1585,6 +1852,73 @@
     }
   },
   {
+    "id": "shangdang-outer-cities-battle-1945-09-10",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "上党战役外围五城攻坚",
+      "en": "Battle for the outer cities of Shangdang"
+    },
+    "date": "1945-09-10",
+    "endDate": "1945-09-19",
+    "location": {
+      "lng": 112.89,
+      "lat": 36.31,
+      "place": {
+        "zh": "山西屯留",
+        "en": "Tunliu, Shanxi"
+      }
+    },
+    "entityIds": [
+      "second-field-army"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "9 月 10 日起，晋冀鲁豫军区部队先后攻克屯留、潞城、长子、壶关，使长治成为孤城。",
+      "en": "From September 10, Jin-Ji-Lu-Yu Military Region forces captured Tunliu, Lucheng, Zhangzi and Huguan, isolating Changzhi."
+    },
+    "description": {
+      "zh": "1945 年 9 月 7 日晋冀鲁豫军区发布第 1 号作战令，定于 10 日发起上党战役。10 日凌晨 2 时，太行纵队在陈锡联指挥下攻击屯留，守军暂编第三十八师顽抗；史泽波派六千余人出援，在呈史村遭冀南纵队第二十五团阻击后缩回长治。11 日太行纵队攻克屯留。13 日太岳纵队在陈赓、谢富治指挥下攻击长子，第三八六旅扫清西关、北高庙外围后，用五天时间挖坑道、备炸药，18 日 19 时爆破西门登城，19 日结束战斗，歼守军第 2 纵队司令白映瞻以下两千人。17 日冀南纵队攻克潞城，19 日太行纵队攻克壶关。加上 9 月 1 日攻克襄垣，长治外围五城均被收复，守军史泽波部被包围于长治孤城。各城攻克具体日期史料记载略有出入，此处从本书。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《中国人民解放军第二野战军战史》",
+        "author": "《中国人民解放军第二野战军战史》编委会",
+        "year": 1990,
+        "publisher": "解放军出版社",
+        "note": "上党战役第一阶段夺城打援"
+      },
+      {
+        "title": "《陈赓大将军》",
+        "author": "穆欣",
+        "year": 1999,
+        "publisher": "上海人民出版社",
+        "note": "第314—316页，太岳纵队攻克长子"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "上党战役外围五城作战"
+      },
+      {
+        "title": "《上党战役资料汇编》",
+        "author": "西南军区战史编审委员会",
+        "note": "屯留、长子等城战斗经过"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "shangdang-campaign-1945-09-10",
     "atlasId": "liberation-war",
     "name": {
@@ -1610,7 +1944,7 @@
       "en": "Forces of the Shanxi–Hebei–Shandong–Henan Military Region wiped out more than 35,000 Yan Xishan troops around Changzhi."
     },
     "description": {
-      "zh": "1945 年 9 月 10 日至 10 月 12 日，晋冀鲁豫军区部队对侵入上党地区的阎锡山部发起上党战役，相继收复屯留、潞城、长子等地，在老爷山、磨盘垴地区歼灭援军，共歼敌三万五千余人，巩固了晋冀鲁豫解放区，支援了重庆谈判。路线为示意简化。"
+      "zh": "1945 年 8 月下旬，阎锡山部第十九军军长史泽波率四个师及地方团队进占长治、长子、屯留、襄垣、潞城、壶关六城。8 月 27 日刘伯承、邓小平决定集中太行、太岳、冀南三区主力约两万八千人（后编为三个野战纵队约三万一千人）举行上党战役；8 月 30 日至 9 月 1 日先攻克襄垣，9 月 10 日起展开外围五城攻坚，至 19 日相继收复屯留、潞城、长子、壶关，使长治成为孤城；9 月 20 日起三面围攻长治。阎锡山派第二集团军副总司令彭毓斌率两万余人由沁县南下增援，晋冀鲁豫军区主力于 10 月 2 日至 6 日在老爷岭、磨盘垴地区将其围歼，彭毓斌负伤毙命。10 月 8 日史泽波弃长治西逃，太岳纵队追至沁水将军岭、桃川地区将其围歼，俘史泽波以下六千余人，至 12 日战役结束。此役共歼敌三万五千余人（连同溃逃、散失共三万八千人），晋冀鲁豫军区部队约三万一千人参战、民兵五万余人支前，巩固了晋冀鲁豫解放区，增强了中共在重庆谈判中的地位。路线为示意简化。"
     },
     "sources": [
       {
@@ -1635,6 +1969,13 @@
         "year": 2009,
         "publisher": "江苏人民出版社",
         "note": "第一章第二节「边打边谈」"
+      },
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
       }
     ],
     "importance": 3,
@@ -2003,6 +2344,76 @@
     }
   },
   {
+    "id": "shangdang-siege-changzhi-1945-09-20",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "围攻长治城",
+      "en": "Siege of Changzhi"
+    },
+    "date": "1945-09-20",
+    "endDate": "1945-10-08",
+    "location": {
+      "lng": 113.12,
+      "lat": 36.2,
+      "place": {
+        "zh": "山西长治",
+        "en": "Changzhi, Shanxi"
+      }
+    },
+    "entityIds": [
+      "second-field-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "晋冀鲁豫军区部队三面围攻长治，因城坚雨滑进展有限，后留一部继续围困，主力北上打援。",
+      "en": "Jin-Ji-Lu-Yu forces besieged Changzhi from three sides; after limited progress in rain and mud, part of the force continued the siege while the main force moved north against relief troops."
+    },
+    "description": {
+      "zh": "1945 年 9 月 20 日，刘伯承、邓小平下达第 5 号作战命令，冀南纵队从东南、太行纵队从西南、太岳纵队从西北三面围攻长治，同时放开北关至城东北角，企图诱敌外窜而于野战中歼灭。长治城高约十米，有壕沟、外围工事与日军遗留碉堡，守军以三个师一万一千余人凭坚据守。9 月 23 日至 24 日，各纵队冒雨攻击东关、南关、西关和北门，因道路泥泞、缺少火炮，进展不大。9 月 26 日得悉阎锡山派彭毓斌部两万余人南下增援后，刘邓留冀南纵队等部继续佯攻围困长治，主力隐蔽北上迎击援军。10 月 8 日，史泽波部待援无望，弃城向西突围。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《邓小平年谱（1904—1974）》上册",
+        "author": "中共中央文献研究室",
+        "year": 2009,
+        "publisher": "中央文献出版社",
+        "note": "1945 年 9 月 20 日围攻长治与 26 日后打援部署"
+      },
+      {
+        "title": "《陈再道回忆录》（下）",
+        "author": "陈再道",
+        "year": 1991,
+        "publisher": "解放军出版社",
+        "note": "第12页，长治围城与北上打援"
+      },
+      {
+        "title": "《中国人民解放军第二野战军战史》",
+        "author": "《中国人民解放军第二野战军战史》编委会",
+        "year": 1990,
+        "publisher": "解放军出版社",
+        "note": "上党战役围攻长治阶段"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "长治围城与打援决策"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "song-siwen-reception-centralization-1945-09-22",
     "atlasId": "liberation-war",
     "name": {
@@ -2368,6 +2779,152 @@
     "endDate": "1945-10-06"
   },
   {
+    "id": "shangdang-laoyeling-reinforcement-battle-1945-10-02",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "老爷岭—磨盘垴打援战斗",
+      "en": "Battle of Laoyeling–Mopannao against reinforcements"
+    },
+    "date": "1945-10-02",
+    "endDate": "1945-10-06",
+    "location": {
+      "lng": 112.775,
+      "lat": 36.457,
+      "place": {
+        "zh": "山西屯留老爷岭、磨盘垴",
+        "en": "Laoyeling and Mopannao, Tunliu, Shanxi"
+      }
+    },
+    "entityIds": [
+      "second-field-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "晋冀鲁豫军区主力在老爷岭、磨盘垴围歼阎锡山援军彭毓斌部两万余人，彭毓斌负伤毙命。",
+      "en": "Jin-Ji-Lu-Yu main forces destroyed Peng Yubin's 20,000-strong relief column at Laoyeling and Mopannao; Peng was mortally wounded."
+    },
+    "description": {
+      "zh": "1945 年 9 月 27 日，阎锡山以第二集团军副总司令彭毓斌率第二十三军、第八十三军及炮兵一部、收编伪军共两万余人，由祁县沿白晋线南下增援长治，当日到达沁县。其先头部队四个团于 28 日中午进至沁县东南新店。因连日暴雨、山洪暴发、铁路桥梁多处被冲毁，彭部只能徒步行军，道路泥泞，每日仅行十余公里，又受地方部队袭扰，未及投入战斗已疲惫不堪。刘邓决定留冀南纵队和石志本支队佯攻长治，太行纵队为右翼、太岳纵队为左翼北上迎击。10 月 2 日，我军在屯留西北王家渠、白龙坡与敌遭遇，诱其深入后两翼迂回，将敌围困于老爷岭、磨盘垴、关上村地区。10 月 4 日，陈再道率冀南纵队急行军北上，从老爷岭、磨盘垴之间投入战斗。5 日总攻，太岳纵队攻克老爷岭主峰，敌向北溃退；陈赓命令第二十团沿公路急进至漳河西岸土落村设伏堵击。6 日中午，被围之敌基本被歼，彭毓斌负伤毙命，两个军长孙福麟、许鸿林率两千余人逃回沁县。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《中国人民解放军第二野战军战史》",
+        "author": "《中国人民解放军第二野战军战史》编委会",
+        "year": 1990,
+        "publisher": "解放军出版社",
+        "note": "老爷岭、磨盘垴打援作战"
+      },
+      {
+        "title": "《中国人民解放军第10军战史》",
+        "author": "《中国人民解放军第10军战史》编委会",
+        "year": 1997,
+        "publisher": "海军出版社",
+        "note": "第64—65页，土落村堵击与围歼彭毓斌部"
+      },
+      {
+        "title": "《陈再道回忆录》（下）",
+        "author": "陈再道",
+        "year": 1991,
+        "publisher": "解放军出版社",
+        "note": "第12页，冀南纵队北上参加打援"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "上党战役打援阶段"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
+    "id": "shangdang-pursue-shi-zebo-1945-10-08",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "追歼史泽波部，上党战役结束",
+      "en": "Pursuit and destruction of Shi Zebo's forces; end of the Shangdang campaign"
+    },
+    "date": "1945-10-08",
+    "endDate": "1945-10-12",
+    "location": {
+      "lng": 112.19,
+      "lat": 35.69,
+      "place": {
+        "zh": "山西沁水将军岭、桃川",
+        "en": "Jiangjunling and Taochuan, Qinshui, Shanxi"
+      }
+    },
+    "entityIds": [
+      "second-field-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "史泽波弃长治西逃，太岳纵队追至沁水将军岭、桃川将其围歼，俘史泽波以下六千余人，上党战役结束。",
+      "en": "Shi Zebo abandoned Changzhi and fled west; the Taiyue Column caught and destroyed his forces at Jiangjunling and Taochuan in Qinshui, capturing over 6,000 including Shi Zebo."
+    },
+    "description": {
+      "zh": "1945 年 10 月 8 日，困守长治的阎军第十九军军长史泽波待援无望，弃城向西突围，企图经东峪、马壁跨沁河逃回浮山、临汾。刘伯承、邓小平命陈赓、谢富治率太岳纵队追歼：以一部直插马壁迂回敌先头，主力平行跟踪。太岳纵队昼夜兼程，10 月 12 日在沁水县将军岭、桃川地区截住逃敌，经数小时激战将其主力围歼，除三千余人西逃外，史泽波以下六千余人被俘。14 日太岳纵队又进抵浮山东南隆化，歼灭千余残敌。至此历时四十余天的上党战役结束：据中央军委 10 月 15 日通报，共歼灭阎锡山部三万五千余人（连同溃逃、散失共三万八千人），俘师长以上十余名、官兵一万七千余人，缴获山炮二十门、迫击炮三十余门、重机枪三十余挺、轻机枪一千三百挺、步枪八千支；晋冀鲁豫军区参战主力约三万一千人，民兵和自卫队五万余人参战。上党战役巩固了晋冀鲁豫解放区，支持了重庆谈判。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《中国人民解放军第二野战军战史》",
+        "author": "《中国人民解放军第二野战军战史》编委会",
+        "year": 1990,
+        "publisher": "解放军出版社",
+        "note": "追歼史泽波部与上党战役战果"
+      },
+      {
+        "title": "《陈赓大将军》",
+        "author": "穆欣",
+        "year": 1999,
+        "publisher": "上海人民出版社",
+        "note": "太岳纵队追歼史泽波部经过"
+      },
+      {
+        "title": "《中共中央文件选集》第15册",
+        "author": "中央档案馆",
+        "year": 1992,
+        "publisher": "中共中央党校出版社",
+        "note": "第341页，中央军委 1945 年 10 月 15 日上党战役战果通报"
+      },
+      {
+        "title": "《上党战役俘获国民党将领史泽波处遗址》",
+        "author": "晋城市人民政府网站",
+        "url": "https://jcgov.gov.cn/dtxx/ztzl/2016nzt/sxsgmyztl/qsx/201310/t20131030_129669.shtml",
+        "note": "史泽波被俘处位于沁水县苏庄乡苏庄村（访问日期 2026-12-23）"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "上党战役追击阶段"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": true
+    }
+  },
+  {
     "id": "kmt-advance-pinghan-1945-10-10",
     "atlasId": "liberation-war",
     "name": {
@@ -2451,7 +3008,7 @@
       "en": "The Kuomintang and CCP signed the joint minutes known as the Double Tenth Agreement."
     },
     "description": {
-      "zh": "1945 年 10 月 10 日，国民党代表王世杰、张群、张治中、邵力子与中共代表周恩来、王若飞在重庆签署《政府与中共代表会谈纪要》，即双十协定，共 12 条。双方确认以和平、民主、团结、统一为基础，长期合作，坚决避免内战，建设独立、自由和富强的新中国；同意召开政治协商会议、保障人民自由、承认党派合法、释放政治犯等，同意提交政协讨论国民大会问题；中共提出将部队缩编至 20 个师，并同意由军令部、军政部及第十八集团军各派一人组成三人小组商谈。解放区地方政府问题，中共先后提出四种方案均被国民党拒绝，军队与解放区政权问题仍未解决。"
+      "zh": "1945 年 10 月 10 日，国民党代表王世杰、张群、张治中、邵力子与中共代表周恩来、王若飞在重庆签署《政府与中共代表会谈纪要》，即双十协定，共 12 条。双方确认以和平、民主、团结、统一为基础，长期合作，坚决避免内战，建设独立、自由和富强的新中国；同意召开政治协商会议、保障人民自由、承认党派合法、释放政治犯等，同意提交政协讨论国民大会问题；中共提出将部队缩编至 20 个师，并同意由军令部、军政部及第十八集团军各派一人组成三人小组商谈。解放区地方政府问题，中共先后提出四种方案均被国民党拒绝，军队与解放区政权问题仍未解决。上党战役的胜利增强了中共在重庆谈判中的地位，促进了协定签署。"
     },
     "sources": [
       {
@@ -2478,6 +3035,13 @@
         "year": 2009,
         "publisher": "江苏人民出版社",
         "note": "第一章第一节「国共重庆谈判」"
+      },
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
       }
     ],
     "importance": 3,
@@ -2600,6 +3164,69 @@
       }
     ],
     "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "mao-on-chongqing-talks-1945-10-17",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "毛泽东作《关于重庆谈判》报告，总结针锋相对方针",
+      "en": "Mao's report 'On the Chongqing Negotiations' sums up the tit-for-tat line"
+    },
+    "date": "1945-10-17",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "毛泽东在延安干部会上作《关于重庆谈判》报告，以「针锋相对，寸土必争」总结上党战役与重庆谈判。",
+      "en": "Mao Zedong reported on the Chongqing negotiations to Yan'an cadres, summing up the Shangdang campaign and talks with the principle of tit-for-tat struggle."
+    },
+    "description": {
+      "zh": "1945 年 10 月 17 日，毛泽东在延安干部会议上作《关于重庆谈判》的报告，指出这次去重庆同国民党谈判是有收获的，击破了国民党说共产党不要和平、不要团结的谣言；谈判的结果，国民党承认了和平团结的方针，签订了《双十协定》。报告强调「人民的武装，一支枪，一粒子弹，都要保存，不能交出去」。报告以「针锋相对，寸土必争」概括中共方针，高度评价上党战役：阎锡山部三万八千人进攻，晋冀鲁豫军区出动三万一千人，消灭其三万五千人，逃掉两千、散掉一千；强调「人家打来了，我们就打，打是为了争取和平」。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "publisher": "人民出版社",
+        "note": "《关于重庆谈判》（1945 年 10 月 17 日）"
+      },
+      {
+        "title": "《毛泽东年谱（1893—1949）》下卷（修订本）",
+        "author": "中共中央文献研究室",
+        "year": 2013,
+        "publisher": "中央文献出版社",
+        "note": "1945 年 10 月 17 日延安干部会报告"
+      },
+      {
+        "title": "《胡乔木回忆毛泽东》",
+        "author": "胡乔木",
+        "year": 1994,
+        "publisher": "人民出版社",
+        "note": "第421页，毛泽东在重庆听闻上党大捷"
+      }
+    ],
+    "importance": 3,
     "extensions": {
       "datePrecision": "day",
       "routeEvent": false
@@ -22732,6 +23359,67 @@
         "author": "国家文化记忆库（台湾文化部）",
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=20160426000007&indexCode=BOCH_CountryCulture_61",
         "note": "夏悫以英方及中国战区最高统帅双重身份受降，中方潘华国将军见证（访问日期 2026-12-22）"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "shangdang-xiangyuan-battle-1945-08-30",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "上党战役前奏：攻克襄垣",
+      "en": "Prelude to Shangdang: capture of Xiangyuan"
+    },
+    "date": "1945-08-30",
+    "endDate": "1945-09-01",
+    "location": {
+      "lng": 113.05,
+      "lat": 36.54,
+      "place": {
+        "zh": "山西襄垣",
+        "en": "Xiangyuan, Shanxi"
+      }
+    },
+    "entityIds": [
+      "second-field-army",
+      "kmt-forces"
+    ],
+    "category": "战役",
+    "summary": {
+      "zh": "太行军区部队经三日攻坚，于 9 月 1 日攻克襄垣，为上党战役揭开序幕。",
+      "en": "Taihang Military Region forces captured Xiangyuan on September 1 after three days of fighting, opening the Shangdang campaign."
+    },
+    "description": {
+      "zh": "1945 年 8 月 30 日拂晓，由沁县南下的太行军区部队向襄垣城发起攻击，守敌为阎锡山暂编第三十八师第一团及伪县长、警察等。首日因未充分侦察敌火力、登城梯子少，部队密集强攻，伤亡较大，至晚未能登城。指挥员改以工兵用炸药包爆破城门，突入城内展开巷战。9 月 1 日中午，我军攻克襄垣，敌团长率残部向屯留方向突围，伪县长及警察被歼。战后刘伯承、邓小平、张际春、李达到襄垣召开军事会议，总结攻坚教训，部署上党战役。此战为上党战役揭开序幕。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第二章「针锋相对战上党」"
+      },
+      {
+        "title": "《中国人民解放军第二野战军战史》",
+        "author": "《中国人民解放军第二野战军战史》编委会",
+        "year": 1990,
+        "publisher": "解放军出版社",
+        "note": "上党战役前奏攻克襄垣与部队状况"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "襄垣战斗与上党战役部署"
+      },
+      {
+        "title": "《上党战役敌情资料》",
+        "author": "军事学院战术研究室",
+        "note": "襄垣战斗敌情与经过（本书注[6]）"
       }
     ],
     "importance": 2,

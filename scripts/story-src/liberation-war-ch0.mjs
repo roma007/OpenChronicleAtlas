@@ -39,7 +39,7 @@ export const ch0 = {
       id: 'c0s3',
       lines: [
         { t: '一九四五年九月十日，晋冀鲁豫军区部队在长治周边发起上党战役，围攻侵入上党地区的阎锡山部。', event: 'shangdang-campaign-1945-09-10' },
-        { t: '战役先取屯留、潞城、长子等外围城镇，随后在老爷山、磨盘垴地区围歼援军，至十月十二日共歼敌三万五千余人。', event: 'shangdang-campaign-1945-09-10' },
+        { t: '战役先取屯留、潞城、长子等外围城镇，随后在老爷山、磨盘垴地区围歼援军，至十月十二日共歼敌三万五千余人。', event: 'shangdang-campaign-1945-09-10', bind: ['shangdang-outer-cities-battle-1945-09-10', 'shangdang-laoyeling-reinforcement-battle-1945-10-02'] },
         { t: '上党战役巩固了晋冀鲁豫解放区，也增强了中共在重庆谈判中的地位。', event: 'shangdang-campaign-1945-09-10', bind: ['chongqing-talks-1945-08-28'] },
         { t: '九月十四日，曾克林与苏军代表飞抵延安通报东北实情，中共中央加快调兵进入东北。', event: 'zengkelin-yanan-report-1945-09-14' },
         { t: '九月十八日，彭真、陈云等中共东北局负责人到达沈阳，中共中央加快调兵进入东北。', event: 'ccp-northeast-bureau-shenyang-1945-09-18' },

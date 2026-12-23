@@ -4042,6 +4042,132 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.52,
+            36.09
+          ],
+          [
+            111.85,
+            35.97
+          ],
+          [
+            111.72,
+            35.73
+          ],
+          [
+            113.12,
+            36.2
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-08-15",
+        "endDate": "1945-08-25",
+        "order": 100,
+        "segmentType": "advance",
+        "name": {
+          "zh": "史泽波部进占上党（临汾—浮山—翼城—长治）",
+          "en": "Shi Zebo's forces enter Shangdang (Linfen–Fushan–Yicheng–Changzhi)"
+        },
+        "description": {
+          "zh": "1945 年 8 月中旬起，阎锡山部第十九军军长史泽波率四个师及地方团队由临汾、浮山、翼城向晋东南推进，8 月下旬占领长治等六城。路线为示意简化。",
+          "en": "From mid-August 1945, Shi Zebo's Nineteenth Army and local troops advanced from Linfen, Fushan and Yicheng into southeastern Shanxi and occupied six cities including Changzhi. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7,
+            36.76
+          ],
+          [
+            112.76,
+            36.61
+          ],
+          [
+            112.78,
+            36.53
+          ],
+          [
+            112.775,
+            36.457
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-09-28",
+        "endDate": "1945-10-06",
+        "order": 101,
+        "segmentType": "advance",
+        "name": {
+          "zh": "彭毓斌部增援长治（沁县—老爷岭—磨盘垴）",
+          "en": "Peng Yubin's relief column advances to Changzhi (Qinxian–Laoyeling–Mopannao)"
+        },
+        "description": {
+          "zh": "1945 年 9 月下旬，阎锡山以第二集团军副总司令彭毓斌率第二十三军、第八十三军及炮兵一部、收编伪军共两万余人，由祁县沿白晋线南下增援长治，9 月 27 日到达沁县，28 日先头进至沁县东南新店。10 月初在屯留西北老爷岭、磨盘垴地区被晋冀鲁豫军区主力围歼。路线为示意简化。",
+          "en": "In late September 1945, Yan Xishan sent Peng Yubin with over 20,000 troops south from Qinxian to relieve Changzhi; they were destroyed at Laoyeling and Mopannao in early October. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.12,
+            36.2
+          ],
+          [
+            112.65,
+            36.02
+          ],
+          [
+            112.35,
+            35.86
+          ],
+          [
+            112.19,
+            35.69
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-10-08",
+        "endDate": "1945-10-12",
+        "order": 102,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "史泽波部突围西逃（长治—沁水）",
+          "en": "Shi Zebo breaks out west (Changzhi–Qinshui)"
+        },
+        "description": {
+          "zh": "1945 年 10 月 8 日，困守长治的史泽波部待援无望，弃城西逃，企图经沁河逃回浮山、临汾，12 日在沁水将军岭、桃川地区被太岳纵队追歼。路线为示意简化。",
+          "en": "On October 8, 1945, Shi Zebo's forces abandoned Changzhi and fled west toward Fushan and Linfen, only to be caught and destroyed by the Taiyue Column at Jiangjunling and Taochuan in Qinshui on October 12. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
