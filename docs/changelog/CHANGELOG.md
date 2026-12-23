@@ -13,6 +13,23 @@
 - `pnpm typecheck`、`pnpm lint`、`pnpm test` 通过。
 - `pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过（构建脚本如涉及 dataVersion 产物按契约还原，不纳入本次提交）。
 
+## 2026-12-23 · 按书分节补全 P36：中共建国的实际准备（688 事件 / 210 路线 / 新增第三十六章 c35）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第七章第二节「中共建国的实际准备」，并参照《毛泽东选集》第四卷、《中国共产党历史》第一卷、应急管理部、人民网·中国共产党新闻网《中国共产党大事记·1949年》、中共中央党史和文献研究院《解放全国的胜利进军》、上海党史等，**新增 13 条事件（675→688）**，**修订扩充 2 条既有事件**（不改 id、日期）；全部 `routeEvent:false`，路线维持 **210** 段：
+  - 新增：`ccp-cadres-53000-plan-1948-10-28`（西柏坡，政治）、`ccp-army-as-work-team-1949-02-08`（西柏坡，政治）、`ccp-cadres-38000-directive-1949-06-11`（北平，政治）、`ccp-shenyang-takeover-experience-1948-12-15`（西柏坡，政治）、`ccp-pingjin-takeover-policy-1949-01`（北平天津，政策，月精度）、`liu-shaoqi-tianjin-investigation-1949-04-10`（天津，政策，4/10—5/31）、`ccp-old-personnel-policy-1949-09-03`（北平，政策，9/3—24）、`mikoyan-xibaipo-visit-1949-01-31`（西柏坡，外交，1/31—2/7）、`liu-shaoqi-moscow-mission-1949-06-21`（莫斯科，外交，6/21—8/21）、`soviet-union-recognizes-prc-1949-10-02`（莫斯科，外交，10/2—10/3）、`stuart-chen-mingshu-contact-1949-03`（南京，外交，月精度）、`huang-hua-meets-stuart-1949-05-13`（南京，外交，4/25—5/13）、`stuart-departs-china-1949-08-02`（南京，外交，8/2—8/18）。
+  - 修订既有 2 条：`ccp-shanghai-takeover-preparation-1949-04`、`shanghai-military-control-committee-1949-05-27`。
+  - 类别：政治 197→201、政策 86→89、外交 45→51；军事 164、战役 129、会议 39、群众运动 15 不变。
+  - 语音：新建独立第三十六章 `scripts/story-src/liberation-war-ch35.mjs`（`c35`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c35s1`（5 句，136.1s）、`c35s2`（5 句，163.8s）、`c35s3`（5 句，128.5s），重录并重建 timing/cues；新建配乐 `lw-35.m4a`（430.4s，E 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 未新增（维持 163 条），`check:kmt --strict` 检查 262 句 + 167 例外，缺口 0。故事 **36 章 / 120 段 / 1102 句 / 92090 字 / 20624.6 秒**（约 343.7 分钟）。
+  - 口径：53000/38000 干部指标；2/8《把军队变为工作队》；12/15 沈阳经验“各按系统、原封不动”；1 月平津保护民族工商业；4/10—5/31 刘少奇天津调查；上海 5000 余干部、完整接管 20 万人；9/3—24 旧人员“三个人的饭五个人匀着吃”；1/31—2/7 米高扬西柏坡；6/21—8/21 刘少奇高岗访苏 3 亿美元；10/2 苏联承认；3 月司徒雷登托陈铭枢传话；4/25—5/13 黄华会谈；8/2 司徒离华、8/18《别了，司徒雷登》；详见研究笔记。
+  - 兼容性：仅新增事件、来源、修订既有事件描述与语音章节配乐；既有 675 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P36-中共建国的实际准备.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P36-中共建国的实际准备.md`；更新总计划（勾选 P36 并补执行状态 P36 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3583 事件 / 1930 路线段；14 故事 / 815 段；liberation-war 688 事件 / 210 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：120 段 / 1102 句 / 20624.6s，J1 无命中 0、J2/J3/J4 全 0（另 4 处旧句地名提示）；`check:kmt --strict` 262 句 + 167 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-666cb2c25109`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P35：中共建国的理论准备（675 事件 / 210 路线 / 新增第三十五章 c34）
 
 ### Added / Fixed
