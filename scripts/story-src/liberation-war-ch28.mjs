@@ -1,10 +1,10 @@
-// 解放战争 · 第二十八章 平津战役与三大战役收官（1948—1949）
+// 解放战争 · 第二十九章 平津战役与三大战役收官（1948—1949）
 
 export const ch28 = {
   id: 'c28',
   title: {
-    zh: '第二十八章 平津战役：古都和平接管与三大战役收官（1948—1949）',
-    en: 'Chapter 28: The Pingjin Campaign: Peaceful Takeover of the Ancient Capital and the End of the Three Campaigns (1948–1949)',
+    zh: '第二十九章 平津战役：古都和平接管与三大战役收官（1948—1949）',
+    en: 'Chapter 29: The Pingjin Campaign: Peaceful Takeover of the Ancient Capital and the End of the Three Campaigns (1948–1949)',
   },
   music: 'audio/music/lw-28.m4a',
   segments: [

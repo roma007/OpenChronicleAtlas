@@ -13,6 +13,18 @@
 - `pnpm typecheck`、`pnpm lint`、`pnpm test` 通过。
 - `pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过（构建脚本如涉及 dataVersion 产物按契约还原，不纳入本次提交）。
 
+## 2026-12-23 · 解放战争按书分节补全收尾验收（修正 c28 章节序号 / 全书 P1—P37 完成）
+
+### Fixed
+- 修正 `scripts/story-src/liberation-war-ch28.mjs`（`c28` 平津战役）章节序号重号：中文「第二十八章」→「第二十九章」、英文 `Chapter 28` → `Chapter 29`，并重建 `data/atlases/liberation-war/stories/liberation-war.json`；仅标题元数据变更，旁白、音频、配乐、事件与路线不变，无需重录，5 段试听保持不变。
+- 复核 37 章标题序号、123 段音频与 timing、37 首配乐时长覆盖、事件日期范围与资产完整性，均通过。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-收尾验收.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-收尾验收.md`；总计划追加「六、收尾验收」。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3593 事件 / 1930 路线段；14 故事 / 818 段；liberation-war 698 事件 / 210 路线段）。
+- `check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，保留 4 处早期旧句地名提示）、`check:kmt --strict`（266 句 + 169 例外，缺口 0）、`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index` 更新为 `dataVersion 2026-12-23-dad8e6d10550`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、Web 与桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P37：中华人民共和国的成立（698 事件 / 210 路线 / 新增第三十七章 c36；P1—P37 全部完成）
 
 ### Added / Fixed
