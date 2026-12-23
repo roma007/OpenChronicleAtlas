@@ -1,3 +1,20 @@
+## 2026-12-23 · 按书分节补全 P28：淮海战役（529 事件 / 202 路线 / 新增第二十八章 c27）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第五章第四节「淮海战役」，并参照《中国人民解放军战史》第三卷、《华东解放战争史》、《中原解放战争史》、《中国共产党历史》第一卷、中共中央党史和文献研究院《淮海战役》《淮海战役中毛泽东的全局指导》《见证淮海战役的胜利》、求是网《关于淮海战役的作战方针》、国防部《淮海战役：加速解放战争进程的决战》《淮海战役：以60万战胜80万的战争奇迹》、中国江苏网、人民网、中国共产党新闻网、中国军网、新华网、徐州市档案馆、江苏党史网、淮北党史和地方志网、宿州新闻、拂晓新闻网等，**新增 20 条事件（509→529）**，路线由 197 增至 **202** 段（新增 5 段：华东野战军 1 段、中原野战军 1 段、国民党军 3 段），并**修订扩充 4 条既有事件、补 1 条既有事件书章来源**（不改 id、日期）：
+  - 新增：`kmt-xuhuai-crisis-conference-1948-09-25`（南京，会议）、`kmt-xuzhou-concentration-1948-10-24`（徐州，军事）、`kmt-defend-xuzhou-debate-1948-11-05`（徐州，军事）、`ccp-huaihai-initial-plan-1948-09-24`（徐州，军事，9/24—28）、`ccp-huaihai-oct11-plan-1948-10-11`（西柏坡，军事，10/11—22）、`ccp-huaihai-expanded-objective-1948-11-08`（西柏坡，军事，11/8—16）、`ccp-huaihai-general-front-committee-1948-11-16`（西柏坡，军事，10/31—11/16）、`ccp-huaihai-operational-orders-1948-11-04`（徐州，军事，10/23—11/7）、`jiawang-uprising-1948-11-08`（贾汪，军事，routeEvent:true）、`huang-baitao-encircled-1948-11-11`（碾庄，战役，11/7—11，routeEvent:true）、`xuzhou-east-relief-1948-11-12`（徐州，战役，11/12—22，routeEvent:true）、`suixian-capture-1948-11-15`（宿县，战役，11/15—16，routeEvent:true）、`huang-wei-advance-1948-11-08`（蒙城，军事，11/8—18，routeEvent:true）、`ccp-huaihai-second-phase-decision-1948-11-19`（永城，军事，11/18—24）、`huang-wei-encircled-1948-11-25`（双堆集，军事，11/25—28，routeEvent:true）、`liao-yunzhou-uprising-1948-11-27`（双堆集，军事，routeEvent:true）、`kmt-xubeng-relief-1948-11-26`（宿县，军事，11/26—12/16，routeEvent:true）、`kmt-abandon-xuzhou-1948-11-28`（徐州，军事，11/28—12/4）、`ccp-pursue-du-1948-12-01`（陈官庄，军事，12/1—6，routeEvent:true）、`ccp-huaihai-pause-surrender-broadcast-1948-12-11`（西柏坡，政治，12/11—17）。
+  - 修订既有 4 条并补 1 条来源注：`huaihai-campaign-1948-11-06`、`nianzhuang-battle-1948-11-22`、`shuangduiji-battle-1948-12-15`、`chenguantun-battle-1949-01-10`、`huaihai-campaign-mass-support-1948-11`。
+  - 类别：会议 32→33、军事 100→115、战役 104→107、政治 137→138；政策 80、外交 41、群众运动 15 不变。
+  - 语音：新建独立第二十八章 `scripts/story-src/liberation-war-ch27.mjs`（`c27`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c27s1`（13 句，348.8s）、`c27s2`（12 句，372.2s）、`c27s3`（7 句，246.5s），重录并重建 timing/cues；新建配乐 `lw-27.m4a`（969.5s，C 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 维持 121 条，`check:kmt --strict` 检查 172 句 + 121 例外，缺口 0。故事 **28 章 / 94 段 / 890 句 / 65465 字 / 14734.0 秒**（约 245.6 分钟）。
+  - 口径：9/24 粟裕建议、9/25/9/28 军委复电、10/11 三阶段、10/22 徐蚌作战、11/8—9 扩大为徐淮决战、11/16 总前委；国民党 9/25 会议、10/24 白崇禧拒任、11/5 徐州会议、11/28 放弃徐州；贾汪起义 2.3 万余人；黄百韬 11/11 被围、12 天、华野伤亡 2.7 万余；徐东前进 20 余 vs 10 余公里；宿县 11/15—16、守军 1.2 万；黄维 12 万、11/27 廖运周起义、12/15 全歼；陈官庄 1949/1/10 全歼 26 万余人；战役 55 万余人 vs 13.7 万、支前 543 万民工等；详见研究笔记。
+  - 兼容性：仅新增事件、路线与来源、扩充既有事件描述与语音章节配乐；既有 509 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P28-淮海战役.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P28-淮海战役.md`；更新总计划（勾选 P28 并补执行状态 P28 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3424 事件 / 1922 路线段；14 故事 / 789 段；liberation-war 529 事件 / 202 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：94 段 / 890 句 / 14734.0s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 172 句 + 121 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-dd89ad600022`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P27：辽沈战役（509 事件 / 197 路线 / 新增第二十七章 c26）
 
 ### Added / Fixed

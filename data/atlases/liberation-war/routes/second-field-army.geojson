@@ -818,6 +818,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.98,
+            33.63
+          ],
+          [
+            116.96,
+            33.66
+          ],
+          [
+            116.98,
+            33.63
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-11-15",
+        "endDate": "1948-11-16",
+        "order": 20,
+        "segmentType": "advance",
+        "name": {
+          "zh": "宿县战斗",
+          "en": "Battle of Suixian"
+        },
+        "description": {
+          "zh": "1948年11月15日至16日中原野战军攻克宿县。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

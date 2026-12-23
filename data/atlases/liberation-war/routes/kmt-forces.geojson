@@ -3764,6 +3764,128 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.98,
+            33.63
+          ],
+          [
+            117.0,
+            33.66
+          ],
+          [
+            116.98,
+            33.63
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-11-15",
+        "endDate": "1948-11-16",
+        "order": 93,
+        "segmentType": "defense",
+        "name": {
+          "zh": "宿县防御（第25军148师等）",
+          "en": "Suixian defense (25th Army 148th Division etc.)"
+        },
+        "description": {
+          "zh": "1948年11月15日至16日国民党军第25军148师及交警等部守备宿县。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.56,
+            33.26
+          ],
+          [
+            115.81,
+            32.89
+          ],
+          [
+            114.02,
+            33.01
+          ],
+          [
+            116.56,
+            33.26
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-11-08",
+        "endDate": "1948-11-18",
+        "order": 94,
+        "segmentType": "advance",
+        "name": {
+          "zh": "黄维第十二兵团东进（驻马店—阜阳—蒙城）",
+          "en": "Huang Wei’s 12th Army Group advances east (Zhumadian–Fuyang–Mengcheng)"
+        },
+        "description": {
+          "zh": "1948年11月8日至18日国民党军第12兵团自驻马店、阜阳进至蒙城。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.98,
+            33.63
+          ],
+          [
+            117.18,
+            34.26
+          ],
+          [
+            117.32,
+            33.32
+          ],
+          [
+            116.98,
+            33.63
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-11-26",
+        "endDate": "1948-12-16",
+        "order": 95,
+        "segmentType": "advance",
+        "name": {
+          "zh": "徐蚌南北对进援黄维（徐州—宿县—固镇）",
+          "en": "North–south relief for Huang Wei along the Xuzhou–Bengbu line"
+        },
+        "description": {
+          "zh": "1948年11月26日至12月16日国民党军邱清泉、孙元良兵团南援与李延年、刘汝明兵团北援均受阻。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
