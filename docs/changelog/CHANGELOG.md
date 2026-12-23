@@ -1,3 +1,20 @@
+## 2026-12-23 · 按书分节补全 P32：渡江战役与淞沪战役（612 事件 / 210 路线 / 新增第三十二章 c31）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第六章第三节「渡江战役与淞沪战役」，并参照《中国人民解放军战史》第三卷、《中国共产党历史》第一卷、应急管理部《1949：天翻地覆慨而慷》、人民网·中国共产党新闻网《中国共产党大事记·1949年》、中国军网、中央电视台《渡江战役纵览》、人民日报、无锡市档案史志馆《江阴要塞起义》、南京市档案馆《南京江面上的壮举》、国防部/中国军网《上海战役：军事政治双重胜利》、中国军网月浦与高桥文、湖北党史网、武汉市档案馆、人民网张轸文等，**新增 20 条事件（592→612）**，**修订扩充 8 条既有事件**（不改 id、日期）；路线维持 **210** 段：
+  - 新增：`ccp-advance-nationwide-plan-1948-12-12`（西柏坡，军事）、`kmt-remnant-forces-training-1949-01`（南京，军事，1—3 月）、`ccp-reorganize-field-armies-1949-01-15`（西柏坡，军事）、`kmt-yangtze-defense-deployment-1949-01`（南京，军事，1—4 月）、`ccp-dujiang-timing-decision-1949-02-11`（西柏坡，军事，2/11—4/18）、`pla-crossing-preparation-1949-03`（芜湖，军事，3—4 月）、`kmt-tang-enbo-jinghuhang-defense-1949-03-18`（溪口，军事，3/18—4/20）、`ccp-dujiang-strategy-outline-1949-03-31`（肥东瑶岗，军事）、`jiangyin-fortress-uprising-1949-04-22`（江阴，战役）、`kmt-second-fleet-uprising-1949-04-23`（南京笆斗山，军事）、`ccp-dujiang-pursuit-1949-04-22`（芜湖，战役，4/22—5/31）、`ccp-four-field-south-advance-1949-05-01`（武汉，军事，5/1—17）、`zhang-zhen-uprising-1949-05-15`（武昌金口，战役）、`shanghai-defensive-deployment-1949-04-01`（上海，军事，4/1—5/12）、`ccp-shanghai-campaign-plan-1949-05-10`（苏州，军事，5/10—23）、`shanghai-yuepu-gaoqiao-battle-1949-05-13`（上海月浦高桥，战役，5/13—24，routeEvent:true）、`ccp-shanghai-general-attack-1949-05-23`（上海，战役，5/23—27，routeEvent:true）、`liu-changyi-surrender-1949-05-26`（苏州河北，军事）、`ccp-shanghai-takeover-preparation-1949-04`（上海，政治，4/1—5/27）、`shanghai-military-control-committee-1949-05-27`（上海，政治，5/27—28）。
+  - 修订既有 8 条：`dujiang-campaign-1949-04-20`、`anqing-crossing-1949-04-21`、`er-ye-cross-yangtze-1949-04-21`、`hangzhou-liberation-1949-05-03`、`wuhan-liberation-1949-05-17`、`nanchang-liberation-1949-05-22`、`shanghai-campaign-1949-05-12`、`shanghai-liberation-1949-05-27`。
+  - 类别：政治 175→177、军事 129→142、战役 109→114；政策 83、外交 43、会议 38、群众运动 15 不变。
+  - 语音：新建独立第三十二章 `scripts/story-src/liberation-war-ch31.mjs`（`c31`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c31s1`（8 句，249.0s）、`c31s2`（11 句，275.7s）、`c31s3`（9 句，252.5s），重录并重建 timing/cues；新建配乐 `lw-31.m4a`（779.2s，D 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 4 条（123→127 条），`check:kmt --strict` 检查 239 句 + 132 例外，缺口 0。故事 **32 章 / 106 段 / 1002 句 / 78695 字 / 17681.0 秒**（约 294.7 分钟）。
+  - 口径：国民党残余 204 万/野战 115 万/三大集团 38、24、20 万；解放军 1/15 整编一野 16、二野 28、三野 58、四野 90、华北 24 万；长江 155 师 70 万、汤 75 师 45 万/白 40 师 25 万；3/31 纲要三集团、224 万民工/9400 民船；江阴 4/22 7000 余人、林遵 4/23（25/30 艘异说）；南京 4/23 晚入城/24 日全城；追击半月歼 44 万；张轸 5/15 2.5 万、武汉 5/17、南昌 5/22；上海 9 军 25 师 22 万（另 8 军 20 余万）、5/13 月浦伤亡 8000 余（另近 2000 牺牲）、5/26 刘昌义 4 万余、5/27 全城、6/2 崇明；详见研究笔记。
+  - 兼容性：仅新增事件、来源、修订既有事件描述与语音章节配乐；既有 592 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P32-渡江战役与淞沪战役.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P32-渡江战役与淞沪战役.md`；更新总计划（勾选 P32 并补执行状态 P32 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3507 事件 / 1930 路线段；14 故事 / 801 段；liberation-war 612 事件 / 210 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：106 段 / 1002 句 / 17681.0s，J1 无命中 0、J2/J3/J4 全 0（另 4 处旧句地名提示）；`check:kmt --strict` 239 句 + 132 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-491533b0ebb4`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P31：北平和谈（592 事件 / 210 路线 / 新增第三十一章 c30）
 
 ### Added / Fixed
