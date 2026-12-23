@@ -1046,6 +1046,120 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.31,
+            34.8
+          ],
+          [
+            114.33,
+            34.82
+          ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1948-06-17",
+        "endDate": "1948-06-22",
+        "order": 26,
+        "segmentType": "advance",
+        "name": {
+          "zh": "开封战役（豫东战役第一阶段）",
+          "en": "Kaifeng campaign (first phase of Eastern Henan campaign)"
+        },
+        "description": {
+          "zh": "1948年6月17日至22日华东野战军第3、8纵队攻克开封。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.31,
+            34.8
+          ],
+          [
+            114.48,
+            34.48
+          ],
+          [
+            115.07,
+            34.45
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1948-06-26",
+        "endDate": "1948-07-02",
+        "order": 27,
+        "segmentType": "advance",
+        "name": {
+          "zh": "撤离开封—通许—睢县（围歼区寿年兵团）",
+          "en": "Withdrawal from Kaifeng via Tongxu to Suixian (encircling Qu Shounian)"
+        },
+        "description": {
+          "zh": "1948年6月26日华东野战军撤离开封经通许转移，至睢县地区围歼区寿年兵团。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.02,
+            34.5
+          ],
+          [
+            115.04,
+            34.52
+          ],
+          [
+            115.02,
+            34.5
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1948-07-02",
+        "endDate": "1948-07-06",
+        "order": 28,
+        "segmentType": "advance",
+        "name": {
+          "zh": "帝丘店战斗（围攻黄百韬兵团）",
+          "en": "Battle of Diqiudian (attack on Huang Baitao’s army group)"
+        },
+        "description": {
+          "zh": "1948年7月2日至6日华东野战军在帝丘店地区围攻黄百韬兵团并撤出战斗。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

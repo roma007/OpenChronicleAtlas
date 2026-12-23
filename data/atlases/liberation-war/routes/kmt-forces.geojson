@@ -3532,6 +3532,120 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.31,
+            34.8
+          ],
+          [
+            114.33,
+            34.82
+          ],
+          [
+            114.31,
+            34.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-06-17",
+        "endDate": "1948-06-22",
+        "order": 87,
+        "segmentType": "defense",
+        "name": {
+          "zh": "开封防御（整编第六十六师）",
+          "en": "Kaifeng defense (Reorganized 66th Division)"
+        },
+        "description": {
+          "zh": "1948年6月17日至22日国民党军整编第66师等部守备开封。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.07,
+            34.45
+          ],
+          [
+            115.0,
+            34.5
+          ],
+          [
+            115.07,
+            34.45
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-06-26",
+        "endDate": "1948-07-02",
+        "order": 88,
+        "segmentType": "defense",
+        "name": {
+          "zh": "区寿年兵团睢杞防御（龙王店—铁佛寺）",
+          "en": "Qu Shounian army group defense at Longwangdian–Tiefosi"
+        },
+        "description": {
+          "zh": "1948年6月26日至7月2日国民党军区寿年兵团在睢县龙王店、铁佛寺地区被围。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.02,
+            34.5
+          ],
+          [
+            115.04,
+            34.52
+          ],
+          [
+            115.02,
+            34.5
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-07-02",
+        "endDate": "1948-07-06",
+        "order": 89,
+        "segmentType": "defense",
+        "name": {
+          "zh": "黄百韬兵团帝丘店增援",
+          "en": "Huang Baitao army group relief at Diqiudian"
+        },
+        "description": {
+          "zh": "1948年7月2日至6日国民党军黄百韬兵团在帝丘店地区增援区寿年兵团。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

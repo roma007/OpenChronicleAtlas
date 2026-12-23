@@ -1,3 +1,20 @@
+## 2026-12-23 · 按书分节补全 P26：豫东战役与济南战役（495 事件 / 192 路线 / 新增第二十六章 c25）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第五章第二节「豫东战役与济南战役」，并参照《中国人民解放军战史》第三卷、《华东解放战争史》、《中国共产党历史》第一卷、人民网黄瑶《豫东战役：粟裕斗胆直陈战中原》、中国军网薛闫兴《豫东战役：粉碎蒋军“肃清中原”的呓语》、山东省发改委《经典战例之豫东战役》、中央党史和文献研究院杜桂剑、山东地情档案《六、济南战役》及《三、争取国民党军高级将领起义》、中国军网《济南战役》《鏖战泉城》、孙彤《济南战役始末》、曲阜法院、唐亮回忆、求是网、文史精华、《人民日报》1948-10-11 等，**新增 8 条事件（487→495）**，路线由 186 增至 **192** 段（新增 6 段：中共方面 3 段、国民党军 3 段），并**修订扩充 14 条既有事件**（不改 id、日期）：
+  - 新增：`ccp-kmt-force-comparison-1948-mid`（西柏坡，军事，月精度）、`yudong-plan-first-kaifeng-1948-06-16`（开封，军事）、`kaifeng-campaign-1948-06-17`（开封，战役，6/17—22）、`suixian-qixian-encirclement-1948-06-26`（睢县，战役，6/26—7/2）、`diqiudian-battle-1948-07-02`（睢县帝丘店，战役，7/2—6）、`mao-yudong-telegram-1948-07-13`（西柏坡，军事）、`jinan-strategy-decision-1948-08-10`（曲阜，军事，8/10—9/2）、`kmt-jinan-defense-deployment-1948-09-14`（济南，军事）。
+  - 修订既有 14 条：`yudong-campaign`、`suixian-qixian`、`kmt-jinan-battle-plan`、`qufu-conference`、`jinan-approach`、`kmt-chiang-wang-meeting`、`jinan-campaign`、`jinan-outer-battle`、`kmt-jinan-relief`、`wuhua-wen-uprising`、`jinan-shangbu-battle`、`jinan-outer-city-battle`、`jinan-inner-city-battle`、`wang-yaowu-captured`。
+  - 类别：军事 86→91、战役 100→103；政治 135、政策 80、外交 41、会议 31、群众运动 14 不变。
+  - 语音：新建独立第二十六章 `scripts/story-src/liberation-war-ch25.mjs`（`c25`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c25s1`（12 句，299.4s）、`c25s2`（12 句，300.6s）、`c25s3`（8 句，192.8s），重录并重建 timing/cues；新建配乐 `lw-25.m4a`（794.8s，G 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 7 条说明（101→108 条），`check:kmt --strict` 检查 147 句 + 113 例外，缺口 0。故事 **26 章 / 88 段 / 827 句 / 57814 字 / 13008.1 秒**（约 216.8 分钟）。
+  - 口径：1948 年年中兵力从本书 430/365 万、120/280 万、3.6:1→1.3:1；开封守军从本书/人民网作 3 万余、加阻援约 4 万，并列 3.8 万说；豫东损失从本书 8.6 万 vs 3.3 万，并列歼敌 9 万余说；睢杞/帝丘店新增事件与既有 `suixian-qixian` 7/6 日期并存；济南决策 8/20 与 8/25—29 会议说并列；济南守军 10 万余/10.4 万、伤亡 2.7 万/2.6 万并列；王耀武 9/14 飞南京与 9/15 召见并列；详见研究笔记。
+  - 兼容性：仅新增事件、路线与来源、扩充既有事件描述与语音章节配乐；既有 487 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P26-豫东战役与济南战役.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P26-豫东战役与济南战役.md`；更新总计划（勾选 P26 并补执行状态 P26 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3390 事件 / 1912 路线段；14 故事 / 783 段；liberation-war 495 事件 / 192 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：88 段 / 827 句 / 13008.1s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 147 句 + 113 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-b3ac8f0e3417`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-22 · 按书分节补全 P25：决战前的国共两军争夺（487 事件 / 186 路线 / 新增第二十五章 c24）
 
 ### Added / Fixed
