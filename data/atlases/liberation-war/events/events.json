@@ -127,7 +127,7 @@
       "en": "Chiang ordered the Eighteenth Group Army to stand fast while the CCP's Yan'an headquarters ordered its forces to accept Japanese surrender."
     },
     "description": {
-      "zh": "1945 年 8 月 10 日晚，蒋介石电令各战区迅即展开接收部署，并警告日军不得向非指定部队缴械。11 日，蒋介石致电第十八集团军总司令朱德，命令该集团军所属部队「就原地驻防待命」；同一天，中共以延安总部名义命令部队对任何敌伪所占城镇交通要道「全权派兵接受」，实行军事管制。国民党力图垄断受降接收权，中共则力图通过受降扩大解放区，国共受降之争迅速激化。"
+      "zh": "1945 年 8 月 10 日晚，蒋介石电令各战区迅即展开接收部署，并警告日军不得向非指定部队缴械。11 日，蒋介石连发三道命令：令国民党军各部「加紧作战努力」推进，令沦陷区伪军「维持治安」、非经许可不得擅自迁移驻地，并致电第十八集团军总司令朱德，命令该集团军所属部队「就原地驻防待命」。同日，毛泽东为中共中央起草《关于日本投降后我党任务的决定》，指出目前阶段应集中主要力量迫使敌伪向中共投降、猛烈扩大解放区、夺取武器与资源；10 日至 11 日，周恩来起草延安总部第一至第六号命令，以朱德总司令名义命令解放区部队向敌伪占领区受降，对拒不投降者发起进攻。国民党力图垄断受降接收权，中共则力图通过受降扩大解放区，国共受降之争迅速激化。"
     },
     "sources": [
       {
@@ -154,9 +154,200 @@
         "year": 2009,
         "publisher": "江苏人民出版社",
         "note": "第一章第二节「边打边谈」"
+      },
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第一章「飞返太行」"
       }
     ],
     "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "ccp-seize-communication-lines-1945-08-12",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "毛泽东命令各根据地力争占领交通线及沿线城市",
+      "en": "Mao orders base areas to seize transport lines and cities"
+    },
+    "date": "1945-08-12",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "中共中央命令各中央局和分区力争占领交通线及沿线城市，阻止国民党军北上。",
+      "en": "The CCP Central Committee ordered base areas to seize transport lines and cities to block the Nationalist advance north."
+    },
+    "description": {
+      "zh": "1945 年 8 月 12 日，中共中央和毛泽东命令各中央局、分区力争占领华北、华中若干交通线及沿线城市。其中涉及晋冀鲁豫地区的有道清路（河南滑县道口镇至博爱清化镇）、白晋路（山西祁县白圭至晋城）、平汉路郑州以北段等；要求太行、太岳主力环绕夺取太原，冀鲁豫主力相机夺取开封、新乡、归德及沿线城市，冀南主力相机夺取安阳至元氏段平汉线，以控制南北交通、阻挡国民党军北上。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第一章「飞返太行」"
+      },
+      {
+        "title": "《毛泽东军事文集》第三卷",
+        "author": "中共中央文献研究室、中国人民解放军军事科学院",
+        "year": 1993,
+        "publisher": "军事科学出版社、中央文献出版社",
+        "note": "日本投降后夺取交通线与扩大解放区的部署"
+      },
+      {
+        "title": "《邓小平年谱（1904—1974）》上册",
+        "author": "中共中央文献研究室",
+        "year": 2009,
+        "publisher": "中央文献出版社",
+        "note": "晋冀鲁豫各区主力出击部署"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后扩大解放区与受降部署"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "ccp-base-areas-general-offensive-1945-08-12",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "各抗日根据地军民全线出击，猛烈扩大解放区",
+      "en": "Base-area forces launch a general offensive to expand liberated areas"
+    },
+    "date": "1945-08-12",
+    "endDate": "1945-08-25",
+    "location": {
+      "lng": 113.12,
+      "lat": 37.0,
+      "place": {
+        "zh": "华北各抗日根据地",
+        "en": "North China base areas"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "山东、晋察冀、华中、晋冀鲁豫等根据地军民向拒不投降的日伪军展开进攻，猛烈扩大解放区。",
+      "en": "Forces and civilians in Shandong, Jin-Cha-Ji, Central China and Jin-Ji-Lu-Yu attacked Japanese and puppet forces and expanded base areas."
+    },
+    "description": {
+      "zh": "1945 年 8 月 12 日至 25 日，在中共中央和延安总部命令下，山东、晋察冀、华中、晋冀鲁豫等抗日根据地军民全线出击，攻占日伪军据点、收复一批县城并猛烈扩大解放区。晋冀鲁豫方面，太岳军区主力在山西平遥、介休地区作战，冀鲁豫军区主力在河南开封、新乡地区作战，太行军区主力在山西、河北交界的武乡、涉县地区作战，冀南军区主力在赞皇地区作战；各根据地后方同时动员民兵参军，迅速扩大主力部队，为应对全面内战作了准备。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第一章「飞返太行」"
+      },
+      {
+        "title": "《毛泽东军事文集》第三卷",
+        "author": "中共中央文献研究室、中国人民解放军军事科学院",
+        "year": 1993,
+        "publisher": "军事科学出版社、中央文献出版社",
+        "note": "日本投降后各根据地全线出击"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后扩大解放区部署"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "各地向日伪军出击与扩大解放区"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
+    "id": "zhu-de-reject-chiang-order-1945-08-13",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "朱德复电拒绝蒋介石命令，毛泽东提出「针锋相对，寸土必争」",
+      "en": "Zhu De rejects Chiang's order; Mao sets the line of tit-for-tat struggle"
+    },
+    "date": "1945-08-13",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "朱德复电严词拒绝蒋介石令八路军原地驻命的命令，毛泽东在延安干部会上提出「针锋相对，寸土必争」。",
+      "en": "Zhu De refused Chiang's order for the Eighth Route Army to stand fast, while Mao called for tit-for-tat defence of every inch of ground."
+    },
+    "description": {
+      "zh": "1945 年 8 月 13 日，朱德总司令以延安总部名义复电蒋介石，严词拒绝其 11 日令第十八集团军「原地驻防待命」的命令，指出该命令「不公道，而且违背中华民族的民族利益，仅仅有利于日本侵略者及背叛祖国的汉奸们」。同日，毛泽东在延安干部会议上发表《抗日战争胜利后的时局和我们的方针》演讲，提出「针锋相对，寸土必争」的方针，强调对蒋介石发动内战的阴谋保持警惕、以革命的两手对付反革命的两手。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第一章「飞返太行」"
+      },
+      {
+        "title": "《毛泽东选集》第四卷",
+        "author": "毛泽东",
+        "year": 1991,
+        "note": "《抗日战争胜利后的时局和我们的方针》"
+      },
+      {
+        "title": "《朱德选集》",
+        "author": "朱德",
+        "year": 1983,
+        "note": "关于受降与拒绝蒋介石命令的电文"
+      },
+      {
+        "title": "《毛泽东年谱（1893—1949）》下卷（修订本）",
+        "author": "中共中央文献研究室",
+        "year": 2013,
+        "publisher": "中央文献出版社",
+        "note": "1945 年 8 月 13 日条"
+      }
+    ],
+    "importance": 3,
     "extensions": {
       "datePrecision": "day",
       "routeEvent": false
@@ -389,6 +580,67 @@
     }
   },
   {
+    "id": "ccp-jinjiluyu-central-bureau-1945-08-20",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "中共中央成立晋冀鲁豫中央局与军区",
+      "en": "CCP sets up the Jin-Ji-Lu-Yu Central Bureau and Military Region"
+    },
+    "date": "1945-08-20",
+    "location": {
+      "lng": 109.49,
+      "lat": 36.6,
+      "place": {
+        "zh": "陕西延安",
+        "en": "Yan’an, Shaanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central",
+      "second-field-army"
+    ],
+    "category": "政治",
+    "summary": {
+      "zh": "中共中央撤销北方局，成立晋冀鲁豫中央局和晋冀鲁豫军区，统一领导太行、太岳、冀南、冀鲁豫四区。",
+      "en": "The CCP abolished the Northern Bureau and created the Jin-Ji-Lu-Yu Central Bureau and Military Region over four sub-regions."
+    },
+    "description": {
+      "zh": "1945 年 8 月 20 日，中共中央决定撤销中共中央北方局，成立晋冀鲁豫中央局，以刘伯承、邓小平、薄一波、滕代远、王宏坤、张际春、王从吾、李达、杨立三、王新亭、李大章、杨秀峰、陈赓、李雪峰、宋任穷、陈再道、杨勇、李菁玉、张霖之、杨得志、苏振华为委员，刘伯承、邓小平、薄一波、滕代远、王宏坤、张际春、王从吾、杨秀峰八人为常务委员，邓小平任书记，薄一波任副书记。同时成立晋冀鲁豫军区，刘伯承任司令员、邓小平任政治委员，滕代远、王宏坤任副司令员，薄一波、张际春任副政治委员，李达任参谋长，张际春任政治部主任、王新亭任副主任。晋冀鲁豫解放区辖太行、太岳、冀南、冀鲁豫四区，控制八十余座县城、人口约两千四百万，军队近三十万人。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第一章「飞返太行」"
+      },
+      {
+        "title": "《邓小平年谱（1904—1974）》上册",
+        "author": "中共中央文献研究室",
+        "year": 2009,
+        "publisher": "中央文献出版社",
+        "note": "晋冀鲁豫中央局与军区组成人员"
+      },
+      {
+        "title": "《中国共产党历史》第一卷（1921—1949）",
+        "author": "中共中央党史研究室",
+        "year": 2011,
+        "note": "抗战胜利后中央局与军区调整"
+      },
+      {
+        "title": "《中国人民解放军战史》第三卷（全国解放战争时期）",
+        "author": "军事科学院军事历史研究部",
+        "note": "晋冀鲁豫军区组建与辖区概况"
+      }
+    ],
+    "importance": 3,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "soviet-army-shenyang-1945-08-21",
     "atlasId": "liberation-war",
     "name": {
@@ -514,7 +766,7 @@
       "en": "The CCP leadership discussed Chiang's invitation and set a policy of seeking peace while preparing to struggle."
     },
     "description": {
-      "zh": "1945 年 8 月 23 日，中共中央在延安举行政治局扩大会议，讨论国共关系及如何应对蒋介石邀请。毛泽东判断蒋介石消灭中共的方针未变，但当前存在兵力分散、人民反对内战、国际反对等条件，内战可以避免和必须避免；提出利用暂时和平时期，坚持「蒋反我亦反，蒋停我亦停」，以斗争达到团结，有理有利有节，并准备在数量上作让步以换取合法地位。与会中央领导人支持其意见，确定力争主动、迫使蒋介石妥协的方针。"
+      "zh": "1945 年 8 月 23 日，中共中央在延安举行政治局扩大会议，讨论国共关系及如何应对蒋介石邀请。毛泽东分析蒋介石的优势与困难，提出「和平、民主、团结」口号，判断当前内战可以避免和必须避免，提出利用暂时和平时期，坚持「蒋反我亦反，蒋停我亦停」，以斗争达到团结，有理有利有节，并准备在数量上作让步以换取合法地位。会议就是否由毛泽东亲赴重庆展开争论，最后确定周恩来先去、毛泽东随后再去；毛泽东并提出赴渝期间由刘少奇代理其职务，书记处另推陈云、彭真为候补书记。会后中共中央调整各战区人事，决定陈毅任华中局副书记、林彪任山东军区司令员、萧劲光任副司令员等。"
     },
     "sources": [
       {
@@ -541,6 +793,13 @@
         "year": 2009,
         "publisher": "江苏人民出版社",
         "note": "第一章第一节「国共重庆谈判」"
+      },
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第一章「飞返太行」"
       }
     ],
     "importance": 2,
@@ -609,6 +868,69 @@
     }
   },
   {
+    "id": "us-observation-plane-returns-generals-1945-08-25",
+    "atlasId": "liberation-war",
+    "name": {
+      "zh": "刘伯承、邓小平等将领乘美军飞机由延安飞返太行",
+      "en": "Liu Bocheng, Deng Xiaoping and other generals fly from Yan'an to Taihang on a US aircraft"
+    },
+    "date": "1945-08-25",
+    "location": {
+      "lng": 113.38,
+      "lat": 36.5,
+      "place": {
+        "zh": "山西黎城长凝机场",
+        "en": "Changning airstrip, Licheng, Shanxi"
+      }
+    },
+    "entityIds": [
+      "ccp-central"
+    ],
+    "category": "军事",
+    "summary": {
+      "zh": "刘伯承、邓小平、林彪、陈毅等二十余名将领搭乘美军观察组运输机由延安飞返黎城长凝机场，迅速返回各战略区。",
+      "en": "Over twenty generals including Liu Bocheng, Deng Xiaoping, Lin Biao and Chen Yi flew back to Licheng on a US observation-group plane."
+    },
+    "description": {
+      "zh": "1945 年 8 月 25 日上午，刘伯承、邓小平、林彪、陈毅、陈赓、薄一波、萧劲光、李天佑、邓华、陈锡联、陈再道、宋时轮、滕代远、张际春、杨得志、傅秋涛、邓克明、王近山、江华、聂鹤亭等二十余名出席中共七大的各根据地将领，在翻译黄华陪同下，搭乘美军观察组道格拉斯运输机从延安东关机场起飞，飞行四小时降落在山西黎城长凝临时机场。当晚刘伯承、邓小平返回涉县赤岸村晋冀鲁豫军区司令部，迅速投入上党战役部署。此次空运使中共各战略区主要将领抢在国民党军之前返回前线。"
+    },
+    "sources": [
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第一章「飞返太行」"
+      },
+      {
+        "title": "《第二野战军纪事》",
+        "author": "杨国宇、陈斐琴",
+        "year": 1988,
+        "publisher": "上海文艺出版社",
+        "note": "第14—16页，美军飞机运送将领返太行经过"
+      },
+      {
+        "title": "《邓小平年谱（1904—1974）》上册",
+        "author": "中共中央文献研究室",
+        "year": 2009,
+        "publisher": "中央文献出版社",
+        "note": "1945 年 8 月 25 日返回太行"
+      },
+      {
+        "title": "《毛泽东年谱（1893—1949）》下卷（修订本）",
+        "author": "中共中央文献研究室",
+        "year": 2013,
+        "publisher": "中央文献出版社",
+        "note": "8 月 25 日前后各战略区将领返防部署"
+      }
+    ],
+    "importance": 2,
+    "extensions": {
+      "datePrecision": "day",
+      "routeEvent": false
+    }
+  },
+  {
     "id": "ccp-politburo-decide-chongqing-1945-08-26",
     "atlasId": "liberation-war",
     "name": {
@@ -633,7 +955,7 @@
       "en": "The CCP Central Committee formally decided Mao would go to Chongqing, seeking northern advantage while prepared for concessions in the south."
     },
     "description": {
-      "zh": "1945 年 8 月 26 日，中共中央政治局在延安举行会议，正式决定毛泽东赴重庆谈判。会议决定中共在北方从陇海路到东北一定要占优势，在南方从广东到河南、江南、江北可依情形次第让步；同日发出党内通知，强调力争和平，但如国民党发动内战则坚决自卫。随后毛泽东将赴渝信息通过魏德迈转达蒋介石。"
+      "zh": "1945 年 8 月 26 日，中共中央政治局在延安举行会议，正式决定毛泽东赴重庆谈判。会议分析去渝的有利条件，认为中国人民需要和平、国民党摊子未摆好、国际力量不赞成中国内战，决定以让步换取合法地位；让步设想第一批为广东至河南，第二批江南，第三批江北，若仍不能满足则准备「城下不盟，准备坐班房」。会议决定在北方从陇海路到东北一定要占优势，在南方从广东到河南、江南、江北可依情形次第让步；同日毛泽东为中共中央起草《关于同国民党进行和平谈判的通知》，强调力争和平，但如国民党发动内战则站在自卫立场坚决彻底干净全部消灭来犯者。随后毛泽东将赴渝信息通过魏德迈转达蒋介石。"
     },
     "sources": [
       {
@@ -660,6 +982,13 @@
         "year": 2009,
         "publisher": "江苏人民出版社",
         "note": "第一章第一节「国共重庆谈判」"
+      },
+      {
+        "title": "《解放战争（六册）》第一卷《决战：中原西南解放战争（1945—1951）》",
+        "author": "刘统",
+        "year": 2017,
+        "publisher": "上海人民出版社",
+        "note": "第一章「飞返太行」"
       }
     ],
     "importance": 3,

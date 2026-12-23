@@ -1,5 +1,21 @@
 # 变更记录
 
+## 2026-12-23 · 按《解放战争（六册）》分章补全 Z1-01：飞返太行（698→703 事件 / 210 路线不变）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷）第一章「飞返太行」，并参照《毛泽东选集》第四卷、《周恩来选集》上卷、《朱德选集》、《毛泽东年谱》下卷、《邓小平年谱》上册、《毛泽东军事文集》第三卷、《中国共产党历史》第一卷、《中国人民解放军战史》第三卷、《第二野战军纪事》等，**新增 5 条事件（698→703）**，**修订扩充 3 条既有事件**（不改 id、日期）；新增事件全部 `routeEvent:false`，路线维持 **210** 段：
+  - 新增：`ccp-seize-communication-lines-1945-08-12`（延安，军事）、`ccp-base-areas-general-offensive-1945-08-12`（华北各根据地，军事，8/12—25）、`zhu-de-reject-chiang-order-1945-08-13`（延安，政治）、`ccp-jinjiluyu-central-bureau-1945-08-20`（延安，政治）、`us-observation-plane-returns-generals-1945-08-25`（山西黎城长凝机场，军事）。
+  - 修订既有 3 条：`surrender-order-controversy-1945-08-11`（补蒋介石三道命令、毛泽东任务决定、延安总部第一至第六号命令）、`ccp-politburo-meeting-1945-08-23`（补会议争论、代理安排与战区人事调整）、`ccp-politburo-decide-chongqing-1945-08-26`（补让步批次、通知要点与魏德迈转达）。
+  - 类别：军事 164→166、政治 206→209；其余不变。删除/合并：无。
+  - 语音：逐句核对受影响段 `c0s2` 三句，修订后史实一致，无矛盾，不改文案、不重录、不新建章节配乐；`check:story --strict`、`check:kmt --strict` 通过。
+  - 兼容性：仅新增事件、来源与扩充既有事件描述；既有 698 条事件 id、日期与既有路线 order 未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-23-解放战争按书分章-Z1-01-飞返太行.md`、`docs/conversations/2026-12-23-解放战争按书分章-Z1-01-飞返太行.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3598 事件 / 1930 路线段；14 故事 / 818 段；liberation-war 703 事件 / 210 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，保留 4 处旧句地名提示）、`check:kmt --strict` 缺口 0。
+- `pnpm build:search-index`、`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、Web/桌面构建通过。
+
 ## 2026-12-23 · 跟随镜头移除关键事件 1.3 秒停顿
 
 ### Fixed
