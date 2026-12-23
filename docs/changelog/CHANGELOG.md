@@ -1,3 +1,19 @@
+## 2026-12-23 · 按书分节补全 P30：蒋介石引退与李宗仁登台（570 事件 / 210 路线 / 新增第三十章 c29）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第六章第一节「蒋介石引退与李宗仁登台」，并参照《中国人民解放军战史》第三卷、中共中央党史和文献研究院《真假和谈的斗争——回忆北平和平谈判》《粉碎国民党统治集团“划江而治”的图谋》、应急管理部《1949：天翻地覆慨而慷》、人民网·中国共产党新闻网、人民网·周恩来纪念网、盐田档案、台湾行政院珍贵史料展示、中国社会科学院地方志、中国第二历史档案馆、雨花台烈士陵园、《史学月刊》、光明日报等，**新增 15 条事件（555→570）**，本轮无既有事件修订；全部 `routeEvent:false`，路线维持 **210** 段：
+  - 新增：`kmt-government-move-south-plan-1948-10-22`（南京，会议，10/22—12/1）、`kmt-national-martial-law-capital-flight-1948-12-10`（南京，政策，12/10—31）、`sunfo-cabinet-formed-1948-12-21`（南京，会议，11/26—12/24）、`kmt-leadership-crisis-chen-bulei-1948-11-13`（南京，政治，11/8—13）、`us-policy-wait-dust-settle-1948-09-07`（华盛顿，外交，1948/9/7—1949/2/4）、`kmt-four-power-mediation-1949-01-08`（南京，外交，1/8—17）、`bai-chongxi-peace-pressure-1948-12-24`（武汉，政治，12/22—30）、`chiang-new-year-message-1949-01-01`（南京，政治，1/1—3）、`chiang-personnel-deployment-1949-01-01`（南京，政治，1/1—21）、`chiang-resigns-li-zongren-acts-1949-01-21`（南京，政治）、`li-zongren-peace-measures-1949-01-22`（南京，政治，1/22—26）、`li-zongren-cannot-control-1949-02-21`（南京，政治，2/21—4/10）、`sunfo-cabinet-moves-guangzhou-1949-01-25`（广州，政治，1/25—2/22）、`legislature-returns-nanjing-1949-02-14`（南京，会议，2/14—19）、`he-yingqin-cabinet-formed-1949-03-12`（南京，政治，3/10—24）。
+  - 类别：政治 147→156、政策 80→81、外交 41→43、会议 34→37；军事 129、战役 109、群众运动 15 不变。
+  - 语音：新建独立第三十章 `scripts/story-src/liberation-war-ch29.mjs`（`c29`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c29s1`（9 句，242.7s）、`c29s2`（10 句，255.4s）、`c29s3`（6 句，143.9s），重录并重建 timing/cues；新建配乐 `lw-29.m4a`（644.0s，E 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 3 条（118→121 条），`check:kmt --strict` 检查 211 句 + 126 例外，缺口 0。故事 **30 章 / 100 段 / 949 句 / 72381 字 / 16265.7 秒**（约 271.1 分钟）。
+  - 口径：10/22 政府南迁方案、12/1 行政院分迁；12/10 戒严例外五地、荣氏企业 11 万/1.5 万纱锭；孙科 12/21 组阁、12/24 童冠贤；陈布雷 11/13；美国 9/7、1/11、2/4 节点与 11/9 拒绝、1/2 停训练、1/27 撤顾问团；四国调停 1/8—17；白崇禧 12/24、12/30 两电；元旦文告 1/1；引退 1/21 “代行”措辞；1/22 七大措施与 55 人声明；1/24 释张杨、1/26 阻止；1/25 行政院迁广州、2/20 李飞广州、2/22 孙返宁；2/14—19 立法院复会；3/10—24 何应钦组阁；2/21 陈仪被捕、4/10 立委被拘；详见研究笔记。
+  - 兼容性：仅新增事件、来源与语音章节配乐；既有 555 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P30-蒋介石引退与李宗仁登台.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P30-蒋介石引退与李宗仁登台.md`；更新总计划（勾选 P30 并补执行状态 P30 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3465 事件 / 1930 路线段；14 故事 / 795 段；liberation-war 570 事件 / 210 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：100 段 / 949 句 / 16265.7s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 211 句 + 126 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-1c80e82ce74e`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P29：平津战役（555 事件 / 210 路线 / 新增第二十九章 c28）
 
 ### Added / Fixed
