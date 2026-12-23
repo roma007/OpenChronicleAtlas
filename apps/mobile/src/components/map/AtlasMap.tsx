@@ -1089,19 +1089,6 @@ export function AtlasMap() {
   }, [mapReady, mapAngle.pitch, mapAngle.rotation]);
 
 
-  // 关键事件到站时，跟随/巡游一起暂停一会儿
-  useEffect(() => {
-    if (!latest) {
-      lastCinematicEventRef.current = null;
-      return;
-    }
-    if (latest.id === lastCinematicEventRef.current) return;
-    if ((latest.importance ?? 1) >= 3) {
-      cinematicHoldUntilRef.current = Date.now() + 1_300;
-    }
-    lastCinematicEventRef.current = latest.id;
-  }, [latest]);
-
   // 进入跟随时至少抬到 50°，让行进方向有纵深感
   useEffect(() => {
     if (!mapReady || !cinematicFollow) return;
@@ -1214,8 +1201,6 @@ export function AtlasMap() {
       const delta = Math.max(0.04, (now - last) / 1000);
       last = now;
 
-      if (cinematicFollow && now < cinematicHoldUntilRef.current) return;
-
       const state = useAtlasStore.getState();
       const bearing = cameraRef.current.bearing;
 
@@ -1285,8 +1270,6 @@ export function AtlasMap() {
   });
   const activePointRef = useRef<MapPoint | null>(null);
   const followRouteRef = useRef<RouteShape | null>(null);
-  const cinematicHoldUntilRef = useRef(0);
-  const lastCinematicEventRef = useRef<string | null>(null);
   const lastViewSyncRef = useRef(0);
   const onMapLayout = useCallback((event: LayoutChangeEvent) => {
     const { width, height } = event.nativeEvent.layout;

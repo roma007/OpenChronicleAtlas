@@ -1,3 +1,18 @@
+# 变更记录
+
+## 2026-12-23 · 跟随镜头移除关键事件 1.3 秒停顿
+
+### Fixed
+- 文字模式（时间轴播放）开启「跟随当前路线」后，关键事件（`importance >= 3`）到站时不再额外停顿 1.3 秒：
+  - Web `apps/web/src/components/map/MapCanvas.tsx`：删除 `cinematicHoldUntilRef` / `lastCinematicEventRef` 与镜头 tick 中的 hold 早退；事件切换后镜头立即按原有 0.18 缓动跟向新目标。桌面端复用同一 `@atlas/web` 构建，一并生效。
+  - 移动端 `apps/mobile/src/components/map/AtlasMap.tsx`：同步删除相同的关键事件 hold 逻辑，保持三端行为一致。
+  - 原有相邻事件 3 秒过渡（`EVENT_PLAYBACK_GAP_MS`）与镜头缓动保持不变；不改数据、接口、schema 与语音，旧客户端兼容不受影响。
+- 文档：`docs/conversations/2026-12-23-跟随镜头移除关键事件停顿.md`。
+
+### Verification
+- `pnpm typecheck`、`pnpm lint`、`pnpm test` 通过。
+- `pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过（构建脚本如涉及 dataVersion 产物按契约还原，不纳入本次提交）。
+
 ## 2026-12-23 · 按书分节补全 P33：国民党军事的全面败退（653 事件 / 210 路线 / 新增第三十三章 c32）
 
 ### Added / Fixed

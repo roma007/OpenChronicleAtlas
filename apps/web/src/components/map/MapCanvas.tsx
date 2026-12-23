@@ -828,8 +828,6 @@ export function MapCanvas() {
   const routeHighlightRef = useRef<{ halo: any; line: any } | null>(null);
   const effectLayerRef = useRef<RouteEffectLayer | null>(null);
   const followPointRef = useRef<[number, number] | null>(null);
-  const lastCinematicEventRef = useRef<string | null>(null);
-  const cinematicHoldUntilRef = useRef(0);
   const lastViewSyncRef = useRef(0);
   const lastProgressRef = useRef<Map<string, number>>(new Map());
   const fittedAtlasIdRef = useRef<string | null>(null);
@@ -2034,13 +2032,6 @@ export function MapCanvas() {
 
     followPointRef.current = activeMarker?.point ?? null;
     // 讲解有自己的镜头 cue，不再用时间轴的关键事件镜头抢焦点
-    if (!storyFocus && latest && latest.id !== lastCinematicEventRef.current) {
-      // 关键事件到站时镜头短暂停一下，再继续跟线头
-      if ((latest.importance ?? 1) >= 3) {
-        cinematicHoldUntilRef.current = performance.now() + 1300;
-      }
-      lastCinematicEventRef.current = latest.id;
-    }
 
     const eventLabelRects: ScreenRect[] = [];
     const markerCandidates = Array.from(markerEntriesRef.current.values())
@@ -2152,9 +2143,6 @@ export function MapCanvas() {
 
       const map = mapRef.current;
       if (!map) return;
-
-      // 跟随模式下关键事件到站时，两个动作一起暂停，给用户看清事件
-      if (cinematicFollow && now < cinematicHoldUntilRef.current) return;
 
       if (cinematicOrbit && !prefersReducedMotion()) {
         const base = ORBIT_DEG_PER_SECOND[cinematicOrbitSpeed] ?? ORBIT_DEG_PER_SECOND.medium;
