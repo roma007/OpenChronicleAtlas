@@ -13,6 +13,23 @@
 - `pnpm typecheck`、`pnpm lint`、`pnpm test` 通过。
 - `pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过（构建脚本如涉及 dataVersion 产物按契约还原，不纳入本次提交）。
 
+## 2026-12-23 · 按书分节补全 P37：中华人民共和国的成立（698 事件 / 210 路线 / 新增第三十七章 c36；P1—P37 全部完成）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第七章第三节「中华人民共和国的成立」，并参照《毛泽东选集》第四卷、《中国共产党历史》第一卷、应急管理部、人民网·中国共产党新闻网《中国共产党大事记·1949年》、中国政协网等，**新增 10 条事件（688→698）**，**修订扩充 5 条既有事件**（不改 id、日期）；全部 `routeEvent:false`，路线维持 **210** 段：
+  - 新增：`mao-pcc-invitation-1948-05-01`（西柏坡，政治）、`democratic-parties-response-1948-05-05`（香港，政治）、`democratic-figures-northward-1948-09-12`（香港—哈尔滨—沈阳—北平，政治，9/12—2/25）、`new-pcc-preparatory-consultations-1948-10-08`（哈尔滨，会议，10/8—11/25）、`pcc-preparatory-committee-first-plenum-1949-06-15`（北平，会议）、`pcc-preparatory-committee-second-plenum-1949-09-17`（北平，会议）、`pcc-pass-organic-laws-1949-09-27`（北平，会议）、`pcc-first-plenary-elections-1949-09-30`（北平，会议）、`pcc-first-plenary-declaration-1949-09-30`（北平，政治）、`central-people-government-first-meeting-1949-10-01`（北京，政治）。
+  - 修订既有 5 条：`may-first-slogan-1948-04-30`、`ccp-september-politburo-meeting-1948-09-08`、`cppcc-first-session-1949-09-21`、`common-program-1949-09-29`、`prc-founding-1949-10-01`。
+  - 类别：政治 201→206、会议 39→44；军事 164、战役 129、政策 89、外交 51、群众运动 15 不变。
+  - 语音：新建独立第三十七章 `scripts/story-src/liberation-war-ch36.mjs`（`c36`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c36s1`（5 句，193.3s）、`c36s2`（6 句，209.7s）、`c36s3`（3 句，121.5s），重录并重建 timing/cues；新建配乐 `lw-36.m4a`（526.5s，G 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 2 条（163→165 条），`check:kmt --strict` 检查 266 句 + 169 例外，缺口 0。故事 **37 章 / 123 段 / 1116 句 / 94499 字 / 21149.1 秒**（约 352.5 分钟）。
+  - 口径：五一口号 4/27—30、5/1 致函、5/5 响应；民主人士北上 9/12—2/25；10/8—11/25 筹备协商；6/15 筹备会第一次会议（23 单位 134 人、名单 662 人）；9/17 第二次会议（共同纲领草案、定名政协与国名）；9/21—30 政协一届会议（毛泽东“占人类总数四分之一站立起来了”）；9/27 组织法、定都北京、代国歌国旗；9/29《共同纲领》；9/30 中央人民政府选举、宣言与致联合国电；10/1 中央人民政府委员会第一次会议与开国大典；TTS 书名号处理说明见研究笔记。
+  - 兼容性：仅新增事件、来源、修订既有事件描述与语音章节配乐；既有 688 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P37-中华人民共和国的成立.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P37-中华人民共和国的成立.md`；更新总计划（勾选 P37 并补执行状态 P37 行，P1—P37 全部完成）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3593 事件 / 1930 路线段；14 故事 / 818 段；liberation-war 698 事件 / 210 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0（另 4 处旧句地名提示）；`check:kmt --strict` 266 句 + 169 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-360bd559fe98`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P36：中共建国的实际准备（688 事件 / 210 路线 / 新增第三十六章 c35）
 
 ### Added / Fixed
