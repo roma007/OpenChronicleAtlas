@@ -818,6 +818,86 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.4,
+            40.05
+          ],
+          [
+            115.52,
+            40.41
+          ],
+          [
+            116.14,
+            40.24
+          ],
+          [
+            117.4,
+            40.05
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1948-11-23",
+        "endDate": "1948-12-12",
+        "order": 22,
+        "segmentType": "advance",
+        "name": {
+          "zh": "东北先遣兵团入关（蓟县—怀来—南口）",
+          "en": "Northeast advance corps enters the pass (Jixian–Huailai–Nankou)"
+        },
+        "description": {
+          "zh": "1948年11月23日至12月12日东北野战军先遣兵团自蓟县向怀来、南口方向前进。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.2,
+            39.13
+          ],
+          [
+            117.21,
+            39.14
+          ],
+          [
+            117.2,
+            39.13
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "fourth-field-army",
+        "startDate": "1949-01-14",
+        "endDate": "1949-01-15",
+        "order": 23,
+        "segmentType": "defense",
+        "name": {
+          "zh": "天津攻坚（东西对进会师金汤桥）",
+          "en": "Tianjin assault (east–west pincers meeting at Jintang Bridge)"
+        },
+        "description": {
+          "zh": "1949年1月14日至15日东北野战军东西对进攻克天津。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

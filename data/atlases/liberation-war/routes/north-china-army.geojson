@@ -164,6 +164,82 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.42,
+            40.42
+          ],
+          [
+            115.44,
+            40.44
+          ],
+          [
+            115.42,
+            40.42
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "north-china-army",
+        "startDate": "1948-12-21",
+        "endDate": "1948-12-22",
+        "order": 5,
+        "segmentType": "defense",
+        "name": {
+          "zh": "新保安攻坚（华北第2兵团）",
+          "en": "Assault on Xinbaoan (North China 2nd Corps)"
+        },
+        "description": {
+          "zh": "1948年12月21日至22日华北军区第2兵团对新保安第35军发起攻击并全歼守敌。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.88,
+            40.81
+          ],
+          [
+            115.15,
+            41.15
+          ],
+          [
+            114.88,
+            40.81
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "north-china-army",
+        "startDate": "1948-12-22",
+        "endDate": "1948-12-24",
+        "order": 6,
+        "segmentType": "advance",
+        "name": {
+          "zh": "张家口战役（华北第3兵团）",
+          "en": "Zhangjiakou campaign (North China 3rd Corps)"
+        },
+        "description": {
+          "zh": "1948年12月22日至24日华北军区第3兵团及东北野战军第4纵队围歼张家口突围守军。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

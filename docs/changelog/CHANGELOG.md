@@ -1,3 +1,20 @@
+## 2026-12-23 · 按书分节补全 P29：平津战役（555 事件 / 210 路线 / 新增第二十九章 c28）
+
+### Added / Fixed
+- 据《中国近代通史》第十卷第五章第五节「平津战役」，并参照《中国人民解放军战史》第三卷、《华北解放战争史》、《中国共产党历史》第一卷、中共中央党史和文献研究院《平津战役》《北平为什么能够和平解放？》、国防部《平津战役：铸就伟大胜利的关键一役》、中国军网、中国共产党新闻网、北京市政协、北京市人民政府门户网站、国家机关事务管理局、光明网、中央政府驻港联络办、共产党员网等，**新增 26 条事件（529→555）**，路线由 202 增至 **210** 段（新增 8 段：国民党军 4 段、华北军区 2 段、东北野战军 2 段），并**修订扩充 7 条既有事件**（不改 id、日期）：
+  - 新增：`kmt-north-china-three-plans-1948-09`（北平，军事，9—10 月）、`fuzuoyi-attack-shijiazhuang-1948-10-24`（保定，军事，10/24—11/1）、`chiang-fu-nanjing-meeting-1948-11-04`（南京，会议，11/2—6）、`kmt-north-china-contraction-1948-11-12`（北平，军事，11/12—27）、`ccp-early-entry-decision-1948-10-30`（西柏坡，军事，10/30—11/19）、`ccp-pingjin-operations-plan-1948-11-27`（张家口，军事，11/27—29）、`fuzuoyi-reinforce-zhangjiakou-1948-11-29`（张家口，军事，11/29—12/4，routeEvent:true）、`ccp-cut-pingzhang-line-1948-11-30`（新保安，军事，11/30—12/8）、`xinbaoan-encirclement-1948-12-08`（新保安，军事，12/8—21）、`ccp-pingjin-strategy-telegram-1948-12-11`（西柏坡，军事，12/11—21）、`pingjin-general-front-committee-1949-01-10`（蓟县，军事，12/13—1/10）、`ccp-attack-lianggu-decision-1948-12-26`（天津，军事，12/26—29）、`kmt-fu-resign-pressure-1948-12-11`（北平，政治，12/11—1/15）、`ccp-contact-fu-1948-11`（北平，政治，11 月）、`fuzuoyi-first-peace-contact-1948-12-07`（蓟县，政治，12/7—19）、`fuzuoyi-message-mao-1948-12-23`（北平，政治，12/23—1/1）、`beiping-second-peace-talks-1949-01-06`（蓟县，政治，1/6—10）、`tianjin-defense-deployment-1948-12`（天津，军事，1948/12—1949/1，routeEvent:true）、`tianjin-battle-1949-01-14`（天津，战役，1/14—15，routeEvent:true）、`tanggu-evacuation-1949-01-17`（塘沽，军事）、`ccp-beiping-negotiation-third-1949-01-13`（五里桥，政治，1/12—22）、`fuzuoyi-xibaipo-meeting-1949-02-22`（西柏坡，政治）、`beiping-reorganization-1949-02-01`（北平，军事，2/1—4/10）、`suiyuan-peaceful-liberation-1949-09-19`（归绥，政治）、`three-campaigns-overall-assessment-1949-01-31`（西柏坡，战役，1948/9/12—1949/1/31）、`ccp-after-three-campaigns-balance-1949-01-31`（西柏坡，政治）。
+  - 修订既有 7 条：`fourth-army-enters-pass-1948-11-23`、`pingjin-campaign-1948-11-29`、`zhangjiakou-encirclement-1948-11-29`、`xinbaoan-battle-1948-12-22`、`zhangjiakou-liberation-1948-12-24`、`tianjin-liberation-1949-01-15`、`beiping-peaceful-liberation-1949-01-31`。
+  - 类别：政治 138→147、军事 115→129、战役 107→109、会议 33→34；政策 80、外交 41、群众运动 15 不变。
+  - 语音：新建独立第二十九章 `scripts/story-src/liberation-war-ch28.mjs`（`c28`）并接入 `scripts/build-liberation-war-story.mjs`，新增 `c28s1`（14 句，357.7s）、`c28s2`（12 句，323.2s）、`c28s3`（8 句，208.8s），重录并重建 timing/cues；新建配乐 `lw-28.m4a`（891.7s，D 小调）；5 段试听音频保持不变；`kmt-story.allow.json` 新增 2 条（116→118 条），`check:kmt --strict` 检查 195 句 + 123 例外，缺口 0。故事 **29 章 / 97 段 / 924 句 / 69428 字 / 15623.7 秒**（约 260.4 分钟）。
+  - 口径：华北三案月精度；偷袭石家庄 11/1 vs 11/2；南京会议 11/2—6；入关 12 纵 80 万+华北 13 万近 100 万；35 军 12/7 晚新保安、12/8 被围、12/22 全歼 1.6 万余；张家口 12/24 围歼 5.4 万余；平津前线总前委 1/10；天津 13 万、29 小时、金汤桥会师 15 日 5:30 异说；塘沽 5 万余人 1/17 撤离；三次谈判与 1/21 签字、1/31 入城、2/22 西柏坡、4/10 改编、9/19 绥远起义；三大战役 142 天、154 万、6:1、战后 204 万 vs 358 万；详见研究笔记。
+  - 兼容性：仅新增事件、路线与来源、扩充既有事件描述与语音章节配乐；既有 529 条事件 id、日期与既有路线 order 均未改动，旧客户端可忽略新增字段并按原数据继续读取。
+- 文档：`docs/research/2026-12-23-解放战争按书分节补全-P29-平津战役.md`、`docs/conversations/2026-12-23-解放战争按书分节补全-P29-平津战役.md`；更新总计划（勾选 P29 并补执行状态 P29 行）、`ATTRIBUTION.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3450 事件 / 1930 路线段；14 故事 / 792 段；liberation-war 555 事件 / 210 路线段 / 15 实体）。
+- `check:story --atlas liberation-war --strict`：97 段 / 924 句 / 15623.7s，J1 未绑定 0、J2/J3/J4 全 0；`check:kmt --strict` 195 句 + 123 例外 0 缺口；`check:routes`/`check:heads --all`/`check:route-time --fail --days 15`/`check:land` 全 0。
+- `pnpm build:search-index`（`dataVersion 2026-12-23-2f23004ab77a`，manifest.updatedAt 2026-12-23）、`build:mobile-data --check`、`check:versions`（1.0.368 / build 10368）、`typecheck`、`lint`、`test`、Web/桌面构建均通过。
+
 ## 2026-12-23 · 按书分节补全 P28：淮海战役（529 事件 / 202 路线 / 新增第二十八章 c27）
 
 ### Added / Fixed
