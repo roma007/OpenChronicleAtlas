@@ -310,7 +310,7 @@
           ],
           [
             116.65,
-            35.0
+            35
           ],
           [
             116.31,
@@ -389,7 +389,7 @@
         "type": "LineString",
         "coordinates": [
           [
-            111.0,
+            111,
             35.03
           ],
           [
@@ -413,7 +413,7 @@
             35.64
           ],
           [
-            111.0,
+            111,
             35.03
           ]
         ]
@@ -501,7 +501,7 @@
             32.61
           ],
           [
-            115.0,
+            115,
             32.3
           ],
           [
@@ -1011,6 +1011,94 @@
         "description": {
           "zh": "1945 年 10 月 21 日夜一纵夜袭岳城失利，随后主力撤至邯郸以南屯庄、崔曲、夹堤一线阻击国民党军第 40 军第 106 师，25 日夜以第 2、3 旅从侧后反击，迫使其退回崔曲，完成六天阻击任务。路线为示意简化。",
           "en": "After the failed night raid on Yuecheng, the 1st Column blocked the 106th Division at Cuiqu and Tunzhuang and counterattacked on the night of October 25. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.12,
+            36.2
+          ],
+          [
+            112.55,
+            36.42
+          ],
+          [
+            112.1,
+            36.42
+          ],
+          [
+            111.75,
+            36.36
+          ],
+          [
+            111.68735,
+            36.3823
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1945-10-26",
+        "endDate": "1945-11-10",
+        "order": 25,
+        "segmentType": "advance",
+        "name": {
+          "zh": "同蒲路中段攻势（长治—洪洞—赵城）",
+          "en": "Offensive along the middle Tongpu Railway (Changzhi–Hongtong–Zhaocheng)"
+        },
+        "description": {
+          "zh": "1945 年 10 月 26 日，陈赓、谢富治指挥四纵和太岳军区部队向同蒲路中段发起攻击，11 月上旬先后攻克赵城、洪洞及什茨、南关车站，切断同蒲铁路。路线自长治经洪洞至赵城，为示意简化。",
+          "en": "From 26 October 1945 Chen Geng and Xie Fuzhi’s 4th Column and Taiyue forces struck the middle Tongpu Railway, taking Zhaocheng, Hongtong and stations in early November. Schematic route from Changzhi via Hongtong to Zhaocheng."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.49,
+            36.61
+          ],
+          [
+            114.95,
+            36.55
+          ],
+          [
+            115.5,
+            36.5
+          ],
+          [
+            115.9642,
+            36.44418
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1945-12-26",
+        "endDate": "1946-01-13",
+        "order": 26,
+        "segmentType": "advance",
+        "name": {
+          "zh": "二纵东进聊城（邯郸—聊城）",
+          "en": "2nd Column advances on Liaocheng (Handan–Liaocheng)"
+        },
+        "description": {
+          "zh": "1945 年 12 月 26 日，陈再道指挥二纵向山东聊城进军；1946 年 1 月 4 日二纵 5 旅三个团和冀鲁豫部队攻打聊城，6 旅攻打博平；1 月 13 日晚二纵 5、6 旅总攻聊城，24 时停战令生效后撤出。路线示意简化。",
+          "en": "On 26 December 1945 Chen Zaidao’s 2nd Column marched on Liaocheng; it attacked the city from 4 January 1946 and launched a general assault on the evening of 13 January before withdrawing when the ceasefire took effect at midnight. Schematic route."
         },
         "extensions": {
           "precision": "schematic"

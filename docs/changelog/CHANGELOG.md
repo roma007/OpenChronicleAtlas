@@ -1,5 +1,24 @@
 # 变更记录
 
+## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-04：和平民主新阶段（729→749 事件 / 218→220 路线）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第四章「和平民主新阶段」及原注 [1]—[18]，交叉核对《毛泽东选集》第 4 卷、《刘少奇年谱》上卷、《周恩来年谱》、《毛泽东年谱》下卷、《邓小平年谱》上册、《中共中央文件选集》第 15/16 册、《中国人民解放军第二野战军战史》《中国人民解放军战史》第三卷、《陈再道回忆录》《张治中回忆录》《秦基伟回忆录》《胡乔木回忆毛泽东》《中共冀鲁豫边区党史资料选编》第 3 辑（文献部分·上）、《华北解放区财政经济史资料选编》第 1 辑，以及人民网党史频道、大河新乡网、太原市政府、菏泽史志网、济宁日报、衡水新闻网、邯郸之窗、抗日战争纪念网、上海财经大学档案馆、爱思想网等公开资料，**新增 20 条事件（729→749）**、**修订扩充 11 条既有事件**（不改 id、既有日期）、**新增 2 段路线（218→220）**：
+  - 新增政策/会议/政治 11 条：`mao-reduce-rent-production-directive-1945-11-07`（延安，政策，减租和生产两件大事）、`jinjiluyu-fengfeng-conference-1945-11-10`（邯郸峰峰矿区，会议，整编与组建六、七纵）、`zhou-enlai-chongqing-delegation-1945-12-16`（重庆，政治）、`liu-shaoqi-dec19-directive-1945-12-19`（延安，政策）、`jinjiluyu-production-directive-1946-01-13`（武安，政策，1/13 中央局与 1/26 太行军区生产指示）、`jinjiluyu-alert-anti-paralysis-1946-01-17`（武安，政策，反对麻痹）、`mafawu-released-1946-02-28`（新乡，政治，释放马法五与答中央社记者）、`ccp-elite-troops-simplification-1946-03-06`（延安，政策，精兵简政）、`deng-xiaoping-jinjiluyu-cadre-conference-1946-03-15`（邯郸，会议）、`jinjiluyu-central-bureau-march22-directive-1946-03-22`（邯郸，政策）、`jiluyu-supplementary-directive-1946-04-10`（菏泽，政策）。
+  - 新增军事/战役 6 条：`tongpu-middle-offensive-1945-10-26`（赵城，10/26—12/31，战役）、`liaocheng-battle-1946-01-04`（聊城，1/4—1/13，战役）、`feixiang-boxiang-captured-1945-12-15`（肥乡并及柏乡，战役）、`hengshui-captured-1945-12-16`（衡水，战役）、`seventh-column-three-cities-1945-12-31`（郓城，12/31—1/3，战役，含巨野/嘉祥与刘邓嘉奖电）、`liu-deng-jan8-report-1946-01-08`（武安，军事，84 个团取九城部署）。
+  - 新增三人小组/军调 3 条：`three-person-group-xinxiang-1946-03-03`（新乡，军事）、`three-person-group-taiyuan-1946-03-03`（太原，3/3—3/4，军事）、`three-person-group-yanan-1946-03-04`（延安，政治）。
+  - 修订既有 11 条：`truman-china-policy-statement-1945-12-15`、`moscow-foreign-ministers-1945-12-26`（补 12/16—26 会期）、`marshall-mission-1945-12-20`（补 12/16、12/19、12/22 及抵华异说）、`three-person-group-1946-01-03`（补马歇尔建议、东北除外、1/5 军委电）、`ceasefire-order-1946-01-10`（补毛通告原文、1/12 命令、1/13 24 时生效）、`pcc-conference-1946-01-10`、`military-executive-headquarters-1946-01-13`（补新乡/石家庄小组与秦基伟回忆）、`pcc-resolutions-1946-01-31`（补《和平建国纲领》）、`ccp-feb1-directive-1946-02-01`（补练兵、减租、生产三件中心工作与合法斗争）、`military-reorganization-agreement-1946-02-25`（补 60 师方案与 50∶10 异说）、`xingtai-liberation-1945-09-24`（补解放后救济与复业）。
+  - 新增路线：`second-field-army` #25 同蒲路中段攻势（长治—洪洞—赵城，1945-10-26—11-10，advance，schematic）、#26 二纵东进聊城（邯郸—聊城，1945-12-26—1946-01-13，advance，schematic）；既有 #1—#24 与 order 不改。鲁西南三城、肥乡/柏乡/衡水等无路线覆盖事件置 `routeEvent:false`；#25/#26 端点与对应新增事件 0km。
+  - 类别：政策 89→96（+7）、会议 46→48（+2）、战役 140→145（+5）、政治 211→214（+3）、军事 177→180（+3）；群众运动 15、外交 51 不变。删除 / 合并：无删除；新增事件内部合并同日肥乡/柏乡、1/13 与 1/26 生产指示、三城与 1/3 嘉奖电。
+  - 语音：逐句核对受影响段 `c0s4`（第 3—5、8 句）、`c1s1`（第 1—3、5、7、8、12 句）、`c1s2`（第 4—5 句）、`c12s1`（第 8—9 句），均与修订/新增后史实一致；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件/路线与扩充既有事件描述、来源；既有 729 条事件 id/日期、既有路线 order 不改，故事与音频不动，旧客户端可忽略新增事件与可选字段按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-24-解放战争按书分章-Z1-04-和平民主新阶段.md`、`docs/conversations/2026-12-24-解放战争按书分章-Z1-04-和平民主新阶段.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3644 事件 / 1940 路线段；14 故事 / 818 段；liberation-war 749 事件 / 220 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-24-3028d2cd107e`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-03：平汉战役军政双胜（713→729 事件 / 215→218 路线）
 
 ### Added / Fixed
