@@ -1428,6 +1428,52 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.22,
+            35.35
+          ],
+          [
+            111.46943,
+            35.64169
+          ],
+          [
+            111.66704,
+            36.31802
+          ],
+          [
+            111.68735,
+            36.3823
+          ],
+          [
+            111.74874,
+            36.56872
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1946-08-10",
+        "endDate": "1946-09-01",
+        "order": 33,
+        "segmentType": "advance",
+        "name": {
+          "zh": "同蒲战役（闻喜—曲沃—洪洞—赵城—霍县）",
+          "en": "Tongpu campaign (Wenxi–Quwo–Hongtong–Zhaocheng–Huoxian)"
+        },
+        "description": {
+          "zh": "1946 年 8 月 10 日陈赓四纵发起同蒲战役：11 旅 8 月 14 日克洪洞，10 旅 8 月 18 日克赵城并追歼万安镇之敌，24 旅 8 月 24 日克霍县，9 月 1 日解放富家滩煤矿；半个月连克五城、歼敌 1 万，控制同蒲路 100 多公里。路线为示意简化。",
+          "en": "On 10 August 1946 Chen Geng’s 4th Column launched the Tongpu campaign: the 11th Brigade took Hongtong on 14 August, the 10th took Zhaocheng on the 18th and destroyed the retreating enemy at Wan’anzhen, the 24th took Huoxian on the 24th and Fujiaotan mine was liberated on 1 September; five cities fell in half a month and over 100 km of railway was controlled. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

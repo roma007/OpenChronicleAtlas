@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-10：两路出击（843→858 事件 / 226→227 路线）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第十章「两路出击」及原注 [1]—[15]，交叉核对《毛泽东军事文集》第 3 卷、《毛泽东选集》第 4 卷、《毛泽东年谱》下卷、《刘伯承军事文选》、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷、《秦基伟回忆录》、李普《记刘帅》、《出击陇海线战役资料汇编》及《中国近代通史》第十卷等，**新增 15 条事件（843→858）**、**修订既有 4 条事件**（不改 id/日期/地点）、**新增 1 段路线（226→227）**：
+  - 新增 15 条：`mao-training-directive-1946-05-01`（延安，政策，5/1 练兵指示）、`liu-bocheng-army-training-article-1946-06-02`（邯郸，政策，《大家发愤整军练兵》）、`liu-deng-handan-cadre-training-meeting-1946-06-10`（邯郸，会议，高干练兵会议与打靶）、`liu-bocheng-tactics-lecture-1946-06-25`（邯郸，会议，《战术问题》与狼的战术）、`mao-june22-strategic-plan-telegram-1946-06-22`（延安，政策，两路出击战略电报）、`jinjiluyu-field-army-reorganization-1946-06-27`（邯郸，军事，野战军组成与分工）、`kmt-tongpu-south-offensive-1946-07-03`（运城，军事，胡宗南阎锡山沿同蒲进攻）、`wenxia-campaign-1946-07-11`（闻喜，7/11—22，战役，闻夏战役）、`mao-praises-wenxia-1946-07-16`（延安，政策，推广集中兵力各个击破）、`tongpu-campaign-1946-08-10`（霍州，8/10—9/1，战役，同蒲战役连克五城）、`longhai-campaign-basic-order-1946-08-04`（菏泽，军事，《陇海战役基本命令》）、`liuhe-miewenhe-battle-1946-08-20`（宁陵柳河，8/20—21，战役，围歼米文和 181 旅）、`yucheng-uprising-1946-08-14`（虞城，军事，蒋嘉宾部起义）、`qixian-captured-1946-08-15`（杞县，战役，六纵克杞县）、`mao-concentrate-forces-directive-1946-09-16`（延安，政策，《集中优势兵力，各个歼灭敌人》）。
+  - 修订既有 4 条：`kmt-military-reorganization-conference-1946-02-16`（补全国整军 600 万→86 师/248 旅/430 万、74 师模范师演习）、`three-person-group-xinxiang-1946-03-03`（补刘伯承「什么都要小组」牢骚）、`chen-geng-jinnan-campaign-1946-07-13`（补闻夏、同蒲细节与本书来源）、`longhai-campaign-1946-08-10`（按第十章重写陇海战役全过程、柳河战斗与战果）。
+  - 新增路线：`second-field-army` #33 同蒲战役（闻喜—曲沃—洪洞—赵城—霍县，1946-08-10—09-01，advance，schematic），起点与既有 `chen-geng-jinnan-campaign` 0km、终点与 `tongpu-campaign` 0km；既有 #1—#32 与 order 不改。闻夏战役因既有 KMT 路线 #55 时间错位置 `routeEvent:false`。
+  - 类别：军事 211→215（+4）、会议 57→59（+2）、政策 110→115（+5）、战役 155→159（+4）；政治 244、群众运动 15、外交 51 不变。删除 / 合并：无删除；8/9 毛复电、8/16—18 刘邓电报、8/25 战果通报等并入相关事件。
+  - 语音：逐句核对 `c1s3` 第 9 句、`c1s4` 第 4 句及后续相关段，与修订/新增事件一致；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：新增事件/路线并扩充 4 条既有事件描述与来源；既有 843 条其余事件 id/日期、既有 226 段路线 order 不改，故事与音频不动，旧客户端可忽略新增事件/路线按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-24-解放战争按书分章-Z1-10-两路出击.md`、`docs/conversations/2026-12-24-解放战争按书分章-Z1-10-两路出击.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3753 事件 / 1947 路线段；14 故事 / 818 段；liberation-war 858 事件 / 227 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-24-3e20647cd79c`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-09：艰难岁月（821→843 事件 / 226 路线不变）
 
 ### Added / Fixed
