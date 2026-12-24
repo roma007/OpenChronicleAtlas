@@ -1474,6 +1474,52 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.4,
+            35.55
+          ],
+          [
+            115.51,
+            35.56
+          ],
+          [
+            115.51,
+            35.51
+          ],
+          [
+            115.53,
+            35.49
+          ],
+          [
+            115.49,
+            35.44
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1946-10-29",
+        "endDate": "1946-10-31",
+        "order": 34,
+        "segmentType": "advance",
+        "name": {
+          "zh": "鄄城战役（董口—鄄城—高魁庄—白衣集）",
+          "en": "Juancheng campaign (Dongkou–Juancheng–Gaokuizhuang–Baiyiji)"
+        },
+        "description": {
+          "zh": "1946 年 10 月 27 日夜刘邓主力转移至董口、鄄城一线，29 日至 31 日在鄄城以南高魁庄、富春、任庄、白衣集一带围歼国民党军第 119 旅等部。路线为示意简化。",
+          "en": "On the night of 27 October 1946 the main force moved to Dongkou and Juancheng; from 29 to 31 October it destroyed the 119th Brigade south of Juancheng around Gaokuizhuang, Fuchun, Renzhuang and Baiyiji. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

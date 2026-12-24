@@ -1,5 +1,23 @@
 # 变更记录
 
+## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-11：鏖战鲁西南（858→878 事件 / 227→229 路线）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第十一章「鏖战鲁西南」及原注 [1]—[18]，交叉核对《毛泽东军事文集》第 3 卷、《毛泽东年谱》下卷、《刘伯承军事文选》、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷、《杨伯涛回忆录》、《定陶战役资料汇编》、《中国近代通史》第十卷及《鄄城战役的经过和经验》等公开党史军史资料，**新增 20 条事件（858→878）**、**修订既有 2 条事件**（不改 id/日期/地点）、**新增 2 段路线（227→229）**：
+  - 新增 20 条：`kmt-luxinan-two-pronged-offensive-1946-08`（开封，8 月，军事，徐州、郑州两路钳击鲁西南）、`mao-eight-battles-telegram-1946-08-22`（延安，政策，三四个月准备打七八个大仗）、`reorganized-third-division-changyuan-1946-08-22`（长垣，军事，整编第 3 师集结与赵锡田）、`liu-bocheng-guerrilla-instruction-1946-08-24`（菏泽，军事，小部队游击袭扰）、`liu-deng-concentrates-caoxian-1946-08-28`（曹县，军事，四纵集中 5 万余人、先打整编第 3 师）、`mao-eliminate-third-division-directive-1946-08-29`（延安，政策，先歼整编第 3 师一个旅）、`dingtao-campaign-basic-order-1946-08-31`（曹县，军事，《定陶战役基本命令》）、`mao-congratulates-dingtao-1946-09-07`（延安，政策，定陶战役贺电）、`liu-deng-innerline-report-1946-09-10`（菏泽，军事，内线作战方针报告）、`kmt-wang-jingjiu-luxinan-advance-1946-09`（菏泽，9/12—10/24，军事，王敬久部占定陶、菏泽等城）、`liu-deng-troop-status-report-1946-09-12`（菏泽，军事，四个纵队兵员装备状况报告）、`chiang-removes-liuzhi-1946-09-15`（南京，军事，撤刘峙、顾祝同兼郑州绥署）、`juye-campaign-basic-order-1946-09-29`（巨野，军事，《巨野战役基本命令》）、`longguji-defense-1946-09-29`（巨野龙固集，9/29—10/9，战役，二纵 5、6 旅阻击第 5 军）、`zhangfengji-battle-1946-10-05`（巨野张凤集，10/5—7，战役，围攻整编第 11 师 32 团与吴忠等 180 人）、`liu-deng-oct27-move-to-puyang-1946-10-27`（鄄城董口，10/27—28，军事，主力转移与回马一枪）、`juancheng-campaign-1946-10-29`（鄄城南，10/29—31，战役，围歼第 119 旅、俘刘广信）、`liu-deng-juancheng-report-1946-11-10`（鄄城，军事，《鄄城战役的经过和经验》）、`liu-deng-juye-campaign-summary-1946-11-14`（菏泽，军事，巨野战役初步总结「牛抵角」教训）、`liu-bocheng-interview-storage-territory-1946-11-20`（菏泽，军事，「存人失地，地终可得」谈话）。
+  - 修订既有 2 条：`dingtao-campaign-1946-09-03`（按第十一章重写定陶战役全过程、大杨湖血战、赵锡田被俘、战果与毛泽东贺电）、`juye-campaign-1946-09-29`（补全巨野战役基本命令、龙固集防御、张凤集战斗与刘邓战后总结）。
+  - 新增路线：`second-field-army` #34 鄄城战役（董口—鄄城—高魁庄—白衣集，1946-10-29—10-31，advance，schematic），起点与 `liu-deng-oct27-move-to-puyang-1946-10-27` 0km、终点与 `juancheng-campaign-1946-10-29` 0km；`kmt-forces` #104 国民党军第 119 旅进犯鄄城（菏泽—白衣集—高魁庄，1946-10-29—10-31，advance，schematic），起点与既有 KMT 巨野路线 #54 同端点（菏泽 0km）。既有二纵 #1—#33、KMT #1—#103 与 order 均不改。
+  - 类别：军事 215→229（+14）、政策 115→118（+3）、战役 159→162（+3）；会议 59、政治 244、群众运动 15、外交 51 不变。删除 / 合并：无删除；9/8 刘邓电报、9/19—20 毛刘邓往来电、10/3—4 日扑空、10/16—24 占城等并入相关事件。
+  - 日期异说：本书正文作整编第 11 师「10 月 12 日占领定陶」，与同章 9 月 28 日已由菏泽东进、9 月 29 日巨野战役打响矛盾，按通行战史校正为 9 月 12 日并在 `kmt-wang-jingjiu-luxinan-advance-1946-09` 正文注明。
+  - 语音：逐句核对 `c1s4` 第 10 句（定陶整编第 3 师）、第 14 句（巨野张凤集、龙堌集整编第 11 师与第 5 军）及全故事相关句，与修订/新增事件一致；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：新增事件/路线并扩充 2 条既有事件描述与来源；既有 858 条其余事件 id/日期、既有 227 段路线 order 不改，故事与音频不动，旧客户端可忽略新增事件/路线按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-24-解放战争按书分章-Z1-11-鏖战鲁西南.md`、`docs/conversations/2026-12-24-解放战争按书分章-Z1-11-鏖战鲁西南.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3773 事件 / 1949 路线段；14 故事 / 818 段；liberation-war 878 事件 / 229 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-24-e212a4645164`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-10：两路出击（843→858 事件 / 226→227 路线）
 
 ### Added / Fixed
