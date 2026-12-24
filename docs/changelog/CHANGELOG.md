@@ -1,5 +1,21 @@
 # 变更记录
 
+## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-09：艰难岁月（821→843 事件 / 226 路线不变）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第九章「艰难岁月」及原注 [1]—[22]，交叉核对《毛泽东军事文集》第 3 卷、《毛泽东选集》第 4 卷、《毛泽东年谱》下卷、《中原突围纪事》《中原突围史》《中国人民解放军第二野战军战史》《丹凤县志》，以及任质斌、王树声、邹必兆、李人林、刘庚等回忆，**新增 22 条事件（821→843）**、**无既有事件修改**、**路线维持 226 段**：
+  - 新增 22 条：`min-xuesheng-brigade-turns-north-1946-07-11`（钟祥，军事，襄河分流与3旅北上伏牛山）、`mao-july19-wang-shusheng-telegram-1946-07-19`（延安，政策，鄂西山地建根据地与分散游击）、`shihuaijie-cangyugou-battle-1946-07-21`（谷城石花街，战役，南路军突围后首胜）、`jianghan-military-region-zhushan-1946-07-22`（竹山，军事，占竹山与放弃入川）、`zhongyuan-bureau-yushan-base-directive-1946-08-22`（商南白鲁础，政策，《关于创造豫陕边区根据地的指示》）、`exibei-military-region-established-1946-08-27`（房县，政治，鄂西北军区成立）、`mao-sept10-exibei-telegram-1946-09-10`（延安，政策，坚持鄂西北、克服归队思想）、`wang-feng-arrives-shaanxi-1946-09-18`（丹凤封地沟，政治，汪锋赴陕南）、`eweshan-border-area-organs-1946-09`（丹凤，9 月，政治，豫鄂陕边区党委军区建立）、`li-renlin-jianghan-detachment-1946-09-22`（钟祥转斗湾，军事，东渡襄河开辟大洪山）、`mao-three-month-summary-1946-10-01`（延安，政治，《三个月总结》肯定中原部队）、`zhongyuan-leaders-return-yanan-1946-10-26`（延安，政治，郑位三、陈少敏、李先念等返延安）、`ccp-yanan-zhongyuan-bureau-1946-11-06`（延安，政治，拟在延安设中原局）、`exibei-chefenggou-battle-1946-12`（保康车峰沟，12 月初，战役，警卫团/7团几乎拼光）、`kmt-shaanxi-clearance-1946-12`（丹凤留仙坪等，12 月—1947/1，军事，国民党清剿与无人区）、`li-renlin-cross-yangtze-1947-01-22`（江陵郝穴，军事，渡长江与江南游击支队）、`exibei-lao-guan-wo-meeting-1947-02-04`（远安老观窝，会议，决定分散转移）、`eweshan-main-force-crosses-yellow-river-1947-02-20`（济源，军事，主力北渡黄河到晋城）、`jiangnan-guerrilla-column-1947-02-23`（五峰红鱼坪，军事，张才千李人林会师编江南游击纵队）、`gong-defang-dies-1947-03-23`（丹凤，政治，巩德芳病逝与一门忠烈）、`jincheng-cadre-conference-1947-05-29`（晋城，5/29—8/1，会议，高干会议与中央结论）、`twelfth-column-formed-1947-07`（晋城，7 月下旬，军事，原5师改编12纵与陈毅讲话）。
+  - 类别：军事 203→211（+8）、政治 237→244（+7）、会议 55→57（+2）、政策 107→110（+3）、战役 153→155（+2）；群众运动 15、外交 51 不变。删除 / 合并：无删除；9/2 中原局电、9/6 王树声电、12/8 报告等并入相关事件，9 月/12 月初/7 月下旬等月精度事件已标注。
+  - 路线：**226 段不变**；本章为分散游击、根据地坚持、领导机关转移与游击纵队机动，新增事件均 `routeEvent:false`，既有路线与 order 不改。
+  - 语音：逐句核对 `c1s3` 第 5、13、14 句及后续中原局/陈毅相关段，新增事件与旁白一致；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件；既有 821 条事件 id/日期、既有 226 段路线 order 不改，故事与音频不动，旧客户端可忽略新增事件按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-24-解放战争按书分章-Z1-09-艰难岁月.md`、`docs/conversations/2026-12-24-解放战争按书分章-Z1-09-艰难岁月.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3738 事件 / 1946 路线段；14 故事 / 818 段；liberation-war 843 事件 / 226 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-24-ce73c4873a09`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-08：铁流千里（800→821 事件 / 224→226 路线）
 
 ### Added / Fixed
