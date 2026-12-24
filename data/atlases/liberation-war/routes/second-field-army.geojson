@@ -1296,6 +1296,138 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.1578,
+            31.60727
+          ],
+          [
+            115.4,
+            31.45
+          ],
+          [
+            115.56925,
+            31.28363
+          ],
+          [
+            116.00941,
+            31.19012
+          ],
+          [
+            116.32865,
+            31.24188
+          ],
+          [
+            116.56528,
+            31.35444
+          ],
+          [
+            117.69302,
+            32.53316
+          ],
+          [
+            118.11939,
+            32.57659
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1946-06-29",
+        "endDate": "1946-07-20",
+        "order": 31,
+        "segmentType": "advance",
+        "name": {
+          "zh": "皮定均1旅东路突围（小界岭—金寨—霍山—津浦路—三界）",
+          "en": "Pi Dingjun’s 1st Brigade eastern breakout (Xiaojieling–Jinzhai–Huoshan–Jinpu railway–Sanjie)"
+        },
+        "description": {
+          "zh": "1946 年 6 月 29 日皮定均、徐子荣率中原军区一纵 1 旅突破小界岭，经大牛山、金寨吴家店、霍山青风岭与磨子潭，五昼夜穿越皖中平原，7 月 20 日越过津浦路到达安徽三界、淮南苏皖解放区。路线为示意简化。",
+          "en": "From 29 June 1946 Pi Dingjun and Xu Zirong’s 1st Brigade broke through Xiaojieling, passed Daniu mountain, Wujiadian in Jinzhai, Qingfengling and Mozitan in Huoshan, dashed across the central Anhui plain and on 20 July crossed the Jinpu railway to Sanjie in Anhui and the Huainan base. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.49,
+            33.14
+          ],
+          [
+            110.91185,
+            33.11586
+          ],
+          [
+            109.96333,
+            33.45611
+          ],
+          [
+            109.06844,
+            33.38196
+          ],
+          [
+            109.27528,
+            33.68139
+          ],
+          [
+            108.31,
+            33.31
+          ],
+          [
+            107.58111,
+            33.33889
+          ],
+          [
+            106.91577,
+            33.61896
+          ],
+          [
+            106.77,
+            34.01472
+          ],
+          [
+            106.78972,
+            34.83472
+          ],
+          [
+            107.8213,
+            35.16967
+          ],
+          [
+            107.92,
+            35.5
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1946-07-13",
+        "endDate": "1946-08-29",
+        "order": 32,
+        "segmentType": "advance",
+        "name": {
+          "zh": "359旅北返延安（淅川丹江—镇安—洋县—陇县—宁县屯子镇）",
+          "en": "359th Brigade returns north to Yan’an (Dan River–Zhen’an–Yangxian–Longxian–Tunzi)"
+        },
+        "description": {
+          "zh": "1946 年 7 月 13 日 359 旅在淅川大石桥抢渡丹江，经郧县、山阳、镇安、柞水、宁陕、洋县、留坝、凤县、陇县，8 月 28 日突破西兰公路，8 月 29 日到达甘肃宁县屯子镇与陕甘宁边区警备 3 旅会师。路线为示意简化。",
+          "en": "On 13 July 1946 the 359th Brigade crossed the Dan River at Dashiqiao in Xichuan and moved via Yunxian, Shanyang, Zhen’an, Zhashui, Ningshan, Yangxian, Liuba, Fengxian and Longxian, broke through the Xilan highway on 28 August and reached Tunzi in Ningxian, Gansu, joining the Border Region Garrison 3rd Brigade on the 29th. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

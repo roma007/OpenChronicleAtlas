@@ -1,5 +1,21 @@
 # 变更记录
 
+## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-08：铁流千里（800→821 事件 / 224→226 路线）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第八章「铁流千里」及原注 [1]—[12]，交叉核对《毛泽东军事文集》第 3 卷、《毛泽东年谱》下卷、《王恩茂日记》《皮定均日记》《铁流千里》《中原突围纪事》《中原突围史》《中国人民解放军第二野战军战史》《中国人民解放军战史》第三卷，以及王震、李先念、任质斌、张烽等回忆，**新增 21 条事件（800→821）**、**无既有事件修改**、**新增 2 段路线（224→226）**：
+  - 新增 21 条：`mao-july5-zhongyuan-telegram-1946-07-05`（延安，政策，主力休息与鄂西北豫西南活动）、`zhongyuan-north-route-tangbai-crossing-1946-07-07`（唐河，7/7—8，军事，抢渡唐河白河）、`zhongyuan-north-route-split-1946-07-11`（淅川，军事，北路军分左右翼）、`danshiqiao-cross-danjiang-1946-07-13`（淅川，7/12—13，军事，围攻淅川与抢渡丹江）、`yuhuangshan-nanhuatang-battle-1946-07-17`（郧阳南化塘，战役）、`shangnan-shizhuhe-chuanshuya-1946-07-20`（商南，7/20—21，战役）、`shangyang-changgoukou-xiaohekou-1946-07-20`（山阳，7/20—23，战役，719 团干部牺牲）、`mao-july15-19-telegrams-1946-07-15`（延安，7/15—19，政策）、`bailuchu-meeting-1946-07-23`（商南白鲁础，会议，分散游击）、`zhongyuan-truce-contact-zhou-zijian-1946-07-23`（商南，7/23—25，政治，空投传单与周子健受袭）、`li-xiannian-liuxianping-1946-08-02`（丹凤留仙坪，军事，与陕南游击队会师）、`zhang-wenjin-mission-killed-1946-08-07`（宁陕东江口，8/7—10，政治，谈判代表遇害）、`359-brigade-zhenan-1946-08-02`（镇安，军事）、`359-brigade-shibanya-meeting-1946-08-15`（洋县石板垭，会议，决定返回边区）、`359-brigade-cross-xilan-road-1946-08-28`（长武瓦云寺，战役，突破西兰公路）、`359-brigade-ningxian-join-1946-08-29`（宁县屯子镇，军事，与警备3旅会师）、`359-brigade-returns-yanan-1946-09-27`（延安，政治，返回延安与杨家岭欢迎大会）、`pi-brigade-wujiadian-rest-1946-07-02`（金寨吴家店，7/2—4，军事，大牛山与休整）、`pi-brigade-qingfengling-mozitan-1946-07-09`（霍山磨子潭，7/7—10，战役）、`pi-brigade-maotanchang-plan-1946-07-13`（六安毛坦厂，会议，五昼夜急行军部署）、`pi-brigade-cross-jinpu-1946-07-13`（明光三界，7/13—20，军事，穿越皖中平原、突破津浦路抵达淮南）。
+  - 新增路线：`second-field-army` #31 皮定均 1 旅东路突围（小界岭—金寨—霍山—津浦路—三界，1946-06-29—07-20，advance，schematic）、#32 359 旅北返延安（淅川丹江—镇安—洋县—陇县—宁县屯子镇，1946-07-13—08-29，advance，schematic）；起点/终点均与对应事件 0km，既有 #1—#30 与 order 不改。
+  - 类别：军事 195→203（+8）、政治 234→237（+3）、会议 52→55（+3）、政策 105→107（+2）、战役 148→153（+5）；群众运动 15、外交 51 不变。删除 / 合并：无删除；大牛山与吴家店休整、青风岭与磨子潭、穿越皖中平原与突破津浦路等按同一行动合并。
+  - 语音：逐句核对 `c1s3` 第 5、11、13、14 句及后续延安/津浦路/陕南相关段，与新增事件、路线一致；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件与路线；既有 800 条事件 id/日期、既有 224 段路线 order 不改，故事与音频不动，旧客户端可忽略新增事件/路线按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-24-解放战争按书分章-Z1-08-铁流千里.md`、`docs/conversations/2026-12-24-解放战争按书分章-Z1-08-铁流千里.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3716 事件 / 1946 路线段；14 故事 / 818 段；liberation-war 821 事件 / 226 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-24-0f42a0d73ff5`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-07：中原突围（785→800 事件 / 224 路线不变）
 
 ### Added / Fixed
