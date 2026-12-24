@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-07：中原突围（785→800 事件 / 224 路线不变）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第七章「中原突围」及原注 [1]—[20]，交叉核对《毛泽东军事文集》第 3 卷、《中共中央文件选集》第 16 册、《王恩茂日记》、《皮定均日记》、《中原突围纪事》、《中原突围史》、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷，以及王震、李先念、王树声、张烽、皮定均等回忆，**新增 15 条事件（785→800）**、**修订既有 2 条事件**（不改 id/日期/地点）、**路线维持 224 段**：
+  - 新增 15 条：`zhongyuan-bureau-jan14-request-1946-01-14`（宣化店，1/14—17，政策，告急与长期坚持自力更生）、`luoshan-agreement-1946-01-23`（罗山，政治，《罗山协议》）、`zhongyuan-cadres-meeting-1946-01-28`（宣化店，会议，郑位三总结五条教训）、`ren-zhibin-yanan-report-1946-02`（延安，2 月，政治，任质斌汇报财政困难与复员 2 万要求）、`zhongyuan-bureau-food-crisis-1946-03-13`（宣化店，政治，粮荒告急）、`wang-zhen-yanan-report-1946-03`（延安，3 月，政治，王震汇报与毛泽东「准备重大牺牲」）、`dong-biwu-xuanhuadian-relief-1946-03-30`（宣化店，政治，董必武慰问、8 亿法币救济与复员疏散）、`ccp-apr29-statement-zhongyuan-1946-04-29`（延安，政治，中共中央声明）、`mao-june1-telegram-zhongyuan-1946-06-01`（延安，6/1—10，政策，准备突围作战）、`zhongyuan-bureau-request-breakout-1946-06-21`（宣化店，军事，请求主动突围）、`zhongyuan-breakout-deployment-1946-06-24`（宣化店，6/23—24，军事，分路突围部署）、`zhongyuan-north-route-breakout-1946-06-26`（信阳柳林，6/26—29，军事，北路军突破平汉路）、`xuanhuadian-empty-fort-stratagem-1946-06-25`（宣化店，6/25—29，军事，张体学接防与空城计）、`south-route-breakout-1946-06-25`（大悟山，6/25—7/1，军事，王树声部绕道过平汉路）、`pi-dingjun-1st-brigade-east-1946-06-26`（新县小界岭，6/26—28，军事，皮定均 1 旅阻敌后东进）。
+  - 修订既有 2 条：`wuhan-agreement-1946-05-10`（补 5/8 周恩来抵宣化店、听取李先念汇报、商谈突围复员转移计划，来源增补本书第七章）、`ccp-zhongyuan-breakout-order-1946-06-23`（补 6/21 长电背景与 6/23 毛泽东复电「生存第一，胜利第一」三点原文，来源增补本书第七章）。
+  - 类别：军事 189→195（+6）、政治 228→234（+6）、会议 51→52（+1）、政策 103→105（+2）；战役 148、群众运动 15、外交 51 不变。删除 / 合并：无删除；2/14、3/13 告急电合并入 3/13 粮荒事件；2 月任质斌、3 月王震为月精度事件。
+  - 路线：**224 段不变**。既有 `second-field-army` #3「中原突围（宣化店—陕南，1946-06-26—07-29）」覆盖北路军主方向，`kmt-forces` #1/#14 覆盖围攻追击；新增 `zhongyuan-north-route-breakout-1946-06-26` 置 `routeEvent:true` 对接 #3。南路军与皮旅 6/25—6/28 分段路线留待 Z1-08「铁流千里」按完整行军统一拆分，避免半段断头或重复；其余新增事件 `routeEvent:false`。
+  - 语音：逐句核对 `c1s3` 第 1、2、4、5、13、14 句及后续中原局相关段，修订/新增事件与旁白一致；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件与扩充两条既有事件描述/来源；既有 785 条其余事件 id/日期、既有 224 段路线 order 不改，故事与音频不动，旧客户端可忽略新增事件按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-24-解放战争按书分章-Z1-07-中原突围.md`、`docs/conversations/2026-12-24-解放战争按书分章-Z1-07-中原突围.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3695 事件 / 1944 路线段；14 故事 / 818 段；liberation-war 800 事件 / 224 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-24-0ee7d1c226a6`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-06：坚持中原（765→785 事件 / 220→224 路线）
 
 ### Added / Fixed
