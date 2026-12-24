@@ -1,5 +1,21 @@
 # 变更记录
 
+## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-06：坚持中原（765→785 事件 / 220→224 路线）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第六章「坚持中原」及原注 [1]—[16]，交叉核对《毛泽东年谱》下卷、《刘少奇年谱》上卷、《毛泽东军事文集》第 2 卷、《毛泽东选集》第 4 卷、《王恩茂日记》、《中共中央文件选集》第 15 册、《中原突围纪事》、《中原突围史》、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷，**新增 20 条事件（765→785）**、**不改既有事件**、**新增 4 段路线（220→224）**：
+  - 新增 20 条事件：`mao-ewan-expand-base-1945-08-10`（延安，政策，指示郑李扩大鄂豫皖、准备应付内战）、`ewan-central-bureau-established-1945-08-12`（延安，政治，鄂豫皖中央局成立）、`xin-four-army-5th-division-regroup-1945-09-04`（礼山大悟山，军事，5师整编主力）、`wang-zhen-359-brigade-turns-north-1945-09-07`（大庾，军事，359旅北返与5师靠拢）、`ccp-sept10-henan-5th-directive-1945-09-10`（延安，政策，河南军区与5师留在黄河以南）、`zheng-li-big-battle-plan-1945-09-22`（礼山，9/22—24，军事，集中主力打大仗方针）、`henan-military-region-southward-1945-09-30`（登封，9/30—10/25，军事，河南军区南下桐柏）、`ccp-oct12-post-shuangshi-directive-1945-10-12`（延安，政策，豫鄂仍照原定方针）、`5th-division-tongbai-offensive-1945-10-17`（新野，10/17—11/1，战役，5师出击桐柏枣阳新野）、`three-forces-join-tongbai-1945-10-25`（桐柏，10/25—11/2，军事，三支部队会师）、`zhongyuan-military-region-established-1945-10-30`（桐柏，政治，中原局与中原军区成立）、`mao-kmt-offensive-truth-1945-11-05`（延安，政治，《国民党进攻的真相》）、`tongbai-campaign-second-phase-1945-11-09`（枣阳，11/9—12/16，战役，桐柏战役第二阶段）、`qiyi-battle-1945-12-14`（祁仪，12/14—15，战役）、`zhongyuan-transfer-decision-1945-12-19`（延安，12/19—25，政策，主力东移与留人坚持决策）、`first-column-east-transfer-1945-12-21`（光山，12/21—1946/1/6，军事，一纵东进大别山）、`second-column-bureau-east-transfer-1945-12-21`（唐河，12/21—1946/1/4，军事，中原局与二纵东移宣化店）、`zhongyuan-bureau-cadres-meeting-1946-01-01`（礼山陈家湾，会议）、`zhongyuan-bureau-decides-stay-1946-01-08`（宣化店，1/8—9，政策，决定全部原地坚持）、`kmt-47th-army-seizes-guangshan-1946-01-10`（光山，军事，47军抢在停火前占光山）。
+  - 新增路线：`second-field-army` #27 河南军区部队南下桐柏（登封—泌阳—桐柏，9/30—10/25，advance，schematic）、#28 5师主力出击桐柏枣阳新野（10/17—11/1）、#29 中原军区第一纵队东进大别山（祁仪—息县—光山，12/21—1/6）、#30 中原局机关与第二纵队东移宣化店（唐河—应山—宣化店，12/21—1/4）；既有 #1—#26 与 order 不改。5 条 routeEvent:true 事件（河南军区南下、5师出击、三军会师、一纵东进、二纵东移）与路线端点 0km 对齐；其余事件 `routeEvent:false`。
+  - 类别：军事 181→189（+8）、政治 225→228（+3）、会议 50→51（+1）、政策 98→103（+5）、战役 145→148（+3）；群众运动 15、外交 51 不变。删除 / 合并：无删除，无既有事件修改。
+  - 语音：核对既有相关段 `c1s3`（第 4—5 句）及后续中原局相关段，第六章 1945—1946 年史实与 1946 年 6 月围攻宣化店叙述衔接、无矛盾；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件与路线；既有 765 条事件 id/日期、既有 220 段路线 order 不改，故事与音频不动，旧客户端可忽略新增事件/路线按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-24-解放战争按书分章-Z1-06-坚持中原.md`、`docs/conversations/2026-12-24-解放战争按书分章-Z1-06-坚持中原.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3680 事件 / 1944 路线段；14 故事 / 818 段；liberation-war 785 事件 / 224 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-24-7c78fdcdf951`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-05：黄河归故斗争（749→765 事件 / 220 路线不变）
 
 ### Added / Fixed
