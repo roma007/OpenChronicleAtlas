@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-05：黄河归故斗争（749→765 事件 / 220 路线不变）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第五章「黄河归故斗争」及原注 [1]—[14]，交叉核对《黄河归故斗争资料选》（王传忠主编，山东大学出版社，1987）所收王化云《回忆黄河归故谈判中的斗争》、《开封会议记录》、《邯郸黄河问题会议记录》、《黄河志》卷一《黄河大事记》、《周恩来年谱》、《刘少奇年谱》上卷、陶述曾《谈黄河复堵工程》（《大公报》1946-08-12），以及黄河网《大河留声·人民治理黄河80年（20）（7）》、山东黄河网《人民治理黄河80年的菏泽印记》、聊城党史史志网《聊城解放区的复堤自救和河防斗争》、河南省政府《简明河南党史》等公开资料，**新增 16 条事件（749→765）**、**修订既有 2 条事件**（不改 id/日期/地点）、**路线维持 220 段**：
+  - 新增 16 条：`jiluyu-yellow-river-old-course-committee-1946-02-22`（菏泽，政治，成立故道管理委员会/后改冀鲁豫黄河水利委员会）、`kaifeng-yellow-river-agreement-1946-03-23`（开封，3/23—4/7，政治，《开封协议》）、`yellow-river-old-course-survey-1946-04-08`（菏泽，4/8—4/15，政治，联合勘察故道）、`heze-yellow-river-agreement-1946-04-16`（菏泽，政治，《菏泽协议》）、`ccp-spokesman-yellow-river-statement-1946-05-10`（延安，政治，中共中央发言人谈话）、`nanjing-yellow-river-agreement-1946-05-18`（南京，政治，《南京协议》与六条口头协议）、`jiluyu-bohai-dike-repair-1946-05-26`（菏泽，政治，两区 43 万民工开工复堤）、`huayuankou-first-closure-fails-1946-06-29`（郑州花园口，政治，第一次堵口失败）、`liu-shaoqi-yellow-river-supervision-telegram-1946-07-06`（延安，政策，提议派小组监督堵口）、`kaifeng-yellow-river-talks-breakdown-1946-07-12`（开封，政治，开封会谈破裂与筑横堤声明）、`shanghai-yellow-river-agreement-1946-07-18`（上海，7/18—21，政治，《上海协议》）、`chiang-order-yellow-river-closure-1946-11-29`（南京，军事，蒋介石连电催逼堵口）、`handan-yellow-river-conference-1947-01-03`（邯郸，会议，滕代远驳斥塔德）、`dong-e-yellow-river-conference-1947-03-11`（东阿，会议，河防指挥部与治黄会议）、`huayuankou-closure-1947-03-15`（郑州花园口，政治，合龙与黄水归故受灾）、`jiluyu-dike-self-rescue-1947-05-03`（鄄城临濮集，5/3—7/23，政策，「一手拿枪，一手拿锨」30 万人修堤自救）。
+  - 修订既有 2 条：`three-person-group-xinxiang-1946-03-03`（补周恩来听取黄河归故汇报、会晤赵守钰并商定直接与冀鲁豫分区政府谈判）、`luyuxi-campaign-1947-06-30`（补黄河归故背景、四个纵队约十二万人、濮阳至东阿/张秋至临濮河段；来源增补本书第五章）。
+  - 类别：政治 214→225（+11）、政策 96→98（+2）、军事 180→181（+1）、会议 48→50（+2）；战役 145、群众运动 15、外交 51 不变。删除 / 合并：无删除；新增事件内部合并 3/3 河防指挥部与 3/11 东阿会议，5/4 报告并入 5/10 谈话背景。
+  - 路线：**220 段不变**；新增事件均 `routeEvent:false`（谈判、治黄机构、复堤工程），6/30 强渡黄河由既有 `luyuxi-campaign-1947-06-30` 与 `second-field-army` #5 覆盖。
+  - 语音：逐句核对 `c2s4`（第 1—2 句）、`c17s2`（第 3 句）等含黄河句，修订后与旁白一致；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件与扩充两条既有事件描述/来源；既有 749 条事件 id/日期、既有 220 段路线 order 不改，故事与音频不动，旧客户端可忽略新增事件按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-24-解放战争按书分章-Z1-05-黄河归故斗争.md`、`docs/conversations/2026-12-24-解放战争按书分章-Z1-05-黄河归故斗争.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3660 事件 / 1940 路线段；14 故事 / 818 段；liberation-war 765 事件 / 220 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-24-5cd644d57048`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-04：和平民主新阶段（729→749 事件 / 218→220 路线）
 
 ### Added / Fixed
