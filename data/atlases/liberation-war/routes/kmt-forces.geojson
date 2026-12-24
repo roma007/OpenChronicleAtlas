@@ -4168,6 +4168,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.4208,
+            36.4759
+          ],
+          [
+            114.46,
+            36.42
+          ],
+          [
+            114.495,
+            36.375
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1945-10-31",
+        "endDate": "1945-11-02",
+        "order": 103,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "平汉战役·马法五部南突被围（马头—旗杆章）",
+          "en": "Pinghan campaign: Ma Fawu's breakout south and encirclement (Matou–Qiganzhang)"
+        },
+        "description": {
+          "zh": "1945 年 10 月 30 日下午马法五决定抗命南撤，31 日晨率第 40、30 军余部逐村掩护向南突围，当日下午被围于临漳旗杆章（章里集）、辛庄、马营一带，11 月 1 日马法五被俘，至 2 日残部被歼。路线为示意简化。",
+          "en": "On October 31 Ma Fawu broke out southward but was encircled at Qiganzhang and neighbouring villages; he was captured on November 1 and his remaining forces destroyed by November 2. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

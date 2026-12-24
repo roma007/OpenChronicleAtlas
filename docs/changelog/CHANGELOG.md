@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-03：平汉战役军政双胜（713→729 事件 / 215→218 路线）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第三章「平汉战役军政双胜」及原注 [1]—[25]，并参照《刘少奇选集》上卷、《毛泽东文集》第 4 卷、《刘伯承军事文选》、《邓小平文选》第 3 卷、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷、《秦基伟回忆录》《邯郸起义》（王定南、李达、田玉峰等回忆）、《解放战争时期国民党军起义投诚》冀晋察绥平津地区卷，以及人民网/中国共产党新闻网、中国军网、中央党史和文献研究院、中新网、陕西省图书馆、邯郸党史网、邯郸文化网、邢台市委党史研究室等公开资料，**新增 16 条事件（713→729）**、**修订扩充 4 条既有事件**（不改 id、既有日期）、**新增 3 段路线（215→218）**：
+  - 新增：`kmt-zhengzhou-military-conference-1945-09-19`（郑州，会议，9/19 胡宗南军事会议）、`gao-shuxun-secret-contact-1945-09`（黎城，政治，9 月中旬、`datePrecision: month`）、`xingtai-liberation-1945-09-24`（邢台，战役，9/23 夜总攻—24 日晨结束）、`handan-liberation-1945-10-04`（邯郸，战役，10/1 夜外围—10/4 总攻）、`chen-zaidao-jinan-column-east-1945-10-07`（邯郸，军事，冀南 8000 人东调）、`jinjiluyu-four-columns-reorganization-1945-10-07`（涉县赤岸村，军事，四个野战纵队）、`liu-deng-chian-pinghan-deployment-1945-10-10`（涉县赤岸村，军事）、`jinjiluyu-no8-operational-order-1945-10-16`（涉县赤岸村，军事，路东军/路西军）、`mao-pinghan-campaign-instruction-1945-10-17`（延安，军事，准备一个半月以上、歼八万顽军一半左右）、`liu-bocheng-pinghan-tactical-instruction-1945-10-17`（涉县赤岸村，军事，《平汉战役某些战术问题的指示》）、`pinghan-yuecheng-battle-1945-10-21`（磁县岳城，战役，10/21—22 夜袭失利）、`pinghan-cuiqu-battle-1945-10-23`（邯郸崔曲村，战役，10/23—26 阻击与 25 夜反击）、`li-da-jing-renqiu-matou-negotiation-1945-10-27`（邯郸马头镇，政治，李达/靖任秋越火线谈判）、`pinghan-general-offensive-1945-10-28`（邯郸崔曲、阎家浅，战役，10/28—30 总攻）、`gao-shuxun-uprising-1945-10-30`（邯郸马头镇，军事，高树勋率新 8 军起义）、`mafawu-captured-1945-11-01`（临漳旗杆章（章里集），战役，10/31 被围—11/1 马法五被俘）。
+  - 修订既有 4 条：`zengkelin-yanan-report-1945-09-14`（补贝鲁罗索夫、政治局会议、向北发展向南防御、指定林彪）、`northward-development-southward-defense-1945-09-19`（补 9/17 刘少奇电、9/19 政治局会议与《目前任务和战略部署》调兵数）、`kmt-advance-pinghan-1945-10-10`（补 10/14 自新乡出发、10/19 丰乐镇/倪辛庄渡河、20 日北岸桥头阵地、22 日主力渡河占磁县）、`handan-campaign-1945-10-24`（保留 id 与日期 10/24—11/2，按本书重写全过程与战果：起义 1 万、毙伤 3,000 余、俘将官 6 名及部下 17,040、步枪 5,273 支/轻重机枪 971 挺/迫击炮 87 门等、我伤亡 4,708；修正马法五 10/31 被围、11/1 被俘）；四条来源增补本书第三章。
+  - 新增路线：`second-field-army` #23（邢台—邯郸，9/20—10/4，advance）、#24（岳城—崔曲，10/21—10/26，advance）；`kmt-forces` #103（马头—旗杆章，10/31—11/2，retreat）。既有 #1/#2/#10/#21/#22 与既有 order 均未改；#23/#24/#103 端点与对应新增事件 0km，`precision: schematic`。
+  - 类别：战役 134→140（+6）、军事 170→177（+7）、政治 209→211（+2）、会议 45→46（+1）；政策 89、外交 51、群众运动 15 不变。删除 / 合并：无。
+  - 语音：逐句核对受影响段 `c0s2`（第 10 句）与 `c0s3`（第 4、6、10、11 句），均与修订后史实一致；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件/路线与扩充既有事件描述和来源；既有 713 条事件 id/日期、既有路线 order 不改，故事与音频不动，旧客户端可忽略新增事件与可选字段按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-24-解放战争按书分章-Z1-03-平汉战役军政双胜.md`、`docs/conversations/2026-12-24-解放战争按书分章-Z1-03-平汉战役军政双胜.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3624 事件 / 1938 路线段；14 故事 / 818 段；liberation-war 729 事件 / 218 路线段 / 15 实体）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-24-5c2a4b7658c5`；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-23 · 按《解放战争（六册）》分章补全 Z1-02：针锋相对战上党（703→713 事件 / 210→215 路线）
 
 ### Added / Fixed

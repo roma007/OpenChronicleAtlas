@@ -940,6 +940,82 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.504,
+            37.07
+          ],
+          [
+            114.55,
+            36.85
+          ],
+          [
+            114.49,
+            36.61
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1945-09-20",
+        "endDate": "1945-10-04",
+        "order": 23,
+        "segmentType": "advance",
+        "name": {
+          "zh": "太行、冀南部队解放邢台、邯郸",
+          "en": "Taihang and Jinan forces liberate Xingtai and Handan"
+        },
+        "description": {
+          "zh": "1945 年 9 月 20 日秦基伟率太行第一支队南下会合冀南第四分区部队攻邢台，9 月 24 日解放邢台；随后集中太行第一支队和冀南第三、四、五、六分区部队近万人，在王宏坤指挥下于 10 月 4 日解放邯郸。路线为示意简化。",
+          "en": "In late September 1945 Qin Jiwei's Taihang and Jinan forces took Xingtai; Wang Hongkun then commanded nearly 10,000 troops to capture Handan on October 4. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.2144,
+            36.2893
+          ],
+          [
+            114.35,
+            36.42
+          ],
+          [
+            114.5245,
+            36.5262
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1945-10-21",
+        "endDate": "1945-10-26",
+        "order": 24,
+        "segmentType": "advance",
+        "name": {
+          "zh": "平汉战役·一纵岳城阻击战与崔曲反击（岳城—崔曲）",
+          "en": "Pinghan campaign: 1st Column's blocking battle at Yuecheng and counterattack at Cuiqu"
+        },
+        "description": {
+          "zh": "1945 年 10 月 21 日夜一纵夜袭岳城失利，随后主力撤至邯郸以南屯庄、崔曲、夹堤一线阻击国民党军第 40 军第 106 师，25 日夜以第 2、3 旅从侧后反击，迫使其退回崔曲，完成六天阻击任务。路线为示意简化。",
+          "en": "After the failed night raid on Yuecheng, the 1st Column blocked the 106th Division at Cuiqu and Tunzhuang and counterattacked on the night of October 25. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
