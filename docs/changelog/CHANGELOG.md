@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-26 · 按《解放战争（六册）》分章补全 Z1-32：突破天堑追残敌（1276→1296 事件 / 363→364 路线；c31s2 校正南昌归属并重录）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第三十二章「突破天堑追残敌」及原注 [1]—[21]，交叉核对《渡江战役》（历史资料丛书）、《毛泽东年谱》下卷第 460—461 页、刘仲容、宋希濂、杨树标《蒋介石传》、三野战史第 337—339 页、赵兰田《渡江纪要》、李基中、15 军战史、李达、欧阳秉琰、孟恒昌、唐兴顺、11 军/16 军/17 军总结与报告、《刘伯承军事文选》第 523—524 页、《邓小平文选》第 1 卷第 138 页、二野战史、战史第三卷、全国解放战争史、中国近代通史第十卷等（2026-12-26 核对），**新增 20 条事件（1276→1296）**、**修订既有事件 10 条**、**新增 1 段路线（363→364）**：
+  - 新增 20 条：`mao-apr10-delay-crossing-1949-04-10`（西柏坡，军事，4/10—11，和谈影响推迟渡江、总前委陈江水粮柴、4/11 推迟一周至 22 日）、`li-zongren-liu-zhongrong-river-division-1949-03-01`（北平香山，政治，月精度，划江而治、刘仲容、毛「办不到」）、`chiang-xikou-mar24-military-reflection-1949-03-24`（溪口，政治，军队意志薄弱腐败、嘱宋希濂守鄂西）、`ccp-mar26-peiping-talk-notice-1949-03-26`（北平香山，政治，4/1 谈判通知与代表）、`li-zongren-apr19-reject-peace-1949-04-19`（南京，政治，和谈指导委员会否决、白拒签、蒋骂张治中）、`deng-xiaoping-apr17-crossing-telegrams-1949-04-17`（瑶岗，军事，4/17 两电、4/18 毛复电 20 日攻击 22 日总攻）、`san-ye-middle-group-apr20-crossing-1949-04-20`（荻港，战役，24/25/27 军裕溪口—枞阳镇、10 师 28 团、宽 120 纵深 20 公里）、`kmt-yangtze-collapse-wuhu-liu-ruming-1949-04-21`（芜湖，军事，88 军 313 师、刘汝明 8 兵团撤退）、`er-ye-west-group-apr21-crossing-1949-04-21`（枞阳，战役，二野西集团 300 门炮、11 军鸭儿沟大坝渡口）、`15th-corps-huayang-crossing-1949-04-21`（望江华阳镇，战役，44 师百余船雨夜 30 分钟、22 日 3 时、陈赓日记）、`er-ye-apr22-crossing-report-1949-04-22`（桐城，军事，22 日 5 时前指电报、21 日 21 时 16 团）、`liu-bocheng-apr23-south-zhegan-order-1949-04-23`（桐城，军事，改向浙赣线指示）、`11th-corps-destroy-174th-division-jigonggang-1949-04-23`（贵池，战役，95/94 团鸡公岗俘 1200）、`er-ye-pursuit-mountain-rain-1949-05-01`（上饶，军事，四兵团冒雨、16 军十天淋雨骡马跌死 30 余、139 团九都徒涉）、`17th-army-yushan-hecun-battle-1949-05-04`（玉山，战役，49/50 师、贺村公路十余里俘虏）、`11th-corps-pursuit-jinhua-lisui-1949-05-04`（丽水，战役，三猛三快、日行 120—190 里、丽水俘 3600 余）、`er-ye-may14-rest-deployment-1949-05-14`（上饶，军事，进至丽水青田古田南平南城与休整部署）、`dujiang-campaign-results-1949-05-27`（上海，战役，42 天歼 11 军部 46 师 43 万余人、二野 10 万余、我军伤亡 6 万余）、`liu-bocheng-nanjing-report-1949-05-27`（南京，军事，直出浙赣线割断蒋桂）、`deng-xiaoping-aug4-ncppcc-report-1949-08-04`（北平，政治，新政协筹备会总结报告）。
+  - 修订 10 条：`peiping-peace-talks-1949-04-01`、`ccp-peace-draft-first-meeting-1949-04-13`、`ccp-final-peace-agreement-1949-04-15`、`kmt-rejects-peace-agreement-1949-04-16`、`ccp-order-advance-nationwide-1949-04-21` 补和谈最新细节；`anqing-crossing-1949-04-21` 与 `er-ye-cross-yangtze-1949-04-21` 补中集团/西集团渡江详情；`nanchang-liberation-1949-05-22` **更正为第二野战军第四兵团 13 军 37 师在陈赓指挥下解放南昌（四野 12 兵团 5/16 渡江配合）**；`ccp-dujiang-pursuit-1949-04-22`、`dujiang-campaign-1949-04-20` 补二野千里追歼与 42 天战果；十条均保留 id、日期、地点、实体、类别、`routeEvent`。
+  - 路线 +1 段（363→364）：`second-field-army` #111 第二野战军浙赣线追击（贵池—上饶—衢州—丽水，1949-04-23—05-14，advance）；起终点分别与歼 174 师、丽水追击事件点重合；未新增 allowlist 例外。
+  - 类别：新增军事 +8、政治 +5、战役 +7；军事 440→448、政治 281→286、战役 265→272，会议 83、政策 141、群众运动 15、外交 51 不变。3 条 `routeEvent:true`、17 条 `routeEvent:false`；19 条日精度、1 条月精度（代表日 3 月 1 日）。
+  - 语音：`c31s2` 原句「5月22日第四野战军进占南昌」与本章冲突，同批改为「5月22日第二野战军第四兵团13军37师在陈赓指挥下解放南昌」并调整前句；以 Edge TTS `zh-CN-YunjianNeural`（`STORY_LOUDNORM=1`）重录 `c31s2`，重建 timing 与 story JSON/cues：全故事 21160.7→21163.2s。`check:story --strict` 未绑定地名 3 处（c2s7 保定、c7s2 芜湖、c24s1 保定），J1 无命中 0、J2/J3/J4 全 0；`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：新增 20 条事件与 1 段路线、修订 10 条事件 summary/description/sources，不删除、不重命名既有事件 id 与路线 order，既有事件日期、地点、实体、类别语义及既有路线几何不改；旧客户端可忽略新增事件/路线继续读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-26-解放战争按书分章-Z1-32-突破天堑追残敌.md`、`docs/conversations/2026-12-26-解放战争按书分章-Z1-32-突破天堑追残敌.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 4191 事件 / 2084 路线段；14 故事 / 818 段；liberation-war 1296 事件 / 364 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads`、`check:route-time --fail --days 15`、`check:land` 全 0；`check:story --strict`（123 段 / 1116 句 / 21163.2s，J1 无命中 0、J2/J3/J4 全 0，未绑定地名 3 处）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-d2d0a9f2cccf`（manifest `updatedAt` 2026-12-25，同步 `search-index.json` 与 `index.json`）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、Web 与桌面构建（串行）通过后发布。
+
 ## 2026-12-26 · 按《解放战争（六册）》分章补全 Z1-31：打过长江去（1260→1276 事件 / 362→363 路线；旁白核对无需改）
 
 ### Added / Fixed

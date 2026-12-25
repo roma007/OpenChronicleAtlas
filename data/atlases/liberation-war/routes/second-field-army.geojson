@@ -4772,6 +4772,48 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.49,
+            30.66
+          ],
+          [
+            117.97,
+            28.45
+          ],
+          [
+            118.87,
+            28.97
+          ],
+          [
+            119.92,
+            28.45
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1949-04-23",
+        "endDate": "1949-05-14",
+        "order": 111,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第二野战军浙赣线追击（贵池—上饶—衢州—丽水）",
+          "en": "Second Field Army pursues along the Zhejiang–Jiangxi line (Guichi–Shangrao–Quzhou–Lishui)"
+        },
+        "description": {
+          "zh": "1949年4月23日二野改变方向直下浙赣线：三兵团向徽州、五兵团向衢州、四兵团向上饶；5月4—5日17军玉山贺村，11军33师丽水，5月14日进至丽水青田古田南平南城；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
