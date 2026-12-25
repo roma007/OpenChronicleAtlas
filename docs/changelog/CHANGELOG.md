@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-20：在大别山站住脚（1034→1057 事件 / 283→296 路线，旁白核对无需改）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第二十章「在大别山站住脚」及原注 [1]—[29]，交叉核对《邓小平文选》第 1、3 卷、《毛泽东军事文集》第 4 卷、《陈再道回忆录》、《中国人民解放军第二野战军战史》第 193 页、《中国人民解放军战史》第三卷、《中国近代通史》第十卷、《军政往来》第 48、56 期、《刘伯承军事文选》、《南征年历》、杨国宇、李震《棉衣歌》、一纵司令部《高山铺之战》、苏振华／陈锡联谈话、何渠若、陈鹤桥、国防部网／中国国防报《“口袋”歼敌的高山铺战役》等（2026-12-25 核对），**新增 23 条事件（1034→1057）**、**无既有事件修订**、**新增 13 段路线（283→296）**：
+  - 新增 23 条：`deng-create-dabieshan-base-directive-1947-08-27`（光山，政策，邓小平起草《创建巩固的大别山根据地》）、`guangshan-beixiangdian-cadre-meeting-1947-08-31`（光山北向店，会议，邓小平形势任务报告与《军政往来》复刊）、`kmt-encircle-dabieshan-sep-1947`（南京，军事，月精度，蒋介石调兵围攻大别山）、`shangcheng-hefengqiao-battle-1947-09-07`（商城北河凤桥，战役，二纵初试山地战受挫、彭学桂牺牲）、`dabieshan-discipline-xiaojiangwan-1947-09-10`（新县小姜湾，会议，整顿纪律与三条纪律）、`mao-sep11-telegram-dabieshan-1947-09-11`（佳县朱官寨，军事，避开桂系、歼灭中央系及滇军）、`dabieshan-lightening-directive-1947-09-19`（新县大别山，军事，精简轻装与埋炮）、`shangcheng-zhongpu-battle-1947-09-19`（商城西中铺，战役，中铺全歼58师新10旅29团）、`hushanpu-battle-1947-09-25`（光山斛山铺，战役，围85师未成）、`wangdawan-conference-1947-09-27`（光山王大湾，会议，反右倾「安卵子会」）、`san-zong-wanxi-expansion-1947-09`（安徽六安，军事，月精度，三纵皖西展开）、`chen-su-cross-longhai-1947-09-27`（河南兰封，军事，华野越陇海路向豫皖苏）、`liu-deng-sep30-telegram-chensu-1947-09-30`（光山，军事，拟向黄麻及长江沿岸转进）、`mao-oct4-8-telegrams-dabieshan-1947-10-04`（佳县神泉堡，军事，10-4/10-8 毛电与 10-6 刘邓长电）、`zhangjiadian-battle-1947-10-08`（安徽张家店，战役，三纵全歼88师62旅4000余人）、`qiting-lijiaji-battles-1947-10-09`（湖北歧亭李家集，战役，歼56师等部与刘伯承《提高信心加强斗志》）、`zhongyuanju-xinzhou-directive-1947-10-12`（新洲总路嘴，政策，放手发动群众分浮财分田地）、`dabieshan-fenfu-left-errors-1947-10`（大别山，政治，月精度，打土豪分浮财左倾急性病）、`liu-deng-oct20-disperse-yangtze-1947-10-20`（蕲春漕河，军事，半月分散长江沿岸解决棉衣）、`gaoshanpu-battle-1947-10-26`（蕲春高山铺，战役，全歼40师及82旅1.26万余人）、`gaoshanpu-postbattle-discipline-1947-10-28`（高山铺，政治，俘虏审查不严与整顿搜腰包发洋财）、`dabieshan-cotton-clothes-1947-11`（黄梅蕲春，军事，月精度，借布打白条与全军自制棉衣）、`liu-deng-dabieshan-stand-firm-summary-1947-11`（新县，军事，月精度，站住脚总结与代价）。
+  - 路线 +13 段（283→296）：`second-field-army` #62 商城北河凤桥（9-07—9-09）、#63 商城、中铺（9-17—9-19）、#64 光山斛山铺（9-25—9-26）、#65 三纵皖西展开（9-01—9-30）、#66 张家店（10-08—10-09）、#67 高山铺（10-20—10-27）、#68 歧亭柳子港李家集（10-09—10-10）；`kmt-forces` #132 58/48师援商城（9-07—9-09 advance）、#133 58师守商城/中铺（9-17—9-19 defense）、#134 85师犯斛山铺（9-25—9-26 advance）、#135 56/52师守歧亭李家集（10-08—10-10 defense）、#136 62旅进张家店（10-08—10-09 advance）、#137 40师82旅进高山铺（10-25—10-27 advance）；未新增 allowlist 例外。
+  - 类别：新增政策 +2、会议 +3、军事 +10、战役 +6、政治 +2；政策 132→134、会议 65→68、军事 299→309、战役 215→221、政治 257→259，群众运动 15、外交 51 不变。新增 8 条 `routeEvent:true`、15 条 `routeEvent:false`，5 条月精度事件取代表日并标 `datePrecision:'month'`。
+  - 日期与地点异说：9 月初国民党军围攻大别山、三纵皖西展开、分浮财左倾、11 月初棉衣、11 月底站住脚总结均无具体日，取月精度代表日；8/27 徐围子、9/11 与 10/4—8 电报、9/27 华野越陇海路（取兰封陇海路示意）等未记明确地点者均注明示意；高山铺本书歼 12,600 余人、俘 9,500 人，与国防部网／中国国防报 1.2 万余人、5 个团相合。
+  - 语音：检索全故事大别山、商城、河凤桥、中铺、斛山铺、白雀园、王大湾、小姜湾、北向店、张家店、高山铺、歧亭、李家集、棉衣、整40师、整85师等关键词，未发现涉及本章具体内容的既有旁白句；`c17s2`/`c2s4` 仅涵盖 8·27 到达大别山及汝河等前置段，与新增事件相容，**不改文案、不重录音频、不动 timing/cues 与配乐**。新增「河南民权」地名曾使 `c25s1` 多出「民权」未绑定提示，已改为兰封示意，`check:story --strict` 恢复保留 4 处基线旧句地名提示；`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增 23 条事件与 13 段路线，无既有事件修订、无删除/重命名，既有事件 id/日期/地点/实体/类别语义及既有路线 order 与几何全部不变；旧客户端可忽略新增事件与路线继续读取原数据。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-25-解放战争按书分章-Z1-20-在大别山站住脚.md`、`docs/conversations/2026-12-25-解放战争按书分章-Z1-20-在大别山站住脚.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3952 事件 / 2016 路线段；14 故事 / 818 段；liberation-war 1057 事件 / 296 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21150.9s，J1 无命中 0、J2/J3/J4 全 0，保留 4 处基线旧句地名提示）、`check:kmt --atlas liberation-war --strict` 266 句 + 169 例外、缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-309f8a018f70`（manifest `updatedAt` 2026-12-25，同步 `search-index.json` 与 `index.json`）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build`（串行）通过。
+
 ## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-19：千里跃进大别山（1016→1034 事件 / 278→283 路线，旁白 c2s4 校正汝河日期并重录）
 
 ### Added / Fixed
