@@ -1362,6 +1362,116 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.09,
+            32.68
+          ],
+          [
+            112.16,
+            32.65
+          ],
+          [
+            112.09,
+            32.68
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1948-05-07",
+        "endDate": "1948-05-09",
+        "order": 34,
+        "segmentType": "advance",
+        "name": {
+          "zh": "华野十纵由侯集增援邓县（邓县—侯集—邓县）",
+          "en": "Huaye 10th Column reinforces Dengxian from Houji"
+        },
+        "description": {
+          "zh": "华野十纵完成南阳阻击后从侯集抽调一个师到邓县增援，参加5月9日黄昏总攻；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.09,
+            32.68
+          ],
+          [
+            111.67,
+            32.38
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1948-05-14",
+        "endDate": "1948-05-17",
+        "order": 35,
+        "segmentType": "advance",
+        "name": {
+          "zh": "华野十纵与二纵南下光化老河口（邓县—老河口）",
+          "en": "Huaye 10th Column and 2nd Column move south to Guanghua and Laohekou"
+        },
+        "description": {
+          "zh": "华野十纵宋时轮部与二纵由邓县共同南下，5月14—17日参加光化、老河口战斗；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.82,
+            33.04
+          ],
+          [
+            112.95,
+            33.05
+          ],
+          [
+            112.82,
+            33.04
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1948-06-01",
+        "endDate": "1948-06-03",
+        "order": 36,
+        "segmentType": "advance",
+        "name": {
+          "zh": "华野十纵赴马刘营合围58师（马刘营—社旗—马刘营）",
+          "en": "Huaye 10th Column joins the encirclement of the 58th Division at Maliuying"
+        },
+        "description": {
+          "zh": "6月2日华野十纵和中野二纵赶到马刘营，与四纵合围并全歼58师；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

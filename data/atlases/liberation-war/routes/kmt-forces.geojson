@@ -6046,6 +6046,78 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.67,
+            32.38
+          ],
+          [
+            111.63,
+            32.42
+          ],
+          [
+            111.67,
+            32.38
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-05-14",
+        "endDate": "1948-05-17",
+        "order": 148,
+        "segmentType": "defense",
+        "name": {
+          "zh": "国民党军第104旅、163旅守备光化老河口（光化—老河口—冷集）",
+          "en": "Nationalist 104th and 163rd Brigades defend Guanghua and Laohekou"
+        },
+        "description": {
+          "zh": "国民党第104旅和163旅一部守备光化、老河口，17日夜104旅经襄樊批准渡河逃往冷集，163旅先逃弃船；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.78,
+            33.05
+          ],
+          [
+            112.82,
+            33.04
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-05-31",
+        "endDate": "1948-06-03",
+        "order": 149,
+        "segmentType": "defense",
+        "name": {
+          "zh": "国民党军整58师退守马刘营（桥头镇—马刘营）",
+          "en": "Nationalist 58th Division falls back on Maliuying"
+        },
+        "description": {
+          "zh": "6月1日张轸兵团后卫58师被桐柏28旅拦截于桥头镇西马刘营，6月2日华野十纵、中野二纵赶到合围，6月3日被全歼；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
