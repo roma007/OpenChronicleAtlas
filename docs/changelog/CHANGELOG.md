@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-13：乌云笼罩的日子（889→904 事件 / 231 路线不变）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第十三章「乌云笼罩的日子」及原注 [1]—[9]，交叉核对《毛泽东年谱》下卷、《毛泽东军事文集》第 3 卷、《中共中央文件选集》第 16 册、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷、《中国近代通史》第十卷、《中共冀鲁豫边区党史资料选编》第 3 辑、滕代远报告、陈蕴贤《魏县民兵坚持游击战争的总结》、杨珏《辉县游击战争的主要经验》及《魏县烽火》等，**新增 15 条事件（889→904）**、**无既有事件修订**、**路线维持 231 段**：
+  - 新增 15 条：`jijiluyu-territory-retreat-1946-10`（邯郸，10 月，军事，到 10 月底主动放弃 25 县、约战前解放区 1/3）、`teng-daiyuan-guerrilla-report-1947-07`（邯郸，1947-07，军事，滕代远报告到 1947/4 底放弃 46 座县城、六七百万人口沦陷）、`jiluyu-peace-paralysis-summary-1946-12`（菏泽，12 月，政策，地方武装编并、干部和平享乐、隐蔽斗争麻痹）、`yutai-junxian-reactionary-revolt-1946-07`（鱼台等，7 月，军事，反动会道门暴动、特务暗杀基层干部）、`jiluyu-dala-retreat-1946-10`（东明东垣，10 月，军事，「大拉」式撤退、公粮损失与干部群众困境）、`mao-oct29-telegram-liu-deng-1946-10-29`（延安，政策，询问战争趋势与歼敌八九个旅把握）、`liu-deng-nov1-report-1946-11-01`（菏泽，军事，复电兵员、弹药、伤亡与敌占区工作）、`ccp-nov18-guerrilla-directive-1946-11-18`（延安，政策，《关于反对退却逃跑坚持敌占区游击战争的指示》）、`jiluyu-return-original-areas-notice-1946-11`（菏泽，11 月，政策，「大拉」队伍返回原地坚持）、`weixian-huilong-battle-1946-11-30`（魏县回隆，战役，民兵配合第 26 团阻击 4000 余敌）、`weixian-militia-reorganization-1946-12`（魏县，12 月，军事，稳定情绪、整顿成分、一元化领导、坚持「区不离县、县不离村」）、`weixian-zhangerzhuang-battle-1947-02-08`（魏县张儿庄，战役，追歼伪军程道生部与 60 天战果）、`jijiluyu-guerrilla-tactics-summary-1947-03-02`（菏泽，军事，「敌来潜敌侧，敌进转敌后」游击战术）、`jijiluyu-landlord-control-policy-1947-01`（菏泽，1 月，政策，控制地主与《约法七则》）、`jinjiluyu-five-month-guerrilla-review-1947-04-16`（邯郸，政治，五个月两次大块沦陷与收复、49/64 县降为游击区）。
+  - 类别：军事 233→240（+7）、政策 120→125（+5）、战役 167→169（+2）、政治 244→245（+1）；会议 59、群众运动 15、外交 51 不变。删除 / 合并：无删除；10/24 磁县南开河村民兵副队长策动叛变未遂并入 `jiluyu-peace-paralysis-summary-1946-12` 描述。
+  - 路线：**231 段不变**；本章新增事件均 `routeEvent:false`，既有 #1—#35 / #1—#105 与 order 不改。
+  - 日期异说：10/29 毛电与 11/1 刘邓复电分别按本书与《毛泽东年谱》记载并存并在事件正文明示出处；多项总结、报告按原文表述取月精度（`datePrecision:'month'`）。
+  - 语音：核对 `c1s2`、`c2s5`、`c3s1`、`c22s1`—`c22s3` 等土改、还乡团、沦陷区段及全故事相关句，与新增事件无冲突；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件，既有 889 条事件 id/日期、既有 231 段路线 order 不改，故事与音频不动，旧客户端可忽略新增事件按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-25-解放战争按书分章-Z1-13-乌云笼罩的日子.md`、`docs/conversations/2026-12-25-解放战争按书分章-Z1-13-乌云笼罩的日子.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3799 事件 / 1951 路线段；14 故事 / 818 段；liberation-war 904 事件 / 231 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-5192e03e23fc`（manifest `updatedAt` 2026-12-25）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-12：歼灭“天下第一旅”（878→889 事件 / 229→231 路线）
 
 ### Added / Fixed
