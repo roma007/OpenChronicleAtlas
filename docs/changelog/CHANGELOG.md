@@ -1,5 +1,23 @@
 # 变更记录
 
+## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-16：横扫晋南（940→972 事件 / 241→256 路线，旁白核对无需改）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第十六章「横扫晋南」及原注 [1]—[11]，交叉核对《毛泽东军事文集》第 3、4 卷、《中国人民解放军第二野战军战史》第 133—134 页、《中国人民解放军战史》第三卷、《中国近代通史》第十卷、邯郸党史网《吕梁战役》《晋南战役》、人民网《中国共产党大事记·1947年》、共产党员网、人民网党史及《运城战役》资料等（2026-12-25 核对），**新增 32 条事件（940→972）**、**修订既有事件 1 条**、**新增 15 段路线（241→256）**：
+  - 新增 32 条：1946 年 11—12 月 `mao-nov6-defend-yanan-telegram-1946-11-06`、`mao-nov10-lvliang-telegram-1946-11-10`、`chen-geng-lvliang-campaign-start-1946-11-11`、`fenxi-captured-1946-11-20`、`daning-yonghe-captured-1946-11-21`、`mao-nov24-five-counties-telegram-1946-11-24`、`xixian-battle-1946-11-25`、`zhongyang-captured-1946-12-08`、`gaojiagou-conference-1946-12-15`、`mao-dec19-puxian-telegram-1946-12-19`、`chen-xie-abandon-xixian-yonghe-1946-12-24`、`puxian-north-ambush-1946-12-26`、`puxian-xibei-67th-brigade-1946-12-29`；1947 年 1 月 `chen-xie-wang-jan6-supply-telegram-1947-01-06`、`ccp-approves-fenxiao-plan-1947-01-07`、`fenxiao-campaign-1947-01-07`、`xiaoyi-battle-1947-01-17`、`yan-three-route-relief-1947-01-19`、`dongpanliang-battle-1947-01-21`、`yan-fenxiao-retreat-1947-01-23`、`zhongjie-battle-chu-daming-1947-01-26`、`lvliang-fenxiao-campaign-summary-1947-01-31`；1947 年 3—6 月 `mao-mar18-jinnan-telegram-1947-03-18`、`jinnan-offensive-launch-1947-03-26`、`mao-mar28-four-counties-telegram-1947-03-28`、`jinnan-apr15-victory-1947-04-15`、`miaoyang-battle-1947-04-25`、`fenglingdu-captured-1947-04-28`、`chen-xie-apr29-telegram-yuncheng-1947-04-29`、`yuncheng-airport-battle-1947-05-03`、`chen-geng-abandons-yuncheng-1947-05-10`、`mao-jun15-summon-chen-geng-1947-06-15`。
+  - 修订 1 条：`jinnan-counteroffensive-1947-04-04` 保留 id、日期 1947-04-04—05-11、地点、实体、类别与 `routeEvent:true`，重写 `description` 明确 3-26 自沁源、安泽出发，4-15 连克十余城镇、控制同蒲路近百公里，4 月下旬嵋阳镇与风陵渡，5-03 羊驮寺机场，5-10 决定撤围并转至曲沃、翼城休整（原文「5 月 9 日撤围」按本书改并注明旧说）；补入本书第十六章与二野战史注记。
+  - 路线 +15 段（241→256）：`second-field-army` #43 吕梁西进（11-11—12-12，汾西—隰县—大宁—永和—隰县—中阳）、#44 蒲县午城连续作战（12-19—12-29）、#45 汾孝战役（1-07—1-29，隰县—孝义—汾阳—孝义—西盘粮—东盘粮—中街）、#46 晋南攻势北上（3-26—4-15，沁源—安泽—翼城—曲沃—新绛—稷山—河津—禹门口）、#47 晋南攻势南下（4-15—4-30，禹门口—嵋阳镇—永济—风陵渡—解县—运城）；`kmt-forces` #109 胡宗南六旅攻吕梁、#110 阎军援中阳、#111 阎军守备吕梁、#112—#114 三路援汾孝（赵承绶、孙楚、王靖国）、#115 守备汾阳孝义、#116 胡宗南第 10 旅东渡援晋南、#117 晋南守备据点、#118 胡宗南韩城东渡援运城；均为示意简化，未新增 allowlist 例外。
+  - 类别：新增军事 +16、战役 +15、会议 +1；军事 249→265、战役 181→196、会议 60→61，政治 253、政策 131、群众运动 15、外交 51 不变。`routeEvent:true` 新增 20 条、`routeEvent:false` 12 条；4 条月精度事件取代表日并标 `datePrecision:'month'`。
+  - 异说两存：吕梁战役发起日（本书 11-11／邯郸党史网 11-22）、克隰县日与俘杨澄源部数字（本书 11-28 克城、俘 2871 人／邯郸党史网俘 5200 余人）、蒲县西北第 67 旅战果（本书「歼敌一部」／邯郸党史网「歼第 67 旅」）、晋南攻势撤围与结束日（本书 5-10 决定撤围／旧描述 5-9／部分资料 5-11 或 5-12）、晋南战果口径（1.4 万余人／两役合计 1.6 万余人／部分资料 2.2 万余人），均在正文与来源注明。
+  - 语音：检索全故事晋南、吕梁、隰县、汾孝、风陵渡、运城、陈赓、胡宗南、阎锡山、楚大明、杨澄源、禹门口等关键词，命中 `c2s6`、`c1s3`、`c17s2`、`c17s4`、`c24s2`、`c24s3` 等段逐句核对；`c2s6` 原句与保留的 `jinnan-counteroffensive-1947-04-04` 日期、战果一致，其余分属 1946-07 晋南三战、1947-07 以后豫西与陕北、1947-12 运城与 1948-03 临汾，均不冲突；**不改文案、不重录音频、不动 timing/cues 与配乐**（逐句结论见研究笔记第三节）。`check:story --strict` 通过并保留 4 处基线旧句地名提示，`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件与路线、补充既有事件描述与来源，不删除、不重命名既有事件 id 与路线 order，既有事件日期、地点、实体、类别语义及路线几何不改；旧客户端可忽略新增事件与路线继续读取原数据。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-25-解放战争按书分章-Z1-16-横扫晋南.md`、`docs/conversations/2026-12-25-解放战争按书分章-Z1-16-横扫晋南.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3867 事件 / 1976 路线段；14 故事 / 818 段；liberation-war 972 事件 / 256 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句，J1 无命中 0、J2/J3/J4 全 0，保留 4 处基线旧句地名提示）、`check:kmt --atlas liberation-war --strict` 266 句 + 169 例外、缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-494b0ba37b4a`（manifest `updatedAt` 2026-12-25，同步 `search-index.json` 与 `index.json`）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build`（串行）通过。
+
 ## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-15：从“高树勋运动”到“王克勤运动”（924→940 事件 / 241 路线不变，旁白 c0s3 修正重录）
 
 ### Added / Fixed
