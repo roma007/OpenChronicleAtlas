@@ -5928,6 +5928,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.5,
+            31.75
+          ],
+          [
+            115.93,
+            31.86
+          ],
+          [
+            116.1,
+            32.15
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-12-13",
+        "endDate": "1947-12-21",
+        "order": 145,
+        "segmentType": "advance",
+        "name": {
+          "zh": "国民党军整46师、48师等部皖西追击（六安—叶集—霍邱西皋店）",
+          "en": "Nationalist 46th and 48th Divisions pursue in western Anhui (Lu’an–Yeji–Xigaodian)"
+        },
+        "description": {
+          "zh": "整46师自六安增援姚李庙、挥手店，20日进攻西皋店，追迫二纵渡史河；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
