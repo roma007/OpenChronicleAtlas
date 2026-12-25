@@ -1472,6 +1472,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            117.8,
+            34.36
+          ],
+          [
+            117.55,
+            34.1
+          ],
+          [
+            117.25,
+            33.48
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1948-11-20",
+        "endDate": "1948-11-22",
+        "order": 37,
+        "segmentType": "advance",
+        "name": {
+          "zh": "华野六纵碾庄—固镇以北任桥（接替中野九纵阻援）",
+          "en": "Huaye 6th Column: Nianzhuang–Renqiao north of Guzhen (relieving the Central Plains 9th Column)"
+        },
+        "description": {
+          "zh": "11月20日华野决定抽兵支援打黄维，从碾庄前线撤下六纵急行军南下固镇以北任桥，接替秦基伟中野九纵阻击李延年兵团；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

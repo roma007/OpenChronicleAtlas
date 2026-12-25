@@ -4654,6 +4654,86 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.98,
+            33.63
+          ],
+          [
+            116.56,
+            33.26
+          ],
+          [
+            116.55,
+            33.2
+          ],
+          [
+            116.65,
+            33.6
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-11-15",
+        "endDate": "1948-11-21",
+        "order": 108,
+        "segmentType": "advance",
+        "name": {
+          "zh": "中野一纵宿县—蒙城—板桥集—五沟集（涡河阻击与转移）",
+          "en": "Central Plains 1st Column: Suixian–Mengcheng–Banqiaoji–Wugou (Guo River defence and withdrawal)"
+        },
+        "description": {
+          "zh": "11月15日刘邓陈令一纵由宿县以西向蒙城开进布防，18—21日在蒙城涡河、黄家、板桥集阻击黄维兵团，21日黄昏转移五沟集以北；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.65,
+            33.6
+          ],
+          [
+            116.75,
+            33.55
+          ],
+          [
+            116.78,
+            33.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-11-24",
+        "endDate": "1948-11-27",
+        "order": 109,
+        "segmentType": "advance",
+        "name": {
+          "zh": "中野浍河—双堆集合围（五沟集—南坪集—双堆集）",
+          "en": "Central Plains Gui River–Shuangduiji encirclement (Wugou–Nanpingji–Shuangduiji)"
+        },
+        "description": {
+          "zh": "11月24日夜中野各纵全线出击，25日凌晨二纵俘参谋缴获黄维向固镇转移命令，经25—27日连续战斗将黄维兵团压缩合围于双堆集；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

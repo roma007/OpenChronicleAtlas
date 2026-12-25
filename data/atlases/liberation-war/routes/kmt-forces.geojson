@@ -6224,6 +6224,48 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.56,
+            33.26
+          ],
+          [
+            116.35,
+            33.42
+          ],
+          [
+            116.75,
+            33.55
+          ],
+          [
+            116.78,
+            33.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-11-18",
+        "endDate": "1948-11-25",
+        "order": 153,
+        "segmentType": "advance",
+        "name": {
+          "zh": "黄维第十二兵团蒙城—涡河—浍河—双堆集",
+          "en": "Huang Wei’s 12th Corps: Mengcheng–Guo River–Gui River–Shuangduiji"
+        },
+        "description": {
+          "zh": "11月18日黄维兵团到蒙城，18—21日强渡涡河，22—23日攻南坪集，24日渡浍河，25日决定向固镇转移、16时行动，黄昏宿营双堆集；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
