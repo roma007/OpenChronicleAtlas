@@ -4734,6 +4734,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.69,
+            30.13
+          ],
+          [
+            117.05,
+            30.53
+          ],
+          [
+            117.22,
+            30.7
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1949-03-07",
+        "endDate": "1949-04-20",
+        "order": 110,
+        "segmentType": "advance",
+        "name": {
+          "zh": "第二野战军南下长江北岸（望江—安庆—枞阳）",
+          "en": "Second Field Army moves to the north bank of the Yangtze (Wangjiang–Anqing–Zongyang)"
+        },
+        "description": {
+          "zh": "1949年3月7日以后二野各军由阜阳、漯河、沈丘南下，3月27日先遣11、15军到安庆望江，主力分布于安庆以东至枞阳、黄梅宿松、望江潜山，二野前指到桐城；4月8日部署渡江。路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
