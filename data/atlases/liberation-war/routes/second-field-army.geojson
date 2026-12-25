@@ -1520,6 +1520,48 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.66704,
+            36.31802
+          ],
+          [
+            111.52,
+            36.09
+          ],
+          [
+            111.67,
+            36.07
+          ],
+          [
+            111.74,
+            36.03
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1946-09-22",
+        "endDate": "1946-09-24",
+        "order": 35,
+        "segmentType": "advance",
+        "name": {
+          "zh": "临浮战役（洪洞—临汾—陈堰—官雀）",
+          "en": "Linfu campaign (Hongtong–Linfen–Chenyan–Guancque)"
+        },
+        "description": {
+          "zh": "1946 年 9 月 22 日至 24 日，陈赓指挥四纵三个旅和太岳军区部队在临浮公路两侧展开：11 旅围歼官雀整编第 1 师第 1 旅第 2 团，10 旅在上陈阻击并围歼陈堰之第 1 旅旅部及第 1 团，13 旅阻击浮山西援之敌。路线为示意简化。",
+          "en": "From 22 to 24 September 1946 Chen Geng deployed three brigades of the 4th Column and Taiyue troops along the Linfen–Fushan road: the 11th Brigade destroyed the 2nd Regiment at Guancque, the 10th blocked the enemy at Shangchen and destroyed the brigade HQ and 1st Regiment at Chenyan, and the 13th blocked the westward relief from Fushan. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

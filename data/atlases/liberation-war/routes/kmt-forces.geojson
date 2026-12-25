@@ -4244,6 +4244,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.52,
+            36.09
+          ],
+          [
+            111.67,
+            36.07
+          ],
+          [
+            111.74,
+            36.03
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1946-09-22",
+        "endDate": "1946-09-24",
+        "order": 105,
+        "segmentType": "advance",
+        "name": {
+          "zh": "国民党军整编第1师1旅东援临浮（临汾—陈堰—官雀）",
+          "en": "Reorganized 1st Division 1st Brigade advances along the Linfen–Fushan road (Linfen–Chenyan–Guancque)"
+        },
+        "description": {
+          "zh": "1946 年 9 月 22 日，整编第 1 师第 1 旅第 2 团沿临浮公路东进官雀；23 日旅长黄正诚率旅直属队和第 1 团由临汾东援，在上陈受阻后退缩陈堰，24 日被四纵 10 旅围歼。路线为示意简化。",
+          "en": "On 22 September 1946 the 2nd Regiment of the Reorganized 1st Division’s 1st Brigade moved east along the Linfen–Fushan road to Guancque; on the 23rd Huang Zhengcheng led the brigade HQ and 1st Regiment from Linfen, was checked at Shangchen and fell back to Chenyan, where the 10th Brigade destroyed them on the 24th. Schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

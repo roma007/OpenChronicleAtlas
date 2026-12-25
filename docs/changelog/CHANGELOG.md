@@ -1,5 +1,23 @@
 # 变更记录
 
+## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-12：歼灭“天下第一旅”（878→889 事件 / 229→231 路线）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第十二章「歼灭“天下第一旅”」及原注 [1]—[6]，交叉核对《毛泽东军事文集》第 3 卷、《毛泽东年谱》下卷、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷、《陈赓大将军》、《临浮战役资料汇编》、《晋冀鲁豫野战军四纵11旅官雀村进攻战斗》、《中国近代通史》第十卷及公开党史军史资料，**新增 11 条事件（878→889）**、**修订既有 1 条事件**（不改 id/日期/地点）、**新增 2 段路线（229→231）**：
+  - 新增 11 条：`hu-zongnan-yuncheng-meeting-1946-08-17`（运城，军事，胡宗南运城军事会议、调「天下第一旅」入晋南与 8/18 稳扎稳打）、`mao-sep4-chen-xie-telegram-1946-09-04`（延安，政策，集中主力以歼敌一个旅为目标）、`chen-xie-sep5-deployment-report-1946-09-05`（洪洞，军事，三旅集结洪洞东南、24 旅阻孙楚）、`sun-chu-lingshi-battle-1946-09-13`（灵石，9/13—15，战役，太岳第 24 旅灵石以东阻击战）、`fushan-taershan-battle-1946-09-20`（浮山塔儿山，9/20—22，战役，整编第 27、167 旅进犯浮山与阻击）、`linfu-campaign-1946-09-22`（临汾、浮山官雀陈堰，9/22—24，战役，临浮战役全歼整编第 1 师第 1 旅）、`guancque-battle-1946-09-22`（临汾官雀村，9/22—24，战役，11 旅围歼第 1 旅第 2 团）、`chenyan-battle-1946-09-23`（临汾陈堰村，9/23—24，战役，10 旅围歼第 1 旅旅部及第 1 团、俘黄正诚）、`mao-congratulates-linfu-1946-09-25`（延安，政策，中央军委通报表彰与毛泽东致晋察冀电）、`hu-zongnan-linfen-review-1946-10-03`（临汾，军事，胡宗南临汾检讨与调第 24、61 旅）、`chen-geng-linfu-experience-summary-1946-09`（临汾、浮山，9 月下旬，军事，陈赓五条作战经验）。
+  - 修订既有 1 条：`chen-geng-jinnan-campaign-1946-07-13`（保留 id/日期/地点/routeEvent 与路线 #13，摘要改为同蒲路南段及临浮公路一带三战三捷，补全临浮战役经过、战果与本书第十二章来源注记）。
+  - 新增路线：`second-field-army` #35 临浮战役（洪洞—临汾—陈堰—官雀，1946-09-22—09-24，advance，schematic），起点与同蒲战役 #33 洪洞 0km、终点与 `linfu-campaign-1946-09-22` 等 0km；`kmt-forces` #105 国民党军整编第 1 师 1 旅东援临浮（临汾—陈堰—官雀，1946-09-22—09-24，advance，schematic），起点与既有 KMT #100 临汾端点 0km、终点与临浮战役事件 0km。既有 #1—#34 / #1—#104 与 order 均不改。
+  - 类别：军事 229→233（+4）、政策 118→120（+2）、战役 162→167（+5）；会议 59、政治 244、群众运动 15、外交 51 不变。删除 / 合并：无删除；8/18 行动、临浮部署、黄正诚对话及整编旅两团制分析并入相关事件。
+  - 日期异说：本书正文作胡宗南 8 月 17 日飞运城、8 月 18 日开始行动，部分网络资料作 8 月 27 日，事件从本书正文并在研究笔记留档；9/25 中央军委电报原文称「9 月 22 日至 9 月 23 日」，正文战役结束于 9 月 24 日凌晨，事件取 9/22—24 并照录电报原文。
+  - 语音：逐句核对 `c1s3` 第 4 句（陈赓部晋南三战三捷）及全故事相关句，与修订/新增事件一致；不改文案、不重录、不重建 timing/cues 与配乐，未改 `stories/liberation-war.json`。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：新增事件/路线并扩充 1 条既有事件描述与来源；既有 878 条其余事件 id/日期、既有 229 段路线 order 不改，故事与音频不动，旧客户端可忽略新增事件/路线按原数据读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-25-解放战争按书分章-Z1-12-歼灭天下第一旅.md`、`docs/conversations/2026-12-25-解放战争按书分章-Z1-12-歼灭天下第一旅.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3784 事件 / 1951 路线段；14 故事 / 818 段；liberation-war 889 事件 / 231 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21149.1s，J1 无命中 0、J2/J3/J4 全 0，4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-5026b5a12211`（manifest `updatedAt` 同步 2026-12-25）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build` 通过。
+
 ## 2026-12-24 · 按《解放战争（六册）》分章补全 Z1-11：鏖战鲁西南（858→878 事件 / 227→229 路线）
 
 ### Added / Fixed
