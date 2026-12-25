@@ -2410,6 +2410,182 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.39,
+            36.1
+          ],
+          [
+            115.03,
+            35.76
+          ],
+          [
+            115.79,
+            36.11
+          ],
+          [
+            115.87,
+            36.02
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1947-06-23",
+        "endDate": "1947-06-30",
+        "order": 54,
+        "segmentType": "advance",
+        "name": {
+          "zh": "鲁西南战役·主力由安阳秘密南下鲁西南（安阳—濮阳—阳谷—寿张）",
+          "en": "Southwestern Shandong campaign: secret march from Anyang to the Yellow River"
+        },
+        "description": {
+          "zh": "刘邓率第一、二、三、六纵由安阳地区昼伏夜行，经濮阳、阳谷进至寿张等渡河点；太行、冀南、豫皖苏部队佯动牵制敌军；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.82,
+            35.95
+          ],
+          [
+            115.86,
+            35.65
+          ],
+          [
+            115.94,
+            35.6
+          ],
+          [
+            115.57,
+            35.07
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1947-06-30",
+        "endDate": "1947-07-10",
+        "order": 55,
+        "segmentType": "advance",
+        "name": {
+          "zh": "鲁西南战役·强渡黄河、围攻郓城与定陶（张秋—郓城—定陶）",
+          "en": "Southwestern Shandong campaign: crossing, Yuncheng and Dingtao (Zhangqiu–Yuncheng–Dingtao)"
+        },
+        "description": {
+          "zh": "6月30日夜由张秋至临濮集河段强渡，7月2日一纵包围郓城、8日克城，六纵5日夜包围并10日攻克定陶；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.57,
+            35.07
+          ],
+          [
+            116.02,
+            35.16
+          ],
+          [
+            116.06,
+            35.21
+          ],
+          [
+            116.1,
+            35.25
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1947-07-10",
+        "endDate": "1947-07-15",
+        "order": 56,
+        "segmentType": "advance",
+        "name": {
+          "zh": "鲁西南战役·进击谢家集、独山集与六营集（定陶—谢家集—独山集—六营集）",
+          "en": "Southwestern Shandong campaign: Xieijiaji–Dushanji–Liuyingji"
+        },
+        "description": {
+          "zh": "各纵分路切割王敬久兵团，13日谢家集歼整66师38团、独山集侧击整32师，14—15日六营集围歼整70、32师师部等；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.1,
+            35.25
+          ],
+          [
+            116.31,
+            35.07
+          ],
+          [
+            116.33,
+            35.09
+          ],
+          [
+            116.31,
+            35.055
+          ],
+          [
+            116.29,
+            35.08
+          ],
+          [
+            116.31,
+            35.07
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1947-07-15",
+        "endDate": "1947-07-28",
+        "order": 57,
+        "segmentType": "advance",
+        "name": {
+          "zh": "鲁西南战役·围攻羊山集与全歼整66师（六营集—羊山集—羊山集外围—羊山集）",
+          "en": "Southwestern Shandong campaign: siege and final assault on Yangshanji"
+        },
+        "description": {
+          "zh": "二纵、三纵及六纵一部围攻羊山集，经初攻、整补、打援199旅、调整部署后于7月27日总攻、28日全歼整66师；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

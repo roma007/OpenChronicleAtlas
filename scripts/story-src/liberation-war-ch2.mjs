@@ -44,7 +44,7 @@ export const ch2 = {
       id: 'c2s4',
       lines: [
         { t: '一九四七年六月三十日夜，刘伯承、邓小平率晋冀鲁豫野战军主力在山东阳谷一带强渡黄河，发起鲁西南战役。', event: 'luyuxi-campaign-1947-06-30' },
-        { t: '经郓城、定陶、羊山集等战斗，至七月二十八日共歼敌六万余人，打开了中原门户。', event: 'yangshanjii-1947-07-28', bind: ['luyuxi-campaign-1947-06-30', 'dingtao-campaign-1946-09-03'] },
+        { t: '经郓城、定陶、羊山集等战斗，至七月二十八日共歼敌五万六千余人，打开了中原门户。', event: 'yangshanjii-1947-07-28', bind: ['luyuxi-campaign-1947-06-30', 'dingtao-campaign-1946-09-03'] },
         { t: '八月七日，蒋介石飞抵延安巡视，当晚召见胡宗南商讨榆林军情，八日中午离开；这是蒋介石唯一一次到延安。', event: 'chiang-yanan-visit-1947-08-07', bind: ['liudeng-dabieshan-1947-08-07'] },
         { t: '八月七日，刘邓大军分三路南下，越过陇海铁路和黄泛区，开始千里跃进大别山。', event: 'liudeng-dabieshan-1947-08-07' },
         { t: '八月二十二日，陈赓、谢富治率部南渡黄河，挺进豫西，与刘邓大军、华东野战军形成三路大军经略中原的态势。', event: 'chenxie-yuxi-1947-08-22', bind: ['liudeng-dabieshan-1947-08-07', 'shatuji-campaign-1947-09-07'] },
