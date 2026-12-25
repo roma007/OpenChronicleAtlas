@@ -6118,6 +6118,74 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.7,
+            33.58
+          ],
+          [
+            114.85,
+            34.06
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-07-06",
+        "endDate": "1948-07-07",
+        "order": 150,
+        "segmentType": "advance",
+        "name": {
+          "zh": "国民党军胡琏11师轻装两团窜至太康（周口—太康）",
+          "en": "Hu Lian’s two light regiments of the 11th Division slip to Taikang (Zhoukou–Taikang)"
+        },
+        "description": {
+          "zh": "胡琏与杨伯涛率两个团全部轻装，采用游击战法在主力先头猛进，由周口越过沙河直趋太康，摆脱陈赓四纵；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.67,
+            32.38
+          ],
+          [
+            111.51429,
+            32.27672
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-07-02",
+        "endDate": "1948-07-03",
+        "order": 151,
+        "segmentType": "retreat",
+        "name": {
+          "zh": "国民党军第163旅老河口溃退谷城石花街（老河口—谷城石花街）",
+          "en": "Nationalist 163rd Brigade retreats from Laohekou to Shihuajie, Gucheng"
+        },
+        "description": {
+          "zh": "7月2日夜六纵袭占老河口，163旅两个团不战而溃向谷城逃跑，3日晚在石花街被陕南12旅截歼大部；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

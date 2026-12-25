@@ -4330,6 +4330,166 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.58,
+            33.44
+          ],
+          [
+            114.02,
+            33.38
+          ],
+          [
+            114.02,
+            33.58
+          ],
+          [
+            114.02,
+            33.38
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-06-29",
+        "endDate": "1948-07-02",
+        "order": 100,
+        "segmentType": "advance",
+        "name": {
+          "zh": "中野主力西平、漯河阻援吴绍周85师（舞阳—西平—漯河—西平）",
+          "en": "Central Plains main force blocks Wu Shaozhou’s 85th Division at Xiping and Luohe"
+        },
+        "description": {
+          "zh": "陈锡联指挥一、二、三纵进西平以西，陈赓四纵赶到漯河准备合围吴绍周85师，刘邓主力收缩舞阳、郾城继续吸敌；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.36333,
+            32.52575
+          ],
+          [
+            111.67,
+            32.38
+          ],
+          [
+            111.51429,
+            32.27672
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-06-26",
+        "endDate": "1948-07-03",
+        "order": 101,
+        "segmentType": "advance",
+        "name": {
+          "zh": "六纵奔袭老河口、谷城（新野—老河口—谷城石花街）",
+          "en": "6th Column raids Laohekou and Gucheng (Xinye–Laohekou–Shihuajie)"
+        },
+        "description": {
+          "zh": "6月26日六纵由新野出发直扑老河口，7月2日夜袭老河口，163旅溃退，3日陕南12旅在谷城石花街截歼其大部；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.51429,
+            32.27672
+          ],
+          [
+            112.14,
+            32.02
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-07-03",
+        "endDate": "1948-07-07",
+        "order": 102,
+        "segmentType": "advance",
+        "name": {
+          "zh": "六纵由谷城石花街长驱襄阳（石花街—襄阳）",
+          "en": "6th Column drives from Shihuajie to Xiangyang"
+        },
+        "description": {
+          "zh": "攻克老河口、谷城后，六纵长驱直进，7月7日逼近襄阳城郊；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.14,
+            32.02
+          ],
+          [
+            112.1,
+            32
+          ],
+          [
+            112.12,
+            31.99
+          ],
+          [
+            112.13,
+            32.01
+          ],
+          [
+            112.14,
+            32.02
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-07-07",
+        "endDate": "1948-07-16",
+        "order": 103,
+        "segmentType": "advance",
+        "name": {
+          "zh": "襄樊战役攻襄阳（襄阳—琵琶山—真武山—西门—杨家祠堂）",
+          "en": "Xiangfan campaign: assault on Xiangyang (Xiangyang–Pipa Hill–Zhenwu Hill–West Gate–Yang ancestral hall)"
+        },
+        "description": {
+          "zh": "7月8—13日攻襄阳城南琵琶山、真武山等诸山，13日部署攻西关、西门，15日20时炮破西门、49团1营登城，16日围歼杨家祠堂；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
