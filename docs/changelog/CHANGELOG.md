@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-15：从“高树勋运动”到“王克勤运动”（924→940 事件 / 241 路线不变，旁白 c0s3 修正重录）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第十五章「从“高树勋运动”到“王克勤运动”」及原注 [1]—[11]，交叉核对《毛泽东选集》第 4 卷、《毛泽东年谱》下卷、《邓小平文选》第 3 卷、薄一波《七十年奋斗与思考》上卷、刘刚范编《高树勋将军》、《刘伯承军事文选》、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷、《中国近代通史》第十卷、武效贤《觉醒的战士王克勤》、《王克勤班》、共产党员网／《光明日报》与学习时报等，**新增 16 条事件（924→940）**、**无既有事件修订**、**路线维持 241 段不变**：
+  - 新增 16 条：`mao-dec5-high-shuxun-movement-1945-12-05`（延安，政策，12/5 毛泽东起草《一九四六年解放区工作的方针》提出「开展高树勋运动」）、`democratic-construction-army-formed-wuan-1945-11`（武安，1945-11，月精度，军事，起义部队与河北民军合编民主建国军并开赴武安整训）、`wuan-burden-high-shuxun-troops-1946-10-10`（武安，政治，高树勋 10/10、12/7 请拨物资与武安县政府反映群众负担、薄一波批示移平乡）、`ccp-dec28-reform-high-shuxun-army-1946-12-28`（延安，政策，中央电薄一波、滕代远彻底改造高部）、`democratic-construction-army-june14-incident-1947-06-14`（长治潞城王村，政治，6·14 扣押高树勋及团以上主官、王定南受审关押）、`ccp-june17-handle-june14-incident-1947-06-17`（延安，政策，中央通报善后口径、军官从宽保留名义）、`democratic-construction-army-confession-movement-1947-07`（潞城神泉村，1947-07，月精度，政治，「坦白运动」逼供信与肃反扩大化）、`democratic-construction-army-disbanded-1947-09`（安阳，1947-09，月精度，军事，番号撤销、士兵编入第十纵队）、`wang-keqin-joined-pla-1945-10`（邯郸，1945-10，月精度，军事，王克勤被俘补入六纵 18 旅 52 团）、`wang-keqin-joined-ccp-1946-09`（定陶，1946-09，月精度，政治，「机枪圣手」与诉苦转变、入党任班长）、`wang-keqin-mutual-aid-groups-1946-09`（定陶，1946-09，月精度，军事，大杨湖战后首创战斗互助组与行军绳）、`xuzhuang-defense-battle-1946-10-06`（巨野徐庄，战役，王克勤班坚守一昼夜无一伤亡）、`jinjiluyu-political-dept-mutual-aid-circular-1946-11`（邯郸，1946-11，月精度，政治，张际春文章与政治部《关于互助组》通报）、`jiefang-daily-wang-keqin-movement-editorial-1946-12-10`（延安，政治，12/10《解放日报》社论《普遍开展王克勤运动》）、`wang-keqin-martyred-dingtao-1947-07-10`（定陶北门，7/10—11，战役，定陶战斗负伤牺牲）、`liu-bocheng-mourns-wang-keqin-1947-07-18`（定陶，政治，刘伯承《悼念王克勤同志》与追悼大会、命名王克勤排与克勤门）。
+  - 类别：军事 245→249（+4）、政治 246→253（+7）、政策 128→131（+3）、战役 179→181（+2）；会议 60、群众运动 15、外交 51 不变。删除 / 合并：无删除；同一运动的报告、信件、追悼活动按事件合并叙述。
+  - 路线：**241 段不变**；本章无新增作战行军路线，`routeEvent:true` 的 3 条新事件挂靠既有路线（`second-field-army` #2 邯郸战役、#12 巨野战役、#5 鲁西南战役及对应 KMT 路线），其余 `routeEvent:false`；既有路线 order 与端点不改。
+  - 日期异说与校正：王克勤被抓壮丁本书作 1941 年、共产党员网／《光明日报》作 1939 年 7 月；入党本书作 1946 年 10 月、共产党员网作 9 月；徐庄阻击战本书正文作 1946 年 11 月、多源作 10 月 6 日（取 10/6 并注明）；定陶牺牲本书作 7 月 10 日黄昏、共产党员网作 19 时负伤与 11 日凌晨牺牲（事件取 7/10—11 并两存）；月精度事件均取代表日并标 `datePrecision:'month'`。
+  - 语音：**修正并重录 `c0s3`**——原句「战至十一月二日，国民党军新八军军长高树勋率部起义，第四十军等部被歼，国民党军沿平汉路北进的计划受挫。」（把起义日误并入邯郸战役结束日，与既有 `gao-shuxun-uprising-1945-10-30` 不符）改为「十月三十日，国民党军新八军军长高树勋率部起义；战至十一月二日，第四十军等部被歼，国民党军沿平汉路北进的计划受挫。」；同步 `scripts/story-src/liberation-war-ch0.mjs`，以 Edge TTS `zh-CN-YunjianNeural`（`STORY_LOUDNORM=1`）重录 `c0s3-yunjian.m4a`（125.6s→126.8s，+1.2s），重建 `c0s3-yunjian.timing.json`（12 句）与 `stories/liberation-war.json` 的 `c0s3` camera cues；全故事 21149.1s→21150.3s，章节配乐 `lw-00.m4a` 引用与设置不变；其余 122 段音频、timing/cues 不动。`check:story --strict` 通过（保留基线 4 处旧句地名提示，不新增）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：仅新增事件并修正故事音频/字幕，既有 924 条事件 id/日期/地点、既有 241 段路线 order 与其余 122 段音频不改，旧客户端可忽略新增事件继续读取原数据；故事文字与音频按数据版本同步更新。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-25-解放战争按书分章-Z1-15-从高树勋运动到王克勤运动.md`、`docs/conversations/2026-12-25-解放战争按书分章-Z1-15-从高树勋运动到王克勤运动.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3835 事件 / 1961 路线段；14 故事 / 818 段；liberation-war 940 事件 / 241 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21150.3s，J1 无命中 0、J2/J3/J4 全 0，保留 4 处旧句地名提示）、`check:kmt --atlas liberation-war --strict` 266 句 + 169 例外、缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-0950008f1078`（manifest `updatedAt` 2026-12-25，同步 `search-index.json` 与 `index.json`）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build`（串行）通过。
+
 ## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-14：翻过山顶（904→924 事件 / 231→241 路线）
 
 ### Added / Fixed
