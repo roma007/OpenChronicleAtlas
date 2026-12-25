@@ -5966,6 +5966,86 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.53,
+            32.99
+          ],
+          [
+            112.83,
+            32.68
+          ],
+          [
+            114.03,
+            32.8
+          ],
+          [
+            114.01,
+            33.15
+          ],
+          [
+            114,
+            33.25
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-12-16",
+        "endDate": "1947-12-26",
+        "order": 146,
+        "segmentType": "advance",
+        "name": {
+          "zh": "国民党军整3师东进增援平汉路（南阳—唐河—确山—遂平—金刚寺、祝王寨）",
+          "en": "Nationalist 3rd Division marches east to relieve the Pinghan line (Nanyang–Tanghe–Queshan–Suiping–Jingangsi)"
+        },
+        "description": {
+          "zh": "李铁军率第5兵团部及整3师由南阳、唐河东进，12月21日到确山，24日到遂平以北金刚寺、祝王寨，26日被歼；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.25,
+            32.68
+          ],
+          [
+            114.03,
+            32.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-12-29",
+        "endDate": "1947-12-31",
+        "order": 147,
+        "segmentType": "advance",
+        "name": {
+          "zh": "国民党军整11师北上增援确山（正阳西北宋店—确山）",
+          "en": "Nationalist 11th Division moves north to relieve Queshan (Songdian–Queshan)"
+        },
+        "description": {
+          "zh": "白崇禧令进攻大别山部队北上增援，胡琏11师到达正阳西北宋店与一纵交火，迫使解放军31日撤离确山；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

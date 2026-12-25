@@ -1198,6 +1198,170 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.85,
+            34.04
+          ],
+          [
+            113.77,
+            34.22
+          ],
+          [
+            113.85,
+            34.04
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1947-12-14",
+        "endDate": "1947-12-15",
+        "order": 30,
+        "segmentType": "advance",
+        "name": {
+          "zh": "华野三纵攻许昌（许昌—长葛—许昌）",
+          "en": "3rd Column attacks Xuchang (Xuchang–Changge–Xuchang)"
+        },
+        "description": {
+          "zh": "华野三纵先攻长葛，敌望风而逃，三纵顺势南下，8师两个团、7师一个团三面攻城，15日晨克许昌；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.85,
+            34.04
+          ],
+          [
+            114.02,
+            33.58
+          ],
+          [
+            114.02,
+            33.38
+          ],
+          [
+            114,
+            33.25
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1947-12-15",
+        "endDate": "1947-12-26",
+        "order": 31,
+        "segmentType": "advance",
+        "name": {
+          "zh": "华野三纵南下攻金刚寺（许昌—漯河—西平—遂平金刚寺）",
+          "en": "3rd Column moves south to Jingangsi (Xuchang–Luohe–Xiping–Jingangsi)"
+        },
+        "description": {
+          "zh": "华野三纵由许昌南下，12月25日夜急行军数十里包围遂平以北金刚寺，26日全歼整3师20旅；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.85,
+            34.04
+          ],
+          [
+            113.49,
+            34.16
+          ],
+          [
+            113.04,
+            34.46
+          ],
+          [
+            112.95,
+            34.72
+          ],
+          [
+            112.45,
+            34.62
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1948-03-05",
+        "endDate": "1948-03-14",
+        "order": 32,
+        "segmentType": "advance",
+        "name": {
+          "zh": "陈唐兵团由许昌经禹县、登封、黑石关向洛阳开进（许昌—禹县—登封—黑石关—洛阳）",
+          "en": "Chen–Tang corps advances from Xuchang via Yu County, Dengfeng and Heishiguan to Luoyang"
+        },
+        "description": {
+          "zh": "洛阳战役中华野陈唐三、八纵由禹县、襄城地区向洛阳运动，八纵攻黑石关阻援，三纵主攻东门、北门；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114,
+            33.25
+          ],
+          [
+            114.01,
+            33.15
+          ],
+          [
+            114.03,
+            32.8
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "third-field-army",
+        "startDate": "1947-12-26",
+        "endDate": "1947-12-31",
+        "order": 33,
+        "segmentType": "advance",
+        "name": {
+          "zh": "华野三、四纵由金刚寺南下攻确山（遂平—确山）",
+          "en": "Huaye 3rd and 4th Columns move south from Jingangsi to attack Queshan (Suiping–Queshan)"
+        },
+        "description": {
+          "zh": "金刚寺战斗后，华野三纵、四纵南下协同陈谢围攻确山整20师，四纵攻东南670高地伤亡1500余人，31日撤离；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
