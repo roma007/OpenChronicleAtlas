@@ -1,5 +1,23 @@
 # 变更记录
 
+## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-21：挺进豫西（1057→1081 事件 / 296→316 路线，旁白 c17s2 校正渡河地段并重录）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第二十一章「挺进豫西」及原注 [1]—[15]，交叉核对《毛泽东军事文集》第 4 卷、陈赓《挺进豫西》（《人民日报》1961-01-01）、《秦基伟回忆录》、《南征一年》四纵/九纵分册、《中国人民解放军步兵第 55 师第三次国内革命战争战史》（1954 年初稿）、陈康《英明的决策，高超的指挥》、穆欣《陈赓大将军》、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷、《中国近代通史》第十卷等（2026-12-25 核对），**新增 24 条事件（1057→1081）**、**修订既有事件 1 条**、**新增 20 段路线（296→316）**：
+  - 新增 24 条：`chenxie-group-formed-yicheng-1947-08-15`（翼城，军事，月精度，陈谢集团组成四纵、九纵、38 军 8 万余人）、`chenxie-march-yicheng-to-yellow-river-1947-08-12`（济源，军事，8-12—20 冒雨南下官阳、茅津渡）、`hengshui-battle-1947-08-23`（孟津横水，战役，10 旅初攻受挫）、`chenxie-sweep-xinan-luoning-1947-08-24`（新安，战役，连克新安宜阳渑池洛宁）、`mao-aug26-telegram-yuxi-1947-08-26`（佳县朱官寨，军事，攻占陇海西段与相机潼关）、`kmt-fifth-corps-east-shaanxi-1947-08-27`（洛阳，军事，组建第5兵团、陕东兵团）、`mao-aug30-telegram-chenxie-1947-08-30`（朱官寨，军事，同意陈谢转兵西进）、`mao-sep4-telegram-yuxi-1947-09-04`（朱官寨，军事，放手向陕南、伏牛山发展）、`jiuzong-luo-river-setback-1947-09-03`（宜阳，战役，柳泉遭袭、嵩伊鸣皋、西赵堡受挫）、`lingbao-function-pass-battle-1947-09-11`（灵宝，战役，函谷关夜袭、俘黄永赞以下 6000 余人）、`tongguan-shaanxian-battle-1947-09-15`（陕县，战役，攻潼关外围受阻、三小时全歼 135 旅）、`shaanan-longjuzhai-shangnan-1947-09-17`（丹凤龙驹寨，军事，12 旅、17 师西进陕南后回卢氏五里川）、`xinan-tiemen-battle-1947-09-26`（铁门，战役，围歼 64 旅大部俘 2100 余人）、`hancheng-encirclement-1947-10-03`（宜阳韩城，军事，整3师收缩、陈赓决心佯攻洛阳）、`luoyang-feint-1947-10-08`（洛阳，战役，攻西工、占偃师孟津后撤围）、`chenxie-yuxi-first-stage-summary-1947-10-04`（神泉堡，军事，克 12 县歼 3 万余与毛电评价）、`kmt-two-pronged-yuxi-oct-1947`（新安，军事，李铁军、裴昌会东西夹击）、`mao-nov4-telegram-yuxi-1947-11-04`（神泉堡，军事，准备丧失陇海诸城、坚持农村向东南展开）、`jiaoxian-battle-1947-11-03`（郏县，战役，周希汉机断炸药破东门、俘武庭麟以下 2000 余人）、`jiuzong-funiu-north-expansion-1947-11-05`（鲁山，军事，月精度，九纵占伏牛山北麓各县）、`nanzhaodian-conference-1947-11-08`（南召店，会议，决定拖散李铁军兵团）、`zhenping-neixiang-feint-1947-11-16`（镇平内乡，战役，13 旅/25 旅虚张声势诱敌西进）、`yuxinan-expansion-1947-11-20`（方城，军事，李铁军西去后各纵展开）、`yushaan-e-military-district-1947-12`（鲁山，军事，月精度，豫陕鄂军区与 12-6 报告）。
+  - 修订 1 条：`chenxie-yuxi-1947-08-22` 保留 id、日期、地点、实体、类别与 `routeEvent:true`，重写 description 补入陈谢集团组成、8-12—20 冒雨南下、8-22 夜两路强渡（官阳/茅津渡、杜八联葫芦队）与至 10 月初连克 12 县歼 3 万余；补入本书第二十一章、二野战史、战史第三卷与《陈赓大将军》来源。
+  - 路线 +20 段（296→316）：`second-field-army` #69 翼城南下官阳渡口、#70 横水战斗、#71 连克新安渑池洛宁宜阳、#72 九纵洛河嵩伊、#73 灵宝函谷关、#74 陕县及潼关外围、#75 12 旅/17 师西进陕南、#76 铁门战斗、#77 佯攻洛阳、#78 郏县战斗、#79 九纵伏牛山北麓展开、#80 镇平内乡诱敌、#81 豫西南展开；`kmt-forces` #138 整15师与保安守备洛阳西北/新安/渑池、#139 整3师20旅进出宜阳嵩伊、#140 新1旅/135旅守陕县灵宝阌乡、#141 整15师64旅守新安铁门、#142 206师守洛阳与整3师回援、#143 整15师师部及64旅退守郏县、#144 李铁军第5兵团被诱西进；未新增 allowlist 例外。
+  - 类别：新增军事 +14、战役 +9、会议 +1；军事 309→323、战役 221→230、会议 68→69，政治 259、政策 134、群众运动 15、外交 51 不变。新增 13 条 `routeEvent:true`、11 条 `routeEvent:false`，3 条月精度事件。
+  - 异说与示意：陈谢集团组成、九纵伏牛山北麓展开、豫陕鄂军区建设 3 条月精度事件取代表日；「28旅占登封」与九纵成立时 25/26/27 旅并存；电报地点取佳县朱官寨/神泉堡示意；KMT #139 因距铁门事件 29.8km 触发时间错位假警，调整起段到宜阳西侧后通过。
+  - 语音：**修改并重录 `c17s2`**——原第 9 句「……在黄河豫西段垣曲、茅津渡间渡河，因国民党军南岸正规军空虚，渡河顺利……」与第二十一章「孟津和潼关地段」、实际从济源官阳/平陆茅津渡强渡不符，改为「……在黄河豫西段孟津、茅津渡间强渡黄河，因国民党军南岸正规军空虚，渡河顺利……」；同步修改 `scripts/story-src/liberation-war-ch17.mjs`，以 Edge TTS `zh-CN-YunjianNeural`（`STORY_LOUDNORM=1`、`EDGE_TTS_BIN=.venv-tts/bin/edge-tts`）重录 `c17s2-yunjian.m4a`（224.3s→225.4s，+1.1s），重建 `c17s2-yunjian.timing.json`（12 句）与 `stories/liberation-war.json` 的 `c17s2` camera cues；全故事 21150.9s→21152.0s，其余 122 段音频、timing/cues 与配乐不变。`check:story --strict` 保留 4 处基线旧句地名提示，`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：新增 24 条事件与 20 段路线、修订既有 1 条事件描述/来源，不删除、不重命名既有事件 id 与路线 order，既有事件日期、地点、实体、类别语义及既有路线几何不改；旧客户端可忽略新增事件与路线继续读取原数据。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-25-解放战争按书分章-Z1-21-挺进豫西.md`、`docs/conversations/2026-12-25-解放战争按书分章-Z1-21-挺进豫西.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3976 事件 / 2036 路线段；14 故事 / 818 段；liberation-war 1081 事件 / 316 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21152.0s，J1 无命中 0、J2/J3/J4 全 0，保留 4 处基线旧句地名提示）、`check:kmt --atlas liberation-war --strict` 266 句 + 169 例外、缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-0b74ba63fcb8`（manifest `updatedAt` 2026-12-25，同步 `search-index.json` 与 `index.json`）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build`（串行）通过。
+
 ## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-20：在大别山站住脚（1034→1057 事件 / 283→296 路线，旁白核对无需改）
 
 ### Added / Fixed
