@@ -5376,6 +5376,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.36,
+            32.61
+          ],
+          [
+            114.55,
+            32.6
+          ],
+          [
+            114.9,
+            32.7
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1947-08-24",
+        "endDate": "1947-08-25",
+        "order": 131,
+        "segmentType": "defense",
+        "name": {
+          "zh": "国民党军整85师汝河堵击（正阳—汝南埠—新蔡）",
+          "en": "Nationalist 85th Division blocking the Ru River"
+        },
+        "description": {
+          "zh": "吴绍周整编第85师乘火车到确山后徒步赶至汝河南岸，在大雷冈、小雷冈、王庄一线堵击刘邓大军，25 日撤退；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

@@ -2586,6 +2586,162 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.89,
+            34.95
+          ],
+          [
+            115.7,
+            34.7
+          ],
+          [
+            115.55,
+            34.55
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1947-08-07",
+        "endDate": "1947-08-12",
+        "order": 58,
+        "segmentType": "advance",
+        "name": {
+          "zh": "千里跃进·鲁西南出发跨陇海路（成武—虞城—民权陇海路）",
+          "en": "Thousand-mile advance: from southwestern Shandong across the Longhai railway"
+        },
+        "description": {
+          "zh": "刘邓率四个纵队分三路自鲁西南出动，左路经成武、单县，右路经曹县、定陶，中路经成武、虞城，至 8 月 12 日全部越过陇海铁路；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.55,
+            34.55
+          ],
+          [
+            115.35,
+            33.85
+          ],
+          [
+            115.2,
+            33.65
+          ],
+          [
+            115.1,
+            33.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1947-08-12",
+        "endDate": "1947-08-19",
+        "order": 59,
+        "segmentType": "advance",
+        "name": {
+          "zh": "千里跃进·过黄泛区与抢渡沙河（陇海路—鹿邑郸城—沈丘槐店）",
+          "en": "Thousand-mile advance: Yellow River flood area and the Sha River at Huaidian"
+        },
+        "description": {
+          "zh": "大军越过陇海路后，经黄泛区泥泞与沙河槐店浮桥，于 8 月 19 日全部过沙河并公开动员；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.1,
+            33.4
+          ],
+          [
+            114.8,
+            32.95
+          ],
+          [
+            114.55,
+            32.6
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1947-08-19",
+        "endDate": "1947-08-25",
+        "order": 60,
+        "segmentType": "advance",
+        "name": {
+          "zh": "千里跃进·强渡汝河（沙河—正阳、新蔡汝河）",
+          "en": "Thousand-mile advance: forcing the Ru River"
+        },
+        "description": {
+          "zh": "刘邓大军 8 月 22—23 日一、二、三纵先渡汝河，24—25 日六纵和野战军直属队在正阳、新蔡汝河强行突破整 85 师堵击；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            114.55,
+            32.6
+          ],
+          [
+            114.73,
+            32.3
+          ],
+          [
+            114.88,
+            31.64
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1947-08-25",
+        "endDate": "1947-08-28",
+        "order": 61,
+        "segmentType": "advance",
+        "name": {
+          "zh": "千里跃进·徒涉淮河进入大别山（汝河—息县淮河—新县）",
+          "en": "Thousand-mile advance: wading the Huai River into the Dabie Mountains"
+        },
+        "description": {
+          "zh": "刘邓大军 8 月 27 日由刘伯承测水后全军徒涉淮河，28 日后卫渡完，进入大别山；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

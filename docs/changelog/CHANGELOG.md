@@ -1,5 +1,23 @@
 # 变更记录
 
+## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-19：千里跃进大别山（1016→1034 事件 / 278→283 路线，旁白 c2s4 校正汝河日期并重录）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第十九章「千里跃进大别山」及原注 [1]—[25]，交叉核对《毛泽东军事文集》第 4 卷、《中国人民解放军第二野战军战史》、《中国人民解放军战史》第三卷、《中国近代通史》第十卷、《邓小平文选》第 3 卷、《刘伯承军事文选》、《中国人民解放军全国解放战争史》、《刘伯承传》、《陈再道回忆录》下册、杨国宇、李震、林桂森、卢耀武、张生华、邵文彬、董国法、王匡、毛毛《我的父亲邓小平》等（2026-12-25 核对），**新增 18 条事件（1016→1034）**、**修订既有事件 2 条**、**新增 5 段路线（278→283）**：
+  - 新增 18 条：`chen-geng-xiaohe-visit-mao-1947-07-19`（小河村，军事，陈赓见毛泽东、7-19 军委改陈谢渡河南进并要求 8-25 前出动）、`liu-deng-jul28-telegram-1947-07-28`（羊山集，军事，刘邓拥护直出大别山但报弹药新兵经费困难、建议先在内线机动两个月）、`mao-jul29-secret-telegram-1947-07-29`（陕西靖边，军事，绝密电「陕北情况甚为困难」）、`liu-deng-jul30-telegram-1947-07-30`（郓城，军事，决心半月后直趋大别山、准备无后方作战）、`yellow-river-flood-crisis-1947-08-01`（郓城鄄城黄河大堤，军事，8-1—6 暴雨涨水与堵漏）、`liu-deng-zhaojialou-meeting-1947-08-02`（郓城赵家楼，会议，力排众议坚持南进、确定三路部署）、`liudeng-dabieshan-departure-1947-08-07`（成武，军事，8-7 黄昏三路出动）、`liudeng-cross-longhai-1947-08-12`（民权虞城陇海路，军事，8-7—12 各路过陇海）、`mao-aug12-telegram-1947-08-12`（陕西靖边，军事，减少性急、几周内避免大仗）、`deng-xiaoping-wutaimiao-cadre-meeting-1947-08-14`（郸城吴台庙，会议，军直干部会议与军直指挥部）、`huangfanqu-crossing-1947-08-15`（鹿邑郸城黄泛区，军事，8-15—18 泥泞行军、扛弹药、埋重炮）、`sha-river-crossing-1947-08-18`（沈丘槐店，军事，8-16—19 抢渡沙河与公开动员）、`kmt-responds-liudeng-south-1947-08-19`（南京，军事，蒋介石调 85 师等堵汝河尾追）、`liu-deng-criticizes-chentang-1947-08-22`（沈丘，军事，电斥陈唐打圈子避战、要求抑留 5 军破陇海路）、`ruhe-battle-1947-08-24`（正阳新蔡汝河，战役，8-24—25 六纵与野直强渡、「狭路相逢勇者胜」）、`huai-river-crossing-1947-08-26`（息县罗山淮河，军事，8-26—28 刘伯承测水与全军徒涉）、`liudeng-dabieshan-summary-1947-08-27`（新县，军事，二十昼夜行军到达大别山与战略意义）、`kmt-pursuit-huai-north-1947-08-28`（息县淮河北岸，军事，追兵遇淮河涨水受阻）。
+  - 修订 2 条：`liudeng-dabieshan-1947-08-07` 保留 id、日期 8-07—8-27、地点、实体、类别与 `routeEvent:true`，重写 description 补入三路出动、8-12 过陇海、黄泛区沙河汝河淮河、8-27 进大别山、8-28 后卫渡完并补本书/二野战史/战史第三卷/刘伯承军事文选来源；`cross-ruhe-1947-08-23` 保留 id/日期/地点/实体/类别与 `routeEvent:true`，改为说明 8-22—23 一、二、三纵先渡汝河，24—25 日六纵与野直强渡详见 `ruhe-battle-1947-08-24`，补本书与二野战史来源。
+  - 路线 +5 段（278→283）：`second-field-army` #58 鲁西南出发跨陇海路（8-07—8-12）、#59 过黄泛区抢渡沙河（8-12—8-19）、#60 强渡汝河（8-19—8-25）、#61 徒涉淮河进入大别山（8-25—8-28）；`kmt-forces` #131 整85师汝河堵击（8-24—8-25 defense）；未新增 allowlist 例外。
+  - 类别：新增军事 +15、会议 +2、战役 +1；全专题军事 284→299、会议 63→65、战役 214→215，政治 257、政策 132、群众运动 15、外交 51 不变。新增 6 条 `routeEvent:true`、12 条 `routeEvent:false`，均为日精度。
+  - 日期校正：本书正文淮河段「6月28日，当我军后卫部队全部渡河后」按上下文校正为 8 月 28 日，并在 `huai-river-crossing-1947-08-26`、`kmt-pursuit-huai-north-1947-08-28` 正文与来源注明；汝河 `cross-ruhe-1947-08-23` 旧编日期保留并区分 8-22—23 先头渡河与 8-24—25 六纵/野直强渡。
+  - 语音：**再次修改并重录 `c2s4`**——原句「八月二十三日，刘邓大军先头部队在汝河强行突破国民党军堵击，继续向大别山挺进。」与第十九章 8-24—25 六纵及野直强渡史实不符，改为「八月二十四日至二十五日，刘邓大军在汝河强行突破国民党军堵击，继续向大别山挺进。」并绑定 `ruhe-battle-1947-08-24`（保留 `bind: cross-ruhe-1947-08-23`）；同步修改 `scripts/story-src/liberation-war-ch2.mjs`，以 Edge TTS `zh-CN-YunjianNeural`（`STORY_LOUDNORM=1`、`EDGE_TTS_BIN=.venv-tts/bin/edge-tts`）重录 `c2s4-yunjian.m4a`（62.8s→63.0s，+0.2s），重建 `c2s4-yunjian.timing.json`（6 句）与 `stories/liberation-war.json` 的 `c2s4` camera cues；全故事 21150.7s→21150.9s，其余 122 段音频、timing/cues 与配乐不变。`check:story --strict` 保留 4 处基线旧句地名提示（地名规范为「陕西靖边」后无新增），`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：新增 18 条事件与 5 段路线、修订 2 条既有事件描述/来源，不删除、不重命名既有事件 id 与路线 order，既有事件日期、地点、实体、类别语义及既有路线几何不改；旧客户端可忽略新增事件与路线继续读取原数据。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-25-解放战争按书分章-Z1-19-千里跃进大别山.md`、`docs/conversations/2026-12-25-解放战争按书分章-Z1-19-千里跃进大别山.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 3929 事件 / 2003 路线段；14 故事 / 818 段；liberation-war 1034 事件 / 283 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21150.9s，J1 无命中 0、J2/J3/J4 全 0，保留 4 处基线旧句地名提示）、`check:kmt --atlas liberation-war --strict` 266 句 + 169 例外、缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-fa0f95c26895`（manifest `updatedAt` 2026-12-25，同步 `search-index.json` 与 `index.json`）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build`（串行）通过。
+
 ## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-18：揭开战略进攻的序幕（993→1016 事件 / 269→278 路线，旁白 c2s4 校正鲁西南战果并重录）
 
 ### Added / Fixed
