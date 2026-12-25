@@ -6186,6 +6186,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.65,
+            34.41
+          ],
+          [
+            115.77,
+            34.4
+          ],
+          [
+            115.86,
+            34.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1948-11-06",
+        "endDate": "1948-11-08",
+        "order": 152,
+        "segmentType": "defense",
+        "name": {
+          "zh": "国民党军第55军181师退守张公店（商丘—马牧集—张公店）",
+          "en": "Nationalist 55th Army’s 181st Division falls back on Zhanggongdian"
+        },
+        "description": {
+          "zh": "刘汝明第55军181师担任邱清泉兵团后卫，无火车坐徒步撤至虞城张公店，11月8日被中野一纵等部全歼；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

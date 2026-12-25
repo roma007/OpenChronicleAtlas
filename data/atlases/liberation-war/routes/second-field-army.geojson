@@ -4616,6 +4616,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            115.65,
+            34.41
+          ],
+          [
+            115.77,
+            34.4
+          ],
+          [
+            115.86,
+            34.4
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1948-11-06",
+        "endDate": "1948-11-08",
+        "order": 107,
+        "segmentType": "advance",
+        "name": {
+          "zh": "中野一纵奔袭张公店（商丘—马牧集—张公店）",
+          "en": "Central Plains 1st Column strikes at Zhanggongdian (Shangqiu–Mamuji–Zhanggongdian)"
+        },
+        "description": {
+          "zh": "11月6日夜中野一纵在虞城张公店抓住刘汝明部181师，8日11时与三纵、九纵一部总攻，全歼181师俘米文和以下6000人；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

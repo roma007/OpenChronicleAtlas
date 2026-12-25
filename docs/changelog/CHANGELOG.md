@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-28：决战淮海（1215→1226 事件 / 355→357 路线，旁白核对无需改）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第二十八章「决战淮海」及原注 [1]—[14]，交叉核对《粟裕军事文集》第 393—394 页、《毛泽东军事文集》第 5 卷第 19、69、77、125、188、263 页、《淮海战役》第 1、2 册、《毛泽东年谱》下卷第 425 页、《中国人民解放军第 16 军第三次国内革命战争战史》（1959 年初稿）、《中国人民解放军第 16 军 32 师第三次国内革命战争战史》（1960 年初稿）、杜聿明《淮海战役始末》（《淮海战役亲历记》第 19—20 页）、《中国人民解放军第二野战军战史》、《中国人民解放军第三野战军战史》、《中国人民解放军战史》第三卷、《中国人民解放军全国解放战争史》等（2026-12-25 核对），**新增 11 条事件（1215→1226）**、**修订既有事件 6 条**、**新增 2 段路线（355→357）**：
+  - 新增 11 条：`rao-shushi-qufu-huaihai-conference-1948-10-09`（曲阜，会议，10-09—12，饶漱石、粟裕等曲阜作战会议两案与作战目的）、`mao-oct14-huaihai-telegram-1948-10-14`（西柏坡，军事，毛复电打援置援敌侧面、六个纵队加特纵歼黄兵团三个师）、`mao-oct23-chen-deng-telegram-1948-10-23`（西柏坡，军事，最紧张在 11 月 5—20 日、中野第一目标孙元良第二宿蚌）、`chen-deng-mengcheng-yongcheng-debate-1948-10-25`（郑州，军事，10-25—27，毛令到蒙城，陈邓建议永城亳州涡阳、反对挺进淮南，26 日毛同意）、`liu-bocheng-nov3-xusu-telegram-1948-11-03`（宝丰，军事，刘伯承李达邓子恢电首先截断徐宿铁路隔断孙兵团）、`mao-nov5-xusu-order-1948-11-05`（西柏坡，军事，军委令到永城后继续东进包围宿县、刘伯承自宝丰经开封南下）、`zhang-gongdian-181st-division-1948-11-06`（虞城张公店，战役，11-06—08，中野一纵围歼 181 师俘米文和以下 6000 人）、`chiang-nov10-nanjing-huaihai-meeting-1948-11-10`（南京，会议，「一定要解黄百韬的围」指定杜聿明到徐州）、`liu-deng-chen-nov11-linhuan-meeting-1948-11-11`（宿县临涣集，会议，攻取宿县与钳制邱李、阻李延年刘汝明部署）、`fuji-lizhuang-station-battle-1948-11-12`（宿州符离集，战役，11-12—15，四纵追击孙元良只抓住 124 师后卫一部）、`ccp-central-congratulates-huaihai-first-stage-1948-11-23`（西柏坡，政治，第一阶段贺电「这是一个伟大的胜利」与隔断徐蚌）。
+  - 修订 6 条：`ccp-huaihai-initial-plan-1948-09-24` 补入 9/24 粟裕电原文、9/25 毛复电三阶段、9/28 毛电规模与推迟至 10/20 左右；`ccp-huaihai-oct11-plan-1948-10-11` 补来源；`ccp-huaihai-general-front-committee-1948-11-16` 补来源；`kaifeng-recovered-1948-10-25` 补注第二十八章 10/24 守敌东逃、豫皖苏部队接管；`xuzhou-east-relief-1948-11-12` 补入 11/10 南京会议、杜聿明两案、11/11 徐州命令（李延年第 6 兵团、刘汝明第 8 兵团、黄维向阜阳蒙城宿县、孙元良到符离集）、七兵团 80 万人；`suixian-capture-1948-11-15` 按第二十八章重写宿县战斗全过程（11/12—16、三纵各旅、东关兵营、九孔桥、7 旅四次爆破小东门、19 团 40 分钟突破、西门架桥、张绩武福音堂被俘、固镇攻占），并存 12000 人与 1 万余人、张绩武职衔、11/23 与 11/22 黄百韬被歼等异说；六条均保留 id、日期、地点、实体、类别、`routeEvent`。
+  - 路线 +2 段（355→357）：`second-field-army` #107 中野一纵奔袭张公店（11-06—11-08，商丘—马牧集—张公店）；`kmt-forces` #152 国民党军第 55 军 181 师退守张公店（11-06—11-08，defense）；未新增 allowlist 例外。
+  - 类别：新增会议 +3、军事 +5、战役 +2、政治 +1；军事 403→408、政治 275→276、会议 77→80、战役 253→255，政策 141、群众运动 15、外交 51 不变。新增 1 条 `routeEvent:true`、10 条 `routeEvent:false`，全部日精度。
+  - 语音：检索全故事相关关键词，`c27s1` 小淮海/大淮海、10 月 11 日方针、统一受陈邓指挥等句与修订后的初始计划、10 月 11 日及总前委事件一致；`c27s2` 宿县战斗、张绩武、切断徐蚌等句与修订后的 `suixian-capture-1948-11-15` 一致；**不改文案、不重录音频、不动 timing/cues 与配乐**。`check:story --strict` 保留 4 处基线旧句地名提示，`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：新增 11 条事件与 2 段路线、修订既有 6 条事件 summary/description/sources，不删除、不重命名既有事件 id 与路线 order，既有事件日期、地点、实体、类别语义及既有路线几何不改；旧客户端可忽略新增事件与路线继续读取原数据。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-25-解放战争按书分章-Z1-28-决战淮海.md`、`docs/conversations/2026-12-25-解放战争按书分章-Z1-28-决战淮海.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 4121 事件 / 2077 路线段；14 故事 / 818 段；liberation-war 1226 事件 / 357 路线段）。
+- `check:routes --atlas liberation-war`、`check:heads --atlas liberation-war`、`check:route-time --atlas liberation-war --fail --days 15`、`check:land --atlas liberation-war` 全 0；`check:story --atlas liberation-war --strict`（123 段 / 1116 句 / 21154.2s，J1 无命中 0、J2/J3/J4 全 0，保留 4 处基线旧句地名提示）、`check:kmt --atlas liberation-war --strict` 266 句 + 169 例外、缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-fdbc7f1b0131`（manifest `updatedAt` 2026-12-25，同步 `search-index.json` 与 `index.json`）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、`pnpm --filter @atlas/web build`、`pnpm --filter @atlas/desktop web:build`（串行）通过。
+
 ## 2026-12-25 · 按《解放战争（六册）》分章补全 Z1-27：新式整军与秋季攻势（1195→1215 事件 / 352→355 路线，c27s1 校正孙元良东调并重录）
 
 ### Added / Fixed
