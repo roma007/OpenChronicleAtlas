@@ -4814,6 +4814,98 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.69,
+            29.03
+          ],
+          [
+            108.99,
+            28.45
+          ],
+          [
+            108.17,
+            29.29
+          ],
+          [
+            107.1,
+            29.16
+          ],
+          [
+            106.55,
+            29.56
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1949-11-10",
+        "endDate": "1949-11-30",
+        "order": 112,
+        "segmentType": "advance",
+        "name": {
+          "zh": "二野三兵团湘西—彭水—南川—重庆",
+          "en": "Second Field Army 3rd Army Group: western Hunan–Pengshui–Nanchuan–Chongqing"
+        },
+        "description": {
+          "zh": "11月10日刘邓常德电后12军先头出秀山向酉阳彭水，11军47军向黔江截击；11月20日突破乌江，22日白涛镇俘钟彬，24日南川击溃宋希濂，29—30日进占重庆；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            109.68,
+            27.44
+          ],
+          [
+            106.63,
+            26.65
+          ],
+          [
+            106.93,
+            27.73
+          ],
+          [
+            106.65,
+            29.03
+          ],
+          [
+            106.55,
+            29.56
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1949-11-06",
+        "endDate": "1949-11-30",
+        "order": 113,
+        "segmentType": "advance",
+        "name": {
+          "zh": "二野五兵团湘西—贵阳—遵义—綦江—重庆",
+          "en": "Second Field Army 5th Army Group: western Hunan–Guiyang–Zunyi–Qijiang–Chongqing"
+        },
+        "description": {
+          "zh": "11月6日五兵团由芷江会同出师贵州，9天兼程11月15日解放贵阳，21日刘邓令留17军接管、主力与10军北上泸州宜宾迂回重庆；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

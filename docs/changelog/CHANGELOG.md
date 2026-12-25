@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-26 · 按《解放战争（六册）》分章补全 Z1-33：向大西南进军（1296→1317 事件 / 364→367 路线；c32s5 校正南川日期并重录）
+
+### Added / Fixed
+- 据刘统《决战：中原西南解放战争（1945—1951）》（《解放战争（六册）》第一卷，上海人民出版社，2017）第三十三章「向大西南进军」及原注 [1]—[16]，交叉核对《南京市委关于接管情况向中央的报告》、《毛泽东军事文集》第 5 卷第 591—592 页、第 6 卷第 24—25、50 页、陈锡联谈话、宋希濂两文、刘伯承谈话、《第三兵团西南进军作战经验汇集》、张琪文、《五兵团报告》、郭旭文、蒋经国《风雨中的宁静》、《重庆大事记》、二/三/四野战史、战史第三卷、全国解放战争史、中国近代通史第十卷等（2026-12-26 核对），**新增 21 条事件（1296→1317）**、**修订既有事件 8 条**、**新增 3 段路线（364→367）**：
+  - 新增 21 条：`nanjing-takeover-deng-xiaoping-chen-yi-1949-04-27`（南京，政治，4/27 总前委进驻、4/29 刘伯承会师、南京接管报告与恢复）、`ccp-may29-erye-southwest-prep-1949-05-29`（上海，军事，5/29 总前委复电二野入川、8 月初出动、每兵团补 10 万、干部问题；6/15 华东局支援与粟裕兼南京军管会主任）、`er-ye-southwest-political-mobilization-1949-07-18`（南京，政治，7/18 前委指示、8/3 第一步规划、8 月初南京高干会、9/13 邓张报告）、`central-south-support-erye-committee-1949-08-10`（武汉，军事，林彪邓子恢陶铸组成支援二野西进委员会、保证粮房让房）、`song-xilian-hanzhong-hu-zongnan-plan-1949-08-11`（汉中，军事，宋希濂与胡宗南商退西昌云南滇缅保存 30 万）、`chiang-aug24-chongqing-military-conference-1949-08-24`（重庆，军事，蒋重庆会议、拒宋建议、顾祝同督战被拒、西南 90 万兵力）、`mao-oct10-oct13-southwest-strategy-1949-10-10`（北平，军事，贺龙 18 兵团由陕入川、10/13 毛电彭德怀 60 万与西南局邓刘贺第一二三书记）、`liu-deng-oct21-southward-zhengzhou-feint-1949-10-21`（郑州，军事，刘邓离京南下、郑州群众大会佯动、汉口会晤林彪）、`lin-biao-xiangexi-operation-plan-1949-10-28`（汉口，军事，湘鄂西作战 15 师 20 万、左右两路、10/29 刘邓对三、五兵团指示）、`47th-corps-pursuit-chongqing-1949-11-01`（永顺，军事，47 军 141 师半月三省六县、四十八道拐、道路图注记、冯家坝桥与胡鹏飞经验）、`song-xilian-nov8-withdraw-qianjiang-pengshui-1949-11-08`（黔江，军事，宋部退黔江彭水、罗广文掩护、16 军占天柱、《常德电》）、`liu-deng-nov10-changde-telegram-1949-11-10`（常德，军事，11/10 电林谭与 11/11 电五兵团）、`wubingtuan-guizhou-advance-1949-11-06`（芷江，战役，五兵团+10 军入黔、9 天兼程 80—150 里、11/15 贵阳解放）、`zhong-bin-captured-baitao-1949-11-22`（涪陵白涛，战役，47 军 139 师 416 团未放一枪俘第 14 兵团司令钟彬）、`11th-corps-pengshui-wujiang-crossing-1949-11-16`（彭水，战役，焚彭水拖船、对峙三天、20 日 11 军高谷场土坎与 12 军龚滩强渡乌江）、`11th-corps-changba-capture-1949-11-23`（武隆白马，战役，白马公路抢路、32 师超越、长霸俘 600 余、11/26 令三军攻重庆）、`er-ye-nanchuan-battle-1949-11-24`（南川，战役，三兵团南川击溃宋希濂俘 3 万余、罗广文南下路断）、`liu-deng-nov21-guizhou-north-order-1949-11-21`（常德，军事，五兵团留 17 军贵阳、主力与 10 军北上泸州宜宾）、`chongqing-massacre-1949-11-25`（重庆，政治，毛人凤破坏计划 200 多吨炸药、白公馆渣滓洞屠杀 200 余人、杨虎城被杀）、`mao-nov27-delay-chongqing-debate-1949-11-27`（重庆，军事，毛询是否缓攻、刘邓主张早取、28 日毛同意）、`jiang-kai-shek-chongqing-escape-1949-11-29`（重庆，军事，47 军涪陵渡江、12 军江津渡江、11 军南岸包围、蒋林园会议夜逃成都、蒋经国回忆与工人护厂）。
+  - 修订 8 条：`ccp-nationwide-advance-deployment-1949-05-23`、`ccp-southwest-advance-order-1949-08-19`（补三步骤与 9/12 毛电）、`kmt-southwest-defense-deployment-1949-08-29`（补宋希濂退恩施、汉中商退路、8/24 重庆会议、西南 90 万兵力）、`ccp-yisha-campaign-1949-07-05`、`changsha-liberation-1949-08-04`、`prc-founding-1949-10-01`（补刘邓登天安门与朱德命令）、`ccp-southwest-campaign-1949-11-01`（补川东乌江、钟彬、南川 24 日、攻渝之争、重庆进驻，并更正旧「25日占南川」为「24日占南川」）、`chongqing-liberation-1949-11-30`（按第三十三章重写全过程）；八条均保留 id、日期、地点、实体、类别、`routeEvent`。
+  - 路线 +3 段（364→367）：`second-field-army` #112 三兵团湘西—彭水—南川—重庆（11-10—11-30）、#113 五兵团湘西—贵阳—遵义—綦江—重庆（11-06—11-30）；`kmt-forces` #155 宋希濂部黔江—彭水—南川撤退（11-08—11-24）；未新增 allowlist 例外。
+  - 类别：新增军事 +13、政治 +3、战役 +5；军事 448→461、政治 286→289、战役 272→277，会议 83、政策 141、群众运动 15、外交 51 不变。3 条 `routeEvent:true`、18 条 `routeEvent:false`；全部日精度。
+  - 语音：`c32s5` 原「11月7日占恩施，16日占彭水，25日占南川」与第三十三章「11月24日三兵团在南川击溃宋希濂部」冲突，改为「24日占南川」并同步更正 `ccp-southwest-campaign-1949-11-01`；以 Edge TTS `zh-CN-YunjianNeural`（`STORY_LOUDNORM=1`）重录 `c32s5`，重建 timing 与 story JSON/cues，全故事 21163.2s 不变。`check:story --strict` 未绑定地名 3 处，J1 无命中 0、J2/J3/J4 全 0；`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+  - 兼容性：新增 21 条事件与 3 段路线、修订 8 条事件 summary/description/sources，不删除、不重命名既有事件 id 与路线 order，既有路线几何不变；旧客户端可忽略新增内容继续读取。
+- 文档：`docs/plans/2026-12-23-解放战争专题按《解放战争（六册）》分章补全实施计划.md`、`docs/research/2026-12-26-解放战争按书分章-Z1-33-向大西南进军.md`、`docs/conversations/2026-12-26-解放战争按书分章-Z1-33-向大西南进军.md`。
+
+### Verification
+- `pnpm validate:data` 通过（14 专题 / 4212 事件 / 2087 路线段；14 故事 / 818 段；liberation-war 1317 事件 / 367 路线段）。
+- `check:routes`、`check:heads`、`check:route-time --fail --days 15`、`check:land` 全 0；`check:story --strict`（123 段 / 1116 句 / 21163.2s，J1 无命中 0、J2/J3/J4 全 0，未绑定地名 3 处）、`check:kmt --strict` 266 句 + 169 例外、缺口 0。
+- `pnpm build:search-index` 更新 `dataVersion 2026-12-25-5fc282a7bb7c`（manifest `updatedAt` 2026-12-25，同步 `search-index.json` 与 `index.json`）；`build:mobile-data --check`、`check:versions`（1.0.369 / build 10369）、`typecheck`、`lint`、`test`、Web 与桌面构建（串行）通过后发布。
+
 ## 2026-12-26 · 按《解放战争（六册）》分章补全 Z1-32：突破天堑追残敌（1276→1296 事件 / 363→364 路线；c31s2 校正南昌归属并重录）
 
 ### Added / Fixed

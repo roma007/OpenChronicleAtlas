@@ -6304,6 +6304,44 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.77,
+            29.53
+          ],
+          [
+            108.17,
+            29.29
+          ],
+          [
+            107.1,
+            29.16
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "kmt-forces",
+        "startDate": "1949-11-08",
+        "endDate": "1949-11-24",
+        "order": 155,
+        "segmentType": "advance",
+        "name": {
+          "zh": "宋希濂部黔江—彭水—南川撤退",
+          "en": "Song Xilian’s force retreats Qianjiang–Pengshui–Nanchuan"
+        },
+        "description": {
+          "zh": "11月8日宋希濂部向黔江彭水撤退，13日到彭水以乌江布防，20日乌江突破后率2军残部经江口武隆白马向南川撤退，24日南川被击溃；路线为示意简化。",
+          "en": "Schematic route, for illustration only."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
