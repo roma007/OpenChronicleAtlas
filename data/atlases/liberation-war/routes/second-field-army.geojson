@@ -4906,6 +4906,94 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.64,
+            28.77
+          ],
+          [
+            104.03,
+            29.16
+          ],
+          [
+            103.77,
+            29.55
+          ],
+          [
+            103.07,
+            29.25
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1949-12-11",
+        "endDate": "1949-12-19",
+        "order": 114,
+        "segmentType": "advance",
+        "name": {
+          "zh": "二野16、18军及10军宜宾—乐山—金口河追歼宋希濂",
+          "en": "Second Field Army 16th and 18th Armies and 10th Army pursue Song Xilian from Yibin via Leshan to Jinkouhe"
+        },
+        "description": {
+          "zh": "12月11日16、18军和三兵团10军自宜宾西进，15日强渡岷江，攻占乐山、青神，沿犍为、乐山、峨边方向追击宋希濂残部，19日在峨边西北金口河将宋希濂生擒；路线为示意简化。",
+          "en": "On 11 December the 16th and 18th Armies and the 3rd Army Group’s 10th Army marched west from Yibin, forced the Min River on the 15th, took Leshan and Qingshen, and pursued Song Xilian’s remnants via Qianwei, Leshan and Ebian, capturing him at Jinkouhe northwest of Ebian on the 19th; schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.55,
+            29.56
+          ],
+          [
+            105.05,
+            29.58
+          ],
+          [
+            104.63,
+            30.12
+          ],
+          [
+            103.87,
+            30.19
+          ],
+          [
+            103.46,
+            30.41
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "second-field-army",
+        "startDate": "1949-12-14",
+        "endDate": "1949-12-20",
+        "order": 115,
+        "segmentType": "advance",
+        "name": {
+          "zh": "二野11、12军重庆—内江—资阳—彭山—邛崃包围成都",
+          "en": "Second Field Army 11th and 12th Armies march from Chongqing via Neijiang, Ziyang and Pengshan to Qionglai to envelop Chengdu"
+        },
+        "description": {
+          "zh": "11、12军留五个团警备重庆，主力12月14日西进，先后占领邛崃、彭山，至20日攻占眉山、彭县、邛崃、大邑，切断胡宗南集团退西昌之路；路线为示意简化。",
+          "en": "Leaving five regiments to guard Chongqing, the 11th and 12th Armies marched west on 14 December, occupied Qionglai and Pengshan, and by the 20th had taken Meishan, Pengxian, Qionglai and Dayi, cutting Hu Zongnan’s route to Xichang; schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }

@@ -240,6 +240,48 @@
           "precision": "schematic"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.02,
+            33.07
+          ],
+          [
+            105.84,
+            32.44
+          ],
+          [
+            104.73,
+            31.47
+          ],
+          [
+            104.07,
+            30.67
+          ]
+        ]
+      },
+      "properties": {
+        "entityId": "north-china-army",
+        "startDate": "1949-12-07",
+        "endDate": "1949-12-30",
+        "order": 7,
+        "segmentType": "advance",
+        "name": {
+          "zh": "一野18兵团汉中—广元—绵阳—成都入川",
+          "en": "First Field Army 18th Army Group enters Sichuan: Hanzhong–Guangyuan–Mianyang–Chengdu"
+        },
+        "description": {
+          "zh": "12月第18兵团在贺龙、李井泉指挥下分三路由陕入川，7日占汉中，14日占广元，21日进至绵阳一线，30日贺龙率第18兵团在成都举行入城式；路线为示意简化。",
+          "en": "In December the 18th Army Group under He Long and Li Jingquan entered Sichuan from Shaanxi in three columns, took Hanzhong on the 7th, Guangyuan on the 14th and reached the Mianyang line on the 21st; on the 30th He Long led the entry ceremony at Chengdu; schematic route."
+        },
+        "extensions": {
+          "precision": "schematic"
+        }
+      }
     }
   ]
 }
